@@ -26,6 +26,8 @@ interface CatalogViewProps {
   readonly originFilter: 'todas' | PerfumeOrigin;
   readonly brandFilter: 'todas' | string;
   readonly availableBrands: readonly string[];
+  readonly lineFilter: 'todas' | string;
+  readonly availableLines: readonly string[];
   readonly concentrationFilter: 'todas' | ConcentrationType;
   readonly occasionFilter: 'todas' | string;
   readonly basedOnPerfumeLabel: string | null;
@@ -38,12 +40,14 @@ interface CatalogViewProps {
   readonly onCategoryChange: (value: 'todos' | PerfumeCategory) => void;
   readonly onOriginChange: (value: 'todas' | PerfumeOrigin) => void;
   readonly onBrandChange: (value: 'todas' | string) => void;
+  readonly onLineChange: (value: 'todas' | string) => void;
   readonly onConcentrationChange: (value: 'todas' | ConcentrationType) => void;
   readonly onOccasionChange: (value: 'todas' | string) => void;
   readonly onClearBasedOnLabel: () => void;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
   readonly onOpenGuide: () => void;
+  readonly onOpenQuiz: () => void;
 }
 
 export function CatalogView({
@@ -58,6 +62,8 @@ export function CatalogView({
   originFilter,
   brandFilter,
   availableBrands,
+  lineFilter,
+  availableLines,
   concentrationFilter,
   occasionFilter,
   basedOnPerfumeLabel,
@@ -70,12 +76,14 @@ export function CatalogView({
   onCategoryChange,
   onOriginChange,
   onBrandChange,
+  onLineChange,
   onConcentrationChange,
   onOccasionChange,
   onClearBasedOnLabel,
   onOpenDetail,
   onToggleCompare,
   onOpenGuide,
+  onOpenQuiz,
 }: CatalogViewProps) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
@@ -86,6 +94,7 @@ export function CatalogView({
     categoryFilter,
     originFilter,
     brandFilter,
+    lineFilter,
     concentrationFilter,
     occasionFilter,
     accordFilters,
@@ -107,13 +116,22 @@ export function CatalogView({
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={onOpenGuide}
-          className="self-start md:self-end min-h-[44px] px-4 py-2 rounded-xl bg-sand hover:bg-hairline border border-hairline text-xs font-semibold text-charcoal transition shrink-0"
-        >
-          Entender pirâmide e fixação
-        </button>
+        <div className="flex flex-wrap items-center gap-2 self-start md:self-end shrink-0">
+          <button
+            type="button"
+            onClick={onOpenQuiz}
+            className="min-h-[44px] px-4 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
+          >
+            Fazer Quiz Olfativo
+          </button>
+          <button
+            type="button"
+            onClick={onOpenGuide}
+            className="min-h-[44px] px-4 py-2 rounded-xl bg-sand hover:bg-hairline border border-hairline text-xs font-semibold text-charcoal transition"
+          >
+            Entender pirâmide e fixação
+          </button>
+        </div>
       </section>
 
       <AccordSliderPanel
@@ -123,6 +141,8 @@ export function CatalogView({
         originFilter={originFilter}
         brandFilter={brandFilter}
         availableBrands={availableBrands}
+        lineFilter={lineFilter}
+        availableLines={availableLines}
         concentrationFilter={concentrationFilter}
         occasionFilter={occasionFilter}
         basedOnPerfumeLabel={basedOnPerfumeLabel}
@@ -134,6 +154,7 @@ export function CatalogView({
         onCategoryChange={onCategoryChange}
         onOriginChange={onOriginChange}
         onBrandChange={onBrandChange}
+        onLineChange={onLineChange}
         onConcentrationChange={onConcentrationChange}
         onOccasionChange={onOccasionChange}
         onClearBasedOnLabel={onClearBasedOnLabel}

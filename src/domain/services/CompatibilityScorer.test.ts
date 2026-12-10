@@ -41,10 +41,20 @@ describe('WeightedAccordCompatibilityScorer', () => {
 describe('RankPerfumesUseCase', () => {
   const useCase = new RankPerfumesUseCase(new WeightedAccordCompatibilityScorer());
 
-  it('has 85 unique perfumes with valid local bottle PNG paths or explicit empty fallback and valid cross-links', () => {
-    expect(PERFUMES_CATALOG).toHaveLength(85);
+  it('has 140 unique perfumes with valid local bottle PNG paths or explicit empty fallback and valid cross-links', () => {
+    expect(PERFUMES_CATALOG).toHaveLength(140);
     const ids = new Set(PERFUMES_CATALOG.map((item) => item.id));
-    expect(ids.size).toBe(85);
+    expect(ids.size).toBe(140);
+    const brands = new Set(PERFUMES_CATALOG.map((item) => item.brand));
+    expect(brands.size).toBeGreaterThanOrEqual(35);
+    expect(ids.has('scandal-le-parfum')).toBe(true);
+    expect(ids.has('the-blend-amber-saffron')).toBe(true);
+    expect(ids.has('granado-menta-alecrim')).toBe(true);
+    expect(ids.has('sabah-al-ward')).toBe(true);
+    expect(ids.has('chanel-n5-edp')).toBe(true);
+    expect(ids.has('pdm-layton')).toBe(true);
+    expect(ids.has('tom-ford-tobacco-vanille')).toBe(true);
+    expect(ids.has('versace-eros-edt')).toBe(true);
     expect(
       PERFUMES_CATALOG.every(
         (item) => item.imageUrl === '' || item.imageUrl === `/images/perfumes/${item.id}.png`,
@@ -68,13 +78,29 @@ describe('RankPerfumesUseCase', () => {
     }
   });
 
-  it('includes full Malbec and Turma da Mônica lines alongside expanded national and international brands', () => {
+  it('includes full Malbec, Turma da Mônica, Sauvage, Libre, and Good Girl lines plus merged JSON enrichments', () => {
     const malbecLine = PERFUMES_CATALOG.filter((item) => item.line === 'Malbec');
     expect(malbecLine.length).toBeGreaterThanOrEqual(10);
     expect(malbecLine.some((item) => item.id === 'malbec-tradicional')).toBe(true);
     expect(malbecLine.some((item) => item.id === 'malbec-black')).toBe(true);
     expect(malbecLine.some((item) => item.id === 'malbec-gold')).toBe(true);
     expect(malbecLine.some((item) => item.id === 'malbec-club-intenso')).toBe(true);
+
+    const malbecTrad = PERFUMES_CATALOG.find((item) => item.id === 'malbec-tradicional')!;
+    expect(malbecTrad.pyramid.coracao).toContain('Malbec Headspace');
+
+    const sauvageLine = PERFUMES_CATALOG.filter((item) => item.line === 'Sauvage');
+    expect(sauvageLine).toHaveLength(4);
+    const sauvageEdt = PERFUMES_CATALOG.find((item) => item.id === 'sauvage-edt')!;
+    expect(sauvageEdt.buyingGuide.inspirados.some((i) => i.name === 'Ventana')).toBe(true);
+
+    const libreLine = PERFUMES_CATALOG.filter((item) => item.line === 'Libre');
+    expect(libreLine).toHaveLength(4);
+
+    const goodGirlLine = PERFUMES_CATALOG.filter((item) => item.line === 'Good Girl');
+    expect(goodGirlLine).toHaveLength(4);
+
+    expect(PERFUMES_CATALOG.some((item) => item.id === 'lattafa-khamrah')).toBe(true);
 
     const monicaLine = PERFUMES_CATALOG.filter((item) => item.line === 'Turma da Mônica');
     expect(monicaLine.length).toBeGreaterThanOrEqual(7);
@@ -87,12 +113,13 @@ describe('RankPerfumesUseCase', () => {
     expect(monicaLine.some((item) => item.id === 'bidu-jequiti')).toBe(true);
   });
 
-  it('filters by category, origin, brand, line search, concentrationType, occasion, and accent-insensitive note query', () => {
+  it('filters by category, origin, brand, cascading line, concentrationType, occasion, and accent-insensitive note query', () => {
     const inspirados = useCase.execute(PERFUMES_CATALOG, {
       searchQuery: '',
       category: 'Inspirado',
       origin: 'todas',
       brand: 'todas',
+      line: 'todas',
       concentrationType: 'todas',
       occasion: 'todas',
       accordFilters: [],
@@ -105,34 +132,53 @@ describe('RankPerfumesUseCase', () => {
       category: 'todos',
       origin: 'Nacional',
       brand: 'todas',
+      line: 'todas',
       concentrationType: 'todas',
       occasion: 'todas',
       accordFilters: [],
     });
-    expect(nacionais.length).toBe(58);
+    expect(nacionais.length).toBe(67);
     expect(nacionais.every((entry) => entry.perfume.origin === 'Nacional')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'Avon')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'O Boticário')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'Natura')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'Jequiti')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Phebo')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Mahogany')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'WePink')).toBe(true);
 
     const byBrandBoticario = useCase.execute(PERFUMES_CATALOG, {
       searchQuery: '',
       category: 'todos',
       origin: 'todas',
       brand: 'O Boticário',
+      line: 'todas',
       concentrationType: 'todas',
       occasion: 'todas',
       accordFilters: [],
     });
-    expect(byBrandBoticario.length).toBeGreaterThanOrEqual(20);
+    expect(byBrandBoticario.length).toBeGreaterThanOrEqual(21);
     expect(byBrandBoticario.every((entry) => entry.perfume.brand === 'O Boticário')).toBe(true);
+
+    const threeLevelHierarchy = useCase.execute(PERFUMES_CATALOG, {
+      searchQuery: '',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'Dior',
+      line: 'Sauvage',
+      concentrationType: 'EDP',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(threeLevelHierarchy).toHaveLength(1);
+    expect(threeLevelHierarchy[0].perfume.id).toBe('sauvage-edp');
 
     const byLineQuery = useCase.execute(PERFUMES_CATALOG, {
       searchQuery: 'Turma da Monica',
       category: 'todos',
       origin: 'todas',
       brand: 'todas',
+      line: 'todas',
       concentrationType: 'todas',
       occasion: 'todas',
       accordFilters: [],
@@ -144,6 +190,7 @@ describe('RankPerfumesUseCase', () => {
       category: 'todos',
       origin: 'todas',
       brand: 'todas',
+      line: 'todas',
       concentrationType: 'Body Splash',
       occasion: 'todas',
       accordFilters: [],
@@ -158,6 +205,7 @@ describe('RankPerfumesUseCase', () => {
       category: 'todos',
       origin: 'todas',
       brand: 'todas',
+      line: 'todas',
       concentrationType: 'todas',
       occasion: 'Noite',
       accordFilters: [],

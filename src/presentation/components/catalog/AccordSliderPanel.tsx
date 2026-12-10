@@ -13,6 +13,7 @@ import {
   OCCASION_OPTIONS,
 } from '../../../infrastructure/data/accordPalette';
 import { CloseIcon, PlusIcon, SearchIcon, SlidersIcon } from '../icons/AtelierIcons';
+import { AtelierFilterSelect } from './AtelierFilterSelect';
 
 interface AccordSliderPanelProps {
   readonly accordFilters: readonly AccordFilter[];
@@ -21,6 +22,8 @@ interface AccordSliderPanelProps {
   readonly originFilter: 'todas' | PerfumeOrigin;
   readonly brandFilter: 'todas' | string;
   readonly availableBrands: readonly string[];
+  readonly lineFilter: 'todas' | string;
+  readonly availableLines: readonly string[];
   readonly concentrationFilter: 'todas' | ConcentrationType;
   readonly occasionFilter: 'todas' | string;
   readonly basedOnPerfumeLabel: string | null;
@@ -32,6 +35,7 @@ interface AccordSliderPanelProps {
   readonly onCategoryChange: (value: 'todos' | PerfumeCategory) => void;
   readonly onOriginChange: (value: 'todas' | PerfumeOrigin) => void;
   readonly onBrandChange: (value: 'todas' | string) => void;
+  readonly onLineChange: (value: 'todas' | string) => void;
   readonly onConcentrationChange: (value: 'todas' | ConcentrationType) => void;
   readonly onOccasionChange: (value: 'todas' | string) => void;
   readonly onClearBasedOnLabel: () => void;
@@ -57,6 +61,8 @@ export function AccordSliderPanel({
   originFilter,
   brandFilter,
   availableBrands,
+  lineFilter,
+  availableLines,
   concentrationFilter,
   occasionFilter,
   basedOnPerfumeLabel,
@@ -68,6 +74,7 @@ export function AccordSliderPanel({
   onCategoryChange,
   onOriginChange,
   onBrandChange,
+  onLineChange,
   onConcentrationChange,
   onOccasionChange,
   onClearBasedOnLabel,
@@ -86,6 +93,7 @@ export function AccordSliderPanel({
     categoryFilter !== 'todos' ||
     originFilter !== 'todas' ||
     brandFilter !== 'todas' ||
+    lineFilter !== 'todas' ||
     concentrationFilter !== 'todas' ||
     occasionFilter !== 'todas';
 
@@ -331,7 +339,7 @@ export function AccordSliderPanel({
             </div>
           </div>
 
-          <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-2.5">
+          <div className="space-y-3">
             <div className="flex items-center gap-1.5 flex-wrap" role="group" aria-label="Filtrar por categoria">
               {CATEGORIES.map((category) => {
                 const active = categoryFilter === category.value;
@@ -353,65 +361,52 @@ export function AccordSliderPanel({
               })}
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 lg:w-[36rem]">
-              <div>
-                <label htmlFor="filtro-marca" className="sr-only">
-                  Filtrar por marca
-                </label>
-                <select
-                  id="filtro-marca"
-                  value={brandFilter}
-                  onChange={(event) => onBrandChange(event.target.value)}
-                  className="w-full min-h-[44px] px-3 py-2 rounded-xl bg-alabaster border border-hairline text-xs font-semibold text-charcoal focus:border-sage transition"
-                >
-                  <option value="todas">Todas as marcas</option>
-                  {availableBrands.map((brand) => (
-                    <option key={brand} value={brand}>
-                      Marca: {brand}
-                    </option>
-                  ))}
-                </select>
-              </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 w-full">
+              <AtelierFilterSelect
+                id="filtro-marca"
+                label="Marca"
+                ariaLabel="Filtrar por marca"
+                badgeText={`${availableBrands.length}`}
+                value={brandFilter}
+                allLabel="Todas as marcas"
+                options={availableBrands}
+                searchable
+                searchPlaceholder="Buscar marca..."
+                onChange={onBrandChange}
+              />
 
-              <div>
-                <label htmlFor="filtro-concentracao" className="sr-only">
-                  Filtrar por concentração
-                </label>
-                <select
-                  id="filtro-concentracao"
-                  value={concentrationFilter}
-                  onChange={(event) =>
-                    onConcentrationChange(event.target.value as 'todas' | ConcentrationType)
-                  }
-                  className="w-full min-h-[44px] px-3 py-2 rounded-xl bg-alabaster border border-hairline text-xs font-semibold text-charcoal focus:border-sage transition"
-                >
-                  <option value="todas">Todas as concentrações</option>
-                  {CONCENTRATION_TYPE_OPTIONS.map((type) => (
-                    <option key={type} value={type}>
-                      Tipo: {type}
-                    </option>
-                  ))}
-                </select>
-              </div>
+              <AtelierFilterSelect
+                id="filtro-linha"
+                label="Linha / Pilar"
+                ariaLabel="Filtrar por linha ou pilar"
+                badgeText={brandFilter === 'todas' ? `${availableLines.length}` : brandFilter}
+                value={lineFilter}
+                allLabel={brandFilter === 'todas' ? 'Todas as linhas' : `Todas de ${brandFilter}`}
+                options={availableLines}
+                searchable
+                searchPlaceholder="Buscar linha..."
+                onChange={onLineChange}
+              />
 
-              <div>
-                <label htmlFor="filtro-ocasiao" className="sr-only">
-                  Filtrar por ocasião ou estação
-                </label>
-                <select
-                  id="filtro-ocasiao"
-                  value={occasionFilter}
-                  onChange={(event) => onOccasionChange(event.target.value)}
-                  className="w-full min-h-[44px] px-3 py-2 rounded-xl bg-alabaster border border-hairline text-xs font-semibold text-charcoal focus:border-sage transition"
-                >
-                  <option value="todas">Todas as ocasiões</option>
-                  {OCCASION_OPTIONS.map((occasion) => (
-                    <option key={occasion} value={occasion}>
-                      Ocasião: {occasion}
-                    </option>
-                  ))}
-                </select>
-              </div>
+              <AtelierFilterSelect
+                id="filtro-concentracao"
+                label="Concentração"
+                ariaLabel="Filtrar por concentração"
+                value={concentrationFilter}
+                allLabel="Todas"
+                options={CONCENTRATION_TYPE_OPTIONS}
+                onChange={(value) => onConcentrationChange(value as 'todas' | ConcentrationType)}
+              />
+
+              <AtelierFilterSelect
+                id="filtro-ocasiao"
+                label="Ocasião"
+                ariaLabel="Filtrar por ocasião ou estação"
+                value={occasionFilter}
+                allLabel="Todas"
+                options={OCCASION_OPTIONS}
+                onChange={onOccasionChange}
+              />
             </div>
           </div>
         </div>

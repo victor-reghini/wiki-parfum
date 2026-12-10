@@ -1,0 +1,836 @@
+{
+  "schema_version": "1.0.0",
+  "projeto": "Catalogo Perfumes - Prototipo Antigravity",
+  "escala_sliders": "0 a 10 (intensidade percebida de cada familia/acorde)",
+  "total_itens": 16,
+  "perfumes": [
+    {
+      "id": "dior-sauvage-edt",
+      "marca": "Dior",
+      "linha": "Sauvage",
+      "nome": "Sauvage Eau de Toilette",
+      "concentracao": "Eau de Toilette (EDT)",
+      "genero": "Masculino",
+      "cor_frasco": {
+        "nome": "Azul-marinho translúcido",
+        "hex": "#162A45"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Bergamota da Calábria",
+          "Pimenta"
+        ],
+        "coracao": [
+          "Pimenta de Szechuan",
+          "Lavanda",
+          "Pimenta Rosa",
+          "Vetiver",
+          "Patchouli",
+          "Gerânio",
+          "Elemi"
+        ],
+        "fundo": [
+          "Ambroxan",
+          "Cedro",
+          "Ládano"
+        ]
+      },
+      "ocasioes": [
+        "Dia a dia",
+        "Trabalho",
+        "Calor",
+        "Versátil"
+      ],
+      "performance": {
+        "fixacao": 8,
+        "projecao": 9
+      },
+      "intensidade_notas": {
+        "citrico": 8,
+        "aromatico": 8,
+        "especiado": 7,
+        "amadeirado": 6,
+        "doce_baunilha": 1,
+        "floral": 2
+      },
+      "inspirados_similares": [
+        "Prada Luna Rossa Carbon",
+        "Armaf Ventana",
+        "Ajmal Kuro"
+      ],
+      "imagem_referencia_busca": "Dior Sauvage Eau de Toilette bottle white background"
+    },
+    {
+      "id": "dior-sauvage-edp",
+      "marca": "Dior",
+      "linha": "Sauvage",
+      "nome": "Sauvage Eau de Parfum",
+      "concentracao": "Eau de Parfum (EDP)",
+      "genero": "Masculino",
+      "cor_frasco": {
+        "nome": "Azul meia-noite degradê",
+        "hex": "#0E1C30"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Bergamota"
+        ],
+        "coracao": [
+          "Pimenta de Szechuan",
+          "Lavanda",
+          "Anis Estrelado",
+          "Noz-moscada"
+        ],
+        "fundo": [
+          "Ambroxan",
+          "Baunilha de Papua-Nova Guiné"
+        ]
+      },
+      "ocasioes": [
+        "Noite",
+        "Encontros",
+        "Clima Ameno",
+        "Versátil"
+      ],
+      "performance": {
+        "fixacao": 9,
+        "projecao": 8
+      },
+      "intensidade_notas": {
+        "citrico": 6,
+        "aromatico": 7,
+        "especiado": 7,
+        "amadeirado": 6,
+        "doce_baunilha": 5,
+        "floral": 2
+      },
+      "inspirados_similares": [
+        "Afnan Modest Une",
+        "Lattafa Sheikh Al Shuyukh Final Edition"
+      ],
+      "imagem_referencia_busca": "Dior Sauvage Eau de Parfum bottle white background"
+    },
+    {
+      "id": "dior-sauvage-parfum",
+      "marca": "Dior",
+      "linha": "Sauvage",
+      "nome": "Sauvage Parfum",
+      "concentracao": "Parfum",
+      "genero": "Masculino",
+      "cor_frasco": {
+        "nome": "Azul-noite opaco dourado",
+        "hex": "#0A1424"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Bergamota",
+          "Mandarina",
+          "Elemi"
+        ],
+        "coracao": [
+          "Sândalo do Sri Lanka"
+        ],
+        "fundo": [
+          "Olíbano",
+          "Fava Tonka",
+          "Baunilha"
+        ]
+      },
+      "ocasioes": [
+        "Eventos Formais",
+        "Noite",
+        "Clima Ameno"
+      ],
+      "performance": {
+        "fixacao": 9,
+        "projecao": 7
+      },
+      "intensidade_notas": {
+        "citrico": 5,
+        "aromatico": 4,
+        "especiado": 5,
+        "amadeirado": 9,
+        "doce_baunilha": 6,
+        "floral": 1
+      },
+      "inspirados_similares": [
+        "Armaf Club de Nuit Urban Man Elixir"
+      ],
+      "imagem_referencia_busca": "Dior Sauvage Parfum bottle white background"
+    },
+    {
+      "id": "dior-sauvage-elixir",
+      "marca": "Dior",
+      "linha": "Sauvage",
+      "nome": "Sauvage Elixir",
+      "concentracao": "Elixir",
+      "genero": "Masculino",
+      "cor_frasco": {
+        "nome": "Azul-petróleo escuro",
+        "hex": "#08121E"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Canela",
+          "Noz-moscada",
+          "Cardamomo",
+          "Toranja"
+        ],
+        "coracao": [
+          "Lavanda"
+        ],
+        "fundo": [
+          "Alcaçuz",
+          "Sândalo",
+          "Âmbar",
+          "Patchouli",
+          "Vetiver do Haiti"
+        ]
+      },
+      "ocasioes": [
+        "Noites Frias",
+        "Festas",
+        "Ocasiões Especiais"
+      ],
+      "performance": {
+        "fixacao": 10,
+        "projecao": 10
+      },
+      "intensidade_notas": {
+        "citrico": 3,
+        "aromatico": 8,
+        "especiado": 10,
+        "amadeirado": 8,
+        "doce_baunilha": 4,
+        "floral": 1
+      },
+      "inspirados_similares": [
+        "Lattafa Asad",
+        "Maison Alhambra Salvo Elixir"
+      ],
+      "imagem_referencia_busca": "Dior Sauvage Elixir 60ml bottle white background"
+    },
+    {
+      "id": "ysl-libre-edt",
+      "marca": "Yves Saint Laurent",
+      "linha": "Libre",
+      "nome": "Libre Eau de Toilette",
+      "concentracao": "Eau de Toilette (EDT)",
+      "genero": "Feminino",
+      "cor_frasco": {
+        "nome": "Rosé-pêssego claro",
+        "hex": "#F3CBB8"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Lavanda",
+          "Bergamota",
+          "Mandarina"
+        ],
+        "coracao": [
+          "Flor de Laranjeira",
+          "Jasmim Chá",
+          "Jasmim Sambac"
+        ],
+        "fundo": [
+          "Almíscar",
+          "Baunilha",
+          "Âmbar Cinzento"
+        ]
+      },
+      "ocasioes": [
+        "Dia a dia",
+        "Trabalho",
+        "Primavera",
+        "Verão"
+      ],
+      "performance": {
+        "fixacao": 7,
+        "projecao": 7
+      },
+      "intensidade_notas": {
+        "citrico": 6,
+        "aromatico": 7,
+        "especiado": 1,
+        "amadeirado": 2,
+        "doce_baunilha": 4,
+        "floral": 8
+      },
+      "inspirados_similares": [
+        "Zara Golden Decade Light"
+      ],
+      "imagem_referencia_busca": "YSL Libre Eau de Toilette bottle white background"
+    },
+    {
+      "id": "ysl-libre-edp",
+      "marca": "Yves Saint Laurent",
+      "linha": "Libre",
+      "nome": "Libre Eau de Parfum",
+      "concentracao": "Eau de Parfum (EDP)",
+      "genero": "Feminino",
+      "cor_frasco": {
+        "nome": "Dourado-âmbar clássico",
+        "hex": "#E3A857"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Lavanda",
+          "Mandarina",
+          "Groselha Preta",
+          "Petitgrain"
+        ],
+        "coracao": [
+          "Lavanda",
+          "Flor de Laranjeira",
+          "Jasmim"
+        ],
+        "fundo": [
+          "Baunilha de Madagascar",
+          "Almíscar",
+          "Cedro",
+          "Âmbar Cinzento"
+        ]
+      },
+      "ocasioes": [
+        "Assinatura",
+        "Escritório",
+        "Jantares",
+        "Versátil"
+      ],
+      "performance": {
+        "fixacao": 9,
+        "projecao": 8
+      },
+      "intensidade_notas": {
+        "citrico": 5,
+        "aromatico": 8,
+        "especiado": 1,
+        "amadeirado": 3,
+        "doce_baunilha": 6,
+        "floral": 8
+      },
+      "inspirados_similares": [
+        "Zara Golden Decade",
+        "Maison Alhambra Libbra"
+      ],
+      "imagem_referencia_busca": "YSL Libre Eau de Parfum bottle white background"
+    },
+    {
+      "id": "ysl-libre-intense",
+      "marca": "Yves Saint Laurent",
+      "linha": "Libre",
+      "nome": "Libre Eau de Parfum Intense",
+      "concentracao": "Eau de Parfum Intense",
+      "genero": "Feminino",
+      "cor_frasco": {
+        "nome": "Âmbar-caramelo escuro",
+        "hex": "#B86B28"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Lavanda",
+          "Mandarina",
+          "Bergamota"
+        ],
+        "coracao": [
+          "Lavanda",
+          "Flor de Laranjeira",
+          "Orquídea",
+          "Jasmim Sambac"
+        ],
+        "fundo": [
+          "Baunilha de Madagascar",
+          "Fava Tonka",
+          "Âmbar Cinzento",
+          "Vetiver"
+        ]
+      },
+      "ocasioes": [
+        "Noite",
+        "Encontros",
+        "Outono",
+        "Inverno"
+      ],
+      "performance": {
+        "fixacao": 10,
+        "projecao": 9
+      },
+      "intensidade_notas": {
+        "citrico": 3,
+        "aromatico": 7,
+        "especiado": 2,
+        "amadeirado": 3,
+        "doce_baunilha": 9,
+        "floral": 8
+      },
+      "inspirados_similares": [
+        "Maison Alhambra Libbra Intense",
+        "In The Box Freedom Intense"
+      ],
+      "imagem_referencia_busca": "YSL Libre Intense Eau de Parfum bottle white background"
+    },
+    {
+      "id": "ysl-libre-le-parfum",
+      "marca": "Yves Saint Laurent",
+      "linha": "Libre",
+      "nome": "Libre Le Parfum",
+      "concentracao": "Le Parfum",
+      "genero": "Feminino",
+      "cor_frasco": {
+        "nome": "Âmbar-avermelhado intenso",
+        "hex": "#8F3A1E"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Gengibre",
+          "Açafrão",
+          "Mandarina",
+          "Bergamota"
+        ],
+        "coracao": [
+          "Flor de Laranjeira",
+          "Lavanda"
+        ],
+        "fundo": [
+          "Baunilha Bourbon",
+          "Mel",
+          "Fava Tonka",
+          "Vetiver"
+        ]
+      },
+      "ocasioes": [
+        "Festas",
+        "Gala",
+        "Noites Frias"
+      ],
+      "performance": {
+        "fixacao": 10,
+        "projecao": 9
+      },
+      "intensidade_notas": {
+        "citrico": 3,
+        "aromatico": 6,
+        "especiado": 7,
+        "amadeirado": 3,
+        "doce_baunilha": 9,
+        "floral": 7
+      },
+      "inspirados_similares": [
+        "Lattafa Tharwah Gold"
+      ],
+      "imagem_referencia_busca": "YSL Libre Le Parfum bottle white background"
+    },
+    {
+      "id": "ch-good-girl-edp",
+      "marca": "Carolina Herrera",
+      "linha": "Good Girl",
+      "nome": "Good Girl Eau de Parfum",
+      "concentracao": "Eau de Parfum (EDP)",
+      "genero": "Feminino",
+      "cor_frasco": {
+        "nome": "Azul-marinho escuro stiletto",
+        "hex": "#0B162C"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Amêndoa",
+          "Café",
+          "Bergamota",
+          "Limão"
+        ],
+        "coracao": [
+          "Tuberosa",
+          "Jasmim Sambac",
+          "Flor de Laranjeira",
+          "Rosa Búlgara"
+        ],
+        "fundo": [
+          "Fava Tonka",
+          "Cacau",
+          "Baunilha",
+          "Pralinê",
+          "Sândalo",
+          "Canela"
+        ]
+      },
+      "ocasioes": [
+        "Balada",
+        "Festas",
+        "Encontros",
+        "Noites Frias"
+      ],
+      "performance": {
+        "fixacao": 9,
+        "projecao": 9
+      },
+      "intensidade_notas": {
+        "citrico": 2,
+        "aromatico": 1,
+        "especiado": 5,
+        "amadeirado": 4,
+        "doce_baunilha": 9,
+        "floral": 8
+      },
+      "inspirados_similares": [
+        "Eudora Rouge (vibe)",
+        "Maison Alhambra Bad Femme"
+      ],
+      "imagem_referencia_busca": "Carolina Herrera Good Girl Eau de Parfum stiletto bottle white background"
+    },
+    {
+      "id": "ch-very-good-girl",
+      "marca": "Carolina Herrera",
+      "linha": "Good Girl",
+      "nome": "Very Good Girl",
+      "concentracao": "Eau de Parfum (EDP)",
+      "genero": "Feminino",
+      "cor_frasco": {
+        "nome": "Vermelho vibrante laqueado",
+        "hex": "#B81424"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Groselha Vermelha",
+          "Lichia"
+        ],
+        "coracao": [
+          "Rosa"
+        ],
+        "fundo": [
+          "Baunilha",
+          "Vetiver"
+        ]
+      },
+      "ocasioes": [
+        "Dias Amenos",
+        "Eventos ao Ar Livre",
+        "Encontros"
+      ],
+      "performance": {
+        "fixacao": 8,
+        "projecao": 8
+      },
+      "intensidade_notas": {
+        "citrico": 5,
+        "aromatico": 1,
+        "especiado": 1,
+        "amadeirado": 3,
+        "doce_baunilha": 7,
+        "floral": 8
+      },
+      "inspirados_similares": [
+        "Parfums de Marly Delina (mesmo perfumista)",
+        "Nuancielo Hills"
+      ],
+      "imagem_referencia_busca": "Carolina Herrera Very Good Girl red stiletto bottle white background"
+    },
+    {
+      "id": "ch-good-girl-blush",
+      "marca": "Carolina Herrera",
+      "linha": "Good Girl",
+      "nome": "Good Girl Blush",
+      "concentracao": "Eau de Parfum (EDP)",
+      "genero": "Feminino",
+      "cor_frasco": {
+        "nome": "Rosa-pastel claro",
+        "hex": "#F4C2C2"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Bergamota",
+          "Amêndoa Amarga"
+        ],
+        "coracao": [
+          "Peônia",
+          "Ylang-Ylang"
+        ],
+        "fundo": [
+          "Baunilha",
+          "Cumarina (Fava Tonka)"
+        ]
+      },
+      "ocasioes": [
+        "Trabalho",
+        "Casamentos Diurnos",
+        "Primavera"
+      ],
+      "performance": {
+        "fixacao": 8,
+        "projecao": 7
+      },
+      "intensidade_notas": {
+        "citrico": 4,
+        "aromatico": 1,
+        "especiado": 1,
+        "amadeirado": 2,
+        "doce_baunilha": 7,
+        "floral": 9
+      },
+      "inspirados_similares": [
+        "O Boticário Floratta Fleur D'Éclipse (vibe)"
+      ],
+      "imagem_referencia_busca": "Carolina Herrera Good Girl Blush pink bottle white background"
+    },
+    {
+      "id": "ch-good-girl-blush-elixir",
+      "marca": "Carolina Herrera",
+      "linha": "Good Girl",
+      "nome": "Good Girl Blush Elixir",
+      "concentracao": "Elixir",
+      "genero": "Feminino",
+      "cor_frasco": {
+        "nome": "Degradê preto para rosa-pastel",
+        "hex": "#8A4F5D"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Bergamota",
+          "Amêndoa Amarga"
+        ],
+        "coracao": [
+          "Ylang-Ylang",
+          "Rosa"
+        ],
+        "fundo": [
+          "Baunilha",
+          "Patchouli"
+        ]
+      },
+      "ocasioes": [
+        "Jantares",
+        "Noite",
+        "Outono"
+      ],
+      "performance": {
+        "fixacao": 9,
+        "projecao": 8
+      },
+      "intensidade_notas": {
+        "citrico": 3,
+        "aromatico": 1,
+        "especiado": 3,
+        "amadeirado": 6,
+        "doce_baunilha": 7,
+        "floral": 8
+      },
+      "inspirados_similares": [],
+      "imagem_referencia_busca": "Carolina Herrera Good Girl Blush Elixir bottle white background"
+    },
+    {
+      "id": "boticario-malbec-tradicional",
+      "marca": "O Boticário",
+      "linha": "Malbec",
+      "nome": "Malbec Desodorante Colônia",
+      "concentracao": "Desodorante Colônia",
+      "genero": "Masculino",
+      "cor_frasco": {
+        "nome": "Vinho bordô translúcido",
+        "hex": "#4A0E17"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Lima da Pérsia",
+          "Cassis",
+          "Folhas de Violeta",
+          "Bergamota",
+          "Limão",
+          "Cardamomo",
+          "Pimenta"
+        ],
+        "coracao": [
+          "Cedro da Virgínia",
+          "Patchouli",
+          "Malbec Headspace"
+        ],
+        "fundo": [
+          "Almíscar",
+          "Musgo de Carvalho",
+          "Âmbar",
+          "Benjoim"
+        ]
+      },
+      "ocasioes": [
+        "Trabalho",
+        "Dia a dia",
+        "Climas Amenos"
+      ],
+      "performance": {
+        "fixacao": 8,
+        "projecao": 8
+      },
+      "intensidade_notas": {
+        "citrico": 4,
+        "aromatico": 5,
+        "especiado": 6,
+        "amadeirado": 9,
+        "doce_baunilha": 2,
+        "floral": 2
+      },
+      "inspirados_similares": [
+        "Terre d'Hermès (parentesco amadeirado seco)"
+      ],
+      "imagem_referencia_busca": "O Boticario Malbec Tradicional frasco"
+    },
+    {
+      "id": "boticario-malbec-black",
+      "marca": "O Boticário",
+      "linha": "Malbec",
+      "nome": "Malbec Black",
+      "concentracao": "Desodorante Colônia",
+      "genero": "Masculino",
+      "cor_frasco": {
+        "nome": "Preto fosco texturizado",
+        "hex": "#1A1A1A"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Canela",
+          "Cardamomo",
+          "Gengibre",
+          "Junípero",
+          "Limão",
+          "Bergamota"
+        ],
+        "coracao": [
+          "Gerânio",
+          "Sálvia"
+        ],
+        "fundo": [
+          "Acorde Black Code",
+          "Baunilha",
+          "Sândalo",
+          "Olíbano",
+          "Âmbar",
+          "Patchouli",
+          "Benjoim"
+        ]
+      },
+      "ocasioes": [
+        "Noite",
+        "Encontros",
+        "Frio"
+      ],
+      "performance": {
+        "fixacao": 9,
+        "projecao": 8
+      },
+      "intensidade_notas": {
+        "citrico": 2,
+        "aromatico": 4,
+        "especiado": 8,
+        "amadeirado": 8,
+        "doce_baunilha": 7,
+        "floral": 1
+      },
+      "inspirados_similares": [
+        "BVLGARI Man In Black (referência olfativa)"
+      ],
+      "imagem_referencia_busca": "O Boticario Malbec Black frasco"
+    },
+    {
+      "id": "boticario-malbec-bleu",
+      "marca": "O Boticário",
+      "linha": "Malbec",
+      "nome": "Malbec Bleu",
+      "concentracao": "Desodorante Colônia",
+      "genero": "Masculino",
+      "cor_frasco": {
+        "nome": "Azul-cobalto degradê",
+        "hex": "#154C79"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Aquozone",
+          "Bergamota",
+          "Gengibre"
+        ],
+        "coracao": [
+          "Lavanda",
+          "Sálvia",
+          "Patchouli"
+        ],
+        "fundo": [
+          "Sândalo",
+          "Musgo de Carvalho",
+          "Âmbar"
+        ]
+      },
+      "ocasioes": [
+        "Calor",
+        "Dia a dia",
+        "Pós-academia"
+      ],
+      "performance": {
+        "fixacao": 7,
+        "projecao": 7
+      },
+      "intensidade_notas": {
+        "citrico": 7,
+        "aromatico": 8,
+        "especiado": 3,
+        "amadeirado": 6,
+        "doce_baunilha": 1,
+        "floral": 2
+      },
+      "inspirados_similares": [
+        "Bleu de Chanel / Acqua di Giò Profondo (vibe aquática amadeirada)"
+      ],
+      "imagem_referencia_busca": "O Boticario Malbec Bleu frasco"
+    },
+    {
+      "id": "lattafa-khamrah",
+      "marca": "Lattafa",
+      "linha": "Khamrah",
+      "nome": "Khamrah Eau de Parfum",
+      "concentracao": "Eau de Parfum (EDP)",
+      "genero": "Compartilhável",
+      "cor_frasco": {
+        "nome": "Cristal licoroso âmbar",
+        "hex": "#9C4A1A"
+      },
+      "piramide_olfativa": {
+        "topo": [
+          "Canela",
+          "Noz-moscada",
+          "Bergamota"
+        ],
+        "coracao": [
+          "Tâmaras",
+          "Pralinê",
+          "Tuberosa",
+          "Mahonial"
+        ],
+        "fundo": [
+          "Baunilha",
+          "Fava Tonka",
+          "Madeira de Âmbar",
+          "Mirra",
+          "Benjoim",
+          "Akigalawood"
+        ]
+      },
+      "ocasioes": [
+        "Noites Frias",
+        "Festas",
+        "Inverno"
+      ],
+      "performance": {
+        "fixacao": 10,
+        "projecao": 10
+      },
+      "intensidade_notas": {
+        "citrico": 1,
+        "aromatico": 1,
+        "especiado": 9,
+        "amadeirado": 6,
+        "doce_baunilha": 10,
+        "floral": 2
+      },
+      "inspirados_similares": [
+        "Kilian Angels' Share (inspiração visual/vibe)",
+        "Maison Alhambra Kismet Angel"
+      ],
+      "imagem_referencia_busca": "Lattafa Khamrah bottle white background"
+    }
+  ]
+}

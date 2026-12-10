@@ -1,19 +1,22 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type { Perfume, PerfumeCategory } from './domain/entities/Perfume';
+import type { AccordWeight, Perfume, PerfumeCategory } from './domain/entities/Perfume';
 import { appDependencies } from './infrastructure/di/container';
 import { CatalogView } from './presentation/components/catalog/CatalogView';
 import { ComparisonModal } from './presentation/components/compare/ComparisonModal';
 import { PerfumeDetailView } from './presentation/components/detail/PerfumeDetailView';
 import { PerfumeryGuideView } from './presentation/components/guide/PerfumeryGuideView';
 import { AppShell, type AppPage } from './presentation/components/layout/AppShell';
+import { QuizView } from './presentation/components/quiz/QuizView';
 import { useComparison } from './presentation/hooks/useComparison';
 import { useEducationContent } from './presentation/hooks/useEducationContent';
+import { useOlfactoryQuiz } from './presentation/hooks/useOlfactoryQuiz';
 import { usePerfumeCatalog } from './presentation/hooks/usePerfumeCatalog';
 
 export function App() {
   const catalog = usePerfumeCatalog(appDependencies);
   const education = useEducationContent(appDependencies);
   const comparison = useComparison(appDependencies);
+  const quiz = useOlfactoryQuiz(appDependencies);
 
   const [currentPage, setCurrentPage] = useState<AppPage>('catalog');
   const [selectedPerfumeId, setSelectedPerfumeId] = useState<string>('le-beau-paradise-garden');
@@ -95,6 +98,16 @@ export function App() {
     [catalog, scrollToTop, showToast],
   );
 
+  const handleApplyQuizAccords = useCallback(
+    (accords: readonly AccordWeight[]) => {
+      catalog.applyAccordWeights(accords, 'Seu Relatório do Quiz Olfativo');
+      setCurrentPage('catalog');
+      scrollToTop();
+      showToast('Catálogo ordenado pelos acordes do seu Quiz Olfativo.');
+    },
+    [catalog, scrollToTop, showToast],
+  );
+
   const selectedPerfume = useMemo(() => {
     return (
       catalog.perfumes.find((perfume) => perfume.id === selectedPerfumeId) ??
@@ -130,6 +143,8 @@ export function App() {
           originFilter={catalog.originFilter}
           brandFilter={catalog.brandFilter}
           availableBrands={catalog.availableBrands}
+          lineFilter={catalog.lineFilter}
+          availableLines={catalog.availableLines}
           concentrationFilter={catalog.concentrationFilter}
           occasionFilter={catalog.occasionFilter}
           basedOnPerfumeLabel={catalog.basedOnPerfumeLabel}
@@ -145,12 +160,44 @@ export function App() {
           onCategoryChange={catalog.setCategoryFilter}
           onOriginChange={catalog.setOriginFilter}
           onBrandChange={catalog.setBrandFilter}
+          onLineChange={catalog.setLineFilter}
           onConcentrationChange={catalog.setConcentrationFilter}
           onOccasionChange={catalog.setOccasionFilter}
           onClearBasedOnLabel={catalog.clearBasedOnLabel}
           onOpenDetail={openPerfumeDetail}
           onToggleCompare={handleToggleCompare}
           onOpenGuide={() => navigateTo('guide')}
+          onOpenQuiz={() => navigateTo('quiz')}
+        />
+      )}
+
+      {currentPage === 'quiz' && (
+        <QuizView
+          stage={quiz.stage}
+          mode={quiz.mode}
+          preferences={quiz.preferences}
+          activeQuestions={quiz.activeQuestions}
+          currentIndex={quiz.currentIndex}
+          currentQuestion={quiz.currentQuestion}
+          answers={quiz.answers}
+          answeredCount={quiz.answeredCount}
+          report={quiz.report}
+          isSubmitting={quiz.isSubmitting}
+          comparisonIds={comparison.comparisonIds}
+          onWearAudienceChange={quiz.setWearAudience}
+          onAttractAudienceChange={quiz.setAttractAudience}
+          onToggleRestriction={quiz.toggleRestriction}
+          onStartQuiz={quiz.startQuiz}
+          onAnswerQuestion={quiz.answerQuestion}
+          onGoPrevious={quiz.goPrevious}
+          onGoNext={quiz.goNext}
+          onSubmitQuiz={quiz.submitQuiz}
+          onOpenSavedReport={quiz.openSavedReport}
+          onRestartToIntro={quiz.restartToIntro}
+          onClearAndRestart={quiz.clearSavedAndRestart}
+          onOpenDetail={openPerfumeDetail}
+          onToggleCompare={handleToggleCompare}
+          onApplyAccordsToCatalog={handleApplyQuizAccords}
         />
       )}
 

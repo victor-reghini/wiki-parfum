@@ -15,6 +15,7 @@ export interface CatalogFilterCriteria {
   readonly category: 'todos' | PerfumeCategory;
   readonly origin: 'todas' | PerfumeOrigin;
   readonly brand: 'todas' | string;
+  readonly line: 'todas' | string;
   readonly concentrationType: 'todas' | ConcentrationType;
   readonly occasion: 'todas' | string;
   readonly accordFilters: readonly AccordFilter[];
@@ -60,6 +61,10 @@ function matchesCriteria(
   }
 
   if (criteria.brand !== 'todas' && perfume.brand !== criteria.brand) {
+    return false;
+  }
+
+  if (criteria.line !== 'todas' && perfume.line !== criteria.line) {
     return false;
   }
 

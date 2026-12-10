@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import type {
   AccordName,
+  AccordWeight,
   ConcentrationType,
   Perfume,
   PerfumeCategory,
@@ -25,7 +26,8 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
   const [searchQuery, setSearchQuery] = useState('');
   const [categoryFilter, setCategoryFilter] = useState<'todos' | PerfumeCategory>('todos');
   const [originFilter, setOriginFilter] = useState<'todas' | PerfumeOrigin>('todas');
-  const [brandFilter, setBrandFilter] = useState<'todas' | string>('todas');
+  const [brandFilter, setBrandFilterState] = useState<'todas' | string>('todas');
+  const [lineFilter, setLineFilter] = useState<'todas' | string>('todas');
   const [concentrationFilter, setConcentrationFilter] =
     useState<'todas' | ConcentrationType>('todas');
   const [occasionFilter, setOccasionFilter] = useState<'todas' | string>('todas');
@@ -49,10 +51,28 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     void loadCatalog();
   }, [loadCatalog]);
 
+  const setBrandFilter = useCallback((brand: 'todas' | string) => {
+    setBrandFilterState(brand);
+    setLineFilter('todas');
+  }, []);
+
   const availableBrands = useMemo(() => {
     const unique = new Set(perfumes.map((perfume) => perfume.brand));
     return Array.from(unique).sort((a, b) => a.localeCompare(b, 'pt-BR'));
   }, [perfumes]);
+
+  const availableLines = useMemo(() => {
+    const scoped =
+      brandFilter === 'todas'
+        ? perfumes
+        : perfumes.filter((perfume) => perfume.brand === brandFilter);
+    const unique = new Set(
+      scoped
+        .map((perfume) => perfume.line)
+        .filter((line): line is string => Boolean(line && line.trim().length > 0)),
+    );
+    return Array.from(unique).sort((a, b) => a.localeCompare(b, 'pt-BR'));
+  }, [perfumes, brandFilter]);
 
   const rankedPerfumes = useMemo(
     () =>
@@ -61,6 +81,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
         category: categoryFilter,
         origin: originFilter,
         brand: brandFilter,
+        line: lineFilter,
         concentrationType: concentrationFilter,
         occasion: occasionFilter,
         accordFilters,
@@ -72,6 +93,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       categoryFilter,
       originFilter,
       brandFilter,
+      lineFilter,
       concentrationFilter,
       occasionFilter,
       accordFilters,
@@ -102,33 +124,43 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     setAccordFilters([]);
     setCategoryFilter('todos');
     setOriginFilter('todas');
-    setBrandFilter('todas');
+    setBrandFilterState('todas');
+    setLineFilter('todas');
     setConcentrationFilter('todas');
     setOccasionFilter('todas');
     setSearchQuery('');
     setBasedOnPerfumeLabel(null);
   }, []);
 
-  const loadFromPerfume = useCallback((perfume: Perfume) => {
+  const applyAccordWeights = useCallback((accords: readonly AccordWeight[], label: string) => {
     setAccordFilters(
-      perfume.accords.slice(0, 5).map((accord) => ({
+      accords.slice(0, 5).map((accord) => ({
         name: accord.name,
         intensity: accord.pct,
       })),
     );
-    setBasedOnPerfumeLabel(`${perfume.name} (${perfume.brand})`);
+    setBasedOnPerfumeLabel(label);
     setCategoryFilter('todos');
     setOriginFilter('todas');
-    setBrandFilter('todas');
+    setBrandFilterState('todas');
+    setLineFilter('todas');
     setConcentrationFilter('todas');
     setOccasionFilter('todas');
     setSearchQuery('');
   }, []);
 
+  const loadFromPerfume = useCallback(
+    (perfume: Perfume) => {
+      applyAccordWeights(perfume.accords, `${perfume.name} (${perfume.brand})`);
+    },
+    [applyAccordWeights],
+  );
+
   return {
     perfumes,
     rankedPerfumes,
     availableBrands,
+    availableLines,
     status,
     errorMessage,
     retryLoad: loadCatalog,
@@ -140,6 +172,8 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     setOriginFilter,
     brandFilter,
     setBrandFilter,
+    lineFilter,
+    setLineFilter,
     concentrationFilter,
     setConcentrationFilter,
     occasionFilter,
@@ -152,5 +186,6 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     removeAccordFilter,
     clearAllFilters,
     loadFromPerfume,
+    applyAccordWeights,
   };
 }

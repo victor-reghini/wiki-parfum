@@ -40,7 +40,7 @@ export const MALBEC_LINE_PERFUMES: readonly Perfume[] = [
     ],
     pyramid: {
       topo: ['Lima da Pérsia', 'Bergamota', 'Pimenta', 'Limão', 'Folhas de Violeta', 'Cardamomo', 'Cassis'],
-      coracao: ['Cedro da Virgínia', 'Patchouli', 'Cravo'],
+      coracao: ['Cedro da Virgínia', 'Patchouli', 'Cravo', 'Malbec Headspace'],
       fundo: ['Musgo de Carvalho', 'Âmbar', 'Almíscar (Musk)', 'Benjoim'],
     },
     buyingGuide: {
@@ -159,6 +159,16 @@ export const MALBEC_LINE_PERFUMES: readonly Perfume[] = [
           description:
             'Compartilha o talento marinho-aromático de Alberto Morillas, adicionando incenso e maior longevidade.',
           linkedPerfumeId: 'acqua-di-gio-parfum',
+        },
+        {
+          name: 'Bleu de Chanel Eau de Parfum',
+          brand: 'Chanel',
+          similarityLabel: 'Vibe aquática-amadeirada sofisticada',
+          priceRange: 'R$ 890 a R$ 1.050',
+          searchQuery: 'Bleu de Chanel EDP comprar',
+          description:
+            'Referência internacional amadeirada aromática que compartilha o uso versátil e limpo.',
+          linkedPerfumeId: 'bleu-de-chanel-edp',
         },
       ],
       inspirados: [
@@ -507,6 +517,15 @@ export const MALBEC_LINE_PERFUMES: readonly Perfume[] = [
           description:
             'Mais doce pelo mel e fava tonka, com projeção noturna igualmente intensa.',
           linkedPerfumeId: 'le-male-elixir',
+        },
+        {
+          name: 'BVLGARI Man In Black',
+          brand: 'Bvlgari',
+          similarityLabel: 'Referência olfativa especiada ambarada',
+          priceRange: 'R$ 620 a R$ 780',
+          searchQuery: 'Bvlgari Man In Black EDP comprar',
+          description:
+            'Compartilha a pegada noturna quente de especiarias, couro/madeira escura e resinas.',
         },
       ],
       inspirados: [

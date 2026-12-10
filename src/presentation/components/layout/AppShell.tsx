@@ -4,9 +4,10 @@ import {
   CatalogGridIcon,
   CompareScaleIcon,
   FlaconIcon,
+  QuizCompassIcon,
 } from '../icons/AtelierIcons';
 
-export type AppPage = 'catalog' | 'detail' | 'guide';
+export type AppPage = 'catalog' | 'quiz' | 'detail' | 'guide';
 
 interface AppShellProps {
   readonly currentPage: AppPage;
@@ -61,6 +62,11 @@ export function AppShell({
               onClick={() => onNavigate('catalog')}
             />
             <DesktopNavButton
+              active={currentPage === 'quiz'}
+              label="Quiz Olfativo"
+              onClick={() => onNavigate('quiz')}
+            />
+            <DesktopNavButton
               active={currentPage === 'detail'}
               label="Ficha Olfativa"
               onClick={() => onNavigate('detail')}
@@ -92,10 +98,11 @@ export function AppShell({
 
             <button
               type="button"
-              onClick={() => onNavigate('guide')}
-              className="hidden lg:inline-flex min-h-[44px] items-center px-4 py-2 rounded-xl bg-sand hover:bg-hairline text-charcoal text-xs font-semibold border border-hairline transition"
+              onClick={() => onNavigate('quiz')}
+              className="hidden lg:inline-flex min-h-[44px] items-center gap-1.5 px-4 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
             >
-              Estudar Pirâmide
+              <QuizCompassIcon className="w-3.5 h-3.5" />
+              <span>Fazer Quiz</span>
             </button>
           </div>
         </div>
@@ -118,6 +125,9 @@ export function AppShell({
             <button type="button" onClick={() => onNavigate('catalog')} className="hover:text-charcoal transition">
               Catálogo
             </button>
+            <button type="button" onClick={() => onNavigate('quiz')} className="hover:text-charcoal transition">
+              Quiz Olfativo
+            </button>
             <button type="button" onClick={() => onNavigate('guide')} className="hover:text-charcoal transition">
               Guia da Perfumaria
             </button>
@@ -132,12 +142,18 @@ export function AppShell({
         aria-label="Navegação mobile"
         className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-hairline px-2 pt-1.5 pb-[calc(0.5rem+env(safe-area-inset-bottom))]"
       >
-        <div className="grid grid-cols-3 gap-1 max-w-md mx-auto">
+        <div className="grid grid-cols-4 gap-1 max-w-md mx-auto">
           <MobileNavButton
             active={currentPage === 'catalog'}
             label="Catálogo"
             onClick={() => onNavigate('catalog')}
             icon={<CatalogGridIcon className="w-5 h-5" />}
+          />
+          <MobileNavButton
+            active={currentPage === 'quiz'}
+            label="Quiz"
+            onClick={() => onNavigate('quiz')}
+            icon={<QuizCompassIcon className="w-5 h-5" />}
           />
           <MobileNavButton
             active={currentPage === 'detail'}

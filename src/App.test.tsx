@@ -4,6 +4,21 @@ import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
 
+async function selectAtelierFilter(
+  user: ReturnType<typeof userEvent.setup>,
+  triggerPattern: RegExp,
+  optionName: string,
+  searchQuery?: string,
+) {
+  await user.click(screen.getByRole('button', { name: triggerPattern }));
+  const listbox = screen.getByRole('listbox', { name: triggerPattern });
+  if (searchQuery) {
+    const searchInput = within(listbox).getByRole('searchbox');
+    await user.type(searchInput, searchQuery);
+  }
+  await user.click(within(listbox).getByRole('option', { name: optionName }));
+}
+
 describe('Wiki Parfum interactive flows', () => {
   beforeEach(() => {
     window.localStorage.clear();
@@ -25,21 +40,33 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.getByRole('button', { name: /Mostrar mais fragrâncias/i })).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: 'Nacionais' }));
-    await user.selectOptions(screen.getByLabelText(/Filtrar por marca/i), 'Jequiti');
+    await selectAtelierFilter(user, /Filtrar por marca/i, 'Jequiti', 'Jeq');
     expect(screen.getByText('Cebolinha Desodorante Colônia')).toBeTruthy();
     expect(screen.getByText('Mônica Desodorante Colônia')).toBeTruthy();
     expect(screen.getByText('Magali Desodorante Colônia')).toBeTruthy();
     expect(screen.getByText('Cascão Desodorante Colônia')).toBeTruthy();
     expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
 
-    await user.selectOptions(screen.getByLabelText(/Filtrar por marca/i), 'todas');
-    await user.selectOptions(screen.getByLabelText(/Filtrar por concentração/i), 'Body Splash');
+    await user.click(screen.getByRole('button', { name: /Limpar filtro de marca/i }));
+    await selectAtelierFilter(user, /Filtrar por concentração/i, 'Body Splash');
     expect(screen.getByText('Cuide-se Bem Deleite Body Splash')).toBeTruthy();
     expect(screen.getByText('Tododia Ameixa e Flor de Baunilha')).toBeTruthy();
     expect(screen.getByText('Nativa SPA Ameixa Body Splash')).toBeTruthy();
 
-    await user.selectOptions(screen.getByLabelText(/Filtrar por concentração/i), 'todas');
+    await user.click(screen.getByRole('button', { name: /Limpar filtro de concentração/i }));
     await user.click(screen.getByRole('button', { name: 'Todas' }));
+
+    // Test cascading Marca -> Linha filter and Escape closing popover
+    await user.click(screen.getByRole('button', { name: /Filtrar por marca/i }));
+    expect(screen.getByRole('listbox', { name: /Filtrar por marca/i })).toBeTruthy();
+    await user.keyboard('{Escape}');
+    expect(screen.queryByRole('listbox', { name: /Filtrar por marca/i })).toBeNull();
+
+    await selectAtelierFilter(user, /Filtrar por marca/i, 'Dior');
+    await selectAtelierFilter(user, /Filtrar por linha/i, 'Sauvage');
+    expect(screen.getByText('Sauvage Elixir')).toBeTruthy();
+    expect(screen.queryByText('Miss Dior Eau de Parfum (2021)')).toBeNull();
+    await user.click(screen.getByRole('button', { name: /Limpar filtro de marca/i }));
 
     const citrusSlider = screen.getByLabelText('Intensidade desejada de cítrico');
     fireEvent.change(citrusSlider, { target: { value: '30' } });
@@ -67,7 +94,7 @@ describe('Wiki Parfum interactive flows', () => {
 
     // Test pagination expansion
     await user.click(screen.getByRole('button', { name: /Mostrar mais fragrâncias/i }));
-    expect(screen.getByText(/Exibindo 48 de 85 fragrâncias/i)).toBeTruthy();
+    expect(screen.getByText(/Exibindo 48 de 140 fragrâncias/i)).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: 'Inspirados' }));
     expect(screen.getByText('Tropical Drink')).toBeTruthy();
@@ -75,7 +102,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
 
     await user.click(screen.getByRole('button', { name: 'Todos' }));
-    await user.selectOptions(screen.getByLabelText(/Filtrar por ocasião/i), 'Inverno');
+    await selectAtelierFilter(user, /Filtrar por ocasião/i, 'Inverno');
     await user.click(screen.getByRole('button', { name: /Ver todas/i }));
     expect(screen.getByText('Sauvage Elixir')).toBeTruthy();
   });
@@ -193,5 +220,63 @@ describe('Wiki Parfum interactive flows', () => {
     expect(
       screen.getByRole('img', { name: 'Ilustração do frasco de Bleu de Chanel Eau de Parfum' }),
     ).toBeTruthy();
+  });
+
+  it('supports the 6-axis Olfactory Quiz flow with allergy restrictions, explain modal, multi-tier report, and notable figures', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await screen.findByText('Ranking de Compatibilidade Olfativa');
+
+    await user.click(screen.getByRole('button', { name: 'Fazer Quiz Olfativo' }));
+    expect(
+      await screen.findByText(/Descubra sua matriz olfativa e os perfumes ideais/i),
+    ).toBeTruthy();
+
+    await user.click(screen.getByRole('button', { name: /Rinite ou espirros fáceis/i }));
+    await user.selectOptions(
+      screen.getByLabelText(/Para você usar \(sua coleção pessoal\)/i),
+      'Masculino',
+    );
+
+    await user.click(screen.getByRole('button', { name: /Iniciar Quiz Olfativo \(18 perguntas\)/i }));
+    expect(await screen.findByText('Pergunta 1 de 18')).toBeTruthy();
+
+    await user.click(screen.getByRole('button', { name: 'Sobre esta pergunta' }));
+    expect(screen.getByRole('dialog', { name: 'Sobre esta pergunta' })).toBeTruthy();
+    await user.keyboard('{Escape}');
+    expect(screen.queryByRole('dialog', { name: 'Sobre esta pergunta' })).toBeNull();
+
+    // Answer all 18 quick questions (first 17 advance automatically; 18th stays for submit)
+    for (let i = 0; i < 18; i += 1) {
+      await user.click(
+        screen.getByRole('radio', { name: i % 2 === 0 ? 'Concordo' : 'Discordo' }),
+      );
+    }
+
+    await user.click(screen.getByRole('button', { name: 'Gerar Relatório Olfativo' }));
+
+    expect(await screen.findByText('Proporção dos 4 Arquétipos Olfativos')).toBeTruthy();
+    expect(screen.getByText('Os 6 Eixos de Personalidade e Gosto Olfativo')).toBeTruthy();
+    expect(screen.getByText(/Filtros de sensibilidade e alergia ativos/i)).toBeTruthy();
+    expect(screen.getByText('Personalidades Históricas e Famosas Compatíveis')).toBeTruthy();
+
+    // Switch strategic objective tabs
+    await user.click(screen.getByRole('tab', { name: 'Para te Impressionar' }));
+    expect(screen.getByText('O que outra pessoa deve usar para te impressionar')).toBeTruthy();
+    await user.click(screen.getByRole('tab', { name: 'Para Você Impressionar' }));
+    expect(screen.getByText('O que você deve usar quando quiser impressionar')).toBeTruthy();
+
+    // Switch occasion in price-tier matrix
+    await user.click(screen.getByRole('button', { name: 'Noite e Encontros' }));
+    expect(screen.getByText('Acessível')).toBeTruthy();
+    expect(screen.getByText('Intermediário')).toBeTruthy();
+    expect(screen.getByText('Importado & Nicho')).toBeTruthy();
+
+    // Apply derived accords directly back into catalog
+    await user.click(screen.getByRole('button', { name: /Carregar meus acordes no Catálogo/i }));
+    await waitFor(() => {
+      expect(screen.getByText(/Seu Relatório do Quiz Olfativo/i)).toBeTruthy();
+    });
   });
 });

@@ -141,6 +141,20 @@ input[type="range"].accord-range::-moz-range-thumb {
   animation: atelierFadeIn 0.22s ease-out forwards;
 }
 
+.atelier-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.atelier-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.atelier-scroll::-webkit-scrollbar-thumb {
+  background: #d6d1c7;
+  border-radius: 9999px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .atelier-fade-in {
     animation: none;
