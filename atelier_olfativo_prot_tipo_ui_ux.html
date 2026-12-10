@@ -1,0 +1,2063 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier Olfativo — Enciclopédia & Catálogo de Perfumaria</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF9F6',
+            sand: '#F3F0EA',
+            gold: '#B89B72',
+            sage: '#5E716A',
+            charcoal: '#1F2421',
+            slate: '#646B67',
+            hairline: '#E8E5DF',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #EFECE6;
+      color: #1F2421;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Custom Scrollbar suave */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D6D1C7;
+      border-radius: 9999px;
+    }
+
+    /* Transição suave entre Desktop e Mobile Frame */
+    #viewport-shell {
+      transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Moldura realista quando no modo Mobile (390px) */
+    .mobile-frame {
+      width: 390px !important;
+      max-width: 100vw;
+      height: 820px;
+      margin: 24px auto 48px auto;
+      border-radius: 44px;
+      border: 10px solid #1F2421;
+      box-shadow: 0 25px 60px -15px rgba(31, 36, 33, 0.25), 0 0 0 1px rgba(0, 0, 0, 0.05);
+      overflow-y: auto;
+      overflow-x: hidden;
+      position: relative;
+      background-color: #FAF9F6;
+    }
+
+    .desktop-frame {
+      width: 100%;
+      min-height: calc(100vh - 56px);
+      background-color: #FAF9F6;
+    }
+
+    /* Range Slider customizado para Concentração */
+    input[type='range'] {
+      -webkit-appearance: none;
+      background: transparent;
+    }
+    input[type='range']::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      height: 20px;
+      width: 20px;
+      border-radius: 50%;
+      background: #1F2421;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(31, 36, 33, 0.25);
+      cursor: pointer;
+      margin-top: -7px;
+      transition: transform 0.15s ease;
+    }
+    input[type='range']::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+    }
+    input[type='range']::-webkit-slider-runnable-track {
+      width: 100%;
+      height: 6px;
+      cursor: pointer;
+      background: #E8E5DF;
+      border-radius: 999px;
+    }
+
+    /* Slider específico de intensidade de acordes com preenchimento dinâmico */
+    input[type='range'].accord-slider::-webkit-slider-runnable-track {
+      height: 10px;
+      border-radius: 999px;
+      background: transparent;
+    }
+    input[type='range'].accord-slider::-webkit-slider-thumb {
+      margin-top: -5px;
+      height: 20px;
+      width: 20px;
+      background: #FFFFFF;
+      border: 2.5px solid #1F2421;
+    }
+
+    .fade-in {
+      animation: fadeIn 0.3s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ===================================================================== -->
+  <!-- BARRA SUPERIOR DE CONTROLE DO PROTÓTIPO (ANTIGRAVITY REFERENCE BAR)   -->
+  <!-- ===================================================================== -->
+  <div class="sticky top-0 z-50 bg-[#1F2421] text-white px-4 py-2.5 shadow-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <!-- Identificação do Protótipo -->
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gold/20 text-gold text-xs font-semibold">✦</span>
+        <span class="text-xs font-medium tracking-wide text-stone-200">
+          PROTOTYPE SPEC <span class="text-stone-400 mx-1">•</span> <strong class="text-white">Atelier Olfativo</strong>
+        </span>
+      </div>
+
+      <!-- Alternador de Tela (Desktop vs Mobile 390px) -->
+      <div class="flex items-center bg-white/10 p-1 rounded-xl border border-white/10">
+        <button id="btn-view-desktop" onclick="setViewport('desktop')" class="flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium transition bg-white text-charcoal shadow-sm">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="2" y="3" width="20" height="14" rx="2" />
+            <path d="M8 21h8M12 17v4" />
+          </svg>
+          Desktop (100%)
+        </button>
+        <button id="btn-view-mobile" onclick="setViewport('mobile')" class="flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium transition text-stone-300 hover:text-white">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="6" y="2" width="12" height="20" rx="2.5" />
+            <path d="M12 18h.01" />
+          </svg>
+          Mobile (390px)
+        </button>
+      </div>
+
+      <!-- Atalhos de Navegação Rápida entre Telas -->
+      <div class="hidden md:flex items-center gap-1.5 text-xs">
+        <span class="text-stone-400 mr-1">Telas:</span>
+        <button onclick="navigateTo('catalog')" class="px-2.5 py-1 rounded-md hover:bg-white/10 text-stone-200 transition">1. Catálogo</button>
+        <button onclick="openPerfumeDetail('le-beau-narcisse')" class="px-2.5 py-1 rounded-md hover:bg-white/10 text-stone-200 transition">2. Ficha Técnica</button>
+        <button onclick="navigateTo('guide')" class="px-2.5 py-1 rounded-md hover:bg-white/10 text-stone-200 transition">3. Guia Educacional</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CONTAINER DO APLICATIVO (ADAPTA ENTRE DESKTOP FULL E MOBILE FRAME)    -->
+  <!-- ===================================================================== -->
+  <div id="viewport-shell" class="desktop-frame flex flex-col justify-between">
+
+    <!-- Notch decorativo visível apenas no modo Mobile -->
+    <div id="mobile-notch" class="hidden sticky top-0 z-40 bg-alabaster/95 backdrop-blur-md pt-2 pb-1 px-6 flex items-center justify-between text-[11px] font-semibold text-charcoal border-b border-hairline/60">
+      <span>09:41</span>
+      <div class="w-24 h-4 bg-charcoal rounded-full"></div>
+      <div class="flex items-center gap-1">
+        <span>5G</span>
+        <div class="w-4 h-2.5 border border-charcoal rounded-[3px] p-[1px]"><div class="w-full h-full bg-charcoal rounded-[1px]"></div></div>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- HEADER EDITORIAL DO SITE                                            -->
+    <!-- =================================================================== -->
+    <header class="sticky top-0 z-30 bg-alabaster/90 backdrop-blur-md border-b border-hairline">
+      <div id="header-inner" class="max-w-6xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between">
+        <!-- Marca -->
+        <button onclick="navigateTo('catalog')" class="flex items-center gap-2.5 text-left group">
+          <div class="w-8 h-8 rounded-full bg-sand border border-hairline flex items-center justify-center text-sage group-hover:border-gold transition">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M9 3h6v3H9zM10 6h4v2.5c2.5.8 4 3 4 5.8V19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-4.7c0-2.8 1.5-5 4-5.8V6z" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-serif text-xl font-semibold tracking-tight text-charcoal block leading-none">Atelier Olfativo</span>
+            <span class="text-[10px] uppercase tracking-[0.18em] text-slate block mt-0.5">Arquivo & Curadoria</span>
+          </div>
+        </button>
+
+        <!-- Navegação Desktop -->
+        <nav id="desktop-nav" class="flex items-center gap-7 text-sm font-medium">
+          <button onclick="navigateTo('catalog')" id="nav-catalog" class="text-charcoal border-b-2 border-sage py-5 transition">
+            Catálogo
+          </button>
+          <button onclick="openPerfumeDetail(state.selectedPerfumeId)" id="nav-detail" class="text-slate hover:text-charcoal border-b-2 border-transparent py-5 transition">
+            Ficha Olfativa
+          </button>
+          <button onclick="navigateTo('guide')" id="nav-guide" class="text-slate hover:text-charcoal border-b-2 border-transparent py-5 transition">
+            Guia da Perfumaria
+          </button>
+        </nav>
+
+        <!-- Ação sutil -->
+        <button onclick="navigateTo('guide')" id="header-cta" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sand hover:bg-hairline/70 text-charcoal text-xs font-medium border border-hairline transition">
+          <span>Aprender Notas</span>
+          <span class="text-gold">→</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- =================================================================== -->
+    <!-- CONTEÚDO PRINCIPAL DINÂMICO                                         -->
+    <!-- =================================================================== -->
+    <main id="app-content" class="flex-1 w-full max-w-6xl mx-auto px-5 md:px-8 py-8 pb-24">
+      <!-- Renderizado dinamicamente via JavaScript -->
+    </main>
+
+    <!-- =================================================================== -->
+    <!-- BARRA DE NAVEGAÇÃO INFERIOR (ATIVA AUTOMATICAMENTE NO MODO MOBILE)  -->
+    <!-- =================================================================== -->
+    <nav id="mobile-bottom-nav" class="hidden sticky bottom-0 z-40 bg-white/95 backdrop-blur-md border-t border-hairline px-4 py-2 flex items-center justify-around">
+      <button onclick="navigateTo('catalog')" id="mnav-catalog" class="flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-sage font-semibold">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" />
+        </svg>
+        <span class="text-[11px]">Catálogo</span>
+      </button>
+
+      <button onclick="openPerfumeDetail(state.selectedPerfumeId)" id="mnav-detail" class="flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-slate">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path d="M9 3h6v3H9zM10 6h4v2.5c2.5.8 4 3 4 5.8V19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-4.7c0-2.8 1.5-5 4-5.8V6z" />
+        </svg>
+        <span class="text-[11px]">Ficha</span>
+      </button>
+
+      <button onclick="navigateTo('guide')" id="mnav-guide" class="flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-slate">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+        </svg>
+        <span class="text-[11px]">Guia</span>
+      </button>
+    </nav>
+
+    <!-- Toast Notification Sutil (Substitui alert) -->
+    <div id="toast-box" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-300">
+      <div class="bg-charcoal text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2">
+        <span class="text-gold">✦</span>
+        <span id="toast-message">Ação concluída</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- DADOS E LÓGICA DO PROTÓTIPO                                           -->
+  <!-- ===================================================================== -->
+  <script>
+    // Paleta dessaturada e suave para barras de acordes (identidade limpa, sem poluição visual)
+    const ACCORD_PALETTE = {
+      'baunilha':       { bg: '#F7F1D5', fill: '#E8DC9E', text: '#5C5329' },
+      'almiscarado':    { bg: '#ECE4F0', fill: '#D5C3DE', text: '#52415C' },
+      'doce':           { bg: '#F6DFDE', fill: '#E8B8B5', text: '#6E3634' },
+      'cítrico':        { bg: '#F5F4CE', fill: '#E4E29B', text: '#575625' },
+      'atalcado':       { bg: '#EFE6DC', fill: '#DECBB6', text: '#594A3A' },
+      'floral branco':  { bg: '#EDF2F7', fill: '#CBD8E6', text: '#3B4A59' },
+      'aromático':      { bg: '#DCEBE6', fill: '#B3D6CA', text: '#2E5247' },
+      'coco':           { bg: '#F2ECE1', fill: '#DFD2BC', text: '#594E3B' },
+      'âmbar':          { bg: '#EED9C4', fill: '#DBB691', text: '#634324' },
+      'aquático':       { bg: '#DCEEF5', fill: '#B1D9E8', text: '#2B505E' },
+      'fresco':         { bg: '#E3F2F1', fill: '#B8DEDB', text: '#2E524F' },
+      'frutado':        { bg: '#F7E1D7', fill: '#E8BFA9', text: '#693D29' },
+      'amadeirado':     { bg: '#E5DDD3', fill: '#C9B9A6', text: '#4D4031' },
+      'especiado':      { bg: '#F2DFD3', fill: '#DFB9A2', text: '#633E26' },
+      'lavanda':        { bg: '#E5E2F2', fill: '#C7C1E3', text: '#423C61' },
+    };
+
+    const ALL_ACCORD_NAMES = Object.keys(ACCORD_PALETTE);
+
+    // Catálogo rico com 8 fragrâncias (Originais, Similares e Inspirados) e perfis completos de intensidade
+    const PERFUMES = [
+      {
+        id: 'le-beau-narcisse',
+        name: 'Le Beau Narcisse',
+        brand: 'Jean Paul Gaultier',
+        category: 'Original',
+        year: '2024',
+        concentration: 'Eau de Parfum',
+        concShort: 'EDP (15–20%)',
+        longevityHours: '8h – 10h',
+        projection: 'Moderada a Marcante (2h)',
+        bottleColorType: 'Azul Safira & Dourado',
+        bottleLiquidHex: '#3B658A',
+        bottleAccentHex: '#C5A059',
+        bottleMeaning: 'O vidro azul profundo sinaliza o frescor aquático e aromático da abertura, enquanto os detalhes dourados e o fundo âmbar antecipam o corpo cremoso de baunilha e coco.',
+        summary: 'Uma leitura solar e envolvente que equilibra o frescor cítrico-aromático com a cremosidade quente da baunilha, coco e almíscar.',
+        rating: 4.18,
+        votes: 2298,
+        occasions: ['Primavera', 'Verão', 'Dia', 'Encontros'],
+        climateStats: { inverno: 28, primavera: 82, verao: 85, outono: 54, dia: 80, noite: 48 },
+        accords: [
+          { name: 'baunilha', pct: 95 },
+          { name: 'almiscarado', pct: 88 },
+          { name: 'doce', pct: 76 },
+          { name: 'cítrico', pct: 72 },
+          { name: 'atalcado', pct: 70 },
+          { name: 'floral branco', pct: 66 },
+          { name: 'aromático', pct: 54 },
+          { name: 'coco', pct: 48 },
+        ],
+        pyramid: {
+          topo: ['Bergamota', 'Hortelã', 'Notas Aquáticas'],
+          coracao: ['Água de Coco', 'Flor de Laranjeira', 'Narciso'],
+          fundo: ['Baunilha de Madagascar', 'Fava Tonka', 'Almíscar Branco', 'Âmbar'],
+        },
+        buyingOptions: {
+          original: {
+            name: 'Le Beau Narcisse / Paradise Garden (125ml)',
+            brand: 'Jean Paul Gaultier',
+            price: 'R$ 689 – R$ 799',
+            store: 'Sephora / Beleza na Web',
+            note: 'Frasco icônico esculpido com excelente atomizador e evolução fiel.',
+          },
+          similares: [
+            {
+              name: 'Malbec Bleu',
+              brand: 'O Boticário',
+              similarity: '78%',
+              price: 'R$ 199',
+              desc: 'Compartilha a base aquática-amadeirada fresca com toque confortável para o dia.',
+            },
+            {
+              name: 'Kaiak Oceano',
+              brand: 'Natura',
+              similarity: '74%',
+              price: 'R$ 165',
+              desc: 'Alternativa nacional mais salina e fresca para dias quentes.',
+            },
+          ],
+          inspirados: [
+            {
+              name: 'Garden of Eden',
+              brand: 'In The Box Perfumes',
+              similarity: '92%',
+              price: 'R$ 159 (100ml)',
+              desc: 'Contratipo de alta fidelidade na nota de coco cremoso, baunilha e saída verde-cítrica.',
+            },
+            {
+              name: 'Narcisse Homme',
+              brand: 'Nuancielo',
+              similarity: '89%',
+              price: 'R$ 149 (100ml)',
+              desc: 'Foco maior no conforto atalcado, almiscarado e baunilha limpa.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'garden-of-eden-itb',
+        name: 'Garden of Eden (Inspirado)',
+        brand: 'In The Box Perfumes',
+        category: 'Inspirado',
+        year: '2024',
+        concentration: 'Eau de Parfum',
+        concShort: 'EDP (18%)',
+        longevityHours: '8h – 9h',
+        projection: 'Moderada (1h45)',
+        bottleColorType: 'Vidro Minimalista Cristalino',
+        bottleLiquidHex: '#D8E3E8',
+        bottleAccentHex: '#5E716A',
+        bottleMeaning: 'Frascos minimalistas de casas de contratipos focam na pureza da fórmula e proteção da essência sem custos de escultura de vidro.',
+        summary: 'Contratipo nacional inspirado no DNA tropical amadeirado de Le Beau, com foco na cremosidade de coco, figo verde e baunilha.',
+        rating: 4.35,
+        votes: 640,
+        occasions: ['Primavera', 'Verão', 'Dia'],
+        climateStats: { inverno: 25, primavera: 85, verao: 88, outono: 50, dia: 84, noite: 45 },
+        accords: [
+          { name: 'baunilha', pct: 90 },
+          { name: 'coco', pct: 82 },
+          { name: 'doce', pct: 74 },
+          { name: 'aromático', pct: 68 },
+          { name: 'almiscarado', pct: 65 },
+          { name: 'cítrico', pct: 60 },
+          { name: 'amadeirado', pct: 52 },
+        ],
+        pyramid: {
+          topo: ['Notas Verdes', 'Bergamota', 'Gengibre'],
+          coracao: ['Coco', 'Figo', 'Notas Aquáticas'],
+          fundo: ['Baunilha', 'Sândalo', 'Fava Tonka'],
+        },
+        buyingOptions: {
+          original: {
+            name: 'Le Beau Paradise Garden (Referência)',
+            brand: 'Jean Paul Gaultier',
+            price: 'R$ 749',
+            store: 'Sephora',
+            note: 'A criação original que inspirou esta fragrância.',
+          },
+          similares: [
+            {
+              name: 'Natura Homem Cor.agio',
+              brand: 'Natura',
+              similarity: '71%',
+              price: 'R$ 249',
+              desc: 'Alternativa nacional autoral com dulçor especiado e conforto.',
+            },
+          ],
+          inspirados: [
+            {
+              name: 'Garden of Eden (100ml)',
+              brand: 'In The Box Perfumes',
+              similarity: '92%',
+              price: 'R$ 159',
+              desc: 'Excelente custo-benefício para uso diário sem economia de borrifadas.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'acqua-di-gio-parfum',
+        name: 'Acqua di Giò Parfum',
+        brand: 'Giorgio Armani',
+        category: 'Original',
+        year: '2023',
+        concentration: 'Parfum',
+        concShort: 'Parfum (20–25%)',
+        longevityHours: '9h – 11h',
+        projection: 'Moderada (2h)',
+        bottleColorType: 'Vidro Fumê Degradê Escuro',
+        bottleLiquidHex: '#333B3F',
+        bottleAccentHex: '#8C969E',
+        bottleMeaning: 'O degradê escuro/fumê indica uma evolução mais densa e resinosa (incenso e patchouli) de um DNA originalmente marinho, além de filtrar raios UV.',
+        summary: 'A maturidade do frescor marinho: notas oceânicas cristalinas ancoradas por alecrim aromático, incenso mineral e patchouli.',
+        rating: 4.52,
+        votes: 3190,
+        occasions: ['Primavera', 'Verão', 'Outono', 'Dia', 'Trabalho'],
+        climateStats: { inverno: 45, primavera: 88, verao: 84, outono: 76, dia: 86, noite: 72 },
+        accords: [
+          { name: 'aromático', pct: 94 },
+          { name: 'aquático', pct: 89 },
+          { name: 'fresco', pct: 82 },
+          { name: 'cítrico', pct: 76 },
+          { name: 'amadeirado', pct: 68 },
+          { name: 'especiado', pct: 55 },
+        ],
+        pyramid: {
+          topo: ['Notas Marinhas', 'Bergamota da Calábria'],
+          coracao: ['Alecrim', 'Sálvia Esclaréia', 'Gerânio'],
+          fundo: ['Olíbano (Incenso)', 'Patchouli'],
+        },
+        buyingOptions: {
+          original: {
+            name: 'Acqua di Giò Parfum (125ml Recarregável)',
+            brand: 'Giorgio Armani',
+            price: 'R$ 729 – R$ 839',
+            store: 'Sephora / Loja Armani',
+            note: 'Versatilidade máxima: funciona do escritório a eventos formais.',
+          },
+          similares: [
+            {
+              name: 'Essencial Sentir / Exclusivo',
+              brand: 'Natura',
+              similarity: '76%',
+              price: 'R$ 239',
+              desc: 'Assinatura aromática-amadeirada elegante e muito versátil para trabalho.',
+            },
+          ],
+          inspirados: [
+            {
+              name: 'Acqua Profumo / Parfum',
+              brand: 'In The Box Perfumes',
+              similarity: '93%',
+              price: 'R$ 155 (100ml)',
+              desc: 'Captura fielmente a nota de incenso marinho e alecrim.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'bleu-de-chanel-edp',
+        name: 'Bleu de Chanel Eau de Parfum',
+        brand: 'Chanel',
+        category: 'Original',
+        year: '2014',
+        concentration: 'Eau de Parfum',
+        concShort: 'EDP (15–20%)',
+        longevityHours: '8h – 10h',
+        projection: 'Moderada (2h)',
+        bottleColorType: 'Vidro Azul Meia-Noite Profundo',
+        bottleLiquidHex: '#1E2D3D',
+        bottleAccentHex: '#B89B72',
+        bottleMeaning: 'O azul quase preto simboliza sofisticação atemporal e transição dia-noite, unindo frescor cítrico brilhante com base amadeirada ambarada.',
+        summary: 'O arquétipo da elegância versátil: toranja vibrante e gengibre sobre um coração aromático e base de sândalo cremoso e âmbar.',
+        rating: 4.58,
+        votes: 8420,
+        occasions: ['Dia', 'Noite', 'Trabalho', 'Eventos'],
+        climateStats: { inverno: 68, primavera: 85, verao: 72, outono: 84, dia: 85, noite: 86 },
+        accords: [
+          { name: 'cítrico', pct: 92 },
+          { name: 'amadeirado', pct: 88 },
+          { name: 'âmbar', pct: 80 },
+          { name: 'aromático', pct: 78 },
+          { name: 'especiado', pct: 70 },
+          { name: 'fresco', pct: 65 },
+        ],
+        pyramid: {
+          topo: ['Toranja', 'Limão', 'Hortelã', 'Pimenta Rosa'],
+          coracao: ['Gengibre', 'Noz-moscada', 'Jasmim', 'Melão'],
+          fundo: ['Incenso', 'Âmbar', 'Cedro', 'Sândalo', 'Patchouli'],
+        },
+        buyingOptions: {
+          original: {
+            name: 'Bleu de Chanel Eau de Parfum (100ml)',
+            brand: 'Chanel',
+            price: 'R$ 980 – R$ 1.150',
+            store: 'Boutique Chanel / Sephora',
+            note: 'Qualidade de matérias-primas impecável e equilíbrio absoluto.',
+          },
+          similares: [
+            {
+              name: 'Club de Nuit Iconic',
+              brand: 'Armaf',
+              similarity: '88%',
+              price: 'R$ 369',
+              desc: 'Similar árabe muito elogiado pela abertura cítrica e performance sólida.',
+            },
+          ],
+          inspirados: [
+            {
+              name: 'Deep Blue',
+              brand: 'Nuancielo',
+              similarity: '90%',
+              price: 'R$ 159 (100ml)',
+              desc: 'Excelente interpretação nacional com sândalo confortável e saída cítrica limpa.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'club-de-nuit-intense',
+        name: 'Club de Nuit Intense Man',
+        brand: 'Armaf',
+        category: 'Similar',
+        year: '2015',
+        concentration: 'Eau de Toilette',
+        concShort: 'EDT (12–15%)',
+        longevityHours: '9h – 12h',
+        projection: 'Marcante (3h)',
+        bottleColorType: 'Frasco Preto Opaco & Cristais',
+        bottleLiquidHex: '#242726',
+        bottleAccentHex: '#A6A29A',
+        bottleMeaning: 'O frasco preto opaco protege os óleos cítricos e esfumaçados da luz, antecipando uma base amadeirada intensa de bétula e almíscar.',
+        summary: 'Famoso similar de perfil frutado-esfumaçado: abertura cítrica intensa de limão e abacaxi que evolui para madeiras secas e almíscar.',
+        rating: 4.26,
+        votes: 6910,
+        occasions: ['Noite', 'Eventos', 'Outono', 'Primavera'],
+        climateStats: { inverno: 72, primavera: 78, verao: 64, outono: 82, dia: 68, noite: 88 },
+        accords: [
+          { name: 'cítrico', pct: 94 },
+          { name: 'amadeirado', pct: 86 },
+          { name: 'frutado', pct: 80 },
+          { name: 'almiscarado', pct: 74 },
+          { name: 'aromático', pct: 58 },
+          { name: 'doce', pct: 45 },
+        ],
+        pyramid: {
+          topo: ['Limão', 'Abacaxi', 'Bergamota', 'Groselha Preta', 'Maçã'],
+          coracao: ['Vidoeiro (Bétula)', 'Jasmim', 'Rosa'],
+          fundo: ['Almíscar', 'Âmbar Cinzento', 'Patchouli', 'Baunilha'],
+        },
+        buyingOptions: {
+          original: {
+            name: 'Creed Aventus (Referência de Estilo)',
+            brand: 'Creed',
+            price: 'R$ 2.890',
+            store: 'Perfumaria de Nicho',
+            note: 'O clássico de nicho que popularizou o acorde abacaxi + bétula esfumaçada.',
+          },
+          similares: [
+            {
+              name: 'Club de Nuit Intense Man (105ml)',
+              brand: 'Armaf',
+              similarity: '89%',
+              price: 'R$ 329',
+              desc: 'O similar mais famoso do mundo nesta família olfativa, com fixação extrema.',
+            },
+          ],
+          inspirados: [
+            {
+              name: 'Aventus / King of Kings',
+              brand: 'In The Box Perfumes',
+              similarity: '91%',
+              price: 'R$ 169 (100ml)',
+              desc: 'Saída mais macia e frutada com excelente desempenho na pele.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'libre-intense',
+        name: 'Libre Eau de Parfum Intense',
+        brand: 'Yves Saint Laurent',
+        category: 'Original',
+        year: '2020',
+        concentration: 'Eau de Parfum Intense',
+        concShort: 'EDP Intense (18–22%)',
+        longevityHours: '10h – 12h',
+        projection: 'Marcante (3h)',
+        bottleColorType: 'Âmbar Dourado & Detalhes Pretos',
+        bottleLiquidHex: '#C78E46',
+        bottleAccentHex: '#1F2421',
+        bottleMeaning: 'O líquido âmbar-dourado revela alta concentração de baunilha de Madagascar, fava tonka e resinas quentes.',
+        summary: 'O contraste sofisticado entre a lavanda aromática francesa e a baunilha cremosa com flor de laranjeira e orquídea.',
+        rating: 4.46,
+        votes: 4820,
+        occasions: ['Outono', 'Inverno', 'Noite', 'Eventos'],
+        climateStats: { inverno: 90, primavera: 55, verao: 22, outono: 86, dia: 45, noite: 92 },
+        accords: [
+          { name: 'baunilha', pct: 96 },
+          { name: 'floral branco', pct: 82 },
+          { name: 'lavanda', pct: 78 },
+          { name: 'âmbar', pct: 74 },
+          { name: 'doce', pct: 70 },
+          { name: 'aromático', pct: 64 },
+          { name: 'atalcado', pct: 50 },
+        ],
+        pyramid: {
+          topo: ['Mandarina', 'Bergamota', 'Lavanda Francesa'],
+          coracao: ['Flor de Laranjeira', 'Jasmim Sambac', 'Orquídea'],
+          fundo: ['Baunilha de Madagascar', 'Fava Tonka', 'Âmbar Cinzento', 'Vetiver'],
+        },
+        buyingOptions: {
+          original: {
+            name: 'Libre Eau de Parfum Intense (90ml)',
+            brand: 'Yves Saint Laurent',
+            price: 'R$ 749 – R$ 860',
+            store: 'Sephora / Época Cosméticos',
+            note: 'Performance excepcional e assinatura elegante para noites e climas amenos.',
+          },
+          similares: [
+            {
+              name: 'Una Artisan',
+              brand: 'Natura',
+              similarity: '75%',
+              price: 'R$ 269',
+              desc: 'Não é cópia, mas ocupa a mesma ocasião sofisticada de floral branco quente e amadeirado.',
+            },
+          ],
+          inspirados: [
+            {
+              name: 'Liberty Intense',
+              brand: 'Nuancielo',
+              similarity: '94%',
+              price: 'R$ 159 (100ml)',
+              desc: 'Reproduz com precisão o equilíbrio entre lavanda limpa e baunilha licorosa.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'sauvage-elixir',
+        name: 'Sauvage Elixir',
+        brand: 'Dior',
+        category: 'Original',
+        year: '2021',
+        concentration: 'Elixir / Extrait',
+        concShort: 'Elixir (25%+)',
+        longevityHours: '12h – 16h',
+        projection: 'Alta / Expansiva (4h)',
+        bottleColorType: 'Vidro Azul Noturno Lacado',
+        bottleLiquidHex: '#19222C',
+        bottleAccentHex: '#C5A059',
+        bottleMeaning: 'O frasco compacto e totalmente escuro protege a altíssima carga de especiarias quentes, lavanda concentrada e madeiras licorosas.',
+        summary: 'Uma concentração extrema e licorosa: especiarias quentes (canela e noz-moscada), lavanda densa e madeiras ambaradas profundas.',
+        rating: 4.54,
+        votes: 5310,
+        occasions: ['Inverno', 'Outono', 'Noite'],
+        climateStats: { inverno: 96, primavera: 38, verao: 12, outono: 88, dia: 25, noite: 96 },
+        accords: [
+          { name: 'especiado', pct: 96 },
+          { name: 'amadeirado', pct: 90 },
+          { name: 'aromático', pct: 86 },
+          { name: 'lavanda', pct: 82 },
+          { name: 'âmbar', pct: 78 },
+          { name: 'doce', pct: 58 },
+        ],
+        pyramid: {
+          topo: ['Noz-moscada', 'Canela', 'Cardamomo', 'Toranja'],
+          coracao: ['Lavanda Francesa'],
+          fundo: ['Alcaçuz', 'Sândalo', 'Âmbar', 'Patchouli', 'Vetiver'],
+        },
+        buyingOptions: {
+          original: {
+            name: 'Sauvage Elixir (60ml / 100ml)',
+            brand: 'Dior',
+            price: 'R$ 1.190 – R$ 1.490',
+            store: 'Dior / Sephora',
+            note: 'Duas borrifadas bastam para o dia inteiro devido à concentração Elixir.',
+          },
+          similares: [
+            {
+              name: 'Asad',
+              brand: 'Lattafa',
+              similarity: '86%',
+              price: 'R$ 249',
+              desc: 'Similar árabe muito popular que traz um toque ligeiramente mais abaunilhado.',
+            },
+          ],
+          inspirados: [
+            {
+              name: 'Sauvage Elixir / Supreme',
+              brand: 'In The Box Perfumes',
+              similarity: '92%',
+              price: 'R$ 165 (100ml)',
+              desc: 'Fidelidade impressionante na carga especiada e na lavanda licorosa.',
+            },
+          ],
+        },
+      },
+      {
+        id: 'cebolinha-jequiti',
+        name: 'Cebolinha Desodorante Colônia',
+        brand: 'Jequiti',
+        category: 'Original',
+        year: '2018',
+        concentration: 'Deo Colônia',
+        concShort: 'EDC (3–5%)',
+        longevityHours: '3h – 4h',
+        projection: 'Suave / Intimista (45min)',
+        bottleColorType: 'Vidro Transparente & Rótulo Verde',
+        bottleLiquidHex: '#EBF4F5',
+        bottleAccentHex: '#4E8C6F',
+        bottleMeaning: 'Frascos totalmente transparentes com líquido cristalino indicam fórmulas leves, cítricas e aquáticas pensadas para uso abundante pós-banho.',
+        summary: 'Um clássico acessível da perfumaria brasileira: frescor cítrico limpo, aquático e almiscarado com sensação imediata de banho tomado.',
+        rating: 4.12,
+        votes: 1411,
+        occasions: ['Verão', 'Primavera', 'Dia', 'Pós-banho'],
+        climateStats: { inverno: 15, primavera: 75, verao: 94, outono: 28, dia: 95, noite: 20 },
+        accords: [
+          { name: 'cítrico', pct: 96 },
+          { name: 'aquático', pct: 74 },
+          { name: 'fresco', pct: 62 },
+          { name: 'aromático', pct: 60 },
+          { name: 'atalcado', pct: 52 },
+          { name: 'frutado', pct: 48 },
+          { name: 'almiscarado', pct: 45 },
+        ],
+        pyramid: {
+          topo: ['Limão Siciliano', 'Bergamota', 'Notas Verdes'],
+          coracao: ['Acorde Aquático', 'Lavanda Suave', 'Maçã Verde'],
+          fundo: ['Almíscar Branco', 'Cedro Limpo'],
+        },
+        buyingOptions: {
+          original: {
+            name: 'Colônia Cebolinha (25ml / 100ml)',
+            brand: 'Jequiti',
+            price: 'R$ 24 – R$ 59',
+            store: 'Loja Oficial Jequiti',
+            note: 'Excelente custo-benefício para reaplicação diária no calor intenso.',
+          },
+          similares: [
+            {
+              name: 'CK One',
+              brand: 'Calvin Klein',
+              similarity: '81%',
+              price: 'R$ 329',
+              desc: 'Mesma família cítrica-almiscarada limpa e compartilhável, com maior refinamento.',
+            },
+          ],
+          inspirados: [
+            {
+              name: 'Citrus Pure (Inspirado CK One)',
+              brand: 'Thera Cosméticos',
+              similarity: '85%',
+              price: 'R$ 89 (50ml)',
+              desc: 'Entrega a mesma assinatura cítrica limpa com fixação superior (Eau de Parfum).',
+            },
+          ],
+        },
+      },
+    ];
+
+    // Dados Educacionais: Concentrações
+    const CONCENTRATIONS = [
+      {
+        name: 'Eau Fraîche / Body Splash',
+        abbr: 'EF',
+        oilPct: '1% a 3%',
+        fixation: '1h a 2h',
+        projection: 'Muito suave (rente à pele)',
+        solvent: 'Base com maior proporção de água e álcool leve',
+        idealFor: 'Pós-banho, dias acima de 32°C, academia e reaplicação generosa.',
+        barWidth: 16,
+      },
+      {
+        name: 'Eau de Cologne (Deo Colônia)',
+        abbr: 'EDC',
+        oilPct: '3% a 5%',
+        fixation: '2h a 4h',
+        projection: 'Suave a Moderada (45 min)',
+        solvent: 'Álcool de cereais + notas cítricas/herbais voláteis',
+        idealFor: 'Manhãs quentes, rotina casual e frescor imediato sem incomodar.',
+        barWidth: 32,
+      },
+      {
+        name: 'Eau de Toilette',
+        abbr: 'EDT',
+        oilPct: '5% a 15%',
+        fixation: '4h a 7h',
+        projection: 'Moderada a Expansiva (1h30)',
+        solvent: 'Equilíbrio entre difusão rápida (topo) e corpo floral/aromático',
+        idealFor: 'Trabalho, uso diário versátil, primavera e verão.',
+        barWidth: 55,
+      },
+      {
+        name: 'Eau de Parfum',
+        abbr: 'EDP',
+        oilPct: '15% a 20%',
+        fixation: '8h a 11h',
+        projection: 'Moderada a Marcante (2h30)',
+        solvent: 'Maior carga de notas de coração e fundo (resinas, madeiras, baunilha)',
+        idealFor: 'Encontros, eventos, tardes amenas e noites.',
+        barWidth: 78,
+      },
+      {
+        name: 'Parfum / Extrait de Parfum',
+        abbr: 'PARFUM',
+        oilPct: '20% a 40%',
+        fixation: '12h a 16h+',
+        projection: 'Densa e envolvente (aura próxima por horas)',
+        solvent: 'Altíssima concentração de óleos; evaporação lenta e linear',
+        idealFor: 'Climas frios, ocasiões especiais e máxima longevidade com poucas borrifadas.',
+        barWidth: 100,
+      },
+    ];
+
+    // Dados Educacionais: Pirâmide Olfativa
+    const PYRAMID_LEVELS = {
+      topo: {
+        title: 'Notas de Topo (Saída)',
+        time: 'Primeiros 5 a 20 minutos',
+        volatility: 'Alta volatilidade • Moléculas leves',
+        description: 'São a primeira impressão do perfume assim que toca a pele. Evaporam rapidamente para abrir espaço ao coração da fragrância.',
+        examples: ['Bergamota', 'Limão Siciliano', 'Hortelã', 'Notas Aquáticas', 'Lavanda', 'Pimenta Rosa'],
+      },
+      coracao: {
+        title: 'Notas de Coração (Corpo)',
+        time: 'De 20 minutos até 4 horas',
+        volatility: 'Volatilidade média • Personalidade da fragrância',
+        description: 'Define o tema central do perfume quando a saída cítrica acalma. É o elo de transição entre o frescor inicial e a profundidade da base.',
+        examples: ['Flor de Laranjeira', 'Jasmim', 'Rosa', 'Alecrim', 'Coco', 'Canela', 'Íris'],
+      },
+      fundo: {
+        title: 'Notas de Fundo (Base)',
+        time: 'De 4 horas até 12+ horas',
+        volatility: 'Baixa volatilidade • Moléculas pesadas e fixadoras',
+        description: 'Responsáveis pela fixação e pelo rastro duradouro na pele e nas roupas. São moléculas densas que evaporam lentamente.',
+        examples: ['Baunilha', 'Almíscar (Musk)', 'Âmbar', 'Sândalo', 'Cedro', 'Patchouli', 'Fava Tonka'],
+      },
+    };
+
+    // Estado Global do Protótipo
+    const state = {
+      viewport: 'desktop', // 'desktop' | 'mobile'
+      currentPage: 'catalog', // 'catalog' | 'detail' | 'guide'
+      selectedPerfumeId: 'le-beau-narcisse',
+      searchQuery: '',
+      // Filtros de Intensidade por Acorde (Slide Inputs)
+      accordFilters: [
+        { name: 'cítrico', intensity: 85 },
+        { name: 'baunilha', intensity: 75 },
+        { name: 'aromático', intensity: 60 },
+      ],
+      basedOnPerfumeName: null,
+      showAddAccordMenu: false,
+      mobileFiltersExpanded: true,
+      categoryFilter: 'todos', // 'todos' | 'Original' | 'Similar' | 'Inspirado'
+      activePyramidLevel: 'topo',
+      selectedConcentrationIdx: 3, // Eau de Parfum por padrão
+    };
+
+    // =========================================================================
+    // ALGORITMO DE COMPATIBILIDADE OLFATIVA (VETORIAL PONDERADO)
+    // =========================================================================
+    function calculateCompatibility(perfume) {
+      const filters = state.accordFilters;
+      if (!filters || filters.length === 0) {
+        return { score: 100, matchedCount: 0, label: 'Sem filtro ativo' };
+      }
+
+      let totalWeight = 0;
+      let weightedSimilaritySum = 0;
+      let matchedCount = 0;
+
+      filters.forEach((f) => {
+        const targetIntensity = f.intensity; // 0 a 100
+        const foundAccord = perfume.accords.find((a) => a.name.toLowerCase() === f.name.toLowerCase());
+        const actualIntensity = foundAccord ? foundAccord.pct : 0;
+
+        if (actualIntensity > 0) matchedCount++;
+
+        // Peso maior para notas que o usuário pediu com alta intensidade
+        const weight = 0.5 + (targetIntensity / 100);
+        totalWeight += weight;
+
+        // Diferença absoluta entre a intensidade desejada e a real do perfume
+        const diff = Math.abs(targetIntensity - actualIntensity);
+
+        // Penalidade adicional suave se o perfume não possuir a nota desejada
+        const absencePenalty = actualIntensity === 0 ? 18 : 0;
+        const noteMatch = Math.max(0, 100 - diff - absencePenalty);
+
+        weightedSimilaritySum += noteMatch * weight;
+      });
+
+      const rawScore = totalWeight > 0 ? Math.round(weightedSimilaritySum / totalWeight) : 100;
+      const score = Math.min(99, Math.max(8, rawScore));
+
+      let label = 'Menor afinidade';
+      if (score >= 82) label = 'Alta compatibilidade';
+      else if (score >= 60) label = 'Compatibilidade moderada';
+
+      return { score, matchedCount, label };
+    }
+
+    // Manipuladores dos Slide Inputs de Acordes
+    function updateAccordSlider(accordName, value) {
+      const target = state.accordFilters.find((f) => f.name === accordName);
+      if (target) {
+        target.intensity = parseInt(value, 10);
+        state.basedOnPerfumeName = null;
+        render();
+      }
+    }
+
+    function addAccordFilter(accordName) {
+      if (!state.accordFilters.some((f) => f.name === accordName)) {
+        state.accordFilters.push({ name: accordName, intensity: 70 });
+        state.basedOnPerfumeName = null;
+      }
+      state.showAddAccordMenu = false;
+      render();
+    }
+
+    function removeAccordFilter(accordName) {
+      state.accordFilters = state.accordFilters.filter((f) => f.name !== accordName);
+      state.basedOnPerfumeName = null;
+      render();
+    }
+
+    function clearAccordFilters() {
+      state.accordFilters = [];
+      state.basedOnPerfumeName = null;
+      state.categoryFilter = 'todos';
+      state.searchQuery = '';
+      render();
+      showToast('Filtros de intensidade limpos');
+    }
+
+    function searchByPerfumeAccords(perfumeId) {
+      const p = PERFUMES.find((item) => item.id === perfumeId);
+      if (!p) return;
+      // Carrega os 5 principais acordes do perfume nos sliders com suas intensidades reais
+      state.accordFilters = p.accords.slice(0, 5).map((a) => ({
+        name: a.name,
+        intensity: a.pct,
+      }));
+      state.basedOnPerfumeName = `${p.name} — ${p.brand}`;
+      state.categoryFilter = 'todos';
+      state.searchQuery = '';
+      navigateTo('catalog');
+      showToast(`Sliders ajustados conforme ${p.name}`);
+    }
+
+    // =========================================================================
+    // NAVEGAÇÃO, VIEWPORT & COMPONENTES AUXILIARES
+    // =========================================================================
+    function navigateTo(page) {
+      state.currentPage = page;
+      updateNavigationUI();
+      render();
+      const shell = document.getElementById('viewport-shell');
+      if (shell) shell.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openPerfumeDetail(perfumeId) {
+      if (perfumeId) {
+        state.selectedPerfumeId = perfumeId;
+      }
+      navigateTo('detail');
+    }
+
+    function setViewport(mode) {
+      state.viewport = mode;
+      const shell = document.getElementById('viewport-shell');
+      const notch = document.getElementById('mobile-notch');
+      const mobileBottomNav = document.getElementById('mobile-bottom-nav');
+      const desktopNav = document.getElementById('desktop-nav');
+      const headerCta = document.getElementById('header-cta');
+      const btnDesktop = document.getElementById('btn-view-desktop');
+      const btnMobile = document.getElementById('btn-view-mobile');
+
+      if (mode === 'mobile') {
+        shell.classList.remove('desktop-frame');
+        shell.classList.add('mobile-frame');
+        notch.classList.remove('hidden');
+        mobileBottomNav.classList.remove('hidden');
+        desktopNav.classList.add('hidden');
+        headerCta.classList.add('hidden');
+
+        btnMobile.classList.add('bg-white', 'text-charcoal', 'shadow-sm');
+        btnMobile.classList.remove('text-stone-300');
+        btnDesktop.classList.remove('bg-white', 'text-charcoal', 'shadow-sm');
+        btnDesktop.classList.add('text-stone-300');
+      } else {
+        shell.classList.remove('mobile-frame');
+        shell.classList.add('desktop-frame');
+        notch.classList.add('hidden');
+        mobileBottomNav.classList.add('hidden');
+        desktopNav.classList.remove('hidden');
+        headerCta.classList.remove('hidden');
+
+        btnDesktop.classList.add('bg-white', 'text-charcoal', 'shadow-sm');
+        btnDesktop.classList.remove('text-stone-300');
+        btnMobile.classList.remove('bg-white', 'text-charcoal', 'shadow-sm');
+        btnMobile.classList.add('text-stone-300');
+      }
+
+      updateNavigationUI();
+      render();
+    }
+
+    function updateNavigationUI() {
+      const pages = ['catalog', 'detail', 'guide'];
+      pages.forEach((p) => {
+        const dNav = document.getElementById(`nav-${p}`);
+        const mNav = document.getElementById(`mnav-${p}`);
+        const isActive = state.currentPage === p;
+
+        if (dNav) {
+          dNav.className = isActive
+            ? 'text-charcoal border-b-2 border-sage py-5 transition'
+            : 'text-slate hover:text-charcoal border-b-2 border-transparent py-5 transition';
+        }
+        if (mNav) {
+          mNav.className = isActive
+            ? 'flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-sage font-semibold'
+            : 'flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-slate';
+        }
+      });
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      const text = document.getElementById('toast-message');
+      if (!box || !text) return;
+      text.textContent = msg;
+      box.classList.remove('opacity-0');
+      box.classList.add('opacity-100');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.remove('opacity-100');
+        box.classList.add('opacity-0');
+      }, 2800);
+    }
+
+    function renderBottleSVG(perfume, size = 'md') {
+      const dims = size === 'lg' ? { w: 92, h: 128 } : { w: 54, h: 76 };
+      const liquid = perfume.bottleLiquidHex || '#DCEEF5';
+      const accent = perfume.bottleAccentHex || '#B89B72';
+
+      return `
+        <svg width="${dims.w}" height="${dims.h}" viewBox="0 0 80 112" fill="none" xmlns="http://www.w3.org/2000/svg" class="drop-shadow-sm">
+          <!-- Tampa -->
+          <rect x="29" y="6" width="22" height="14" rx="3" fill="${accent}" />
+          <!-- Borrifador / Colar -->
+          <rect x="33" y="20" width="14" height="7" rx="1.5" fill="#D6D1C7" />
+          <!-- Corpo de Vidro -->
+          <rect x="16" y="27" width="48" height="78" rx="12" fill="#FFFFFF" stroke="#D8D3C8" stroke-width="2" />
+          <!-- Líquido Interno -->
+          <rect x="20" y="36" width="40" height="65" rx="8" fill="${liquid}" fill-opacity="0.88" />
+          <!-- Rótulo Minimalista -->
+          <rect x="25" y="48" width="30" height="36" rx="4" fill="#FAF9F6" fill-opacity="0.92" />
+          <line x1="31" y1="60" x2="49" y2="60" stroke="#1F2421" stroke-width="1.5" stroke-linecap="round" />
+          <line x1="34" y1="66" x2="46" y2="66" stroke="${accent}" stroke-width="1.5" stroke-linecap="round" />
+          <line x1="36" y1="72" x2="44" y2="72" stroke="#9AA09C" stroke-width="1.2" stroke-linecap="round" />
+        </svg>
+      `;
+    }
+
+    // =========================================================================
+    // TELA 1: CATÁLOGO & BUSCA POR INTENSIDADE DE NOTAS (SLIDE INPUTS)
+    // =========================================================================
+    function renderCatalogView() {
+      const isMobile = state.viewport === 'mobile';
+      const availableToAdd = ALL_ACCORD_NAMES.filter(
+        (name) => !state.accordFilters.some((f) => f.name === name)
+      );
+
+      // Filtra por texto/categoria e calcula o score de compatibilidade para ordenar sequencialmente
+      const rankedPerfumes = PERFUMES.filter((p) => {
+        const matchesCat = state.categoryFilter === 'todos' || p.category === state.categoryFilter;
+        const q = state.searchQuery.trim().toLowerCase();
+        const matchesSearch =
+          !q ||
+          p.name.toLowerCase().includes(q) ||
+          p.brand.toLowerCase().includes(q) ||
+          p.accords.some((a) => a.name.toLowerCase().includes(q));
+        return matchesCat && matchesSearch;
+      })
+        .map((p) => ({
+          perfume: p,
+          compatibility: calculateCompatibility(p),
+        }))
+        .sort((a, b) => b.compatibility.score - a.compatibility.score);
+
+      const hasActiveSliders = state.accordFilters.length > 0;
+
+      return `
+        <div class="fade-in space-y-7">
+          <!-- Cabeçalho Editorial Compacto -->
+          <section class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="max-w-2xl">
+              <span class="inline-block text-[11px] uppercase tracking-[0.2em] text-sage font-semibold mb-1.5">
+                Laboratório de Afinidade Olfativa
+              </span>
+              <h1 class="font-serif ${isMobile ? 'text-3xl' : 'text-4xl'} font-semibold text-charcoal leading-[1.12] tracking-tight">
+                Busque pela intensidade exata de cada nota.
+              </h1>
+              <p class="mt-2 text-xs md:text-sm text-slate leading-relaxed">
+                Ajuste os controles deslizantes abaixo. Nosso algoritmo ranqueia o catálogo em tempo real da maior para a menor compatibilidade.
+              </p>
+            </div>
+            <button onclick="navigateTo('guide')" class="self-start md:self-end text-xs font-medium text-sage hover:underline shrink-0">
+              Entender Pirâmide & Fixação →
+            </button>
+          </section>
+
+          <!-- =============================================================== -->
+          <!-- PAINEL DE SLIDE INPUTS DE INTENSIDADE DE NOTAS/ACORDES          -->
+          <!-- =============================================================== -->
+          <section class="bg-white rounded-3xl border border-hairline p-5 ${isMobile ? '' : 'md:p-7'} shadow-[0_4px_24px_rgba(31,36,33,0.03)] space-y-5">
+            
+            <!-- Barra Superior do Painel de Filtros -->
+            <div class="flex flex-wrap items-center justify-between gap-2.5">
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-sage"></span>
+                <h2 class="text-xs font-bold uppercase tracking-[0.14em] text-charcoal">
+                  Buscar por Acordes & Intensidade
+                </h2>
+                ${
+                  hasActiveSliders
+                    ? `<span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-sand text-charcoal">${state.accordFilters.length} ativos</span>`
+                    : ''
+                }
+              </div>
+
+              <div class="flex items-center gap-2">
+                <!-- Botão Adicionar Acorde -->
+                <div class="relative">
+                  <button
+                    onclick="state.showAddAccordMenu = !state.showAddAccordMenu; render();"
+                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sage text-white hover:bg-sage/90 text-xs font-medium transition shadow-sm"
+                  >
+                    <span>+ Adicionar nota</span>
+                  </button>
+
+                  ${
+                    state.showAddAccordMenu
+                      ? `
+                      <div class="absolute right-0 mt-2 w-60 bg-white rounded-2xl border border-hairline shadow-xl p-3 z-30">
+                        <div class="flex items-center justify-between pb-2 mb-2 border-b border-hairline">
+                          <span class="text-[11px] font-semibold text-slate">Escolha uma nota/acorde:</span>
+                          <button onclick="state.showAddAccordMenu = false; render();" class="text-xs text-slate hover:text-charcoal">✕</button>
+                        </div>
+                        <div class="flex flex-wrap gap-1.5 max-h-48 overflow-y-auto">
+                          ${
+                            availableToAdd.length > 0
+                              ? availableToAdd
+                                  .map((name) => {
+                                    const pal = ACCORD_PALETTE[name];
+                                    return `
+                                      <button
+                                        onclick="addAccordFilter('${name}')"
+                                        style="background-color:${pal.bg}; color:${pal.text};"
+                                        class="px-2.5 py-1 rounded-full text-xs font-medium capitalize hover:opacity-85 transition"
+                                      >
+                                        + ${name}
+                                      </button>
+                                    `;
+                                  })
+                                  .join('')
+                              : '<span class="text-xs text-slate">Todas as notas já foram adicionadas.</span>'
+                          }
+                        </div>
+                      </div>
+                    `
+                      : ''
+                  }
+                </div>
+
+                ${
+                  hasActiveSliders
+                    ? `
+                    <button
+                      onclick="clearAccordFilters()"
+                      class="px-3 py-1.5 rounded-xl bg-alabaster hover:bg-sand text-slate hover:text-charcoal border border-hairline text-xs font-medium transition"
+                    >
+                      Limpar
+                    </button>
+                  `
+                    : ''
+                }
+
+                ${
+                  isMobile
+                    ? `
+                    <button
+                      onclick="state.mobileFiltersExpanded = !state.mobileFiltersExpanded; render();"
+                      class="px-2.5 py-1.5 rounded-xl bg-alabaster border border-hairline text-xs text-charcoal"
+                    >
+                      ${state.mobileFiltersExpanded ? 'Recolher' : 'Expandir'}
+                    </button>
+                  `
+                    : ''
+                }
+              </div>
+            </div>
+
+            <!-- Banner "Baseado em [Perfume]" quando acionado pela ficha -->
+            ${
+              state.basedOnPerfumeName
+                ? `
+                <div class="flex items-center justify-between gap-3 bg-alabaster border border-gold/40 rounded-2xl px-4 py-2.5">
+                  <div class="text-xs">
+                    <span class="text-slate">Perfil carregado de:</span>
+                    <strong class="text-charcoal ml-1">${state.basedOnPerfumeName}</strong>
+                  </div>
+                  <button onclick="state.basedOnPerfumeName = null; render();" class="text-xs text-slate hover:text-charcoal">✕</button>
+                </div>
+              `
+                : ''
+            }
+
+            <!-- Grid de Slide Inputs (Controles Deslizantes de Intensidade) -->
+            ${
+              !isMobile || state.mobileFiltersExpanded
+                ? `
+                <div class="grid ${isMobile ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-2'} gap-3">
+                  ${
+                    state.accordFilters.length > 0
+                      ? state.accordFilters
+                          .map((filter) => {
+                            const pal = ACCORD_PALETTE[filter.name] || { bg: '#F3F0EA', fill: '#D6CFC2', text: '#1F2421' };
+                            return `
+                              <div class="flex items-center gap-3 bg-alabaster rounded-2xl px-3.5 py-2.5 border border-hairline/90">
+                                <!-- Badge do Acorde -->
+                                <span
+                                  style="background-color:${pal.bg}; color:${pal.text};"
+                                  class="w-28 shrink-0 text-center py-1 px-2 rounded-lg text-xs font-semibold capitalize truncate"
+                                >
+                                  ${filter.name}
+                                </span>
+
+                                <!-- Range Slider Estilizado -->
+                                <div class="flex-1 flex items-center gap-2.5">
+                                  <div class="relative flex-1 flex items-center">
+                                    <div class="w-full h-2.5 rounded-full overflow-hidden bg-hairline">
+                                      <div
+                                        class="h-full rounded-full transition-all duration-150"
+                                        style="width:${filter.intensity}%; background-color:${pal.fill};"
+                                      ></div>
+                                    </div>
+                                    <input
+                                      type="range"
+                                      min="10"
+                                      max="100"
+                                      step="5"
+                                      value="${filter.intensity}"
+                                      oninput="updateAccordSlider('${filter.name}', this.value)"
+                                      class="accord-slider absolute inset-0 w-full cursor-pointer"
+                                      aria-label="Intensidade de ${filter.name}"
+                                    />
+                                  </div>
+                                  <span class="w-10 text-right text-xs font-bold text-charcoal tabular-nums">
+                                    ${filter.intensity}%
+                                  </span>
+                                </div>
+
+                                <!-- Remover Acorde -->
+                                <button
+                                  onclick="removeAccordFilter('${filter.name}')"
+                                  class="text-slate/60 hover:text-rose-600 text-xs px-1 transition"
+                                  title="Remover nota"
+                                >
+                                  ✕
+                                </button>
+                              </div>
+                            `;
+                          })
+                          .join('')
+                      : `
+                        <div class="col-span-full text-center py-6 bg-alabaster rounded-2xl border border-dashed border-hairline">
+                          <p class="text-xs text-slate">Nenhuma nota selecionada nos sliders. Adicione uma nota acima para ranquear por compatibilidade.</p>
+                        </div>
+                      `
+                  }
+                </div>
+
+                <!-- Filtros Secundários: Busca Textual + Categoria (Original / Similar / Inspirado) -->
+                <div class="pt-4 border-t border-hairline flex flex-col ${isMobile ? '' : 'md:flex-row'} items-stretch md:items-center justify-between gap-3">
+                  <div class="relative flex-1">
+                    <svg class="w-4 h-4 text-slate absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <circle cx="11" cy="11" r="8" />
+                      <path d="m21 21-4.3-4.3" />
+                    </svg>
+                    <input
+                      type="text"
+                      value="${state.searchQuery}"
+                      oninput="state.searchQuery = this.value; render();"
+                      placeholder="Filtrar por nome ou marca..."
+                      class="w-full pl-10 pr-4 py-2 rounded-xl bg-alabaster border border-hairline text-xs text-charcoal placeholder:text-slate/70 focus:outline-none focus:border-sage transition"
+                    />
+                  </div>
+
+                  <div class="flex items-center gap-1.5 overflow-x-auto">
+                    ${['todos', 'Original', 'Similar', 'Inspirado']
+                      .map((cat) => {
+                        const active = state.categoryFilter === cat;
+                        return `
+                          <button
+                            onclick="state.categoryFilter = '${cat}'; render();"
+                            class="px-3 py-1.5 rounded-xl text-xs font-medium capitalize shrink-0 transition border ${
+                              active
+                                ? 'bg-charcoal text-white border-charcoal'
+                                : 'bg-alabaster text-slate border-hairline hover:text-charcoal'
+                            }"
+                          >
+                            ${cat === 'todos' ? 'Todos' : cat + 's'}
+                          </button>
+                        `;
+                      })
+                      .join('')}
+                  </div>
+                </div>
+              `
+                : ''
+            }
+          </section>
+
+          <!-- =============================================================== -->
+          <!-- RESULTADOS RANQUEADOS SEQUENCIALMENTE POR COMPATIBILIDADE       -->
+          <!-- =============================================================== -->
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="font-serif text-2xl font-semibold text-charcoal">
+                ${hasActiveSliders ? 'Ranking de Compatibilidade Olfativa' : 'Catálogo Curado'}
+              </h2>
+              <p class="text-xs text-slate">
+                ${
+                  hasActiveSliders
+                    ? `Ordenado da maior para a menor afinidade com seus ${state.accordFilters.length} controles deslizantes`
+                    : `${rankedPerfumes.length} fragrâncias disponíveis`
+                }
+              </p>
+            </div>
+            ${
+              hasActiveSliders
+                ? `<span class="text-[11px] text-sage font-medium bg-sage/10 px-3 py-1 rounded-full">↓ Maior compatibilidade no topo</span>`
+                : ''
+            }
+          </div>
+
+          <!-- Grid de Cards Ordenados -->
+          <div class="grid ${isMobile ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-2'} gap-5">
+            ${rankedPerfumes
+              .map(({ perfume: p, compatibility }, index) => {
+                const topAccords = p.accords.slice(0, 4);
+                const score = compatibility.score;
+
+                // Cor sutil do badge de compatibilidade conforme o score
+                let badgeClasses = 'bg-sage/15 text-sage border-sage/30';
+                let barColor = '#5E716A';
+                if (score < 60) {
+                  badgeClasses = 'bg-sand text-slate border-hairline';
+                  barColor = '#A8A298';
+                } else if (score < 82) {
+                  badgeClasses = 'bg-gold/15 text-charcoal border-gold/40';
+                  barColor = '#B89B72';
+                }
+
+                return `
+                  <article
+                    onclick="openPerfumeDetail('${p.id}')"
+                    class="group cursor-pointer bg-white rounded-3xl border border-hairline hover:border-gold/70 p-6 transition-all duration-300 hover:shadow-[0_12px_30px_rgba(31,36,33,0.06)] flex flex-col justify-between relative"
+                  >
+                    <!-- Faixa Superior: Posição no Ranking + Badge de Compatibilidade -->
+                    ${
+                      hasActiveSliders
+                        ? `
+                        <div class="flex items-center justify-between gap-3 pb-4 mb-4 border-b border-hairline/80">
+                          <div class="flex items-center gap-2">
+                            <span class="w-6 h-6 rounded-full bg-alabaster border border-hairline text-[11px] font-bold text-charcoal flex items-center justify-center">
+                              #${index + 1}
+                            </span>
+                            <span class="text-[11px] font-medium text-slate">${compatibility.label}</span>
+                          </div>
+
+                          <div class="flex items-center gap-2.5">
+                            <div class="w-16 h-1.5 bg-hairline rounded-full overflow-hidden hidden sm:block">
+                              <div class="h-full rounded-full" style="width:${score}%; background-color:${barColor};"></div>
+                            </div>
+                            <span class="text-xs font-bold px-2.5 py-0.5 rounded-full border ${badgeClasses}">
+                              ${score}% compatível
+                            </span>
+                          </div>
+                        </div>
+                      `
+                        : ''
+                    }
+
+                    <div class="flex items-start gap-5">
+                      <!-- Frasco Minimalista -->
+                      <div class="w-24 shrink-0 bg-alabaster rounded-2xl py-4 border border-hairline/70 flex flex-col items-center justify-center">
+                        ${renderBottleSVG(p, 'md')}
+                        <span class="mt-2 text-[10px] font-semibold uppercase tracking-wider text-slate">
+                          ${p.category}
+                        </span>
+                      </div>
+
+                      <!-- Informações Principais -->
+                      <div class="flex-1 min-w-0">
+                        <div class="flex items-center justify-between gap-2">
+                          <span class="text-[11px] uppercase tracking-wider text-slate font-medium truncate">${p.brand}</span>
+                          <span class="inline-flex items-center gap-1 text-xs font-semibold text-charcoal bg-sand px-2.5 py-0.5 rounded-full shrink-0">
+                            <span class="text-gold">★</span> ${p.rating.toFixed(2)}
+                          </span>
+                        </div>
+
+                        <h3 class="font-serif text-2xl font-semibold text-charcoal mt-1 group-hover:text-sage transition leading-tight">
+                          ${p.name}
+                        </h3>
+
+                        <!-- Badge Concentração e Fixação -->
+                        <div class="flex flex-wrap items-center gap-2 mt-2">
+                          <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-md bg-sage/10 text-sage">
+                            ${p.concShort}
+                          </span>
+                          <span class="text-[11px] text-slate">
+                            Fixação: <strong class="text-charcoal font-medium">${p.longevityHours}</strong>
+                          </span>
+                        </div>
+
+                        <p class="mt-2.5 text-xs text-slate line-clamp-2 leading-relaxed">
+                          ${p.summary}
+                        </p>
+                      </div>
+                    </div>
+
+                    <!-- Rodapé do Card: Principais Acordes com % + Ação -->
+                    <div class="mt-5 pt-4 border-t border-hairline flex items-center justify-between gap-2">
+                      <div class="flex flex-wrap gap-1.5">
+                        ${topAccords
+                          .map((a) => {
+                            const pal = ACCORD_PALETTE[a.name] || { bg: '#F3F0EA', text: '#1F2421' };
+                            const isFiltered = state.accordFilters.some((f) => f.name === a.name);
+                            return `
+                              <span
+                                style="background-color:${pal.bg}; color:${pal.text};"
+                                class="text-[11px] font-medium px-2.5 py-0.5 rounded-full capitalize ${isFiltered ? 'ring-1 ring-charcoal/40 font-semibold' : ''}"
+                              >
+                                ${a.name} · ${a.pct}%
+                              </span>
+                            `;
+                          })
+                          .join('')}
+                      </div>
+                      <span class="text-xs font-medium text-sage group-hover:translate-x-0.5 transition shrink-0">
+                        Ficha →
+                      </span>
+                    </div>
+                  </article>
+                `;
+              })
+              .join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // TELA 2: FICHA TÉCNICA DO PERFUME (DETALHE + ACORDES + SIMILARES)
+    // =========================================================================
+    function renderDetailView() {
+      const p = PERFUMES.find((item) => item.id === state.selectedPerfumeId) || PERFUMES[0];
+      const isMobile = state.viewport === 'mobile';
+
+      return `
+        <div class="fade-in space-y-7">
+          <!-- Breadcrumb / Voltar -->
+          <div class="flex items-center justify-between">
+            <button onclick="navigateTo('catalog')" class="inline-flex items-center gap-1.5 text-xs font-medium text-slate hover:text-charcoal transition">
+              <span>←</span> Voltar ao catálogo
+            </button>
+            <div class="flex items-center gap-1.5">
+              ${PERFUMES.map(
+                (item) => `
+                  <button
+                    onclick="openPerfumeDetail('${item.id}')"
+                    class="w-2.5 h-2.5 rounded-full transition ${item.id === p.id ? 'bg-sage scale-125' : 'bg-hairline hover:bg-slate/40'}"
+                    title="${item.name}"
+                  ></button>
+                `
+              ).join('')}
+            </div>
+          </div>
+
+          <!-- BLOCO 1: APRESENTAÇÃO & PRINCIPAIS ACORDES (INSPIRADO NO LAYOUT ENVIADO, REDESENHADO SUAVE) -->
+          <section class="bg-white rounded-3xl border border-hairline p-6 ${isMobile ? '' : 'md:p-9'} shadow-[0_2px_20px_rgba(31,36,33,0.03)]">
+            <div class="grid ${isMobile ? 'grid-cols-1 gap-6' : 'grid-cols-1 lg:grid-cols-12 gap-10'} items-center">
+              
+              <!-- Coluna Esquerda: Frasco + Cor do Líquido -->
+              <div class="${isMobile ? '' : 'lg:col-span-5'} flex flex-col items-center text-center bg-alabaster rounded-3xl p-6 border border-hairline/70">
+                ${renderBottleSVG(p, 'lg')}
+
+                <div class="mt-4 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-hairline text-[11px] text-charcoal font-medium">
+                  <span class="w-3 h-3 rounded-full border border-black/10" style="background-color:${p.bottleLiquidHex}"></span>
+                  ${p.bottleColorType}
+                </div>
+
+                <p class="mt-3 text-xs text-slate leading-relaxed max-w-xs">
+                  ${p.bottleMeaning}
+                </p>
+              </div>
+
+              <!-- Coluna Direita: Identidade + Barras Horizontais de Acordes -->
+              <div class="${isMobile ? '' : 'lg:col-span-7'} space-y-5">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs uppercase tracking-[0.18em] text-sage font-semibold">${p.brand}</span>
+                    <span class="text-stone-300">•</span>
+                    <span class="text-xs text-slate">${p.concentration}</span>
+                  </div>
+                  <h1 class="font-serif ${isMobile ? 'text-3xl' : 'text-4xl'} font-semibold text-charcoal mt-1">
+                    ${p.name}
+                  </h1>
+                  <p class="mt-2 text-sm text-slate leading-relaxed">
+                    ${p.summary}
+                  </p>
+                </div>
+
+                <!-- Métricas Rápidas de Performance -->
+                <div class="grid grid-cols-3 gap-2.5 pt-1">
+                  <div class="bg-alabaster rounded-2xl p-3 border border-hairline/80">
+                    <span class="text-[10px] uppercase tracking-wider text-slate block">Concentração</span>
+                    <strong class="text-xs font-semibold text-charcoal mt-0.5 block">${p.concShort}</strong>
+                  </div>
+                  <div class="bg-alabaster rounded-2xl p-3 border border-hairline/80">
+                    <span class="text-[10px] uppercase tracking-wider text-slate block">Fixação Média</span>
+                    <strong class="text-xs font-semibold text-charcoal mt-0.5 block">${p.longevityHours}</strong>
+                  </div>
+                  <div class="bg-alabaster rounded-2xl p-3 border border-hairline/80">
+                    <span class="text-[10px] uppercase tracking-wider text-slate block">Avaliação</span>
+                    <strong class="text-xs font-semibold text-charcoal mt-0.5 block">★ ${p.rating} (${p.votes})</strong>
+                  </div>
+                </div>
+
+                <!-- Principais Acordes (Barras Suaves Estilo Editorial) -->
+                <div class="pt-2">
+                  <div class="flex items-center justify-between mb-2.5">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-charcoal">Principais Acordes</span>
+                    <button
+                      onclick="searchByPerfumeAccords('${p.id}')"
+                      class="inline-flex items-center gap-1.5 text-xs font-semibold text-sage bg-sage/10 hover:bg-sage/20 px-3 py-1 rounded-full transition"
+                    >
+                      <span>🎛️ Buscar por estes acordes</span>
+                    </button>
+                  </div>
+                  <div class="space-y-1.5">
+                    ${p.accords
+                      .map((acc) => {
+                        const pal = ACCORD_PALETTE[acc.name] || { bg: '#EFECE6', text: '#1F2421' };
+                        return `
+                          <div class="w-full bg-alabaster rounded-lg overflow-hidden h-7 flex items-center">
+                            <div
+                              style="width:${acc.pct}%; background-color:${pal.bg}; color:${pal.text};"
+                              class="h-full rounded-r-lg px-3 flex items-center justify-between text-xs font-medium capitalize transition-all duration-500"
+                            >
+                              <span>${acc.name}</span>
+                              <span class="text-[10px] opacity-75 font-semibold">${acc.pct}%</span>
+                            </div>
+                          </div>
+                        `;
+                      })
+                      .join('')}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- BLOCO 2: PIRÂMIDE OLFATIVA & QUANDO USAR -->
+          <div class="grid ${isMobile ? 'grid-cols-1' : 'grid-cols-1 lg:grid-cols-12'} gap-6">
+            
+            <!-- Pirâmide Olfativa -->
+            <section class="${isMobile ? '' : 'lg:col-span-6'} bg-white rounded-3xl border border-hairline p-6 space-y-5">
+              <div>
+                <span class="text-[11px] uppercase tracking-[0.18em] text-sage font-semibold">Estrutura</span>
+                <h2 class="font-serif text-2xl font-semibold text-charcoal">Pirâmide Olfativa</h2>
+              </div>
+
+              <div class="space-y-4">
+                <!-- Topo -->
+                <div class="bg-alabaster rounded-2xl p-4 border border-hairline/80">
+                  <div class="flex items-center justify-between mb-2">
+                    <span class="text-xs font-semibold text-charcoal">1. Notas de Topo (Saída)</span>
+                    <span class="text-[11px] text-slate">5–20 min</span>
+                  </div>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${p.pyramid.topo.map((n) => `<span class="px-3 py-1 rounded-full bg-white border border-hairline text-xs text-charcoal">${n}</span>`).join('')}
+                  </div>
+                </div>
+
+                <!-- Coração -->
+                <div class="bg-alabaster rounded-2xl p-4 border border-hairline/80">
+                  <div class="flex items-center justify-between mb-2">
+                    <span class="text-xs font-semibold text-charcoal">2. Notas de Coração (Corpo)</span>
+                    <span class="text-[11px] text-slate">20 min – 4h</span>
+                  </div>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${p.pyramid.coracao.map((n) => `<span class="px-3 py-1 rounded-full bg-white border border-hairline text-xs text-charcoal">${n}</span>`).join('')}
+                  </div>
+                </div>
+
+                <!-- Fundo -->
+                <div class="bg-alabaster rounded-2xl p-4 border border-hairline/80">
+                  <div class="flex items-center justify-between mb-2">
+                    <span class="text-xs font-semibold text-charcoal">3. Notas de Fundo (Base)</span>
+                    <span class="text-[11px] text-slate">4h – 12h+</span>
+                  </div>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${p.pyramid.fundo.map((n) => `<span class="px-3 py-1 rounded-full bg-white border border-hairline text-xs text-charcoal">${n}</span>`).join('')}
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Quando Usar (Estações & Período do Dia - Limpo e Visual) -->
+            <section class="${isMobile ? '' : 'lg:col-span-6'} bg-white rounded-3xl border border-hairline p-6 flex flex-col justify-between space-y-5">
+              <div>
+                <span class="text-[11px] uppercase tracking-[0.18em] text-sage font-semibold">Ocasiões & Clima</span>
+                <h2 class="font-serif text-2xl font-semibold text-charcoal">Quando Usar</h2>
+                <p class="text-xs text-slate mt-1">Indicação baseada na volatilidade e densidade das notas.</p>
+              </div>
+
+              <!-- Barras de Estações e Período -->
+              <div class="grid grid-cols-2 gap-3">
+                ${[
+                  { label: 'Primavera', val: p.climateStats.primavera, icon: '🌿' },
+                  { label: 'Verão', val: p.climateStats.verao, icon: '☀️' },
+                  { label: 'Outono', val: p.climateStats.outono, icon: '🍂' },
+                  { label: 'Inverno', val: p.climateStats.inverno, icon: '❄️' },
+                  { label: 'Uso Diurno', val: p.climateStats.dia, icon: '🌤️' },
+                  { label: 'Uso Noturno', val: p.climateStats.noite, icon: '🌙' },
+                ]
+                  .map(
+                    (st) => `
+                    <div class="bg-alabaster rounded-2xl p-3.5 border border-hairline/80">
+                      <div class="flex items-center justify-between text-xs mb-2">
+                        <span class="font-medium text-charcoal">${st.icon} ${st.label}</span>
+                        <span class="text-slate font-medium">${st.val}%</span>
+                      </div>
+                      <div class="w-full h-2 bg-hairline rounded-full overflow-hidden">
+                        <div class="h-full bg-sage rounded-full" style="width:${st.val}%"></div>
+                      </div>
+                    </div>
+                  `
+                  )
+                  .join('')}
+              </div>
+
+              <!-- Tags de Ocasiões Recomendadas -->
+              <div class="pt-2 border-t border-hairline flex flex-wrap items-center gap-2">
+                <span class="text-xs text-slate mr-1">Ideal para:</span>
+                ${p.occasions.map((oc) => `<span class="px-3 py-1 rounded-full bg-sand text-charcoal text-xs font-medium">${oc}</span>`).join('')}
+              </div>
+            </section>
+          </div>
+
+          <!-- BLOCO 3: RECOMENDAÇÕES DE COMPRA, SIMILARES E INSPIRADOS -->
+          <section class="bg-white rounded-3xl border border-hairline p-6 ${isMobile ? '' : 'md:p-8'} space-y-6">
+            <div class="flex flex-wrap items-end justify-between gap-2">
+              <div>
+                <span class="text-[11px] uppercase tracking-[0.18em] text-gold font-semibold">Guia de Compra Inteligente</span>
+                <h2 class="font-serif text-2xl md:text-3xl font-semibold text-charcoal">
+                  Original, Similares & Inspirados
+                </h2>
+                <p class="text-xs text-slate mt-1">
+                  Compare a versão original com fragrâncias de mesma proposta olfativa ou contratipos fiéis.
+                </p>
+              </div>
+            </div>
+
+            <div class="grid ${isMobile ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-3'} gap-4">
+              <!-- Card 1: Versão Original -->
+              <div class="rounded-2xl bg-alabaster border border-gold/50 p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-3">
+                    <span class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-full bg-gold/20 text-charcoal">
+                      Versão Original
+                    </span>
+                    <span class="text-xs font-semibold text-charcoal">${p.buyingOptions.original.price}</span>
+                  </div>
+                  <h3 class="font-serif text-xl font-semibold text-charcoal">${p.buyingOptions.original.name}</h3>
+                  <p class="text-xs text-sage font-medium mt-0.5">${p.buyingOptions.original.brand}</p>
+                  <p class="text-xs text-slate mt-3 leading-relaxed">${p.buyingOptions.original.note}</p>
+                </div>
+                <button
+                  onclick="showToast('Redirecionando para ${p.buyingOptions.original.store}...')"
+                  class="mt-5 w-full py-2.5 px-4 rounded-xl bg-charcoal hover:bg-charcoal/90 text-white text-xs font-medium transition"
+                >
+                  Ver oferta oficial →
+                </button>
+              </div>
+
+              <!-- Card 2: Similares (Mesma Proposta) -->
+              <div class="rounded-2xl bg-alabaster border border-hairline p-5 flex flex-col justify-between">
+                <div class="space-y-4">
+                  <div class="flex items-center justify-between">
+                    <span class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-full bg-sage/15 text-sage">
+                      Similares (Mesma Proposta)
+                    </span>
+                  </div>
+                  ${p.buyingOptions.similares
+                    .map(
+                      (sim) => `
+                      <div class="bg-white rounded-xl p-3.5 border border-hairline/80">
+                        <div class="flex items-center justify-between gap-2">
+                          <strong class="text-xs font-semibold text-charcoal">${sim.name}</strong>
+                          <span class="text-[11px] font-semibold text-sage">${sim.similarity} afim</span>
+                        </div>
+                        <div class="flex items-center justify-between text-[11px] text-slate mt-0.5">
+                          <span>${sim.brand}</span>
+                          <span class="font-medium text-charcoal">${sim.price}</span>
+                        </div>
+                        <p class="text-[11px] text-slate mt-2 leading-relaxed">${sim.desc}</p>
+                      </div>
+                    `
+                    )
+                    .join('')}
+                </div>
+                <button
+                  onclick="showToast('Comparativo de similares salvo na lista!')"
+                  class="mt-4 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-sand text-charcoal border border-hairline text-xs font-medium transition"
+                >
+                  Comparar similares
+                </button>
+              </div>
+
+              <!-- Card 3: Inspirados / Contratipos -->
+              <div class="rounded-2xl bg-alabaster border border-hairline p-5 flex flex-col justify-between">
+                <div class="space-y-4">
+                  <div class="flex items-center justify-between">
+                    <span class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-full bg-sand text-charcoal border border-hairline">
+                      Inspirados / Contratipos
+                    </span>
+                  </div>
+                  ${p.buyingOptions.inspirados
+                    .map(
+                      (ins) => `
+                      <div class="bg-white rounded-xl p-3.5 border border-hairline/80">
+                        <div class="flex items-center justify-between gap-2">
+                          <strong class="text-xs font-semibold text-charcoal">${ins.name}</strong>
+                          <span class="text-[11px] font-semibold text-gold">${ins.similarity} similar</span>
+                        </div>
+                        <div class="flex items-center justify-between text-[11px] text-slate mt-0.5">
+                          <span>${ins.brand}</span>
+                          <span class="font-medium text-charcoal">${ins.price}</span>
+                        </div>
+                        <p class="text-[11px] text-slate mt-2 leading-relaxed">${ins.desc}</p>
+                      </div>
+                    `
+                    )
+                    .join('')}
+                </div>
+                <button
+                  onclick="showToast('Buscando melhores preços de inspirados...')"
+                  class="mt-4 w-full py-2.5 px-4 rounded-xl bg-sage hover:bg-sage/90 text-white text-xs font-medium transition"
+                >
+                  Ver lojas de inspirados
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // TELA 3: GUIA DA PERFUMARIA (EDUCACIONAL INTERATIVO)
+    // =========================================================================
+    function renderGuideView() {
+      const isMobile = state.viewport === 'mobile';
+      const activePyr = PYRAMID_LEVELS[state.activePyramidLevel];
+      const activeConc = CONCENTRATIONS[state.selectedConcentrationIdx];
+
+      return `
+        <div class="fade-in space-y-10">
+          <!-- Cabeçalho Educacional -->
+          <section class="max-w-2xl">
+            <span class="text-[11px] uppercase tracking-[0.2em] text-sage font-semibold">Enciclopédia Visual</span>
+            <h1 class="font-serif ${isMobile ? 'text-3xl' : 'text-4xl'} font-semibold text-charcoal mt-1">
+              Fundamentos da Perfumaria
+            </h1>
+            <p class="text-sm text-slate mt-2 leading-relaxed">
+              Um guia direto e visual para compreender como um perfume evolui na pele, por que os frascos têm cores específicas e o que realmente determina a fixação.
+            </p>
+          </section>
+
+          <!-- MÓDULO A: PIRÂMIDE OLFATIVA INTERATIVA -->
+          <section class="bg-white rounded-3xl border border-hairline p-6 ${isMobile ? '' : 'md:p-8'} space-y-6">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-gold font-semibold">01 • Evolução na Pele</span>
+              <h2 class="font-serif text-2xl font-semibold text-charcoal">A Pirâmide Olfativa & Volatilidade</h2>
+              <p class="text-xs text-slate mt-1">Toque em cada camada da pirâmide para explorar seu tempo de duração e exemplos.</p>
+            </div>
+
+            <div class="grid ${isMobile ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-12'} gap-6 items-center">
+              <!-- Diagrama Interativo em Camadas -->
+              <div class="${isMobile ? '' : 'md:col-span-5'} flex flex-col items-center gap-2.5 py-2">
+                <button
+                  onclick="state.activePyramidLevel = 'topo'; render();"
+                  class="w-44 py-3.5 px-4 rounded-t-3xl rounded-b-xl text-center transition border ${
+                    state.activePyramidLevel === 'topo'
+                      ? 'bg-sage text-white border-sage shadow-sm'
+                      : 'bg-alabaster text-charcoal border-hairline hover:border-sage/50'
+                  }"
+                >
+                  <span class="text-[10px] uppercase tracking-wider block opacity-80">Saída</span>
+                  <strong class="font-serif text-lg">Notas de Topo</strong>
+                </button>
+
+                <button
+                  onclick="state.activePyramidLevel = 'coracao'; render();"
+                  class="w-60 py-3.5 px-4 rounded-xl text-center transition border ${
+                    state.activePyramidLevel === 'coracao'
+                      ? 'bg-sage text-white border-sage shadow-sm'
+                      : 'bg-alabaster text-charcoal border-hairline hover:border-sage/50'
+                  }"
+                >
+                  <span class="text-[10px] uppercase tracking-wider block opacity-80">Corpo</span>
+                  <strong class="font-serif text-lg">Notas de Coração</strong>
+                </button>
+
+                <button
+                  onclick="state.activePyramidLevel = 'fundo'; render();"
+                  class="w-72 max-w-full py-3.5 px-4 rounded-b-3xl rounded-t-xl text-center transition border ${
+                    state.activePyramidLevel === 'fundo'
+                      ? 'bg-sage text-white border-sage shadow-sm'
+                      : 'bg-alabaster text-charcoal border-hairline hover:border-sage/50'
+                  }"
+                >
+                  <span class="text-[10px] uppercase tracking-wider block opacity-80">Base</span>
+                  <strong class="font-serif text-lg">Notas de Fundo</strong>
+                </button>
+              </div>
+
+              <!-- Painel de Explicação da Camada Selecionada -->
+              <div class="${isMobile ? '' : 'md:col-span-7'} bg-alabaster rounded-2xl p-6 border border-hairline space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3 class="font-serif text-2xl font-semibold text-charcoal">${activePyr.title}</h3>
+                  <span class="text-xs font-semibold px-3 py-1 rounded-full bg-white border border-hairline text-sage">
+                    ${activePyr.time}
+                  </span>
+                </div>
+                <p class="text-xs font-medium text-gold">${activePyr.volatility}</p>
+                <p class="text-sm text-slate leading-relaxed">${activePyr.description}</p>
+                <div class="pt-2">
+                  <span class="text-[11px] uppercase tracking-wider text-slate block mb-2">Exemplos comuns:</span>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${activePyr.examples
+                      .map((ex) => `<span class="px-3 py-1 rounded-full bg-white border border-hairline text-xs text-charcoal font-medium">${ex}</span>`)
+                      .join('')}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- MÓDULO B: CONCENTRAÇÃO & TEMPO DE FIXAÇÃO (INTERATIVO) -->
+          <section class="bg-white rounded-3xl border border-hairline p-6 ${isMobile ? '' : 'md:p-8'} space-y-6">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-gold font-semibold">02 • Concentração & Performance</span>
+              <h2 class="font-serif text-2xl font-semibold text-charcoal">Níveis de Concentração e Fixação</h2>
+              <p class="text-xs text-slate mt-1">Arraste o controle ou selecione uma concentração para comparar óleo essencial e duração média.</p>
+            </div>
+
+            <!-- Seletor Rápido em Pills -->
+            <div class="flex flex-wrap gap-2">
+              ${CONCENTRATIONS.map(
+                (c, idx) => `
+                  <button
+                    onclick="state.selectedConcentrationIdx = ${idx}; render();"
+                    class="px-3.5 py-2 rounded-xl text-xs font-semibold transition border ${
+                      state.selectedConcentrationIdx === idx
+                        ? 'bg-charcoal text-white border-charcoal'
+                        : 'bg-alabaster text-slate border-hairline hover:text-charcoal'
+                    }"
+                  >
+                    ${c.abbr} • ${c.oilPct}
+                  </button>
+                `
+              ).join('')}
+            </div>
+
+            <!-- Slider Visual -->
+            <div class="px-1">
+              <input
+                type="range"
+                min="0"
+                max="${CONCENTRATIONS.length - 1}"
+                value="${state.selectedConcentrationIdx}"
+                oninput="state.selectedConcentrationIdx = parseInt(this.value); render();"
+                class="w-full"
+              />
+            </div>
+
+            <!-- Card Detalhado da Concentração Selecionada -->
+            <div class="bg-alabaster rounded-2xl p-6 border border-hairline space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h3 class="font-serif text-2xl font-semibold text-charcoal">${activeConc.name}</h3>
+                  <p class="text-xs text-slate mt-0.5">${activeConc.solvent}</p>
+                </div>
+                <span class="px-3.5 py-1.5 rounded-full bg-sage text-white text-xs font-semibold">
+                  ${activeConc.oilPct} de essência
+                </span>
+              </div>
+
+              <!-- Barra de Fixação Visual -->
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-slate">Curva de Longevidade na Pele</span>
+                  <strong class="text-charcoal">${activeConc.fixation}</strong>
+                </div>
+                <div class="w-full h-3 bg-hairline rounded-full overflow-hidden">
+                  <div class="h-full bg-gold rounded-full transition-all duration-300" style="width:${activeConc.barWidth}%"></div>
+                </div>
+              </div>
+
+              <div class="grid ${isMobile ? 'grid-cols-1' : 'grid-cols-2'} gap-4 pt-1">
+                <div class="bg-white rounded-xl p-4 border border-hairline/80">
+                  <span class="text-[10px] uppercase tracking-wider text-slate block">Projeção (Rastro)</span>
+                  <strong class="text-xs font-semibold text-charcoal mt-1 block">${activeConc.projection}</strong>
+                </div>
+                <div class="bg-white rounded-xl p-4 border border-hairline/80">
+                  <span class="text-[10px] uppercase tracking-wider text-slate block">Momento Ideal</span>
+                  <strong class="text-xs font-semibold text-charcoal mt-1 block">${activeConc.idealFor}</strong>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- MÓDULO C: COLORAÇÃO DOS FRASCOS & LÍQUIDOS -->
+          <section class="bg-white rounded-3xl border border-hairline p-6 ${isMobile ? '' : 'md:p-8'} space-y-6">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-gold font-semibold">03 • Semiótica & Conservação</span>
+              <h2 class="font-serif text-2xl font-semibold text-charcoal">O que a Cor do Frasco e do Líquido Comunicam</h2>
+              <p class="text-xs text-slate mt-1">Na perfumaria, a paleta visual antecipa a família olfativa e protege ingredientes sensíveis à luz.</p>
+            </div>
+
+            <div class="grid ${isMobile ? 'grid-cols-1' : 'grid-cols-2 lg:grid-cols-4'} gap-4">
+              ${[
+                {
+                  title: 'Cristalino & Azul Claro',
+                  swatch: '#DCEEF5',
+                  border: '#B8D8E6',
+                  family: 'Cítricos, Aquáticos & Limpos',
+                  desc: 'Sinaliza leveza, frescor marinho, notas ozônicas e sensação de banho tomado. Ideal para dias quentes.',
+                },
+                {
+                  title: 'Verde Botânico',
+                  swatch: '#DCEBE6',
+                  border: '#B5D1C8',
+                  family: 'Herbais, Aromáticos & Fougère',
+                  desc: 'Remete a folhas esmagadas, alecrim, vetiver, figo e musgo de carvalho. Natural e revigorante.',
+                },
+                {
+                  title: 'Âmbar & Dourado',
+                  swatch: '#EED9C4',
+                  border: '#D9B896',
+                  family: 'Orientais, Baunilha & Especiados',
+                  desc: 'Indica presença de baunilha natural (que escurece com o tempo), resinas, mel e flores opulentes.',
+                },
+                {
+                  title: 'Opaco, Fumê ou Escuro',
+                  swatch: '#2C322F',
+                  border: '#1F2421',
+                  family: 'Noturnos, Intensos & Proteção UV',
+                  desc: 'Além de comunicar mistério e densidade (oud, couro, incenso), bloqueia raios UV que oxidam óleos nobres.',
+                },
+              ]
+                .map(
+                  (c) => `
+                  <div class="bg-alabaster rounded-2xl p-5 border border-hairline flex flex-col justify-between space-y-3">
+                    <div>
+                      <div class="w-10 h-10 rounded-2xl mb-3 shadow-inner" style="background-color:${c.swatch}; border:1px solid ${c.border};"></div>
+                      <h3 class="font-serif text-xl font-semibold text-charcoal">${c.title}</h3>
+                      <span class="text-[11px] font-semibold text-sage block mt-0.5">${c.family}</span>
+                      <p class="text-xs text-slate mt-2.5 leading-relaxed">${c.desc}</p>
+                    </div>
+                  </div>
+                `
+                )
+                .join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // RENDERIZADOR PRINCIPAL
+    // =========================================================================
+    function render() {
+      const container = document.getElementById('app-content');
+      if (state.currentPage === 'catalog') {
+        container.innerHTML = renderCatalogView();
+      } else if (state.currentPage === 'detail') {
+        container.innerHTML = renderDetailView();
+      } else if (state.currentPage === 'guide') {
+        container.innerHTML = renderGuideView();
+      }
+    }
+
+    // Inicialização ao carregar
+    window.addEventListener('DOMContentLoaded', () => {
+      render();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+import { describe, expect, it } from 'vitest';
+import { ManageComparisonUseCase } from '../../application/useCases/ManageComparisonUseCase';
+import { RankPerfumesUseCase } from '../../application/useCases/RankPerfumesUseCase';
+import type { IComparisonStorage } from '../../domain/repositories/ComparisonStorage';
+import { WeightedAccordCompatibilityScorer } from '../../domain/services/CompatibilityScorer';
+import { PERFUMES_CATALOG } from '../../infrastructure/data/perfumesCatalog';
+
+class InMemoryComparisonStorage implements IComparisonStorage {
+  private ids: readonly string[] = [];
+
+  loadIds(): readonly string[] {
+    return this.ids;
+  }
+
+  saveIds(ids: readonly string[]): void {
+    this.ids = [...ids];
+  }
+}
+
+describe('WeightedAccordCompatibilityScorer', () => {
+  const scorer = new WeightedAccordCompatibilityScorer();
+
+  it('returns neutral 100% score when no accord filters are active', () => {
+    const result = scorer.score(PERFUMES_CATALOG[0], []);
+    expect(result.score).toBe(100);
+    expect(result.tier).toBe('neutral');
+  });
+
+  it('ranks a vanilla-dominant perfume higher when vanilla is requested at high intensity', () => {
+    const libre = PERFUMES_CATALOG.find((item) => item.id === 'libre-intense')!;
+    const ckOne = PERFUMES_CATALOG.find((item) => item.id === 'ck-one')!;
+
+    const libreScore = scorer.score(libre, [{ name: 'baunilha', intensity: 95 }]);
+    const ckOneScore = scorer.score(ckOne, [{ name: 'baunilha', intensity: 95 }]);
+
+    expect(libreScore.score).toBeGreaterThan(ckOneScore.score);
+    expect(libreScore.tier).toBe('high');
+  });
+});
+
+describe('RankPerfumesUseCase', () => {
+  const useCase = new RankPerfumesUseCase(new WeightedAccordCompatibilityScorer());
+
+  it('has 85 unique perfumes with valid local bottle PNG paths or explicit empty fallback and valid cross-links', () => {
+    expect(PERFUMES_CATALOG).toHaveLength(85);
+    const ids = new Set(PERFUMES_CATALOG.map((item) => item.id));
+    expect(ids.size).toBe(85);
+    expect(
+      PERFUMES_CATALOG.every(
+        (item) => item.imageUrl === '' || item.imageUrl === `/images/perfumes/${item.id}.png`,
+      ),
+    ).toBe(true);
+
+    for (const perfume of PERFUMES_CATALOG) {
+      if (perfume.buyingGuide.original.linkedPerfumeId) {
+        expect(ids.has(perfume.buyingGuide.original.linkedPerfumeId)).toBe(true);
+      }
+      for (const item of perfume.buyingGuide.similares) {
+        if (item.linkedPerfumeId) {
+          expect(ids.has(item.linkedPerfumeId)).toBe(true);
+        }
+      }
+      for (const item of perfume.buyingGuide.inspirados) {
+        if (item.linkedPerfumeId) {
+          expect(ids.has(item.linkedPerfumeId)).toBe(true);
+        }
+      }
+    }
+  });
+
+  it('includes full Malbec and Turma da Mônica lines alongside expanded national and international brands', () => {
+    const malbecLine = PERFUMES_CATALOG.filter((item) => item.line === 'Malbec');
+    expect(malbecLine.length).toBeGreaterThanOrEqual(10);
+    expect(malbecLine.some((item) => item.id === 'malbec-tradicional')).toBe(true);
+    expect(malbecLine.some((item) => item.id === 'malbec-black')).toBe(true);
+    expect(malbecLine.some((item) => item.id === 'malbec-gold')).toBe(true);
+    expect(malbecLine.some((item) => item.id === 'malbec-club-intenso')).toBe(true);
+
+    const monicaLine = PERFUMES_CATALOG.filter((item) => item.line === 'Turma da Mônica');
+    expect(monicaLine.length).toBeGreaterThanOrEqual(7);
+    expect(monicaLine.some((item) => item.id === 'monica-jequiti')).toBe(true);
+    expect(monicaLine.some((item) => item.id === 'magali-jequiti')).toBe(true);
+    expect(monicaLine.some((item) => item.id === 'cascao-jequiti')).toBe(true);
+    expect(monicaLine.some((item) => item.id === 'cebolinha-jequiti')).toBe(true);
+    expect(monicaLine.some((item) => item.id === 'chico-bento-jequiti')).toBe(true);
+    expect(monicaLine.some((item) => item.id === 'milena-jequiti')).toBe(true);
+    expect(monicaLine.some((item) => item.id === 'bidu-jequiti')).toBe(true);
+  });
+
+  it('filters by category, origin, brand, line search, concentrationType, occasion, and accent-insensitive note query', () => {
+    const inspirados = useCase.execute(PERFUMES_CATALOG, {
+      searchQuery: '',
+      category: 'Inspirado',
+      origin: 'todas',
+      brand: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(inspirados.length).toBeGreaterThan(0);
+    expect(inspirados.every((entry) => entry.perfume.category === 'Inspirado')).toBe(true);
+
+    const nacionais = useCase.execute(PERFUMES_CATALOG, {
+      searchQuery: '',
+      category: 'todos',
+      origin: 'Nacional',
+      brand: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(nacionais.length).toBe(58);
+    expect(nacionais.every((entry) => entry.perfume.origin === 'Nacional')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Avon')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'O Boticário')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Natura')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Jequiti')).toBe(true);
+
+    const byBrandBoticario = useCase.execute(PERFUMES_CATALOG, {
+      searchQuery: '',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'O Boticário',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(byBrandBoticario.length).toBeGreaterThanOrEqual(20);
+    expect(byBrandBoticario.every((entry) => entry.perfume.brand === 'O Boticário')).toBe(true);
+
+    const byLineQuery = useCase.execute(PERFUMES_CATALOG, {
+      searchQuery: 'Turma da Monica',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(byLineQuery).toHaveLength(7);
+
+    const bodySplashes = useCase.execute(PERFUMES_CATALOG, {
+      searchQuery: '',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'todas',
+      concentrationType: 'Body Splash',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(bodySplashes).toHaveLength(5);
+    expect(bodySplashes.every((entry) => entry.perfume.concentrationType === 'Body Splash')).toBe(
+      true,
+    );
+
+    const byNote = useCase.execute(PERFUMES_CATALOG, {
+      searchQuery: 'iris',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'todas',
+      concentrationType: 'todas',
+      occasion: 'Noite',
+      accordFilters: [],
+    });
+    expect(byNote.some((entry) => entry.perfume.id === 'la-vie-est-belle')).toBe(true);
+  });
+});
+
+describe('ManageComparisonUseCase', () => {
+  it('toggles perfumes and enforces the 3-item comparison limit', () => {
+    const storage = new InMemoryComparisonStorage();
+    const useCase = new ManageComparisonUseCase(storage);
+
+    const first = useCase.toggle([], 'a');
+    expect(first.status).toBe('added');
+
+    const second = useCase.toggle(first.ids, 'b');
+    const third = useCase.toggle(second.ids, 'c');
+    expect(third.ids).toEqual(['a', 'b', 'c']);
+
+    const fourth = useCase.toggle(third.ids, 'd');
+    expect(fourth.status).toBe('limit-reached');
+    expect(fourth.ids).toEqual(['a', 'b', 'c']);
+
+    const removed = useCase.toggle(third.ids, 'b');
+    expect(removed.status).toBe('removed');
+    expect(removed.ids).toEqual(['a', 'c']);
+  });
+});

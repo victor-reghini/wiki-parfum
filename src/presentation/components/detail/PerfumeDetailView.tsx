@@ -1,0 +1,583 @@
+import type { Perfume } from '../../../domain/entities/Perfume';
+import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
+import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
+import {
+  CheckIcon,
+  CompareScaleIcon,
+  ExternalLinkIcon,
+  SeasonIcon,
+  SlidersIcon,
+} from '../icons/AtelierIcons';
+
+interface PerfumeDetailViewProps {
+  readonly perfume: Perfume;
+  readonly allPerfumes: readonly Perfume[];
+  readonly isInComparison: boolean;
+  readonly onBackToCatalog: () => void;
+  readonly onSelectPerfume: (perfumeId: string) => void;
+  readonly onSearchByAccords: (perfume: Perfume) => void;
+  readonly onToggleCompare: (perfumeId: string) => void;
+  readonly onOpenComparison: () => void;
+}
+
+function buildSearchUrl(query: string): string {
+  return `https://www.google.com/search?q=${encodeURIComponent(query)}`;
+}
+
+export function PerfumeDetailView({
+  perfume,
+  allPerfumes,
+  isInComparison,
+  onBackToCatalog,
+  onSelectPerfume,
+  onSearchByAccords,
+  onToggleCompare,
+  onOpenComparison,
+}: PerfumeDetailViewProps) {
+  const lineSiblings = perfume.line
+    ? allPerfumes.filter((item) => item.line === perfume.line && item.id !== perfume.id)
+    : [];
+
+  const climateEntries: readonly {
+    key: 'primavera' | 'verao' | 'outono' | 'inverno' | 'dia' | 'noite';
+    label: string;
+    value: number;
+  }[] = [
+    { key: 'primavera', label: 'Primavera', value: perfume.climateStats.primavera },
+    { key: 'verao', label: 'Verão', value: perfume.climateStats.verao },
+    { key: 'outono', label: 'Outono', value: perfume.climateStats.outono },
+    { key: 'inverno', label: 'Inverno', value: perfume.climateStats.inverno },
+    { key: 'dia', label: 'Uso Diurno', value: perfume.climateStats.dia },
+    { key: 'noite', label: 'Uso Noturno', value: perfume.climateStats.noite },
+  ];
+
+  return (
+    <div className="atelier-fade-in space-y-6 sm:space-y-8">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <button
+          type="button"
+          onClick={onBackToCatalog}
+          className="min-h-[44px] inline-flex items-center gap-2 px-3 py-2 -ml-3 rounded-xl text-xs font-semibold text-slate hover:text-charcoal hover:bg-sand transition"
+        >
+          <span aria-hidden="true">&larr;</span>
+          <span>Voltar ao catálogo</span>
+        </button>
+
+        <div className="flex items-center gap-2">
+          <label htmlFor="seletor-rapido-perfume" className="text-xs text-slate font-medium">
+            Trocar ficha:
+          </label>
+          <select
+            id="seletor-rapido-perfume"
+            value={perfume.id}
+            onChange={(event) => onSelectPerfume(event.target.value)}
+            className="min-h-[44px] max-w-[220px] sm:max-w-xs px-3 py-2 rounded-xl bg-white border border-hairline text-xs font-semibold text-charcoal focus:border-sage"
+          >
+            {allPerfumes.map((item) => (
+              <option key={item.id} value={item.id}>
+                {item.name} ({item.brand})
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+
+      <section className="bg-white rounded-3xl border border-hairline p-5 sm:p-7 lg:p-9">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-start">
+          <div className="lg:col-span-5 flex flex-col items-center text-center bg-alabaster rounded-3xl p-6 border border-hairline space-y-4">
+            <PerfumeBottleMedia perfume={perfume} size="lg" priority />
+
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-hairline text-xs text-charcoal font-medium">
+              <span
+                className="w-3.5 h-3.5 rounded-full border border-charcoal/20 shrink-0"
+                style={{ backgroundColor: perfume.bottleLiquidHex }}
+                aria-hidden="true"
+              />
+              <span>{perfume.bottleColorType}</span>
+            </div>
+
+            <div className="space-y-1 max-w-xs">
+              <p className="text-[11px] uppercase tracking-wider font-semibold text-gold-ink">
+                Leitura do Frasco e do Líquido
+              </p>
+              <p className="text-xs text-slate leading-relaxed">{perfume.bottleMeaning}</p>
+            </div>
+
+            <div className="w-full pt-3 border-t border-hairline grid grid-cols-2 gap-3 text-left text-xs">
+              <div>
+                <span className="text-[11px] text-slate block">Perfumista</span>
+                <strong className="text-charcoal font-semibold">{perfume.perfumer}</strong>
+              </div>
+              <div>
+                <span className="text-[11px] text-slate block">Perfil e Ano</span>
+                <strong className="text-charcoal font-semibold">
+                  {perfume.year ? `${perfume.audience}, ${perfume.year}` : perfume.audience}
+                </strong>
+              </div>
+              <div>
+                <span className="text-[11px] text-slate block">Origem</span>
+                <strong className="text-charcoal font-semibold">
+                  {perfume.origin}, {perfume.country}
+                </strong>
+              </div>
+              <div>
+                <span className="text-[11px] text-slate block">Volumes</span>
+                <strong className="text-charcoal font-semibold">{perfume.volumeOptions}</strong>
+              </div>
+            </div>
+          </div>
+
+          <div className="lg:col-span-7 space-y-5">
+            <div className="space-y-2">
+              <div className="flex flex-wrap items-center gap-2 text-xs">
+                <span className="uppercase tracking-[0.14em] text-sage font-bold">{perfume.brand}</span>
+                <span className="text-slate" aria-hidden="true">/</span>
+                <span className="text-slate font-medium">{perfume.olfactoryFamily}</span>
+                <span className="px-2.5 py-0.5 rounded-md bg-sand text-charcoal font-semibold">
+                  {perfume.category}
+                </span>
+                {perfume.line && (
+                  <span className="px-2.5 py-0.5 rounded-md bg-sage/12 text-sage font-semibold">
+                    Linha {perfume.line}
+                  </span>
+                )}
+                <span className="px-2.5 py-0.5 rounded-md bg-alabaster border border-hairline text-slate font-semibold">
+                  {perfume.concentration}
+                </span>
+              </div>
+
+              <h1 className="font-serif text-[clamp(2rem,4vw,2.75rem)] font-semibold text-charcoal leading-tight">
+                {perfume.name}
+              </h1>
+
+              <p className="text-sm text-slate leading-relaxed">{perfume.summary}</p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div className="bg-alabaster rounded-2xl p-3.5 border border-hairline">
+                <span className="text-[11px] uppercase tracking-wider text-slate block">Concentração</span>
+                <strong className="text-xs sm:text-sm font-semibold text-charcoal mt-0.5 block">
+                  {perfume.concentrationShort}
+                </strong>
+              </div>
+              <div className="bg-alabaster rounded-2xl p-3.5 border border-hairline">
+                <span className="text-[11px] uppercase tracking-wider text-slate block">Fixação Média</span>
+                <strong className="text-xs sm:text-sm font-semibold text-charcoal mt-0.5 block">
+                  {perfume.longevityHours}
+                </strong>
+              </div>
+              <div className="bg-alabaster rounded-2xl p-3.5 border border-hairline">
+                <span className="text-[11px] uppercase tracking-wider text-slate block">Projeção</span>
+                <strong className="text-xs sm:text-sm font-semibold text-charcoal mt-0.5 block">
+                  {perfume.projection}
+                </strong>
+              </div>
+            </div>
+
+            <div className="pt-1 space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-xs font-bold uppercase tracking-wider text-charcoal">
+                  Principais Acordes
+                </h2>
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => onSearchByAccords(perfume)}
+                    className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
+                  >
+                    <SlidersIcon className="w-3.5 h-3.5" />
+                    <span>Buscar por estes acordes</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onToggleCompare(perfume.id)}
+                    aria-pressed={isInComparison}
+                    className={`min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border transition ${
+                      isInComparison
+                        ? 'bg-sand text-charcoal border-sage'
+                        : 'bg-alabaster text-charcoal border-hairline hover:bg-sand'
+                    }`}
+                  >
+                    {isInComparison ? (
+                      <>
+                        <CheckIcon className="w-3.5 h-3.5 text-sage" />
+                        <span>Salvo no comparador</span>
+                      </>
+                    ) : (
+                      <>
+                        <CompareScaleIcon className="w-3.5 h-3.5 text-sage" />
+                        <span>Comparar</span>
+                      </>
+                    )}
+                  </button>
+                </div>
+              </div>
+
+              <div className="space-y-2">
+                {perfume.accords.map((accord) => {
+                  const palette = ACCORD_PALETTE[accord.name];
+                  return (
+                    <div
+                      key={accord.name}
+                      className="w-full bg-alabaster rounded-lg overflow-hidden h-8 flex items-center"
+                    >
+                      <div
+                        style={{
+                          width: `${accord.pct}%`,
+                          backgroundColor: palette.bg,
+                          color: palette.text,
+                        }}
+                        className="h-full rounded-r-lg px-3 flex items-center justify-between gap-2 text-xs font-semibold capitalize transition-all duration-300"
+                      >
+                        <span className="truncate">{accord.name}</span>
+                        <span className="text-[11px] tabular-nums shrink-0">{accord.pct}%</span>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6">
+        <section className="lg:col-span-6 bg-white rounded-3xl border border-hairline p-5 sm:p-6 space-y-5">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.14em] text-sage font-bold">Estrutura Olfativa</p>
+            <h2 className="font-serif text-2xl font-semibold text-charcoal mt-0.5">Pirâmide de Notas</h2>
+            {perfume.isPartialSheet && (
+              <p className="text-xs text-slate mt-1.5 bg-alabaster border border-hairline rounded-xl px-3 py-2">
+                Ficha resumida: as notas abaixo refletem apenas o que é divulgado oficialmente pela marca, sem preenchimento estimado.
+              </p>
+            )}
+          </div>
+
+          <div className="space-y-3.5">
+            <PyramidCard title="1. Notas de Topo (Saída)" duration="5 a 20 min" notes={perfume.pyramid.topo} />
+            <PyramidCard
+              title="2. Notas de Coração (Corpo)"
+              duration="20 min a 4h"
+              notes={perfume.pyramid.coracao}
+            />
+            <PyramidCard title="3. Notas de Fundo (Base)" duration="4h a 12h+" notes={perfume.pyramid.fundo} />
+          </div>
+        </section>
+
+        <section className="lg:col-span-6 bg-white rounded-3xl border border-hairline p-5 sm:p-6 flex flex-col justify-between gap-5">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.14em] text-sage font-bold">Clima e Momento</p>
+            <h2 className="font-serif text-2xl font-semibold text-charcoal mt-0.5">Quando Usar</h2>
+            <p className="text-xs text-slate mt-1">
+              Adequação estimada pela volatilidade das notas e pela concentração de essência.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 gap-3">
+            {climateEntries.map((entry) => (
+              <div key={entry.key} className="bg-alabaster rounded-2xl p-3.5 border border-hairline">
+                <div className="flex items-center justify-between gap-1 text-xs mb-2">
+                  <span className="inline-flex items-center gap-1.5 font-semibold text-charcoal">
+                    <SeasonIcon kind={entry.key} className="w-3.5 h-3.5 text-sage shrink-0" />
+                    <span>{entry.label}</span>
+                  </span>
+                  <span className="text-slate font-semibold tabular-nums">{entry.value}%</span>
+                </div>
+                <div className="w-full h-2 bg-hairline rounded-full overflow-hidden">
+                  <div
+                    className="h-full bg-sage rounded-full transition-all duration-300"
+                    style={{ width: `${entry.value}%` }}
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="pt-3 border-t border-hairline flex flex-wrap items-center gap-2">
+            <span className="text-xs font-semibold text-slate mr-1">Ocasiões recomendadas:</span>
+            {perfume.occasions.map((occasion) => (
+              <span
+                key={occasion}
+                className="px-3 py-1 rounded-lg bg-sand text-charcoal text-xs font-medium"
+              >
+                {occasion}
+              </span>
+            ))}
+          </div>
+        </section>
+      </div>
+
+      {lineSiblings.length > 0 && (
+        <section
+          aria-label={`Outros perfumes da linha ${perfume.line}`}
+          className="bg-white rounded-3xl border border-hairline p-5 sm:p-7 space-y-4"
+        >
+          <div className="flex flex-wrap items-end justify-between gap-2">
+            <div>
+              <p className="text-[11px] uppercase tracking-[0.14em] text-sage font-bold">
+                Coleção e Variações
+              </p>
+              <h2 className="font-serif text-2xl font-semibold text-charcoal mt-0.5">
+                Outros perfumes da linha {perfume.line}
+              </h2>
+            </div>
+            <span className="text-xs font-medium text-slate">
+              {lineSiblings.length}{' '}
+              {lineSiblings.length === 1 ? 'variação catalogada' : 'variações catalogadas'}
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {lineSiblings.map((sibling) => (
+              <button
+                key={sibling.id}
+                type="button"
+                onClick={() => onSelectPerfume(sibling.id)}
+                className="min-h-[44px] text-left bg-alabaster hover:bg-sand rounded-2xl p-3.5 border border-hairline transition flex items-center gap-3"
+              >
+                <div className="w-12 h-16 shrink-0 flex items-center justify-center bg-white rounded-xl border border-hairline p-1">
+                  <PerfumeBottleMedia perfume={sibling} size="sm" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <strong className="text-sm font-semibold text-charcoal block truncate">
+                    {sibling.name}
+                  </strong>
+                  <span className="text-[11px] text-slate block truncate">
+                    {sibling.olfactoryFamily}
+                  </span>
+                  <span className="text-[11px] font-semibold text-sage block mt-0.5">
+                    {sibling.concentrationShort}
+                    {sibling.year ? ` (${sibling.year})` : ''}
+                  </span>
+                </div>
+              </button>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="bg-white rounded-3xl border border-hairline p-5 sm:p-7 space-y-6">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.14em] text-gold-ink font-bold">
+              Recomendações de Compra
+            </p>
+            <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-charcoal mt-0.5">
+              Original, Similares e Inspirados
+            </h2>
+            <p className="text-xs sm:text-sm text-slate mt-1">
+              Compare a versão original com alternativas da mesma família olfativa e contratipos nacionais. Valores são faixas médias de referência no Brasil.
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onClick={onOpenComparison}
+            className="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sand hover:bg-hairline border border-hairline text-xs font-semibold text-charcoal transition"
+          >
+            <CompareScaleIcon className="w-4 h-4 text-sage" />
+            <span>Abrir mesa comparadora</span>
+          </button>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <div className="rounded-2xl bg-alabaster border border-gold/70 p-5 flex flex-col justify-between gap-5">
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="text-[11px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-sand text-gold-ink border border-gold/50">
+                  Versão Original
+                </span>
+                <span className="text-xs font-semibold text-charcoal">
+                  {perfume.buyingGuide.original.priceRange}
+                </span>
+              </div>
+
+              <div>
+                <h3 className="font-serif text-xl font-semibold text-charcoal">
+                  {perfume.buyingGuide.original.name}
+                </h3>
+                <p className="text-xs text-sage font-semibold mt-0.5">
+                  {perfume.buyingGuide.original.brand}
+                </p>
+              </div>
+
+              <p className="text-xs text-slate leading-relaxed">{perfume.buyingGuide.original.note}</p>
+              <p className="text-[11px] text-slate">
+                <strong className="text-charcoal">Onde encontrar:</strong>{' '}
+                {perfume.buyingGuide.original.stores}
+              </p>
+            </div>
+
+            <div className="space-y-2">
+              {perfume.buyingGuide.original.linkedPerfumeId && (
+                <button
+                  type="button"
+                  onClick={() => onSelectPerfume(perfume.buyingGuide.original.linkedPerfumeId!)}
+                  className="w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-white hover:bg-sand border border-hairline text-charcoal text-xs font-semibold transition"
+                >
+                  Ver ficha da versão original
+                </button>
+              )}
+              <a
+                href={buildSearchUrl(perfume.buyingGuide.original.searchQuery)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full min-h-[44px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-charcoal hover:bg-charcoal/90 text-white text-xs font-semibold transition"
+              >
+                <span>Pesquisar ofertas online</span>
+                <ExternalLinkIcon className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+
+          <div className="rounded-2xl bg-alabaster border border-hairline p-5 flex flex-col justify-between gap-4">
+            <div className="space-y-3.5">
+              <span className="inline-block text-[11px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-sage/15 text-sage">
+                Similares (Mesma Proposta)
+              </span>
+
+              {perfume.buyingGuide.similares.length === 0 ? (
+                <p className="text-xs text-slate leading-relaxed bg-white rounded-xl p-4 border border-hairline">
+                  Nenhum similar direto catalogado ainda para esta fragrância.
+                </p>
+              ) : (
+                perfume.buyingGuide.similares.map((similar) => (
+                <div
+                  key={`${similar.brand}-${similar.name}`}
+                  className="bg-white rounded-xl p-4 border border-hairline space-y-2"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <div>
+                      <strong className="text-sm font-semibold text-charcoal block">
+                        {similar.name}
+                      </strong>
+                      <span className="text-xs text-slate">{similar.brand}</span>
+                    </div>
+                    <span className="text-xs font-semibold text-charcoal shrink-0">
+                      {similar.priceRange}
+                    </span>
+                  </div>
+                  <span className="inline-block text-[11px] font-semibold text-sage">
+                    {similar.similarityLabel}
+                  </span>
+                  <p className="text-xs text-slate leading-relaxed">{similar.description}</p>
+                  <div className="flex flex-wrap items-center gap-2 pt-1">
+                    {similar.linkedPerfumeId && (
+                      <button
+                        type="button"
+                        onClick={() => onSelectPerfume(similar.linkedPerfumeId!)}
+                        className="min-h-[40px] px-3 py-1.5 rounded-lg bg-sand hover:bg-hairline text-charcoal text-xs font-semibold transition"
+                      >
+                        Abrir ficha
+                      </button>
+                    )}
+                    <a
+                      href={buildSearchUrl(similar.searchQuery)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="min-h-[40px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-hairline bg-alabaster hover:bg-sand text-charcoal text-xs font-semibold transition"
+                    >
+                      <span>Pesquisar preço</span>
+                      <ExternalLinkIcon className="w-3 h-3" />
+                    </a>
+                  </div>
+                </div>
+              ))
+              )}
+            </div>
+          </div>
+
+          <div className="rounded-2xl bg-alabaster border border-hairline p-5 flex flex-col justify-between gap-4">
+            <div className="space-y-3.5">
+              <span className="inline-block text-[11px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-sand text-charcoal border border-hairline">
+                Inspirados / Contratipos
+              </span>
+
+              {perfume.buyingGuide.inspirados.length === 0 ? (
+                <p className="text-xs text-slate leading-relaxed bg-white rounded-xl p-4 border border-hairline">
+                  Sem contratipos diretos catalogados (fragrância autoral ou já acessível).
+                </p>
+              ) : (
+                perfume.buyingGuide.inspirados.map((inspired) => (
+                <div
+                  key={`${inspired.brand}-${inspired.name}`}
+                  className="bg-white rounded-xl p-4 border border-hairline space-y-2"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <div>
+                      <strong className="text-sm font-semibold text-charcoal block">
+                        {inspired.name}
+                      </strong>
+                      <span className="text-xs text-slate">{inspired.brand}</span>
+                    </div>
+                    <span className="text-xs font-semibold text-charcoal shrink-0">
+                      {inspired.priceRange}
+                    </span>
+                  </div>
+                  <span className="inline-block text-[11px] font-semibold text-gold-ink">
+                    {inspired.similarityLabel}
+                  </span>
+                  <p className="text-xs text-slate leading-relaxed">{inspired.description}</p>
+                  <div className="flex flex-wrap items-center gap-2 pt-1">
+                    {inspired.linkedPerfumeId && (
+                      <button
+                        type="button"
+                        onClick={() => onSelectPerfume(inspired.linkedPerfumeId!)}
+                        className="min-h-[40px] px-3 py-1.5 rounded-lg bg-sand hover:bg-hairline text-charcoal text-xs font-semibold transition"
+                      >
+                        Abrir ficha
+                      </button>
+                    )}
+                    <a
+                      href={buildSearchUrl(inspired.searchQuery)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="min-h-[40px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
+                    >
+                      <span>Pesquisar contratipo</span>
+                      <ExternalLinkIcon className="w-3 h-3" />
+                    </a>
+                  </div>
+                </div>
+              ))
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+function PyramidCard({
+  title,
+  duration,
+  notes,
+}: {
+  readonly title: string;
+  readonly duration: string;
+  readonly notes: readonly string[];
+}) {
+  return (
+    <div className="bg-alabaster rounded-2xl p-4 border border-hairline space-y-2.5">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h3 className="text-xs font-bold text-charcoal">{title}</h3>
+        <span className="text-[11px] font-medium text-slate">{duration}</span>
+      </div>
+      {notes.length === 0 ? (
+        <p className="text-xs text-slate italic">Não detalhado oficialmente pela marca.</p>
+      ) : (
+        <div className="flex flex-wrap gap-1.5">
+          {notes.map((note) => (
+            <span
+              key={note}
+              className="px-3 py-1 rounded-full bg-white border border-hairline text-xs text-charcoal font-medium"
+            >
+              {note}
+            </span>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
