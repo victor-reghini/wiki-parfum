@@ -6,6 +6,8 @@ import { NATURA_PERFUMES } from './collections/naturaPerfumes';
 import { OTHER_NATIONAL_PERFUMES } from './collections/otherNationalPerfumes';
 import { TURMA_DA_MONICA_PERFUMES } from './collections/turmaDaMonicaLine';
 import { BRAZILIAN_HOUSES_EXPANSION } from './collections/brazilianHousesExpansion';
+import { EXISTING_BRAZILIAN_EXPANSION } from './collections/existingBrazilianExpansion';
+import { NEW_BRAZILIAN_BRANDS_PERFUMES } from './collections/newBrazilianBrandsPerfumes';
 
 export const NATIONAL_PERFUMES: readonly Perfume[] = [
   ...MALBEC_LINE_PERFUMES,
@@ -15,4 +17,6 @@ export const NATIONAL_PERFUMES: readonly Perfume[] = [
   ...AVON_PERFUMES,
   ...OTHER_NATIONAL_PERFUMES,
   ...BRAZILIAN_HOUSES_EXPANSION,
+  ...NEW_BRAZILIAN_BRANDS_PERFUMES,
+  ...EXISTING_BRAZILIAN_EXPANSION,
 ];

@@ -41,20 +41,24 @@ describe('WeightedAccordCompatibilityScorer', () => {
 describe('RankPerfumesUseCase', () => {
   const useCase = new RankPerfumesUseCase(new WeightedAccordCompatibilityScorer());
 
-  it('has 140 unique perfumes with valid local bottle PNG paths or explicit empty fallback and valid cross-links', () => {
-    expect(PERFUMES_CATALOG).toHaveLength(140);
+  it('has 190 unique perfumes with valid local bottle PNG paths or explicit empty fallback and valid cross-links', () => {
+    expect(PERFUMES_CATALOG).toHaveLength(190);
     const ids = new Set(PERFUMES_CATALOG.map((item) => item.id));
-    expect(ids.size).toBe(140);
+    expect(ids.size).toBe(190);
     const brands = new Set(PERFUMES_CATALOG.map((item) => item.brand));
-    expect(brands.size).toBeGreaterThanOrEqual(35);
+    expect(brands.size).toBeGreaterThanOrEqual(50);
     expect(ids.has('scandal-le-parfum')).toBe(true);
     expect(ids.has('the-blend-amber-saffron')).toBe(true);
     expect(ids.has('granado-menta-alecrim')).toBe(true);
     expect(ids.has('sabah-al-ward')).toBe(true);
-    expect(ids.has('chanel-n5-edp')).toBe(true);
-    expect(ids.has('pdm-layton')).toBe(true);
-    expect(ids.has('tom-ford-tobacco-vanille')).toBe(true);
-    expect(ids.has('versace-eros-edt')).toBe(true);
+    expect(ids.has('conde-tabac-dor')).toBe(true);
+    expect(ids.has('sapientiae-estelar')).toBe(true);
+    expect(ids.has('amberfig-cafe-massoia')).toBe(true);
+    expect(ids.has('avatim-gigi')).toBe(true);
+    expect(ids.has('oui-scapin-245')).toBe(true);
+    expect(ids.has('dior-jadore-edp')).toBe(true);
+    expect(ids.has('lancome-idole-edp')).toBe(true);
+    expect(ids.has('armani-si-edp')).toBe(true);
     expect(
       PERFUMES_CATALOG.every(
         (item) => item.imageUrl === '' || item.imageUrl === `/images/perfumes/${item.id}.png`,
@@ -137,7 +141,7 @@ describe('RankPerfumesUseCase', () => {
       occasion: 'todas',
       accordFilters: [],
     });
-    expect(nacionais.length).toBe(67);
+    expect(nacionais.length).toBe(103);
     expect(nacionais.every((entry) => entry.perfume.origin === 'Nacional')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'Avon')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'O Boticário')).toBe(true);
@@ -146,6 +150,16 @@ describe('RankPerfumesUseCase', () => {
     expect(nacionais.some((entry) => entry.perfume.brand === 'Phebo')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'Mahogany')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'WePink')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Condé Parfum')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Sapientiae Niche')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Amberfig')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Avatim')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === "L'Occitane au Brésil")).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Hinode')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'O.U.i Paris')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Água de Cheiro')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Giovanna Baby')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Thera Cosméticos')).toBe(true);
 
     const byBrandBoticario = useCase.execute(PERFUMES_CATALOG, {
       searchQuery: '',

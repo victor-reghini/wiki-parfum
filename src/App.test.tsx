@@ -94,7 +94,7 @@ describe('Wiki Parfum interactive flows', () => {
 
     // Test pagination expansion
     await user.click(screen.getByRole('button', { name: /Mostrar mais fragrâncias/i }));
-    expect(screen.getByText(/Exibindo 48 de 140 fragrâncias/i)).toBeTruthy();
+    expect(screen.getByText(/Exibindo 48 de 190 fragrâncias/i)).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: 'Inspirados' }));
     expect(screen.getByText('Tropical Drink')).toBeTruthy();
