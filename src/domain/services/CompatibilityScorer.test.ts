@@ -42,11 +42,11 @@ describe('RankPerfumesUseCase', () => {
   const useCase = new RankPerfumesUseCase(new WeightedAccordCompatibilityScorer());
 
   it('has 282 unique perfumes with valid local bottle PNG paths or explicit empty fallback and valid cross-links', () => {
-    expect(PERFUMES_CATALOG).toHaveLength(282);
+    expect(PERFUMES_CATALOG).toHaveLength(321);
     const ids = new Set(PERFUMES_CATALOG.map((item) => item.id));
-    expect(ids.size).toBe(282);
+    expect(ids.size).toBe(321);
     const brands = new Set(PERFUMES_CATALOG.map((item) => item.brand));
-    expect(brands.size).toBeGreaterThanOrEqual(50);
+    expect(brands.size).toBeGreaterThanOrEqual(55);
     expect(ids.has('scandal-le-parfum')).toBe(true);
     expect(ids.has('the-blend-amber-saffron')).toBe(true);
     expect(ids.has('granado-menta-alecrim')).toBe(true);
@@ -159,7 +159,7 @@ describe('RankPerfumesUseCase', () => {
       occasion: 'todas',
       accordFilters: [],
     });
-    expect(nacionais.length).toBe(195);
+    expect(nacionais.length).toBe(234);
     expect(nacionais.every((entry) => entry.perfume.origin === 'Nacional')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'Avon')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'O Boticário')).toBe(true);
@@ -178,6 +178,14 @@ describe('RankPerfumesUseCase', () => {
     expect(nacionais.some((entry) => entry.perfume.brand === 'Água de Cheiro')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'Giovanna Baby')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'Thera Cosméticos')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'LAB 8')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'AF Beauty')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Gávea Perfumes')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Amyi')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Tânia Bulhões')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Sacratu')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'In The Box Perfumes')).toBe(true);
+    expect(nacionais.some((entry) => entry.perfume.brand === 'Nuancielo')).toBe(true);
 
     const byBrandBoticario = useCase.execute(PERFUMES_CATALOG, {
       searchQuery: '',
