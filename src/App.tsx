@@ -1,6 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { AccordWeight, Perfume, PerfumeCategory } from './domain/entities/Perfume';
 import { appDependencies } from './infrastructure/di/container';
+import {
+  parseRouteFromSearch,
+  pushBrowserRoute,
+} from './infrastructure/navigation/urlNavigation';
 import { CatalogView } from './presentation/components/catalog/CatalogView';
 import { ComparisonModal } from './presentation/components/compare/ComparisonModal';
 import { PerfumeDetailView } from './presentation/components/detail/PerfumeDetailView';
@@ -18,11 +22,19 @@ export function App() {
   const comparison = useComparison(appDependencies);
   const quiz = useOlfactoryQuiz(appDependencies);
 
-  const [currentPage, setCurrentPage] = useState<AppPage>('catalog');
-  const [selectedPerfumeId, setSelectedPerfumeId] = useState<string>('le-beau-paradise-garden');
+  const initialRouteRef = useRef(
+    parseRouteFromSearch(typeof window !== 'undefined' ? window.location.search : ''),
+  );
+  const initialRoute = initialRouteRef.current;
+
+  const [currentPage, setCurrentPage] = useState<AppPage>(initialRoute.page);
+  const [selectedPerfumeId, setSelectedPerfumeId] = useState<string>(
+    initialRoute.page === 'detail' ? initialRoute.perfumeId : 'le-beau-paradise-garden',
+  );
   const [isComparisonOpen, setIsComparisonOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const toastTimerRef = useRef<number | null>(null);
+  const didApplyInitialFiltersRef = useRef(false);
 
   const showToast = useCallback((message: string) => {
     setToastMessage(message);
@@ -46,21 +58,108 @@ export function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
+  useEffect(() => {
+    if (didApplyInitialFiltersRef.current) return;
+    didApplyInitialFiltersRef.current = true;
+    const route = initialRouteRef.current;
+    if (route.page === 'catalog' && route.brand) {
+      catalog.applyBrandAndLineFilter(route.brand, route.line);
+    }
+  }, [catalog]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return undefined;
+
+    const handlePopState = () => {
+      const route = parseRouteFromSearch(window.location.search);
+      if (route.page === 'detail') {
+        setSelectedPerfumeId(route.perfumeId);
+        setCurrentPage('detail');
+      } else if (route.page === 'catalog') {
+        setCurrentPage('catalog');
+        if (route.brand) {
+          catalog.applyBrandAndLineFilter(route.brand, route.line);
+        } else if (catalog.brandFilter !== 'todas' || catalog.lineFilter !== 'todas') {
+          catalog.setBrandFilter('todas');
+        }
+      } else {
+        setCurrentPage(route.page);
+      }
+      scrollToTop();
+    };
+
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, [
+    catalog.applyBrandAndLineFilter,
+    catalog.brandFilter,
+    catalog.lineFilter,
+    catalog.setBrandFilter,
+    scrollToTop,
+  ]);
+
   const navigateTo = useCallback(
     (page: AppPage) => {
-      setCurrentPage(page);
+      if (page === 'detail') {
+        const targetId =
+          selectedPerfumeId ||
+          catalog.rankedPerfumes[0]?.perfume.id ||
+          catalog.perfumes[0]?.id ||
+          'le-beau-paradise-garden';
+        setSelectedPerfumeId(targetId);
+        setCurrentPage('detail');
+        pushBrowserRoute({ page: 'detail', perfumeId: targetId });
+      } else if (page === 'catalog') {
+        setCurrentPage('catalog');
+        pushBrowserRoute({
+          page: 'catalog',
+          brand: catalog.brandFilter !== 'todas' ? catalog.brandFilter : undefined,
+          line: catalog.lineFilter !== 'todas' ? catalog.lineFilter : undefined,
+        });
+      } else {
+        setCurrentPage(page);
+        pushBrowserRoute({ page });
+      }
       scrollToTop();
     },
-    [scrollToTop],
+    [
+      catalog.brandFilter,
+      catalog.lineFilter,
+      catalog.perfumes,
+      catalog.rankedPerfumes,
+      scrollToTop,
+      selectedPerfumeId,
+    ],
   );
 
   const openPerfumeDetail = useCallback(
     (perfumeId: string) => {
       setSelectedPerfumeId(perfumeId);
       setCurrentPage('detail');
+      pushBrowserRoute({ page: 'detail', perfumeId });
       scrollToTop();
     },
     [scrollToTop],
+  );
+
+  const handleFilterByBrandFromBreadcrumb = useCallback(
+    (brand: string) => {
+      catalog.applyBrandAndLineFilter(brand);
+      setCurrentPage('catalog');
+      pushBrowserRoute({ page: 'catalog', brand });
+      scrollToTop();
+    },
+    [catalog, scrollToTop],
+  );
+
+  const handleFilterByLineFromBreadcrumb = useCallback(
+    (brand: string, line: string) => {
+      catalog.applyBrandAndLineFilter(brand, line);
+      setCurrentPage('catalog');
+      pushBrowserRoute({ page: 'catalog', brand, line });
+      scrollToTop();
+    },
+    [catalog, scrollToTop],
   );
 
   const handleToggleCompare = useCallback(
@@ -81,6 +180,7 @@ export function App() {
     (perfume: Perfume) => {
       catalog.loadFromPerfume(perfume);
       setCurrentPage('catalog');
+      pushBrowserRoute({ page: 'catalog' });
       scrollToTop();
       showToast(`Acordes ajustados conforme ${perfume.name}.`);
     },
@@ -92,6 +192,7 @@ export function App() {
       catalog.clearAllFilters();
       catalog.setCategoryFilter(category);
       setCurrentPage('catalog');
+      pushBrowserRoute({ page: 'catalog' });
       scrollToTop();
       showToast(`Catálogo filtrado por categoria: ${category}.`);
     },
@@ -102,6 +203,7 @@ export function App() {
     (accords: readonly AccordWeight[]) => {
       catalog.applyAccordWeights(accords, 'Seu Relatório do Quiz Olfativo');
       setCurrentPage('catalog');
+      pushBrowserRoute({ page: 'catalog' });
       scrollToTop();
       showToast('Catálogo ordenado pelos acordes do seu Quiz Olfativo.');
     },
@@ -115,6 +217,19 @@ export function App() {
       null
     );
   }, [catalog.perfumes, selectedPerfumeId]);
+
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    if (currentPage === 'detail' && selectedPerfume) {
+      document.title = `${selectedPerfume.name} - ${selectedPerfume.brand} | Wiki Parfum`;
+    } else if (currentPage === 'quiz') {
+      document.title = 'Quiz Olfativo | Wiki Parfum';
+    } else if (currentPage === 'guide') {
+      document.title = 'Guia da Perfumaria | Wiki Parfum';
+    } else {
+      document.title = 'Wiki Parfum - Enciclopédia e Curadoria de Perfumes';
+    }
+  }, [currentPage, selectedPerfume]);
 
   const comparedPerfumes = useMemo(() => {
     return comparison.comparisonIds
@@ -154,6 +269,7 @@ export function App() {
           onRemoveAccord={catalog.removeAccordFilter}
           onClearAll={() => {
             catalog.clearAllFilters();
+            pushBrowserRoute({ page: 'catalog' });
             showToast('Todos os filtros foram limpos.');
           }}
           onSearchChange={catalog.setSearchQuery}
@@ -206,7 +322,14 @@ export function App() {
           perfume={selectedPerfume}
           allPerfumes={catalog.perfumes}
           isInComparison={comparison.comparisonIds.includes(selectedPerfume.id)}
-          onBackToCatalog={() => navigateTo('catalog')}
+          onBackToCatalog={() => {
+            catalog.setBrandFilter('todas');
+            setCurrentPage('catalog');
+            pushBrowserRoute({ page: 'catalog' });
+            scrollToTop();
+          }}
+          onFilterByBrand={handleFilterByBrandFromBreadcrumb}
+          onFilterByLine={handleFilterByLineFromBreadcrumb}
           onSelectPerfume={openPerfumeDetail}
           onSearchByAccords={handleSearchByAccords}
           onToggleCompare={handleToggleCompare}

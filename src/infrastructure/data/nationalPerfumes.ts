@@ -8,6 +8,10 @@ import { TURMA_DA_MONICA_PERFUMES } from './collections/turmaDaMonicaLine';
 import { BRAZILIAN_HOUSES_EXPANSION } from './collections/brazilianHousesExpansion';
 import { EXISTING_BRAZILIAN_EXPANSION } from './collections/existingBrazilianExpansion';
 import { NEW_BRAZILIAN_BRANDS_PERFUMES } from './collections/newBrazilianBrandsPerfumes';
+import { AVATIM_EXPANSION_PERFUMES } from './collections/avatimExpansionPerfumes';
+import { AVON_EXPANSION_PERFUMES } from './collections/avonExpansionPerfumes';
+import { BRAZILIAN_CATALOG_DEPTH_EXPANSION } from './collections/brazilianCatalogDepthExpansion';
+import { BRAZILIAN_BOUTIQUE_EXPANSION } from './collections/brazilianBoutiqueExpansion';
 
 export const NATIONAL_PERFUMES: readonly Perfume[] = [
   ...MALBEC_LINE_PERFUMES,
@@ -19,4 +23,8 @@ export const NATIONAL_PERFUMES: readonly Perfume[] = [
   ...BRAZILIAN_HOUSES_EXPANSION,
   ...NEW_BRAZILIAN_BRANDS_PERFUMES,
   ...EXISTING_BRAZILIAN_EXPANSION,
+  ...AVATIM_EXPANSION_PERFUMES,
+  ...AVON_EXPANSION_PERFUMES,
+  ...BRAZILIAN_CATALOG_DEPTH_EXPANSION,
+  ...BRAZILIAN_BOUTIQUE_EXPANSION,
 ];

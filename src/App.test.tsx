@@ -22,6 +22,7 @@ async function selectAtelierFilter(
 describe('Wiki Parfum interactive flows', () => {
   beforeEach(() => {
     window.localStorage.clear();
+    window.history.replaceState(null, '', '/');
     window.scrollTo = vi.fn();
   });
 
@@ -33,8 +34,9 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Ranking de Compatibilidade Olfativa');
+    await screen.findByText('Catálogo Curado');
     expect(screen.getAllByText('Wiki Parfum').length).toBeGreaterThan(0);
+    expect(screen.queryByRole('button', { name: /Limpar filtros/i })).toBeNull();
 
     // Pagination is active with 85 perfumes
     expect(screen.getByRole('button', { name: /Mostrar mais fragrâncias/i })).toBeTruthy();
@@ -68,6 +70,10 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.queryByText('Miss Dior Eau de Parfum (2021)')).toBeNull();
     await user.click(screen.getByRole('button', { name: /Limpar filtro de marca/i }));
 
+    await user.click(screen.getByRole('button', { name: /Adicionar nota/i }));
+    await user.click(screen.getByRole('button', { name: '+ cítrico' }));
+    expect(await screen.findByText('Ranking de Compatibilidade Olfativa')).toBeTruthy();
+
     const citrusSlider = screen.getByLabelText('Intensidade desejada de cítrico');
     fireEvent.change(citrusSlider, { target: { value: '30' } });
     expect((citrusSlider as HTMLInputElement).value).toBe('30');
@@ -94,7 +100,7 @@ describe('Wiki Parfum interactive flows', () => {
 
     // Test pagination expansion
     await user.click(screen.getByRole('button', { name: /Mostrar mais fragrâncias/i }));
-    expect(screen.getByText(/Exibindo 48 de 190 fragrâncias/i)).toBeTruthy();
+    expect(screen.getByText(/Exibindo 48 de 282 fragrâncias/i)).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: 'Inspirados' }));
     expect(screen.getByText('Tropical Drink')).toBeTruthy();
@@ -111,7 +117,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Ranking de Compatibilidade Olfativa');
+    await screen.findByText('Catálogo Curado');
 
     const compareButtons = screen.getAllByRole('button', { name: /^Comparar$/i });
     await user.click(compareButtons[0]);
@@ -162,7 +168,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Ranking de Compatibilidade Olfativa');
+    await screen.findByText('Catálogo Curado');
 
     const mainNav = screen.getByRole('navigation', { name: 'Navegação principal' });
     await user.click(within(mainNav).getByRole('button', { name: 'Guia da Perfumaria' }));
@@ -191,7 +197,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Ranking de Compatibilidade Olfativa');
+    await screen.findByText('Catálogo Curado');
 
     const searchInput = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
     await user.type(searchInput, 'Bleu de Chanel');
@@ -208,12 +214,20 @@ describe('Wiki Parfum interactive flows', () => {
     );
     const comparisonDialog = screen.getByRole('dialog', { name: /Mesa Comparadora \(1\/3\)/i });
     expect(within(comparisonDialog).getByRole('img')).toBeTruthy();
+    expect(within(comparisonDialog).queryByText('Top 3 Acordes')).toBeNull();
+    expect(within(comparisonDialog).getByText('Acordes')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('cítrico 92%')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('amadeirado 88%')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('âmbar 80%')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('aromático 78%')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('especiado 72%')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('fresco 66%')).toBeTruthy();
     await user.keyboard('{Escape}');
 
     await user.click(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' }));
-    const detailImg = (await screen.findByAltText(
+    const [detailImg] = await screen.findAllByAltText(
       'Frasco do perfume Bleu de Chanel Eau de Parfum de Chanel',
-    )) as HTMLImageElement;
+    );
     expect(detailImg.getAttribute('src')).toBe('/images/perfumes/bleu-de-chanel-edp.png');
 
     fireEvent.error(detailImg);
@@ -226,7 +240,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Ranking de Compatibilidade Olfativa');
+    await screen.findByText('Catálogo Curado');
 
     await user.click(screen.getByRole('button', { name: 'Fazer Quiz Olfativo' }));
     expect(
@@ -278,5 +292,120 @@ describe('Wiki Parfum interactive flows', () => {
     await waitFor(() => {
       expect(screen.getByText(/Seu Relatório do Quiz Olfativo/i)).toBeTruthy();
     });
+  });
+
+  it('supports clicking anywhere on a perfume card, bottle images in buying suggestions, breadcrumb navigation, and URL history Back traversal', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await screen.findByText('Catálogo Curado');
+
+    const searchInput = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
+    await user.type(searchInput, 'Malbec Tradicional');
+
+    // Click Comparar without opening detail view
+    const compareBtn = screen.getByRole('button', { name: /^Comparar$/i });
+    await user.click(compareBtn);
+    expect(screen.queryByRole('navigation', { name: 'Navegação estrutural' })).toBeNull();
+
+    // Click inside card summary (outside the title button) to open detail via full-card click area
+    const summarySnippet = screen.getByText(/pioneiro no uso de álcool vínico envelhecido/i);
+    await user.click(summarySnippet);
+
+    // Wait for detail view + URL update
+    expect(await screen.findByRole('heading', { name: 'Malbec Tradicional' })).toBeTruthy();
+    expect(window.location.search).toBe('?perfume=malbec-tradicional');
+
+    // Verify breadcrumb structure (Catálogo > Marca > Linha > Modelo)
+    const breadcrumb = screen.getByRole('navigation', { name: 'Navegação estrutural' });
+    expect(within(breadcrumb).getByRole('button', { name: 'Catálogo' })).toBeTruthy();
+    expect(within(breadcrumb).getByRole('button', { name: 'O Boticário' })).toBeTruthy();
+    expect(within(breadcrumb).getByRole('button', { name: 'Malbec' })).toBeTruthy();
+    expect(within(breadcrumb).getByText('Malbec Tradicional')).toBeTruthy();
+
+    // Verify bottle images inside buyingGuide suggestions (Hero + Versão Original + Similares + Inspirados)
+    expect(
+      screen.getAllByAltText('Frasco do perfume Malbec Tradicional de O Boticário').length,
+    ).toBeGreaterThanOrEqual(2);
+    expect(
+      screen.getByAltText("Frasco do perfume Terre d'Hermès de Hermès"),
+    ).toBeTruthy();
+    expect(
+      screen.getAllByAltText('Frasco do perfume Malbec Club Intenso de O Boticário').length,
+    ).toBeGreaterThanOrEqual(1);
+
+    // Navigate to another perfume (Malbec Black) and verify multi-step URL history Back
+    const lineSection = screen.getByRole('region', { name: 'Outros perfumes da linha Malbec' });
+    await user.click(within(lineSection).getByRole('button', { name: /Malbec Black/i }));
+    expect(await screen.findByRole('heading', { name: 'Malbec Black' })).toBeTruthy();
+    expect(window.location.search).toBe('?perfume=malbec-black');
+
+    // Simulate browser Back: Malbec Black -> Malbec Tradicional
+    window.history.replaceState(null, '', '/?perfume=malbec-tradicional');
+    fireEvent(window, new PopStateEvent('popstate'));
+    expect(await screen.findByRole('heading', { name: 'Malbec Tradicional' })).toBeTruthy();
+
+    // Use Breadcrumb Line filter (Malbec) to jump back to filtered catalog
+    const crumbAfterBack = screen.getByRole('navigation', { name: 'Navegação estrutural' });
+    await user.click(within(crumbAfterBack).getByRole('button', { name: 'Malbec' }));
+    expect(await screen.findByText('Catálogo Curado')).toBeTruthy();
+    const lineSearchParams = new URLSearchParams(window.location.search);
+    expect(lineSearchParams.get('marca')).toBe('O Boticário');
+    expect(lineSearchParams.get('linha')).toBe('Malbec');
+    expect(screen.getByText('Malbec Pure Gold')).toBeTruthy();
+
+    // Simulate browser Back to Malbec Tradicional detail
+    window.history.replaceState(null, '', '/?perfume=malbec-tradicional');
+    fireEvent(window, new PopStateEvent('popstate'));
+    expect(await screen.findByRole('heading', { name: 'Malbec Tradicional' })).toBeTruthy();
+
+    // Test Breadcrumb Brand filter (O Boticário)
+    const crumbBrand = screen.getByRole('navigation', { name: 'Navegação estrutural' });
+    await user.click(within(crumbBrand).getByRole('button', { name: 'O Boticário' }));
+    expect(await screen.findByText('Catálogo Curado')).toBeTruthy();
+    const brandSearchParams = new URLSearchParams(window.location.search);
+    expect(brandSearchParams.get('marca')).toBe('O Boticário');
+    expect(brandSearchParams.get('linha')).toBeNull();
+  });
+
+  it('always starts with no active filters unless restoring an active previous session', async () => {
+    const user = userEvent.setup();
+    const firstRender = render(<App />);
+
+    await screen.findByText('Catálogo Curado');
+    expect(screen.queryByRole('button', { name: /Limpar filtros/i })).toBeNull();
+    expect(screen.queryByLabelText(/Intensidade desejada de/i)).toBeNull();
+    expect(window.localStorage.getItem('wiki-parfum:catalog-filters-v1')).toBeNull();
+
+    // Apply filters and accord sliders in this session
+    await user.click(screen.getByRole('button', { name: 'Internacionais' }));
+    await selectAtelierFilter(user, /Filtrar por marca/i, 'Dior');
+    await user.click(screen.getByRole('button', { name: /Adicionar nota/i }));
+    await user.click(screen.getByRole('button', { name: '+ cítrico' }));
+
+    expect(await screen.findByText('Ranking de Compatibilidade Olfativa')).toBeTruthy();
+    expect(window.localStorage.getItem('wiki-parfum:catalog-filters-v1')).not.toBeNull();
+
+    firstRender.unmount();
+
+    // Reopen app: filters from previous active session are restored
+    const secondRender = render(<App />);
+    expect(await screen.findByText('Ranking de Compatibilidade Olfativa')).toBeTruthy();
+    expect(screen.getByLabelText('Intensidade desejada de cítrico')).toBeTruthy();
+    expect(screen.getByRole('button', { name: /Limpar filtros/i })).toBeTruthy();
+    expect(screen.getByText('Sauvage Elixir')).toBeTruthy();
+    expect(screen.queryByText('Malbec Tradicional')).toBeNull();
+
+    // Clear all filters and remount: app starts cleanly without filters
+    await user.click(screen.getByRole('button', { name: /Limpar filtros/i }));
+    await screen.findByText('Catálogo Curado');
+    expect(window.localStorage.getItem('wiki-parfum:catalog-filters-v1')).toBeNull();
+
+    secondRender.unmount();
+
+    render(<App />);
+    await screen.findByText('Catálogo Curado');
+    expect(screen.queryByRole('button', { name: /Limpar filtros/i })).toBeNull();
+    expect(screen.queryByLabelText(/Intensidade desejada de/i)).toBeNull();
   });
 });

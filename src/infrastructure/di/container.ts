@@ -7,8 +7,10 @@ import { WeightedAccordCompatibilityScorer } from '../../domain/services/Compati
 import { DefaultOlfactoryQuizEngine } from '../../domain/services/OlfactoryQuizEngine';
 import { NOTABLE_FIGURES } from '../data/notableFigures';
 import { QUIZ_QUESTIONS } from '../data/quizQuestions';
+import type { ICatalogFilterStorage } from '../../domain/repositories/CatalogFilterStorage';
 import { StaticEducationRepository } from '../repositories/StaticEducationRepository';
 import { StaticPerfumeRepository } from '../repositories/StaticPerfumeRepository';
+import { LocalCatalogFilterStorage } from '../storage/LocalCatalogFilterStorage';
 import { LocalComparisonStorage } from '../storage/LocalComparisonStorage';
 import { LocalQuizStorage } from '../storage/LocalQuizStorage';
 
@@ -18,6 +20,7 @@ export interface AppDependencies {
   readonly rankPerfumes: RankPerfumesUseCase;
   readonly manageComparison: ManageComparisonUseCase;
   readonly evaluateQuiz: EvaluateQuizUseCase;
+  readonly catalogFilterStorage: ICatalogFilterStorage;
 }
 
 export function createAppDependencies(): AppDependencies {
@@ -25,6 +28,7 @@ export function createAppDependencies(): AppDependencies {
   const educationRepository = new StaticEducationRepository();
   const comparisonStorage = new LocalComparisonStorage();
   const quizStorage = new LocalQuizStorage();
+  const catalogFilterStorage = new LocalCatalogFilterStorage();
   const compatibilityScorer = new WeightedAccordCompatibilityScorer();
   const quizEngine = new DefaultOlfactoryQuizEngine(compatibilityScorer);
 
@@ -40,6 +44,7 @@ export function createAppDependencies(): AppDependencies {
       QUIZ_QUESTIONS,
       NOTABLE_FIGURES,
     ),
+    catalogFilterStorage,
   };
 }
 

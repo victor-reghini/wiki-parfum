@@ -1,5 +1,6 @@
 import type { Perfume } from '../../../domain/entities/Perfume';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
+import { BottleIllustration } from '../common/BottleIllustration';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
 import {
   CheckIcon,
@@ -14,6 +15,8 @@ interface PerfumeDetailViewProps {
   readonly allPerfumes: readonly Perfume[];
   readonly isInComparison: boolean;
   readonly onBackToCatalog: () => void;
+  readonly onFilterByBrand: (brand: string) => void;
+  readonly onFilterByLine: (brand: string, line: string) => void;
   readonly onSelectPerfume: (perfumeId: string) => void;
   readonly onSearchByAccords: (perfume: Perfume) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
@@ -24,16 +27,57 @@ function buildSearchUrl(query: string): string {
   return `https://www.google.com/search?q=${encodeURIComponent(query)}`;
 }
 
+function normalizeLookupText(value: string): string {
+  return value
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
+
 export function PerfumeDetailView({
   perfume,
   allPerfumes,
   isInComparison,
   onBackToCatalog,
+  onFilterByBrand,
+  onFilterByLine,
   onSelectPerfume,
   onSearchByAccords,
   onToggleCompare,
   onOpenComparison,
 }: PerfumeDetailViewProps) {
+  const perfumeById = new Map(allPerfumes.map((item) => [item.id, item]));
+
+  const resolveSuggestedPerfume = (
+    linkedId?: string,
+    name?: string,
+    brand?: string,
+  ): Perfume | undefined => {
+    if (linkedId) {
+      const direct = perfumeById.get(linkedId);
+      if (direct) return direct;
+    }
+    if (!name) return undefined;
+    const targetName = normalizeLookupText(name);
+    const targetBrand = brand ? normalizeLookupText(brand) : '';
+    return allPerfumes.find((item) => {
+      const itemName = normalizeLookupText(item.name);
+      const itemBrand = normalizeLookupText(item.brand);
+      const nameMatch =
+        itemName === targetName || targetName.includes(itemName) || itemName.includes(targetName);
+      if (!nameMatch) return false;
+      return !targetBrand || itemBrand === targetBrand || targetBrand.includes(itemBrand);
+    });
+  };
+
+  const originalPerfume =
+    resolveSuggestedPerfume(
+      perfume.buyingGuide.original.linkedPerfumeId,
+      perfume.buyingGuide.original.name,
+      perfume.buyingGuide.original.brand,
+    ) ?? (perfume.category === 'Original' ? perfume : undefined);
+
   const lineSiblings = perfume.line
     ? allPerfumes.filter((item) => item.line === perfume.line && item.id !== perfume.id)
     : [];
@@ -53,32 +97,84 @@ export function PerfumeDetailView({
 
   return (
     <div className="atelier-fade-in space-y-6 sm:space-y-8">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <button
-          type="button"
-          onClick={onBackToCatalog}
-          className="min-h-[44px] inline-flex items-center gap-2 px-3 py-2 -ml-3 rounded-xl text-xs font-semibold text-slate hover:text-charcoal hover:bg-sand transition"
-        >
-          <span aria-hidden="true">&larr;</span>
-          <span>Voltar ao catálogo</span>
-        </button>
+      <div className="space-y-3">
+        <nav aria-label="Navegação estrutural" className="text-xs text-slate">
+          <ol className="flex flex-wrap items-center gap-1">
+            <li>
+              <button
+                type="button"
+                onClick={onBackToCatalog}
+                className="min-h-[36px] inline-flex items-center px-1.5 -ml-1.5 rounded-lg hover:text-charcoal hover:underline underline-offset-4 cursor-pointer transition"
+              >
+                Catálogo
+              </button>
+            </li>
+            <li aria-hidden="true" className="text-hairline select-none px-0.5">
+              &gt;
+            </li>
+            <li>
+              <button
+                type="button"
+                onClick={() => onFilterByBrand(perfume.brand)}
+                className="min-h-[36px] inline-flex items-center px-1.5 rounded-lg hover:text-charcoal hover:underline underline-offset-4 cursor-pointer transition"
+              >
+                {perfume.brand}
+              </button>
+            </li>
+            {perfume.line && (
+              <>
+                <li aria-hidden="true" className="text-hairline select-none px-0.5">
+                  &gt;
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => onFilterByLine(perfume.brand, perfume.line!)}
+                    className="min-h-[36px] inline-flex items-center px-1.5 rounded-lg hover:text-charcoal hover:underline underline-offset-4 cursor-pointer transition"
+                  >
+                    {perfume.line}
+                  </button>
+                </li>
+              </>
+            )}
+            <li aria-hidden="true" className="text-hairline select-none px-0.5">
+              &gt;
+            </li>
+            <li>
+              <span aria-current="page" className="font-semibold text-charcoal px-1.5">
+                {perfume.name}
+              </span>
+            </li>
+          </ol>
+        </nav>
 
-        <div className="flex items-center gap-2">
-          <label htmlFor="seletor-rapido-perfume" className="text-xs text-slate font-medium">
-            Trocar ficha:
-          </label>
-          <select
-            id="seletor-rapido-perfume"
-            value={perfume.id}
-            onChange={(event) => onSelectPerfume(event.target.value)}
-            className="min-h-[44px] max-w-[220px] sm:max-w-xs px-3 py-2 rounded-xl bg-white border border-hairline text-xs font-semibold text-charcoal focus:border-sage"
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={onBackToCatalog}
+            className="min-h-[44px] inline-flex items-center gap-2 px-3 py-2 -ml-3 rounded-xl text-xs font-semibold text-slate hover:text-charcoal hover:bg-sand cursor-pointer transition"
           >
-            {allPerfumes.map((item) => (
-              <option key={item.id} value={item.id}>
-                {item.name} ({item.brand})
-              </option>
-            ))}
-          </select>
+            <span aria-hidden="true">&larr;</span>
+            <span>Voltar ao catálogo</span>
+          </button>
+
+          <div className="flex items-center gap-2">
+            <label htmlFor="seletor-rapido-perfume" className="text-xs text-slate font-medium">
+              Trocar ficha:
+            </label>
+            <select
+              id="seletor-rapido-perfume"
+              value={perfume.id}
+              onChange={(event) => onSelectPerfume(event.target.value)}
+              className="min-h-[44px] max-w-[220px] sm:max-w-xs px-3 py-2 rounded-xl bg-white border border-hairline text-xs font-semibold text-charcoal focus:border-sage cursor-pointer"
+            >
+              {allPerfumes.map((item) => (
+                <option key={item.id} value={item.id}>
+                  {item.name} ({item.brand})
+                </option>
+              ))}
+            </select>
+          </div>
         </div>
       </div>
 
@@ -333,7 +429,7 @@ export function PerfumeDetailView({
                 key={sibling.id}
                 type="button"
                 onClick={() => onSelectPerfume(sibling.id)}
-                className="min-h-[44px] text-left bg-alabaster hover:bg-sand rounded-2xl p-3.5 border border-hairline transition flex items-center gap-3"
+                className="min-h-[44px] text-left bg-alabaster hover:bg-sand rounded-2xl p-3.5 border border-hairline cursor-pointer transition flex items-center gap-3"
               >
                 <div className="w-12 h-16 shrink-0 flex items-center justify-center bg-white rounded-xl border border-hairline p-1">
                   <PerfumeBottleMedia perfume={sibling} size="sm" />
@@ -392,13 +488,21 @@ export function PerfumeDetailView({
                 </span>
               </div>
 
-              <div>
-                <h3 className="font-serif text-xl font-semibold text-charcoal">
-                  {perfume.buyingGuide.original.name}
-                </h3>
-                <p className="text-xs text-sage font-semibold mt-0.5">
-                  {perfume.buyingGuide.original.brand}
-                </p>
+              <div className="flex items-start gap-3">
+                <SuggestionBottleThumb
+                  linkedPerfume={originalPerfume}
+                  name={perfume.buyingGuide.original.name}
+                  fallbackLiquidHex={perfume.bottleLiquidHex}
+                  fallbackAccentHex={perfume.bottleAccentHex}
+                />
+                <div className="min-w-0">
+                  <h3 className="font-serif text-xl font-semibold text-charcoal leading-snug">
+                    {perfume.buyingGuide.original.name}
+                  </h3>
+                  <p className="text-xs text-sage font-semibold mt-0.5">
+                    {perfume.buyingGuide.original.brand}
+                  </p>
+                </div>
               </div>
 
               <p className="text-xs text-slate leading-relaxed">{perfume.buyingGuide.original.note}</p>
@@ -413,7 +517,7 @@ export function PerfumeDetailView({
                 <button
                   type="button"
                   onClick={() => onSelectPerfume(perfume.buyingGuide.original.linkedPerfumeId!)}
-                  className="w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-white hover:bg-sand border border-hairline text-charcoal text-xs font-semibold transition"
+                  className="w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-white hover:bg-sand border border-hairline text-charcoal text-xs font-semibold cursor-pointer transition"
                 >
                   Ver ficha da versão original
                 </button>
@@ -441,48 +545,82 @@ export function PerfumeDetailView({
                   Nenhum similar direto catalogado ainda para esta fragrância.
                 </p>
               ) : (
-                perfume.buyingGuide.similares.map((similar) => (
-                <div
-                  key={`${similar.brand}-${similar.name}`}
-                  className="bg-white rounded-xl p-4 border border-hairline space-y-2"
-                >
-                  <div className="flex items-start justify-between gap-2">
-                    <div>
-                      <strong className="text-sm font-semibold text-charcoal block">
-                        {similar.name}
-                      </strong>
-                      <span className="text-xs text-slate">{similar.brand}</span>
-                    </div>
-                    <span className="text-xs font-semibold text-charcoal shrink-0">
-                      {similar.priceRange}
-                    </span>
-                  </div>
-                  <span className="inline-block text-[11px] font-semibold text-sage">
-                    {similar.similarityLabel}
-                  </span>
-                  <p className="text-xs text-slate leading-relaxed">{similar.description}</p>
-                  <div className="flex flex-wrap items-center gap-2 pt-1">
-                    {similar.linkedPerfumeId && (
-                      <button
-                        type="button"
-                        onClick={() => onSelectPerfume(similar.linkedPerfumeId!)}
-                        className="min-h-[40px] px-3 py-1.5 rounded-lg bg-sand hover:bg-hairline text-charcoal text-xs font-semibold transition"
-                      >
-                        Abrir ficha
-                      </button>
-                    )}
-                    <a
-                      href={buildSearchUrl(similar.searchQuery)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="min-h-[40px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-hairline bg-alabaster hover:bg-sand text-charcoal text-xs font-semibold transition"
+                perfume.buyingGuide.similares.map((similar) => {
+                  const linked = resolveSuggestedPerfume(
+                    similar.linkedPerfumeId,
+                    similar.name,
+                    similar.brand,
+                  );
+                  const targetId = similar.linkedPerfumeId ?? linked?.id;
+
+                  return (
+                    <div
+                      key={`${similar.brand}-${similar.name}`}
+                      className={`bg-white rounded-xl p-4 border border-hairline space-y-2.5 ${
+                        targetId
+                          ? 'relative group cursor-pointer hover:border-sage/70 hover:shadow-sm transition'
+                          : ''
+                      }`}
                     >
-                      <span>Pesquisar preço</span>
-                      <ExternalLinkIcon className="w-3 h-3" />
-                    </a>
-                  </div>
-                </div>
-              ))
+                      <div className="flex items-start gap-3">
+                        <SuggestionBottleThumb
+                          linkedPerfume={linked}
+                          name={similar.name}
+                          fallbackLiquidHex={perfume.bottleLiquidHex}
+                          fallbackAccentHex="#5E716A"
+                        />
+                        <div className="min-w-0 flex-1">
+                          <div className="flex items-start justify-between gap-2">
+                            <div className="min-w-0">
+                              {targetId ? (
+                                <button
+                                  type="button"
+                                  onClick={() => onSelectPerfume(targetId)}
+                                  className="text-left text-sm font-semibold text-charcoal group-hover:text-sage transition block cursor-pointer before:content-[''] before:absolute before:inset-0 before:z-0"
+                                >
+                                  {similar.name}
+                                </button>
+                              ) : (
+                                <strong className="text-sm font-semibold text-charcoal block">
+                                  {similar.name}
+                                </strong>
+                              )}
+                              <span className="text-xs text-slate block">{similar.brand}</span>
+                            </div>
+                            <span className="text-xs font-semibold text-charcoal shrink-0">
+                              {similar.priceRange}
+                            </span>
+                          </div>
+                          <span className="inline-block text-[11px] font-semibold text-sage mt-1">
+                            {similar.similarityLabel}
+                          </span>
+                        </div>
+                      </div>
+
+                      <p className="text-xs text-slate leading-relaxed">{similar.description}</p>
+                      <div className="flex flex-wrap items-center gap-2 pt-1">
+                        {targetId && (
+                          <button
+                            type="button"
+                            onClick={() => onSelectPerfume(targetId)}
+                            className="relative z-10 cursor-pointer min-h-[40px] px-3 py-1.5 rounded-lg bg-sand hover:bg-hairline text-charcoal text-xs font-semibold transition"
+                          >
+                            Abrir ficha
+                          </button>
+                        )}
+                        <a
+                          href={buildSearchUrl(similar.searchQuery)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="relative z-10 cursor-pointer min-h-[40px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-hairline bg-alabaster hover:bg-sand text-charcoal text-xs font-semibold transition"
+                        >
+                          <span>Pesquisar preço</span>
+                          <ExternalLinkIcon className="w-3 h-3" />
+                        </a>
+                      </div>
+                    </div>
+                  );
+                })
               )}
             </div>
           </div>
@@ -498,53 +636,115 @@ export function PerfumeDetailView({
                   Sem contratipos diretos catalogados (fragrância autoral ou já acessível).
                 </p>
               ) : (
-                perfume.buyingGuide.inspirados.map((inspired) => (
-                <div
-                  key={`${inspired.brand}-${inspired.name}`}
-                  className="bg-white rounded-xl p-4 border border-hairline space-y-2"
-                >
-                  <div className="flex items-start justify-between gap-2">
-                    <div>
-                      <strong className="text-sm font-semibold text-charcoal block">
-                        {inspired.name}
-                      </strong>
-                      <span className="text-xs text-slate">{inspired.brand}</span>
-                    </div>
-                    <span className="text-xs font-semibold text-charcoal shrink-0">
-                      {inspired.priceRange}
-                    </span>
-                  </div>
-                  <span className="inline-block text-[11px] font-semibold text-gold-ink">
-                    {inspired.similarityLabel}
-                  </span>
-                  <p className="text-xs text-slate leading-relaxed">{inspired.description}</p>
-                  <div className="flex flex-wrap items-center gap-2 pt-1">
-                    {inspired.linkedPerfumeId && (
-                      <button
-                        type="button"
-                        onClick={() => onSelectPerfume(inspired.linkedPerfumeId!)}
-                        className="min-h-[40px] px-3 py-1.5 rounded-lg bg-sand hover:bg-hairline text-charcoal text-xs font-semibold transition"
-                      >
-                        Abrir ficha
-                      </button>
-                    )}
-                    <a
-                      href={buildSearchUrl(inspired.searchQuery)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="min-h-[40px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
+                perfume.buyingGuide.inspirados.map((inspired) => {
+                  const linked = resolveSuggestedPerfume(
+                    inspired.linkedPerfumeId,
+                    inspired.name,
+                    inspired.brand,
+                  );
+                  const targetId = inspired.linkedPerfumeId ?? linked?.id;
+
+                  return (
+                    <div
+                      key={`${inspired.brand}-${inspired.name}`}
+                      className={`bg-white rounded-xl p-4 border border-hairline space-y-2.5 ${
+                        targetId
+                          ? 'relative group cursor-pointer hover:border-gold/80 hover:shadow-sm transition'
+                          : ''
+                      }`}
                     >
-                      <span>Pesquisar contratipo</span>
-                      <ExternalLinkIcon className="w-3 h-3" />
-                    </a>
-                  </div>
-                </div>
-              ))
+                      <div className="flex items-start gap-3">
+                        <SuggestionBottleThumb
+                          linkedPerfume={linked}
+                          name={inspired.name}
+                          fallbackLiquidHex={perfume.bottleLiquidHex}
+                          fallbackAccentHex="#B89B72"
+                        />
+                        <div className="min-w-0 flex-1">
+                          <div className="flex items-start justify-between gap-2">
+                            <div className="min-w-0">
+                              {targetId ? (
+                                <button
+                                  type="button"
+                                  onClick={() => onSelectPerfume(targetId)}
+                                  className="text-left text-sm font-semibold text-charcoal group-hover:text-sage transition block cursor-pointer before:content-[''] before:absolute before:inset-0 before:z-0"
+                                >
+                                  {inspired.name}
+                                </button>
+                              ) : (
+                                <strong className="text-sm font-semibold text-charcoal block">
+                                  {inspired.name}
+                                </strong>
+                              )}
+                              <span className="text-xs text-slate block">{inspired.brand}</span>
+                            </div>
+                            <span className="text-xs font-semibold text-charcoal shrink-0">
+                              {inspired.priceRange}
+                            </span>
+                          </div>
+                          <span className="inline-block text-[11px] font-semibold text-gold-ink mt-1">
+                            {inspired.similarityLabel}
+                          </span>
+                        </div>
+                      </div>
+
+                      <p className="text-xs text-slate leading-relaxed">{inspired.description}</p>
+                      <div className="flex flex-wrap items-center gap-2 pt-1">
+                        {targetId && (
+                          <button
+                            type="button"
+                            onClick={() => onSelectPerfume(targetId)}
+                            className="relative z-10 cursor-pointer min-h-[40px] px-3 py-1.5 rounded-lg bg-sand hover:bg-hairline text-charcoal text-xs font-semibold transition"
+                          >
+                            Abrir ficha
+                          </button>
+                        )}
+                        <a
+                          href={buildSearchUrl(inspired.searchQuery)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="relative z-10 cursor-pointer min-h-[40px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
+                        >
+                          <span>Pesquisar contratipo</span>
+                          <ExternalLinkIcon className="w-3 h-3" />
+                        </a>
+                      </div>
+                    </div>
+                  );
+                })
               )}
             </div>
           </div>
         </div>
       </section>
+    </div>
+  );
+}
+
+function SuggestionBottleThumb({
+  linkedPerfume,
+  name,
+  fallbackLiquidHex,
+  fallbackAccentHex,
+}: {
+  readonly linkedPerfume?: Perfume;
+  readonly name: string;
+  readonly fallbackLiquidHex: string;
+  readonly fallbackAccentHex: string;
+}) {
+  return (
+    <div className="w-14 h-[4.5rem] rounded-2xl bg-alabaster border border-hairline flex items-center justify-center p-1.5 shrink-0 group-hover:border-gold/60 transition">
+      {linkedPerfume ? (
+        <PerfumeBottleMedia perfume={linkedPerfume} size="sm" />
+      ) : (
+        <BottleIllustration
+          liquidHex={fallbackLiquidHex}
+          accentHex={fallbackAccentHex}
+          glassStyle="clear"
+          size="sm"
+          label={`Ilustração do frasco de ${name}`}
+        />
+      )}
     </div>
   );
 }

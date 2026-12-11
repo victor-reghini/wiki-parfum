@@ -55,7 +55,7 @@ export function ComparisonModal({
               Mesa Comparadora ({perfumes.length}/3)
             </h2>
             <p className="text-xs text-slate">
-              Compare concentração, fixação, acordes principais e faixa de referência lado a lado.
+              Compare concentração, fixação, acordes e faixa de referência lado a lado.
             </p>
           </div>
 
@@ -170,10 +170,10 @@ export function ComparisonModal({
 
                     <div className="space-y-1.5 border-t border-hairline pt-3">
                       <span className="text-[11px] uppercase tracking-wider text-slate font-semibold block">
-                        Top 3 Acordes
+                        Acordes
                       </span>
                       <div className="flex flex-wrap gap-1.5">
-                        {perfume.accords.slice(0, 3).map((accord) => {
+                        {perfume.accords.map((accord) => {
                           const palette = ACCORD_PALETTE[accord.name];
                           return (
                             <span

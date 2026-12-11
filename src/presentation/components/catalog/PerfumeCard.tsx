@@ -41,7 +41,13 @@ export function PerfumeCard({
         : '#9A968D';
 
   return (
-    <article className="bg-white rounded-3xl border border-hairline hover:border-gold/80 p-5 sm:p-6 transition-colors flex flex-col justify-between">
+    <article
+      onClick={(event) => {
+        if ((event.target as HTMLElement).closest('button, a')) return;
+        onOpenDetail(perfume.id);
+      }}
+      className="relative group cursor-pointer bg-white rounded-3xl border border-hairline hover:border-gold/80 hover:shadow-[0_10px_28px_rgba(31,36,33,0.06)] p-5 sm:p-6 transition flex flex-col justify-between"
+    >
       <div>
         {hasActiveSliders && (
           <div className="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-hairline">
@@ -67,8 +73,10 @@ export function PerfumeCard({
         )}
 
         <div className="flex items-start gap-4 sm:gap-5">
-          <div className="w-24 sm:w-28 shrink-0 bg-alabaster rounded-2xl py-3.5 px-2 border border-hairline flex flex-col items-center justify-center">
-            <PerfumeBottleMedia perfume={perfume} size="md" />
+          <div className="w-24 sm:w-28 shrink-0 bg-alabaster rounded-2xl py-3.5 px-2 border border-hairline group-hover:border-gold/50 flex flex-col items-center justify-center transition">
+            <div className="transition-transform duration-200 group-hover:scale-[1.03]">
+              <PerfumeBottleMedia perfume={perfume} size="md" />
+            </div>
             <span className="mt-2.5 text-[10px] font-bold uppercase tracking-wider text-slate">
               {perfume.category}
             </span>
@@ -88,7 +96,7 @@ export function PerfumeCard({
               <button
                 type="button"
                 onClick={() => onOpenDetail(perfume.id)}
-                className="text-left hover:text-sage transition rounded-md"
+                className="text-left hover:text-sage group-hover:text-sage transition rounded-md cursor-pointer before:content-[''] before:absolute before:inset-0 before:z-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage"
               >
                 {perfume.name}
               </button>
@@ -142,7 +150,7 @@ export function PerfumeCard({
             type="button"
             onClick={() => onToggleCompare(perfume.id)}
             aria-pressed={isInComparison}
-            className={`min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition ${
+            className={`relative z-10 cursor-pointer min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition ${
               isInComparison
                 ? 'bg-sand text-charcoal border-sage'
                 : 'bg-alabaster text-slate border-hairline hover:text-charcoal hover:bg-sand'
@@ -164,7 +172,7 @@ export function PerfumeCard({
           <button
             type="button"
             onClick={() => onOpenDetail(perfume.id)}
-            className="min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-charcoal hover:bg-charcoal/90 text-white text-xs font-semibold transition"
+            className="relative z-10 cursor-pointer min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-charcoal hover:bg-charcoal/90 text-white text-xs font-semibold transition"
           >
             <span>Abrir ficha</span>
           </button>

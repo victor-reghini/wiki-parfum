@@ -41,10 +41,10 @@ describe('WeightedAccordCompatibilityScorer', () => {
 describe('RankPerfumesUseCase', () => {
   const useCase = new RankPerfumesUseCase(new WeightedAccordCompatibilityScorer());
 
-  it('has 190 unique perfumes with valid local bottle PNG paths or explicit empty fallback and valid cross-links', () => {
-    expect(PERFUMES_CATALOG).toHaveLength(190);
+  it('has 282 unique perfumes with valid local bottle PNG paths or explicit empty fallback and valid cross-links', () => {
+    expect(PERFUMES_CATALOG).toHaveLength(282);
     const ids = new Set(PERFUMES_CATALOG.map((item) => item.id));
-    expect(ids.size).toBe(190);
+    expect(ids.size).toBe(282);
     const brands = new Set(PERFUMES_CATALOG.map((item) => item.brand));
     expect(brands.size).toBeGreaterThanOrEqual(50);
     expect(ids.has('scandal-le-parfum')).toBe(true);
@@ -55,6 +55,13 @@ describe('RankPerfumesUseCase', () => {
     expect(ids.has('sapientiae-estelar')).toBe(true);
     expect(ids.has('amberfig-cafe-massoia')).toBe(true);
     expect(ids.has('avatim-gigi')).toBe(true);
+    expect(ids.has('avatim-gigi-lazuli')).toBe(true);
+    expect(ids.has('avatim-bonissimo')).toBe(true);
+    expect(ids.has('avatim-seleto')).toBe(true);
+    expect(ids.has('avatim-terroir-06')).toBe(true);
+    expect(ids.has('avon-300-kmh-max-turbo')).toBe(true);
+    expect(ids.has('avon-pur-blanca-noite')).toBe(true);
+    expect(ids.has('avon-attraction-desire-ela')).toBe(true);
     expect(ids.has('oui-scapin-245')).toBe(true);
     expect(ids.has('dior-jadore-edp')).toBe(true);
     expect(ids.has('lancome-idole-edp')).toBe(true);
@@ -115,6 +122,17 @@ describe('RankPerfumesUseCase', () => {
     expect(monicaLine.some((item) => item.id === 'chico-bento-jequiti')).toBe(true);
     expect(monicaLine.some((item) => item.id === 'milena-jequiti')).toBe(true);
     expect(monicaLine.some((item) => item.id === 'bidu-jequiti')).toBe(true);
+
+    const avon300Line = PERFUMES_CATALOG.filter(
+      (item) => item.brand === 'Avon' && item.line === '300 Km/h',
+    );
+    expect(avon300Line).toHaveLength(9);
+
+    const avatimPerfumes = PERFUMES_CATALOG.filter((item) => item.brand === 'Avatim');
+    expect(avatimPerfumes.length).toBeGreaterThanOrEqual(24);
+
+    const avonPerfumes = PERFUMES_CATALOG.filter((item) => item.brand === 'Avon');
+    expect(avonPerfumes.length).toBeGreaterThanOrEqual(42);
   });
 
   it('filters by category, origin, brand, cascading line, concentrationType, occasion, and accent-insensitive note query', () => {
@@ -141,7 +159,7 @@ describe('RankPerfumesUseCase', () => {
       occasion: 'todas',
       accordFilters: [],
     });
-    expect(nacionais.length).toBe(103);
+    expect(nacionais.length).toBe(195);
     expect(nacionais.every((entry) => entry.perfume.origin === 'Nacional')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'Avon')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'O Boticário')).toBe(true);
@@ -209,7 +227,7 @@ describe('RankPerfumesUseCase', () => {
       occasion: 'todas',
       accordFilters: [],
     });
-    expect(bodySplashes).toHaveLength(5);
+    expect(bodySplashes).toHaveLength(6);
     expect(bodySplashes.every((entry) => entry.perfume.concentrationType === 'Body Splash')).toBe(
       true,
     );

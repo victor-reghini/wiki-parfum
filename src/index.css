@@ -30,6 +30,12 @@
     outline: 2px solid var(--color-sage);
     outline-offset: 2px;
   }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  select:not(:disabled) {
+    cursor: pointer;
+  }
 }
 
 /* Custom range inputs preserving keyboard focus ring */

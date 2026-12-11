@@ -431,9 +431,14 @@ export function QuizReportView({
                         key={perf.id}
                         type="button"
                         onClick={() => onOpenDetail(perf.id)}
-                        className="min-h-[40px] px-3 py-1.5 rounded-xl bg-white hover:bg-sand border border-hairline text-xs font-semibold text-charcoal transition"
+                        className="min-h-[44px] inline-flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-white hover:bg-sand border border-hairline text-xs font-semibold text-charcoal cursor-pointer transition"
                       >
-                        {perf.name} ({perf.brand})
+                        <span className="w-7 h-9 rounded-lg bg-alabaster border border-hairline flex items-center justify-center p-0.5 shrink-0 overflow-hidden">
+                          <PerfumeBottleMedia perfume={perf} size="sm" />
+                        </span>
+                        <span className="text-left">
+                          {perf.name} ({perf.brand})
+                        </span>
                       </button>
                     ))}
                   </div>
