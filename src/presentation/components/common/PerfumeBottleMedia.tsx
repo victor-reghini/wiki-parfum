@@ -45,6 +45,7 @@ export function PerfumeBottleMedia({
       src={perfume.imageUrl}
       alt={`Frasco do perfume ${perfume.name} de ${perfume.brand}`}
       loading={priority ? 'eager' : 'lazy'}
+      fetchPriority={priority ? 'high' : 'auto'}
       decoding="async"
       onError={() => setHasError(true)}
       className={`${SIZE_CLASSES[size]} object-contain select-none shrink-0 drop-shadow-[0_8px_16px_rgba(31,36,33,0.12)]`}

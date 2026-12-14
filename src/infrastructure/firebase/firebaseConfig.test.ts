@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
+import { PERFUMES_CATALOG } from '../data/perfumesCatalog';
 import {
+  buildFirebaseStoragePublicUrl,
   DEFAULT_FIREBASE_CATALOG_PATH,
+  mapPerfumeImagesToFirebaseStorage,
+  resolveFirebaseStorageBucket,
   resolveFirebaseWebConfig,
 } from './firebaseConfig';
 
@@ -59,5 +63,38 @@ describe('resolveFirebaseWebConfig', () => {
       appId: '1:1234567890:web:abcdef',
       catalogStoragePath: 'catalog/perfumes.v2.json',
     });
+  });
+
+  it('builds public Storage URLs, resolves bucket independently, and maps local image URLs to Storage WebPs', () => {
+    expect(
+      buildFirebaseStoragePublicUrl('wiki-parfum.firebasestorage.app', 'catalog/perfumes.v1.json'),
+    ).toBe(
+      'https://firebasestorage.googleapis.com/v0/b/wiki-parfum.firebasestorage.app/o/catalog%2Fperfumes.v1.json?alt=media',
+    );
+
+    expect(resolveFirebaseStorageBucket({})).toBeNull();
+    expect(resolveFirebaseStorageBucket({ VITE_FIREBASE_STORAGE_BUCKET: '  my-bucket  ' })).toBe(
+      'my-bucket',
+    );
+
+    const sample = PERFUMES_CATALOG[0];
+    const untouched = mapPerfumeImagesToFirebaseStorage([sample], null);
+    expect(untouched[0].imageUrl).toBe(sample.imageUrl);
+
+    const mapped = mapPerfumeImagesToFirebaseStorage(
+      [
+        sample,
+        {
+          ...sample,
+          id: 'custom-remote',
+          imageUrl: 'https://cdn.example.com/custom.webp',
+        },
+      ],
+      'wiki-parfum.firebasestorage.app',
+    );
+    expect(mapped[0].imageUrl).toBe(
+      `https://firebasestorage.googleapis.com/v0/b/wiki-parfum.firebasestorage.app/o/perfumes%2F${sample.id}.webp?alt=media`,
+    );
+    expect(mapped[1].imageUrl).toBe('https://cdn.example.com/custom.webp');
   });
 });

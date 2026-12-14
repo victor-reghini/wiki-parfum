@@ -342,12 +342,12 @@ describe('Wiki Parfum interactive flows', () => {
     const summarySnippet = screen.getByText(/pioneiro no uso de álcool vínico envelhecido/i);
     await user.click(summarySnippet);
 
-    // Wait for detail view + URL update
+    // Wait for detail view + URL update, and verify scroll + focus are at the top of the detail page
     expect(await screen.findByRole('heading', { name: 'Malbec Tradicional' })).toBeTruthy();
     expect(window.location.search).toBe('?perfume=malbec-tradicional');
-
-    // Verify breadcrumb structure (Catálogo > Marca > Linha > Modelo)
+    expect(window.scrollTo).toHaveBeenLastCalledWith({ top: 0, left: 0, behavior: 'instant' });
     const breadcrumb = screen.getByRole('navigation', { name: 'Navegação estrutural' });
+    expect(document.activeElement).toBe(breadcrumb.parentElement);
     expect(within(breadcrumb).getByRole('button', { name: 'Catálogo' })).toBeTruthy();
     expect(within(breadcrumb).getByRole('button', { name: 'O Boticário' })).toBeTruthy();
     expect(within(breadcrumb).getByRole('button', { name: 'Malbec' })).toBeTruthy();
@@ -364,11 +364,19 @@ describe('Wiki Parfum interactive flows', () => {
       screen.getAllByAltText('Frasco do perfume Malbec Club Intenso de O Boticário').length,
     ).toBeGreaterThanOrEqual(1);
 
-    // Navigate to another perfume (Malbec Black) and verify multi-step URL history Back
+    // Navigate to another perfume (Malbec Black) and verify scroll/focus reset + multi-step URL history Back
+    const scrollCallsBeforeSibling = (window.scrollTo as ReturnType<typeof vi.fn>).mock.calls.length;
     const lineSection = screen.getByRole('region', { name: 'Outros perfumes da linha Malbec' });
     await user.click(within(lineSection).getByRole('button', { name: /Malbec Black/i }));
     expect(await screen.findByRole('heading', { name: 'Malbec Black' })).toBeTruthy();
     expect(window.location.search).toBe('?perfume=malbec-black');
+    expect((window.scrollTo as ReturnType<typeof vi.fn>).mock.calls.length).toBeGreaterThan(
+      scrollCallsBeforeSibling,
+    );
+    expect(window.scrollTo).toHaveBeenLastCalledWith({ top: 0, left: 0, behavior: 'instant' });
+    expect(document.activeElement).toBe(
+      screen.getByRole('navigation', { name: 'Navegação estrutural' }).parentElement,
+    );
 
     // Simulate browser Back: Malbec Black -> Malbec Tradicional
     window.history.replaceState(null, '', '/?perfume=malbec-tradicional');

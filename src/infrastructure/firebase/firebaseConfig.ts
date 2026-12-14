@@ -1,4 +1,7 @@
+import type { Perfume } from '../../domain/entities/Perfume';
+
 export const DEFAULT_FIREBASE_CATALOG_PATH = 'catalog/perfumes.v1.json';
+const LOCAL_PERFUME_IMAGE_PREFIX = '/images/perfumes/';
 
 export interface FirebaseWebConfig {
   readonly apiKey: string;
@@ -16,6 +19,41 @@ function readRequiredEnv(
 ): string | null {
   const value = env[key]?.trim();
   return value && value.length > 0 ? value : null;
+}
+
+export function buildFirebaseStoragePublicUrl(
+  storageBucket: string,
+  objectPath: string,
+): string {
+  return `https://firebasestorage.googleapis.com/v0/b/${storageBucket}/o/${encodeURIComponent(
+    objectPath,
+  )}?alt=media`;
+}
+
+export function resolveFirebaseStorageBucket(
+  env: Record<string, string | undefined>,
+): string | null {
+  return readRequiredEnv(env, 'VITE_FIREBASE_STORAGE_BUCKET');
+}
+
+export function mapPerfumeImagesToFirebaseStorage(
+  perfumes: readonly Perfume[],
+  storageBucket: string | null | undefined,
+): readonly Perfume[] {
+  const bucket = storageBucket?.trim();
+  if (!bucket) {
+    return perfumes;
+  }
+
+  return perfumes.map((perfume) => {
+    if (!perfume.imageUrl.startsWith(LOCAL_PERFUME_IMAGE_PREFIX)) {
+      return perfume;
+    }
+    return {
+      ...perfume,
+      imageUrl: buildFirebaseStoragePublicUrl(bucket, `perfumes/${perfume.id}.webp`),
+    };
+  });
 }
 
 export function resolveFirebaseWebConfig(

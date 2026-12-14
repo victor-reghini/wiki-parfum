@@ -8,7 +8,10 @@ import { DefaultOlfactoryQuizEngine } from '../../domain/services/OlfactoryQuizE
 import { NOTABLE_FIGURES } from '../data/notableFigures';
 import { QUIZ_QUESTIONS } from '../data/quizQuestions';
 import type { ICatalogFilterStorage } from '../../domain/repositories/CatalogFilterStorage';
-import { resolveFirebaseWebConfig } from '../firebase/firebaseConfig';
+import {
+  resolveFirebaseStorageBucket,
+  resolveFirebaseWebConfig,
+} from '../firebase/firebaseConfig';
 import { createFirebasePerfumeRepository } from '../repositories/FirebasePerfumeRepository';
 import { StaticEducationRepository } from '../repositories/StaticEducationRepository';
 import { StaticPerfumeRepository } from '../repositories/StaticPerfumeRepository';
@@ -32,9 +35,14 @@ export function createAppDependencies(env?: Record<string, string | undefined>):
   const resolvedEnv =
     env ?? (isTestRuntime ? {} : (import.meta.env as Record<string, string | undefined>));
   const firebaseConfig = resolveFirebaseWebConfig(resolvedEnv);
+  const storageBucket = resolveFirebaseStorageBucket(resolvedEnv);
   const perfumeRepository = firebaseConfig
     ? createFirebasePerfumeRepository(firebaseConfig)
-    : new StaticPerfumeRepository();
+    : new StaticPerfumeRepository(storageBucket);
+
+  if (!isTestRuntime && firebaseConfig) {
+    void perfumeRepository.findAll();
+  }
   const educationRepository = new StaticEducationRepository();
   const comparisonStorage = new LocalComparisonStorage();
   const quizStorage = new LocalQuizStorage();

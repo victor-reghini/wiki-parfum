@@ -1,4 +1,13 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  Suspense,
+  lazy,
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
 import type { AccordWeight, Perfume, PerfumeCategory } from './domain/entities/Perfume';
 import { appDependencies } from './infrastructure/di/container';
 import {
@@ -6,15 +15,29 @@ import {
   pushBrowserRoute,
 } from './infrastructure/navigation/urlNavigation';
 import { CatalogView } from './presentation/components/catalog/CatalogView';
+import { LoadingState } from './presentation/components/common/StateFeedback';
 import { ComparisonModal } from './presentation/components/compare/ComparisonModal';
-import { PerfumeDetailView } from './presentation/components/detail/PerfumeDetailView';
-import { PerfumeryGuideView } from './presentation/components/guide/PerfumeryGuideView';
 import { AppShell, type AppPage } from './presentation/components/layout/AppShell';
-import { QuizView } from './presentation/components/quiz/QuizView';
 import { useComparison } from './presentation/hooks/useComparison';
 import { useEducationContent } from './presentation/hooks/useEducationContent';
 import { useOlfactoryQuiz } from './presentation/hooks/useOlfactoryQuiz';
 import { usePerfumeCatalog } from './presentation/hooks/usePerfumeCatalog';
+
+const PerfumeDetailView = lazy(() =>
+  import('./presentation/components/detail/PerfumeDetailView').then((module) => ({
+    default: module.PerfumeDetailView,
+  })),
+);
+const QuizView = lazy(() =>
+  import('./presentation/components/quiz/QuizView').then((module) => ({
+    default: module.QuizView,
+  })),
+);
+const PerfumeryGuideView = lazy(() =>
+  import('./presentation/components/guide/PerfumeryGuideView').then((module) => ({
+    default: module.PerfumeryGuideView,
+  })),
+);
 
 export function App() {
   const catalog = usePerfumeCatalog(appDependencies);
@@ -35,6 +58,7 @@ export function App() {
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const toastTimerRef = useRef<number | null>(null);
   const didApplyInitialFiltersRef = useRef(false);
+  const hasMountedRouteRef = useRef(false);
 
   const showToast = useCallback((message: string) => {
     setToastMessage(message);
@@ -54,9 +78,20 @@ export function App() {
     };
   }, []);
 
-  const scrollToTop = useCallback(() => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+  const scrollToTopInstant = useCallback(() => {
+    if (typeof window === 'undefined') return;
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
   }, []);
+
+  useLayoutEffect(() => {
+    if (!hasMountedRouteRef.current) {
+      hasMountedRouteRef.current = true;
+      return;
+    }
+    scrollToTopInstant();
+  }, [currentPage, selectedPerfumeId, scrollToTopInstant]);
 
   useEffect(() => {
     if (didApplyInitialFiltersRef.current) return;
@@ -82,10 +117,12 @@ export function App() {
         } else if (catalog.brandFilter !== 'todas' || catalog.lineFilter !== 'todas') {
           catalog.setBrandFilter('todas');
         }
+        if (currentPage === 'catalog') {
+          scrollToTopInstant();
+        }
       } else {
         setCurrentPage(route.page);
       }
-      scrollToTop();
     };
 
     window.addEventListener('popstate', handlePopState);
@@ -95,11 +132,15 @@ export function App() {
     catalog.brandFilter,
     catalog.lineFilter,
     catalog.setBrandFilter,
-    scrollToTop,
+    currentPage,
+    scrollToTopInstant,
   ]);
 
   const navigateTo = useCallback(
     (page: AppPage) => {
+      if (page === currentPage) {
+        scrollToTopInstant();
+      }
       if (page === 'detail') {
         const targetId =
           selectedPerfumeId ||
@@ -120,36 +161,31 @@ export function App() {
         setCurrentPage(page);
         pushBrowserRoute({ page });
       }
-      scrollToTop();
     },
     [
       catalog.brandFilter,
       catalog.lineFilter,
       catalog.perfumes,
       catalog.rankedPerfumes,
-      scrollToTop,
+      currentPage,
+      scrollToTopInstant,
       selectedPerfumeId,
     ],
   );
 
-  const openPerfumeDetail = useCallback(
-    (perfumeId: string) => {
-      setSelectedPerfumeId(perfumeId);
-      setCurrentPage('detail');
-      pushBrowserRoute({ page: 'detail', perfumeId });
-      scrollToTop();
-    },
-    [scrollToTop],
-  );
+  const openPerfumeDetail = useCallback((perfumeId: string) => {
+    setSelectedPerfumeId(perfumeId);
+    setCurrentPage('detail');
+    pushBrowserRoute({ page: 'detail', perfumeId });
+  }, []);
 
   const handleFilterByBrandFromBreadcrumb = useCallback(
     (brand: string) => {
       catalog.applyBrandAndLineFilter(brand);
       setCurrentPage('catalog');
       pushBrowserRoute({ page: 'catalog', brand });
-      scrollToTop();
     },
-    [catalog, scrollToTop],
+    [catalog],
   );
 
   const handleFilterByLineFromBreadcrumb = useCallback(
@@ -157,9 +193,8 @@ export function App() {
       catalog.applyBrandAndLineFilter(brand, line);
       setCurrentPage('catalog');
       pushBrowserRoute({ page: 'catalog', brand, line });
-      scrollToTop();
     },
-    [catalog, scrollToTop],
+    [catalog],
   );
 
   const handleToggleCompare = useCallback(
@@ -181,10 +216,9 @@ export function App() {
       catalog.loadFromPerfume(perfume);
       setCurrentPage('catalog');
       pushBrowserRoute({ page: 'catalog' });
-      scrollToTop();
       showToast(`Acordes ajustados conforme ${perfume.name}.`);
     },
-    [catalog, scrollToTop, showToast],
+    [catalog, showToast],
   );
 
   const handleExploreCategory = useCallback(
@@ -193,10 +227,9 @@ export function App() {
       catalog.setCategoryFilter(category);
       setCurrentPage('catalog');
       pushBrowserRoute({ page: 'catalog' });
-      scrollToTop();
       showToast(`Catálogo filtrado por categoria: ${category}.`);
     },
-    [catalog, scrollToTop, showToast],
+    [catalog, showToast],
   );
 
   const handleApplyQuizAccords = useCallback(
@@ -204,10 +237,9 @@ export function App() {
       catalog.applyAccordWeights(accords, 'Seu Relatório do Quiz Olfativo');
       setCurrentPage('catalog');
       pushBrowserRoute({ page: 'catalog' });
-      scrollToTop();
       showToast('Catálogo ordenado pelos acordes do seu Quiz Olfativo.');
     },
-    [catalog, scrollToTop, showToast],
+    [catalog, showToast],
   );
 
   const selectedPerfume = useMemo(() => {
@@ -293,63 +325,69 @@ export function App() {
       )}
 
       {currentPage === 'quiz' && (
-        <QuizView
-          stage={quiz.stage}
-          mode={quiz.mode}
-          preferences={quiz.preferences}
-          activeQuestions={quiz.activeQuestions}
-          currentIndex={quiz.currentIndex}
-          currentQuestion={quiz.currentQuestion}
-          answers={quiz.answers}
-          answeredCount={quiz.answeredCount}
-          report={quiz.report}
-          isSubmitting={quiz.isSubmitting}
-          comparisonIds={comparison.comparisonIds}
-          onWearAudienceChange={quiz.setWearAudience}
-          onAttractAudienceChange={quiz.setAttractAudience}
-          onToggleRestriction={quiz.toggleRestriction}
-          onStartQuiz={quiz.startQuiz}
-          onAnswerQuestion={quiz.answerQuestion}
-          onGoPrevious={quiz.goPrevious}
-          onGoNext={quiz.goNext}
-          onSubmitQuiz={quiz.submitQuiz}
-          onOpenSavedReport={quiz.openSavedReport}
-          onRestartToIntro={quiz.restartToIntro}
-          onClearAndRestart={quiz.clearSavedAndRestart}
-          onOpenDetail={openPerfumeDetail}
-          onToggleCompare={handleToggleCompare}
-          onApplyAccordsToCatalog={handleApplyQuizAccords}
-        />
+        <Suspense fallback={<LoadingState message="Carregando Quiz Olfativo..." />}>
+          <QuizView
+            stage={quiz.stage}
+            mode={quiz.mode}
+            preferences={quiz.preferences}
+            activeQuestions={quiz.activeQuestions}
+            currentIndex={quiz.currentIndex}
+            currentQuestion={quiz.currentQuestion}
+            answers={quiz.answers}
+            answeredCount={quiz.answeredCount}
+            report={quiz.report}
+            isSubmitting={quiz.isSubmitting}
+            comparisonIds={comparison.comparisonIds}
+            onWearAudienceChange={quiz.setWearAudience}
+            onAttractAudienceChange={quiz.setAttractAudience}
+            onToggleRestriction={quiz.toggleRestriction}
+            onStartQuiz={quiz.startQuiz}
+            onAnswerQuestion={quiz.answerQuestion}
+            onGoPrevious={quiz.goPrevious}
+            onGoNext={quiz.goNext}
+            onSubmitQuiz={quiz.submitQuiz}
+            onOpenSavedReport={quiz.openSavedReport}
+            onRestartToIntro={quiz.restartToIntro}
+            onClearAndRestart={quiz.clearSavedAndRestart}
+            onOpenDetail={openPerfumeDetail}
+            onToggleCompare={handleToggleCompare}
+            onApplyAccordsToCatalog={handleApplyQuizAccords}
+          />
+        </Suspense>
       )}
 
       {currentPage === 'detail' && selectedPerfume && (
-        <PerfumeDetailView
-          perfume={selectedPerfume}
-          allPerfumes={catalog.perfumes}
-          isInComparison={comparison.comparisonIds.includes(selectedPerfume.id)}
-          onBackToCatalog={() => {
-            catalog.setBrandFilter('todas');
-            setCurrentPage('catalog');
-            pushBrowserRoute({ page: 'catalog' });
-            scrollToTop();
-          }}
-          onFilterByBrand={handleFilterByBrandFromBreadcrumb}
-          onFilterByLine={handleFilterByLineFromBreadcrumb}
-          onSelectPerfume={openPerfumeDetail}
-          onSearchByAccords={handleSearchByAccords}
-          onToggleCompare={handleToggleCompare}
-          onOpenComparison={() => setIsComparisonOpen(true)}
-        />
+        <Suspense fallback={<LoadingState message="Carregando ficha olfativa..." />}>
+          <PerfumeDetailView
+            key={selectedPerfume.id}
+            perfume={selectedPerfume}
+            allPerfumes={catalog.perfumes}
+            isInComparison={comparison.comparisonIds.includes(selectedPerfume.id)}
+            onBackToCatalog={() => {
+              catalog.setBrandFilter('todas');
+              setCurrentPage('catalog');
+              pushBrowserRoute({ page: 'catalog' });
+            }}
+            onFilterByBrand={handleFilterByBrandFromBreadcrumb}
+            onFilterByLine={handleFilterByLineFromBreadcrumb}
+            onSelectPerfume={openPerfumeDetail}
+            onSearchByAccords={handleSearchByAccords}
+            onToggleCompare={handleToggleCompare}
+            onOpenComparison={() => setIsComparisonOpen(true)}
+          />
+        </Suspense>
       )}
 
       {currentPage === 'guide' && (
-        <PerfumeryGuideView
-          content={education.content}
-          status={education.status}
-          errorMessage={education.errorMessage}
-          onRetry={education.retryLoad}
-          onExploreCategory={handleExploreCategory}
-        />
+        <Suspense fallback={<LoadingState message="Carregando Guia da Perfumaria..." />}>
+          <PerfumeryGuideView
+            content={education.content}
+            status={education.status}
+            errorMessage={education.errorMessage}
+            onRetry={education.retryLoad}
+            onExploreCategory={handleExploreCategory}
+          />
+        </Suspense>
       )}
 
       <ComparisonModal

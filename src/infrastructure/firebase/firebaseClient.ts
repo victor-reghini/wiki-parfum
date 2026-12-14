@@ -9,57 +9,96 @@ export interface FirebaseServices {
   readonly storage: FirebaseStorage;
 }
 
-let cachedServicesPromise: Promise<FirebaseServices> | null = null;
+let cachedAppPromise: Promise<FirebaseApp> | null = null;
+let cachedStoragePromise: Promise<FirebaseStorage> | null = null;
+let cachedFirestorePromise: Promise<Firestore> | null = null;
 let cachedConfigKey: string | null = null;
 
-async function initializeFirebaseServices(
-  config: FirebaseWebConfig,
-): Promise<FirebaseServices> {
-  const [{ getApps, initializeApp }, firestoreModule, { getStorage }] = await Promise.all([
-    import('firebase/app'),
-    import('firebase/firestore'),
-    import('firebase/storage'),
-  ]);
-
-  const existingApps = getApps();
-  const app =
-    existingApps.length > 0
-      ? existingApps[0]
-      : initializeApp({
-          apiKey: config.apiKey,
-          authDomain: config.authDomain,
-          projectId: config.projectId,
-          storageBucket: config.storageBucket,
-          messagingSenderId: config.messagingSenderId,
-          appId: config.appId,
-        });
-
-  let db: Firestore;
-  try {
-    db = firestoreModule.initializeFirestore(app, {
-      localCache: firestoreModule.persistentLocalCache({
-        tabManager: firestoreModule.persistentMultipleTabManager(),
-      }),
-    });
-  } catch {
-    db = firestoreModule.getFirestore(app);
+function ensureConfigScope(config: FirebaseWebConfig): void {
+  const configKey = `${config.projectId}:${config.apiKey}:${config.storageBucket}`;
+  if (cachedConfigKey !== configKey) {
+    cachedConfigKey = configKey;
+    cachedAppPromise = null;
+    cachedStoragePromise = null;
+    cachedFirestorePromise = null;
   }
-
-  const storage = getStorage(app);
-  return { app, db, storage };
 }
 
-export function getFirebaseServices(config: FirebaseWebConfig): Promise<FirebaseServices> {
-  const configKey = `${config.projectId}:${config.apiKey}:${config.storageBucket}`;
-  if (cachedServicesPromise && cachedConfigKey === configKey) {
-    return cachedServicesPromise;
+export function getFirebaseApp(config: FirebaseWebConfig): Promise<FirebaseApp> {
+  ensureConfigScope(config);
+  if (cachedAppPromise) {
+    return cachedAppPromise;
   }
 
-  cachedConfigKey = configKey;
-  cachedServicesPromise = initializeFirebaseServices(config).catch((error: unknown) => {
-    cachedServicesPromise = null;
-    cachedConfigKey = null;
-    throw error;
-  });
-  return cachedServicesPromise;
+  cachedAppPromise = import('firebase/app')
+    .then(({ getApps, initializeApp }) => {
+      const existingApps = getApps();
+      return existingApps.length > 0
+        ? existingApps[0]
+        : initializeApp({
+            apiKey: config.apiKey,
+            authDomain: config.authDomain,
+            projectId: config.projectId,
+            storageBucket: config.storageBucket,
+            messagingSenderId: config.messagingSenderId,
+            appId: config.appId,
+          });
+    })
+    .catch((error: unknown) => {
+      cachedAppPromise = null;
+      throw error;
+    });
+
+  return cachedAppPromise;
+}
+
+export function getFirebaseStorage(config: FirebaseWebConfig): Promise<FirebaseStorage> {
+  ensureConfigScope(config);
+  if (cachedStoragePromise) {
+    return cachedStoragePromise;
+  }
+
+  cachedStoragePromise = Promise.all([getFirebaseApp(config), import('firebase/storage')])
+    .then(([app, { getStorage }]) => getStorage(app))
+    .catch((error: unknown) => {
+      cachedStoragePromise = null;
+      throw error;
+    });
+
+  return cachedStoragePromise;
+}
+
+export function getFirebaseFirestore(config: FirebaseWebConfig): Promise<Firestore> {
+  ensureConfigScope(config);
+  if (cachedFirestorePromise) {
+    return cachedFirestorePromise;
+  }
+
+  cachedFirestorePromise = Promise.all([getFirebaseApp(config), import('firebase/firestore')])
+    .then(([app, firestoreModule]) => {
+      try {
+        return firestoreModule.initializeFirestore(app, {
+          localCache: firestoreModule.persistentLocalCache({
+            tabManager: firestoreModule.persistentMultipleTabManager(),
+          }),
+        });
+      } catch {
+        return firestoreModule.getFirestore(app);
+      }
+    })
+    .catch((error: unknown) => {
+      cachedFirestorePromise = null;
+      throw error;
+    });
+
+  return cachedFirestorePromise;
+}
+
+export async function getFirebaseServices(config: FirebaseWebConfig): Promise<FirebaseServices> {
+  const [app, db, storage] = await Promise.all([
+    getFirebaseApp(config),
+    getFirebaseFirestore(config),
+    getFirebaseStorage(config),
+  ]);
+  return { app, db, storage };
 }

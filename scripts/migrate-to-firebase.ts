@@ -8,7 +8,7 @@ import { PERFUMES_CATALOG } from '../src/infrastructure/data/perfumesCatalog';
 import { DEFAULT_FIREBASE_CATALOG_PATH } from '../src/infrastructure/firebase/firebaseConfig';
 
 const PUBLIC_DIR = path.resolve(process.cwd(), 'public');
-const MAX_UPLOAD_CONCURRENCY = 8;
+const MAX_UPLOAD_CONCURRENCY = 16;
 const FIRESTORE_BATCH_LIMIT = 400;
 
 interface CliOptions {
@@ -81,8 +81,8 @@ async function convertPngToWebp(localImagePath: string): Promise<{
 }> {
   const originalBuffer = await readFile(localImagePath);
   const webpBuffer = await sharp(originalBuffer)
-    .resize({ height: 640, withoutEnlargement: true })
-    .webp({ quality: 84, alphaQuality: 90, effort: 5 })
+    .resize({ height: 480, withoutEnlargement: true })
+    .webp({ quality: 78, alphaQuality: 85, effort: 6 })
     .toBuffer();
 
   return {
@@ -195,6 +195,24 @@ async function main(): Promise<void> {
 
       const localPath = path.join(PUBLIC_DIR, perfume.imageUrl.replace(/^\/+/, ''));
       if (!existsSync(localPath)) {
+        if (bucket) {
+          const remoteFile = bucket.file(storageObjectPath);
+          const [exists] = await remoteFile.exists();
+          if (exists) {
+            const [meta] = await remoteFile.getMetadata();
+            const existingToken = meta.metadata?.firebaseStorageDownloadTokens;
+            if (typeof existingToken === 'string' && existingToken.length > 0) {
+              return stripUndefinedDeep({
+                ...perfume,
+                imageUrl: buildFirebaseStorageUrl(
+                  bucketName,
+                  storageObjectPath,
+                  existingToken.split(',')[0].trim(),
+                ),
+              });
+            }
+          }
+        }
         throw new Error(`Imagem local ausente para ${perfume.id}: ${localPath}`);
       }
 
@@ -263,6 +281,7 @@ async function main(): Promise<void> {
     const bundleToken = randomUUID();
     await bucket.file(catalogStoragePath).save(catalogJsonBuffer, {
       resumable: false,
+      gzip: true,
       metadata: {
         contentType: 'application/json; charset=utf-8',
         cacheControl: 'public, max-age=300, stale-while-revalidate=86400',
@@ -301,7 +320,7 @@ async function main(): Promise<void> {
   console.log('\n=== Resumo da Migracao Wiki Parfum -> Firebase ===');
   console.log(`Modo:                   ${options.dryRun ? 'DRY RUN (simulacao local)' : 'PRODUCAO'}`);
   console.log(`Total de perfumes:      ${migratedPerfumes.length}`);
-  console.log(`Imagens convertidas:    ${convertedImagesCount} (PNG -> WebP 640px)`);
+  console.log(`Imagens convertidas:    ${convertedImagesCount} (PNG -> WebP 480px)`);
   console.log(`Fallback SVG (sem PNG): ${svgFallbackCount}`);
   if (convertedImagesCount > 0) {
     console.log(

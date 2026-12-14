@@ -1,13 +1,102 @@
 import type { Perfume } from '../../domain/entities/Perfume';
 import type { IPerfumeRepository } from '../../domain/repositories/PerfumeRepository';
-import { getFirebaseServices } from '../firebase/firebaseClient';
-import type { FirebaseWebConfig } from '../firebase/firebaseConfig';
+import { getFirebaseFirestore, getFirebaseStorage } from '../firebase/firebaseClient';
+import {
+  buildFirebaseStoragePublicUrl,
+  mapPerfumeImagesToFirebaseStorage,
+  type FirebaseWebConfig,
+} from '../firebase/firebaseConfig';
 
 export interface FirebaseCatalogDataSource {
   fetchCatalogBundle(): Promise<readonly Perfume[] | null>;
   fetchAllFromFirestore(): Promise<readonly Perfume[]>;
   fetchByIdFromFirestore(id: string): Promise<Perfume | null>;
 }
+
+export interface CachedCatalogEntry {
+  readonly perfumes: readonly Perfume[];
+  readonly isFresh: boolean;
+}
+
+export interface CatalogBundleCache {
+  read(): Promise<CachedCatalogEntry | null>;
+  write(perfumes: readonly Perfume[]): Promise<void>;
+}
+
+const CATALOG_CACHE_NAME = 'wiki-parfum-catalog-v1';
+const CATALOG_FRESH_TTL_MS = 5 * 60 * 1000;
+const CATALOG_MAX_STALE_MS = 7 * 24 * 60 * 60 * 1000;
+const CACHED_AT_HEADER = 'X-Cached-At';
+
+export class BrowserCatalogBundleCache implements CatalogBundleCache {
+  private readonly cacheKey: string;
+
+  constructor(storageBucket: string, catalogStoragePath: string) {
+    this.cacheKey = `https://cache.wiki-parfum.local/${encodeURIComponent(
+      storageBucket,
+    )}/${encodeURIComponent(catalogStoragePath)}`;
+  }
+
+  async read(): Promise<CachedCatalogEntry | null> {
+    try {
+      if (typeof caches === 'undefined') {
+        return null;
+      }
+
+      const cache = await caches.open(CATALOG_CACHE_NAME);
+      const response = await cache.match(this.cacheKey);
+      if (!response) {
+        return null;
+      }
+
+      const cachedAtRaw = response.headers.get(CACHED_AT_HEADER);
+      const cachedAt = cachedAtRaw ? Number(cachedAtRaw) : 0;
+      const age = Number.isFinite(cachedAt) && cachedAt > 0 ? Date.now() - cachedAt : Infinity;
+
+      if (age > CATALOG_MAX_STALE_MS) {
+        await cache.delete(this.cacheKey);
+        return null;
+      }
+
+      const payload: unknown = await response.json();
+      const perfumes = parseCatalogBundlePayload(payload);
+      if (!perfumes) {
+        return null;
+      }
+
+      return {
+        perfumes,
+        isFresh: age <= CATALOG_FRESH_TTL_MS,
+      };
+    } catch {
+      return null;
+    }
+  }
+
+  async write(perfumes: readonly Perfume[]): Promise<void> {
+    try {
+      if (typeof caches === 'undefined' || perfumes.length === 0) {
+        return;
+      }
+
+      const cache = await caches.open(CATALOG_CACHE_NAME);
+      const response = new Response(JSON.stringify({ perfumes }), {
+        headers: {
+          'Content-Type': 'application/json; charset=utf-8',
+          [CACHED_AT_HEADER]: String(Date.now()),
+        },
+      });
+      await cache.put(this.cacheKey, response);
+    } catch {
+      // Ignore Cache API quota or private-browsing restrictions.
+    }
+  }
+}
+
+const NOOP_BUNDLE_CACHE: CatalogBundleCache = {
+  read: async () => null,
+  write: async () => undefined,
+};
 
 function isPerfumeRecord(value: unknown): value is Perfume {
   if (!value || typeof value !== 'object' || Array.isArray(value)) {
@@ -38,16 +127,24 @@ export function parseCatalogBundlePayload(payload: unknown): readonly Perfume[] 
   return valid.length > 0 ? valid : null;
 }
 
-const defaultFallbackLoader = (): Promise<readonly Perfume[]> =>
-  import('../data/perfumesCatalog').then((module) => module.PERFUMES_CATALOG);
+function createDefaultFallbackLoader(
+  storageBucket?: string | null,
+): () => Promise<readonly Perfume[]> {
+  return () =>
+    import('../data/perfumesCatalog').then((module) =>
+      mapPerfumeImagesToFirebaseStorage(module.PERFUMES_CATALOG, storageBucket),
+    );
+}
 
 export class FirebasePerfumeRepository implements IPerfumeRepository {
   private cachedPerfumes: readonly Perfume[] | null = null;
   private pendingLoad: Promise<readonly Perfume[]> | null = null;
+  private backgroundRefresh: Promise<void> | null = null;
 
   constructor(
     private readonly dataSource: FirebaseCatalogDataSource,
-    private readonly loadFallbackCatalog: () => Promise<readonly Perfume[]> = defaultFallbackLoader,
+    private readonly loadFallbackCatalog: () => Promise<readonly Perfume[]> = createDefaultFallbackLoader(),
+    private readonly bundleCache: CatalogBundleCache = NOOP_BUNDLE_CACHE,
   ) {}
 
   async findAll(): Promise<readonly Perfume[]> {
@@ -83,11 +180,43 @@ export class FirebasePerfumeRepository implements IPerfumeRepository {
     return all.find((perfume) => perfume.id === id) ?? null;
   }
 
+  private async refreshBundleInBackground(): Promise<void> {
+    if (this.backgroundRefresh !== null) {
+      return this.backgroundRefresh;
+    }
+
+    this.backgroundRefresh = (async () => {
+      try {
+        const freshBundle = await this.dataSource.fetchCatalogBundle();
+        if (freshBundle && freshBundle.length > 0) {
+          this.cachedPerfumes = freshBundle;
+          await this.bundleCache.write(freshBundle);
+        }
+      } catch {
+        // Keep stale cached catalog silently when offline or unreachable.
+      } finally {
+        this.backgroundRefresh = null;
+      }
+    })();
+
+    return this.backgroundRefresh;
+  }
+
   private async resolveCatalog(): Promise<readonly Perfume[]> {
+    const cached = await this.bundleCache.read();
+    if (cached && cached.perfumes.length > 0) {
+      this.cachedPerfumes = cached.perfumes;
+      if (!cached.isFresh) {
+        void this.refreshBundleInBackground();
+      }
+      return cached.perfumes;
+    }
+
     try {
       const bundle = await this.dataSource.fetchCatalogBundle();
       if (bundle && bundle.length > 0) {
         this.cachedPerfumes = bundle;
+        void this.bundleCache.write(bundle);
         return bundle;
       }
     } catch {
@@ -98,6 +227,7 @@ export class FirebasePerfumeRepository implements IPerfumeRepository {
       const firestoreItems = await this.dataSource.fetchAllFromFirestore();
       if (firestoreItems.length > 0) {
         this.cachedPerfumes = firestoreItems;
+        void this.bundleCache.write(firestoreItems);
         return firestoreItems;
       }
     } catch {
@@ -115,7 +245,25 @@ export function createFirebasePerfumeRepository(
 ): FirebasePerfumeRepository {
   const dataSource: FirebaseCatalogDataSource = {
     async fetchCatalogBundle(): Promise<readonly Perfume[] | null> {
-      const { storage } = await getFirebaseServices(config);
+      const publicUrl = buildFirebaseStoragePublicUrl(
+        config.storageBucket,
+        config.catalogStoragePath,
+      );
+
+      try {
+        const directResponse = await fetch(publicUrl);
+        if (directResponse.ok) {
+          const payload: unknown = await directResponse.json();
+          const parsed = parseCatalogBundlePayload(payload);
+          if (parsed) {
+            return parsed;
+          }
+        }
+      } catch {
+        // Fall through to SDK getDownloadURL when direct REST fetch fails.
+      }
+
+      const storage = await getFirebaseStorage(config);
       const { getDownloadURL, ref } = await import('firebase/storage');
       const url = await getDownloadURL(ref(storage, config.catalogStoragePath));
       const response = await fetch(url);
@@ -127,7 +275,7 @@ export function createFirebasePerfumeRepository(
     },
 
     async fetchAllFromFirestore(): Promise<readonly Perfume[]> {
-      const { db } = await getFirebaseServices(config);
+      const db = await getFirebaseFirestore(config);
       const { collection, getDocs } = await import('firebase/firestore');
       const snapshot = await getDocs(collection(db, 'perfumes'));
       const items: Perfume[] = [];
@@ -141,7 +289,7 @@ export function createFirebasePerfumeRepository(
     },
 
     async fetchByIdFromFirestore(id: string): Promise<Perfume | null> {
-      const { db } = await getFirebaseServices(config);
+      const db = await getFirebaseFirestore(config);
       const { doc, getDoc } = await import('firebase/firestore');
       const snap = await getDoc(doc(db, 'perfumes', id));
       if (!snap.exists()) {
@@ -152,5 +300,9 @@ export function createFirebasePerfumeRepository(
     },
   };
 
-  return new FirebasePerfumeRepository(dataSource);
+  return new FirebasePerfumeRepository(
+    dataSource,
+    createDefaultFallbackLoader(config.storageBucket),
+    new BrowserCatalogBundleCache(config.storageBucket, config.catalogStoragePath),
+  );
 }

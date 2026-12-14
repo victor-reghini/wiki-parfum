@@ -1,3 +1,4 @@
+import { useLayoutEffect, useRef } from 'react';
 import type { Perfume } from '../../../domain/entities/Perfume';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { BottleIllustration } from '../common/BottleIllustration';
@@ -47,6 +48,17 @@ export function PerfumeDetailView({
   onToggleCompare,
   onOpenComparison,
 }: PerfumeDetailViewProps) {
+  const detailTopRef = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    if (typeof window !== 'undefined') {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+    }
+    detailTopRef.current?.focus({ preventScroll: true });
+  }, [perfume.id]);
+
   const perfumeById = new Map(allPerfumes.map((item) => [item.id, item]));
 
   const resolveSuggestedPerfume = (
@@ -96,7 +108,11 @@ export function PerfumeDetailView({
   ];
 
   return (
-    <div className="atelier-fade-in space-y-6 sm:space-y-8">
+    <div
+      ref={detailTopRef}
+      tabIndex={-1}
+      className="atelier-fade-in space-y-6 sm:space-y-8 outline-none"
+    >
       <nav aria-label="Navegação estrutural" className="text-xs text-slate">
         <ol className="flex flex-wrap items-center gap-1">
           <li>

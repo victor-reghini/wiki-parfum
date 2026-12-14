@@ -95,7 +95,7 @@ export function PerfumeCard({
         <div className="flex items-start gap-4 sm:gap-5">
           <div className="w-24 sm:w-28 shrink-0 bg-alabaster rounded-2xl py-3.5 px-2 border border-hairline group-hover:border-gold/50 flex flex-col items-center justify-center transition">
             <div className="transition-transform duration-200 group-hover:scale-[1.03]">
-              <PerfumeBottleMedia perfume={perfume} size="md" />
+              <PerfumeBottleMedia perfume={perfume} size="md" priority={rankIndex < 6} />
             </div>
             <span className="mt-2.5 text-[10px] font-bold uppercase tracking-wider text-slate">
               {perfume.category}
