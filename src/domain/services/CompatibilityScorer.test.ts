@@ -87,7 +87,7 @@ describe('RankPerfumesUseCase', () => {
         (item) => item.imageUrl === `/images/perfumes/${item.id}.png`,
       ),
     ).toBe(true);
-    expect(PERFUMES_CATALOG.every((item) => item.buyingGuide.similares.length >= 1)).toBe(true);
+    expect(PERFUMES_CATALOG.every((item) => item.buyingGuide.similares.length >= 2)).toBe(true);
 
     const byId = new Map(PERFUMES_CATALOG.map((item) => [item.id, item]));
     expect(byId.get('ch-212-vip-feminino')?.buyingGuide.similares.length).toBeGreaterThanOrEqual(2);
@@ -103,6 +103,8 @@ describe('RankPerfumesUseCase', () => {
         if (item.linkedPerfumeId) {
           expect(item.linkedPerfumeId).not.toBe(perfume.id);
           expect(ids.has(item.linkedPerfumeId)).toBe(true);
+        } else {
+          expect(item.brand.toLowerCase()).not.toBe(perfume.brand.toLowerCase());
         }
       }
       for (const item of perfume.buyingGuide.inspirados) {

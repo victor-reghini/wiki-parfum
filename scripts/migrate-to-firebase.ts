@@ -185,7 +185,11 @@ async function main(): Promise<void> {
             if (typeof existingToken === 'string' && existingToken.length > 0) {
               return stripUndefinedDeep({
                 ...perfume,
-                imageUrl: buildFirebaseStorageUrl(bucketName, storageObjectPath, existingToken),
+                imageUrl: buildFirebaseStorageUrl(
+                  bucketName,
+                  storageObjectPath,
+                  existingToken.split(',')[0].trim(),
+                ),
               });
             }
           }
@@ -284,7 +288,7 @@ async function main(): Promise<void> {
       gzip: true,
       metadata: {
         contentType: 'application/json; charset=utf-8',
-        cacheControl: 'public, max-age=300, stale-while-revalidate=86400',
+        cacheControl: 'public, max-age=60, stale-while-revalidate=3600',
         metadata: {
           firebaseStorageDownloadTokens: bundleToken,
         },

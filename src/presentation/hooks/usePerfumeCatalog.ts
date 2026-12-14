@@ -93,7 +93,11 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
 
   useEffect(() => {
     void loadCatalog();
-  }, [loadCatalog]);
+    return dependencies.getCatalog.subscribe((freshItems) => {
+      setPerfumes(freshItems);
+      setStatus('ready');
+    });
+  }, [dependencies.getCatalog, loadCatalog]);
 
   const setBrandFilter = useCallback((brand: 'todas' | string) => {
     setBrandFilterState(brand);

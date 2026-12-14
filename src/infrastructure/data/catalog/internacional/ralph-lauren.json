@@ -1,0 +1,2130 @@
+[
+  {
+    "id": "ralph-lauren-polo",
+    "name": "Polo",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/ralph-lauren-polo.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Woody Chypre",
+    "perfumer": "Carlos Benaïm",
+    "year": 1978,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Polo (Woody Chypre)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8C6245",
+    "bottleAccentHex": "#4D311E",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de amadeirado e aromático.",
+    "summary": "Polo de Ralph Lauren (1978) combina perfil woody chypre com destaques de artemisia, manjericão, carnation, chamomile.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Primavera",
+      "Outono",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 68,
+      "primavera": 82,
+      "verao": 64,
+      "outono": 78,
+      "dia": 78,
+      "noite": 74
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 96
+      },
+      {
+        "name": "aromático",
+        "pct": 96
+      },
+      {
+        "name": "especiado",
+        "pct": 67
+      },
+      {
+        "name": "doce",
+        "pct": 55
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Artemisia",
+        "Manjericão",
+        "Bergamota",
+        "Caraway",
+        "Coentro",
+        "Bagas de Zimbro"
+      ],
+      "coracao": [
+        "Carnation",
+        "Chamomile",
+        "Gerânio",
+        "Jasmim",
+        "Couro",
+        "Pimenta",
+        "Pine Tree Needles",
+        "Rosa"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Cedro",
+        "Almíscar (Musk)",
+        "Musgo de Carvalho",
+        "Patchouli",
+        "Tabaco",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Wanted Eau de Parfum",
+          "brand": "Azzaro",
+          "similarityLabel": "Alta afinidade amadeirado e aromático (92%)",
+          "priceRange": "R$ 360 a R$ 650 (ref. BR)",
+          "searchQuery": "Azzaro Wanted Eau de Parfum comprar",
+          "description": "Compartilha notas de Bagas de Zimbro, Vetiver na proposta amadeirado aromático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azzaro-wanted-eau-de-parfum"
+        },
+        {
+          "name": "Gentle Fluidity Silver",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Alta afinidade amadeirado e aromático (91%)",
+          "priceRange": "R$ 1.950 a R$ 2.900 (ref. BR)",
+          "searchQuery": "Maison Francis Kurkdjian Gentle Fluidity Silver comprar",
+          "description": "Compartilha notas de Bergamota, Coentro, Bagas de Zimbro na proposta aromático especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-francis-kurkdjian-gentle-fluidity-silver"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "ralph-lauren-polo-67",
+    "name": "Polo 67",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/ralph-lauren-polo-67.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático",
+    "perfumer": "Marie Salamagne",
+    "year": 2024,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Polo (Amadeirado Aromático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8EC4AE",
+    "bottleAccentHex": "#367A5E",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de aromático e cítrico.",
+    "summary": "Polo 67 de Ralph Lauren (2024) combina perfil amadeirado aromático com destaques de bergamota, limão, zimbro, rose hip.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Verão",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 88,
+      "verao": 90,
+      "outono": 62,
+      "dia": 92,
+      "noite": 54
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 96
+      },
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "amadeirado",
+        "pct": 70
+      },
+      {
+        "name": "frutado",
+        "pct": 69
+      },
+      {
+        "name": "especiado",
+        "pct": 62
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Limão",
+        "Abacaxi"
+      ],
+      "coracao": [
+        "Zimbro",
+        "Rose Hip",
+        "Sálvia"
+      ],
+      "fundo": [
+        "Goldenrod",
+        "Patchouli",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo 67 (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo 67 comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Essencial Clássico Masculino Deo Parfum",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade aromático e cítrico (90%)",
+          "priceRange": "R$ 239 a R$ 279 (ref. BR)",
+          "searchQuery": "Natura Essencial Classico Masculino Deo Parfum comprar",
+          "description": "Compartilha notas de Bergamota, Zimbro, Sálvia na proposta amadeirado aromático cedro sândalo (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "essencial-classico-masc"
+        },
+        {
+          "name": "Malbec Noir",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade aromático e cítrico (91%)",
+          "priceRange": "R$ 209 a R$ 239 (ref. BR)",
+          "searchQuery": "Malbec Noir O Boticario 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Limão, Abacaxi na proposta amadeirado especiado (Deo Colônia (10 a 12%)).",
+          "linkedPerfumeId": "malbec-noir"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "ralph-lauren-polo-67-eau-de-parfum",
+    "name": "Polo 67 Eau de Parfum",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/ralph-lauren-polo-67-eau-de-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático",
+    "perfumer": "Ralph Lauren Studio",
+    "year": 2025,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Polo (Amadeirado Aromático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8EC4AE",
+    "bottleAccentHex": "#367A5E",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de aromático e cítrico.",
+    "summary": "Polo 67 Eau de Parfum de Ralph Lauren (2025) combina perfil amadeirado aromático com destaques de bergamota, cardamomo, cipreste, lavanda.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Verão",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 88,
+      "verao": 90,
+      "outono": 62,
+      "dia": 92,
+      "noite": 54
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 96
+      },
+      {
+        "name": "cítrico",
+        "pct": 96
+      },
+      {
+        "name": "frutado",
+        "pct": 89
+      },
+      {
+        "name": "doce",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 80
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Cardamomo",
+        "Green Mandarin"
+      ],
+      "coracao": [
+        "Cipreste",
+        "Lavanda",
+        "Abacaxi",
+        "Sesame"
+      ],
+      "fundo": [
+        "Benjoim",
+        "Cedarwood",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo 67 Eau de Parfum (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo 67 Eau de Parfum comprar",
+        "note": "Variação oficial EDP (15 a 20%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Uomo Born in Roma Coral Fantasy",
+          "brand": "Valentino",
+          "similarityLabel": "Proposta aromático e frutado semelhante (79%)",
+          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
+          "searchQuery": "Valentino Uomo Born in Roma Coral Fantasy comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo, Lavanda na proposta amadeirado aromático maçã tabaco (EDT (8 a 14%)).",
+          "linkedPerfumeId": "valentino-uomo-bir-coral-fantasy"
+        },
+        {
+          "name": "Capim-Limão Tangerina L’Occitane Au Brésil",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Proposta cítrico e frutado semelhante (79%)",
+          "priceRange": "R$ 115 a R$ 195 (ref. BR)",
+          "searchQuery": "L'Occitane au Bresil Capim-Limao Tangerina L’Occitane Au Bresil comprar",
+          "description": "Compartilha notas de Green Mandarin na proposta aromático contemporâneo (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "l-occitane-au-bresil-capim-limao-tangerina"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "ralph-lauren-polo-67-team-usa",
+    "name": "Polo 67 Team USA",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/ralph-lauren-polo-67-team-usa.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Aquático",
+    "perfumer": "Ralph Lauren Studio",
+    "year": 2025,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Polo (Aromático Aquático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8EC4AE",
+    "bottleAccentHex": "#367A5E",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de aromático e amadeirado.",
+    "summary": "Polo 67 Team USA de Ralph Lauren (2025) combina perfil aromático aquático com destaques de bergamota, sálvia esclareia, gerânio, vetiver do haiti.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Primavera",
+      "Outono",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 68,
+      "primavera": 82,
+      "verao": 64,
+      "outono": 78,
+      "dia": 78,
+      "noite": 74
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 96
+      },
+      {
+        "name": "amadeirado",
+        "pct": 79
+      },
+      {
+        "name": "atalcado",
+        "pct": 72
+      },
+      {
+        "name": "especiado",
+        "pct": 71
+      },
+      {
+        "name": "doce",
+        "pct": 55
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota"
+      ],
+      "coracao": [
+        "Sálvia Esclareia",
+        "Gerânio",
+        "Sunflower"
+      ],
+      "fundo": [
+        "Vetiver do Haiti",
+        "Patchouli",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo 67 Team USA (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo 67 Team USA comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Essences 29",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade aromático e amadeirado (89%)",
+          "priceRange": "R$ 140 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Essences 29 comprar",
+          "description": "Compartilha notas de Bergamota, Sálvia Esclareia, Vetiver do Haiti na proposta aromático contemporâneo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-essences-29"
+        },
+        {
+          "name": "Kaiak Sonar",
+          "brand": "Natura",
+          "similarityLabel": "Proposta aromático e amadeirado semelhante (74%)",
+          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
+          "searchQuery": "Natura Kaiak Sonar comprar",
+          "description": "Compartilha notas de Sálvia Esclareia, Gerânio, Vetiver do Haiti na proposta aromático aquático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kaiak-sonar"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "rl-polo-black-edt",
+    "name": "Polo Black Eau de Toilette",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/rl-polo-black-edt.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "75ml, 125ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático Manga Gelada",
+    "perfumer": "Pierre Negrin",
+    "year": 2005,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Polo (Amadeirado Aromático Manga Gelada)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#1C1D21",
+    "bottleAccentHex": "#B6B9BE",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de frutado e aromático.",
+    "summary": "Signature urbano famoso pela combinação inconfundível de manga gelada, sálvia prata, tangerina, fava tonka e patchouli escuro.",
+    "occasions": [
+      "Noite",
+      "Trabalho",
+      "Dia",
+      "Outono",
+      "Primavera"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 80,
+      "verao": 62,
+      "outono": 86,
+      "dia": 78,
+      "noite": 86
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 88
+      },
+      {
+        "name": "aromático",
+        "pct": 86
+      },
+      {
+        "name": "amadeirado",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 76
+      },
+      {
+        "name": "fresco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Manga Gelada",
+        "Tangerina",
+        "Limão"
+      ],
+      "coracao": [
+        "Sálvia",
+        "Artemísia Prata",
+        "Hedione"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Sândalo",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Black Eau de Toilette (75ml, 125ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 530 a R$ 690 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Black Eau de Toilette comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Zaad Mondo",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta frutado e aromático semelhante (79%)",
+          "priceRange": "R$ 269 a R$ 319 (ref. BR)",
+          "searchQuery": "O Boticario Zaad Mondo Eau de Parfum 95ml comprar",
+          "description": "Compartilha notas de Sálvia, Patchouli, Sândalo na proposta amadeirado aromático aquático (EDP (15 a 18%)).",
+          "linkedPerfumeId": "zaad-mondo"
+        },
+        {
+          "name": "Fakhar Black",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Proposta frutado e aromático semelhante (84%)",
+          "priceRange": "R$ 650 a R$ 820 (ref. BR)",
+          "searchQuery": "YSL Y Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Sálvia, Fava Tonka na proposta fougère aromático amadeirado (EDP (15 a 18%)).",
+          "linkedPerfumeId": "lattafa-fakhar-black"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "polo-blue-edt",
+    "name": "Polo Blue",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/polo-blue-edt.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "75ml, 125ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Fougère Aquático",
+    "perfumer": "Carlos Benaïm e Christophe Laudamiel",
+    "year": 2003,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (10 a 15%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Vidro Azul Royal Translúcido com Jogador Prata",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#2A43A0",
+    "bottleAccentHex": "#C5C9CE",
+    "bottleMeaning": "O azul royal traduz a liberdade marítima e esportiva de pepino refrescante, melão, manjericão e camurça limpa.",
+    "summary": "Ícone esportivo elegante dos anos 2000: saída suculenta e aquática de pepino, melão e tangerina sobre manjericão, sálvia, gerânio e camurça confortável.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Trabalho",
+      "Primavera",
+      "Pós-banho"
+    ],
+    "climateStats": {
+      "inverno": 34,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 60,
+      "dia": 92,
+      "noite": 52
+    },
+    "accords": [
+      {
+        "name": "aquático",
+        "pct": 92
+      },
+      {
+        "name": "aromático",
+        "pct": 88
+      },
+      {
+        "name": "fresco",
+        "pct": 86
+      },
+      {
+        "name": "frutado",
+        "pct": 76
+      },
+      {
+        "name": "almiscarado",
+        "pct": 64
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pepino",
+        "Melão",
+        "Tangerina"
+      ],
+      "coracao": [
+        "Manjericão",
+        "Sálvia",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Camurça (Suede)",
+        "Almíscar",
+        "Notas Amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Blue Eau de Toilette (125ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 580 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Blue EDT 125ml comprar",
+        "note": "Extremamente fácil de agradar no trabalho, faculdade e atividades ao ar livre."
+      },
+      "similares": [
+        {
+          "name": "Light Blue Eau Intense",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Frescor cítrico limpo para o mesmo clima",
+          "priceRange": "R$ 590 a R$ 740",
+          "searchQuery": "Dolce Gabbana Light Blue Eau Intense comprar",
+          "description": "Mais voltado ao limão salino enquanto Polo Blue aposta em pepino, melão e ervas.",
+          "linkedPerfumeId": "light-blue-eau-intense"
+        },
+        {
+          "name": "Creed Green Irish Tweed",
+          "brand": "Creed",
+          "similarityLabel": "Fougère clássico diurno em faixa de nicho",
+          "priceRange": "R$ 2.350 a R$ 2.950",
+          "searchQuery": "Creed Green Irish Tweed comprar",
+          "description": "Leitura aristocrática mais seca de folha de violeta e sândalo.",
+          "linkedPerfumeId": "creed-green-irish-tweed"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Kaiak Aero",
+          "brand": "Natura",
+          "similarityLabel": "Opção nacional verde-aquática para o calor",
+          "priceRange": "R$ 139 a R$ 169",
+          "searchQuery": "Natura Kaiak Aero comprar",
+          "description": "Entrega energia ozônica e herbal acessível para uso diário no Brasil.",
+          "linkedPerfumeId": "kaiak-aero"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rl-polo-blue-edp",
+    "name": "Polo Blue Eau de Parfum",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/rl-polo-blue-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "75ml, 125ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático Marinho",
+    "perfumer": "Carlos Benaïm",
+    "year": 2016,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Polo (Amadeirado Aromático Marinho)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#183C6E",
+    "bottleAccentHex": "#C5C9CF",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de aromático e aquático.",
+    "summary": "Eleva a sofisticação do Polo Blue tradicional combinando brisa marinha e bergamota com íris, manjericão, camurça e vetiver amadeirado.",
+    "occasions": [
+      "Dia",
+      "Trabalho",
+      "Primavera",
+      "Verão",
+      "Noite"
+    ],
+    "climateStats": {
+      "inverno": 58,
+      "primavera": 90,
+      "verao": 86,
+      "outono": 78,
+      "dia": 92,
+      "noite": 78
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 92
+      },
+      {
+        "name": "aquático",
+        "pct": 86
+      },
+      {
+        "name": "amadeirado",
+        "pct": 82
+      },
+      {
+        "name": "fresco",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Cardamomo",
+        "Notas Marinhas"
+      ],
+      "coracao": [
+        "Raiz de Íris",
+        "Manjericão",
+        "Verbena",
+        "Sálvia Esclareia"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Camurça",
+        "Patchouli",
+        "Notas Amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Blue Eau de Parfum (75ml, 125ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Blue Eau de Parfum comprar",
+        "note": "Variação oficial EDP (15 a 20%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Acqua di Giò Parfum",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade aromático e aquático (92%)",
+          "priceRange": "R$ 720 a R$ 850 (ref. BR)",
+          "searchQuery": "Acqua di Gio Parfum 125ml comprar",
+          "description": "Compartilha notas de Bergamota, Notas Marinhas, Sálvia Esclareia na proposta aromático aquático (Parfum (20 a 25%)).",
+          "linkedPerfumeId": "acqua-di-gio-parfum"
+        },
+        {
+          "name": "Kaiak Sonar",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade aromático e aquático (97%)",
+          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
+          "searchQuery": "Natura Kaiak Sonar comprar",
+          "description": "Compartilha notas de Cardamomo, Notas Marinhas, Sálvia Esclareia na proposta aromático aquático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kaiak-sonar"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "ralph-lauren-polo-blue-gold-blend",
+    "name": "Polo Blue Gold Blend",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/ralph-lauren-polo-blue-gold-blend.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Carlos Benaïm",
+    "year": 2019,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Polo (Amadeirado Especiado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#EDE07A",
+    "bottleAccentHex": "#C4A827",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de cítrico e especiado.",
+    "summary": "Polo Blue Gold Blend de Ralph Lauren (2019) combina perfil amadeirado especiado com destaques de cardamomo, citron, maçã verde, lavanda.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Verão",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 88,
+      "verao": 90,
+      "outono": 62,
+      "dia": 92,
+      "noite": 54
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 96
+      },
+      {
+        "name": "especiado",
+        "pct": 92
+      },
+      {
+        "name": "aromático",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 85
+      },
+      {
+        "name": "fresco",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo",
+        "Citron",
+        "Gengibre",
+        "Toranja",
+        "Lima",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Maçã Verde",
+        "Lavanda",
+        "Melon",
+        "Sálvia"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Incenso",
+        "Patchouli",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Blue Gold Blend (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Blue Gold Blend comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Terre d'Hermès",
+          "brand": "Hermès",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (87%)",
+          "priceRange": "R$ 680 a R$ 820 (ref. BR)",
+          "searchQuery": "Terre d Hermes Eau de Toilette 100ml comprar",
+          "description": "Compartilha notas de Toranja, Pimenta, Patchouli na proposta amadeirado especiado mineral (EDT (10 a 15%)).",
+          "linkedPerfumeId": "terre-dhermes-edt"
+        },
+        {
+          "name": "Absolu Aventus Eau de Parfum",
+          "brand": "Creed",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (82%)",
+          "priceRange": "R$ 3.100 a R$ 3.900 (ref. BR)",
+          "searchQuery": "Creed Absolu Aventus Eau de Parfum comprar",
+          "description": "Compartilha notas de Cardamomo, Gengibre, Toranja na proposta amadeirado especiado toranja especiarias (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "creed-absolu-aventus"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "rl-polo-blue-parfum",
+    "name": "Polo Blue Parfum",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/rl-polo-blue-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "Parfum",
+    "volumeOptions": "75ml, 125ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aquático Carvalho",
+    "perfumer": "Carlos Benaïm e Pascal Gaurin",
+    "year": 2022,
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Polo (Amadeirado Aquático Carvalho)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#152B4E",
+    "bottleAccentHex": "#D1A046",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de amadeirado e aromático.",
+    "summary": "Madeiras recicladas de barril de carvalho, olíbano resinoso e cardamomo aprofundam o frescor azul-marinho clássico da linha Polo.",
+    "occasions": [
+      "Trabalho",
+      "Noite",
+      "Outono",
+      "Primavera"
+    ],
+    "climateStats": {
+      "inverno": 74,
+      "primavera": 82,
+      "verao": 68,
+      "outono": 88,
+      "dia": 82,
+      "noite": 86
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "aromático",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "aquático",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Cardamomo",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Sálvia Esclareia",
+        "Vetiver",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Carvalho",
+        "Olíbano",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Blue Parfum (75ml, 125ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 680 a R$ 870 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Blue Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Kaiak Sonar",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade amadeirado e aromático (93%)",
+          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
+          "searchQuery": "Natura Kaiak Sonar comprar",
+          "description": "Compartilha notas de Cardamomo, Lavanda, Sálvia Esclareia na proposta aromático aquático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kaiak-sonar"
+        },
+        {
+          "name": "Attraction Sensation Para Ele",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade amadeirado e aromático (91%)",
+          "priceRange": "R$ 109 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Attraction Sensation Para Ele 75ml comprar",
+          "description": "Compartilha notas de Cardamomo, Lavanda, Vetiver na proposta amadeirado aromático couro (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "avon-attraction-sensation-ele"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "ralph-lauren-polo-cologne-intense-eau-de-parfum",
+    "name": "Polo Cologne Intense Eau de Parfum",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/ralph-lauren-polo-cologne-intense-eau-de-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Fougère",
+    "perfumer": "Ralph Lauren Studio",
+    "year": 2021,
+    "concentration": "Eau de Parfum Intense",
+    "concentrationShort": "EDP Intense (18 a 22%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Polo (Aromático Fougère)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8EC4AE",
+    "bottleAccentHex": "#367A5E",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de aromático e especiado.",
+    "summary": "Polo Cologne Intense Eau de Parfum de Ralph Lauren (2021) combina perfil aromático fougère com destaques de manjericão, toranja, sálvia esclareia, tomilho.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Eventos",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 58,
+      "verao": 26,
+      "outono": 88,
+      "dia": 46,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 96
+      },
+      {
+        "name": "especiado",
+        "pct": 76
+      },
+      {
+        "name": "amadeirado",
+        "pct": 55
+      },
+      {
+        "name": "cítrico",
+        "pct": 55
+      },
+      {
+        "name": "âmbar",
+        "pct": 55
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Manjericão",
+        "Toranja",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Sálvia Esclareia",
+        "Tomilho",
+        "Folha de Violeta"
+      ],
+      "fundo": [
+        "Ambroxan",
+        "Patchouli",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Cologne Intense Eau de Parfum (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Cologne Intense Eau de Parfum comprar",
+        "note": "Variação oficial EDP Intense (18 a 22%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Maahir Legacy",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade aromático e especiado (97%)",
+          "priceRange": "R$ 210 a R$ 360 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Maahir Legacy comprar",
+          "description": "Compartilha notas de Toranja, Hortelã, Ambroxan na proposta aromático contemporâneo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-maahir-legacy"
+        },
+        {
+          "name": "Sauvage Eau de Toilette",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade aromático e especiado (93%)",
+          "priceRange": "R$ 680 a R$ 820 (ref. BR)",
+          "searchQuery": "Dior Sauvage EDT 100ml comprar",
+          "description": "Compartilha notas de Ambroxan, Patchouli, Vetiver na proposta aromático fougère ambarado (EDT (12 a 15%)).",
+          "linkedPerfumeId": "sauvage-edt"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "ralph-lauren-polo-double-black",
+    "name": "Polo Double Black",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/ralph-lauren-polo-double-black.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Ellen Molner",
+    "year": 2006,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Polo (Amadeirado Especiado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#AD4C33",
+    "bottleAccentHex": "#6B2214",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de especiado e coco.",
+    "summary": "Polo Double Black de Ralph Lauren (2006) combina perfil amadeirado especiado com destaques de manga, pimenta, indonesian nutmeg, roasted coffee beans.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Primavera",
+      "Outono",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 68,
+      "primavera": 82,
+      "verao": 64,
+      "outono": 78,
+      "dia": 78,
+      "noite": 74
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 96
+      },
+      {
+        "name": "coco",
+        "pct": 70
+      },
+      {
+        "name": "amadeirado",
+        "pct": 68
+      },
+      {
+        "name": "aromático",
+        "pct": 64
+      },
+      {
+        "name": "frutado",
+        "pct": 62
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Manga",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Indonesian Nutmeg",
+        "Roasted Coffee Beans"
+      ],
+      "fundo": [
+        "Cardamomo",
+        "Bagas de Zimbro",
+        "Woodsy Notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Double Black (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Double Black comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "K by Dolce & Gabbana Eau de Parfum",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Proposta especiado e amadeirado semelhante (79%)",
+          "priceRange": "R$ 540 a R$ 710 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana K by Dolce & Gabbana Eau de Parfum comprar",
+          "description": "Compartilha notas de Cardamomo, Bagas de Zimbro na proposta amadeirado especiado figo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dg-k-edp"
+        },
+        {
+          "name": "Essencial Exclusivo Masculino",
+          "brand": "Natura",
+          "similarityLabel": "Proposta especiado e amadeirado semelhante (81%)",
+          "priceRange": "R$ 249 a R$ 289 (ref. BR)",
+          "searchQuery": "Natura Essencial Exclusivo Masculino 100ml comprar",
+          "description": "Compartilha notas de Cardamomo na proposta amadeirado especiado intenso (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "essencial-exclusivo-masculino"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "ralph-lauren-polo-explorer",
+    "name": "Polo Explorer",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/ralph-lauren-polo-explorer.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático",
+    "perfumer": "Honorine Blanc, Harry Fremont",
+    "year": 2007,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Polo (Amadeirado Aromático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8C6245",
+    "bottleAccentHex": "#4D311E",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de amadeirado e cítrico.",
+    "summary": "Polo Explorer de Ralph Lauren (2007) combina perfil amadeirado aromático com destaques de bergamota, mandarina, coentro, couro.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Verão",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 88,
+      "verao": 90,
+      "outono": 62,
+      "dia": 92,
+      "noite": 54
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 96
+      },
+      {
+        "name": "cítrico",
+        "pct": 88
+      },
+      {
+        "name": "aromático",
+        "pct": 71
+      },
+      {
+        "name": "atalcado",
+        "pct": 56
+      },
+      {
+        "name": "âmbar",
+        "pct": 55
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Coentro",
+        "Couro"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Mahogany",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Explorer (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Explorer comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Bleu de Chanel Eau de Parfum",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
+          "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
+          "searchQuery": "Bleu de Chanel Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Coentro, Âmbar na proposta amadeirado aromático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bleu-de-chanel-edp"
+        },
+        {
+          "name": "CK One Collector's Bottle",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (88%)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
+          "searchQuery": "Calvin Klein CK One Collector's Bottle comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Âmbar na proposta cítrico aromático (EDT (8 a 14%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-collector-s-bottle"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "rl-polo-green-edt",
+    "name": "Polo Green (Original) Eau de Toilette",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/rl-polo-green-edt.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "59ml, 118ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Chipre Amadeirado Pinho Tabaco",
+    "perfumer": "Carlos Benaïm",
+    "year": 1978,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Polo (Chipre Amadeirado Pinho Tabaco)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#1E462C",
+    "bottleAccentHex": "#C5A052",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de amadeirado e aromático.",
+    "summary": "Ícone histórico verde-florestal criado por Carlos Benaïm em 1978 com pinho, cipreste, zimbro, couro, tabaco e musgo de carvalho.",
+    "occasions": [
+      "Dia",
+      "Outono",
+      "Inverno",
+      "Trabalho",
+      "Noite"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 68,
+      "verao": 30,
+      "outono": 92,
+      "dia": 70,
+      "noite": 86
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 96
+      },
+      {
+        "name": "aromático",
+        "pct": 90
+      },
+      {
+        "name": "especiado",
+        "pct": 80
+      },
+      {
+        "name": "fresco",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bagas de Zimbro",
+        "Manjericão",
+        "Artemísia",
+        "Alcaravia",
+        "Coentro",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Agulhas de Pinheiro",
+        "Couro",
+        "Camomila",
+        "Pimenta",
+        "Cravo",
+        "Gerânio",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Tabaco",
+        "Musgo de Carvalho",
+        "Patchouli",
+        "Cedro",
+        "Vetiver",
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Green (Original) Eau de Toilette (59ml, 118ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 530 a R$ 710 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Green (Original) Eau de Toilette comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Zaad Eau de Parfum",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade amadeirado e aromático (91%)",
+          "priceRange": "R$ 299 a R$ 339 (ref. BR)",
+          "searchQuery": "Zaad Eau de Parfum O Boticario 95ml comprar",
+          "description": "Compartilha notas de Coentro, Bergamota, Cravo na proposta amadeirado fresco especiado (EDP (15 a 18%)).",
+          "linkedPerfumeId": "zaad-tradicional"
+        },
+        {
+          "name": "Y Eau de Parfum Intense",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Alta afinidade amadeirado e aromático (90%)",
+          "priceRange": "R$ 740 a R$ 930 (ref. BR)",
+          "searchQuery": "Yves Saint Laurent Y Eau de Parfum Intense comprar",
+          "description": "Compartilha notas de Bagas de Zimbro, Bergamota, Gerânio na proposta fougère amadeirado especiado (EDP Intense (18 a 22%)).",
+          "linkedPerfumeId": "ysl-y-edp-intense"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "ralph-lauren-polo-modern-reserve",
+    "name": "Polo Modern Reserve",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/ralph-lauren-polo-modern-reserve.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado",
+    "perfumer": "Carlos Benaïm",
+    "year": 2008,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Polo (Amadeirado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8C6245",
+    "bottleAccentHex": "#4D311E",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de amadeirado e aromático.",
+    "summary": "Polo Modern Reserve de Ralph Lauren (2008) combina perfil amadeirado com destaques de manjericão, cardamomo, jasmim, mirra.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Primavera",
+      "Outono",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 68,
+      "primavera": 82,
+      "verao": 64,
+      "outono": 78,
+      "dia": 78,
+      "noite": 74
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 96
+      },
+      {
+        "name": "aromático",
+        "pct": 96
+      },
+      {
+        "name": "especiado",
+        "pct": 89
+      },
+      {
+        "name": "âmbar",
+        "pct": 61
+      },
+      {
+        "name": "floral branco",
+        "pct": 57
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Manjericão",
+        "Cardamomo",
+        "Pimento"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Mirra",
+        "Vetiver"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Camurça",
+        "Woodsy Notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Modern Reserve (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Modern Reserve comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "The Blend Amber Saffron",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta amadeirado e aromático semelhante (87%)",
+          "priceRange": "R$ 329 a R$ 379 (ref. BR)",
+          "searchQuery": "O Boticario The Blend Amber Saffron Eau de Parfum 100ml",
+          "description": "Compartilha notas de Cardamomo, Vetiver, Patchouli na proposta amadeirado especiado ambarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "the-blend-amber-saffron"
+        },
+        {
+          "name": "Club 6 Fever",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade amadeirado e aromático (88%)",
+          "priceRange": "R$ 95 a R$ 210 (ref. BR)",
+          "searchQuery": "Eudora Club 6 Fever comprar",
+          "description": "Compartilha notas de Vetiver, Patchouli, Camurça na proposta oriental amadeirado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-club-6-fever"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "ralph-lauren-polo-oud",
+    "name": "Polo Oud",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/ralph-lauren-polo-oud.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Contemporâneo",
+    "perfumer": "Ralph Lauren Studio",
+    "year": 2023,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Polo (Aromático Contemporâneo)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8C6245",
+    "bottleAccentHex": "#4D311E",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de amadeirado e especiado.",
+    "summary": "Polo Oud de Ralph Lauren (2023) combina perfil aromático contemporâneo com destaques de sálvia esclareia, pimenta rosa, canela, laranja.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Primavera",
+      "Outono",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 68,
+      "primavera": 82,
+      "verao": 64,
+      "outono": 78,
+      "dia": 78,
+      "noite": 74
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 96
+      },
+      {
+        "name": "especiado",
+        "pct": 86
+      },
+      {
+        "name": "atalcado",
+        "pct": 86
+      },
+      {
+        "name": "âmbar",
+        "pct": 77
+      },
+      {
+        "name": "cítrico",
+        "pct": 65
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Sálvia Esclareia",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Canela",
+        "Laranja",
+        "Rosa"
+      ],
+      "fundo": [
+        "Madeira Guaiac",
+        "Incenso",
+        "Oud",
+        "Patchouli",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Oud (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Oud comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Natura Homem Essence Deo Parfum",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (88%)",
+          "priceRange": "R$ 189 a R$ 229 (ref. BR)",
+          "searchQuery": "Natura Natura Homem Essence Deo Parfum comprar",
+          "description": "Compartilha notas de Canela, Madeira Guaiac, Patchouli na proposta amadeirado aromático cedro patchouli (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "natura-homem-essence"
+        },
+        {
+          "name": "300 Km/h Boost",
+          "brand": "Avon",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (80%)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon 300 Km/h Boost comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Laranja, Patchouli na proposta aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-300-km-h-boost"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "polo-red-edt",
+    "name": "Polo Red",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/polo-red-edt.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "75ml, 125ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Olivier Gillotin",
+    "year": 2013,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (10 a 15%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Vidro Vermelho Ferrari Opaco com Tampa Preta",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#C61C24",
+    "bottleAccentHex": "#181818",
+    "bottleMeaning": "O vermelho automotivo simboliza adrenalina traduzida pelo contraste entre cranberry vermelho cítrico, açafrão picante e café sobre madeira vermelha.",
+    "summary": "Aposta energética e sedutora da família Polo: toranja vermelha e cranberry frutado encontram açafrão vermelho e sálvia sobre base quente de café, âmbar e cedro vermelho.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Dia",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 74,
+      "primavera": 76,
+      "verao": 48,
+      "outono": 86,
+      "dia": 66,
+      "noite": 86
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 84
+      },
+      {
+        "name": "especiado",
+        "pct": 82
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      },
+      {
+        "name": "âmbar",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja Vermelha",
+        "Cidra Italiana",
+        "Cranberry"
+      ],
+      "coracao": [
+        "Açafrão Vermelho",
+        "Sálvia Vermelha",
+        "Lavanda"
+      ],
+      "fundo": [
+        "Café",
+        "Âmbar",
+        "Cedro Vermelho"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Red Eau de Toilette (125ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 580 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Red EDT 125ml comprar",
+        "note": "Muito versátil para encontros por misturar saída frutada-cítrica vibrante com café envolvente no fundo."
+      },
+      "similares": [
+        {
+          "name": "1 Million",
+          "brand": "Rabanne",
+          "similarityLabel": "Mesmo apelo frutado-especiado para noites",
+          "priceRange": "R$ 490 a R$ 650",
+          "searchQuery": "Rabanne 1 Million 100ml comprar",
+          "description": "Mais intenso e doce de canela e couro, enquanto Polo Red é mais frutado de cranberry.",
+          "linkedPerfumeId": "one-million-rabanne"
+        },
+        {
+          "name": "Malbec Noir",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade cítrico e especiado (90%)",
+          "priceRange": "R$ 209 a R$ 239 (ref. BR)",
+          "searchQuery": "Malbec Noir O Boticario 100ml comprar",
+          "description": "Compartilha notas de Toranja Vermelha, Lavanda, Âmbar na proposta amadeirado especiado (Deo Colônia (10 a 12%)).",
+          "linkedPerfumeId": "malbec-noir"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Malbec Flame",
+          "brand": "O Boticário",
+          "similarityLabel": "Opção nacional vibrante em tons amadeirados-especiados",
+          "priceRange": "R$ 219 a R$ 249",
+          "searchQuery": "Malbec Flame O Boticario comprar",
+          "description": "Entrega energia apimentada e amadeirada com forte personalidade para encontros.",
+          "linkedPerfumeId": "malbec-flame"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rl-polo-red-parfum",
+    "name": "Polo Red Parfum",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/rl-polo-red-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "Parfum",
+    "volumeOptions": "75ml, 125ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado Absinto",
+    "perfumer": "Ralph Lauren Studio",
+    "year": 2023,
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Polo (Amadeirado Especiado Absinto)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9C1822",
+    "bottleAccentHex": "#18181A",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de cítrico e aromático.",
+    "summary": "Laranja sanguínea vibrante, absinto herbal aromático e lavanda rica sobre opoponax quente, cedro e almíscar sedutor.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 34,
+      "outono": 90,
+      "dia": 50,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja Sanguínea",
+        "Bergamota",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Absinto",
+        "Lavanda",
+        "Raiz de Íris"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Cedro",
+        "Opoponax"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Red Parfum (75ml, 125ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 650 a R$ 840 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Red Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Viking",
+          "brand": "Creed",
+          "similarityLabel": "Proposta cítrico e aromático semelhante (77%)",
+          "priceRange": "R$ 2.100 a R$ 2.950 (ref. BR)",
+          "searchQuery": "Creed Viking comprar",
+          "description": "Compartilha notas de Laranja Sanguínea, Bergamota, Pimenta Rosa na proposta amadeirado aromático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-viking"
+        },
+        {
+          "name": "La Nuit de L'Homme Eau de Toilette",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Proposta cítrico e aromático semelhante (76%)",
+          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
+          "searchQuery": "Yves Saint Laurent La Nuit de L'Homme Eau de Toilette comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Cedro na proposta amadeirado especiado sedutor (EDT (8 a 14%)).",
+          "linkedPerfumeId": "ysl-la-nuit-de-lhomme-edt"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "rl-ralphs-club-edp",
+    "name": "Ralph's Club Eau de Parfum",
+    "brand": "Ralph Lauren",
+    "line": "Ralph's Club",
+    "imageUrl": "/images/perfumes/rl-ralphs-club-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático Lavandina Sálvia",
+    "perfumer": "Dominique Ropion",
+    "year": 2021,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Ralph's Club (Amadeirado Aromático Lavandina Sálvia)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#25262A",
+    "bottleAccentHex": "#AEB3BA",
+    "bottleMeaning": "Identidade visual da linha Ralph's Club com foco em acordes de aromático e lavanda.",
+    "summary": "Elegância limpa de smoking criada por Dominique Ropion com lavandina francesa, sálvia esclareia, cedro da Virgínia e vetiver.",
+    "occasions": [
+      "Noite",
+      "Trabalho",
+      "Eventos",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 74,
+      "primavera": 82,
+      "verao": 56,
+      "outono": 88,
+      "dia": 74,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 92
+      },
+      {
+        "name": "lavanda",
+        "pct": 88
+      },
+      {
+        "name": "amadeirado",
+        "pct": 86
+      },
+      {
+        "name": "fresco",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Sálvia Esclareia"
+      ],
+      "coracao": [
+        "Cedro da Virgínia"
+      ],
+      "fundo": [
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Ralph's Club Eau de Parfum (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Ralph's Club Eau de Parfum comprar",
+        "note": "Variação oficial EDP (15 a 20%) dentro da linha Ralph's Club de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Ozara",
+          "brand": "Avatim",
+          "similarityLabel": "Alta afinidade aromático e lavanda (90%)",
+          "priceRange": "R$ 169 a R$ 209 (ref. BR)",
+          "searchQuery": "Avatim Ozara Deo Colonia 100ml comprar",
+          "description": "Compartilha notas de Lavanda, Cedro da Virgínia, Vetiver na proposta fougère aromático amadeirado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "avatim-ozara"
+        },
+        {
+          "name": "Malbec Elegant",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta aromático e lavanda semelhante (79%)",
+          "priceRange": "R$ 199 a R$ 239 (ref. BR)",
+          "searchQuery": "O Boticario Malbec Elegant comprar",
+          "description": "Compartilha notas de Lavanda, Cedro da Virgínia, Vetiver na proposta amadeirado floral aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "malbec-elegant"
+        }
+      ],
+      "inspirados": []
+    }
+  },
+  {
+    "id": "rl-ralphs-club-parfum",
+    "name": "Ralph's Club Parfum",
+    "brand": "Ralph Lauren",
+    "line": "Ralph's Club",
+    "imageUrl": "/images/perfumes/rl-ralphs-club-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado Vetiver",
+    "perfumer": "Dominique Ropion",
+    "year": 2022,
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Ralph's Club (Amadeirado Especiado Vetiver)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#18181A",
+    "bottleAccentHex": "#3D3F45",
+    "bottleMeaning": "Identidade visual da linha Ralph's Club com foco em acordes de aromático e amadeirado.",
+    "summary": "Versão mais escura e apimentada com maçã, toranja, cardamomo especiado e flor de laranjeira sobre cashmeran e vetiver.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 70,
+      "verao": 36,
+      "outono": 90,
+      "dia": 56,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 90
+      },
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "lavanda",
+        "pct": 80
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Maçã",
+        "Toranja"
+      ],
+      "coracao": [
+        "Sálvia Esclareia",
+        "Gerânio",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Cedro da Virgínia",
+        "Vetiver",
+        "Patchouli",
+        "Cashmeran"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Ralph's Club Parfum (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 680 a R$ 870 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Ralph's Club Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Ralph's Club de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Jobs Intense",
+          "brand": "LAB 8",
+          "similarityLabel": "Alta afinidade aromático e amadeirado (89%)",
+          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "searchQuery": "LAB 8 Jobs Intense Eau de Parfum comprar",
+          "description": "Compartilha notas de Lavanda, Maçã, Gerânio na proposta amadeirado especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-jobs-intense"
+        },
+        {
+          "name": "Y Eau de Parfum Intense",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Alta afinidade aromático e amadeirado (92%)",
+          "priceRange": "R$ 740 a R$ 930 (ref. BR)",
+          "searchQuery": "Yves Saint Laurent Y Eau de Parfum Intense comprar",
+          "description": "Compartilha notas de Lavanda, Gerânio, Cedro da Virgínia na proposta fougère amadeirado especiado (EDP Intense (18 a 22%)).",
+          "linkedPerfumeId": "ysl-y-edp-intense"
+        }
+      ],
+      "inspirados": []
+    }
+  }
+]

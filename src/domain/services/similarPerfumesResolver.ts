@@ -277,7 +277,68 @@ function isStrongMatch(match: CandidateMatch): boolean {
   );
 }
 
-export function enrichCatalogWithSimilares(perfumes: readonly Perfume[]): readonly Perfume[] {
+function isSameBrandName(brandA: string, brandB: string): boolean {
+  const a = normalizeNoteText(brandA);
+  const b = normalizeNoteText(brandB);
+  return Boolean(a && b && (a === b || a.includes(b) || b.includes(a)));
+}
+
+function stripBottleDescriptors(brand: string, name: string): string {
+  let clean = normalizeNoteText(name)
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/\b\d+\s*ml\b/g, ' ')
+    .replace(/\b(eau de parfum|eau de toilette|deo colonia|edp|edt)\b/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const normBrand = normalizeNoteText(brand);
+  if (normBrand && clean.startsWith(`${normBrand} `)) {
+    clean = clean.slice(normBrand.length).trim();
+  }
+  const firstBrandWord = normBrand.split(' ')[0];
+  if (firstBrandWord && firstBrandWord.length >= 4 && clean.startsWith(`${firstBrandWord} `)) {
+    clean = clean.slice(firstBrandWord.length).trim();
+  }
+
+  return clean;
+}
+
+function isSelfReferencingSimilar(perfume: Perfume, sim: AlternativeRecommendation): boolean {
+  if (sim.linkedPerfumeId && sim.linkedPerfumeId === perfume.id) {
+    return true;
+  }
+  if (!isSameBrandName(perfume.brand, sim.brand)) {
+    return false;
+  }
+  const perfumeClean = stripBottleDescriptors(perfume.brand, perfume.name);
+  const simClean = stripBottleDescriptors(sim.brand, sim.name);
+  return Boolean(perfumeClean && simClean && perfumeClean === simClean);
+}
+
+function resolveLinkedPerfume(
+  source: Perfume,
+  sim: AlternativeRecommendation,
+  perfumes: readonly Perfume[],
+  byId: Map<string, Perfume>,
+): Perfume | undefined {
+  if (sim.linkedPerfumeId && sim.linkedPerfumeId !== source.id) {
+    return byId.get(sim.linkedPerfumeId);
+  }
+
+  const targetName = stripBottleDescriptors(sim.brand, sim.name);
+  if (!targetName) return undefined;
+
+  return perfumes.find((cand) => {
+    if (cand.id === source.id) return false;
+    if (!isSameBrandName(cand.brand, sim.brand)) return false;
+    return stripBottleDescriptors(cand.brand, cand.name) === targetName;
+  });
+}
+
+export function enrichCatalogWithSimilares(
+  perfumes: readonly Perfume[],
+  minSimilares = 2,
+): readonly Perfume[] {
   const byId = new Map<string, Perfume>();
   const featuresById = new Map<string, PerfumeFeatures>();
 
@@ -286,20 +347,55 @@ export function enrichCatalogWithSimilares(perfumes: readonly Perfume[]): readon
     featuresById.set(perfume.id, extractFeatures(perfume));
   }
 
+  const cleanedCuratedById = new Map<string, AlternativeRecommendation[]>();
   const reverseLinks = new Map<string, Perfume[]>();
+
   for (const source of perfumes) {
-    for (const similar of source.buyingGuide.similares) {
-      if (!similar.linkedPerfumeId || similar.linkedPerfumeId === source.id) continue;
-      if (!byId.has(similar.linkedPerfumeId)) continue;
-      const list = reverseLinks.get(similar.linkedPerfumeId) ?? [];
-      list.push(source);
-      reverseLinks.set(similar.linkedPerfumeId, list);
+    const cleaned: AlternativeRecommendation[] = [];
+    const seenKeys = new Set<string>();
+
+    for (const sim of source.buyingGuide.similares) {
+      if (isSelfReferencingSimilar(source, sim)) continue;
+
+      const resolved = resolveLinkedPerfume(source, sim, perfumes, byId);
+      const nextSim: AlternativeRecommendation = resolved
+        ? { ...sim, linkedPerfumeId: resolved.id }
+        : sim;
+
+      const dedupeKey = nextSim.linkedPerfumeId
+        ? `id:${nextSim.linkedPerfumeId}`
+        : `name:${normalizeNoteText(nextSim.brand)}:${stripBottleDescriptors(nextSim.brand, nextSim.name)}`;
+
+      if (seenKeys.has(dedupeKey)) continue;
+      seenKeys.add(dedupeKey);
+      cleaned.push(nextSim);
+
+      if (nextSim.linkedPerfumeId && nextSim.linkedPerfumeId !== source.id) {
+        const list = reverseLinks.get(nextSim.linkedPerfumeId) ?? [];
+        list.push(source);
+        reverseLinks.set(nextSim.linkedPerfumeId, list);
+      }
     }
+
+    cleanedCuratedById.set(source.id, cleaned);
   }
 
   return perfumes.map((perfume) => {
-    if (perfume.buyingGuide.similares.length > 0) {
-      return perfume;
+    const existingSimilares = cleanedCuratedById.get(perfume.id) ?? [];
+    if (existingSimilares.length >= minSimilares) {
+      const unchanged =
+        existingSimilares.length === perfume.buyingGuide.similares.length &&
+        existingSimilares.every((item, idx) => item === perfume.buyingGuide.similares[idx]);
+      if (unchanged) {
+        return perfume;
+      }
+      return {
+        ...perfume,
+        buyingGuide: {
+          ...perfume.buyingGuide,
+          similares: existingSimilares,
+        },
+      };
     }
 
     const sourceFeatures = featuresById.get(perfume.id)!;
@@ -307,22 +403,31 @@ export function enrichCatalogWithSimilares(perfumes: readonly Perfume[]): readon
     const selectedIds = new Set<string>([perfume.id]);
     const selectedBrands = new Set<string>();
 
+    for (const existing of existingSimilares) {
+      if (existing.linkedPerfumeId) {
+        selectedIds.add(existing.linkedPerfumeId);
+      }
+      selectedBrands.add(existing.brand);
+    }
+
+    const slotsRemaining = () => minSimilares - (existingSimilares.length + selected.length);
+
     const reverseCandidates = (reverseLinks.get(perfume.id) ?? [])
-      .filter((cand) => cand.id !== perfume.id && cand.category !== 'Inspirado')
+      .filter((cand) => !selectedIds.has(cand.id) && cand.category !== 'Inspirado')
       .map((cand) =>
         scoreCandidate(perfume, sourceFeatures, cand, featuresById.get(cand.id)!),
       )
       .sort((a, b) => b.score - a.score);
 
     for (const revMatch of reverseCandidates) {
-      if (selected.length >= 2) break;
+      if (slotsRemaining() <= 0) break;
       if (selectedIds.has(revMatch.candidate.id)) continue;
       selected.push(revMatch);
       selectedIds.add(revMatch.candidate.id);
       selectedBrands.add(revMatch.candidate.brand);
     }
 
-    if (selected.length < 2) {
+    if (slotsRemaining() > 0) {
       const crossLineMatches: CandidateMatch[] = [];
       const sameLineFallback: CandidateMatch[] = [];
 
@@ -353,10 +458,10 @@ export function enrichCatalogWithSimilares(perfumes: readonly Perfume[]): readon
       const poolOrder = [strongCrossLine, crossLineMatches, sameLineFallback];
 
       for (const pool of poolOrder) {
-        if (selected.length >= 2) break;
+        if (slotsRemaining() <= 0) break;
         // Prefer distinct brands first
         for (const match of pool) {
-          if (selected.length >= 2) break;
+          if (slotsRemaining() <= 0) break;
           if (selectedIds.has(match.candidate.id)) continue;
           if (selectedBrands.has(match.candidate.brand)) continue;
           selected.push(match);
@@ -365,7 +470,7 @@ export function enrichCatalogWithSimilares(perfumes: readonly Perfume[]): readon
         }
         // Allow same brand if still missing a slot
         for (const match of pool) {
-          if (selected.length >= 2) break;
+          if (slotsRemaining() <= 0) break;
           if (selectedIds.has(match.candidate.id)) continue;
           selected.push(match);
           selectedIds.add(match.candidate.id);
@@ -378,8 +483,25 @@ export function enrichCatalogWithSimilares(perfumes: readonly Perfume[]): readon
       ...perfume,
       buyingGuide: {
         ...perfume.buyingGuide,
-        similares: selected.map(formatRecommendation),
+        similares: [...existingSimilares, ...selected.map(formatRecommendation)],
       },
     };
   });
+}
+
+export function ensureCatalogSimilares(
+  perfumes: readonly Perfume[],
+  minSimilares = 2,
+): readonly Perfume[] {
+  const alreadyComplete = perfumes.every(
+    (perfume) =>
+      perfume.buyingGuide.similares.length >= minSimilares &&
+      perfume.buyingGuide.similares.every(
+        (sim) => !sim.linkedPerfumeId || sim.linkedPerfumeId !== perfume.id,
+      ),
+  );
+  if (alreadyComplete) {
+    return perfumes;
+  }
+  return enrichCatalogWithSimilares(perfumes, minSimilares);
 }

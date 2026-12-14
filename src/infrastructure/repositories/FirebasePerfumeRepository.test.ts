@@ -123,14 +123,38 @@ describe('FirebasePerfumeRepository', () => {
     };
 
     const staleRepo = new FirebasePerfumeRepository(staleDataSource, vi.fn(), staleCache);
+    const subscriber = vi.fn();
+    const unsubscribe = staleRepo.subscribe(subscriber);
     const immediateResult = await staleRepo.findAll();
     expect(immediateResult).toEqual([SAMPLE_PERFUME]);
 
     await vi.waitFor(() => {
       expect(staleDataSource.fetchCatalogBundle).toHaveBeenCalledTimes(1);
       expect(staleCache.write).toHaveBeenCalledWith([SAMPLE_PERFUME, SECOND_PERFUME]);
+      expect(subscriber).toHaveBeenCalledWith([SAMPLE_PERFUME, SECOND_PERFUME]);
     });
+    unsubscribe();
     expect(await staleRepo.findAll()).toEqual([SAMPLE_PERFUME, SECOND_PERFUME]);
+
+    const legacyPerfumes = PERFUMES_CATALOG.slice(0, 4).map((item) => ({
+      ...item,
+      buyingGuide: { ...item.buyingGuide, similares: [] },
+    }));
+    const legacyCache: CatalogBundleCache = {
+      read: vi.fn().mockResolvedValue({ perfumes: legacyPerfumes, isFresh: true }),
+      write: vi.fn().mockResolvedValue(undefined),
+    };
+    const legacyRepo = new FirebasePerfumeRepository(
+      {
+        fetchCatalogBundle: vi.fn(),
+        fetchAllFromFirestore: vi.fn(),
+        fetchByIdFromFirestore: vi.fn(),
+      },
+      vi.fn(),
+      legacyCache,
+    );
+    const healedCatalog = await legacyRepo.findAll();
+    expect(healedCatalog.every((item) => item.buyingGuide.similares.length >= 2)).toBe(true);
 
     const coldDataSource: FirebaseCatalogDataSource = {
       fetchCatalogBundle: vi.fn().mockResolvedValue([SECOND_PERFUME]),
