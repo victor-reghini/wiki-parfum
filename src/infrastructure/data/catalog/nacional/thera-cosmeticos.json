@@ -1,0 +1,4192 @@
+[
+  {
+    "id": "thera-garda",
+    "name": "Garda",
+    "brand": "Thera Cosméticos",
+    "line": "Contratipo Feminino",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Contratipo Feminino (Floral Frutado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9AD4EC",
+    "bottleAccentHex": "#3885A6",
+    "bottleMeaning": "Identidade visual da linha Contratipo Feminino com foco em cítrico e fresco.",
+    "summary": "Garda de Thera Cosméticos é uma fragrância floral frutado inspirada em Light Blue (Dolce & Gabbana), com destaque para Limão Siciliano, Maçã Granny Smith, Bambu, Cedro.",
+    "occasions": [
+      "Verão",
+      "Dia a dia",
+      "Calor intenso"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 34
+      },
+      {
+        "name": "fresco",
+        "pct": 26
+      },
+      {
+        "name": "frutado",
+        "pct": 22
+      },
+      {
+        "name": "amadeirado",
+        "pct": 18
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Maçã Granny Smith",
+        "Cedro"
+      ],
+      "coracao": [
+        "Bambu",
+        "Jasmim",
+        "Rosa Branca"
+      ],
+      "fundo": [
+        "Cedro",
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Light Blue Eau de Toilette (100ml)",
+        "brand": "Dolce & Gabbana",
+        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Dolce Gabbana Light Blue 100ml comprar",
+        "note": "Referência olfativa para Garda (Thera Cosméticos, faixa de R$ 115 a R$ 149).",
+        "linkedPerfumeId": "light-blue-dg"
+      },
+      "similares": [
+        {
+          "name": "Light Blue",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Alta afinidade cítrico e fresco (88%)",
+          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
+          "searchQuery": "Dolce Gabbana Light Blue 100ml comprar",
+          "description": "Compartilha notas de Limão Siciliano, Maçã Granny Smith, Cedro na proposta floral frutado cítrico (EDT (8 a 12%)).",
+          "linkedPerfumeId": "light-blue-dg"
+        },
+        {
+          "name": "Dylan Turquoise Eau de Toilette",
+          "brand": "Versace",
+          "similarityLabel": "Alta afinidade cítrico e fresco (91%)",
+          "priceRange": "R$ 490 a R$ 650 (ref. BR)",
+          "searchQuery": "Versace Dylan Turquoise Eau de Toilette comprar",
+          "description": "Compartilha notas de Limão Siciliano, Cedro, Jasmim na proposta floral frutado tropical goiaba (EDT (8 a 14%)).",
+          "linkedPerfumeId": "versace-dylan-turquoise"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Adisa",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Adisa comprar",
+          "description": "Compartilha notas de Limão Siciliano, Maçã Granny Smith, Cedro na proposta floral frutado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-adisa"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-clyde",
+    "name": "Clyde",
+    "brand": "Thera Cosméticos",
+    "line": "Contratipo Masculino",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Cítrico Amadeirado",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Contratipo Masculino (Cítrico Amadeirado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B6C5D1",
+    "bottleAccentHex": "#526A80",
+    "bottleMeaning": "Identidade visual da linha Contratipo Masculino com foco em cítrico e amadeirado.",
+    "summary": "Clyde de Thera Cosméticos é uma fragrância cítrico amadeirado inspirada em Allure Homme Sport (Chanel), com destaque para Laranja, Aldeídos, Pimenta, Fava Tonka.",
+    "occasions": [
+      "Esporte",
+      "Trabalho",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 32
+      },
+      {
+        "name": "amadeirado",
+        "pct": 28
+      },
+      {
+        "name": "aquático",
+        "pct": 22
+      },
+      {
+        "name": "especiado",
+        "pct": 18
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Aldeídos",
+        "Mandarina Sanguínea",
+        "Notas Marinhas"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Néroli",
+        "Cedro"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Baunilha",
+        "Almíscar Branco",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Chanel Allure Homme Sport EDT (100ml)",
+        "brand": "Chanel",
+        "priceRange": "R$ 890 a R$ 1.150 (ref. BR)",
+        "stores": "Boutiques Chanel, canais autorizados selecionados",
+        "searchQuery": "Chanel Allure Homme Sport 100ml comprar",
+        "note": "Referência olfativa para Clyde (Thera Cosméticos, faixa de R$ 115 a R$ 149).",
+        "linkedPerfumeId": "chanel-allure-homme-sport"
+      },
+      "similares": [
+        {
+          "name": "Malbec Desodorante Body Spray",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade cítrico e amadeirado (88%)",
+          "priceRange": "R$ 44 a R$ 59 (ref. BR)",
+          "searchQuery": "O Boticario Malbec Desodorante Body Spray comprar",
+          "description": "Compartilha notas de Pimenta, Cedro, Almíscar Branco na proposta amadeirado vínico leve (Body Spray (2 a 4%)).",
+          "linkedPerfumeId": "malbec-body-spray"
+        },
+        {
+          "name": "Allure Homme Sport",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta cítrico e amadeirado semelhante (72%)",
+          "priceRange": "R$ 890 a R$ 1.150 (ref. BR)",
+          "searchQuery": "Chanel Allure Homme Sport 100ml comprar",
+          "description": "Compartilha notas de Laranja, Aldeídos, Mandarina Sanguínea na proposta amadeirado especiado fresco (EDT (10 a 15%)).",
+          "linkedPerfumeId": "chanel-allure-homme-sport"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Bacco",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Bacco comprar",
+          "description": "Compartilha notas de Laranja, Aldeídos, Mandarina Sanguínea na proposta amadeirado especiado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-bacco"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-lussac",
+    "name": "Lussac",
+    "brand": "Thera Cosméticos",
+    "line": "Linha Masculina",
+    "imageUrl": "/images/perfumes/thera-lussac.png",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Amadeirado Cítrico",
+    "perfumer": "Casa Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 18%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a elegante (2h)",
+    "bottleColorType": "Vidro Claro Cilíndrico Minimalista com Rótulo Escuro",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#EAE5D7",
+    "bottleAccentHex": "#1F2120",
+    "bottleMeaning": "O visual minimalista transparente traduz a fusão luminosa de limão siciliano gelado com cremosidade de sândalo, baunilha e fava tonka.",
+    "summary": "Sucesso brasileiro inspirado em Chanel Allure Homme Édition Blanche: abre vibrante em limão siciliano, bergamota e pimenta rosa e seca para creme quente de sândalo, fava tonka e baunilha.",
+    "occasions": [
+      "Dia",
+      "Trabalho",
+      "Primavera",
+      "Encontros",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 58,
+      "primavera": 90,
+      "verao": 82,
+      "outono": 78,
+      "dia": 90,
+      "noite": 72
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 94
+      },
+      {
+        "name": "baunilha",
+        "pct": 80
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      },
+      {
+        "name": "especiado",
+        "pct": 68
+      },
+      {
+        "name": "fresco",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão da Sicília",
+        "Bergamota Italiana",
+        "Pimenta Rosa",
+        "Lavanda"
+      ],
+      "coracao": [
+        "Gengibre",
+        "Cardamomo",
+        "Vetiver do Haiti",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Fava Tonka",
+        "Sândalo",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Allure Homme Sport (matriz esportiva Chanel)",
+        "brand": "Chanel",
+        "priceRange": "R$ 890 a R$ 1.150 (ref. BR)",
+        "stores": "Boutiques Chanel selecionadas",
+        "searchQuery": "Chanel Allure Homme Edition Blanche comprar",
+        "note": "O Lussac segue especificamente o DNA cremoso de limão + baunilha da família Allure Homme (Édition Blanche).",
+        "linkedPerfumeId": "chanel-allure-homme-sport"
+      },
+      "similares": [
+        {
+          "name": "Dark Water",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Outro inspirado nacional de referência fresca-amadeirada",
+          "priceRange": "R$ 145 a R$ 180",
+          "searchQuery": "In The Box Dark Water comprar",
+          "description": "Explora vertente mineral-aquática de Acqua di Giò Profondo em concentração nacional.",
+          "linkedPerfumeId": "dark-water-itb"
+        },
+        {
+          "name": "Allure Homme Sport",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta cítrico e baunilha semelhante (84%)",
+          "priceRange": "R$ 890 a R$ 1.150 (ref. BR)",
+          "searchQuery": "Chanel Allure Homme Sport 100ml comprar",
+          "description": "Compartilha notas de Vetiver do Haiti, Âmbar, Almíscar Branco na proposta amadeirado especiado fresco (EDT (10 a 15%)).",
+          "linkedPerfumeId": "chanel-allure-homme-sport"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Tropical Drink",
+          "brand": "Nuancielo",
+          "similarityLabel": "Frutado-cítrico brasileiro de alta duração",
+          "priceRange": "R$ 150 a R$ 185",
+          "searchQuery": "Nuancielo Tropical Drink comprar",
+          "description": "Explora maracujá e pêssego com frescor tropical vibrante.",
+          "linkedPerfumeId": "tropical-drink-nuancielo"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-volcano",
+    "name": "Volcano",
+    "brand": "Thera Cosméticos",
+    "line": "Linha Masculina",
+    "imageUrl": "/images/perfumes/thera-volcano.png",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Fougère Aquático Aromático",
+    "perfumer": "Casa Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 18%)",
+    "longevityHours": "7h a 9h",
+    "projection": "Moderada (1h30 a 2h)",
+    "bottleColorType": "Frasco Azul Marinho Translúcido com Tampa Metálica",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#173A6B",
+    "bottleAccentHex": "#C5C9CE",
+    "bottleMeaning": "O azul intenso traduz o frescor marinho-frutado de pepino, melão e manjericão reforçado em concentração Eau de Parfum.",
+    "summary": "Um dos maiores líderes de venda da Thera Cosméticos: inspirado na arquitetura de Polo Blue com maior concentração de óleos sobre saída fresca de melão, pepino e tangerina e fundo de camurça.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Trabalho",
+      "Primavera",
+      "Pós-banho"
+    ],
+    "climateStats": {
+      "inverno": 34,
+      "primavera": 88,
+      "verao": 94,
+      "outono": 60,
+      "dia": 94,
+      "noite": 54
+    },
+    "accords": [
+      {
+        "name": "aquático",
+        "pct": 92
+      },
+      {
+        "name": "aromático",
+        "pct": 88
+      },
+      {
+        "name": "fresco",
+        "pct": 88
+      },
+      {
+        "name": "frutado",
+        "pct": 76
+      },
+      {
+        "name": "almiscarado",
+        "pct": 64
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pepino",
+        "Melão",
+        "Tangerina"
+      ],
+      "coracao": [
+        "Manjericão",
+        "Sálvia",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Camurça",
+        "Notas Amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Polo Blue Eau de Toilette (125ml, matriz de referência)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 420 a R$ 580 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos",
+        "searchQuery": "Ralph Lauren Polo Blue EDT comprar",
+        "note": "O clássico esportivo que inspirou o Volcano.",
+        "linkedPerfumeId": "polo-blue-edt"
+      },
+      "similares": [
+        {
+          "name": "Kaiak Oceano",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa brasileira fresca tradicional",
+          "priceRange": "R$ 139 a R$ 169",
+          "searchQuery": "Natura Kaiak Oceano comprar",
+          "description": "Foco mais marinho-mineral e menos frutado de melão para dias quentes.",
+          "linkedPerfumeId": "kaiak-oceano"
+        },
+        {
+          "name": "Polo Blue",
+          "brand": "Ralph Lauren",
+          "similarityLabel": "Alta afinidade aquático e aromático (97%)",
+          "priceRange": "R$ 420 a R$ 580 (ref. BR)",
+          "searchQuery": "Ralph Lauren Polo Blue EDT 125ml comprar",
+          "description": "Compartilha notas de Pepino, Melão, Tangerina na proposta aromático fougère aquático (EDT (10 a 15%)).",
+          "linkedPerfumeId": "polo-blue-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lussac",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Irmão cítrico-cremoso da mesma casa",
+          "priceRange": "R$ 105 a R$ 159",
+          "searchQuery": "Thera Cosmeticos Lussac comprar",
+          "description": "Troca o acorde aquático-melão por limão siciliano cremoso com fava tonka e baunilha.",
+          "linkedPerfumeId": "thera-lussac"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-niro",
+    "name": "Niro",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Compartilháveis",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Aromático Resinoso",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Thera Compartilháveis (Amadeirado Aromático Resinoso)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#282321",
+    "bottleAccentHex": "#1A1715",
+    "bottleMeaning": "Identidade visual da linha Thera Compartilháveis com foco em amadeirado e especiado.",
+    "summary": "Niro de Thera Cosméticos é uma fragrância amadeirado aromático resinoso inspirada em Black Afgano Extrait de Parfum (Nasomatto), com destaque para Cannabis, Notas Verdes, Resinas, Oud.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 96
+      },
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 82
+      },
+      {
+        "name": "aromático",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cannabis",
+        "Notas Verdes"
+      ],
+      "coracao": [
+        "Resinas",
+        "Notas Amadeiradas",
+        "Tabaco",
+        "Café"
+      ],
+      "fundo": [
+        "Oud",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Nasomatto Black Afgano Extrait de Parfum (50ml, 100ml)",
+        "brand": "Nasomatto",
+        "priceRange": "R$ 1.350 a R$ 1.750 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Nasomatto Black Afgano Extrait de Parfum comprar",
+        "note": "Referência olfativa para Niro (Thera Cosméticos, faixa de R$ 129 a R$ 159 (ref. BR)).",
+        "linkedPerfumeId": "nasomatto-black-afgano"
+      },
+      "similares": [
+        {
+          "name": "Black Afgano Extrait de Parfum",
+          "brand": "Nasomatto",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.750 (ref. BR)",
+          "searchQuery": "Nasomatto Black Afgano Extrait de Parfum comprar",
+          "description": "Compartilha notas de Cannabis, Notas Verdes, Resinas na proposta amadeirado aromático resinas oud (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "nasomatto-black-afgano"
+        },
+        {
+          "name": "Oud Maison Francis Kurkdjian",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
+          "priceRange": "R$ 1.950 a R$ 2.900 (ref. BR)",
+          "searchQuery": "Maison Francis Kurkdjian Oud Maison Francis Kurkdjian comprar",
+          "description": "Compartilha notas de Oud na proposta oriental amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-francis-kurkdjian-oud"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Notas Amadeiradas na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-adisa",
+    "name": "Adisa",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Cítrico",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Floral Frutado Cítrico)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#DCEBF0",
+    "bottleAccentHex": "#8FB2C4",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em cítrico e fresco.",
+    "summary": "Adisa de Thera Cosméticos é uma fragrância floral frutado cítrico inspirada em Light Blue (Dolce & Gabbana), com destaque para Limão Siciliano, Maçã, Bambu, Cedro.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 94
+      },
+      {
+        "name": "fresco",
+        "pct": 88
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      },
+      {
+        "name": "almiscarado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Maçã",
+        "Cedro",
+        "Campainha"
+      ],
+      "coracao": [
+        "Bambu",
+        "Jasmim",
+        "Rosa Branca"
+      ],
+      "fundo": [
+        "Cedro",
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Light Blue Eau de Toilette (100ml)",
+        "brand": "Dolce & Gabbana",
+        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Dolce Gabbana Light Blue 100ml comprar",
+        "note": "Referência olfativa para Adisa (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "light-blue-dg"
+      },
+      "similares": [
+        {
+          "name": "Light Blue Eau Intense",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Alta afinidade cítrico e fresco (97%)",
+          "priceRange": "R$ 590 a R$ 740 (ref. BR)",
+          "searchQuery": "Dolce Gabbana Light Blue Eau Intense Feminino 100ml",
+          "description": "Compartilha notas de Limão Siciliano, Maçã, Jasmim na proposta floral frutado cítrico (EDP (15 a 18%)).",
+          "linkedPerfumeId": "light-blue-eau-intense"
+        },
+        {
+          "name": "Dylan Turquoise Eau de Toilette",
+          "brand": "Versace",
+          "similarityLabel": "Alta afinidade cítrico e fresco (97%)",
+          "priceRange": "R$ 490 a R$ 650 (ref. BR)",
+          "searchQuery": "Versace Dylan Turquoise Eau de Toilette comprar",
+          "description": "Compartilha notas de Limão Siciliano, Cedro, Jasmim na proposta floral frutado tropical goiaba (EDT (8 a 14%)).",
+          "linkedPerfumeId": "versace-dylan-turquoise"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Garda",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Garda comprar",
+          "description": "Compartilha notas de Limão Siciliano, Maçã, Cedro na proposta floral frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-garda"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-afrodite",
+    "name": "Afrodite",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Baunilha",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Floral Frutado Baunilha)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C73848",
+    "bottleAccentHex": "#B89B72",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em frutado e cítrico.",
+    "summary": "Afrodite de Thera Cosméticos é uma fragrância floral frutado baunilha inspirada em Amor Amor Eau de Toilette (Cacharel), com destaque para Groselha Preta, Laranja, Rosa, Baunilha.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Primavera",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 92
+      },
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 82
+      },
+      {
+        "name": "baunilha",
+        "pct": 76
+      },
+      {
+        "name": "floral branco",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Preta",
+        "Laranja",
+        "Mandarina",
+        "Toranja",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Rosa",
+        "Damasco",
+        "Jasmim",
+        "Lírio",
+        "Lírio-do-Vale"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Fava Tonka",
+        "Almíscar",
+        "Âmbar",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Cacharel Amor Amor Eau de Toilette (50ml, 100ml)",
+        "brand": "Cacharel",
+        "priceRange": "R$ 320 a R$ 450 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Cacharel Amor Amor Eau de Toilette comprar",
+        "note": "Referência olfativa para Afrodite (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "cacharel-amor-amor"
+      },
+      "similares": [
+        {
+          "name": "Amor Amor Eau de Toilette",
+          "brand": "Cacharel",
+          "similarityLabel": "Alta afinidade frutado e cítrico (92%)",
+          "priceRange": "R$ 320 a R$ 450 (ref. BR)",
+          "searchQuery": "Cacharel Amor Amor Eau de Toilette comprar",
+          "description": "Compartilha notas de Groselha Preta, Laranja, Mandarina na proposta floral frutado groselha baunilha (EDT (8 a 14%)).",
+          "linkedPerfumeId": "cacharel-amor-amor"
+        },
+        {
+          "name": "Nativa SPA Morango Ruby Body Splash",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade frutado e doce (88%)",
+          "priceRange": "R$ 65 a R$ 89 (ref. BR)",
+          "searchQuery": "O Boticario Nativa SPA Morango Ruby Body Splash comprar",
+          "description": "Compartilha notas de Mandarina, Rosa, Jasmim na proposta floral frutado morango (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "boticario-nativa-spa-morango-ruby-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Antiókia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Antiokia comprar",
+          "description": "Compartilha notas de Mandarina, Bergamota, Rosa na proposta floral frutado luminoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-antiokia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-alina",
+    "name": "Alina",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Mel",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Floral Frutado Mel)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E8C56E",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em doce e floral branco.",
+    "summary": "Alina de Thera Cosméticos é uma fragrância floral frutado mel inspirada em Lady Million Eau de Parfum (Rabanne), com destaque para Framboesa, Néroli, Jasmim, Mel Branco.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Encontros",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 92
+      },
+      {
+        "name": "floral branco",
+        "pct": 88
+      },
+      {
+        "name": "frutado",
+        "pct": 82
+      },
+      {
+        "name": "cítrico",
+        "pct": 74
+      },
+      {
+        "name": "âmbar",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Framboesa",
+        "Néroli",
+        "Limão de Amalfi"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Flor de Laranjeira Africana",
+        "Gardênia"
+      ],
+      "fundo": [
+        "Mel Branco",
+        "Patchouli",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne Lady Million Eau de Parfum (50ml, 100ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 560 a R$ 740 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Rabanne Lady Million Eau de Parfum comprar",
+        "note": "Referência olfativa para Alina (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "rabanne-lady-million"
+      },
+      "similares": [
+        {
+          "name": "Lady Million Eau de Parfum",
+          "brand": "Rabanne",
+          "similarityLabel": "Alta afinidade doce e floral branco (91%)",
+          "priceRange": "R$ 560 a R$ 740 (ref. BR)",
+          "searchQuery": "Rabanne Lady Million Eau de Parfum comprar",
+          "description": "Compartilha notas de Framboesa, Néroli, Limão de Amalfi na proposta floral frutado mel patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rabanne-lady-million"
+        },
+        {
+          "name": "Light Blue Escape to Panarea",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Alta afinidade doce e floral branco (97%)",
+          "priceRange": "R$ 450 a R$ 780 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana Light Blue Escape to Panarea comprar",
+          "description": "Compartilha notas de Jasmim, Flor de Laranjeira Africana, Âmbar na proposta floral frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dolce-gabbana-light-blue-escape-to-panarea"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-antiokia",
+    "name": "Antiókia",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Luminoso",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Floral Frutado Luminoso)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3DFB8",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em floral branco e frutado.",
+    "summary": "Antiókia de Thera Cosméticos é uma fragrância floral frutado luminoso inspirada em J'adore (Dior), com destaque para Pera, Melão, Jasmim, Almíscar.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Trabalho",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 94
+      },
+      {
+        "name": "frutado",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 74
+      },
+      {
+        "name": "cítrico",
+        "pct": 70
+      },
+      {
+        "name": "almiscarado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Melão",
+        "Magnólia",
+        "Pêssego",
+        "Mandarina",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Lírio-do-Vale",
+        "Tuberosa",
+        "Frésia",
+        "Rosa",
+        "Orquídea"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Baunilha",
+        "Amora",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Dior J'adore Eau de Parfum (100ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 740 a R$ 940 (ref. BR)",
+        "stores": "Dior, Sephora, Época Cosméticos",
+        "searchQuery": "Dior Jadore Eau de Parfum 100ml comprar",
+        "note": "Referência olfativa para Antiókia (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "dior-jadore-edp"
+      },
+      "similares": [
+        {
+          "name": "Giovanna Baby Peach Body Splash",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Proposta floral branco e frutado semelhante (87%)",
+          "priceRange": "R$ 35 a R$ 55",
+          "searchQuery": "Giovanna Baby Giovanna Baby Peach Body Splash comprar",
+          "description": "Compartilha notas de Pêssego, Mandarina, Jasmim na proposta frutal floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "giovanna-baby-peach-splash"
+        },
+        {
+          "name": "Far Away Aloha",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Aloha comprar",
+          "description": "Compartilha notas de Mandarina, Almíscar na proposta floral frutado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-far-away-aloha"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Mandarina, Bergamota, Jasmim na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-brisia",
+    "name": "Brisia",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Aquático Hortelã",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Floral Aquático Hortelã)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#D7EEEA",
+    "bottleAccentHex": "#7A9A96",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em fresco e cítrico.",
+    "summary": "Brisia de Thera Cosméticos é uma fragrância floral aquático hortelã inspirada em Acqua di Gioia Eau de Parfum (Giorgio Armani), com destaque para Limão de Amalfi, Hortelã, Jasmim Aquático, Cedro da Virgínia.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "fresco",
+        "pct": 92
+      },
+      {
+        "name": "cítrico",
+        "pct": 88
+      },
+      {
+        "name": "aquático",
+        "pct": 84
+      },
+      {
+        "name": "doce",
+        "pct": 74
+      },
+      {
+        "name": "floral branco",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão de Amalfi",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Jasmim Aquático"
+      ],
+      "fundo": [
+        "Cedro da Virgínia",
+        "Açúcar Mascavo",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Giorgio Armani Acqua di Gioia Eau de Parfum (50ml, 100ml)",
+        "brand": "Giorgio Armani",
+        "priceRange": "R$ 520 a R$ 690 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Giorgio Armani Acqua di Gioia Eau de Parfum comprar",
+        "note": "Referência olfativa para Brisia (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "armani-acqua-di-gioia"
+      },
+      "similares": [
+        {
+          "name": "Acqua di Gioia Eau de Parfum",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade fresco e cítrico (92%)",
+          "priceRange": "R$ 520 a R$ 690 (ref. BR)",
+          "searchQuery": "Giorgio Armani Acqua di Gioia Eau de Parfum comprar",
+          "description": "Compartilha notas de Limão de Amalfi, Hortelã, Jasmim Aquático na proposta floral aquático hortelã limão (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armani-acqua-di-gioia"
+        },
+        {
+          "name": "VF Aqua Desodorante Colônia",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade fresco e cítrico (91%)",
+          "priceRange": "R$ 119 a R$ 189 (ref. BR)",
+          "searchQuery": "WePink VF Aqua Desodorante Colonia comprar",
+          "description": "Compartilha notas de Jasmim Aquático, Cedro da Virgínia na proposta floral aquático frutado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "wepink-vf-aqua"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Águas Laranjeira em Flor Desodorante Colônia",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (74% afim)",
+          "priceRange": "R$ 85 a R$ 105",
+          "searchQuery": "Natura Aguas Laranjeira em Flor Desodorante Colonia comprar",
+          "description": "Compartilha notas de Limão de Amalfi, Jasmim Aquático na proposta cítrico floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-aguas-laranjeira-flor"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-ceres",
+    "name": "Ceres",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Baunilha Patchouli",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Oriental Baunilha Patchouli)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9AC6DF",
+    "bottleAccentHex": "#7A99B0",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em doce e amadeirado.",
+    "summary": "Ceres de Thera Cosméticos é uma fragrância oriental baunilha patchouli inspirada em Angel (Mugler), com destaque para Algodão-Doce, Coco, Mel, Patchouli.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 94
+      },
+      {
+        "name": "amadeirado",
+        "pct": 84
+      },
+      {
+        "name": "baunilha",
+        "pct": 82
+      },
+      {
+        "name": "frutado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Algodão-Doce",
+        "Coco",
+        "Cassis",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Mel",
+        "Frutas Vermelhas",
+        "Amora",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Chocolate",
+        "Caramelo",
+        "Baunilha",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Angel Eau de Parfum (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 720 a R$ 940 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora",
+        "searchQuery": "Mugler Angel Eau de Parfum comprar",
+        "note": "Referência olfativa para Ceres (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "mugler-angel-edp"
+      },
+      "similares": [
+        {
+          "name": "Angel",
+          "brand": "Mugler",
+          "similarityLabel": "Alta afinidade doce e amadeirado (92%)",
+          "priceRange": "R$ 720 a R$ 940 (ref. BR)",
+          "searchQuery": "Mugler Angel Eau de Parfum comprar",
+          "description": "Compartilha notas de Algodão-Doce, Coco, Bergamota na proposta âmbar baunilha patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-angel-edp"
+        },
+        {
+          "name": "La Belle Le Parfum",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta doce e baunilha semelhante (76%)",
+          "priceRange": "R$ 650 a R$ 850 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier La Belle Le Parfum comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Fava Tonka na proposta oriental baunilha pera tostada (EDP Intense (20%+)).",
+          "linkedPerfumeId": "jpg-la-belle-le-parfum"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dã",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Da comprar",
+          "description": "Compartilha notas de Coco, Jasmim, Baunilha na proposta oriental baunilha amendoado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-da"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cher",
+    "name": "Cher",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral Romã",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Oriental Floral Romã)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8E6D7F",
+    "bottleAccentHex": "#4A3942",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em amadeirado e floral branco.",
+    "summary": "Cher de Thera Cosméticos é uma fragrância oriental floral romã inspirada em Euphoria Eau de Parfum (Calvin Klein), com destaque para Romã, Caqui, Orquídea Negra, Mogno.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "doce",
+        "pct": 80
+      },
+      {
+        "name": "frutado",
+        "pct": 76
+      },
+      {
+        "name": "âmbar",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Romã",
+        "Caqui",
+        "Acorde Verde"
+      ],
+      "coracao": [
+        "Orquídea Negra",
+        "Lótus",
+        "Champaca"
+      ],
+      "fundo": [
+        "Mogno",
+        "Âmbar",
+        "Violeta Negra",
+        "Chantilly"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Calvin Klein Euphoria Eau de Parfum (50ml, 100ml)",
+        "brand": "Calvin Klein",
+        "priceRange": "R$ 420 a R$ 580 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Calvin Klein Euphoria Eau de Parfum comprar",
+        "note": "Referência olfativa para Cher (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "ck-euphoria-edp"
+      },
+      "similares": [
+        {
+          "name": "Euphoria Eau de Parfum",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Proposta amadeirado e doce semelhante (81%)",
+          "priceRange": "R$ 420 a R$ 580 (ref. BR)",
+          "searchQuery": "Calvin Klein Euphoria Eau de Parfum comprar",
+          "description": "Compartilha notas de Romã, Caqui, Acorde Verde na proposta oriental floral romã orquídea (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ck-euphoria-edp"
+        },
+        {
+          "name": "Yara Moi (Branco) Eau de Parfum",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (97%)",
+          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Yara Moi (Branco) Eau de Parfum comprar",
+          "description": "Compartilha notas de Âmbar na proposta oriental floral caramelo pêssego (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-yara-moi"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Alina",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Alina comprar",
+          "description": "Compartilha notas de Âmbar na proposta floral frutado mel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-alina"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-da",
+    "name": "Dã",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Baunilha Amendoado",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Oriental Baunilha Amendoado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8C232A",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em baunilha e doce.",
+    "summary": "Dã de Thera Cosméticos é uma fragrância oriental baunilha amendoado inspirada em Hypnotic Poison Eau de Toilette (Dior), com destaque para Coco, Ameixa, Pau-Rosa, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Encontros",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 96
+      },
+      {
+        "name": "doce",
+        "pct": 90
+      },
+      {
+        "name": "atalcado",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Coco",
+        "Ameixa",
+        "Damasco"
+      ],
+      "coracao": [
+        "Pau-Rosa",
+        "Jasmim",
+        "Tuberosa",
+        "Rosa"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Amêndoa",
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Dior Hypnotic Poison Eau de Toilette (50ml, 100ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 640 a R$ 820 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Dior Hypnotic Poison Eau de Toilette comprar",
+        "note": "Referência olfativa para Dã (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "dior-hypnotic-poison-edt"
+      },
+      "similares": [
+        {
+          "name": "Hypnotic Poison Eau de Toilette",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade baunilha e doce (91%)",
+          "priceRange": "R$ 640 a R$ 820 (ref. BR)",
+          "searchQuery": "Dior Hypnotic Poison Eau de Toilette comprar",
+          "description": "Compartilha notas de Coco, Ameixa, Damasco na proposta oriental baunilha amêndoa (EDT (8 a 14%)).",
+          "linkedPerfumeId": "dior-hypnotic-poison-edt"
+        },
+        {
+          "name": "Warm Vanilla Sugar Fine Fragrance Mist",
+          "brand": "Bath & Body Works",
+          "similarityLabel": "Alta afinidade baunilha e doce (97%)",
+          "priceRange": "R$ 110 a R$ 159 (ref. BR)",
+          "searchQuery": "Bath & Body Works Warm Vanilla Sugar Fine Fragrance Mist comprar",
+          "description": "Compartilha notas de Coco, Jasmim, Baunilha na proposta oriental baunilha açúcar sândalo (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "bbw-warm-vanilla-sugar"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ceres",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Ceres comprar",
+          "description": "Compartilha notas de Coco, Jasmim, Baunilha na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-ceres"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-dacia",
+    "name": "Dácia",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Chipre Floral Pimenta Rosa",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Chipre Floral Pimenta Rosa)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F2E3B8",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em amadeirado e especiado.",
+    "summary": "Dácia de Thera Cosméticos é uma fragrância chipre floral pimenta rosa inspirada em Chance Eau de Parfum (Chanel), com destaque para Pimenta Rosa, Limão, Jasmim, Patchouli.",
+    "occasions": [
+      "Dia",
+      "Trabalho",
+      "Primavera",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 82
+      },
+      {
+        "name": "floral branco",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 76
+      },
+      {
+        "name": "baunilha",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Limão",
+        "Abacaxi"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Íris",
+        "Jacinto"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Almíscar",
+        "Vetiver",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Chanel Chance Eau de Parfum (50ml, 100ml)",
+        "brand": "Chanel",
+        "priceRange": "R$ 950 a R$ 1.240 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Chanel Chance Eau de Parfum comprar",
+        "note": "Referência olfativa para Dácia (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "chanel-chance-edp"
+      },
+      "similares": [
+        {
+          "name": "Chance Eau de Parfum",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (81%)",
+          "priceRange": "R$ 950 a R$ 1.240 (ref. BR)",
+          "searchQuery": "Chanel Chance Eau de Parfum comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Jasmim, Íris na proposta chipre floral clássico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chanel-chance-edp"
+        },
+        {
+          "name": "Good Girl Blush Elixir",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (83%)",
+          "priceRange": "R$ 740 a R$ 920 (ref. BR)",
+          "searchQuery": "Good Girl Blush Elixir 80ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Patchouli, Baunilha na proposta chipre floral ambarado (Elixir (20 a 25%)).",
+          "linkedPerfumeId": "good-girl-blush-elixir"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Imari Eclipse",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (83% afim)",
+          "priceRange": "R$ 55 a R$ 85 (ref. BR)",
+          "searchQuery": "Avon Imari Eclipse 50ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Patchouli, Baunilha na proposta chipre floral amadeirado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "avon-imari-eclipse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-dhebora",
+    "name": "Dhébora",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral Gourmand",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Oriental Floral Gourmand)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#252B42",
+    "bottleAccentHex": "#B89B72",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em doce e floral branco.",
+    "summary": "Dhébora de Thera Cosméticos é uma fragrância oriental floral gourmand inspirada em Good Girl (Carolina Herrera), com destaque para Amêndoa, Café, Tuberosa, Fava Tonka.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Inverno",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 92
+      },
+      {
+        "name": "floral branco",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Amêndoa",
+        "Café",
+        "Bergamota",
+        "Limão"
+      ],
+      "coracao": [
+        "Tuberosa",
+        "Jasmim Sambac",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Cacau",
+        "Baunilha",
+        "Pralinê"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Good Girl Eau de Parfum (80ml)",
+        "brand": "Carolina Herrera",
+        "priceRange": "R$ 620 a R$ 780 (ref. BR)",
+        "stores": "Sephora, Beleza na Web, Renner",
+        "searchQuery": "Carolina Herrera Good Girl 80ml comprar",
+        "note": "Referência olfativa para Dhébora (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "good-girl"
+      },
+      "similares": [
+        {
+          "name": "Good Girl Hair Mist",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade doce e floral branco (97%)",
+          "priceRange": "R$ 290 a R$ 370 (ref. BR)",
+          "searchQuery": "Carolina Herrera Good Girl Hair Mist comprar",
+          "description": "Compartilha notas de Amêndoa, Tuberosa, Jasmim Sambac na proposta oriental floral capilar (Hair Mist (3 a 5%)).",
+          "linkedPerfumeId": "ch-good-girl-hair-mist"
+        },
+        {
+          "name": "Scandal Le Parfum",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Alta afinidade doce e floral branco (94%)",
+          "priceRange": "R$ 690 a R$ 860 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Scandal Le Parfum 80ml comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Fava Tonka, Baunilha na proposta âmbar floral gourmand (EDP Intense (18 a 22%)).",
+          "linkedPerfumeId": "scandal-le-parfum"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Go Girl",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Go Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Café, Bergamota na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-go-girl"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-effie",
+    "name": "Effie",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral Chipre",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Oriental Floral Chipre)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F0D5C5",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em cítrico e amadeirado.",
+    "summary": "Effie de Thera Cosméticos é uma fragrância oriental floral chipre inspirada em Coco Mademoiselle Eau de Parfum (Chanel), com destaque para Laranja, Mandarina, Rosa Turca, Patchouli.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Trabalho",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 88
+      },
+      {
+        "name": "amadeirado",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Mandarina",
+        "Bergamota",
+        "Flor de Laranjeira"
+      ],
+      "coracao": [
+        "Rosa Turca",
+        "Jasmim",
+        "Mimosa",
+        "Ylang-Ylang"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Almíscar Branco",
+        "Baunilha",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Chanel Coco Mademoiselle EDP (100ml)",
+        "brand": "Chanel",
+        "priceRange": "R$ 950 a R$ 1.190 (ref. BR)",
+        "stores": "Boutiques Chanel, Sephora, Beleza na Web",
+        "searchQuery": "Chanel Coco Mademoiselle EDP 100ml comprar",
+        "note": "Referência olfativa para Effie (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "coco-mademoiselle"
+      },
+      "similares": [
+        {
+          "name": "Coco Mademoiselle Eau de Parfum",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta cítrico e amadeirado semelhante (87%)",
+          "priceRange": "R$ 950 a R$ 1.190 (ref. BR)",
+          "searchQuery": "Chanel Coco Mademoiselle EDP 100ml comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Bergamota na proposta âmbar floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "coco-mademoiselle"
+        },
+        {
+          "name": "Voce Viva Intensa",
+          "brand": "Valentino",
+          "similarityLabel": "Alta afinidade cítrico e amadeirado (88%)",
+          "priceRange": "R$ 590 a R$ 920 (ref. BR)",
+          "searchQuery": "Valentino Voce Viva Intensa comprar",
+          "description": "Compartilha notas de Mandarina, Bergamota, Flor de Laranjeira na proposta oriental floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-voce-viva-intensa"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Far Away Infinity",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (85% afim)",
+          "priceRange": "R$ 79 a R$ 115 (ref. BR)",
+          "searchQuery": "Avon Far Away Infinity 50ml comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Jasmim na proposta floral oriental (Deo Parfum (15 a 18%)).",
+          "linkedPerfumeId": "avon-far-away-infinity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-gade",
+    "name": "Gade",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral Salgado",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Oriental Floral Salgado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E5BEB2",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em baunilha e doce.",
+    "summary": "Gade de Thera Cosméticos é uma fragrância oriental floral salgado inspirada em Olympéa (Rabanne), com destaque para Jasmim Aquático, Mandarina Verde, Baunilha, Âmbar Cinza.",
+    "occasions": [
+      "Noite",
+      "Dia",
+      "Encontros",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 92
+      },
+      {
+        "name": "doce",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 82
+      },
+      {
+        "name": "âmbar",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Jasmim Aquático",
+        "Mandarina Verde",
+        "Flor de Gengibre"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Sal"
+      ],
+      "fundo": [
+        "Âmbar Cinza",
+        "Madeira Cashmere",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne Olympéa Eau de Parfum (80ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 490 a R$ 650 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Rabanne Olympea Eau de Parfum 80ml comprar",
+        "note": "Referência olfativa para Gade (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "olympea-edp"
+      },
+      "similares": [
+        {
+          "name": "Donna Born in Roma Intense",
+          "brand": "Valentino",
+          "similarityLabel": "Alta afinidade baunilha e doce (97%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Valentino Donna Born in Roma Intense comprar",
+          "description": "Compartilha notas de Jasmim Aquático, Baunilha, Âmbar Cinza na proposta oriental floral baunilha bourbon (EDP Intense (18 a 22%)).",
+          "linkedPerfumeId": "valentino-donna-bir-intense"
+        },
+        {
+          "name": "Chloé L’Eau de Parfum Lumineuse",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade baunilha e doce (97%)",
+          "priceRange": "R$ 590 a R$ 810 (ref. BR)",
+          "searchQuery": "Chloe Chloe L’Eau de Parfum Lumineuse comprar",
+          "description": "Compartilha notas de Jasmim Aquático, Baunilha, Âmbar Cinza na proposta oriental floral rosa jasmim baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-lumineuse-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Jasmim Aquático, Baunilha na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-glow",
+    "name": "Glow",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Chipre Floral Rosa",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Chipre Floral Rosa)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F5D6DF",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em fresco e frutado.",
+    "summary": "Glow de Thera Cosméticos é uma fragrância chipre floral rosa inspirada em Idôle (Lancôme), com destaque para Pera, Bergamota, Rosa, Almíscar Branco.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Trabalho",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "fresco",
+        "pct": 90
+      },
+      {
+        "name": "frutado",
+        "pct": 82
+      },
+      {
+        "name": "floral branco",
+        "pct": 80
+      },
+      {
+        "name": "almiscarado",
+        "pct": 76
+      },
+      {
+        "name": "atalcado",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Bergamota",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Rosa",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Lancôme Idôle Eau de Parfum (100ml)",
+        "brand": "Lancôme",
+        "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Lancome Idole Eau de Parfum 100ml comprar",
+        "note": "Referência olfativa para Glow (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "lancome-idole-edp"
+      },
+      "similares": [
+        {
+          "name": "Idôle",
+          "brand": "Lancôme",
+          "similarityLabel": "Alta afinidade fresco e frutado (97%)",
+          "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+          "searchQuery": "Lancome Idole Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Pera, Bergamota, Pimenta Rosa na proposta chipre floral limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-idole-edp"
+        },
+        {
+          "name": "Love Lily Eau de Parfum",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade fresco e frutado (91%)",
+          "priceRange": "R$ 269 a R$ 319 (ref. BR)",
+          "searchQuery": "O Boticario Love Lily Eau de Parfum comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Rosa, Jasmim na proposta floral rosa romântico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "love-lily-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Petit Original",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (83% afim)",
+          "priceRange": "R$ 32 a R$ 49 (ref. BR)",
+          "searchQuery": "Avon Petit Original 50ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Baunilha na proposta floral frutal suave (Deo Colônia (6 a 8%)).",
+          "linkedPerfumeId": "avon-petit-original"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-iraklia",
+    "name": "Iraklia",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Gourmand",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Floral Frutado Gourmand)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3D4D8",
+    "bottleAccentHex": "#9C7E6E",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em doce e baunilha.",
+    "summary": "Iraklia de Thera Cosméticos é uma fragrância floral frutado gourmand inspirada em La Vie Est Belle (Lancôme), com destaque para Groselha Preta, Pera, Íris, Pralinê.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 96
+      },
+      {
+        "name": "baunilha",
+        "pct": 90
+      },
+      {
+        "name": "atalcado",
+        "pct": 84
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Preta",
+        "Pera"
+      ],
+      "coracao": [
+        "Íris",
+        "Jasmim",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Pralinê",
+        "Baunilha",
+        "Patchouli",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "La Vie Est Belle Eau de Parfum (100ml)",
+        "brand": "Lancôme",
+        "priceRange": "R$ 690 a R$ 840 (ref. BR)",
+        "stores": "Lancôme Oficial, Sephora, Época Cosméticos",
+        "searchQuery": "Lancome La Vie Est Belle 100ml comprar",
+        "note": "Referência olfativa para Iraklia (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "la-vie-est-belle"
+      },
+      "similares": [
+        {
+          "name": "La Vie Est Belle L’Absolu",
+          "brand": "Lancôme",
+          "similarityLabel": "Alta afinidade doce e baunilha (91%)",
+          "priceRange": "R$ 540 a R$ 880 (ref. BR)",
+          "searchQuery": "Lancome La Vie Est Belle L’Absolu comprar",
+          "description": "Compartilha notas de Pera, Íris, Jasmim na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-la-vie-est-belle-labsolu"
+        },
+        {
+          "name": "Diva",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade doce e baunilha (93%)",
+          "priceRange": "R$ 95 a R$ 210 (ref. BR)",
+          "searchQuery": "Eudora Diva comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Flor de Laranjeira na proposta floral frutado gourmand (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-diva"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vida Bela",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Vida Bela comprar",
+          "description": "Compartilha notas de Groselha Preta, Pera, Íris na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-vida-bela"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-isidore",
+    "name": "Isidore",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral Algodão-Doce",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Femininos (Oriental Floral Algodão-Doce)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#D89AA8",
+    "bottleAccentHex": "#8E4959",
+    "bottleMeaning": "Identidade visual da linha Thera Femininos com foco em doce e especiado.",
+    "summary": "Isidore de Thera Cosméticos é uma fragrância oriental floral algodão-doce inspirada em 212 Sexy Eau de Parfum (Carolina Herrera), com destaque para Pimenta Rosa, Mandarina, Algodão-Doce, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 92
+      },
+      {
+        "name": "especiado",
+        "pct": 82
+      },
+      {
+        "name": "baunilha",
+        "pct": 80
+      },
+      {
+        "name": "atalcado",
+        "pct": 76
+      },
+      {
+        "name": "almiscarado",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Mandarina",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Algodão-Doce",
+        "Gardênia",
+        "Flores",
+        "Pelargonium",
+        "Rosa"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Almíscar",
+        "Sândalo",
+        "Caramelo",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Carolina Herrera 212 Sexy Eau de Parfum (50ml, 100ml)",
+        "brand": "Carolina Herrera",
+        "priceRange": "R$ 520 a R$ 680 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Carolina Herrera 212 Sexy Eau de Parfum comprar",
+        "note": "Referência olfativa para Isidore (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "ch-212-sexy"
+      },
+      "similares": [
+        {
+          "name": "212 Sexy Feminino",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade doce e especiado (97%)",
+          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
+          "searchQuery": "Carolina Herrera 212 Sexy Feminino comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Mandarina, Bergamota na proposta oriental floral algodão-doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ch-212-sexy-feminino"
+        },
+        {
+          "name": "Twilly d' Eau Poivrée Eau de Parfum",
+          "brand": "Hermès",
+          "similarityLabel": "Proposta doce e especiado semelhante (76%)",
+          "priceRange": "R$ 580 a R$ 940 (ref. BR)",
+          "searchQuery": "Hermes Twilly d' Eau Poivree Eau de Parfum comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Patchouli na proposta chipre floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hermes-twilly-d-hermes-eau-poivree-eau-de-parfum"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dã",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Da comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Baunilha, Almíscar na proposta oriental baunilha amendoado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-da"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-apolo",
+    "name": "Apolo",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Fougère Maçã",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Aromático Fougère Maçã)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#252629",
+    "bottleAccentHex": "#9C2528",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em aromático e doce.",
+    "summary": "Apolo de Thera Cosméticos é uma fragrância aromático fougère maçã inspirada em Scuderia Ferrari Black (Ferrari), com destaque para Maçã Vermelha, Ameixa, Canela, Baunilha.",
+    "occasions": [
+      "Dia",
+      "Trabalho",
+      "Outono",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 82
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "cítrico",
+        "pct": 76
+      },
+      {
+        "name": "amadeirado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã Vermelha",
+        "Ameixa",
+        "Lima",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Canela",
+        "Jasmim",
+        "Rosa",
+        "Cardamomo"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar",
+        "Cedro",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ferrari Scuderia Ferrari Black (50ml, 100ml)",
+        "brand": "Ferrari",
+        "priceRange": "R$ 179 a R$ 249 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ferrari Scuderia Ferrari Black comprar",
+        "note": "Referência olfativa para Apolo (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "ferrari-black"
+      },
+      "similares": [
+        {
+          "name": "Scuderia Ferrari Black",
+          "brand": "Ferrari",
+          "similarityLabel": "Alta afinidade aromático e doce (91%)",
+          "priceRange": "R$ 179 a R$ 249 (ref. BR)",
+          "searchQuery": "Ferrari Scuderia Ferrari Black comprar",
+          "description": "Compartilha notas de Maçã Vermelha, Ameixa, Lima na proposta aromático fougère maçã canela (EDT (8 a 14%)).",
+          "linkedPerfumeId": "ferrari-black"
+        },
+        {
+          "name": "CK IN2U Him Eau de Toilette",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade aromático e doce (89%)",
+          "priceRange": "R$ 230 a R$ 320",
+          "searchQuery": "Calvin Klein CK IN2U Him Eau de Toilette comprar",
+          "description": "Compartilha notas de Cedro, Almíscar na proposta aromático fougère (EDT (8 a 14%)).",
+          "linkedPerfumeId": "ck-in2u-him-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Hipos",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Hipos comprar",
+          "description": "Compartilha notas de Maçã Vermelha, Bergamota, Jasmim na proposta chipre frutado esfumaçado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-hipos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-aquila",
+    "name": "Áquila",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aquático Yuzu",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Amadeirado Aquático Yuzu)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#DCE9EC",
+    "bottleAccentHex": "#7B8287",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em cítrico e aquático.",
+    "summary": "Áquila de Thera Cosméticos é uma fragrância amadeirado aquático yuzu inspirada em L'Eau d'Issey Pour Homme (Issey Miyake), com destaque para Yuzu, Limão, Lótus Azul, Vetiver.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 92
+      },
+      {
+        "name": "aquático",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Yuzu",
+        "Limão",
+        "Bergamota",
+        "Verbena",
+        "Sálvia"
+      ],
+      "coracao": [
+        "Lótus Azul",
+        "Noz-moscada",
+        "Açafrão",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Cedro",
+        "Almíscar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Issey Miyake L'Eau d'Issey Pour Homme (50ml, 100ml)",
+        "brand": "Issey Miyake",
+        "priceRange": "R$ 420 a R$ 590 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Issey Miyake L'Eau d'Issey Pour Homme comprar",
+        "note": "Referência olfativa para Áquila (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "issey-miyake-leau-dissey-pour-homme"
+      },
+      "similares": [
+        {
+          "name": "L'Eau d'Issey Pour Homme",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Alta afinidade cítrico e aquático (92%)",
+          "priceRange": "R$ 420 a R$ 590 (ref. BR)",
+          "searchQuery": "Issey Miyake L'Eau d'Issey Pour Homme comprar",
+          "description": "Compartilha notas de Yuzu, Limão, Bergamota na proposta amadeirado aquático cítrico (EDT (8 a 14%)).",
+          "linkedPerfumeId": "issey-miyake-leau-dissey-pour-homme"
+        },
+        {
+          "name": "Seleto Ocean",
+          "brand": "Avatim",
+          "similarityLabel": "Alta afinidade cítrico e aquático (91%)",
+          "priceRange": "R$ 199 a R$ 245 (ref. BR)",
+          "searchQuery": "Avatim Seleto Ocean 100ml comprar",
+          "description": "Compartilha notas de Limão, Vetiver, Cedro na proposta aromático aquático amadeirado (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "avatim-seleto-ocean"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Bacco",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Bacco comprar",
+          "description": "Compartilha notas de Vetiver, Cedro, Almíscar na proposta amadeirado especiado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-bacco"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-arcade",
+    "name": "Arcade",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático Almiscarado",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Amadeirado Aromático Almiscarado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#4E5861",
+    "bottleAccentHex": "#1F2421",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em aromático e doce.",
+    "summary": "Arcade de Thera Cosméticos é uma fragrância amadeirado aromático almiscarado inspirada em Allure Homme Sport Eau Extrême (Chanel), com destaque para Sálvia, Mandarina, Pimenta, Almíscar.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Trabalho",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 82
+      },
+      {
+        "name": "âmbar",
+        "pct": 78
+      },
+      {
+        "name": "fresco",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Sálvia",
+        "Mandarina",
+        "Hortelã",
+        "Cipreste"
+      ],
+      "coracao": [
+        "Pimenta"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Sândalo",
+        "Cedro",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Chanel Allure Homme Sport Eau Extrême (50ml, 100ml)",
+        "brand": "Chanel",
+        "priceRange": "R$ 950 a R$ 1.240 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Chanel Allure Homme Sport Eau Extreme comprar",
+        "note": "Referência olfativa para Arcade (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "chanel-allure-homme-sport-eau-extreme"
+      },
+      "similares": [
+        {
+          "name": "Allure Homme Sport Eau Extrême",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta aromático e doce semelhante (71%)",
+          "priceRange": "R$ 950 a R$ 1.240 (ref. BR)",
+          "searchQuery": "Chanel Allure Homme Sport Eau Extreme comprar",
+          "description": "Compartilha notas de Sálvia, Mandarina, Hortelã na proposta aromático almiscarado cremoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chanel-allure-homme-sport-eau-extreme"
+        },
+        {
+          "name": "Odyssey Mandarin Sky Eau de Parfum",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta aromático e doce semelhante (70%)",
+          "priceRange": "R$ 240 a R$ 310 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Mandarin Sky Eau de Parfum comprar",
+          "description": "Compartilha notas de Sálvia, Mandarina, Cedro na proposta amadeirado aromático caramelo mandarina (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-mandarin-sky"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Hortelã, Pimenta na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-argeu",
+    "name": "Argeu",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Fougère Doce",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Oriental Fougère Doce)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#A82648",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em doce e especiado.",
+    "summary": "Argeu de Thera Cosméticos é uma fragrância oriental fougère doce inspirada em Joop! Homme Eau de Toilette (Joop!), com destaque para Flor de Laranjeira, Mandarina, Canela, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Eventos",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 94
+      },
+      {
+        "name": "especiado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "atalcado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Flor de Laranjeira",
+        "Mandarina",
+        "Bergamota",
+        "Limão de Amalfi"
+      ],
+      "coracao": [
+        "Canela",
+        "Heliotrópio",
+        "Jasmim",
+        "Cardamomo",
+        "Lírio-do-Vale"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Fava Tonka",
+        "Sândalo",
+        "Patchouli",
+        "Mel"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Joop! Joop! Homme Eau de Toilette (50ml, 100ml)",
+        "brand": "Joop!",
+        "priceRange": "R$ 199 a R$ 289 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Joop! Joop! Homme Eau de Toilette comprar",
+        "note": "Referência olfativa para Argeu (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "joop-homme"
+      },
+      "similares": [
+        {
+          "name": "Joop! Homme Eau de Toilette",
+          "brand": "Joop!",
+          "similarityLabel": "Alta afinidade doce e especiado (92%)",
+          "priceRange": "R$ 199 a R$ 289 (ref. BR)",
+          "searchQuery": "Joop! Joop! Homme Eau de Toilette comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Mandarina, Bergamota na proposta oriental fougère canela baunilha (EDT (8 a 14%)).",
+          "linkedPerfumeId": "joop-homme"
+        },
+        {
+          "name": "Tonkalmond",
+          "brand": "Amberfig",
+          "similarityLabel": "Proposta doce e especiado semelhante (80%)",
+          "priceRange": "R$ 290 a R$ 460 (ref. BR)",
+          "searchQuery": "Amberfig Tonkalmond comprar",
+          "description": "Compartilha notas de Canela, Jasmim, Baunilha na proposta oriental floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amberfig-tonkalmond"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Imperial Male",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 110 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Imperial Male comprar",
+          "description": "Compartilha notas de Cardamomo, Baunilha na proposta oriental fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-imperial-male"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-artemis",
+    "name": "Artemis",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Floral Almiscarado",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Amadeirado Floral Almiscarado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#CBD4D8",
+    "bottleAccentHex": "#6F777B",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em fresco e cítrico.",
+    "summary": "Artemis de Thera Cosméticos é uma fragrância amadeirado floral almiscarado inspirada em 212 Men NYC Eau de Toilette (Carolina Herrera), com destaque para Notas Verdes, Toranja, Gengibre, Almíscar.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "fresco",
+        "pct": 90
+      },
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Notas Verdes",
+        "Toranja",
+        "Especiarias",
+        "Bergamota",
+        "Lavanda"
+      ],
+      "coracao": [
+        "Gengibre",
+        "Violeta",
+        "Gardênia",
+        "Sálvia"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Sândalo",
+        "Incenso",
+        "Vetiver",
+        "Madeira Guaiac"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Carolina Herrera 212 Men NYC Eau de Toilette (50ml, 100ml, 200ml)",
+        "brand": "Carolina Herrera",
+        "priceRange": "R$ 490 a R$ 660 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Carolina Herrera 212 Men NYC Eau de Toilette comprar",
+        "note": "Referência olfativa para Artemis (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "ch-212-men-nyc"
+      },
+      "similares": [
+        {
+          "name": "212 Men NYC Eau de Toilette",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Proposta fresco e cítrico semelhante (84%)",
+          "priceRange": "R$ 490 a R$ 660 (ref. BR)",
+          "searchQuery": "Carolina Herrera 212 Men NYC Eau de Toilette comprar",
+          "description": "Compartilha notas de Notas Verdes, Toranja, Especiarias na proposta amadeirado floral almiscarado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "ch-212-men-nyc"
+        },
+        {
+          "name": "Bleu de Chanel All-Over Spray",
+          "brand": "Chanel",
+          "similarityLabel": "Alta afinidade fresco e cítrico (91%)",
+          "priceRange": "R$ 580 a R$ 720 (ref. BR)",
+          "searchQuery": "Chanel Bleu de Chanel All-Over Spray comprar",
+          "description": "Compartilha notas de Toranja, Gengibre, Sândalo na proposta amadeirado aromático leve (Body Spray (4 a 6%)).",
+          "linkedPerfumeId": "chanel-bleu-all-over-spray"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Amalfi",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Amalfi comprar",
+          "description": "Compartilha notas de Toranja, Bergamota, Almíscar na proposta cítrico aromático mediterrâneo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-amalfi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-bacco",
+    "name": "Bacco",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado Cítrico",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Amadeirado Especiado Cítrico)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#DDE3E8",
+    "bottleAccentHex": "#7A838D",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em cítrico e aromático.",
+    "summary": "Bacco de Thera Cosméticos é uma fragrância amadeirado especiado cítrico inspirada em Allure Homme Sport (Chanel), com destaque para Laranja, Notas Marinhas, Pimenta, Fava Tonka.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 92
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "aquático",
+        "pct": 80
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      },
+      {
+        "name": "baunilha",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Notas Marinhas",
+        "Aldeídos",
+        "Mandarina Sanguínea"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Néroli",
+        "Cedro"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Baunilha",
+        "Almíscar Branco",
+        "Âmbar",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Chanel Allure Homme Sport EDT (100ml)",
+        "brand": "Chanel",
+        "priceRange": "R$ 890 a R$ 1.150 (ref. BR)",
+        "stores": "Boutiques Chanel, canais autorizados selecionados",
+        "searchQuery": "Chanel Allure Homme Sport 100ml comprar",
+        "note": "Referência olfativa para Bacco (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "chanel-allure-homme-sport"
+      },
+      "similares": [
+        {
+          "name": "Allure Homme Sport",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta cítrico e aquático semelhante (78%)",
+          "priceRange": "R$ 890 a R$ 1.150 (ref. BR)",
+          "searchQuery": "Chanel Allure Homme Sport 100ml comprar",
+          "description": "Compartilha notas de Laranja, Aldeídos, Mandarina Sanguínea na proposta amadeirado especiado fresco (EDT (10 a 15%)).",
+          "linkedPerfumeId": "chanel-allure-homme-sport"
+        },
+        {
+          "name": "Jair Bolsonaro Cítrico Oceânico",
+          "brand": "AF Beauty",
+          "similarityLabel": "Proposta cítrico e aromático semelhante (83%)",
+          "priceRange": "R$ 179 a R$ 249 (ref. BR)",
+          "searchQuery": "AF Beauty Jair Bolsonaro Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Laranja, Mandarina Sanguínea, Néroli na proposta cítrico oceânico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "af-beauty-jair-bolsonaro"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Clyde",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Clyde comprar",
+          "description": "Compartilha notas de Laranja, Notas Marinhas, Aldeídos na proposta cítrico amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-clyde"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-baruch",
+    "name": "Baruch",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Floral Íris",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Amadeirado Floral Íris)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B68049",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em atalcado e amadeirado.",
+    "summary": "Baruch de Thera Cosméticos é uma fragrância amadeirado floral íris inspirada em Dior Homme Intense (Dior), com destaque para Lavanda, Íris, Cedro da Virgínia.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Eventos",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "atalcado",
+        "pct": 96
+      },
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      },
+      {
+        "name": "âmbar",
+        "pct": 76
+      },
+      {
+        "name": "almiscarado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda"
+      ],
+      "coracao": [
+        "Íris",
+        "Ambreta",
+        "Pera"
+      ],
+      "fundo": [
+        "Cedro da Virgínia",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Dior Homme Intense Eau de Parfum (100ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 740 a R$ 960 (ref. BR)",
+        "stores": "Dior, Sephora, Época Cosméticos",
+        "searchQuery": "Dior Homme Intense 100ml comprar",
+        "note": "Referência olfativa para Baruch (Thera Cosméticos, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "dior-homme-intense"
+      },
+      "similares": [
+        {
+          "name": "Dior Homme Intense",
+          "brand": "Dior",
+          "similarityLabel": "Proposta atalcado e amadeirado semelhante (84%)",
+          "priceRange": "R$ 740 a R$ 960 (ref. BR)",
+          "searchQuery": "Dior Homme Intense 100ml comprar",
+          "description": "Compartilha notas de Lavanda, Ambreta, Pera na proposta amadeirado floral almiscarado íris (EDP (18 a 20%)).",
+          "linkedPerfumeId": "dior-homme-intense"
+        },
+        {
+          "name": "Burberry Touch for Men Eau de Toilette",
+          "brand": "Burberry",
+          "similarityLabel": "Proposta atalcado e amadeirado semelhante (73%)",
+          "priceRange": "R$ 340 a R$ 450",
+          "searchQuery": "Burberry Burberry Touch for Men Eau de Toilette comprar",
+          "description": "Compartilha notas de Cedro da Virgínia, Vetiver na proposta amadeirado floral almiscarado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "burberry-touch-for-men-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Artemis",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Artemis comprar",
+          "description": "Compartilha notas de Lavanda, Vetiver na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-artemis"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-beirute",
+    "name": "Beirute",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Amadeirado Coquetel",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Oriental Amadeirado Coquetel)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#BCC5CC",
+    "bottleAccentHex": "#464C52",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em doce e especiado.",
+    "summary": "Beirute de Thera Cosméticos é uma fragrância oriental amadeirado coquetel inspirada em 212 VIP Men Eau de Toilette (Carolina Herrera), com destaque para Maracujá, Lima, Vodka, Âmbar.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      },
+      {
+        "name": "amadeirado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Lima",
+        "Pimenta",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Vodka",
+        "Gin",
+        "Hortelã",
+        "Especiarias"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Couro",
+        "Notas Amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Carolina Herrera 212 VIP Men Eau de Toilette (50ml, 100ml, 200ml)",
+        "brand": "Carolina Herrera",
+        "priceRange": "R$ 520 a R$ 680 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Carolina Herrera 212 VIP Men Eau de Toilette comprar",
+        "note": "Referência olfativa para Beirute (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "ch-212-vip-men"
+      },
+      "similares": [
+        {
+          "name": "212 VIP Men Eau de Toilette",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Proposta doce e especiado semelhante (83%)",
+          "priceRange": "R$ 520 a R$ 680 (ref. BR)",
+          "searchQuery": "Carolina Herrera 212 VIP Men Eau de Toilette comprar",
+          "description": "Compartilha notas de Maracujá, Lima, Pimenta na proposta oriental amadeirado coquetel (EDT (8 a 14%)).",
+          "linkedPerfumeId": "ch-212-vip-men"
+        },
+        {
+          "name": "Malbec X",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade doce e especiado (97%)",
+          "priceRange": "R$ 219 a R$ 249 (ref. BR)",
+          "searchQuery": "Malbec X O Boticario 100ml comprar",
+          "description": "Compartilha notas de Âmbar, Couro na proposta amadeirado oriental (Deo Colônia (10 a 12%)).",
+          "linkedPerfumeId": "malbec-x"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Delos",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Delos comprar",
+          "description": "Compartilha notas de Couro na proposta amadeirado especiado canela (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-delos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-crater",
+    "name": "Crater",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Fougère Baunilha",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Aromático Fougère Baunilha)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#2F8F9D",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em baunilha e fresco.",
+    "summary": "Crater de Thera Cosméticos é uma fragrância aromático fougère baunilha inspirada em Eros Eau de Parfum (Versace), com destaque para Hortelã, Maçã Verde, Fava Tonka, Baunilha de Madagascar.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Encontros",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 70,
+      "outono": 68,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 90
+      },
+      {
+        "name": "fresco",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Hortelã",
+        "Maçã Verde",
+        "Limão"
+      ],
+      "coracao": [
+        "Fava Tonka",
+        "Ambroxan",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Baunilha de Madagascar",
+        "Cedro da Virgínia",
+        "Vetiver",
+        "Musgo de Carvalho"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Versace Eros Eau de Parfum (50ml, 100ml, 200ml)",
+        "brand": "Versace",
+        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Versace Eros Eau de Parfum comprar",
+        "note": "Referência olfativa para Crater (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "versace-eros-edp"
+      },
+      "similares": [
+        {
+          "name": "Eros",
+          "brand": "Versace",
+          "similarityLabel": "Alta afinidade baunilha e fresco (94%)",
+          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
+          "searchQuery": "Versace Eros Eau de Toilette 100ml comprar",
+          "description": "Compartilha notas de Hortelã, Maçã Verde, Limão na proposta aromático fougère (EDT (10 a 15%)).",
+          "linkedPerfumeId": "versace-eros-edt"
+        },
+        {
+          "name": "Phantom Eau de Toilette",
+          "brand": "Rabanne",
+          "similarityLabel": "Proposta baunilha e aromático semelhante (79%)",
+          "priceRange": "R$ 530 a R$ 690 (ref. BR)",
+          "searchQuery": "Rabanne Phantom Eau de Toilette comprar",
+          "description": "Compartilha notas de Maçã Verde, Limão, Baunilha de Madagascar na proposta amadeirado aromático baunilha (EDT (8 a 14%)).",
+          "linkedPerfumeId": "rabanne-phantom-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Apolo",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Apolo comprar",
+          "description": "Compartilha notas de Maçã Verde, Baunilha de Madagascar, Cedro da Virgínia na proposta aromático fougère maçã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-apolo"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-creta",
+    "name": "Creta",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Especiado Couro",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Oriental Especiado Couro)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#2A2B30",
+    "bottleAccentHex": "#191A1D",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em doce e atalcado.",
+    "summary": "Creta de Thera Cosméticos é uma fragrância oriental especiado couro inspirada em Armani Code Eau de Toilette (2023) (Giorgio Armani), com destaque para Limão, Bergamota, Anis Estrelado, Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 84
+      },
+      {
+        "name": "atalcado",
+        "pct": 80
+      },
+      {
+        "name": "aromático",
+        "pct": 78
+      },
+      {
+        "name": "especiado",
+        "pct": 76
+      },
+      {
+        "name": "amadeirado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Anis Estrelado",
+        "Flor de Oliveira",
+        "Madeira Guaiac"
+      ],
+      "fundo": [
+        "Couro",
+        "Fava Tonka",
+        "Tabaco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Giorgio Armani Armani Code Eau de Toilette (2023) (50ml, 75ml, 125ml)",
+        "brand": "Giorgio Armani",
+        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Giorgio Armani Armani Code Eau de Toilette (2023) comprar",
+        "note": "Referência olfativa para Creta (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "armani-code-edt"
+      },
+      "similares": [
+        {
+          "name": "Uomo Edition Noire",
+          "brand": "Valentino",
+          "similarityLabel": "Proposta doce e aromático semelhante (79%)",
+          "priceRange": "R$ 590 a R$ 920 (ref. BR)",
+          "searchQuery": "Valentino Uomo Edition Noire comprar",
+          "description": "Compartilha notas de Bergamota, Couro na proposta oriental (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-valentino-uomo-edition-noire"
+        },
+        {
+          "name": "Coffee Man Sense Desodorante Colônia",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade doce e aromático (89%)",
+          "priceRange": "R$ 199 a R$ 229 (ref. BR)",
+          "searchQuery": "O Boticario Coffee Man Sense Desodorante Colonia comprar",
+          "description": "Compartilha notas de Limão, Bergamota na proposta amadeirado especiado cardamomo caramelo (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "coffee-man-sense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Couro na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-dakar",
+    "name": "Dakar",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Oriental Especiado Tabaco Baunilha",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Oriental Especiado Tabaco Baunilha)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#4E2A1E",
+    "bottleAccentHex": "#B89B72",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em baunilha e doce.",
+    "summary": "Dakar de Thera Cosméticos é uma fragrância oriental especiado tabaco baunilha inspirada em Tobacco Vanille (Tom Ford), com destaque para Folha de Tabaco, Notas Especiadas, Baunilha, Frutas Secas.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 94
+      },
+      {
+        "name": "doce",
+        "pct": 90
+      },
+      {
+        "name": "especiado",
+        "pct": 88
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Folha de Tabaco",
+        "Notas Especiadas"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Cacau",
+        "Fava Tonka",
+        "Flor de Tabaco"
+      ],
+      "fundo": [
+        "Frutas Secas",
+        "Notas Amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tom Ford Tobacco Vanille Eau de Parfum (50ml / 100ml)",
+        "brand": "Tom Ford",
+        "priceRange": "R$ 2.150 a R$ 2.990 (ref. BR)",
+        "stores": "Sephora, Iguatemi, boutiques selecionadas",
+        "searchQuery": "Tom Ford Tobacco Vanille 50ml comprar",
+        "note": "Referência olfativa para Dakar (Thera Cosméticos, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "tom-ford-tobacco-vanille"
+      },
+      "similares": [
+        {
+          "name": "Tobacco Vanille",
+          "brand": "Tom Ford",
+          "similarityLabel": "Alta afinidade baunilha e doce (92%)",
+          "priceRange": "R$ 2.150 a R$ 2.990 (ref. BR)",
+          "searchQuery": "Tom Ford Tobacco Vanille 50ml comprar",
+          "description": "Compartilha notas de Notas Especiadas, Baunilha, Cacau na proposta âmbar especiado gourmand (EDP (18 a 22%)).",
+          "linkedPerfumeId": "tom-ford-tobacco-vanille"
+        },
+        {
+          "name": "The Most Wanted Parfum",
+          "brand": "Azzaro",
+          "similarityLabel": "Alta afinidade baunilha e doce (97%)",
+          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
+          "searchQuery": "Azzaro The Most Wanted Parfum comprar",
+          "description": "Compartilha notas de Baunilha, Notas Amadeiradas na proposta amadeirado especiado gengibre baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "azzaro-the-most-wanted-parfum"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Intense Night",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Azza Parfums Intense Night comprar",
+          "description": "Compartilha notas de Baunilha na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-intense-night"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-delos",
+    "name": "Delos",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado Canela",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Amadeirado Especiado Canela)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#49474A",
+    "bottleAccentHex": "#252426",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em especiado e doce.",
+    "summary": "Delos de Thera Cosméticos é uma fragrância amadeirado especiado canela inspirada em Spicebomb Eau de Toilette (Viktor & Rolf), com destaque para Pimenta Rosa, Elemi, Canela, Tabaco.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 96
+      },
+      {
+        "name": "doce",
+        "pct": 82
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Elemi",
+        "Bergamota",
+        "Toranja"
+      ],
+      "coracao": [
+        "Canela",
+        "Açafrão",
+        "Páprica"
+      ],
+      "fundo": [
+        "Tabaco",
+        "Couro",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Spicebomb Eau de Toilette (50ml, 90ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 620 a R$ 810 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Viktor & Rolf Spicebomb Eau de Toilette comprar",
+        "note": "Referência olfativa para Delos (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "vr-spicebomb-edt"
+      },
+      "similares": [
+        {
+          "name": "Spicebomb Eau de Toilette",
+          "brand": "Viktor & Rolf",
+          "similarityLabel": "Alta afinidade especiado e doce (91%)",
+          "priceRange": "R$ 620 a R$ 810 (ref. BR)",
+          "searchQuery": "Viktor & Rolf Spicebomb Eau de Toilette comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Elemi, Bergamota na proposta amadeirado especiado pimenta tabaco (EDT (8 a 14%)).",
+          "linkedPerfumeId": "vr-spicebomb-edt"
+        },
+        {
+          "name": "Natura Homem Cor.agio",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade especiado e doce (92%)",
+          "priceRange": "R$ 219 a R$ 259 (ref. BR)",
+          "searchQuery": "Natura Homem Coragio 100ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Bergamota, Canela na proposta amadeirado especiado intenso (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "homem-coragio"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Couro na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-eron",
+    "name": "Eron",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Fougère Especiado",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Aromático Fougère Especiado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#242327",
+    "bottleAccentHex": "#52555A",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em baunilha e lavanda.",
+    "summary": "Eron de Thera Cosméticos é uma fragrância aromático fougère especiado inspirada em 212 VIP Black (Carolina Herrera), com destaque para Absinto, Anis, Lavanda, Casca de Baunilha Negra.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Eventos",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 90
+      },
+      {
+        "name": "lavanda",
+        "pct": 84
+      },
+      {
+        "name": "aromático",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Absinto",
+        "Anis",
+        "Funcho"
+      ],
+      "coracao": [
+        "Lavanda"
+      ],
+      "fundo": [
+        "Casca de Baunilha Negra",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "212 VIP Black Eau de Parfum (100ml)",
+        "brand": "Carolina Herrera",
+        "priceRange": "R$ 590 a R$ 740 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Carolina Herrera 212 VIP Black 100ml comprar",
+        "note": "Referência olfativa para Eron (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "212-vip-black"
+      },
+      "similares": [
+        {
+          "name": "212 VIP Black",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade baunilha e lavanda (94%)",
+          "priceRange": "R$ 590 a R$ 740 (ref. BR)",
+          "searchQuery": "Carolina Herrera 212 VIP Black 100ml comprar",
+          "description": "Compartilha notas de Absinto, Anis, Lavanda na proposta aromático fougère especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "212-vip-black"
+        },
+        {
+          "name": "Le Male Collector Edition 2024",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta baunilha e lavanda semelhante (86%)",
+          "priceRange": "R$ 480 a R$ 820 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Le Male Collector Edition 2024 comprar",
+          "description": "Compartilha notas de Lavanda, Casca de Baunilha Negra na proposta aromático fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jean-paul-gaultier-le-male-collector-edition-2024"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Imperial Male",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 110 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Imperial Male comprar",
+          "description": "Compartilha notas de Lavanda, Casca de Baunilha Negra na proposta oriental fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-imperial-male"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-hipos",
+    "name": "Hipos",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Chipre Frutado Esfumaçado",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Chipre Frutado Esfumaçado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E0D9C8",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em frutado e amadeirado.",
+    "summary": "Hipos de Thera Cosméticos é uma fragrância chipre frutado esfumaçado inspirada em Creed Aventus (Creed), com destaque para Abacaxi, Bergamota, Vidoeiro, Almíscar.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Trabalho",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 92
+      },
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Abacaxi",
+        "Bergamota",
+        "Groselha Preta",
+        "Maçã"
+      ],
+      "coracao": [
+        "Vidoeiro",
+        "Patchouli",
+        "Jasmim Marroquino",
+        "Rosa"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Musgo de Carvalho",
+        "Âmbar Cinza",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Creed Aventus Eau de Parfum (100ml)",
+        "brand": "Creed",
+        "priceRange": "R$ 2.500 a R$ 3.100 (ref. BR)",
+        "stores": "Perfumarias de nicho e boutiques autorizadas",
+        "searchQuery": "Creed Aventus 100ml comprar",
+        "note": "Referência olfativa para Hipos (Thera Cosméticos, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "creed-aventus"
+      },
+      "similares": [
+        {
+          "name": "Aventus 10th Anniversary",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade frutado e amadeirado (90%)",
+          "priceRange": "R$ 2.100 a R$ 2.950 (ref. BR)",
+          "searchQuery": "Creed Aventus 10th Anniversary comprar",
+          "description": "Compartilha notas de Abacaxi, Bergamota, Maçã na proposta chipre frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-aventus-10th-anniversary"
+        },
+        {
+          "name": "Club de Nuit Intense Man",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta frutado e amadeirado semelhante (85%)",
+          "priceRange": "R$ 2.500 a R$ 3.100 (ref. BR)",
+          "searchQuery": "Creed Aventus 100ml comprar",
+          "description": "Compartilha notas de Abacaxi, Bergamota, Groselha Preta na proposta chipre frutado esfumaçado (EDT (12 a 15%)).",
+          "linkedPerfumeId": "club-de-nuit-intense-man"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Apolo",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Apolo comprar",
+          "description": "Compartilha notas de Bergamota, Maçã, Jasmim Marroquino na proposta aromático fougère maçã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-apolo"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-malta",
+    "name": "Malta",
+    "brand": "Thera Cosméticos",
+    "line": "Thera Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Aquático Incensado",
+    "perfumer": "Perfumaria Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Thera Masculinos (Aromático Aquático Incensado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#35393D",
+    "bottleAccentHex": "#1F2421",
+    "bottleMeaning": "Identidade visual da linha Thera Masculinos com foco em aromático e aquático.",
+    "summary": "Malta de Thera Cosméticos é uma fragrância aromático aquático incensado inspirada em Acqua di Giò Profumo (Giorgio Armani), com destaque para Notas Marinhas, Bergamota, Alecrim, Incenso.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Trabalho",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 92
+      },
+      {
+        "name": "aquático",
+        "pct": 88
+      },
+      {
+        "name": "fresco",
+        "pct": 82
+      },
+      {
+        "name": "amadeirado",
+        "pct": 78
+      },
+      {
+        "name": "âmbar",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Notas Marinhas",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Alecrim",
+        "Sálvia",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Incenso",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Giorgio Armani Acqua di Giò Profumo (75ml, 125ml)",
+        "brand": "Giorgio Armani",
+        "priceRange": "R$ 720 a R$ 940 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Giorgio Armani Acqua di Gio Profumo comprar",
+        "note": "Referência olfativa para Malta (Thera Cosméticos, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "armani-adg-profumo"
+      },
+      "similares": [
+        {
+          "name": "Acqua di Giò Profumo",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Proposta aromático e aquático semelhante (81%)",
+          "priceRange": "R$ 720 a R$ 940 (ref. BR)",
+          "searchQuery": "Giorgio Armani Acqua di Gio Profumo comprar",
+          "description": "Compartilha notas de Bergamota, Alecrim, Sálvia na proposta aquático aromático incenso (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "armani-adg-profumo"
+        },
+        {
+          "name": "Zaad Mondo",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta aromático e aquático semelhante (86%)",
+          "priceRange": "R$ 269 a R$ 319 (ref. BR)",
+          "searchQuery": "O Boticario Zaad Mondo Eau de Parfum 95ml comprar",
+          "description": "Compartilha notas de Bergamota, Sálvia, Gerânio na proposta amadeirado aromático aquático (EDP (15 a 18%)).",
+          "linkedPerfumeId": "zaad-mondo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Musk+ Intense",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (85% afim)",
+          "priceRange": "R$ 42 a R$ 59 (ref. BR)",
+          "searchQuery": "Avon Musk Intense 75ml comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta aromático amadeirado aquático (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "avon-musk-intense"
+        }
+      ]
+    }
+  }
+]

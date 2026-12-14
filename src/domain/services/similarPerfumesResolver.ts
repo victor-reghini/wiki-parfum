@@ -277,6 +277,109 @@ function isStrongMatch(match: CandidateMatch): boolean {
   );
 }
 
+export function parseMidpointPriceBrl(priceRange: string): number {
+  const matches = priceRange.match(/\d+(?:\.\d{3})*(?:,\d+)?/g);
+  if (!matches || matches.length === 0) {
+    return Number.POSITIVE_INFINITY;
+  }
+
+  const values = matches
+    .map((token) => Number(token.replace(/\./g, '').replace(',', '.')))
+    .filter((num) => Number.isFinite(num) && num > 0);
+
+  if (values.length === 0) {
+    return Number.POSITIVE_INFINITY;
+  }
+
+  const sum = values.reduce((acc, value) => acc + value, 0);
+  return sum / values.length;
+}
+
+function buildSearchQuery(brand: string, name: string): string {
+  return `${brand} ${name} comprar`
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function resolveOwnPriceInfo(
+  perfume: Perfume,
+  knownInspiredPriceById: ReadonlyMap<string, string>,
+): { readonly priceRange: string; readonly midpoint: number; readonly searchQuery: string } {
+  const original = perfume.buyingGuide.original;
+  const originalPointsToExternalRef =
+    perfume.category === 'Inspirado' &&
+    !isSameBrandName(original.brand, perfume.brand);
+
+  if (!originalPointsToExternalRef) {
+    return {
+      priceRange: original.priceRange,
+      midpoint: parseMidpointPriceBrl(original.priceRange),
+      searchQuery: original.searchQuery,
+    };
+  }
+
+  const knownRange = knownInspiredPriceById.get(perfume.id);
+  if (knownRange) {
+    return {
+      priceRange: knownRange,
+      midpoint: parseMidpointPriceBrl(knownRange),
+      searchQuery: buildSearchQuery(perfume.brand, perfume.name),
+    };
+  }
+
+  const notePriceMatch = original.note.match(/R\$\s*\d+(?:\.\d{3})*(?:\s*a\s*R\$\s*\d+(?:\.\d{3})*)?/i);
+  if (notePriceMatch) {
+    return {
+      priceRange: `${notePriceMatch[0]} (ref. BR)`,
+      midpoint: parseMidpointPriceBrl(notePriceMatch[0]),
+      searchQuery: buildSearchQuery(perfume.brand, perfume.name),
+    };
+  }
+
+  const fallbackRange =
+    perfume.origin === 'Nacional' ? 'R$ 135 a R$ 185 (ref. BR)' : 'R$ 190 a R$ 280 (ref. BR)';
+  return {
+    priceRange: fallbackRange,
+    midpoint: parseMidpointPriceBrl(fallbackRange),
+    searchQuery: buildSearchQuery(perfume.brand, perfume.name),
+  };
+}
+
+function formatInspiredRecommendation(
+  match: CandidateMatch,
+  isDirectContratipo: boolean,
+  ownPriceRange: string,
+  ownSearchQuery: string,
+): AlternativeRecommendation {
+  const { candidate, accordCosine, sharedLabels } = match;
+  const affinityPct = Math.min(97, Math.max(70, Math.round(accordCosine * 100)));
+
+  const similarityLabel = isDirectContratipo
+    ? `Contratipo direto (${affinityPct}% afim)`
+    : candidate.category === 'Inspirado'
+      ? `Contratipo de perfil próximo (${affinityPct}%)`
+      : `Alternativa acessível (${affinityPct}% afim)`;
+
+  const noteSnippet =
+    sharedLabels.length > 0
+      ? `Compartilha notas de ${sharedLabels.slice(0, 3).join(', ')} na`
+      : 'Segue a mesma';
+
+  const description = `${noteSnippet} proposta ${candidate.olfactoryFamily.toLowerCase()} (${candidate.concentrationShort}).`;
+
+  return {
+    name: candidate.name,
+    brand: candidate.brand,
+    similarityLabel,
+    priceRange: ownPriceRange,
+    searchQuery: ownSearchQuery,
+    description,
+    linkedPerfumeId: candidate.id,
+  };
+}
+
 function isSameBrandName(brandA: string, brandB: string): boolean {
   const a = normalizeNoteText(brandA);
   const b = normalizeNoteText(brandB);
@@ -287,13 +390,24 @@ function stripBottleDescriptors(brand: string, name: string): string {
   let clean = normalizeNoteText(name)
     .replace(/\([^)]*\)/g, ' ')
     .replace(/\b\d+\s*ml\b/g, ' ')
-    .replace(/\b(eau de parfum|eau de toilette|deo colonia|edp|edt)\b/g, ' ')
+    .replace(
+      /\b(extrait de parfum|eau de parfum|eau de toilette|eau de cologne|deo parfum|deo colonia|desodorante colonia|body splash|colonia|parfum|edp|edt|edc)\b/g,
+      ' ',
+    )
     .replace(/\s+/g, ' ')
     .trim();
 
   const normBrand = normalizeNoteText(brand);
   if (normBrand && clean.startsWith(`${normBrand} `)) {
     clean = clean.slice(normBrand.length).trim();
+  } else {
+    const trimmedBrand = normBrand
+      .replace(/\b(perfumes|parfums|cosmeticos|fragrances|paris|london)\b/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (trimmedBrand && clean.startsWith(`${trimmedBrand} `)) {
+      clean = clean.slice(trimmedBrand.length).trim();
+    }
   }
   const firstBrandWord = normBrand.split(' ')[0];
   if (firstBrandWord && firstBrandWord.length >= 4 && clean.startsWith(`${firstBrandWord} `)) {
@@ -504,4 +618,307 @@ export function ensureCatalogSimilares(
     return perfumes;
   }
   return enrichCatalogWithSimilares(perfumes, minSimilares);
+}
+
+export interface RecommendationEnrichmentOptions {
+  readonly minSimilares?: number;
+  readonly minInspirados?: number;
+}
+
+function cleanRecommendationsList(
+  source: Perfume,
+  items: readonly AlternativeRecommendation[],
+  perfumes: readonly Perfume[],
+  byId: Map<string, Perfume>,
+  excludedIds?: Set<string>,
+): AlternativeRecommendation[] {
+  const cleaned: AlternativeRecommendation[] = [];
+  const seenKeys = new Set<string>();
+
+  for (const item of items) {
+    if (isSelfReferencingSimilar(source, item)) continue;
+
+    const resolved = resolveLinkedPerfume(source, item, perfumes, byId);
+    const nextItem: AlternativeRecommendation = resolved
+      ? { ...item, linkedPerfumeId: resolved.id }
+      : item;
+
+    if (nextItem.linkedPerfumeId && excludedIds?.has(nextItem.linkedPerfumeId)) {
+      continue;
+    }
+
+    const dedupeKey = nextItem.linkedPerfumeId
+      ? `id:${nextItem.linkedPerfumeId}`
+      : `name:${normalizeNoteText(nextItem.brand)}:${stripBottleDescriptors(nextItem.brand, nextItem.name)}`;
+
+    if (seenKeys.has(dedupeKey)) continue;
+    seenKeys.add(dedupeKey);
+    cleaned.push(nextItem);
+  }
+
+  return cleaned;
+}
+
+export function enrichCatalogRecommendations(
+  perfumes: readonly Perfume[],
+  options: RecommendationEnrichmentOptions = {},
+): readonly Perfume[] {
+  const minSimilares = options.minSimilares ?? 2;
+  const minInspirados = options.minInspirados ?? 1;
+
+  const withSimilares = enrichCatalogWithSimilares(perfumes, minSimilares);
+  const knownInspiredPriceById = new Map<string, string>();
+  for (const source of withSimilares) {
+    for (const insp of source.buyingGuide.inspirados) {
+      if (insp.linkedPerfumeId && insp.priceRange && !knownInspiredPriceById.has(insp.linkedPerfumeId)) {
+        knownInspiredPriceById.set(insp.linkedPerfumeId, insp.priceRange);
+      }
+    }
+  }
+
+  const byId = new Map<string, Perfume>();
+  const featuresById = new Map<string, PerfumeFeatures>();
+  const ownPriceById = new Map<
+    string,
+    { readonly priceRange: string; readonly midpoint: number; readonly searchQuery: string }
+  >();
+
+  for (const perfume of withSimilares) {
+    byId.set(perfume.id, perfume);
+    featuresById.set(perfume.id, extractFeatures(perfume));
+    ownPriceById.set(perfume.id, resolveOwnPriceInfo(perfume, knownInspiredPriceById));
+  }
+
+  const directInspiredByOriginalId = new Map<string, Perfume[]>();
+  for (const candidate of withSimilares) {
+    const targetOriginalId = candidate.buyingGuide.original.linkedPerfumeId;
+    if (!targetOriginalId || targetOriginalId === candidate.id) continue;
+    if (!byId.has(targetOriginalId)) continue;
+    const list = directInspiredByOriginalId.get(targetOriginalId) ?? [];
+    list.push(candidate);
+    directInspiredByOriginalId.set(targetOriginalId, list);
+  }
+
+  return withSimilares.map((perfume) => {
+    const similarIds = new Set<string>(
+      perfume.buyingGuide.similares
+        .map((item) => item.linkedPerfumeId)
+        .filter((id): id is string => Boolean(id)),
+    );
+
+    const existingInspirados = cleanRecommendationsList(
+      perfume,
+      perfume.buyingGuide.inspirados,
+      withSimilares,
+      byId,
+      similarIds,
+    );
+
+    const directCandidatesRaw = (directInspiredByOriginalId.get(perfume.id) ?? []).filter(
+      (cand) => cand.id !== perfume.id && !similarIds.has(cand.id),
+    );
+    const sourcePrice = ownPriceById.get(perfume.id)?.midpoint ?? Number.POSITIVE_INFINITY;
+    const targetCount =
+      directCandidatesRaw.length >= 2 || (sourcePrice >= 350 && minInspirados < 2)
+        ? Math.max(minInspirados, 2)
+        : minInspirados;
+
+    if (existingInspirados.length >= targetCount) {
+      const unchanged =
+        existingInspirados.length === perfume.buyingGuide.inspirados.length &&
+        existingInspirados.every((item, idx) => item === perfume.buyingGuide.inspirados[idx]);
+      if (unchanged) {
+        return perfume;
+      }
+      return {
+        ...perfume,
+        buyingGuide: {
+          ...perfume.buyingGuide,
+          inspirados: existingInspirados,
+        },
+      };
+    }
+
+    const sourceFeatures = featuresById.get(perfume.id)!;
+    const selected: { match: CandidateMatch; isDirect: boolean }[] = [];
+    const selectedIds = new Set<string>([perfume.id, ...similarIds]);
+    const selectedBrands = new Set<string>();
+
+    for (const existing of existingInspirados) {
+      if (existing.linkedPerfumeId) {
+        selectedIds.add(existing.linkedPerfumeId);
+      }
+      selectedBrands.add(existing.brand);
+    }
+
+    const slotsRemaining = () => targetCount - (existingInspirados.length + selected.length);
+
+    // Priority 1: Direct contratipos whose original.linkedPerfumeId points to this perfume
+    const directMatches = directCandidatesRaw
+      .filter((cand) => !selectedIds.has(cand.id))
+      .map((cand) =>
+        scoreCandidate(perfume, sourceFeatures, cand, featuresById.get(cand.id)!),
+      )
+      .sort((a, b) => {
+        if (Math.abs(b.score - a.score) > 0.05) return b.score - a.score;
+        return (
+          (ownPriceById.get(a.candidate.id)?.midpoint ?? Infinity) -
+          (ownPriceById.get(b.candidate.id)?.midpoint ?? Infinity)
+        );
+      });
+
+    for (const match of directMatches) {
+      if (slotsRemaining() <= 0) break;
+      if (selectedIds.has(match.candidate.id)) continue;
+      selected.push({ match, isDirect: true });
+      selectedIds.add(match.candidate.id);
+      selectedBrands.add(match.candidate.brand);
+    }
+
+    // Priority 2-4: Contratipos & lower/equal-price alternatives
+    if (slotsRemaining() > 0) {
+      const contratiposAffordable: CandidateMatch[] = [];
+      const nonContratiposLowerOrEqual: CandidateMatch[] = [];
+      const fallbackNearPrice: CandidateMatch[] = [];
+      const fallbackCheapest: CandidateMatch[] = [];
+
+      for (const cand of withSimilares) {
+        if (selectedIds.has(cand.id)) continue;
+        if (!isAudienceCompatible(perfume.audience, cand.audience)) continue;
+        // Never pick the expensive original of an inspired perfume as its own "inspirado"
+        if (perfume.buyingGuide.original.linkedPerfumeId === cand.id) continue;
+
+        const candPrice = ownPriceById.get(cand.id)?.midpoint ?? Number.POSITIVE_INFINITY;
+        const baseMatch = scoreCandidate(perfume, sourceFeatures, cand, featuresById.get(cand.id)!);
+        const cheaperBonus = candPrice <= sourcePrice ? 0.08 : 0;
+        const rankedMatch: CandidateMatch = {
+          ...baseMatch,
+          score: baseMatch.score + cheaperBonus,
+        };
+
+        const isAffordableCap =
+          !Number.isFinite(sourcePrice) || candPrice <= sourcePrice * 1.05;
+
+        if (cand.category === 'Inspirado' && isAffordableCap) {
+          contratiposAffordable.push(rankedMatch);
+        } else if (
+          isAffordableCap &&
+          (baseMatch.accordCosine >= 0.68 &&
+            (baseMatch.sharedCanonicalCount >= 1 || baseMatch.familyOverlap > 0))
+        ) {
+          nonContratiposLowerOrEqual.push(rankedMatch);
+        } else if (!Number.isFinite(sourcePrice) || candPrice <= sourcePrice * 1.35) {
+          fallbackNearPrice.push(rankedMatch);
+        } else {
+          fallbackCheapest.push(rankedMatch);
+        }
+      }
+
+      const sortByScoreThenPrice = (a: CandidateMatch, b: CandidateMatch) => {
+        if (Math.abs(b.score - a.score) > 0.04) return b.score - a.score;
+        return (
+          (ownPriceById.get(a.candidate.id)?.midpoint ?? Infinity) -
+          (ownPriceById.get(b.candidate.id)?.midpoint ?? Infinity)
+        );
+      };
+
+      contratiposAffordable.sort(sortByScoreThenPrice);
+      nonContratiposLowerOrEqual.sort(sortByScoreThenPrice);
+      fallbackNearPrice.sort(sortByScoreThenPrice);
+      fallbackCheapest.sort((a, b) => {
+        const pA = ownPriceById.get(a.candidate.id)?.midpoint ?? Infinity;
+        const pB = ownPriceById.get(b.candidate.id)?.midpoint ?? Infinity;
+        if (pA !== pB) return pA - pB;
+        return b.score - a.score;
+      });
+
+      const strongContratipos = contratiposAffordable.filter(
+        (m) => m.accordCosine >= 0.72 && (m.sharedCanonicalCount >= 1 || m.familyOverlap > 0),
+      );
+      const strongAffordable = nonContratiposLowerOrEqual.filter(isStrongMatch);
+
+      const pools = [
+        strongContratipos,
+        strongAffordable,
+        contratiposAffordable,
+        nonContratiposLowerOrEqual,
+        fallbackNearPrice,
+        fallbackCheapest,
+      ];
+
+      for (const pool of pools) {
+        if (slotsRemaining() <= 0) break;
+        for (const match of pool) {
+          if (slotsRemaining() <= 0) break;
+          if (selectedIds.has(match.candidate.id)) continue;
+          if (selectedBrands.has(match.candidate.brand)) continue;
+          selected.push({ match, isDirect: false });
+          selectedIds.add(match.candidate.id);
+          selectedBrands.add(match.candidate.brand);
+        }
+        for (const match of pool) {
+          if (slotsRemaining() <= 0) break;
+          if (selectedIds.has(match.candidate.id)) continue;
+          selected.push({ match, isDirect: false });
+          selectedIds.add(match.candidate.id);
+          selectedBrands.add(match.candidate.brand);
+        }
+      }
+    }
+
+    return {
+      ...perfume,
+      buyingGuide: {
+        ...perfume.buyingGuide,
+        inspirados: [
+          ...existingInspirados,
+          ...selected.map(({ match, isDirect }) => {
+            const own = ownPriceById.get(match.candidate.id)!;
+            return formatInspiredRecommendation(
+              match,
+              isDirect,
+              own.priceRange,
+              own.searchQuery,
+            );
+          }),
+        ],
+      },
+    };
+  });
+}
+
+export function ensureCatalogRecommendations(
+  perfumes: readonly Perfume[],
+  options: RecommendationEnrichmentOptions = {},
+): readonly Perfume[] {
+  const minSimilares = options.minSimilares ?? 2;
+  const minInspirados = options.minInspirados ?? 1;
+
+  const alreadyComplete = perfumes.every((perfume) => {
+    if (
+      perfume.buyingGuide.similares.length < minSimilares ||
+      perfume.buyingGuide.inspirados.length < minInspirados
+    ) {
+      return false;
+    }
+
+    const similarIds = new Set<string>();
+    for (const sim of perfume.buyingGuide.similares) {
+      if (sim.linkedPerfumeId === perfume.id) return false;
+      if (sim.linkedPerfumeId) similarIds.add(sim.linkedPerfumeId);
+    }
+
+    for (const insp of perfume.buyingGuide.inspirados) {
+      if (insp.linkedPerfumeId === perfume.id) return false;
+      if (insp.linkedPerfumeId && similarIds.has(insp.linkedPerfumeId)) return false;
+    }
+
+    return true;
+  });
+
+  if (alreadyComplete) {
+    return perfumes;
+  }
+
+  return enrichCatalogRecommendations(perfumes, options);
 }

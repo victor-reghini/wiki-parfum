@@ -1,5 +1,121 @@
 [
   {
+    "id": "eudora-aurien-gold",
+    "name": "Aurien Gold Deo Colônia",
+    "brand": "Eudora",
+    "line": "Aurien",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Amadeirado Íris Baunilha",
+    "perfumer": "Perfumaria Eudora",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Aurien (Floral Amadeirado Íris Baunilha)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E5C67D",
+    "bottleAccentHex": "#B89B72",
+    "bottleMeaning": "Identidade visual da linha Aurien com foco em floral branco e baunilha.",
+    "summary": "Aurien Gold Deo Colônia de Eudora traz perfil floral amadeirado íris baunilha com notas de Néroli, Maçã Verde, Íris, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Dia",
+      "Eventos",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 86
+      },
+      {
+        "name": "amadeirado",
+        "pct": 80
+      },
+      {
+        "name": "atalcado",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Néroli",
+        "Maçã Verde",
+        "Limão"
+      ],
+      "coracao": [
+        "Íris",
+        "Flor de Laranjeira",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar",
+        "Patchouli",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Eudora Aurien Gold Deo Colônia (100ml)",
+        "brand": "Eudora",
+        "priceRange": "R$ 149 a R$ 179 (ref. BR)",
+        "stores": "Loja oficial Eudora e perfumarias nacionais",
+        "searchQuery": "Eudora Aurien Gold Deo Colonia comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Aurien de Eudora."
+      },
+      "similares": [
+        {
+          "name": "Mon  Florale",
+          "brand": "Guerlain",
+          "similarityLabel": "Proposta floral branco e baunilha semelhante (87%)",
+          "priceRange": "R$ 560 a R$ 980 (ref. BR)",
+          "searchQuery": "Guerlain Mon Florale comprar",
+          "description": "Compartilha notas de Néroli, Limão, Íris na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "guerlain-mon-guerlain-florale"
+        },
+        {
+          "name": "Lily Eau de Parfum",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e baunilha semelhante (87%)",
+          "priceRange": "R$ 299 a R$ 339 (ref. BR)",
+          "searchQuery": "Lily Eau de Parfum O Boticario 75ml comprar",
+          "description": "Compartilha notas de Íris, Jasmim, Baunilha na proposta floral bouquet (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lily-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Femme Eau de Toilette",
+          "brand": "Zara",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "searchQuery": "Zara Femme Eau de Toilette comprar",
+          "description": "Compartilha notas de Baunilha, Patchouli, Sândalo na proposta oriental baunilha (EDT (8 a 14%)).",
+          "linkedPerfumeId": "zara-femme-edt"
+        }
+      ]
+    }
+  },
+  {
     "id": "eudora-club-6-cassino",
     "name": "Club 6 Cassino",
     "brand": "Eudora",
@@ -220,7 +336,17 @@
           "linkedPerfumeId": "lancome-la-vie-est-belle-en-rose"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Ceres",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Ceres comprar",
+          "description": "Compartilha notas de Caramelo, Framboesa na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-ceres"
+        }
+      ]
     }
   },
   {
@@ -328,7 +454,17 @@
           "linkedPerfumeId": "hinode-empire-icon"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Hortelã, Pimenta, Âmbar na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        }
+      ]
     }
   },
   {
@@ -438,7 +574,17 @@
           "linkedPerfumeId": "guerlain-lhomme-ideal-extreme"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Delos",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Delos comprar",
+          "description": "Compartilha notas de Toranja, Canela, Vetiver na proposta amadeirado especiado canela (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-delos"
+        }
+      ]
     }
   },
   {
@@ -553,7 +699,17 @@
           "linkedPerfumeId": "rabanne-invictus-victory-elixir"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Gengibre, Âmbar na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        }
+      ]
     }
   },
   {
@@ -925,7 +1081,17 @@
           "linkedPerfumeId": "burberry-her-elixir"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Iraklia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (93%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Iraklia comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Flor de Laranjeira na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-iraklia"
+        }
+      ]
     }
   },
   {
@@ -1039,7 +1205,17 @@
           "linkedPerfumeId": "natura-essencial-atrai"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Cher",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Cher comprar",
+          "description": "Compartilha notas de Madeira de Âmbar na proposta oriental floral romã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cher"
+        }
+      ]
     }
   },
   {
@@ -1158,7 +1334,17 @@
           "linkedPerfumeId": "valentino-born-in-roma-donna"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Ceres",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Ceres comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim Sambac, Patchouli na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-ceres"
+        }
+      ]
     }
   },
   {
@@ -1277,7 +1463,17 @@
           "linkedPerfumeId": "far-away-beyond"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Ceres",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Ceres comprar",
+          "description": "Compartilha notas de Red Fruits, Mel, Patchouli na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-ceres"
+        }
+      ]
     }
   },
   {
@@ -1394,7 +1590,17 @@
           "linkedPerfumeId": "victoria-s-secret-bare-vanilla-daydream"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Wood & Jasmin",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
+          "searchQuery": "Nuancielo Wood & Jasmin comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Âmbar na proposta oriental amadeirado jasmim (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-wood-jasmin"
+        }
+      ]
     }
   },
   {
@@ -1511,7 +1717,17 @@
           "linkedPerfumeId": "lattafa-yara-candy"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Bergamota, Toranja, Âmbar na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
     }
   },
   {
@@ -1616,7 +1832,17 @@
           "linkedPerfumeId": "guerlain-mon-guerlain-sensuelle"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Isidore",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Isidore comprar",
+          "description": "Compartilha notas de Baunilha na proposta oriental floral algodão-doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-isidore"
+        }
+      ]
     }
   },
   {
@@ -1847,7 +2073,17 @@
           "linkedPerfumeId": "dior-jadore-lor"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Wood & Jasmin",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
+          "searchQuery": "Nuancielo Wood & Jasmin comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Âmbar na proposta oriental amadeirado jasmim (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-wood-jasmin"
+        }
+      ]
     }
   },
   {
@@ -2081,7 +2317,17 @@
           "linkedPerfumeId": "azzaro-chrome-edt"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Áquila",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Aquila comprar",
+          "description": "Compartilha notas de Limão Siciliano, Bergamota, Gerânio na proposta amadeirado aquático yuzu (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-aquila"
+        }
+      ]
     }
   },
   {
@@ -2189,7 +2435,17 @@
           "linkedPerfumeId": "jequiti-aire-connection"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Elixir",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Elixir comprar",
+          "description": "Compartilha notas de Cardamomo, Lavanda, Sândalo na proposta aromático especiado intenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-elixir"
+        }
+      ]
     }
   },
   {
@@ -2324,6 +2580,126 @@
     }
   },
   {
+    "id": "eudora-imensi",
+    "name": "Imensi Desodorante Colônia",
+    "brand": "Eudora",
+    "line": "Imensi",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "95ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floriental Ambarado",
+    "perfumer": "Perfumaria Eudora",
+    "year": 2022,
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Imensi (Floriental Ambarado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E59F71",
+    "bottleAccentHex": "#AD5A2A",
+    "bottleMeaning": "Identidade visual da linha Imensi com foco em floral branco e âmbar.",
+    "summary": "Imensi Desodorante Colônia de Eudora traz perfil floriental ambarado com notas de Framboesa, Mandarina, Flor de Laranjeira, Praliné.",
+    "occasions": [
+      "Noite",
+      "Eventos sociais",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 30
+      },
+      {
+        "name": "âmbar",
+        "pct": 26
+      },
+      {
+        "name": "doce",
+        "pct": 24
+      },
+      {
+        "name": "amadeirado",
+        "pct": 20
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Framboesa",
+        "Mandarina",
+        "Ameixa",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Néroli",
+        "Jasmim Marroquino",
+        "Íris"
+      ],
+      "fundo": [
+        "Praliné",
+        "Sândalo",
+        "Fava Tonka",
+        "Patchouli",
+        "Baunilha",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Eudora Imensi Desodorante Colônia (95ml)",
+        "brand": "Eudora",
+        "priceRange": "R$ 125 a R$ 150",
+        "stores": "Loja oficial Eudora e perfumarias nacionais",
+        "searchQuery": "Eudora Imensi Desodorante Colonia comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Imensi de Eudora."
+      },
+      "similares": [
+        {
+          "name": "Obsessed Gold",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade floral branco e âmbar (90%)",
+          "priceRange": "R$ 129 a R$ 179 (ref. BR)",
+          "searchQuery": "WePink Obsessed Gold 100ml comprar",
+          "description": "Compartilha notas de Framboesa, Mandarina, Néroli na proposta floral oriental (Deo Colônia (10 a 14%)).",
+          "linkedPerfumeId": "wepink-obsessed-gold"
+        },
+        {
+          "name": "Alien",
+          "brand": "Mugler",
+          "similarityLabel": "Alta afinidade floral branco e âmbar (92%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Mugler Alien Eau de Parfum 90ml comprar",
+          "description": "Compartilha notas de Jasmim Marroquino, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-alien-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Jasmim Marroquino, Praliné na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        }
+      ]
+    }
+  },
+  {
     "id": "eudora-instance-baunilha-splash",
     "name": "Instance Baunilha Body Splash",
     "brand": "Eudora",
@@ -2419,7 +2795,17 @@
           "linkedPerfumeId": "dior-hypnotic-poison-edt"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Egeo Dolce Desodorante Body Spray",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (74% afim)",
+          "priceRange": "R$ 44 a R$ 65 (ref. BR)",
+          "searchQuery": "O Boticario Egeo Dolce Desodorante Body Spray comprar",
+          "description": "Compartilha notas de Baunilha na proposta oriental gourmand marshmallow leve (Body Spray (2 a 4%)).",
+          "linkedPerfumeId": "egeo-dolce-body-splash"
+        }
+      ]
     }
   },
   {
@@ -2517,7 +2903,244 @@
           "linkedPerfumeId": "cuide-se-bem-pessegura-splash"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Giovanna Baby Candy Body Splash",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Alternativa acessível (73% afim)",
+          "priceRange": "R$ 34 a R$ 46 (ref. BR)",
+          "searchQuery": "Giovanna Baby Giovanna Baby Candy Body Splash comprar",
+          "description": "Compartilha notas de Almíscar, Baunilha Leve na proposta floral frutado conforto rosa (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "giovanna-baby-candy-splash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eudora-instance-maracuja-splash",
+    "name": "Instance Maracujá Body Splash",
+    "brand": "Eudora",
+    "line": "Instance",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Frutado Cítrico Maracujá",
+    "perfumer": "Perfumaria Eudora",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Instance (Frutado Cítrico Maracujá)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3D878",
+    "bottleAccentHex": "#C2A03A",
+    "bottleMeaning": "Identidade visual da linha Instance com foco em frutado e cítrico.",
+    "summary": "Instance Maracujá Body Splash de Eudora traz perfil frutado cítrico maracujá com notas de Maracujá, Lima, Jasmim, Almíscar.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 94
+      },
+      {
+        "name": "cítrico",
+        "pct": 88
+      },
+      {
+        "name": "fresco",
+        "pct": 84
+      },
+      {
+        "name": "doce",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Lima",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Frésia",
+        "Pêssego"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Eudora Instance Maracujá Body Splash (200ml)",
+        "brand": "Eudora",
+        "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+        "stores": "Loja oficial Eudora e perfumarias nacionais",
+        "searchQuery": "Eudora Instance Maracuja Body Splash comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Instance de Eudora."
+      },
+      "similares": [
+        {
+          "name": "Meu Primeiro Humor Desodorante Colônia",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade frutado e cítrico (97%)",
+          "priceRange": "R$ 139 a R$ 164 (ref. BR)",
+          "searchQuery": "Natura Meu Primeiro Humor Desodorante Colonia comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Almíscar na proposta frutado pera cítricos frozen (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-meu-primeiro-humor"
+        },
+        {
+          "name": "Light Blue Summer Vibes",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Proposta frutado e cítrico semelhante (76%)",
+          "priceRange": "R$ 550 a R$ 710 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana Light Blue Summer Vibes comprar",
+          "description": "Compartilha notas de Bergamota, Pêssego, Cedro na proposta floral frutado pêssego (EDT (8 a 14%)).",
+          "linkedPerfumeId": "dg-light-blue-summer-vibes"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Magali Desodorante Colônia",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (93% afim)",
+          "priceRange": "R$ 24 a R$ 35 (ref. BR)",
+          "searchQuery": "Jequiti Magali colonia 25ml comprar",
+          "description": "Compartilha notas de Frésia, Pêssego, Almíscar na proposta frutal alegre (Deo Colônia (4 a 6%)).",
+          "linkedPerfumeId": "magali-jequiti"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eudora-kiss-me-rosa-marcante",
+    "name": "Kiss Me Rosa Marcante Desodorante Colônia",
+    "brand": "Eudora",
+    "line": "Kiss Me",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "50ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floriental Gourmand",
+    "perfumer": "Perfumaria Eudora",
+    "year": 2019,
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Kiss Me (Floriental Gourmand)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#EB6E9E",
+    "bottleAccentHex": "#BA2E66",
+    "bottleMeaning": "Identidade visual da linha Kiss Me com foco em doce e baunilha.",
+    "summary": "Kiss Me Rosa Marcante Desodorante Colônia de Eudora traz perfil floriental gourmand com notas de Bergamota, Limão Italiano, Rosa, Baunilha.",
+    "occasions": [
+      "Festas",
+      "Dia a dia jovem",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 38
+      },
+      {
+        "name": "baunilha",
+        "pct": 28
+      },
+      {
+        "name": "frutado",
+        "pct": 20
+      },
+      {
+        "name": "floral branco",
+        "pct": 14
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Limão Italiano",
+        "Lichia"
+      ],
+      "coracao": [
+        "Rosa",
+        "Algodão-Doce de Framboesa"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Eudora Kiss Me Rosa Marcante Desodorante Colônia (50ml)",
+        "brand": "Eudora",
+        "priceRange": "R$ 95 a R$ 115",
+        "stores": "Loja oficial Eudora e perfumarias nacionais",
+        "searchQuery": "Eudora Kiss Me Rosa Marcante Desodorante Colonia comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Kiss Me de Eudora."
+      },
+      "similares": [
+        {
+          "name": "Madeleine 862",
+          "brand": "O.U.i Paris",
+          "similarityLabel": "Alta afinidade doce e baunilha (88%)",
+          "priceRange": "R$ 299 a R$ 359 (ref. BR)",
+          "searchQuery": "OUi Paris Madeleine 862 Eau de Parfum 75ml comprar",
+          "description": "Compartilha notas de Rosa, Algodão-Doce de Framboesa, Baunilha na proposta floriental gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "oui-madeleine-862"
+        },
+        {
+          "name": "Kriska Shock Desodorante Colônia",
+          "brand": "Natura",
+          "similarityLabel": "Proposta doce e baunilha semelhante (86%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Natura Kriska Shock Desodorante Colonia comprar",
+          "description": "Compartilha notas de Rosa, Algodão-Doce de Framboesa, Baunilha na proposta oriental gourmand algodão-doce (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kriska-shock"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Egeo Dolce Desodorante Body Spray",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (95% afim)",
+          "priceRange": "R$ 44 a R$ 65 (ref. BR)",
+          "searchQuery": "O Boticario Egeo Dolce Desodorante Body Spray comprar",
+          "description": "Compartilha notas de Algodão-Doce de Framboesa, Baunilha na proposta oriental gourmand marshmallow leve (Body Spray (2 a 4%)).",
+          "linkedPerfumeId": "egeo-dolce-body-splash"
+        }
+      ]
     }
   },
   {
@@ -2891,6 +3514,476 @@
           "searchQuery": "Natura Humor Proprio comprar",
           "description": "Destaca ainda mais a cereja em calda na abertura.",
           "linkedPerfumeId": "humor-proprio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eudora-magnific-audaz",
+    "name": "Magnific Audaz Eau de Parfum",
+    "brand": "Eudora",
+    "line": "Magnific",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Amadeirado Rosa Ylang",
+    "perfumer": "Perfumaria Eudora",
+    "year": 2022,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Magnific (Floral Amadeirado Rosa Ylang)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E5BD7D",
+    "bottleAccentHex": "#9C7232",
+    "bottleMeaning": "Identidade visual da linha Magnific com foco em floral branco e amadeirado.",
+    "summary": "Magnific Audaz Eau de Parfum de Eudora traz perfil floral amadeirado rosa ylang com notas de Mandarina, Pimenta Rosa, Rosa, Patchouli.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Outono",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 92
+      },
+      {
+        "name": "amadeirado",
+        "pct": 84
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "âmbar",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Pimenta Rosa",
+        "Pera"
+      ],
+      "coracao": [
+        "Rosa",
+        "Ylang-Ylang",
+        "Jasmim",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Vetiver",
+        "Baunilha",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Eudora Magnific Audaz Eau de Parfum (50ml, 100ml)",
+        "brand": "Eudora",
+        "priceRange": "R$ 189 a R$ 229 (ref. BR)",
+        "stores": "Loja oficial Eudora e perfumarias nacionais",
+        "searchQuery": "Eudora Magnific Audaz Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Magnific de Eudora."
+      },
+      "similares": [
+        {
+          "name": "Alien",
+          "brand": "Mugler",
+          "similarityLabel": "Alta afinidade floral branco e amadeirado (92%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Mugler Alien Eau de Parfum 90ml comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-alien-edp"
+        },
+        {
+          "name": "Eudora Royal Eau de Parfum",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade floral branco e amadeirado (97%)",
+          "priceRange": "R$ 219 a R$ 269 (ref. BR)",
+          "searchQuery": "Eudora Eudora Royal Eau de Parfum comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Pera, Jasmim na proposta floral amadeirado tuberosa cacau (EDP (15 a 20%)).",
+          "linkedPerfumeId": "eudora-royal-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Wood & Jasmin",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
+          "searchQuery": "Nuancielo Wood & Jasmin comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta oriental amadeirado jasmim (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-wood-jasmin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eudora-niina-secrets-bloom",
+    "name": "Niina Secrets Bloom Deo Colônia",
+    "brand": "Eudora",
+    "line": "Niina Secrets",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Pera Jasmim",
+    "perfumer": "Perfumaria Eudora",
+    "year": 2023,
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Niina Secrets (Floral Frutado Pera Jasmim)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3D0DC",
+    "bottleAccentHex": "#C2748F",
+    "bottleMeaning": "Identidade visual da linha Niina Secrets com foco em floral branco e frutado.",
+    "summary": "Niina Secrets Bloom Deo Colônia de Eudora traz perfil floral frutado pera jasmim com notas de Pera, Framboesa, Jasmim Sambac, Baunilha.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Trabalho",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 90
+      },
+      {
+        "name": "frutado",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 80
+      },
+      {
+        "name": "baunilha",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Framboesa",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Jasmim Sambac",
+        "Rosa",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Eudora Niina Secrets Bloom Deo Colônia (100ml)",
+        "brand": "Eudora",
+        "priceRange": "R$ 119 a R$ 145 (ref. BR)",
+        "stores": "Loja oficial Eudora e perfumarias nacionais",
+        "searchQuery": "Eudora Niina Secrets Bloom Deo Colonia comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Niina Secrets de Eudora."
+      },
+      "similares": [
+        {
+          "name": "Nativa SPA Morango Ruby Body Splash",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 65 a R$ 89 (ref. BR)",
+          "searchQuery": "O Boticario Nativa SPA Morango Ruby Body Splash comprar",
+          "description": "Compartilha notas de Framboesa, Jasmim Sambac, Rosa na proposta floral frutado morango (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "boticario-nativa-spa-morango-ruby-splash"
+        },
+        {
+          "name": "Ilía Clássico",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade floral branco e frutado (92%)",
+          "priceRange": "R$ 175 a R$ 209 (ref. BR)",
+          "searchQuery": "Natura Ilia Classico Deo Parfum 50ml comprar",
+          "description": "Compartilha notas de Framboesa, Bergamota, Jasmim Sambac na proposta floral branco adocicado (Deo Parfum (15 a 18%)).",
+          "linkedPerfumeId": "ilia-classico"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim Sambac, Rosa na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eudora-velvet-authentic",
+    "name": "Velvet Authentic Desodorante Colônia",
+    "brand": "Eudora",
+    "line": "Velvet",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "95ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floriental Frutal",
+    "perfumer": "Perfumaria Eudora",
+    "year": 2021,
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Velvet (Floriental Frutal)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E07B9C",
+    "bottleAccentHex": "#A63A61",
+    "bottleMeaning": "Identidade visual da linha Velvet com foco em frutado e doce.",
+    "summary": "Velvet Authentic Desodorante Colônia de Eudora traz perfil floriental frutal com notas de Bergamota, Grapefruit, Pétalas de Rosa, Praliné.",
+    "occasions": [
+      "Uso diário",
+      "Primavera",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 30
+      },
+      {
+        "name": "doce",
+        "pct": 26
+      },
+      {
+        "name": "floral branco",
+        "pct": 24
+      },
+      {
+        "name": "amadeirado",
+        "pct": 20
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Grapefruit",
+        "Lichia",
+        "Framboesa",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Pétalas de Rosa",
+        "Damasco",
+        "Pimenta Rosa",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Praliné",
+        "Patchouli",
+        "Musk",
+        "Sândalo",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Eudora Velvet Authentic Desodorante Colônia (95ml)",
+        "brand": "Eudora",
+        "priceRange": "R$ 120 a R$ 145",
+        "stores": "Loja oficial Eudora e perfumarias nacionais",
+        "searchQuery": "Eudora Velvet Authentic Desodorante Colonia comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Velvet de Eudora."
+      },
+      "similares": [
+        {
+          "name": "Madeleine 862",
+          "brand": "O.U.i Paris",
+          "similarityLabel": "Proposta frutado e doce semelhante (86%)",
+          "priceRange": "R$ 299 a R$ 359 (ref. BR)",
+          "searchQuery": "OUi Paris Madeleine 862 Eau de Parfum 75ml comprar",
+          "description": "Compartilha notas de Framboesa, Pétalas de Rosa, Musk na proposta floriental gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "oui-madeleine-862"
+        },
+        {
+          "name": "Angel Nova Eau de Parfum",
+          "brand": "Mugler",
+          "similarityLabel": "Alta afinidade frutado e doce (92%)",
+          "priceRange": "R$ 610 a R$ 790 (ref. BR)",
+          "searchQuery": "Mugler Angel Nova Eau de Parfum comprar",
+          "description": "Compartilha notas de Lichia, Framboesa, Pétalas de Rosa na proposta oriental floral framboesa lichia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-angel-nova"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ceres",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Ceres comprar",
+          "description": "Compartilha notas de Bergamota, Framboesa, Patchouli na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-ceres"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eudora-velvet-cristal",
+    "name": "Velvet Cristal Desodorante Colônia",
+    "brand": "Eudora",
+    "line": "Velvet",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "95ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Oriental",
+    "perfumer": "Perfumaria Eudora",
+    "year": 2014,
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Velvet (Floral Oriental)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3D2DF",
+    "bottleAccentHex": "#C27494",
+    "bottleMeaning": "Identidade visual da linha Velvet com foco em doce e baunilha.",
+    "summary": "Velvet Cristal Desodorante Colônia de Eudora traz perfil floral oriental com notas de Laranja, Manga, Flor de Laranjeira, Caramelo.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Dia confortável"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 32
+      },
+      {
+        "name": "baunilha",
+        "pct": 26
+      },
+      {
+        "name": "floral branco",
+        "pct": 24
+      },
+      {
+        "name": "frutado",
+        "pct": 18
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Manga",
+        "Abacaxi"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Jasmim",
+        "Rosa",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Caramelo",
+        "Notas de Leite",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Eudora Velvet Cristal Desodorante Colônia (95ml)",
+        "brand": "Eudora",
+        "priceRange": "R$ 120 a R$ 145",
+        "stores": "Loja oficial Eudora e perfumarias nacionais",
+        "searchQuery": "Eudora Velvet Cristal Desodorante Colonia comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Velvet de Eudora."
+      },
+      "similares": [
+        {
+          "name": "Far Away Beyond",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade doce e baunilha (89%)",
+          "priceRange": "R$ 105 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Beyond Parfum 50ml comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Jasmim, Rosa na proposta oriental floral baunilha (Parfum (20 a 25%)).",
+          "linkedPerfumeId": "far-away-beyond"
+        },
+        {
+          "name": "Idôle Now Eau de Parfum",
+          "brand": "Lancôme",
+          "similarityLabel": "Proposta doce e baunilha semelhante (80%)",
+          "priceRange": "R$ 620 a R$ 810 (ref. BR)",
+          "searchQuery": "Lancome Idole Now Eau de Parfum comprar",
+          "description": "Compartilha notas de Rosa, Baunilha na proposta floral oriental orquídea (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-idole-now"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Laranja, Jasmim, Rosa na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
         }
       ]
     }

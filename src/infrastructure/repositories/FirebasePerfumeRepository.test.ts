@@ -136,10 +136,12 @@ describe('FirebasePerfumeRepository', () => {
     unsubscribe();
     expect(await staleRepo.findAll()).toEqual([SAMPLE_PERFUME, SECOND_PERFUME]);
 
-    const legacyPerfumes = PERFUMES_CATALOG.slice(0, 4).map((item) => ({
-      ...item,
-      buyingGuide: { ...item.buyingGuide, similares: [] },
-    }));
+    const legacyPerfumes = PERFUMES_CATALOG.filter((item) => item.audience === 'Feminino')
+      .slice(0, 6)
+      .map((item) => ({
+        ...item,
+        buyingGuide: { ...item.buyingGuide, similares: [], inspirados: [] },
+      }));
     const legacyCache: CatalogBundleCache = {
       read: vi.fn().mockResolvedValue({ perfumes: legacyPerfumes, isFresh: true }),
       write: vi.fn().mockResolvedValue(undefined),
@@ -154,7 +156,11 @@ describe('FirebasePerfumeRepository', () => {
       legacyCache,
     );
     const healedCatalog = await legacyRepo.findAll();
-    expect(healedCatalog.every((item) => item.buyingGuide.similares.length >= 2)).toBe(true);
+    expect(
+      healedCatalog.every(
+        (item) => item.buyingGuide.similares.length >= 2 && item.buyingGuide.inspirados.length >= 1,
+      ),
+    ).toBe(true);
 
     const coldDataSource: FirebaseCatalogDataSource = {
       fetchCatalogBundle: vi.fn().mockResolvedValue([SECOND_PERFUME]),

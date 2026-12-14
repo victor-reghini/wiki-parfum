@@ -1,5 +1,120 @@
 [
   {
+    "id": "lattafa-ameer-al-oudh",
+    "name": "Ameer Al Oudh Intense Oud",
+    "brand": "Lattafa Perfumes",
+    "line": "Ameer Al Oudh",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Oriental Amadeirado Baunilha Defumado",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2021,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Ameer Al Oudh (Oriental Amadeirado Baunilha Defumado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#7A4628",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Ameer Al Oudh com foco em amadeirado e baunilha.",
+    "summary": "Ameer Al Oudh Intense Oud de Lattafa Perfumes é uma fragrância oriental amadeirado baunilha defumado inspirada em Replica By the Fireplace (Maison Margiela), com destaque para Notas Amadeiradas, Oud, Açúcar, Oud.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 94
+      },
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 86
+      },
+      {
+        "name": "âmbar",
+        "pct": 82
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Notas Amadeiradas",
+        "Oud"
+      ],
+      "coracao": [
+        "Açúcar",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Oud",
+        "Sândalo",
+        "Notas Herbais"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Margiela Replica By the Fireplace (50ml, 100ml)",
+        "brand": "Maison Margiela",
+        "priceRange": "R$ 890 a R$ 1.190 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Maison Margiela Replica By the Fireplace comprar",
+        "note": "Referência olfativa para Ameer Al Oudh Intense Oud (Lattafa Perfumes, faixa de R$ 169 a R$ 229 (ref. BR)).",
+        "linkedPerfumeId": "mm-by-the-fireplace"
+      },
+      "similares": [
+        {
+          "name": "Essencial Oud Vanilla Feminino Deo Parfum",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 259 a R$ 299 (ref. BR)",
+          "searchQuery": "Natura Essencial Oud Vanilla Feminino Deo Parfum comprar",
+          "description": "Compartilha notas de Oud, Baunilha, Sândalo na proposta amadeirado baunilha baiana oud (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "essencial-oud-vanilla"
+        },
+        {
+          "name": "Vanilla | 28",
+          "brand": "Kayali",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Kayali Vanilla | 28 comprar",
+          "description": "Compartilha notas de Açúcar, Baunilha na proposta oriental baunilha açúcar mascavo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "kayali-vanilla-28"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Efrate",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Efrate comprar",
+          "description": "Compartilha notas de Notas Amadeiradas, Baunilha na proposta oriental especiado tabaco baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-efrate"
+        }
+      ]
+    }
+  },
+  {
     "id": "lattafa-asad",
     "name": "Asad",
     "brand": "Lattafa Perfumes",
@@ -134,6 +249,127 @@
     }
   },
   {
+    "id": "lattafa-asad-bourbon",
+    "name": "Asad Bourbon",
+    "brand": "Lattafa Perfumes",
+    "line": "Asad",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Especiado Cacau Baunilha",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2025,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Asad (Oriental Especiado Cacau Baunilha)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#4E2A22",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Asad com foco em doce e especiado.",
+    "summary": "Asad Bourbon de Lattafa Perfumes é uma fragrância oriental especiado cacau baunilha inspirada em The Most Wanted Parfum (Azzaro), com destaque para Pimenta Rosa, Lavanda, Cacau, Baunilha Bourbon.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 92
+      },
+      {
+        "name": "especiado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 86
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "amadeirado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Lavanda",
+        "Ameixa Mirabelle"
+      ],
+      "coracao": [
+        "Cacau",
+        "Noz-moscada",
+        "Davana"
+      ],
+      "fundo": [
+        "Baunilha Bourbon",
+        "Âmbar",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Azzaro The Most Wanted Parfum (50ml, 100ml)",
+        "brand": "Azzaro",
+        "priceRange": "R$ 650 a R$ 840 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Azzaro The Most Wanted Parfum comprar",
+        "note": "Referência olfativa para Asad Bourbon (Lattafa Perfumes, faixa de R$ 229 a R$ 299 (ref. BR)).",
+        "linkedPerfumeId": "azzaro-the-most-wanted-parfum"
+      },
+      "similares": [
+        {
+          "name": "The Blend Bourbon",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade doce e especiado (97%)",
+          "priceRange": "R$ 299 a R$ 359 (ref. BR)",
+          "searchQuery": "The Blend Bourbon Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Baunilha Bourbon na proposta oriental especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "the-blend-bourbon"
+        },
+        {
+          "name": "Invictus Victory Eau de Parfum",
+          "brand": "Rabanne",
+          "similarityLabel": "Proposta doce e especiado semelhante (84%)",
+          "priceRange": "R$ 590 a R$ 770 (ref. BR)",
+          "searchQuery": "Rabanne Invictus Victory Eau de Parfum comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Baunilha Bourbon na proposta oriental baunilha incenso (EDP Extreme (18 a 22%)).",
+          "linkedPerfumeId": "rabanne-invictus-victory-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Intense Night",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Azza Parfums Intense Night comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Baunilha Bourbon na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-intense-night"
+        }
+      ]
+    }
+  },
+  {
     "id": "lattafa-asad-zanzibar",
     "name": "Asad Zanzibar Eau de Parfum",
     "brand": "Lattafa Perfumes",
@@ -238,7 +474,17 @@
           "linkedPerfumeId": "in-the-box-perfumes-homine-optimum"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Imperial Male",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 110 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Imperial Male comprar",
+          "description": "Compartilha notas de Lavanda, Íris, Baunilha na proposta oriental fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-imperial-male"
+        }
+      ]
     }
   },
   {
@@ -343,7 +589,17 @@
           "linkedPerfumeId": "lattafa-perfumes-raghba-classic"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Spicy",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Par Fun Spicy comprar",
+          "description": "Compartilha notas de Jasmim, Agarwood (Oud), Âmbar na proposta amadeirado especiado tabaco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-spicy"
+        }
+      ]
     }
   },
   {
@@ -573,7 +829,137 @@
           "linkedPerfumeId": "lancome-la-vie-est-belle-christmas-edition"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Spicy",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Par Fun Spicy comprar",
+          "description": "Compartilha notas de Canela, Baunilha, Sândalo na proposta amadeirado especiado tabaco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-spicy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lattafa-badee-sublime",
+    "name": "Bade'e Al Oud Sublime",
+    "brand": "Lattafa Perfumes",
+    "line": "Bade'e Al Oud",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Frutado Maçã Lichia",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2023,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Bade'e Al Oud (Floral Frutado Maçã Lichia)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E1F32",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Bade'e Al Oud com foco em frutado e doce.",
+    "summary": "Bade'e Al Oud Sublime de Lattafa Perfumes é uma fragrância floral frutado maçã lichia inspirada em Eden Juicy Apple | 01 (Kayali), com destaque para Maçã, Lichia, Ameixa, Musgo.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Verão",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 96
+      },
+      {
+        "name": "doce",
+        "pct": 88
+      },
+      {
+        "name": "amadeirado",
+        "pct": 74
+      },
+      {
+        "name": "fresco",
+        "pct": 72
+      },
+      {
+        "name": "baunilha",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã",
+        "Lichia",
+        "Rosa"
+      ],
+      "coracao": [
+        "Ameixa",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Musgo",
+        "Baunilha",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kayali Eden Juicy Apple | 01 (50ml, 100ml)",
+        "brand": "Kayali",
+        "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Kayali Eden Juicy Apple | 01 comprar",
+        "note": "Referência olfativa para Bade'e Al Oud Sublime (Lattafa Perfumes, faixa de R$ 219 a R$ 289 (ref. BR)).",
+        "linkedPerfumeId": "kayali-eden-juicy-apple"
+      },
+      "similares": [
+        {
+          "name": "Eden Juicy Apple | 01",
+          "brand": "Kayali",
+          "similarityLabel": "Alta afinidade frutado e doce (91%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Kayali Eden Juicy Apple | 01 comprar",
+          "description": "Compartilha notas de Maçã, Lichia, Rosa na proposta floral frutado maçã vermelha lichia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "kayali-eden-juicy-apple"
+        },
+        {
+          "name": "La Vie Est Belle Christmas Edition",
+          "brand": "Lancôme",
+          "similarityLabel": "Proposta frutado e doce semelhante (85%)",
+          "priceRange": "R$ 540 a R$ 880 (ref. BR)",
+          "searchQuery": "Lancome La Vie Est Belle Christmas Edition comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Patchouli na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-la-vie-est-belle-christmas-edition"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "N024",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N024 comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Patchouli na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n024"
+        }
+      ]
     }
   },
   {
@@ -680,7 +1066,17 @@
           "linkedPerfumeId": "carolina-herrera-good-girl-blush-collector-edition"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Blue Celestia",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Blue Celestia comprar",
+          "description": "Compartilha notas de Bergamota, Laranja, Baunilha na proposta oriental frutado almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-blue-celestia"
+        }
+      ]
     }
   },
   {
@@ -791,7 +1187,17 @@
           "linkedPerfumeId": "agua-de-cheiro-absinto-ousadia"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Alpha",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Nuancielo Alpha comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar (Musk), Baunilha na proposta amadeirado aromático (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-alpha"
+        }
+      ]
     }
   },
   {
@@ -907,7 +1313,17 @@
           "linkedPerfumeId": "ralph-lauren-polo-cologne-intense-eau-de-parfum"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (93%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Toranja, Hortelã, Vetiver na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        }
+      ]
     }
   },
   {
@@ -1008,7 +1424,17 @@
           "linkedPerfumeId": "wepink-liberte-exclusif"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Black Flower",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Black Flower comprar",
+          "description": "Compartilha notas de Incenso, Baunilha na proposta oriental floral especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-black-flower"
+        }
+      ]
     }
   },
   {
@@ -1117,7 +1543,17 @@
           "linkedPerfumeId": "creed-royal-oud"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Áquila",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Aquila comprar",
+          "description": "Compartilha notas de Limão, Cedro, Sândalo na proposta amadeirado aquático yuzu (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-aquila"
+        }
+      ]
     }
   },
   {
@@ -1240,6 +1676,15 @@
           "searchQuery": "O Boticario Zaad Mondo comprar",
           "description": "Entrega frescor diurno elegante de maçã e zimbro no catálogo nacional.",
           "linkedPerfumeId": "zaad-mondo"
+        },
+        {
+          "name": "Odyssey Mega Man",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Mega Man comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Sálvia na proposta aromático fougère maçã sálvia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-mega"
         }
       ]
     }
@@ -1357,7 +1802,17 @@
           "linkedPerfumeId": "rabanne-fame-edp"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Lírio, Jasmim, Rosa na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
     }
   },
   {
@@ -1477,7 +1932,8 @@
           "similarityLabel": "Contratipo árabe na mesma proposta canela e conhaque",
           "priceRange": "R$ 180 a R$ 255 (100ml)",
           "searchQuery": "Maison Alhambra Kismet Angel perfume",
-          "description": "Mais próximo da nota alcoólica de conhaque e chocolate amargo, com dulçor ligeiramente menor."
+          "description": "Mais próximo da nota alcoólica de conhaque e chocolate amargo, com dulçor ligeiramente menor.",
+          "linkedPerfumeId": "maison-alhambra-kismet-angel"
         }
       ]
     }
@@ -1601,6 +2057,855 @@
           "searchQuery": "Coffee Woman Seduction O Boticario comprar",
           "description": "Explora café com chocolate branco e baunilha em versão nacional mais suave.",
           "linkedPerfumeId": "coffee-woman-seduction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lattafa-eclaire",
+    "name": "Eclaire Eau de Parfum",
+    "brand": "Lattafa Perfumes",
+    "line": "Lattafa Gourmand",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Baunilha Caramelo Leite",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2024,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Lattafa Gourmand (Oriental Baunilha Caramelo Leite)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#EAD3AC",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Lattafa Gourmand com foco em doce e baunilha.",
+    "summary": "Eclaire Eau de Parfum de Lattafa Perfumes é uma fragrância oriental baunilha caramelo leite inspirada em Bianco Latte (Giardini di Toscana), com destaque para Caramelo, Leite, Mel, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 98
+      },
+      {
+        "name": "baunilha",
+        "pct": 96
+      },
+      {
+        "name": "atalcado",
+        "pct": 80
+      },
+      {
+        "name": "âmbar",
+        "pct": 74
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Caramelo",
+        "Leite",
+        "Açúcar"
+      ],
+      "coracao": [
+        "Mel",
+        "Flores Brancas"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Pralinê",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Giardini di Toscana Bianco Latte (50ml, 100ml)",
+        "brand": "Giardini di Toscana",
+        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Giardini di Toscana Bianco Latte comprar",
+        "note": "Referência olfativa para Eclaire Eau de Parfum (Lattafa Perfumes, faixa de R$ 239 a R$ 319 (ref. BR)).",
+        "linkedPerfumeId": "giardini-bianco-latte"
+      },
+      "similares": [
+        {
+          "name": "Bianco Latte",
+          "brand": "Giardini di Toscana",
+          "similarityLabel": "Alta afinidade doce e baunilha (93%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Giardini di Toscana Bianco Latte comprar",
+          "description": "Compartilha notas de Caramelo, Mel, Baunilha na proposta oriental baunilha caramelo mel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giardini-bianco-latte"
+        },
+        {
+          "name": "Nativa SPA Baunilha Real Body Splash",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta doce e baunilha semelhante (83%)",
+          "priceRange": "R$ 84 a R$ 109 (ref. BR)",
+          "searchQuery": "O Boticario Nativa SPA Baunilha Real Body Splash comprar",
+          "description": "Compartilha notas de Flores Brancas, Baunilha na proposta oriental baunilha dourada (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "nativa-spa-baunilha-real-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dolce Bianco",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Dolce Bianco comprar",
+          "description": "Compartilha notas de Caramelo, Mel, Baunilha na proposta oriental baunilha lactônico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-dolce-bianco"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lattafa-liam-grey",
+    "name": "Liam Grey",
+    "brand": "Lattafa Perfumes",
+    "line": "Lattafa Liam",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Oriental Especiado Chá Figo",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2023,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Lattafa Liam (Oriental Especiado Chá Figo)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8E9296",
+    "bottleAccentHex": "#505559",
+    "bottleMeaning": "Identidade visual da linha Lattafa Liam com foco em especiado e amadeirado.",
+    "summary": "Liam Grey de Lattafa Perfumes é uma fragrância oriental especiado chá figo inspirada em Gris Charnel Eau de Parfum (BDK Parfums), com destaque para Cardamomo, Figo, Íris, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Trabalho",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 88
+      },
+      {
+        "name": "amadeirado",
+        "pct": 86
+      },
+      {
+        "name": "atalcado",
+        "pct": 82
+      },
+      {
+        "name": "baunilha",
+        "pct": 78
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo",
+        "Figo",
+        "Chá Preto"
+      ],
+      "coracao": [
+        "Íris",
+        "Vetiver",
+        "Ládano"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Sândalo",
+        "Fava Tonka",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "BDK Parfums Gris Charnel Eau de Parfum (50ml, 100ml)",
+        "brand": "BDK Parfums",
+        "priceRange": "R$ 1.490 a R$ 1.890 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "BDK Parfums Gris Charnel Eau de Parfum comprar",
+        "note": "Referência olfativa para Liam Grey (Lattafa Perfumes, faixa de R$ 199 a R$ 269 (ref. BR)).",
+        "linkedPerfumeId": "bdk-gris-charnel"
+      },
+      "similares": [
+        {
+          "name": "Gris Charnel Eau de Parfum",
+          "brand": "BDK Parfums",
+          "similarityLabel": "Alta afinidade especiado e amadeirado (92%)",
+          "priceRange": "R$ 1.490 a R$ 1.890 (ref. BR)",
+          "searchQuery": "BDK Parfums Gris Charnel Eau de Parfum comprar",
+          "description": "Compartilha notas de Cardamomo, Figo, Chá Preto na proposta oriental especiado figo chá cardamomo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bdk-gris-charnel"
+        },
+        {
+          "name": "Bare Vanilla Daydream",
+          "brand": "Victoria's Secret",
+          "similarityLabel": "Proposta especiado e amadeirado semelhante (84%)",
+          "priceRange": "R$ 110 a R$ 260 (ref. BR)",
+          "searchQuery": "Victoria's Secret Bare Vanilla Daydream comprar",
+          "description": "Compartilha notas de Baunilha, Sândalo na proposta oriental baunilha (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "victoria-s-secret-bare-vanilla-daydream"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dakar",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dakar comprar",
+          "description": "Compartilha notas de Baunilha, Fava Tonka na proposta oriental especiado tabaco baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dakar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lattafa-angham",
+    "name": "Angham Eau de Parfum",
+    "brand": "Lattafa Perfumes",
+    "line": "Lattafa Pride",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Baunilha Lavanda",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2024,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Lattafa Pride (Oriental Baunilha Lavanda)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E8CC8E",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Lattafa Pride com foco em baunilha e lavanda.",
+    "summary": "Angham Eau de Parfum de Lattafa Perfumes é uma fragrância oriental baunilha lavanda inspirada em Burberry Goddess (Burberry), com destaque para Gengibre, Mandarina, Lavanda, Baunilha.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 96
+      },
+      {
+        "name": "lavanda",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 84
+      },
+      {
+        "name": "especiado",
+        "pct": 74
+      },
+      {
+        "name": "âmbar",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gengibre",
+        "Mandarina",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Pralinê",
+        "Cacau",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Burberry Goddess Eau de Parfum (100ml)",
+        "brand": "Burberry",
+        "priceRange": "R$ 640 a R$ 810 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Burberry Goddess Eau de Parfum 100ml comprar",
+        "note": "Referência olfativa para Angham Eau de Parfum (Lattafa Perfumes, faixa de R$ 239 a R$ 319 (ref. BR)).",
+        "linkedPerfumeId": "burberry-goddess-edp"
+      },
+      "similares": [
+        {
+          "name": "Burberry Goddess",
+          "brand": "Burberry",
+          "similarityLabel": "Proposta baunilha e lavanda semelhante (86%)",
+          "priceRange": "R$ 640 a R$ 810 (ref. BR)",
+          "searchQuery": "Burberry Goddess Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Gengibre, Lavanda, Cacau na proposta aromático gourmand baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "burberry-goddess-edp"
+        },
+        {
+          "name": "Eilish Eau de Parfum",
+          "brand": "Billie Eilish",
+          "similarityLabel": "Alta afinidade baunilha e doce (88%)",
+          "priceRange": "R$ 490 a R$ 650 (ref. BR)",
+          "searchQuery": "Billie Eilish Eilish Eau de Parfum comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta Rosa, Cacau na proposta oriental baunilha cacau frutas vermelhas (EDP (15 a 20%)).",
+          "linkedPerfumeId": "eilish-billie-eilish"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lune d'Or",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 149 a R$ 185 (ref. BR)",
+          "searchQuery": "Nuancielo Lune d'Or comprar",
+          "description": "Compartilha notas de Gengibre, Lavanda, Cacau na proposta aromático baunilha lavanda (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-lune-dor"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lattafa-nebras",
+    "name": "Nebras Eau de Parfum",
+    "brand": "Lattafa Perfumes",
+    "line": "Lattafa Pride",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Oriental Baunilha Cacau",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2022,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Lattafa Pride (Oriental Baunilha Cacau)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#1F1E22",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Lattafa Pride com foco em baunilha e doce.",
+    "summary": "Nebras Eau de Parfum de Lattafa Perfumes é uma fragrância oriental baunilha cacau inspirada em Eilish Eau de Parfum (Billie Eilish), com destaque para Frutas Vermelhas, Mandarina, Baunilha, Açúcar.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 96
+      },
+      {
+        "name": "doce",
+        "pct": 92
+      },
+      {
+        "name": "frutado",
+        "pct": 76
+      },
+      {
+        "name": "âmbar",
+        "pct": 74
+      },
+      {
+        "name": "atalcado",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Frutas Vermelhas",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Cacau",
+        "Rosa"
+      ],
+      "fundo": [
+        "Açúcar",
+        "Fava Tonka",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Billie Eilish Eilish Eau de Parfum (50ml, 100ml)",
+        "brand": "Billie Eilish",
+        "priceRange": "R$ 490 a R$ 650 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Billie Eilish Eilish Eau de Parfum comprar",
+        "note": "Referência olfativa para Nebras Eau de Parfum (Lattafa Perfumes, faixa de R$ 229 a R$ 299 (ref. BR)).",
+        "linkedPerfumeId": "eilish-billie-eilish"
+      },
+      "similares": [
+        {
+          "name": "Eilish Eau de Parfum",
+          "brand": "Billie Eilish",
+          "similarityLabel": "Proposta baunilha e doce semelhante (75%)",
+          "priceRange": "R$ 490 a R$ 650 (ref. BR)",
+          "searchQuery": "Billie Eilish Eilish Eau de Parfum comprar",
+          "description": "Compartilha notas de Frutas Vermelhas, Mandarina, Baunilha na proposta oriental baunilha cacau frutas vermelhas (EDP (15 a 20%)).",
+          "linkedPerfumeId": "eilish-billie-eilish"
+        },
+        {
+          "name": "Bare Vanilla Decadent",
+          "brand": "Victoria's Secret",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (75%)",
+          "priceRange": "R$ 110 a R$ 260 (ref. BR)",
+          "searchQuery": "Victoria's Secret Bare Vanilla Decadent comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta oriental baunilha (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "victoria-s-secret-bare-vanilla-decadent"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Absoluto Cod",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Absoluto Cod comprar",
+          "description": "Compartilha notas de Mandarina, Baunilha, Fava Tonka na proposta oriental especiado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-absoluto-cod"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lattafa-vintage-radio",
+    "name": "Vintage Radio",
+    "brand": "Lattafa Perfumes",
+    "line": "Lattafa Pride",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Frutado Ameixa Palo Santo",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2023,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Lattafa Pride (Amadeirado Frutado Ameixa Palo Santo)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C8B8C4",
+    "bottleAccentHex": "#6F5869",
+    "bottleMeaning": "Identidade visual da linha Lattafa Pride com foco em amadeirado e frutado.",
+    "summary": "Vintage Radio de Lattafa Perfumes é uma fragrância amadeirado frutado ameixa palo santo inspirada em Paragon (Initio Parfums Privés), com destaque para Lavanda, Sálvia, Ameixa, Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "frutado",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 82
+      },
+      {
+        "name": "lavanda",
+        "pct": 76
+      },
+      {
+        "name": "âmbar",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Sálvia",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Ameixa",
+        "Palo Santo",
+        "Pimenta Preta"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Oud"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Initio Parfums Privés Paragon (50ml, 100ml)",
+        "brand": "Initio Parfums Privés",
+        "priceRange": "R$ 2.050 a R$ 2.650 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Initio Parfums Prives Paragon comprar",
+        "note": "Referência olfativa para Vintage Radio (Lattafa Perfumes, faixa de R$ 229 a R$ 299 (ref. BR)).",
+        "linkedPerfumeId": "initio-paragon"
+      },
+      "similares": [
+        {
+          "name": "Paragon",
+          "brand": "Initio Parfums Privés",
+          "similarityLabel": "Alta afinidade amadeirado e frutado (92%)",
+          "priceRange": "R$ 2.050 a R$ 2.650 (ref. BR)",
+          "searchQuery": "Initio Parfums Prives Paragon comprar",
+          "description": "Compartilha notas de Lavanda, Sálvia, Bergamota na proposta amadeirado aromático palo santo ameixa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "initio-paragon"
+        },
+        {
+          "name": "Scandal Pour Homme Absolu Parfum Concentré",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Alta afinidade amadeirado e frutado (88%)",
+          "priceRange": "R$ 650 a R$ 850",
+          "searchQuery": "Jean Paul Gaultier Scandal Pour Homme Absolu Parfum Concentre comprar",
+          "description": "Compartilha notas de Ameixa, Sândalo na proposta amadeirado gourmand (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "jpg-scandal-pour-homme-absolu"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Cherry Lush",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Cherry Lush comprar",
+          "description": "Compartilha notas de Ameixa, Sândalo na proposta oriental floral cereja (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-cherry-lush"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lattafa-qaed-al-fursan",
+    "name": "Qaed Al Fursan",
+    "brand": "Lattafa Perfumes",
+    "line": "Qaed Al Fursan",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Frutado Abacaxi",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2016,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Qaed Al Fursan (Aromático Frutado Abacaxi)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#252427",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Qaed Al Fursan com foco em frutado e doce.",
+    "summary": "Qaed Al Fursan de Lattafa Perfumes é uma fragrância aromático frutado abacaxi inspirada em Creed Aventus (Creed), com destaque para Abacaxi, Açafrão, Jasmim, Âmbar.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Verão",
+      "Primavera",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 96
+      },
+      {
+        "name": "doce",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 74
+      },
+      {
+        "name": "âmbar",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Abacaxi",
+        "Açafrão"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Abeto Balsâmico"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Cedro",
+        "Oud"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Creed Aventus Eau de Parfum (100ml)",
+        "brand": "Creed",
+        "priceRange": "R$ 2.500 a R$ 3.100 (ref. BR)",
+        "stores": "Perfumarias de nicho e boutiques autorizadas",
+        "searchQuery": "Creed Aventus 100ml comprar",
+        "note": "Referência olfativa para Qaed Al Fursan (Lattafa Perfumes, faixa de R$ 159 a R$ 219 (ref. BR)).",
+        "linkedPerfumeId": "creed-aventus"
+      },
+      "similares": [
+        {
+          "name": "Aventus 10th Anniversary",
+          "brand": "Creed",
+          "similarityLabel": "Proposta frutado e doce semelhante (83%)",
+          "priceRange": "R$ 2.100 a R$ 2.950 (ref. BR)",
+          "searchQuery": "Creed Aventus 10th Anniversary comprar",
+          "description": "Compartilha notas de Abacaxi, Jasmim, Âmbar na proposta chipre frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-aventus-10th-anniversary"
+        },
+        {
+          "name": "Caju Eau de Parfum",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Alta afinidade frutado e doce (90%)",
+          "priceRange": "R$ 245 a R$ 295",
+          "searchQuery": "L'Occitane au Bresil Caju Eau de Parfum comprar",
+          "description": "Compartilha notas de Abacaxi, Âmbar, Cedro na proposta amadeirado frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "loccitane-br-caju-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Evodia",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Evodia comprar",
+          "description": "Compartilha notas de Açafrão, Jasmim, Âmbar na proposta oriental floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-evodia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lattafa-ramz-silver",
+    "name": "Ramz Silver",
+    "brand": "Lattafa Perfumes",
+    "line": "Ramz",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Baunilha Pera",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2021,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Ramz (Oriental Baunilha Pera)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C5CBD2",
+    "bottleAccentHex": "#4E565E",
+    "bottleMeaning": "Identidade visual da linha Ramz com foco em baunilha e doce.",
+    "summary": "Ramz Silver de Lattafa Perfumes é uma fragrância oriental baunilha pera inspirada em Ultra Male Eau de Toilette Intense (Jean Paul Gaultier), com destaque para Pera, Lavanda, Cardamomo, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Encontros",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 94
+      },
+      {
+        "name": "doce",
+        "pct": 92
+      },
+      {
+        "name": "frutado",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Lavanda",
+        "Bergamota",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Cardamomo",
+        "Sálvia"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar",
+        "Almíscar",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jean Paul Gaultier Ultra Male Eau de Toilette Intense (75ml, 125ml)",
+        "brand": "Jean Paul Gaultier",
+        "priceRange": "R$ 560 a R$ 740 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Jean Paul Gaultier Ultra Male Eau de Toilette Intense comprar",
+        "note": "Referência olfativa para Ramz Silver (Lattafa Perfumes, faixa de R$ 159 a R$ 219 (ref. BR)).",
+        "linkedPerfumeId": "jpg-ultra-male"
+      },
+      "similares": [
+        {
+          "name": "Ultra Male Eau de Toilette Intense",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Alta afinidade baunilha e doce (97%)",
+          "priceRange": "R$ 560 a R$ 740 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Ultra Male Eau de Toilette Intense comprar",
+          "description": "Compartilha notas de Pera, Lavanda, Bergamota na proposta oriental fougère pera baunilha (EDT Intense (12 a 16%)).",
+          "linkedPerfumeId": "jpg-ultra-male"
+        },
+        {
+          "name": "Individuel Eau de Toilette",
+          "brand": "Montblanc",
+          "similarityLabel": "Alta afinidade baunilha e doce (97%)",
+          "priceRange": "R$ 320 a R$ 450 (ref. BR)",
+          "searchQuery": "Montblanc Individuel Eau de Toilette comprar",
+          "description": "Compartilha notas de Lavanda, Bergamota, Hortelã na proposta oriental amadeirado framboesa lavanda (EDT (8 a 14%)).",
+          "linkedPerfumeId": "montblanc-individuel"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Attar Al Wesal",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
+          "searchQuery": "Al Wataniah Attar Al Wesal comprar",
+          "description": "Compartilha notas de Pera, Lavanda, Bergamota na proposta oriental baunilha lavanda (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-attar-al-wesal"
         }
       ]
     }
@@ -1827,7 +3132,17 @@
           "linkedPerfumeId": "natura-tododia-cereja-avela-splash"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Groselha Preta, Tangerina Verde, Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
     }
   },
   {
@@ -1934,7 +3249,17 @@
           "linkedPerfumeId": "wepink-obsessed-gold"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Cher",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Cher comprar",
+          "description": "Compartilha notas de Âmbar na proposta oriental floral romã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cher"
+        }
+      ]
     }
   },
   {
@@ -2043,7 +3368,17 @@
           "linkedPerfumeId": "rabanne-fame-blooming-pink"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Almíscar na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
     }
   }
 ]

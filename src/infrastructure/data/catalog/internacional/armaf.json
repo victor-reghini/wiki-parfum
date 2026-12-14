@@ -1,5 +1,131 @@
 [
   {
+    "id": "armaf-cdn-iconic",
+    "name": "Club de Nuit Blue Iconic",
+    "brand": "Armaf",
+    "line": "Club de Nuit",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático Azul",
+    "perfumer": "Perfumaria Armaf",
+    "year": 2022,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Club de Nuit (Amadeirado Aromático Azul)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#203E68",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Club de Nuit com foco em cítrico e amadeirado.",
+    "summary": "Club de Nuit Blue Iconic de Armaf é uma fragrância amadeirado aromático azul inspirada em Bleu de Chanel Eau de Parfum (Chanel), com destaque para Toranja, Hortelã, Gengibre, Notas Amadeiradas.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Trabalho",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 92
+      },
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 78
+      },
+      {
+        "name": "especiado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Hortelã",
+        "Pimenta Rosa",
+        "Limão",
+        "Coentro"
+      ],
+      "coracao": [
+        "Gengibre",
+        "Melão",
+        "Jasmim",
+        "Noz-moscada"
+      ],
+      "fundo": [
+        "Notas Amadeiradas",
+        "Incenso",
+        "Sândalo",
+        "Âmbar",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Bleu de Chanel Eau de Parfum (100ml)",
+        "brand": "Chanel",
+        "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
+        "stores": "Boutique Chanel, Sephora",
+        "searchQuery": "Bleu de Chanel Eau de Parfum 100ml comprar",
+        "note": "Referência olfativa para Club de Nuit Blue Iconic (Armaf, faixa de R$ 269 a R$ 349 (ref. BR)).",
+        "linkedPerfumeId": "bleu-de-chanel-edp"
+      },
+      "similares": [
+        {
+          "name": "Bleu de Chanel Eau de Parfum",
+          "brand": "Chanel",
+          "similarityLabel": "Alta afinidade cítrico e amadeirado (94%)",
+          "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
+          "searchQuery": "Bleu de Chanel Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Toranja, Hortelã, Pimenta Rosa na proposta amadeirado aromático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bleu-de-chanel-edp"
+        },
+        {
+          "name": "300 Km/h Boost",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade cítrico e amadeirado (97%)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon 300 Km/h Boost comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Âmbar, Cedro na proposta aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-300-km-h-boost"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "N015",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N015 comprar",
+          "description": "Compartilha notas de Toranja, Hortelã, Pimenta Rosa na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n015"
+        }
+      ]
+    }
+  },
+  {
     "id": "armaf-cdn-imperiale",
     "name": "Club de Nuit Imperiale Eau de Parfum",
     "brand": "Armaf",
@@ -108,7 +234,26 @@
           "linkedPerfumeId": "far-away-beyond"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Mystic Fairy Eau de Parfum",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "Nuancielo Mystic Fairy Eau de Parfum comprar",
+          "description": "Compartilha notas de Lichia, Bergamota, Rosa Turca na proposta oriental floral rosa oud baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-mystic-fairy"
+        },
+        {
+          "name": "Gardenia Eau de Parfum",
+          "brand": "Zara",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
+          "searchQuery": "Zara Gardenia Eau de Parfum comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar, Cashmeran na proposta floral branco café baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "zara-gardenia"
+        }
+      ]
     }
   },
   {
@@ -234,7 +379,8 @@
           "similarityLabel": "Inspirado nacional no DNA Aventus",
           "priceRange": "R$ 155 a R$ 185 (100ml)",
           "searchQuery": "Nuancielo Real King perfume",
-          "description": "Contratipo brasileiro conhecido por saída mais macia e frutada de abacaxi."
+          "description": "Contratipo brasileiro conhecido por saída mais macia e frutada de abacaxi.",
+          "linkedPerfumeId": "nuancielo-real-king"
         },
         {
           "name": "Hipos",
@@ -242,7 +388,8 @@
           "similarityLabel": "Inspirado nacional no DNA Aventus",
           "priceRange": "R$ 115 a R$ 159 (100ml)",
           "searchQuery": "Thera Cosmeticos Hipos perfume",
-          "description": "Alternativa nacional de perfil frutado-amadeirado para uso versátil."
+          "description": "Alternativa nacional de perfil frutado-amadeirado para uso versátil.",
+          "linkedPerfumeId": "thera-hipos"
         }
       ]
     }
@@ -358,7 +505,26 @@
           "linkedPerfumeId": "ysl-myslf-edp"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Regnum Opus Eau de Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Regnum Opus Eau de Parfum comprar",
+          "description": "Compartilha notas de Abacaxi, Groselha Preta, Bergamota na proposta chipre amadeirado abacaxi esfumaçado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-regnum-opus"
+        },
+        {
+          "name": "Real King",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Real King comprar",
+          "description": "Compartilha notas de Abacaxi, Groselha Preta, Bergamota na proposta chipre frutado esfumaçado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-real-king"
+        }
+      ]
     }
   },
   {
@@ -468,7 +634,17 @@
           "linkedPerfumeId": "cebolinha-jequiti"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Supremacy Silver",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Afnan Supremacy Silver comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta amadeirado floral almiscarado abacaxi (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-supremacy-silver"
+        }
+      ]
     }
   },
   {
@@ -711,6 +887,15 @@
           "searchQuery": "Lattafa Badee Al Oud For Glory comprar",
           "description": "Menos doce e com foco intenso em oud e patchouli.",
           "linkedPerfumeId": "lattafa-badee-al-oud"
+        },
+        {
+          "name": "Evodia",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Evodia comprar",
+          "description": "Compartilha notas de Açafrão, Jasmim, Madeira de Âmbar na proposta oriental floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-evodia"
         }
       ]
     }
@@ -829,7 +1014,17 @@
           "linkedPerfumeId": "ysl-la-nuit-bleu-electrique"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Wild",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Nuancielo Wild comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Rosa, Lavanda na proposta aromático ambarado (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-wild"
+        }
+      ]
     }
   },
   {
@@ -941,7 +1136,17 @@
           "linkedPerfumeId": "victoria-s-secret-bare-vanilla-cashmere"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Black Flower",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Black Flower comprar",
+          "description": "Compartilha notas de Patchouli, Baunilha na proposta oriental floral especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-black-flower"
+        }
+      ]
     }
   },
   {
@@ -1050,7 +1255,17 @@
           "linkedPerfumeId": "azzaro-wanted-tonic"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Octano",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo Octano comprar",
+          "description": "Compartilha notas de Toranja, Mandarina, Hortelã na proposta amadeirado especiado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-octano"
+        }
+      ]
     }
   },
   {
@@ -1163,7 +1378,17 @@
           "linkedPerfumeId": "nuancielo-essences-03"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Far Away Infinity Intense",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (79% afim)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Infinity Intense comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim na proposta floral amadeirado almiscarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-far-away-infinity-intense"
+        }
+      ]
     }
   },
   {
@@ -1274,7 +1499,17 @@
           "linkedPerfumeId": "amyi-5"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Absoluto Cod",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Absoluto Cod comprar",
+          "description": "Compartilha notas de Baunilha na proposta oriental especiado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-absoluto-cod"
+        }
+      ]
     }
   },
   {
@@ -1381,7 +1616,17 @@
           "linkedPerfumeId": "creed-viking"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Limão na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        }
+      ]
     }
   },
   {
@@ -1490,7 +1735,17 @@
           "linkedPerfumeId": "ch-men-edt"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Alexandria",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
+          "searchQuery": "Nuancielo Alexandria comprar",
+          "description": "Compartilha notas de Baunilha na proposta oriental especiado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-alexandria"
+        }
+      ]
     }
   },
   {
@@ -1599,7 +1854,17 @@
           "linkedPerfumeId": "malbec-club-intenso"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Dark",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Dark comprar",
+          "description": "Compartilha notas de Toranja, Pimenta Rosa, Âmbar na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-dark"
+        }
+      ]
     }
   },
   {
@@ -1708,7 +1973,17 @@
           "linkedPerfumeId": "creed-bois-du-portugal"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Baruch",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Baruch comprar",
+          "description": "Compartilha notas de Íris, Lavanda na proposta amadeirado floral íris (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-baruch"
+        }
+      ]
     }
   },
   {
@@ -1817,7 +2092,137 @@
           "linkedPerfumeId": "lancome-la-vie-est-belle-domaine-de-la-rose"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Niro",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Niro comprar",
+          "description": "Compartilha notas de Incenso na proposta amadeirado aromático resinoso (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "thera-niro"
+        }
+      ]
+    }
+  },
+  {
+    "id": "armaf-odyssey-aqua",
+    "name": "Odyssey Aqua Edition",
+    "brand": "Armaf",
+    "line": "Odyssey",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Aquático",
+    "perfumer": "Perfumaria Armaf",
+    "year": 2023,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Odyssey (Aromático Aquático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#5CA5C4",
+    "bottleAccentHex": "#2B5B72",
+    "bottleMeaning": "Identidade visual da linha Odyssey com foco em aquático e cítrico.",
+    "summary": "Odyssey Aqua Edition de Armaf é uma fragrância aromático aquático inspirada em Invictus Platinum Eau de Parfum (Rabanne), com destaque para Laranja, Toranja, Lavanda, Cipreste.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aquático",
+        "pct": 92
+      },
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "fresco",
+        "pct": 82
+      },
+      {
+        "name": "amadeirado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Toranja",
+        "Artemísia"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Hortelã"
+      ],
+      "fundo": [
+        "Cipreste",
+        "Ambroxan",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne Invictus Platinum Eau de Parfum (50ml, 100ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 590 a R$ 770 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Rabanne Invictus Platinum Eau de Parfum comprar",
+        "note": "Referência olfativa para Odyssey Aqua Edition (Armaf, faixa de R$ 219 a R$ 289 (ref. BR)).",
+        "linkedPerfumeId": "rabanne-invictus-platinum"
+      },
+      "similares": [
+        {
+          "name": "Invictus Platinum Eau de Parfum",
+          "brand": "Rabanne",
+          "similarityLabel": "Proposta cítrico e aromático semelhante (78%)",
+          "priceRange": "R$ 590 a R$ 770 (ref. BR)",
+          "searchQuery": "Rabanne Invictus Platinum Eau de Parfum comprar",
+          "description": "Compartilha notas de Toranja, Lavanda, Hortelã na proposta aromático amadeirado absinto (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rabanne-invictus-platinum"
+        },
+        {
+          "name": "Kaiak Ultra Masculino Desodorante Colônia",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade aquático e aromático (89%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Natura Kaiak Ultra Masculino Desodorante Colonia comprar",
+          "description": "Compartilha notas de Toranja, Lavanda, Patchouli na proposta aromático aquático anis gelado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kaiak-ultra-masculino"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "N047",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N047 comprar",
+          "description": "Compartilha notas de Laranja, Patchouli na proposta aromático aquático cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n047"
+        }
+      ]
     }
   },
   {
@@ -1928,7 +2333,143 @@
           "linkedPerfumeId": "chanel-allure-homme-sport-eau-extreme"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Crater",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Crater comprar",
+          "description": "Compartilha notas de Fava Tonka, Ambroxan, Vetiver na proposta aromático fougère baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-crater"
+        }
+      ]
+    }
+  },
+  {
+    "id": "armaf-odyssey-mega",
+    "name": "Odyssey Mega Man",
+    "brand": "Armaf",
+    "line": "Odyssey",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Fougère Maçã Sálvia",
+    "perfumer": "Perfumaria Armaf",
+    "year": 2023,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Odyssey (Aromático Fougère Maçã Sálvia)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B6462B",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Odyssey com foco em aromático e fresco.",
+    "summary": "Odyssey Mega Man de Armaf é uma fragrância aromático fougère maçã sálvia inspirada em Y Eau de Parfum (Yves Saint Laurent), com destaque para Laranja, Bergamota, Abacaxi, Almíscar.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Trabalho",
+      "Verão",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 92
+      },
+      {
+        "name": "fresco",
+        "pct": 88
+      },
+      {
+        "name": "frutado",
+        "pct": 82
+      },
+      {
+        "name": "amadeirado",
+        "pct": 78
+      },
+      {
+        "name": "âmbar",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Bergamota",
+        "Gengibre",
+        "Limão",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Abacaxi",
+        "Sálvia",
+        "Zimbro",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Cedro",
+        "Vetiver",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Y Eau de Parfum (100ml)",
+        "brand": "Yves Saint Laurent",
+        "priceRange": "R$ 650 a R$ 820 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "YSL Y Eau de Parfum 100ml comprar",
+        "note": "Referência olfativa para Odyssey Mega Man (Armaf, faixa de R$ 219 a R$ 289 (ref. BR)).",
+        "linkedPerfumeId": "y-edp-ysl"
+      },
+      "similares": [
+        {
+          "name": "Y Eau de Parfum",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Alta afinidade aromático e fresco (94%)",
+          "priceRange": "R$ 650 a R$ 820 (ref. BR)",
+          "searchQuery": "YSL Y Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Sálvia na proposta amadeirado fougère aromático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "y-edp-ysl"
+        },
+        {
+          "name": "Fakhar Black",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Proposta aromático e fresco semelhante (85%)",
+          "priceRange": "R$ 650 a R$ 820 (ref. BR)",
+          "searchQuery": "YSL Y Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Sálvia na proposta fougère aromático amadeirado (EDP (15 a 18%)).",
+          "linkedPerfumeId": "lattafa-fakhar-black"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Malta",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Malta comprar",
+          "description": "Compartilha notas de Bergamota, Sálvia, Gerânio na proposta aromático aquático incensado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-malta"
+        }
+      ]
     }
   }
 ]

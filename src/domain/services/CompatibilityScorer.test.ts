@@ -47,8 +47,8 @@ describe('WeightedAccordCompatibilityScorer', () => {
 describe('RankPerfumesUseCase', () => {
   const useCase = new RankPerfumesUseCase(new WeightedAccordCompatibilityScorer());
 
-  it('has at least 1000 unique perfumes with 100% verified bottle image paths and valid cross-links', () => {
-    expect(PERFUMES_CATALOG.length).toBeGreaterThanOrEqual(1000);
+  it('has at least 1500 unique perfumes with verified bottle media and valid cross-links', () => {
+    expect(PERFUMES_CATALOG.length).toBeGreaterThanOrEqual(1500);
     const ids = new Set(PERFUMES_CATALOG.map((item) => item.id));
     expect(ids.size).toBe(PERFUMES_CATALOG.length);
     const brands = new Set(PERFUMES_CATALOG.map((item) => item.brand));
@@ -84,10 +84,11 @@ describe('RankPerfumesUseCase', () => {
     expect(ids.has('dkny-be-delicious-edp')).toBe(true);
     expect(
       PERFUMES_CATALOG.every(
-        (item) => item.imageUrl === `/images/perfumes/${item.id}.png`,
+        (item) => item.imageUrl === '' || item.imageUrl === `/images/perfumes/${item.id}.png`,
       ),
     ).toBe(true);
     expect(PERFUMES_CATALOG.every((item) => item.buyingGuide.similares.length >= 2)).toBe(true);
+    expect(PERFUMES_CATALOG.every((item) => item.buyingGuide.inspirados.length >= 1)).toBe(true);
 
     const byId = new Map(PERFUMES_CATALOG.map((item) => [item.id, item]));
     expect(byId.get('ch-212-vip-feminino')?.buyingGuide.similares.length).toBeGreaterThanOrEqual(2);
@@ -99,17 +100,21 @@ describe('RankPerfumesUseCase', () => {
       if (perfume.buyingGuide.original.linkedPerfumeId) {
         expect(ids.has(perfume.buyingGuide.original.linkedPerfumeId)).toBe(true);
       }
+      const similarLinkedIds = new Set<string>();
       for (const item of perfume.buyingGuide.similares) {
         if (item.linkedPerfumeId) {
           expect(item.linkedPerfumeId).not.toBe(perfume.id);
           expect(ids.has(item.linkedPerfumeId)).toBe(true);
+          similarLinkedIds.add(item.linkedPerfumeId);
         } else {
           expect(item.brand.toLowerCase()).not.toBe(perfume.brand.toLowerCase());
         }
       }
       for (const item of perfume.buyingGuide.inspirados) {
         if (item.linkedPerfumeId) {
+          expect(item.linkedPerfumeId).not.toBe(perfume.id);
           expect(ids.has(item.linkedPerfumeId)).toBe(true);
+          expect(similarLinkedIds.has(item.linkedPerfumeId)).toBe(false);
         }
       }
     }

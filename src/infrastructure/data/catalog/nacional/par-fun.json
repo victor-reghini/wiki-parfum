@@ -1,0 +1,1860 @@
+[
+  {
+    "id": "par-fun-imperial-male",
+    "name": "Imperial Male",
+    "brand": "Par Fun",
+    "line": "Contratipo Masculino",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Fougère",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Contratipo Masculino (Oriental Fougère)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#353942",
+    "bottleAccentHex": "#9E8547",
+    "bottleMeaning": "Identidade visual da linha Contratipo Masculino com foco em doce e baunilha.",
+    "summary": "Imperial Male de Par Fun é uma fragrância oriental fougère inspirada em Le Male Le Parfum (Jean Paul Gaultier), com destaque para Cardamomo, Lavanda, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Festas",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 34
+      },
+      {
+        "name": "baunilha",
+        "pct": 28
+      },
+      {
+        "name": "lavanda",
+        "pct": 20
+      },
+      {
+        "name": "especiado",
+        "pct": 18
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Íris"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Notas Orientais",
+        "Amadeirado"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jean Paul Gaultier Le Male Le Parfum (75ml, 125ml, 200ml)",
+        "brand": "Jean Paul Gaultier",
+        "priceRange": "R$ 610 a R$ 810 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Jean Paul Gaultier Le Male Le Parfum comprar",
+        "note": "Referência olfativa para Imperial Male (Par Fun, faixa de R$ 110 a R$ 145).",
+        "linkedPerfumeId": "jpg-le-male-le-parfum"
+      },
+      "similares": [
+        {
+          "name": "Ultra Male Eau de Toilette Intense",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Alta afinidade doce e baunilha (88%)",
+          "priceRange": "R$ 560 a R$ 740 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Ultra Male Eau de Toilette Intense comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta oriental fougère pera baunilha (EDT Intense (12 a 16%)).",
+          "linkedPerfumeId": "jpg-ultra-male"
+        },
+        {
+          "name": "Coffee Man Unique Desodorante Colônia",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta doce e baunilha semelhante (81%)",
+          "priceRange": "R$ 209 a R$ 239 (ref. BR)",
+          "searchQuery": "O Boticario Coffee Man Unique Desodorante Colonia comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta fougère oriental caramelo salgado café (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "coffee-man-unique"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Intense Night",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Azza Parfums Intense Night comprar",
+          "description": "Compartilha notas de Cardamomo, Lavanda, Baunilha na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-intense-night"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-go-girl",
+    "name": "Go Girl",
+    "brand": "Par Fun",
+    "line": "Par Fun Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral Gourmand",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Femininos (Oriental Floral Gourmand)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#252B42",
+    "bottleAccentHex": "#B89B72",
+    "bottleMeaning": "Identidade visual da linha Par Fun Femininos com foco em doce e floral branco.",
+    "summary": "Go Girl de Par Fun é uma fragrância oriental floral gourmand inspirada em Good Girl (Carolina Herrera), com destaque para Amêndoa, Café, Tuberosa, Fava Tonka.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Inverno",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 92
+      },
+      {
+        "name": "floral branco",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Amêndoa",
+        "Café",
+        "Bergamota",
+        "Limão"
+      ],
+      "coracao": [
+        "Tuberosa",
+        "Jasmim Sambac",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Cacau",
+        "Baunilha",
+        "Pralinê"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Good Girl Eau de Parfum (80ml)",
+        "brand": "Carolina Herrera",
+        "priceRange": "R$ 620 a R$ 780 (ref. BR)",
+        "stores": "Sephora, Beleza na Web, Renner",
+        "searchQuery": "Carolina Herrera Good Girl 80ml comprar",
+        "note": "Referência olfativa para Go Girl (Par Fun, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "good-girl"
+      },
+      "similares": [
+        {
+          "name": "Good Girl Hair Mist",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade doce e floral branco (97%)",
+          "priceRange": "R$ 290 a R$ 370 (ref. BR)",
+          "searchQuery": "Carolina Herrera Good Girl Hair Mist comprar",
+          "description": "Compartilha notas de Amêndoa, Tuberosa, Jasmim Sambac na proposta oriental floral capilar (Hair Mist (3 a 5%)).",
+          "linkedPerfumeId": "ch-good-girl-hair-mist"
+        },
+        {
+          "name": "Scandal Le Parfum",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Alta afinidade doce e floral branco (94%)",
+          "priceRange": "R$ 690 a R$ 860 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Scandal Le Parfum 80ml comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Fava Tonka, Baunilha na proposta âmbar floral gourmand (EDP Intense (18 a 22%)).",
+          "linkedPerfumeId": "scandal-le-parfum"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Amêndoa, Café, Bergamota na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-vida-bela",
+    "name": "Vida Bela",
+    "brand": "Par Fun",
+    "line": "Par Fun Femininos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Gourmand",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Femininos (Floral Frutado Gourmand)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3D4D8",
+    "bottleAccentHex": "#9C7E6E",
+    "bottleMeaning": "Identidade visual da linha Par Fun Femininos com foco em doce e baunilha.",
+    "summary": "Vida Bela de Par Fun é uma fragrância floral frutado gourmand inspirada em La Vie Est Belle (Lancôme), com destaque para Groselha Preta, Pera, Íris, Pralinê.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 96
+      },
+      {
+        "name": "baunilha",
+        "pct": 90
+      },
+      {
+        "name": "atalcado",
+        "pct": 84
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Preta",
+        "Pera"
+      ],
+      "coracao": [
+        "Íris",
+        "Jasmim",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Pralinê",
+        "Baunilha",
+        "Patchouli",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "La Vie Est Belle Eau de Parfum (100ml)",
+        "brand": "Lancôme",
+        "priceRange": "R$ 690 a R$ 840 (ref. BR)",
+        "stores": "Lancôme Oficial, Sephora, Época Cosméticos",
+        "searchQuery": "Lancome La Vie Est Belle 100ml comprar",
+        "note": "Referência olfativa para Vida Bela (Par Fun, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "la-vie-est-belle"
+      },
+      "similares": [
+        {
+          "name": "La Vie Est Belle L’Absolu",
+          "brand": "Lancôme",
+          "similarityLabel": "Alta afinidade doce e baunilha (91%)",
+          "priceRange": "R$ 540 a R$ 880 (ref. BR)",
+          "searchQuery": "Lancome La Vie Est Belle L’Absolu comprar",
+          "description": "Compartilha notas de Pera, Íris, Jasmim na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-la-vie-est-belle-labsolu"
+        },
+        {
+          "name": "Diva",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade doce e baunilha (93%)",
+          "priceRange": "R$ 95 a R$ 210 (ref. BR)",
+          "searchQuery": "Eudora Diva comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Flor de Laranjeira na proposta floral frutado gourmand (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-diva"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Iraklia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Iraklia comprar",
+          "description": "Compartilha notas de Groselha Preta, Pera, Íris na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-iraklia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-absoluto-cod",
+    "name": "Absoluto Cod",
+    "brand": "Par Fun",
+    "line": "Par Fun Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Especiado Baunilha",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Masculinos (Oriental Especiado Baunilha)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C99B58",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Par Fun Masculinos com foco em baunilha e doce.",
+    "summary": "Absoluto Cod de Par Fun é uma fragrância oriental especiado baunilha inspirada em Armani Code Absolu (Giorgio Armani), com destaque para Maçã, Mandarina Verde, Flor de Laranjeira, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 92
+      },
+      {
+        "name": "doce",
+        "pct": 86
+      },
+      {
+        "name": "atalcado",
+        "pct": 80
+      },
+      {
+        "name": "âmbar",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã",
+        "Mandarina Verde"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Noz-moscada",
+        "Semente de Cenoura"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Fava Tonka",
+        "Camurça"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Giorgio Armani Armani Code Absolu (50ml, 100ml)",
+        "brand": "Giorgio Armani",
+        "priceRange": "R$ 650 a R$ 820 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Giorgio Armani Armani Code Absolu comprar",
+        "note": "Referência olfativa para Absoluto Cod (Par Fun, faixa de R$ 119 a R$ 149 (ref. BR)).",
+        "linkedPerfumeId": "armani-code-absolu"
+      },
+      "similares": [
+        {
+          "name": "Armani Code Absolu",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade baunilha e doce (97%)",
+          "priceRange": "R$ 650 a R$ 820 (ref. BR)",
+          "searchQuery": "Giorgio Armani Armani Code Absolu comprar",
+          "description": "Compartilha notas de Maçã, Mandarina Verde, Flor de Laranjeira na proposta oriental especiado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armani-code-absolu"
+        },
+        {
+          "name": "Myrrh & Tonka Cologne Intense",
+          "brand": "Jo Malone London",
+          "similarityLabel": "Alta afinidade baunilha e doce (91%)",
+          "priceRange": "R$ 950 a R$ 1.290 (ref. BR)",
+          "searchQuery": "Jo Malone London Myrrh & Tonka Cologne Intense comprar",
+          "description": "Compartilha notas de Baunilha, Fava Tonka na proposta oriental mirra fava tonka lavanda (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jo-malone-myrrh-tonka"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Intense Night",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Azza Parfums Intense Night comprar",
+          "description": "Compartilha notas de Baunilha na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-intense-night"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-bomb-extreme",
+    "name": "Bomb Êxtreme",
+    "brand": "Par Fun",
+    "line": "Par Fun Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Especiado Tabaco",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Masculinos (Oriental Especiado Tabaco)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#3A322E",
+    "bottleAccentHex": "#B88438",
+    "bottleMeaning": "Identidade visual da linha Par Fun Masculinos com foco em especiado e baunilha.",
+    "summary": "Bomb Êxtreme de Par Fun é uma fragrância oriental especiado tabaco inspirada em Spicebomb Extreme Eau de Parfum (Viktor & Rolf), com destaque para Pimenta Preta, Cominho, Canela, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Encontros",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 96
+      },
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Preta",
+        "Cominho",
+        "Lavanda"
+      ],
+      "coracao": [
+        "Canela",
+        "Açafrão",
+        "Tabaco"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Bourbon"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Spicebomb Extreme Eau de Parfum (50ml, 100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Viktor & Rolf Spicebomb Extreme Eau de Parfum comprar",
+        "note": "Referência olfativa para Bomb Êxtreme (Par Fun, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "vr-spicebomb-extreme"
+      },
+      "similares": [
+        {
+          "name": "Spicebomb Extreme Eau de Parfum",
+          "brand": "Viktor & Rolf",
+          "similarityLabel": "Alta afinidade especiado e baunilha (92%)",
+          "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+          "searchQuery": "Viktor & Rolf Spicebomb Extreme Eau de Parfum comprar",
+          "description": "Compartilha notas de Pimenta Preta, Cominho, Lavanda na proposta oriental especiado tabaco baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vr-spicebomb-extreme"
+        },
+        {
+          "name": "Side Effect",
+          "brand": "Initio Parfums Privés",
+          "similarityLabel": "Alta afinidade especiado e baunilha (97%)",
+          "priceRange": "R$ 2.050 a R$ 2.650 (ref. BR)",
+          "searchQuery": "Initio Parfums Prives Side Effect comprar",
+          "description": "Compartilha notas de Canela, Açafrão, Tabaco na proposta oriental especiado rum tabaco baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "initio-side-effect"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Intense Night",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Azza Parfums Intense Night comprar",
+          "description": "Compartilha notas de Lavanda, Canela, Baunilha na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-intense-night"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-dio-cologne",
+    "name": "Dio Cologne",
+    "brand": "Par Fun",
+    "line": "Par Fun Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Cítrico Almiscarado Limpo",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Masculinos (Cítrico Almiscarado Limpo)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#EAF2F5",
+    "bottleAccentHex": "#94A0A8",
+    "bottleMeaning": "Identidade visual da linha Par Fun Masculinos com foco em cítrico e fresco.",
+    "summary": "Dio Cologne de Par Fun é uma fragrância cítrico almiscarado limpo inspirada em Dior Homme Cologne (Dior), com destaque para Bergamota da Calábria, Flor de Toranja, Almíscar Branco.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 98
+      },
+      {
+        "name": "fresco",
+        "pct": 90
+      },
+      {
+        "name": "almiscarado",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota da Calábria"
+      ],
+      "coracao": [
+        "Flor de Toranja"
+      ],
+      "fundo": [
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Dior Dior Homme Cologne (75ml, 125ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 590 a R$ 760 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Dior Dior Homme Cologne comprar",
+        "note": "Referência olfativa para Dio Cologne (Par Fun, faixa de R$ 115 a R$ 145 (ref. BR)).",
+        "linkedPerfumeId": "dior-homme-cologne"
+      },
+      "similares": [
+        {
+          "name": "Dior Homme Cologne",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade cítrico e fresco (97%)",
+          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
+          "searchQuery": "Dior Dior Homme Cologne comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Flor de Toranja, Almíscar Branco na proposta cítrico almiscarado limpo (Cologne (8 a 12%)).",
+          "linkedPerfumeId": "dior-homme-cologne"
+        },
+        {
+          "name": "Aqua Universalis Eau de Toilette",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Alta afinidade cítrico e fresco (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.750",
+          "searchQuery": "Maison Francis Kurkdjian Aqua Universalis Eau de Toilette comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Almíscar Branco na proposta cítrico floral almiscarado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "mfk-aqua-universalis-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Terrapeutics Bergamota & Flor de Laranjeira Colônia",
+          "brand": "Granado",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 104 a R$ 125 (ref. BR)",
+          "searchQuery": "Granado Terrapeutics Bergamota & Flor de Laranjeira Colonia comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Almíscar Branco na proposta cítrico floral luminoso (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "granado-terrap-cha-branco"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-elixir",
+    "name": "Elixir",
+    "brand": "Par Fun",
+    "line": "Par Fun Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Especiado Intenso",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Masculinos (Aromático Especiado Intenso)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#2C3748",
+    "bottleAccentHex": "#1F2421",
+    "bottleMeaning": "Identidade visual da linha Par Fun Masculinos com foco em especiado e amadeirado.",
+    "summary": "Elixir de Par Fun é uma fragrância aromático especiado intenso inspirada em Sauvage Elixir (Dior), com destaque para Canela, Noz-moscada, Lavanda, Alcaçuz.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 94
+      },
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "lavanda",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Canela",
+        "Noz-moscada",
+        "Cardamomo",
+        "Toranja"
+      ],
+      "coracao": [
+        "Lavanda"
+      ],
+      "fundo": [
+        "Alcaçuz",
+        "Sândalo",
+        "Âmbar",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sauvage Elixir (60ml / 100ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
+        "stores": "Dior Oficial, Sephora, Época Cosméticos",
+        "searchQuery": "Dior Sauvage Elixir 60ml comprar",
+        "note": "Referência olfativa para Elixir (Par Fun, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "sauvage-elixir"
+      },
+      "similares": [
+        {
+          "name": "Sauvage Elixir",
+          "brand": "Dior",
+          "similarityLabel": "Proposta especiado e amadeirado semelhante (87%)",
+          "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
+          "searchQuery": "Dior Sauvage Elixir 60ml comprar",
+          "description": "Compartilha notas de Canela, Noz-moscada, Cardamomo na proposta aromático especiado licoroso (Elixir (25%+)).",
+          "linkedPerfumeId": "sauvage-elixir"
+        },
+        {
+          "name": "Wild Elixir",
+          "brand": "Nuancielo",
+          "similarityLabel": "Proposta especiado e amadeirado semelhante (75%)",
+          "priceRange": "R$ 140 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Wild Elixir comprar",
+          "description": "Compartilha notas de Canela, Noz-moscada, Cardamomo na proposta amadeirado aromático (Elixir (22 a 30%)).",
+          "linkedPerfumeId": "nuancielo-wild-elixir"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Delos",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Delos comprar",
+          "description": "Compartilha notas de Canela, Toranja na proposta amadeirado especiado canela (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-delos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-strong-intense",
+    "name": "Strong Intense",
+    "brand": "Par Fun",
+    "line": "Par Fun Masculinos",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Amadeirado Toffee",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Masculinos (Oriental Amadeirado Toffee)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B85B2D",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Par Fun Masculinos com foco em doce e baunilha.",
+    "summary": "Strong Intense de Par Fun é uma fragrância oriental amadeirado toffee inspirada em Stronger With You Intensely (Giorgio Armani), com destaque para Pimenta Rosa, Zimbro, Toffee, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Encontros",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 96
+      },
+      {
+        "name": "baunilha",
+        "pct": 92
+      },
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 82
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Zimbro",
+        "Violeta"
+      ],
+      "coracao": [
+        "Toffee",
+        "Canela",
+        "Lavanda",
+        "Sálvia"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Fava Tonka",
+        "Âmbar",
+        "Camurça"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Emporio Armani Stronger With You Intensely (100ml)",
+        "brand": "Giorgio Armani",
+        "priceRange": "R$ 620 a R$ 790 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Stronger With You Intensely 100ml comprar",
+        "note": "Referência olfativa para Strong Intense (Par Fun, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "stronger-with-you-intensely"
+      },
+      "similares": [
+        {
+          "name": "Invictus Victory Eau de Parfum",
+          "brand": "Rabanne",
+          "similarityLabel": "Alta afinidade doce e baunilha (92%)",
+          "priceRange": "R$ 590 a R$ 770 (ref. BR)",
+          "searchQuery": "Rabanne Invictus Victory Eau de Parfum comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Baunilha na proposta oriental baunilha incenso (EDP Extreme (18 a 22%)).",
+          "linkedPerfumeId": "rabanne-invictus-victory-edp"
+        },
+        {
+          "name": "Stronger With You Intensely",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade doce e baunilha (94%)",
+          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
+          "searchQuery": "Stronger With You Intensely 100ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Violeta, Canela na proposta âmbar fougère especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "stronger-with-you-intensely"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Intense Night",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Azza Parfums Intense Night comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Violeta, Canela na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-intense-night"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-amalfi",
+    "name": "Amalfi",
+    "brand": "Par Fun",
+    "line": "Par Fun Nicho",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Aromático Mediterrâneo",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Nicho (Cítrico Aromático Mediterrâneo)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8CD1D6",
+    "bottleAccentHex": "#B89B72",
+    "bottleMeaning": "Identidade visual da linha Par Fun Nicho com foco em cítrico e aromático.",
+    "summary": "Amalfi de Par Fun é uma fragrância cítrico aromático mediterrâneo inspirada em Mandarino di Amalfi (Tom Ford), com destaque para Limão, Toranja, Flor de Laranjeira, Vetiver.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 96
+      },
+      {
+        "name": "aromático",
+        "pct": 86
+      },
+      {
+        "name": "fresco",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão",
+        "Toranja",
+        "Mandarina",
+        "Bergamota",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Coentro",
+        "Manjericão",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Âmbar",
+        "Almíscar",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tom Ford Mandarino di Amalfi (50ml, 100ml)",
+        "brand": "Tom Ford",
+        "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Tom Ford Mandarino di Amalfi comprar",
+        "note": "Referência olfativa para Amalfi (Par Fun, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "tf-mandarino-di-amalfi"
+      },
+      "similares": [
+        {
+          "name": "Mandarino di Amalfi",
+          "brand": "Tom Ford",
+          "similarityLabel": "Alta afinidade cítrico e aromático (97%)",
+          "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
+          "searchQuery": "Tom Ford Mandarino di Amalfi comprar",
+          "description": "Compartilha notas de Limão, Toranja, Hortelã na proposta cítrico aromático mediterrâneo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tf-mandarino-di-amalfi"
+        },
+        {
+          "name": "Néroli Colônia",
+          "brand": "Phebo",
+          "similarityLabel": "Alta afinidade cítrico e aromático (97%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Phebo Neroli Colonia comprar",
+          "description": "Compartilha notas de Limão, Bergamota, Flor de Laranjeira na proposta cítrico floral néroli (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "phebo-neroli"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dio Cologne",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Dio Cologne comprar",
+          "description": "Compartilha notas de Toranja, Bergamota, Almíscar na proposta cítrico almiscarado limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-dio-cologne"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-greenley",
+    "name": "Greenley",
+    "brand": "Par Fun",
+    "line": "Par Fun Nicho",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Aromático Maçã Verde",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Nicho (Cítrico Aromático Maçã Verde)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#5CA668",
+    "bottleAccentHex": "#2B5B34",
+    "bottleMeaning": "Identidade visual da linha Par Fun Nicho com foco em frutado e fresco.",
+    "summary": "Greenley de Par Fun é uma fragrância cítrico aromático maçã verde inspirada em Greenley (Parfums de Marly), com destaque para Maçã Verde, Bergamota da Calábria, Petitgrain, Musgo de Carvalho.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 92
+      },
+      {
+        "name": "fresco",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 80
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã Verde",
+        "Bergamota da Calábria",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Petitgrain",
+        "Cedro",
+        "Cashmeran",
+        "Violeta"
+      ],
+      "fundo": [
+        "Musgo de Carvalho",
+        "Almíscar",
+        "Amberwood"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Parfums de Marly Greenley (50ml, 100ml)",
+        "brand": "Parfums de Marly",
+        "priceRange": "R$ 1.890 a R$ 2.450 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Parfums de Marly Greenley comprar",
+        "note": "Referência olfativa para Greenley (Par Fun, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "pdm-greenley"
+      },
+      "similares": [
+        {
+          "name": "Greenley",
+          "brand": "Parfums de Marly",
+          "similarityLabel": "Alta afinidade frutado e fresco (97%)",
+          "priceRange": "R$ 1.890 a R$ 2.450 (ref. BR)",
+          "searchQuery": "Parfums de Marly Greenley comprar",
+          "description": "Compartilha notas de Maçã Verde, Bergamota da Calábria, Mandarina na proposta cítrico aromático maçã verde (EDP (15 a 20%)).",
+          "linkedPerfumeId": "pdm-greenley"
+        },
+        {
+          "name": "Tommy Eau de Toilette",
+          "brand": "Tommy Hilfiger",
+          "similarityLabel": "Alta afinidade frutado e fresco (97%)",
+          "priceRange": "R$ 260 a R$ 360",
+          "searchQuery": "Tommy Hilfiger Tommy Eau de Toilette comprar",
+          "description": "Compartilha notas de Maçã Verde, Bergamota da Calábria, Amberwood na proposta cítrico aromático (EDT (8 a 14%)).",
+          "linkedPerfumeId": "tommy-hilfiger-tommy-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Garda",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Garda comprar",
+          "description": "Compartilha notas de Maçã Verde, Cedro, Almíscar na proposta floral frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-garda"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-italica",
+    "name": "Itálica",
+    "brand": "Par Fun",
+    "line": "Par Fun Nicho",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Oriental Baunilha Amêndoa Toffee",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Nicho (Oriental Baunilha Amêndoa Toffee)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#A63A32",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Par Fun Nicho com foco em doce e baunilha.",
+    "summary": "Itálica de Par Fun é uma fragrância oriental baunilha amêndoa toffee inspirada em Italica (2021) (Xerjoff), com destaque para Amêndoa, Leite, Toffee, Sândalo.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 96
+      },
+      {
+        "name": "baunilha",
+        "pct": 92
+      },
+      {
+        "name": "atalcado",
+        "pct": 82
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Amêndoa",
+        "Leite",
+        "Açafrão"
+      ],
+      "coracao": [
+        "Toffee",
+        "Baunilha Bourbon"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Xerjoff Italica (2021) (50ml, 100ml)",
+        "brand": "Xerjoff",
+        "priceRange": "R$ 1.850 a R$ 2.350 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Xerjoff Italica (2021) comprar",
+        "note": "Referência olfativa para Itálica (Par Fun, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "xerjoff-italica"
+      },
+      "similares": [
+        {
+          "name": "Italica (2021)",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade doce e baunilha (97%)",
+          "priceRange": "R$ 1.850 a R$ 2.350 (ref. BR)",
+          "searchQuery": "Xerjoff Italica (2021) comprar",
+          "description": "Compartilha notas de Amêndoa, Leite, Açafrão na proposta oriental baunilha amêndoa leite toffee (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-italica"
+        },
+        {
+          "name": "212 Sexy Eau de Parfum",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade doce e baunilha (97%)",
+          "priceRange": "R$ 520 a R$ 680 (ref. BR)",
+          "searchQuery": "Carolina Herrera 212 Sexy Eau de Parfum comprar",
+          "description": "Compartilha notas de Baunilha Bourbon, Sândalo, Almíscar Branco na proposta oriental floral baunilha algodão-doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ch-212-sexy"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dã",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Da comprar",
+          "description": "Compartilha notas de Amêndoa, Baunilha Bourbon, Sândalo na proposta oriental baunilha amendoado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-da"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-leather",
+    "name": "Leather",
+    "brand": "Par Fun",
+    "line": "Par Fun Nicho",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Couro Floral Âmbar",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Nicho (Couro Floral Âmbar)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#252325",
+    "bottleAccentHex": "#181618",
+    "bottleMeaning": "Identidade visual da linha Par Fun Nicho com foco em amadeirado e âmbar.",
+    "summary": "Leather de Par Fun é uma fragrância couro floral âmbar inspirada em Ombré Leather (Tom Ford), com destaque para Cardamomo, Couro, Âmbar.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 92
+      },
+      {
+        "name": "âmbar",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 76
+      },
+      {
+        "name": "especiado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Couro",
+        "Jasmim Sambac"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Musgo",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tom Ford Ombré Leather Eau de Parfum (100ml)",
+        "brand": "Tom Ford",
+        "priceRange": "R$ 1.190 a R$ 1.520 (ref. BR)",
+        "stores": "Sephora, Iguatemi, Época Cosméticos",
+        "searchQuery": "Tom Ford Ombre Leather Eau de Parfum 100ml comprar",
+        "note": "Referência olfativa para Leather (Par Fun, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "tom-ford-ombre-leather"
+      },
+      "similares": [
+        {
+          "name": "Ombré Leather",
+          "brand": "Tom Ford",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (94%)",
+          "priceRange": "R$ 1.190 a R$ 1.520 (ref. BR)",
+          "searchQuery": "Tom Ford Ombre Leather Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Cardamomo, Couro, Jasmim Sambac na proposta couro floral especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tom-ford-ombre-leather"
+        },
+        {
+          "name": "Chance Hair Mist",
+          "brand": "Chanel",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (94%)",
+          "priceRange": "R$ 740 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Chanel Chance Hair Mist comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Âmbar, Patchouli na proposta chipre floral (Hair Mist (3 a 5%)).",
+          "linkedPerfumeId": "chanel-chance-hair-mist"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Elixir",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Elixir comprar",
+          "description": "Compartilha notas de Cardamomo, Âmbar, Patchouli na proposta aromático especiado intenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-elixir"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-lina",
+    "name": "Lina",
+    "brand": "Par Fun",
+    "line": "Par Fun Nicho",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Rosa Lichia",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Nicho (Floral Frutado Rosa Lichia)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3C5D2",
+    "bottleAccentHex": "#B88997",
+    "bottleMeaning": "Identidade visual da linha Par Fun Nicho com foco em frutado e fresco.",
+    "summary": "Lina de Par Fun é uma fragrância floral frutado rosa lichia inspirada em Delina (Parfums de Marly), com destaque para Lichia, Ruibarbo, Rosa Turca, Cashmeran.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Eventos",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 90
+      },
+      {
+        "name": "fresco",
+        "pct": 86
+      },
+      {
+        "name": "atalcado",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lichia",
+        "Ruibarbo",
+        "Bergamota",
+        "Noz-moscada"
+      ],
+      "coracao": [
+        "Rosa Turca",
+        "Peônia",
+        "Almíscar",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Cashmeran",
+        "Incenso",
+        "Cedro",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Parfums de Marly Delina Eau de Parfum (75ml)",
+        "brand": "Parfums de Marly",
+        "priceRange": "R$ 2.150 a R$ 2.650 (ref. BR)",
+        "stores": "Perfumarias de nicho selecionadas",
+        "searchQuery": "Parfums de Marly Delina 75ml comprar",
+        "note": "Referência olfativa para Lina (Par Fun, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "pdm-delina"
+      },
+      "similares": [
+        {
+          "name": "Miss  Blooming Bouquet Hair Mist",
+          "brand": "Dior",
+          "similarityLabel": "Proposta fresco e atalcado semelhante (81%)",
+          "priceRange": "R$ 620 a R$ 980 (ref. BR)",
+          "searchQuery": "Dior Miss Blooming Bouquet Hair Mist comprar",
+          "description": "Compartilha notas de Bergamota, Rosa Turca, Peônia na proposta floral (Hair Mist (3 a 5%)).",
+          "linkedPerfumeId": "dior-miss-dior-blooming-bouquet-hair-mist"
+        },
+        {
+          "name": "La Vie est Belle en Rose",
+          "brand": "Lancôme",
+          "similarityLabel": "Alta afinidade frutado e fresco (94%)",
+          "priceRange": "R$ 540 a R$ 880 (ref. BR)",
+          "searchQuery": "Lancome La Vie est Belle en Rose comprar",
+          "description": "Compartilha notas de Bergamota, Rosa Turca, Peônia na proposta floral frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-la-vie-est-belle-en-rose"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Iraklia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Iraklia comprar",
+          "description": "Compartilha notas de Baunilha na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-iraklia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-my-island",
+    "name": "My Island",
+    "brand": "Par Fun",
+    "line": "Par Fun Nicho",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Coco Rum Tropical",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Nicho (Cítrico Coco Rum Tropical)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E5F2F2",
+    "bottleAccentHex": "#B89B72",
+    "bottleMeaning": "Identidade visual da linha Par Fun Nicho com foco em cítrico e coco.",
+    "summary": "My Island de Par Fun é uma fragrância cítrico coco rum tropical inspirada em Virgin Island Water (Creed), com destaque para Coco, Lima, Gengibre, Rum Branco.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 94
+      },
+      {
+        "name": "coco",
+        "pct": 92
+      },
+      {
+        "name": "doce",
+        "pct": 84
+      },
+      {
+        "name": "fresco",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Coco",
+        "Lima",
+        "Bergamota Branca",
+        "Mandarina Siciliana"
+      ],
+      "coracao": [
+        "Gengibre",
+        "Ylang-Ylang",
+        "Jasmim Indiano",
+        "Hibisco"
+      ],
+      "fundo": [
+        "Rum Branco",
+        "Cana-de-Açúcar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Creed Virgin Island Water (50ml, 100ml)",
+        "brand": "Creed",
+        "priceRange": "R$ 2.390 a R$ 2.990 (ref. BR)",
+        "stores": "Lojas de nicho e importadoras oficiais",
+        "searchQuery": "Creed Virgin Island Water comprar",
+        "note": "Referência olfativa para My Island (Par Fun, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "creed-virgin-island-water"
+      },
+      "similares": [
+        {
+          "name": "Virgin Island Water",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade cítrico e coco (97%)",
+          "priceRange": "R$ 2.390 a R$ 2.990 (ref. BR)",
+          "searchQuery": "Creed Virgin Island Water comprar",
+          "description": "Compartilha notas de Coco, Lima, Bergamota Branca na proposta cítrico coco rum tropical (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-virgin-island-water"
+        },
+        {
+          "name": "Malibu - Party in the Bay",
+          "brand": "Simone Andreoli",
+          "similarityLabel": "Alta afinidade cítrico e coco (96%)",
+          "priceRange": "R$ 950 a R$ 1.290 (ref. BR)",
+          "searchQuery": "Simone Andreoli Malibu - Party in the Bay comprar",
+          "description": "Compartilha notas de Coco, Lima, Cana-de-Açúcar na proposta cítrico coco rum tropical (EDP (15 a 20%)).",
+          "linkedPerfumeId": "simone-andreoli-malibu"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dio Cologne",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Dio Cologne comprar",
+          "description": "Compartilha notas de Bergamota Branca, Almíscar na proposta cítrico almiscarado limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-dio-cologne"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-orquidea-negra",
+    "name": "Orquídea Negra",
+    "brand": "Par Fun",
+    "line": "Par Fun Nicho",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Oriental Floral Especiado",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Nicho (Oriental Floral Especiado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#241F21",
+    "bottleAccentHex": "#C7A46B",
+    "bottleMeaning": "Identidade visual da linha Par Fun Nicho com foco em doce e especiado.",
+    "summary": "Orquídea Negra de Par Fun é uma fragrância oriental floral especiado inspirada em Black Orchid (Tom Ford), com destaque para Trufa, Gardênia, Orquídea, Chocolate Mexicano.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Eventos",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 82
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Trufa",
+        "Gardênia",
+        "Groselha Preta",
+        "Ylang-Ylang"
+      ],
+      "coracao": [
+        "Orquídea",
+        "Especiarias",
+        "Lótus"
+      ],
+      "fundo": [
+        "Chocolate Mexicano",
+        "Patchouli",
+        "Baunilha",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tom Ford Black Orchid Eau de Parfum (100ml)",
+        "brand": "Tom Ford",
+        "priceRange": "R$ 1.150 a R$ 1.490 (ref. BR)",
+        "stores": "Sephora, Iguatemi, Época Cosméticos",
+        "searchQuery": "Tom Ford Black Orchid Eau de Parfum 100ml comprar",
+        "note": "Referência olfativa para Orquídea Negra (Par Fun, faixa de R$ 125 a R$ 155 (ref. BR)).",
+        "linkedPerfumeId": "tom-ford-black-orchid"
+      },
+      "similares": [
+        {
+          "name": "Black Orchid Perfume Lalique Edition",
+          "brand": "Tom Ford",
+          "similarityLabel": "Alta afinidade doce e especiado (90%)",
+          "priceRange": "R$ 1.450 a R$ 2.450 (ref. BR)",
+          "searchQuery": "Tom Ford Black Orchid Perfume Lalique Edition comprar",
+          "description": "Compartilha notas de Gardênia, Ylang-Ylang, Orquídea na proposta oriental floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tom-ford-black-orchid-perfume-lalique-edition"
+        },
+        {
+          "name": "Terroir Nº 161",
+          "brand": "Avatim",
+          "similarityLabel": "Alta afinidade doce e especiado (93%)",
+          "priceRange": "R$ 320 a R$ 390 (ref. BR)",
+          "searchQuery": "Avatim Terroir N 161 Deo Parfum comprar",
+          "description": "Compartilha notas de Especiarias, Patchouli na proposta oriental especiado resinoso (Deo Parfum (18 a 22%)).",
+          "linkedPerfumeId": "avatim-terroir-161"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Especiarias na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        }
+      ]
+    }
+  },
+  {
+    "id": "parfun-spicy",
+    "name": "Spicy",
+    "brand": "Par Fun",
+    "line": "Par Fun Nicho",
+    "imageUrl": "",
+    "category": "Inspirado",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Especiado Tabaco",
+    "perfumer": "Perfumaria Par Fun",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Par Fun Nicho (Amadeirado Especiado Tabaco)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#6F1C22",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Par Fun Nicho com foco em especiado e doce.",
+    "summary": "Spicy de Par Fun é uma fragrância amadeirado especiado tabaco inspirada em Red Tobacco (Mancera), com destaque para Canela, Oud, Patchouli, Tabaco.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 96
+      },
+      {
+        "name": "doce",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 82
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Canela",
+        "Oud",
+        "Incenso",
+        "Açafrão",
+        "Noz-moscada",
+        "Pera"
+      ],
+      "coracao": [
+        "Patchouli",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Tabaco",
+        "Baunilha de Madagascar",
+        "Âmbar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mancera Red Tobacco (50ml, 100ml)",
+        "brand": "Mancera",
+        "priceRange": "R$ 890 a R$ 1.190 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Mancera Red Tobacco comprar",
+        "note": "Referência olfativa para Spicy (Par Fun, faixa de R$ 129 a R$ 159 (ref. BR)).",
+        "linkedPerfumeId": "mancera-red-tobacco"
+      },
+      "similares": [
+        {
+          "name": "Red Tobacco",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade especiado e doce (97%)",
+          "priceRange": "R$ 890 a R$ 1.190 (ref. BR)",
+          "searchQuery": "Mancera Red Tobacco comprar",
+          "description": "Compartilha notas de Canela, Oud, Incenso na proposta amadeirado especiado tabaco canela (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-red-tobacco"
+        },
+        {
+          "name": "Club 6 Intenso",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade especiado e doce (89%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Eudora Club 6 Intenso 95ml comprar",
+          "description": "Compartilha notas de Canela, Açafrão, Noz-moscada na proposta amadeirado especiado oriental (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "eudora-club-6-intenso"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Delos",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Delos comprar",
+          "description": "Compartilha notas de Canela, Açafrão, Tabaco na proposta amadeirado especiado canela (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-delos"
+        }
+      ]
+    }
+  }
+]

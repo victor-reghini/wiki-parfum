@@ -1,6 +1,6 @@
 import type { Perfume } from '../../domain/entities/Perfume';
 import type { IPerfumeRepository } from '../../domain/repositories/PerfumeRepository';
-import { ensureCatalogSimilares } from '../../domain/services/similarPerfumesResolver';
+import { ensureCatalogRecommendations } from '../../domain/services/similarPerfumesResolver';
 import { getFirebaseFirestore, getFirebaseStorage } from '../firebase/firebaseClient';
 import {
   buildFirebaseStoragePublicUrl,
@@ -24,8 +24,8 @@ export interface CatalogBundleCache {
   write(perfumes: readonly Perfume[]): Promise<void>;
 }
 
-const CATALOG_CACHE_NAME = 'wiki-parfum-catalog-v2';
-const LEGACY_CACHE_NAMES = ['wiki-parfum-catalog-v1'] as const;
+const CATALOG_CACHE_NAME = 'wiki-parfum-catalog-v3';
+const LEGACY_CACHE_NAMES = ['wiki-parfum-catalog-v1', 'wiki-parfum-catalog-v2'] as const;
 const CATALOG_FRESH_TTL_MS = 5 * 60 * 1000;
 const CATALOG_MAX_STALE_MS = 7 * 24 * 60 * 60 * 1000;
 const CACHED_AT_HEADER = 'X-Cached-At';
@@ -215,7 +215,7 @@ export class FirebasePerfumeRepository implements IPerfumeRepository {
       try {
         const freshBundle = await this.dataSource.fetchCatalogBundle();
         if (freshBundle && freshBundle.length > 0) {
-          const normalized = ensureCatalogSimilares(freshBundle);
+          const normalized = ensureCatalogRecommendations(freshBundle);
           this.cachedPerfumes = normalized;
           this.notifyListeners(normalized);
           await this.bundleCache.write(normalized);
@@ -233,7 +233,7 @@ export class FirebasePerfumeRepository implements IPerfumeRepository {
   private async resolveCatalog(): Promise<readonly Perfume[]> {
     const cached = await this.bundleCache.read();
     if (cached && cached.perfumes.length > 0) {
-      const normalized = ensureCatalogSimilares(cached.perfumes);
+      const normalized = ensureCatalogRecommendations(cached.perfumes);
       this.cachedPerfumes = normalized;
       if (!cached.isFresh) {
         void this.refreshBundleInBackground();
@@ -244,7 +244,7 @@ export class FirebasePerfumeRepository implements IPerfumeRepository {
     try {
       const bundle = await this.dataSource.fetchCatalogBundle();
       if (bundle && bundle.length > 0) {
-        const normalized = ensureCatalogSimilares(bundle);
+        const normalized = ensureCatalogRecommendations(bundle);
         this.cachedPerfumes = normalized;
         void this.bundleCache.write(normalized);
         return normalized;
@@ -256,7 +256,7 @@ export class FirebasePerfumeRepository implements IPerfumeRepository {
     try {
       const firestoreItems = await this.dataSource.fetchAllFromFirestore();
       if (firestoreItems.length > 0) {
-        const normalized = ensureCatalogSimilares(firestoreItems);
+        const normalized = ensureCatalogRecommendations(firestoreItems);
         this.cachedPerfumes = normalized;
         void this.bundleCache.write(normalized);
         return normalized;
@@ -265,7 +265,7 @@ export class FirebasePerfumeRepository implements IPerfumeRepository {
       // Fallback to bundled static catalog when offline or unreachable.
     }
 
-    const fallback = ensureCatalogSimilares(await this.loadFallbackCatalog());
+    const fallback = ensureCatalogRecommendations(await this.loadFallbackCatalog());
     this.cachedPerfumes = fallback;
     return fallback;
   }

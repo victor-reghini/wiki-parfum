@@ -1,11 +1,13 @@
 import { mkdir, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import type { Perfume } from '../src/domain/entities/Perfume';
 import { normalizeNoteText } from '../src/domain/services/noteFilterUtils';
-import { enrichCatalogWithSimilares } from '../src/domain/services/similarPerfumesResolver';
+import { enrichCatalogRecommendations } from '../src/domain/services/similarPerfumesResolver';
 import { PERFUMES_CATALOG } from '../src/infrastructure/data/perfumesCatalog';
 
 const MIN_SIMILARES = 2;
+const MIN_INSPIRADOS = 1;
 const BRAND_FILE_THRESHOLD = 15;
 const CATALOG_ROOT_DIR = path.resolve(process.cwd(), 'src/infrastructure/data/catalog');
 
@@ -39,6 +41,36 @@ function sortPerfumesDeterministically(items: readonly Perfume[]): Perfume[] {
   });
 }
 
+function validateRecommendationList(
+  perfume: Perfume,
+  ids: ReadonlySet<string>,
+  items: Perfume['buyingGuide']['similares'],
+  label: 'similar' | 'inspirado',
+): Set<string> {
+  const linkedIds = new Set<string>();
+
+  for (const item of items) {
+    if (item.linkedPerfumeId) {
+      if (item.linkedPerfumeId === perfume.id) {
+        throw new Error(`Auto-referência em ${label} de ${perfume.id}`);
+      }
+      if (!ids.has(item.linkedPerfumeId)) {
+        throw new Error(
+          `${label} ${item.linkedPerfumeId} referenciado por ${perfume.id} não existe no catálogo.`,
+        );
+      }
+      linkedIds.add(item.linkedPerfumeId);
+    } else if (
+      normalizeNoteText(item.brand) === normalizeNoteText(perfume.brand) &&
+      normalizeNoteText(item.name).includes(normalizeNoteText(perfume.name))
+    ) {
+      throw new Error(`Auto-referência sem link em ${label} de ${perfume.id}: ${item.name}`);
+    }
+  }
+
+  return linkedIds;
+}
+
 function validateCatalog(perfumes: readonly Perfume[]): void {
   const ids = new Set<string>();
   for (const perfume of perfumes) {
@@ -54,22 +86,41 @@ function validateCatalog(perfumes: readonly Perfume[]): void {
         `Perfume ${perfume.id} possui apenas ${perfume.buyingGuide.similares.length} similares (mínimo ${MIN_SIMILARES}).`,
       );
     }
+    if (perfume.buyingGuide.inspirados.length < MIN_INSPIRADOS) {
+      throw new Error(
+        `Perfume ${perfume.id} possui apenas ${perfume.buyingGuide.inspirados.length} inspirados (mínimo ${MIN_INSPIRADOS}).`,
+      );
+    }
 
-    for (const sim of perfume.buyingGuide.similares) {
-      if (sim.linkedPerfumeId) {
-        if (sim.linkedPerfumeId === perfume.id) {
-          throw new Error(`Auto-referência em similar de ${perfume.id}`);
-        }
-        if (!ids.has(sim.linkedPerfumeId)) {
-          throw new Error(
-            `Similar ${sim.linkedPerfumeId} referenciado por ${perfume.id} não existe no catálogo.`,
-          );
-        }
-      } else if (
-        normalizeNoteText(sim.brand) === normalizeNoteText(perfume.brand) &&
-        normalizeNoteText(sim.name).includes(normalizeNoteText(perfume.name))
-      ) {
-        throw new Error(`Auto-referência sem link em similar de ${perfume.id}: ${sim.name}`);
+    if (perfume.buyingGuide.original.linkedPerfumeId) {
+      if (perfume.buyingGuide.original.linkedPerfumeId === perfume.id) {
+        throw new Error(`Auto-referência em original.linkedPerfumeId de ${perfume.id}`);
+      }
+      if (!ids.has(perfume.buyingGuide.original.linkedPerfumeId)) {
+        throw new Error(
+          `Original ${perfume.buyingGuide.original.linkedPerfumeId} referenciado por ${perfume.id} não existe no catálogo.`,
+        );
+      }
+    }
+
+    const similarLinks = validateRecommendationList(
+      perfume,
+      ids,
+      perfume.buyingGuide.similares,
+      'similar',
+    );
+    const inspiredLinks = validateRecommendationList(
+      perfume,
+      ids,
+      perfume.buyingGuide.inspirados,
+      'inspirado',
+    );
+
+    for (const linkedId of inspiredLinks) {
+      if (similarLinks.has(linkedId)) {
+        throw new Error(
+          `Sobreposição de vínculo ${linkedId} entre similares e inspirados em ${perfume.id}.`,
+        );
       }
     }
   }
@@ -138,8 +189,13 @@ async function cleanStaleFiles(dir: string, expectedFiles: Set<string>): Promise
   }
 }
 
-async function main(): Promise<void> {
-  const enriched = enrichCatalogWithSimilares(PERFUMES_CATALOG, MIN_SIMILARES);
+export async function syncCatalogPerfumes(
+  basePerfumes: readonly Perfume[] = PERFUMES_CATALOG,
+): Promise<readonly Perfume[]> {
+  const enriched = enrichCatalogRecommendations(basePerfumes, {
+    minSimilares: MIN_SIMILARES,
+    minInspirados: MIN_INSPIRADOS,
+  });
   validateCatalog(enriched);
 
   const partitions = partitionByOriginAndBrand(enriched);
@@ -195,9 +251,20 @@ ${spreads}
   console.log(
     `- Perfumes com < ${MIN_SIMILARES} similares: ${enriched.filter((p) => p.buyingGuide.similares.length < MIN_SIMILARES).length}`,
   );
+  console.log(
+    `- Perfumes com < ${MIN_INSPIRADOS} inspirados: ${enriched.filter((p) => p.buyingGuide.inspirados.length < MIN_INSPIRADOS).length}`,
+  );
+
+  return enriched;
 }
 
-main().catch((error: unknown) => {
-  console.error('Falha ao sincronizar catálogo:', error);
-  process.exitCode = 1;
-});
+const isEntryPoint =
+  Boolean(process.argv[1]) &&
+  import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+
+if (isEntryPoint) {
+  syncCatalogPerfumes().catch((error: unknown) => {
+    console.error('Falha ao sincronizar catálogo:', error);
+    process.exitCode = 1;
+  });
+}

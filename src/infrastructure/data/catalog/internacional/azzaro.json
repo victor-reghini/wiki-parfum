@@ -1,5 +1,136 @@
 [
   {
+    "id": "azzaro-pour-homme-edt",
+    "name": "Azzaro Pour Homme Eau de Toilette",
+    "brand": "Azzaro",
+    "line": "Azzaro Pour Homme",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml, 200ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Fougère Aromático",
+    "perfumer": "Gérard Anthony, Martin Heiddenreich, Richard Wirtz",
+    "year": 1978,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Azzaro Pour Homme (Fougère Aromático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C97A2B",
+    "bottleAccentHex": "#7A3E0A",
+    "bottleMeaning": "Identidade visual da linha Azzaro Pour Homme com foco em aromático e lavanda.",
+    "summary": "Azzaro Pour Homme Eau de Toilette de Azzaro traz perfil fougère aromático com notas de Lavanda, Anis, Vetiver, Musgo de Carvalho.",
+    "occasions": [
+      "Clássico atemporal",
+      "Escritório",
+      "Noite"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 70,
+      "outono": 68,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 32
+      },
+      {
+        "name": "lavanda",
+        "pct": 24
+      },
+      {
+        "name": "amadeirado",
+        "pct": 24
+      },
+      {
+        "name": "especiado",
+        "pct": 20
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Anis",
+        "Limão",
+        "Alcaravia",
+        "Manjericão",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Vetiver",
+        "Patchouli",
+        "Sândalo",
+        "Cardamomo",
+        "Cedro"
+      ],
+      "fundo": [
+        "Musgo de Carvalho",
+        "Couro",
+        "Âmbar",
+        "Musk",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Azzaro Azzaro Pour Homme Eau de Toilette (100ml, 200ml)",
+        "brand": "Azzaro",
+        "priceRange": "R$ 320 a R$ 450",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Azzaro Azzaro Pour Homme Eau de Toilette comprar",
+        "note": "Versão oficial EDT (8 a 14%) dentro da linha Azzaro Pour Homme de Azzaro."
+      },
+      "similares": [
+        {
+          "name": "Aire Connection",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade aromático e lavanda (93%)",
+          "priceRange": "R$ 49 a R$ 139 (ref. BR)",
+          "searchQuery": "Jequiti Aire Connection comprar",
+          "description": "Compartilha notas de Lavanda, Sândalo, Cedro na proposta aromático fougère (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "jequiti-aire-connection"
+        },
+        {
+          "name": "Eudora H Desodorante Colônia",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade aromático e lavanda (97%)",
+          "priceRange": "R$ 134 a R$ 159 (ref. BR)",
+          "searchQuery": "Eudora Eudora H Desodorante Colonia comprar",
+          "description": "Compartilha notas de Lavanda, Limão, Bergamota na proposta fougère especiado gengibre cardamomo (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-h-colonia"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Helix Man",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Helix Man comprar",
+          "description": "Compartilha notas de Lavanda, Vetiver, Patchouli na proposta aromático especiado intenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-helix-man"
+        },
+        {
+          "name": "Ark of Gold",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Ark of Gold comprar",
+          "description": "Compartilha notas de Lavanda, Bergamota, Cedro na proposta amadeirado aromático pralinê (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-ark-of-gold"
+        }
+      ]
+    }
+  },
+  {
     "id": "azzaro-chrome-edt",
     "name": "Azzaro Chrome",
     "brand": "Azzaro",
@@ -122,6 +253,15 @@
           "searchQuery": "Natura Kaiak Classico comprar",
           "description": "Alternativa cotidiana brasileira com foco cítrico-aromático refrescante.",
           "linkedPerfumeId": "kaiak-classico"
+        },
+        {
+          "name": "N047",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N047 comprar",
+          "description": "Compartilha notas de Limão, Bergamota, Alecrim na proposta aromático aquático cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n047"
         }
       ]
     }
@@ -229,7 +369,26 @@
           "linkedPerfumeId": "af-beauty-jair-bolsonaro"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "N047",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N047 comprar",
+          "description": "Compartilha notas de Notas Marinhas na proposta aromático aquático cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n047"
+        },
+        {
+          "name": "Bacco",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Bacco comprar",
+          "description": "Compartilha notas de Mandarina Verde, Notas Marinhas, Âmbar na proposta amadeirado especiado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-bacco"
+        }
+      ]
     }
   },
   {
@@ -339,7 +498,143 @@
           "linkedPerfumeId": "yves-saint-laurent-lhomme-cologne-bleue"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Toranja, Hortelã, Vetiver na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        },
+        {
+          "name": "Dark Water",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 155 a R$ 180",
+          "searchQuery": "In The Box Perfumes Dark Water comprar",
+          "description": "Compartilha notas de Notas Marinhas na proposta aromático aquático incensado (EDP (18%)).",
+          "linkedPerfumeId": "dark-water-itb"
+        }
+      ]
+    }
+  },
+  {
+    "id": "azzaro-silver-black-edt",
+    "name": "Silver Black Eau de Toilette",
+    "brand": "Azzaro",
+    "line": "Silver Black",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático",
+    "perfumer": "Françoise Caron",
+    "year": 2005,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Silver Black (Amadeirado Aromático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#636870",
+    "bottleAccentHex": "#2E3238",
+    "bottleMeaning": "Identidade visual da linha Silver Black com foco em aromático e amadeirado.",
+    "summary": "Silver Black Eau de Toilette de Azzaro traz perfil amadeirado aromático com notas de Lima, Maçã, Coentro, Vetiver.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Dia a dia"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 70,
+      "outono": 68,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 30
+      },
+      {
+        "name": "amadeirado",
+        "pct": 28
+      },
+      {
+        "name": "cítrico",
+        "pct": 22
+      },
+      {
+        "name": "especiado",
+        "pct": 20
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lima",
+        "Maçã",
+        "Bergamota",
+        "Anis"
+      ],
+      "coracao": [
+        "Coentro",
+        "Zimbro",
+        "Cardamomo"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Sândalo",
+        "Almíscar Branco",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Azzaro Silver Black Eau de Toilette (100ml)",
+        "brand": "Azzaro",
+        "priceRange": "R$ 260 a R$ 350",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Azzaro Silver Black Eau de Toilette comprar",
+        "note": "Versão oficial EDT (8 a 14%) dentro da linha Silver Black de Azzaro."
+      },
+      "similares": [
+        {
+          "name": "Essences 29",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade aromático e amadeirado (94%)",
+          "priceRange": "R$ 140 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Essences 29 comprar",
+          "description": "Compartilha notas de Bergamota, Anis, Cardamomo na proposta aromático contemporâneo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-essences-29"
+        },
+        {
+          "name": "Natura Homem Clássico Desodorante Colônia",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade aromático e amadeirado (97%)",
+          "priceRange": "R$ 169 a R$ 199 (ref. BR)",
+          "searchQuery": "Natura Natura Homem Classico Desodorante Colonia comprar",
+          "description": "Compartilha notas de Maçã, Bergamota, Sândalo na proposta amadeirado aromático especiado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-homem-classico"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Vetiver, Sândalo, Patchouli na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        }
+      ]
     }
   },
   {
@@ -450,7 +745,26 @@
           "linkedPerfumeId": "eudora-club-6-exclusive"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Apolo",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Apolo comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo na proposta aromático fougère maçã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-apolo"
+        },
+        {
+          "name": "Real King",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Real King comprar",
+          "description": "Compartilha notas de Bergamota na proposta chipre frutado esfumaçado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-real-king"
+        }
+      ]
     }
   },
   {
@@ -565,6 +879,15 @@
           "searchQuery": "Jean Paul Gaultier Le Male Elixir comprar",
           "description": "Troca o cardamomo por lavanda, mel e fava tonka ainda mais licorosa.",
           "linkedPerfumeId": "le-male-elixir"
+        },
+        {
+          "name": "Gold Nuancielo",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 149 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Gold Nuancielo comprar",
+          "description": "Compartilha notas de Madeira Ambarada, Madeiras Quentes na proposta especiado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-gold"
         }
       ]
     }
@@ -672,7 +995,26 @@
           "linkedPerfumeId": "armaf-hunter-intense"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Ark of Gold",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Ark of Gold comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda na proposta amadeirado aromático pralinê (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-ark-of-gold"
+        },
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Segue a mesma proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        }
+      ]
     }
   },
   {
@@ -772,7 +1114,26 @@
           "linkedPerfumeId": "chanel-allure-homme-edt"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Asad Bourbon",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo direto (90% afim)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Asad Bourbon comprar",
+          "description": "Compartilha notas de Baunilha Bourbon na proposta oriental especiado cacau baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-asad-bourbon"
+        },
+        {
+          "name": "Amber Oud Tobacco Edition",
+          "brand": "Al Haramain",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 330 a R$ 430 (ref. BR)",
+          "searchQuery": "Al Haramain Amber Oud Tobacco Edition comprar",
+          "description": "Compartilha notas de Gengibre, Notas Amadeiradas, Baunilha Bourbon na proposta oriental especiado tabaco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-haramain-amber-oud-tobacco"
+        }
+      ]
     }
   },
   {
@@ -887,7 +1248,26 @@
           "linkedPerfumeId": "eudora-club-6-intenso"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Couro na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        },
+        {
+          "name": "Octano",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo Octano comprar",
+          "description": "Compartilha notas de Canela, Mandarina, Couro na proposta amadeirado especiado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-octano"
+        }
+      ]
     }
   },
   {
@@ -984,7 +1364,26 @@
           "linkedPerfumeId": "ysl-y-edp-intense"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Vetiver na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        },
+        {
+          "name": "Sultan Al Lail",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
+          "searchQuery": "Al Wataniah Sultan Al Lail comprar",
+          "description": "Compartilha notas de Bagas de Zimbro, Vetiver na proposta aromático especiado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-sultan-al-lail"
+        }
+      ]
     }
   },
   {
@@ -1097,7 +1496,26 @@
           "linkedPerfumeId": "dolce-gabbana-light-blue-discover-vulcano-pour-homme"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Limão, Gengibre, Hortelã na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        },
+        {
+          "name": "N015",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N015 comprar",
+          "description": "Compartilha notas de Limão, Gengibre, Hortelã na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n015"
+        }
+      ]
     }
   },
   {
@@ -1210,7 +1628,26 @@
           "linkedPerfumeId": "ysl-y-edp-intense"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Helix Man",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Helix Man comprar",
+          "description": "Compartilha notas de Lavanda, Cardamomo, Madeira de Âmbar na proposta aromático especiado intenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-helix-man"
+        },
+        {
+          "name": "Shekinah",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Shekinah comprar",
+          "description": "Compartilha notas de Lavanda na proposta amadeirado especiado oud (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-shekinah"
+        }
+      ]
     }
   },
   {
@@ -1321,7 +1758,26 @@
           "linkedPerfumeId": "avon-far-away-exotic"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "N031",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N031 comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Pimenta Rosa, Vetiver do Haiti na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n031"
+        },
+        {
+          "name": "Black Coutore",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Black Coutore comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Pimenta Rosa, Patchouli na proposta oriental baunilha café (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-black-coutore"
+        }
+      ]
     }
   },
   {
@@ -1427,7 +1883,26 @@
           "linkedPerfumeId": "good-girl-blush-elixir"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Sweet",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Sweet comprar",
+          "description": "Compartilha notas de Patchouli na proposta oriental floral mel cereja (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-sweet"
+        },
+        {
+          "name": "Bad Girl",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Bad Girl comprar",
+          "description": "Segue a mesma proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-bad-girl"
+        }
+      ]
     }
   },
   {
@@ -1535,7 +2010,26 @@
           "linkedPerfumeId": "dg-limperatrice-3"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Fairy",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 160 a R$ 210",
+          "searchQuery": "Nuancielo Fairy comprar",
+          "description": "Segue a mesma proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-fairy"
+        },
+        {
+          "name": "Garda",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Garda comprar",
+          "description": "Segue a mesma proposta floral frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-garda"
+        }
+      ]
     }
   },
   {
@@ -1636,7 +2130,26 @@
           "linkedPerfumeId": "versace-eros-energy"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Absolu Premium",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 139 a R$ 175 (ref. BR)",
+          "searchQuery": "Azza Parfums Absolu Premium comprar",
+          "description": "Compartilha notas de Gengibre, Patchouli na proposta amadeirado frutado especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-absolu-premium"
+        },
+        {
+          "name": "Lussac",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 105 a R$ 159",
+          "searchQuery": "Thera Cosmeticos Lussac comprar",
+          "description": "Compartilha notas de Gengibre na proposta oriental amadeirado cítrico (EDP (15 a 18%)).",
+          "linkedPerfumeId": "thera-lussac"
+        }
+      ]
     }
   }
 ]

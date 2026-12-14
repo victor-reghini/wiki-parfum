@@ -109,8 +109,8 @@ describe('Wiki Parfum interactive flows', () => {
     ).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: 'Inspirados' }));
-    expect(screen.getByText('Tropical Drink')).toBeTruthy();
-    expect(screen.getByText('Dark Water')).toBeTruthy();
+    expect(screen.getByText('9 AM Dive')).toBeTruthy();
+    expect(screen.getByText('9 PM')).toBeTruthy();
     expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
 
     await user.click(screen.getByRole('button', { name: 'Todos' }));
@@ -197,7 +197,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.getByText(/bloqueia raios UV/i)).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: 'Filtrar Inspirados no catálogo' }));
-    expect(await screen.findByText('Tropical Drink')).toBeTruthy();
+    expect(await screen.findByText('9 AM Dive')).toBeTruthy();
 
     const mobileNav = screen.getByRole('navigation', { name: 'Navegação mobile' });
     await user.click(within(mobileNav).getByRole('button', { name: 'Guia' }));

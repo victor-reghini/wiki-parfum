@@ -1074,7 +1074,17 @@
           "linkedPerfumeId": "lattafa-fakhar-rose"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Cher",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Cher comprar",
+          "description": "Compartilha notas de Romã, Orquídea, Âmbar na proposta oriental floral romã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cher"
+        }
+      ]
     }
   },
   {
@@ -1183,7 +1193,17 @@
           "linkedPerfumeId": "jequiti-eliana-glamour"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Almíscar (Musk) na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
     }
   },
   {
@@ -2751,6 +2771,15 @@
           "searchQuery": "Avatim Terroir 161 comprar",
           "description": "Aprofunda olíbano, cacau, oud branco e cabreúva.",
           "linkedPerfumeId": "avatim-terroir-161"
+        },
+        {
+          "name": "Giocattolo",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Giocattolo comprar",
+          "description": "Compartilha notas de Sândalo, Ambergris na proposta amadeirado especiado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-giocattolo"
         }
       ]
     }
@@ -2871,6 +2900,128 @@
           "searchQuery": "Avatim Terroir 02 comprar",
           "description": "Mais resinoso e ambarado com açafrão, mirra e tâmara.",
           "linkedPerfumeId": "avatim-terroir-02"
+        },
+        {
+          "name": "Amalfi",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Amalfi comprar",
+          "description": "Compartilha notas de Mandarina Verde na proposta cítrico aromático mediterrâneo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-amalfi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avatim-terroir-08",
+    "name": "Terroir Nº 08 Deo Colônia",
+    "brand": "Avatim",
+    "line": "Terroir",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Amadeirado",
+    "perfumer": "Perfumaria Avatim",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Terroir (Cítrico Amadeirado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#DCE3BD",
+    "bottleAccentHex": "#6F7D43",
+    "bottleMeaning": "Identidade visual da linha Terroir com foco em cítrico e aromático.",
+    "summary": "Terroir Nº 08 Deo Colônia de Avatim traz perfil cítrico amadeirado com notas de Limão Siciliano, Bergamota, Chá Branco, Cedro.",
+    "occasions": [
+      "Dia",
+      "Trabalho",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 34
+      },
+      {
+        "name": "aromático",
+        "pct": 26
+      },
+      {
+        "name": "amadeirado",
+        "pct": 24
+      },
+      {
+        "name": "fresco",
+        "pct": 16
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Bergamota",
+        "Alecrim"
+      ],
+      "coracao": [
+        "Chá Branco",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Cedro",
+        "Vetiver",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avatim Terroir Nº 08 Deo Colônia (100ml)",
+        "brand": "Avatim",
+        "priceRange": "R$ 140 a R$ 175",
+        "stores": "Loja oficial Avatim e perfumarias nacionais",
+        "searchQuery": "Avatim Terroir Nº 08 Deo Colonia comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Terroir de Avatim."
+      },
+      "similares": [
+        {
+          "name": "L'Eau d'Issey Pour Homme",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Proposta cítrico e aromático semelhante (87%)",
+          "priceRange": "R$ 420 a R$ 590 (ref. BR)",
+          "searchQuery": "Issey Miyake L'Eau d'Issey Pour Homme comprar",
+          "description": "Compartilha notas de Limão Siciliano, Bergamota, Gerânio na proposta amadeirado aquático cítrico (EDT (8 a 14%)).",
+          "linkedPerfumeId": "issey-miyake-leau-dissey-pour-homme"
+        },
+        {
+          "name": "Sedley Eau de Parfum",
+          "brand": "Parfums de Marly",
+          "similarityLabel": "Alta afinidade cítrico e aromático (90%)",
+          "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
+          "searchQuery": "Parfums de Marly Sedley Eau de Parfum comprar",
+          "description": "Compartilha notas de Limão Siciliano, Bergamota, Alecrim na proposta amadeirado aromático hortelã limão (EDP (15 a 20%)).",
+          "linkedPerfumeId": "pdm-sedley-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Áquila",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Aquila comprar",
+          "description": "Compartilha notas de Limão Siciliano, Bergamota, Gerânio na proposta amadeirado aquático yuzu (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-aquila"
         }
       ]
     }
@@ -2988,6 +3139,15 @@
           "searchQuery": "Avatim Terroir 161 comprar",
           "description": "Troca o figo por olíbano, cacau e cabreúva.",
           "linkedPerfumeId": "avatim-terroir-161"
+        },
+        {
+          "name": "Toscano Leather",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (94%)",
+          "priceRange": "R$ 189 a R$ 259 (ref. BR)",
+          "searchQuery": "Maison Alhambra Toscano Leather comprar",
+          "description": "Compartilha notas de Camurça na proposta couro framboesa açafrão (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-toscano-leather"
         }
       ]
     }
@@ -3107,6 +3267,15 @@
           "searchQuery": "Avatim Bakari Deo Parfum comprar",
           "description": "Mais fresco na saída com bergamota e sal marinho.",
           "linkedPerfumeId": "avatim-bakari"
+        },
+        {
+          "name": "Orquídea Negra",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (93%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Orquidea Negra comprar",
+          "description": "Compartilha notas de Especiarias, Patchouli na proposta oriental floral especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-orquidea-negra"
         }
       ]
     }

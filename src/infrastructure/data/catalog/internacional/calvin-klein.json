@@ -1,5 +1,231 @@
 [
   {
+    "id": "ck-in2u-her-edt",
+    "name": "CK IN2U Her Eau de Toilette",
+    "brand": "Calvin Klein",
+    "line": "CK IN2U",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml, 150ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral",
+    "perfumer": "Bruno Jovanovic, Jean-Marc Chaillan, Loc Dong, Carlos Benaïm",
+    "year": 2007,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco CK IN2U (Oriental Floral)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3E5AB",
+    "bottleAccentHex": "#A69244",
+    "bottleMeaning": "Identidade visual da linha CK IN2U com foco em cítrico e baunilha.",
+    "summary": "CK IN2U Her Eau de Toilette de Calvin Klein traz perfil oriental floral com notas de Grapefruit Rosa, Bergamota Siciliana, Cacto, Baunilha.",
+    "occasions": [
+      "Dia a dia",
+      "Verão",
+      "Faculdade"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 32
+      },
+      {
+        "name": "baunilha",
+        "pct": 24
+      },
+      {
+        "name": "âmbar",
+        "pct": 22
+      },
+      {
+        "name": "floral branco",
+        "pct": 22
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Grapefruit Rosa",
+        "Bergamota Siciliana",
+        "Folha de Groselha"
+      ],
+      "coracao": [
+        "Cacto",
+        "Orquídea"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Cedro Vermelho",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Calvin Klein CK IN2U Her Eau de Toilette (100ml, 150ml)",
+        "brand": "Calvin Klein",
+        "priceRange": "R$ 240 a R$ 330",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Calvin Klein CK IN2U Her Eau de Toilette comprar",
+        "note": "Versão oficial EDT (8 a 14%) dentro da linha CK IN2U de Calvin Klein."
+      },
+      "similares": [
+        {
+          "name": "Good Girl Légère",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Proposta cítrico e baunilha semelhante (84%)",
+          "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+          "searchQuery": "Carolina Herrera Good Girl Legere comprar",
+          "description": "Compartilha notas de Grapefruit Rosa, Bergamota Siciliana, Âmbar na proposta oriental floral doce de leite (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ch-good-girl-legere"
+        },
+        {
+          "name": "La Belle Fleur",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Proposta cítrico e baunilha semelhante (86%)",
+          "priceRange": "R$ 145 a R$ 225 (ref. BR)",
+          "searchQuery": "In The Box Perfumes La Belle Fleur comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-la-belle-fleur"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Memorable",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Sacratu Memorable comprar",
+          "description": "Compartilha notas de Baunilha, Cedro Vermelho, Âmbar na proposta oriental fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-memorable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ck-in2u-him-edt",
+    "name": "CK IN2U Him Eau de Toilette",
+    "brand": "Calvin Klein",
+    "line": "CK IN2U",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml, 150ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Fougère",
+    "perfumer": "Carlos Benaïm, Bruno Jovanovic, Loc Dong, Jean-Marc Chaillan",
+    "year": 2007,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco CK IN2U (Aromático Fougère)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C7D9E0",
+    "bottleAccentHex": "#597E8E",
+    "bottleMeaning": "Identidade visual da linha CK IN2U com foco em cítrico e aromático.",
+    "summary": "CK IN2U Him Eau de Toilette de Calvin Klein traz perfil aromático fougère com notas de Limão, Folha de Tomate, Semente de Cacau, Cedro.",
+    "occasions": [
+      "Dia a dia",
+      "Calor",
+      "Uso jovem"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 64,
+      "verao": 70,
+      "outono": 68,
+      "dia": 54,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 30
+      },
+      {
+        "name": "aromático",
+        "pct": 26
+      },
+      {
+        "name": "doce",
+        "pct": 22
+      },
+      {
+        "name": "amadeirado",
+        "pct": 22
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão",
+        "Folha de Tomate"
+      ],
+      "coracao": [
+        "Semente de Cacau"
+      ],
+      "fundo": [
+        "Cedro",
+        "Almíscar Branco",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Calvin Klein CK IN2U Him Eau de Toilette (100ml, 150ml)",
+        "brand": "Calvin Klein",
+        "priceRange": "R$ 230 a R$ 320",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Calvin Klein CK IN2U Him Eau de Toilette comprar",
+        "note": "Versão oficial EDT (8 a 14%) dentro da linha CK IN2U de Calvin Klein."
+      },
+      "similares": [
+        {
+          "name": "Uomini Desodorante Colônia",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta cítrico e aromático semelhante (79%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "O Boticario Uomini Desodorante Colonia comprar",
+          "description": "Compartilha notas de Limão, Almíscar Branco, Vetiver na proposta fougère aromático limão musgo (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-uomini-classico"
+        },
+        {
+          "name": "Eros",
+          "brand": "Versace",
+          "similarityLabel": "Proposta cítrico e aromático semelhante (78%)",
+          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
+          "searchQuery": "Versace Eros Eau de Toilette 100ml comprar",
+          "description": "Compartilha notas de Limão, Cedro, Vetiver na proposta aromático fougère (EDT (10 a 15%)).",
+          "linkedPerfumeId": "versace-eros-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Apolo",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Apolo comprar",
+          "description": "Compartilha notas de Cedro, Almíscar Branco na proposta aromático fougère maçã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-apolo"
+        }
+      ]
+    }
+  },
+  {
     "id": "ck-all-edt",
     "name": "CK All Eau de Toilette",
     "brand": "Calvin Klein",
@@ -103,7 +329,26 @@
           "linkedPerfumeId": "gavea-ipse"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Dio Cologne",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Dio Cologne comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Toranja, Almíscar na proposta cítrico almiscarado limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-dio-cologne"
+        },
+        {
+          "name": "El Patrón",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo El Patron comprar",
+          "description": "Compartilha notas de Mandarina, Bergamota, Jasmim na proposta cítrico aromático néroli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-el-patron"
+        }
+      ]
     }
   },
   {
@@ -222,7 +467,26 @@
           "linkedPerfumeId": "granado-terrap-lavanda"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Artemis",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Artemis comprar",
+          "description": "Compartilha notas de Lavanda, Notas Verdes, Bergamota na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-artemis"
+        },
+        {
+          "name": "Versus Pour Homme",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 135 a R$ 175",
+          "searchQuery": "In The Box Perfumes Versus Pour Homme comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar, Cedro na proposta aromático fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-versus-pour-homme"
+        }
+      ]
     }
   },
   {
@@ -590,7 +854,26 @@
           "linkedPerfumeId": "creed-asian-green-tea"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Ck One Graffiti",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
+          "searchQuery": "Calvin Klein Ck One Graffiti comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo, Papaya na proposta aromático frutado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-graffiti"
+        },
+        {
+          "name": "My Island",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun My Island comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar (Musk) na proposta cítrico coco rum tropical (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-my-island"
+        }
+      ]
     }
   },
   {
@@ -713,7 +996,26 @@
           "linkedPerfumeId": "avon-300-km-h-air-speed"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Limão, Jasmim, Noz-Moscada na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        },
+        {
+          "name": "Dark",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Dark comprar",
+          "description": "Compartilha notas de Limão, Jasmim, Noz-Moscada na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-dark"
+        }
+      ]
     }
   },
   {
@@ -825,7 +1127,26 @@
           "linkedPerfumeId": "phebo-limao-siciliano"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Infinite Horizon",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Infinite Horizon comprar",
+          "description": "Compartilha notas de Bergamota na proposta cítrico aromático chá (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-infinite-horizon"
+        },
+        {
+          "name": "Dream On",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Dream On comprar",
+          "description": "Compartilha notas de Bergamota na proposta cítrico aromático chá (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-dream-on"
+        }
+      ]
     }
   },
   {
@@ -931,7 +1252,26 @@
           "linkedPerfumeId": "tom-ford-neroli-portofino-parfum"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Versus Pour Homme",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 135 a R$ 175",
+          "searchQuery": "In The Box Perfumes Versus Pour Homme comprar",
+          "description": "Compartilha notas de Bergamota, Cedro, Limão na proposta aromático fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-versus-pour-homme"
+        },
+        {
+          "name": "Supremacy in Heaven",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Afnan Supremacy in Heaven comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Almíscar (Musk) na proposta amadeirado aromático chá verde (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-supremacy-in-heaven"
+        }
+      ]
     }
   },
   {
@@ -1044,7 +1384,26 @@
           "linkedPerfumeId": "granado-folha-imperial"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Sultan Al Lail",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
+          "searchQuery": "Al Wataniah Sultan Al Lail comprar",
+          "description": "Compartilha notas de Laranja Sanguínea, Gerânio na proposta aromático especiado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-sultan-al-lail"
+        },
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Hortelã, Sândalo Australiano, Incenso na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        }
+      ]
     }
   },
   {
@@ -1155,7 +1514,26 @@
           "linkedPerfumeId": "ralph-lauren-polo-67"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Me And I",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Me And I comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta floral amadeirado aromático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-me-and-i"
+        },
+        {
+          "name": "Áquila",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Aquila comprar",
+          "description": "Compartilha notas de Bergamota, Sálvia, Vetiver na proposta amadeirado aquático yuzu (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-aquila"
+        }
+      ]
     }
   },
   {
@@ -1268,7 +1646,26 @@
           "linkedPerfumeId": "lattafa-perfumes-ana-abiyedh"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "CK One Chinese New Year Edition",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
+          "searchQuery": "Calvin Klein CK One Chinese New Year Edition comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo, Chá Verde na proposta cítrico aromático (EDT (8 a 14%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-chinese-new-year-edition"
+        },
+        {
+          "name": "My Island",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun My Island comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Almíscar (Musk) na proposta cítrico coco rum tropical (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-my-island"
+        }
+      ]
     }
   },
   {
@@ -1372,7 +1769,26 @@
           "linkedPerfumeId": "dkny-be-delicious-edp"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Megara",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 189 a R$ 259 (ref. BR)",
+          "searchQuery": "Maison Alhambra Megara comprar",
+          "description": "Compartilha notas de Almíscar (Musk) na proposta aquático mineral marinho (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-megara"
+        },
+        {
+          "name": "Belle Femme",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Belle Femme comprar",
+          "description": "Compartilha notas de Almíscar (Musk), Patchouli, Âmbar Branco na proposta floral almíscar amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-belle-femme"
+        }
+      ]
     }
   },
   {
@@ -1491,7 +1907,26 @@
           "linkedPerfumeId": "in-the-box-perfumes-miss-d-noir"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Belle Femme",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Belle Femme comprar",
+          "description": "Compartilha notas de Rosa, Almíscar, Sândalo na proposta floral almíscar amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-belle-femme"
+        },
+        {
+          "name": "El Patrón",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo El Patron comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Âmbar na proposta cítrico aromático néroli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-el-patron"
+        }
+      ]
     }
   },
   {
@@ -1607,7 +2042,26 @@
           "linkedPerfumeId": "quasar-classic"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Versus Pour Homme",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 175",
+          "searchQuery": "In The Box Perfumes Versus Pour Homme comprar",
+          "description": "Compartilha notas de Limão, Bergamota, Gerânio na proposta aromático fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-versus-pour-homme"
+        },
+        {
+          "name": "Artemis",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Artemis comprar",
+          "description": "Compartilha notas de Lavanda, Bergamota, Sálvia na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-artemis"
+        }
+      ]
     }
   },
   {
@@ -1718,7 +2172,280 @@
           "linkedPerfumeId": "avon-far-away-sensual-embrace"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Cher",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo direto (81% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Cher comprar",
+          "description": "Compartilha notas de Romã, Caqui, Acorde Verde na proposta oriental floral romã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cher"
+        },
+        {
+          "name": "Elian",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Elian comprar",
+          "description": "Compartilha notas de Âmbar na proposta oriental amadeirado jasmim (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-elian"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ck-euphoria-men-edt",
+    "name": "Euphoria Men Eau de Toilette",
+    "brand": "Calvin Klein",
+    "line": "Euphoria",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático",
+    "perfumer": "Carlos Benaïm, Loc Dong, Jean-Marc Chaillan",
+    "year": 2006,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Euphoria (Amadeirado Aromático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E856B",
+    "bottleAccentHex": "#59442E",
+    "bottleMeaning": "Identidade visual da linha Euphoria com foco em amadeirado e especiado.",
+    "summary": "Euphoria Men Eau de Toilette de Calvin Klein traz perfil amadeirado aromático com notas de Gengibre, Pimenta, Manjericão Preto, Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 32
+      },
+      {
+        "name": "especiado",
+        "pct": 28
+      },
+      {
+        "name": "âmbar",
+        "pct": 22
+      },
+      {
+        "name": "aromático",
+        "pct": 18
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gengibre",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Manjericão Preto",
+        "Sálvia",
+        "Cedro"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Camurça",
+        "Sequoia Brasileira",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Calvin Klein Euphoria Men Eau de Toilette (100ml)",
+        "brand": "Calvin Klein",
+        "priceRange": "R$ 330 a R$ 450",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Calvin Klein Euphoria Men Eau de Toilette comprar",
+        "note": "Versão oficial EDT (8 a 14%) dentro da linha Euphoria de Calvin Klein."
+      },
+      "similares": [
+        {
+          "name": "Coffee Man",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (93%)",
+          "priceRange": "R$ 189 a R$ 219 (ref. BR)",
+          "searchQuery": "Coffee Man O Boticario 100ml comprar",
+          "description": "Compartilha notas de Gengibre, Pimenta, Cedro na proposta amadeirado ambarado couro (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "coffee-man"
+        },
+        {
+          "name": "Raiz Eau de Parfum",
+          "brand": "Phebo",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
+          "priceRange": "R$ 260 a R$ 310",
+          "searchQuery": "Phebo Raiz Eau de Parfum comprar",
+          "description": "Compartilha notas de Cedro, Âmbar, Patchouli na proposta amadeirado terroso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "phebo-raiz-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "N015",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N015 comprar",
+          "description": "Compartilha notas de Gengibre, Cedro, Âmbar na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n015"
+        },
+        {
+          "name": "Club de Nuit Blue Iconic",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 269 a R$ 349 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Blue Iconic comprar",
+          "description": "Compartilha notas de Gengibre, Cedro, Âmbar na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-cdn-iconic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ck-obsession-edp",
+    "name": "Obsession Eau de Parfum",
+    "brand": "Calvin Klein",
+    "line": "Obsession",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Especiado",
+    "perfumer": "Jean Guichard",
+    "year": 1985,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Obsession (Oriental Especiado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B86E24",
+    "bottleAccentHex": "#6E3B08",
+    "bottleMeaning": "Identidade visual da linha Obsession com foco em âmbar e especiado.",
+    "summary": "Obsession Eau de Parfum de Calvin Klein traz perfil oriental especiado com notas de Baunilha, Manjericão, Especiarias, Âmbar.",
+    "occasions": [
+      "Inverno",
+      "Noite",
+      "Eventos formais"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 34
+      },
+      {
+        "name": "especiado",
+        "pct": 28
+      },
+      {
+        "name": "baunilha",
+        "pct": 22
+      },
+      {
+        "name": "amadeirado",
+        "pct": 16
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Baunilha",
+        "Manjericão",
+        "Bergamota",
+        "Mandarina",
+        "Limão"
+      ],
+      "coracao": [
+        "Especiarias",
+        "Sândalo",
+        "Coentro",
+        "Musgo",
+        "Cedro"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Incenso",
+        "Baunilha",
+        "Vetiver",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Calvin Klein Obsession Eau de Parfum (100ml)",
+        "brand": "Calvin Klein",
+        "priceRange": "R$ 320 a R$ 440",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Calvin Klein Obsession Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Obsession de Calvin Klein."
+      },
+      "similares": [
+        {
+          "name": "Bare Vanilla Daydream",
+          "brand": "Victoria's Secret",
+          "similarityLabel": "Proposta âmbar e especiado semelhante (80%)",
+          "priceRange": "R$ 110 a R$ 260 (ref. BR)",
+          "searchQuery": "Victoria's Secret Bare Vanilla Daydream comprar",
+          "description": "Compartilha notas de Baunilha, Sândalo na proposta oriental baunilha (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "victoria-s-secret-bare-vanilla-daydream"
+        },
+        {
+          "name": "Raghba Classic",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade âmbar e especiado (97%)",
+          "priceRange": "R$ 210 a R$ 360 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Raghba Classic comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar, Incenso na proposta oriental especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-raghba-classic"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Black Flower",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Black Flower comprar",
+          "description": "Compartilha notas de Baunilha, Bergamota, Especiarias na proposta oriental floral especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-black-flower"
+        },
+        {
+          "name": "El Elion",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo El Elion comprar",
+          "description": "Compartilha notas de Baunilha, Sândalo na proposta oriental especiado rum tabaco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-el-elion"
+        }
+      ]
     }
   }
 ]

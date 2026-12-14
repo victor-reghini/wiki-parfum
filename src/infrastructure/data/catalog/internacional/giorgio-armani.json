@@ -108,15 +108,6 @@
       },
       "similares": [
         {
-          "name": "Acqua di Giò Parfum",
-          "brand": "Giorgio Armani",
-          "similarityLabel": "Evolução incensada de longa duração",
-          "priceRange": "R$ 720 a R$ 850",
-          "searchQuery": "Acqua di Gio Parfum comprar",
-          "description": "Preserva o frescor marinho adicionando olíbano e patchouli para noite e trabalho.",
-          "linkedPerfumeId": "acqua-di-gio-parfum"
-        },
-        {
           "name": "Kaiak Clássico Masculino",
           "brand": "Natura",
           "similarityLabel": "Ícone brasileiro da mesma geração fresca",
@@ -124,6 +115,15 @@
           "searchQuery": "Natura Kaiak Classico comprar",
           "description": "Clássico nacional diurno acessível de bergamota e madeiras transparentes.",
           "linkedPerfumeId": "kaiak-classico"
+        },
+        {
+          "name": "Azzaro Chrome Extreme Eau de Parfum",
+          "brand": "Azzaro",
+          "similarityLabel": "Alta afinidade cítrico e aquático (94%)",
+          "priceRange": "R$ 490 a R$ 650 (ref. BR)",
+          "searchQuery": "Azzaro Azzaro Chrome Extreme Eau de Parfum comprar",
+          "description": "Compartilha notas de Mandarina, Notas Marinhas, Âmbar na proposta cítrico aromático aquático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azzaro-chrome-extreme"
         }
       ],
       "inspirados": [
@@ -135,6 +135,15 @@
           "searchQuery": "Malbec Bleu O Boticario comprar",
           "description": "Entrega modernidade aquática nacional com sândalo confortável.",
           "linkedPerfumeId": "malbec-bleu"
+        },
+        {
+          "name": "N047",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo direto (95% afim)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N047 comprar",
+          "description": "Compartilha notas de Lima, Limão, Bergamota na proposta aromático aquático cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n047"
         }
       ]
     }
@@ -258,6 +267,15 @@
           "searchQuery": "In The Box Dark Water perfume",
           "description": "Contratipo direcionado à vertente Profumo e Parfum, destacando notas marinhas, alecrim e incenso.",
           "linkedPerfumeId": "dark-water-itb"
+        },
+        {
+          "name": "Malta",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Malta comprar",
+          "description": "Compartilha notas de Notas Marinhas, Bergamota, Alecrim na proposta aromático aquático incensado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-malta"
         }
       ]
     }
@@ -373,7 +391,26 @@
           "linkedPerfumeId": "musk-marine-avon"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Pride Eau de Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Pride Eau de Parfum comprar",
+          "description": "Compartilha notas de Notas Oceânicas, Bergamota, Mandarina Verde na proposta amadeirado aquático bergamota sálvia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-pride-edp"
+        },
+        {
+          "name": "N047",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N047 comprar",
+          "description": "Compartilha notas de Bergamota, Alecrim, Almíscar na proposta aromático aquático cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n047"
+        }
+      ]
     }
   },
   {
@@ -482,7 +519,273 @@
           "linkedPerfumeId": "hinode-empire-absolut"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Malta",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo direto (81% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Malta comprar",
+          "description": "Compartilha notas de Bergamota, Alecrim, Sálvia na proposta aromático aquático incensado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-malta"
+        },
+        {
+          "name": "Dark Water",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 155 a R$ 180",
+          "searchQuery": "In The Box Perfumes Dark Water comprar",
+          "description": "Compartilha notas de Bergamota, Alecrim, Sálvia na proposta aromático aquático incensado (EDP (18%)).",
+          "linkedPerfumeId": "dark-water-itb"
+        }
+      ]
+    }
+  },
+  {
+    "id": "armani-acqua-di-gioia",
+    "name": "Acqua di Gioia Eau de Parfum",
+    "brand": "Giorgio Armani",
+    "line": "Acqua di Gioia",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Aquático Hortelã Limão",
+    "perfumer": "Perfumaria Giorgio Armani",
+    "year": 2010,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Acqua di Gioia (Floral Aquático Hortelã Limão)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#CFECE8",
+    "bottleAccentHex": "#7EA8A2",
+    "bottleMeaning": "Identidade visual da linha Acqua di Gioia com foco em fresco e cítrico.",
+    "summary": "Acqua di Gioia Eau de Parfum de Giorgio Armani traz perfil floral aquático hortelã limão com notas de Limão de Amalfi, Hortelã, Jasmim Aquático, Cedro da Virgínia.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "fresco",
+        "pct": 94
+      },
+      {
+        "name": "cítrico",
+        "pct": 90
+      },
+      {
+        "name": "aquático",
+        "pct": 84
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão de Amalfi",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Jasmim Aquático"
+      ],
+      "fundo": [
+        "Cedro da Virgínia",
+        "Açúcar Mascavo",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Giorgio Armani Acqua di Gioia Eau de Parfum (50ml, 100ml)",
+        "brand": "Giorgio Armani",
+        "priceRange": "R$ 520 a R$ 690 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Giorgio Armani Acqua di Gioia Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Acqua di Gioia de Giorgio Armani."
+      },
+      "similares": [
+        {
+          "name": "VF Aqua Desodorante Colônia",
+          "brand": "WePink",
+          "similarityLabel": "Proposta fresco e cítrico semelhante (79%)",
+          "priceRange": "R$ 119 a R$ 189 (ref. BR)",
+          "searchQuery": "WePink VF Aqua Desodorante Colonia comprar",
+          "description": "Compartilha notas de Jasmim Aquático, Cedro da Virgínia na proposta floral aquático frutado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "wepink-vf-aqua"
+        },
+        {
+          "name": "Aqua Allegoria Pera Granita",
+          "brand": "Guerlain",
+          "similarityLabel": "Proposta fresco e cítrico semelhante (73%)",
+          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
+          "searchQuery": "Guerlain Aqua Allegoria Pera Granita comprar",
+          "description": "Compartilha notas de Limão de Amalfi, Cedro da Virgínia na proposta floral frutado pera sorbet (EDT (8 a 14%)).",
+          "linkedPerfumeId": "guerlain-aa-pera-granita"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Brisia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo direto (92% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Brisia comprar",
+          "description": "Compartilha notas de Limão de Amalfi, Hortelã, Jasmim Aquático na proposta floral aquático hortelã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-brisia"
+        },
+        {
+          "name": "9 AM Dive",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Afnan 9 AM Dive comprar",
+          "description": "Compartilha notas de Limão de Amalfi, Hortelã, Jasmim Aquático na proposta aromático aquático cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-9am-dive"
+        }
+      ]
+    }
+  },
+  {
+    "id": "armani-code-absolu",
+    "name": "Armani Code Absolu",
+    "brand": "Giorgio Armani",
+    "line": "Armani Code",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Especiado Baunilha",
+    "perfumer": "Perfumaria Giorgio Armani",
+    "year": 2019,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Armani Code (Oriental Especiado Baunilha)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C99B58",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Armani Code com foco em baunilha e doce.",
+    "summary": "Armani Code Absolu de Giorgio Armani traz perfil oriental especiado baunilha com notas de Maçã, Mandarina Verde, Noz-moscada, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 92
+      },
+      {
+        "name": "doce",
+        "pct": 86
+      },
+      {
+        "name": "atalcado",
+        "pct": 80
+      },
+      {
+        "name": "âmbar",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã",
+        "Mandarina Verde"
+      ],
+      "coracao": [
+        "Noz-moscada",
+        "Flor de Laranjeira",
+        "Semente de Cenoura"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Fava Tonka",
+        "Camurça",
+        "Notas Amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Giorgio Armani Armani Code Absolu (50ml, 100ml)",
+        "brand": "Giorgio Armani",
+        "priceRange": "R$ 650 a R$ 820 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Giorgio Armani Armani Code Absolu comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Armani Code de Giorgio Armani."
+      },
+      "similares": [
+        {
+          "name": "Myrrh & Tonka Cologne Intense",
+          "brand": "Jo Malone London",
+          "similarityLabel": "Alta afinidade baunilha e doce (91%)",
+          "priceRange": "R$ 950 a R$ 1.290 (ref. BR)",
+          "searchQuery": "Jo Malone London Myrrh & Tonka Cologne Intense comprar",
+          "description": "Compartilha notas de Baunilha, Fava Tonka na proposta oriental mirra fava tonka lavanda (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jo-malone-myrrh-tonka"
+        },
+        {
+          "name": "Bianco Latte",
+          "brand": "Giardini di Toscana",
+          "similarityLabel": "Alta afinidade baunilha e doce (97%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Giardini di Toscana Bianco Latte comprar",
+          "description": "Compartilha notas de Baunilha na proposta oriental baunilha caramelo mel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giardini-bianco-latte"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Absoluto Cod",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo direto (97% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Absoluto Cod comprar",
+          "description": "Compartilha notas de Maçã, Mandarina Verde, Noz-moscada na proposta oriental especiado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-absoluto-cod"
+        },
+        {
+          "name": "Alexandria",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo direto (92% afim)",
+          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
+          "searchQuery": "Nuancielo Alexandria comprar",
+          "description": "Compartilha notas de Maçã, Mandarina Verde, Noz-moscada na proposta oriental especiado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-alexandria"
+        }
+      ]
     }
   },
   {
@@ -589,7 +892,26 @@
           "linkedPerfumeId": "malbec-gold"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Elixir",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Elixir comprar",
+          "description": "Compartilha notas de Noz-Moscada, Lavanda na proposta aromático especiado intenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-elixir"
+        },
+        {
+          "name": "Asad Bourbon",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Asad Bourbon comprar",
+          "description": "Compartilha notas de Noz-Moscada, Lavanda na proposta oriental especiado cacau baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-asad-bourbon"
+        }
+      ]
     }
   },
   {
@@ -694,7 +1016,26 @@
           "linkedPerfumeId": "pdm-sedley-edp"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Creta",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo direto (70% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Creta comprar",
+          "description": "Compartilha notas de Fava Tonka na proposta oriental especiado couro (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-creta"
+        },
+        {
+          "name": "Bacco",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Bacco comprar",
+          "description": "Compartilha notas de Mandarina Verde, Fava Tonka, Cedro na proposta amadeirado especiado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-bacco"
+        }
+      ]
     }
   },
   {
@@ -813,6 +1154,15 @@
           "searchQuery": "Natura Essencial Unico Masculino comprar",
           "description": "Compartilha a maestria do perfumista em madeiras e fava tonka em vertente resinosa.",
           "linkedPerfumeId": "essencial-unico-masculino"
+        },
+        {
+          "name": "Azza Code",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo direto (92% afim)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Azza Code comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Íris, Aldeídos na proposta aromático amadeirado íris (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-code"
         }
       ]
     }
@@ -922,7 +1272,26 @@
           "linkedPerfumeId": "valentino-voce-viva-intensa"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Always On The Way",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo direto (86% afim)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Always On The Way comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Bergamota, Tuberosa na proposta floral branco doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-always-on-the-way"
+        },
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Bergamota, Jasmim Indiano na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        }
+      ]
     }
   },
   {
@@ -1025,7 +1394,26 @@
           "linkedPerfumeId": "oui-lamour-esse-142"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Laranja Amarga, Baunilha de Madagascar na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        },
+        {
+          "name": "Selline",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Selline comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Laranja Amarga, Baunilha de Madagascar na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-selline"
+        }
+      ]
     }
   },
   {
@@ -1131,7 +1519,26 @@
           "linkedPerfumeId": "eudora-instance-frutas-vermelhas-splash"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Antiókia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Antiokia comprar",
+          "description": "Compartilha notas de Pera, Bergamota, Tuberosa na proposta floral frutado luminoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-antiokia"
+        },
+        {
+          "name": "Lina",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Lina comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar Branco, Baunilha de Bourbon na proposta floral frutado rosa lichia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-lina"
+        }
+      ]
     }
   },
   {
@@ -1238,7 +1645,26 @@
           "linkedPerfumeId": "mugler-alien-eau-sublime"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Elian",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Elian comprar",
+          "description": "Compartilha notas de Jasmim na proposta oriental amadeirado jasmim (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-elian"
+        },
+        {
+          "name": "Shagaf Al Ward",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
+          "searchQuery": "Al Wataniah Shagaf Al Ward comprar",
+          "description": "Compartilha notas de Jasmim na proposta floral branco rosa osmanto (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-shagaf-al-ward"
+        }
+      ]
     }
   },
   {
@@ -1354,7 +1780,26 @@
           "linkedPerfumeId": "chanel-coco-mademoiselle-leau-privee"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Passion D'iris",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Passion D'iris comprar",
+          "description": "Compartilha notas de Mandarina, Benjoim na proposta floral amadeirado atalcado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-passion-diris"
+        },
+        {
+          "name": "Far Away Infinity Intense",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (86% afim)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Infinity Intense comprar",
+          "description": "Compartilha notas de Jasmim na proposta floral amadeirado almiscarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-far-away-infinity-intense"
+        }
+      ]
     }
   },
   {
@@ -1472,6 +1917,15 @@
           "searchQuery": "Natura Luna Intenso comprar",
           "description": "Abre com cassis e pêssego sobre patchouli puro de alta duração.",
           "linkedPerfumeId": "luna-intenso"
+        },
+        {
+          "name": "N024",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N024 comprar",
+          "description": "Compartilha notas de Baunilha, Patchouli na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n024"
         }
       ]
     }
@@ -1581,7 +2035,26 @@
           "linkedPerfumeId": "carolina-herrera-very-good-girl-elixir"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Si Passione Eau de Parfum Collector Edition",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alternativa acessível (86% afim)",
+          "priceRange": "R$ 520 a R$ 860 (ref. BR)",
+          "searchQuery": "Giorgio Armani Si Passione Eau de Parfum Collector Edition comprar",
+          "description": "Compartilha notas de Cassis (Groselha Negra), Rosa de Maio, Baunilha Bourbon na proposta floral frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-si-passione-eau-de-parfum-collector-edition"
+        },
+        {
+          "name": "Far Away Glamour Deo Parfum",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (74% afim)",
+          "priceRange": "R$ 89 a R$ 119 (ref. BR)",
+          "searchQuery": "Avon Far Away Glamour Deo Parfum comprar",
+          "description": "Compartilha notas de Rosa de Maio, Baunilha Bourbon na proposta floral frutado groselha baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "avon-far-away-glamour"
+        }
+      ]
     }
   },
   {
@@ -1690,7 +2163,26 @@
           "linkedPerfumeId": "rabanne-olympea-blossom"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Si Huile de Parfum",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alternativa acessível (86% afim)",
+          "priceRange": "R$ 520 a R$ 860 (ref. BR)",
+          "searchQuery": "Giorgio Armani Si Huile de Parfum comprar",
+          "description": "Compartilha notas de Frésia, Rosa, Ambroxan na proposta chipre frutado (Parfum (20 a 28%)).",
+          "linkedPerfumeId": "giorgio-armani-si-huile-de-parfum"
+        },
+        {
+          "name": "Tres Nuit Valentina",
+          "brand": "Armaf",
+          "similarityLabel": "Alternativa acessível (84% afim)",
+          "priceRange": "R$ 220 a R$ 390 (ref. BR)",
+          "searchQuery": "Armaf Tres Nuit Valentina comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Woody Notes na proposta floral frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-tres-nuit-valentina"
+        }
+      ]
     }
   },
   {
@@ -1800,7 +2292,26 @@
           "linkedPerfumeId": "victoria-s-secret-bare-vanilla-crystal"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Fruits and Flowers",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 149 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Fruits and Flowers comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Musk Branco na proposta floral frutado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-fruits-and-flowers"
+        },
+        {
+          "name": "Ayael",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Ayael comprar",
+          "description": "Compartilha notas de Green Mandarin, Musk Branco na proposta almiscarado floral cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-ayael"
+        }
+      ]
     }
   },
   {
@@ -1913,7 +2424,26 @@
           "linkedPerfumeId": "make-me-fever-rose"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Mandarina, Sicilian Bergamot, Jasmim Egípcio na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        },
+        {
+          "name": "Feme Side",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Feme Side comprar",
+          "description": "Compartilha notas de Mandarina, Sicilian Bergamot, Almíscar (Musk) na proposta floral frutado almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-feme-side"
+        }
+      ]
     }
   },
   {
@@ -2023,7 +2553,26 @@
           "linkedPerfumeId": "rabanne-olympea-blossom"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "N024",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N024 comprar",
+          "description": "Compartilha notas de Patchouli, Baunilha na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n024"
+        },
+        {
+          "name": "Liam Grey",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 199 a R$ 269 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Liam Grey comprar",
+          "description": "Compartilha notas de Patchouli, Baunilha na proposta oriental especiado chá figo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-liam-grey"
+        }
+      ]
     }
   },
   {
@@ -2132,7 +2681,26 @@
           "linkedPerfumeId": "armaf-tres-nuit-valentina"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Shekinah",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Shekinah comprar",
+          "description": "Compartilha notas de Patchouli na proposta amadeirado especiado oud (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-shekinah"
+        },
+        {
+          "name": "Si Edition Limitée Eau de Parfum",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alternativa acessível (86% afim)",
+          "priceRange": "R$ 520 a R$ 860 (ref. BR)",
+          "searchQuery": "Giorgio Armani Si Edition Limitee Eau de Parfum comprar",
+          "description": "Compartilha notas de Frésia, Rosa de Maio, Ambroxan na proposta chipre frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-si-edition-limitee-eau-de-parfum"
+        }
+      ]
     }
   },
   {
@@ -2247,7 +2815,26 @@
           "linkedPerfumeId": "valentino-valentino-uomo-acqua"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "L'Aventure Eau de Parfum",
+          "brand": "Al Haramain",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Al Haramain L'Aventure Eau de Parfum comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta chipre frutado limão (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-haramain-laventure"
+        },
+        {
+          "name": "Makathén",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Makathen comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-makathen"
+        }
+      ]
     }
   },
   {
@@ -2358,7 +2945,26 @@
           "linkedPerfumeId": "wepink-liberte-exclusif"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Sacratu Afrodite comprar",
+          "description": "Compartilha notas de Bergamota, Incenso, Patchouli Leaf na proposta oriental baunilha gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-afrodite"
+        },
+        {
+          "name": "Black Flower",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Black Flower comprar",
+          "description": "Compartilha notas de Bergamota, Incenso, Patchouli Leaf na proposta oriental floral especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-black-flower"
+        }
+      ]
     }
   },
   {
@@ -2468,7 +3074,26 @@
           "linkedPerfumeId": "luna-natura"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "N024",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N024 comprar",
+          "description": "Compartilha notas de Patchouli, Baunilha na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n024"
+        },
+        {
+          "name": "Cherry Lush",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Cherry Lush comprar",
+          "description": "Compartilha notas de Rosa, Baunilha na proposta oriental floral cereja (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-cherry-lush"
+        }
+      ]
     }
   },
   {
@@ -2582,7 +3207,26 @@
           "linkedPerfumeId": "lancome-la-vie-est-belle-glitter"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Groselha Preta, Pimenta Rosa, Toranja na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        },
+        {
+          "name": "N024",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N024 comprar",
+          "description": "Compartilha notas de Pera, Groselha Preta, Jasmim na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n024"
+        }
+      ]
     }
   },
   {
@@ -2696,7 +3340,26 @@
           "linkedPerfumeId": "eudora-diva"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Iraklia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Iraklia comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Patchouli na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-iraklia"
+        },
+        {
+          "name": "Vida Bela",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Vida Bela comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Patchouli na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-vida-bela"
+        }
+      ]
     }
   },
   {
@@ -2804,7 +3467,26 @@
           "linkedPerfumeId": "chanel-chance-eau-splendide"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Ayael",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Ayael comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Musk Branco na proposta almiscarado floral cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-ayael"
+        },
+        {
+          "name": "Sì Fiori",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alternativa acessível (80% afim)",
+          "priceRange": "R$ 520 a R$ 860 (ref. BR)",
+          "searchQuery": "Giorgio Armani Si Fiori comprar",
+          "description": "Compartilha notas de Cassis (Groselha Negra), Rosa Damascena, Baunilha de Madagascar na proposta chipre floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-si-fiori"
+        }
+      ]
     }
   },
   {
@@ -2912,7 +3594,26 @@
           "linkedPerfumeId": "avatim-gigi"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Elena",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Elena comprar",
+          "description": "Compartilha notas de Cedro, Baunilha, Musk Branco na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-elena"
+        },
+        {
+          "name": "Puissant",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Sacratu Puissant comprar",
+          "description": "Compartilha notas de Jasmim, Patchouli, Baunilha na proposta chipre floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-puissant"
+        }
+      ]
     }
   },
   {
@@ -3026,7 +3727,26 @@
           "linkedPerfumeId": "natura-essencial-atrai"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "N024",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N024 comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Patchouli na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n024"
+        },
+        {
+          "name": "Iraklia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Iraklia comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Patchouli na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-iraklia"
+        }
+      ]
     }
   },
   {
@@ -3140,7 +3860,26 @@
           "linkedPerfumeId": "jean-paul-gaultier-le-male-eau-fraiche-gaultier-airlines"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Ezodus",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo direto (97% afim)",
+          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
+          "searchQuery": "Nuancielo Ezodus comprar",
+          "description": "Compartilha notas de Cardamomo, Pimenta Rosa, Folha de Violeta na proposta aromático fougère doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-ezodus"
+        },
+        {
+          "name": "Intense Night",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Azza Parfums Intense Night comprar",
+          "description": "Compartilha notas de Cardamomo, Pimenta Rosa, Folha de Violeta na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-intense-night"
+        }
+      ]
     }
   },
   {
@@ -3250,7 +3989,26 @@
           "linkedPerfumeId": "coffee-man-unique"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Imperial Male",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 110 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Imperial Male comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha de Madagascar na proposta oriental fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-imperial-male"
+        },
+        {
+          "name": "Seduction Elixir",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Azza Parfums Seduction Elixir comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha de Madagascar na proposta oriental fougère mel tabaco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-seduction-elixir"
+        }
+      ]
     }
   },
   {
@@ -3372,6 +4130,15 @@
           "searchQuery": "Eudora Club 6 Intenso comprar",
           "description": "Combina especiarias, caramelo, lavanda e madeiras por uma fração do preço.",
           "linkedPerfumeId": "eudora-club-6-intenso"
+        },
+        {
+          "name": "Strong Intense",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo direto (94% afim)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Strong Intense comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Violeta, Canela na proposta oriental amadeirado toffee (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-strong-intense"
         }
       ]
     }

@@ -1,5 +1,127 @@
 [
   {
+    "id": "ch-212-heroes-men-edt",
+    "name": "212 Heroes Eau de Toilette",
+    "brand": "Carolina Herrera",
+    "line": "212",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 90ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Frutado",
+    "perfumer": "Domitille Michalon Bertier, Juliette Karagueuzoglou, Carlos Benaïm",
+    "year": 2021,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco 212 (Aromático Frutado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#A6B5C2",
+    "bottleAccentHex": "#4E5D6B",
+    "bottleMeaning": "Identidade visual da linha 212 com foco em frutado e aromático.",
+    "summary": "212 Heroes Eau de Toilette de Carolina Herrera traz perfil aromático frutado com notas de Pera, Gengibre, Gerânio, Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Encontros",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 30
+      },
+      {
+        "name": "aromático",
+        "pct": 26
+      },
+      {
+        "name": "fresco",
+        "pct": 22
+      },
+      {
+        "name": "amadeirado",
+        "pct": 22
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Gengibre",
+        "Cannabis Acorde"
+      ],
+      "coracao": [
+        "Gerânio",
+        "Sálvia"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Carolina Herrera 212 Heroes Eau de Toilette (50ml, 90ml)",
+        "brand": "Carolina Herrera",
+        "priceRange": "R$ 490 a R$ 650",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Carolina Herrera 212 Heroes Eau de Toilette comprar",
+        "note": "Versão oficial EDT (8 a 14%) dentro da linha 212 de Carolina Herrera."
+      },
+      "similares": [
+        {
+          "name": "Fakhar Black",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade frutado e aromático (92%)",
+          "priceRange": "R$ 650 a R$ 820 (ref. BR)",
+          "searchQuery": "YSL Y Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Gengibre, Gerânio, Sálvia na proposta fougère aromático amadeirado (EDP (15 a 18%)).",
+          "linkedPerfumeId": "lattafa-fakhar-black"
+        },
+        {
+          "name": "Zaad Mondo",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta frutado e aromático semelhante (86%)",
+          "priceRange": "R$ 269 a R$ 319 (ref. BR)",
+          "searchQuery": "O Boticario Zaad Mondo Eau de Parfum 95ml comprar",
+          "description": "Compartilha notas de Gerânio, Sálvia, Almíscar na proposta amadeirado aromático aquático (EDP (15 a 18%)).",
+          "linkedPerfumeId": "zaad-mondo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Odyssey Mega Man",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Mega Man comprar",
+          "description": "Compartilha notas de Gengibre, Gerânio, Sálvia na proposta aromático fougère maçã sálvia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-mega"
+        },
+        {
+          "name": "L'Aventure Eau de Parfum",
+          "brand": "Al Haramain",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Al Haramain L'Aventure Eau de Parfum comprar",
+          "description": "Compartilha notas de Almíscar na proposta chipre frutado limão (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-haramain-laventure"
+        }
+      ]
+    }
+  },
+  {
     "id": "ch-212-heroes-forever-young",
     "name": "212 Heroes Forever Young",
     "brand": "Carolina Herrera",
@@ -103,7 +225,26 @@
           "linkedPerfumeId": "essencial-exclusivo-feminino"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Antiókia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Antiokia comprar",
+          "description": "Compartilha notas de Framboesa, Mandarina, Jasmim na proposta floral frutado luminoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-antiokia"
+        },
+        {
+          "name": "Selline",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Selline comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Flor de Laranjeira na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-selline"
+        }
+      ]
     }
   },
   {
@@ -220,7 +361,26 @@
           "linkedPerfumeId": "yves-saint-laurent-l-homme-eau-d-ete"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Artemis",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo direto (84% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Artemis comprar",
+          "description": "Compartilha notas de Notas Verdes, Toranja, Especiarias na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-artemis"
+        },
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Toranja, Gengibre, Sândalo na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        }
+      ]
     }
   },
   {
@@ -345,6 +505,143 @@
           "searchQuery": "Avon Pur Blanca comprar",
           "description": "Mantém o foco em flores brancas arejadas e almíscar confortável.",
           "linkedPerfumeId": "pur-blanca-avon"
+        },
+        {
+          "name": "Glow",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Glow comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta chipre floral rosa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-glow"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ch-212-sexy",
+    "name": "212 Sexy Eau de Parfum",
+    "brand": "Carolina Herrera",
+    "line": "212",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha / EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral Baunilha Algodão-Doce",
+    "perfumer": "Perfumaria Carolina Herrera",
+    "year": 2004,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco 212 (Oriental Floral Baunilha Algodão-Doce)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#D89AA8",
+    "bottleAccentHex": "#8E4959",
+    "bottleMeaning": "Identidade visual da linha 212 com foco em doce e especiado.",
+    "summary": "212 Sexy Eau de Parfum de Carolina Herrera traz perfil oriental floral baunilha algodão-doce com notas de Pimenta Rosa, Mandarina, Algodão-Doce, Baunilha.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 92
+      },
+      {
+        "name": "especiado",
+        "pct": 82
+      },
+      {
+        "name": "baunilha",
+        "pct": 80
+      },
+      {
+        "name": "atalcado",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Mandarina",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Algodão-Doce",
+        "Gardênia",
+        "Flores",
+        "Rosa"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Almíscar",
+        "Sândalo",
+        "Caramelo",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Carolina Herrera 212 Sexy Eau de Parfum (50ml, 100ml)",
+        "brand": "Carolina Herrera",
+        "priceRange": "R$ 520 a R$ 680 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Carolina Herrera 212 Sexy Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha 212 de Carolina Herrera."
+      },
+      "similares": [
+        {
+          "name": "Idôle Nectar Eau de Parfum",
+          "brand": "Lancôme",
+          "similarityLabel": "Proposta doce e baunilha semelhante (77%)",
+          "priceRange": "R$ 620 a R$ 810 (ref. BR)",
+          "searchQuery": "Lancome Idole Nectar Eau de Parfum comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Baunilha, Caramelo na proposta oriental baunilha pipoca caramelizada (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-idole-nectar"
+        },
+        {
+          "name": "Egeo Vanilla Vibe Desodorante Colônia",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade doce e especiado (97%)",
+          "priceRange": "R$ 134 a R$ 159 (ref. BR)",
+          "searchQuery": "O Boticario Egeo Vanilla Vibe Desodorante Colonia comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Bergamota, Baunilha na proposta oriental baunilha pimenta rosa (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "egeo-vanilla-vibe"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Isidore",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo direto (92% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Isidore comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Mandarina, Bergamota na proposta oriental floral algodão-doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-isidore"
+        },
+        {
+          "name": "Itálica",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Italica comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar, Sândalo na proposta oriental baunilha amêndoa toffee (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-italica"
         }
       ]
     }
@@ -470,6 +767,15 @@
           "searchQuery": "Nuancielo Sweet and Sexy comprar",
           "description": "Reproduz o acorde de algodão-doce, baunilha e pimenta rosa.",
           "linkedPerfumeId": "nuancielo-sweet-and-sexy"
+        },
+        {
+          "name": "Isidore",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Isidore comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Mandarina, Bergamota na proposta oriental floral algodão-doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-isidore"
         }
       ]
     }
@@ -583,7 +889,26 @@
           "linkedPerfumeId": "azzaro-the-most-wanted-edp"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Domus",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Domus comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo, Baunilha na proposta oriental baunilha especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-domus"
+        },
+        {
+          "name": "Intense Night",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Azza Parfums Intense Night comprar",
+          "description": "Compartilha notas de Cardamomo, Baunilha, Âmbar na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-intense-night"
+        }
+      ]
     }
   },
   {
@@ -704,6 +1029,15 @@
           "searchQuery": "Malbec X O Boticario comprar",
           "description": "Substitui a baunilha negra por camurça e âmbar quente com assinatura Malbec.",
           "linkedPerfumeId": "malbec-x"
+        },
+        {
+          "name": "Eron",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo direto (94% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Eron comprar",
+          "description": "Compartilha notas de Absinto, Anis, Lavanda na proposta aromático fougère especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-eron"
         }
       ]
     }
@@ -815,7 +1149,26 @@
           "linkedPerfumeId": "rabanne-phantom-edt"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Eron",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Eron comprar",
+          "description": "Compartilha notas de Lavanda Preta, Baunilha Preta na proposta aromático fougère especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-eron"
+        },
+        {
+          "name": "Imperial Male",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 110 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Imperial Male comprar",
+          "description": "Compartilha notas de Lavanda Preta, Baunilha Preta na proposta oriental fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-imperial-male"
+        }
+      ]
     }
   },
   {
@@ -922,7 +1275,26 @@
           "linkedPerfumeId": "vr-flowerbomb-nectar"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Sacratu Afrodite comprar",
+          "description": "Compartilha notas de Maracujá, Baunilha na proposta oriental baunilha gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-afrodite"
+        },
+        {
+          "name": "Nebras Eau de Parfum",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Nebras Eau de Parfum comprar",
+          "description": "Compartilha notas de Almíscar, Baunilha, Fava Tonka na proposta oriental baunilha cacau (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-nebras"
+        }
+      ]
     }
   },
   {
@@ -1034,7 +1406,26 @@
           "linkedPerfumeId": "guerlain-lhomme-ideal-extreme"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo direto (83% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Maracujá, Lima, Pimenta na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        },
+        {
+          "name": "Absolut",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo direto (90% afim)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Absolut comprar",
+          "description": "Compartilha notas de Maracujá, Lima, Pimenta na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-absolut"
+        }
+      ]
     }
   },
   {
@@ -1152,6 +1543,15 @@
           "searchQuery": "Floratta Red O Boticario comprar",
           "description": "Mais doce no chocolate amargo e maçã vermelha.",
           "linkedPerfumeId": "floratta-red"
+        },
+        {
+          "name": "Sweet & Sexy",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo direto (70% afim)",
+          "priceRange": "R$ 135 a R$ 175",
+          "searchQuery": "Nuancielo Sweet & Sexy comprar",
+          "description": "Compartilha notas de Champagne Rosé, Almíscar Branco na proposta oriental gourmand (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-sweet-and-sexy"
         }
       ]
     }
@@ -1272,6 +1672,15 @@
           "searchQuery": "Egeo Bomb Black O Boticario comprar",
           "description": "Combina especiarias escuras, caramelo e couro em preço brasileiro.",
           "linkedPerfumeId": "egeo-bomb-black"
+        },
+        {
+          "name": "Evodia",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Evodia comprar",
+          "description": "Compartilha notas de Cedro, Madeira de Âmbar na proposta oriental floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-evodia"
         }
       ]
     }
@@ -1383,7 +1792,26 @@
           "linkedPerfumeId": "y-edp-ysl"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Odyssey Mega Man",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Mega Man comprar",
+          "description": "Compartilha notas de Gerânio, Vetiver, Cedro na proposta aromático fougère maçã sálvia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-mega"
+        },
+        {
+          "name": "Giocattolo",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Giocattolo comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Vetiver na proposta amadeirado especiado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-giocattolo"
+        }
+      ]
     }
   },
   {
@@ -1490,7 +1918,26 @@
           "linkedPerfumeId": "malbec-black"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Segue a mesma proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        },
+        {
+          "name": "N015",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N015 comprar",
+          "description": "Segue a mesma proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n015"
+        }
+      ]
     }
   },
   {
@@ -1598,7 +2045,26 @@
           "linkedPerfumeId": "hinode-empire-legacy"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Ezodus",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
+          "searchQuery": "Nuancielo Ezodus comprar",
+          "description": "Segue a mesma proposta aromático fougère doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-ezodus"
+        },
+        {
+          "name": "Eron",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Eron comprar",
+          "description": "Segue a mesma proposta aromático fougère especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-eron"
+        }
+      ]
     }
   },
   {
@@ -1707,7 +2173,26 @@
           "linkedPerfumeId": "eudora-club-6-intenso"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Asad Bourbon",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Asad Bourbon comprar",
+          "description": "Compartilha notas de Vetiver, Ameixa, Cacau na proposta oriental especiado cacau baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-asad-bourbon"
+        },
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Gengibre na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        }
+      ]
     }
   },
   {
@@ -1810,7 +2295,26 @@
           "linkedPerfumeId": "segno-avon"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Toranja, Vetiver na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        },
+        {
+          "name": "Sultan Al Lail",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
+          "searchQuery": "Al Wataniah Sultan Al Lail comprar",
+          "description": "Compartilha notas de Gerânio, Vetiver na proposta aromático especiado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-sultan-al-lail"
+        }
+      ]
     }
   },
   {
@@ -1927,7 +2431,26 @@
           "linkedPerfumeId": "dior-jadore-edt"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Jasmim na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        },
+        {
+          "name": "Selline",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Selline comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Jasmim na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-selline"
+        }
+      ]
     }
   },
   {
@@ -2044,7 +2567,26 @@
           "linkedPerfumeId": "lattafa-badee-amethyst"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "El Elion",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo El Elion comprar",
+          "description": "Compartilha notas de Açafrão, Baunilha, Sândalo na proposta oriental especiado rum tabaco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-el-elion"
+        },
+        {
+          "name": "Asad Bourbon",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Asad Bourbon comprar",
+          "description": "Compartilha notas de Noz-Moscada, Baunilha, Âmbar na proposta oriental especiado cacau baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-asad-bourbon"
+        }
+      ]
     }
   },
   {
@@ -2156,7 +2698,26 @@
           "linkedPerfumeId": "oui-iconique-001"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Elixir",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Elixir comprar",
+          "description": "Compartilha notas de Toranja, Cardamomo, Lavanda na proposta aromático especiado intenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-elixir"
+        },
+        {
+          "name": "Delos",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Delos comprar",
+          "description": "Compartilha notas de Toranja, Couro na proposta amadeirado especiado canela (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-delos"
+        }
+      ]
     }
   },
   {
@@ -2300,7 +2861,8 @@
           "similarityLabel": "Inspirado direto",
           "priceRange": "R$ 110 a R$ 155 (100ml)",
           "searchQuery": "Thera Cosmeticos Dhebora perfume",
-          "description": "Versão acessível com destaque para o fundo de fava tonka e baunilha."
+          "description": "Versão acessível com destaque para o fundo de fava tonka e baunilha.",
+          "linkedPerfumeId": "thera-dhebora"
         },
         {
           "name": "Bad Femme",
@@ -2429,6 +2991,15 @@
           "searchQuery": "Eudora La Victorie comprar",
           "description": "Explora peônia, íris e baunilha em registro elegante para eventos e escritório.",
           "linkedPerfumeId": "la-victorie-eudora"
+        },
+        {
+          "name": "Always On The Way",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Always On The Way comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha na proposta floral branco doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-always-on-the-way"
         }
       ]
     }
@@ -2536,7 +3107,26 @@
           "linkedPerfumeId": "guerlain-mon-guerlain-gold-collector-edition"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Iraklia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Iraklia comprar",
+          "description": "Compartilha notas de Fava Tonka, Baunilha na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-iraklia"
+        },
+        {
+          "name": "Vida Bela",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Vida Bela comprar",
+          "description": "Compartilha notas de Fava Tonka, Baunilha na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-vida-bela"
+        }
+      ]
     }
   },
   {
@@ -2644,7 +3234,26 @@
           "linkedPerfumeId": "victoria-s-secret-bare-vanilla-frosted"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Crater",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Crater comprar",
+          "description": "Compartilha notas de Baunilha na proposta aromático fougère baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-crater"
+        },
+        {
+          "name": "Femme Eau de Toilette",
+          "brand": "Zara",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "searchQuery": "Zara Femme Eau de Toilette comprar",
+          "description": "Compartilha notas de Bergamota, Peônia, Baunilha na proposta oriental baunilha (EDT (8 a 14%)).",
+          "linkedPerfumeId": "zara-femme-edt"
+        }
+      ]
     }
   },
   {
@@ -2756,7 +3365,26 @@
           "linkedPerfumeId": "good-girl"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Bergamota, Ylang-Ylang, Rosa na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        },
+        {
+          "name": "Selline",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Selline comprar",
+          "description": "Compartilha notas de Bergamota, Ylang-Ylang, Rosa na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-selline"
+        }
+      ]
     }
   },
   {
@@ -2864,7 +3492,26 @@
           "linkedPerfumeId": "coco-mademoiselle"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Femme Eau de Toilette",
+          "brand": "Zara",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "searchQuery": "Zara Femme Eau de Toilette comprar",
+          "description": "Compartilha notas de Bergamota, Peônia, Fava Tonka na proposta oriental baunilha (EDT (8 a 14%)).",
+          "linkedPerfumeId": "zara-femme-edt"
+        },
+        {
+          "name": "Iraklia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Iraklia comprar",
+          "description": "Compartilha notas de Fava Tonka, Baunilha na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-iraklia"
+        }
+      ]
     }
   },
   {
@@ -2984,7 +3631,26 @@
           "linkedPerfumeId": "armani-my-way-edp"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "N031",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N031 comprar",
+          "description": "Compartilha notas de Bergamota, Rosa Búlgara, Jasmim Sambac na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n031"
+        },
+        {
+          "name": "Dácia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dacia comprar",
+          "description": "Compartilha notas de Limão, Rosa Búlgara, Jasmim Sambac na proposta chipre floral pimenta rosa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dacia"
+        }
+      ]
     }
   },
   {
@@ -3091,7 +3757,26 @@
           "linkedPerfumeId": "rabanne-olympea-parfum"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Amêndoa, Jasmim Sambac, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        },
+        {
+          "name": "Go Girl",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Go Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Jasmim Sambac, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-go-girl"
+        }
+      ]
     }
   },
   {
@@ -3198,7 +3883,26 @@
           "linkedPerfumeId": "agua-de-cheiro-absinto"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Amêndoa, Jasmim Sambac, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        },
+        {
+          "name": "Go Girl",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Go Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Jasmim Sambac, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-go-girl"
+        }
+      ]
     }
   },
   {
@@ -3319,7 +4023,26 @@
           "linkedPerfumeId": "lancome-la-vie-est-belle-bouquet-de-printemps"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "N031",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N031 comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Flor de Laranjeira na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n031"
+        },
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Flor de Laranjeira na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        }
+      ]
     }
   },
   {
@@ -3441,7 +4164,26 @@
           "linkedPerfumeId": "valentino-donna-bir-intense"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Amêndoa, Bergamota, Café na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        },
+        {
+          "name": "Go Girl",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Go Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Bergamota, Café na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-go-girl"
+        }
+      ]
     }
   },
   {
@@ -3552,7 +4294,26 @@
           "linkedPerfumeId": "agua-de-cheiro-absinto"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Isidore",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Isidore comprar",
+          "description": "Compartilha notas de Sândalo, Baunilha na proposta oriental floral algodão-doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-isidore"
+        },
+        {
+          "name": "Itálica",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Italica comprar",
+          "description": "Compartilha notas de Amêndoa, Sândalo, Baunilha na proposta oriental baunilha amêndoa toffee (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-italica"
+        }
+      ]
     }
   },
   {
@@ -3674,7 +4435,26 @@
           "linkedPerfumeId": "armani-my-way-edp"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Bad Girl",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Bad Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Bergamota, Café na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-bad-girl"
+        },
+        {
+          "name": "N031",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N031 comprar",
+          "description": "Compartilha notas de Bergamota, Rosa Búlgara, Jasmim na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n031"
+        }
+      ]
     }
   },
   {
@@ -3781,7 +4561,26 @@
           "linkedPerfumeId": "rabanne-olympea-parfum"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Amêndoa, Jasmim Sambac, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        },
+        {
+          "name": "Go Girl",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Go Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Jasmim Sambac, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-go-girl"
+        }
+      ]
     }
   },
   {
@@ -3883,7 +4682,17 @@
           "linkedPerfumeId": "sabah-al-ward"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Amêndoa, Jasmim Sambac, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        }
+      ]
     }
   },
   {
@@ -3999,7 +4808,26 @@
           "linkedPerfumeId": "in-the-box-perfumes-la-belle-fleur"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Bergamota, Limão, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        },
+        {
+          "name": "Go Girl",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Go Girl comprar",
+          "description": "Compartilha notas de Bergamota, Limão, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-go-girl"
+        }
+      ]
     }
   },
   {
@@ -4108,7 +4936,26 @@
           "linkedPerfumeId": "valentino-valentino-donna-born-in-roma-pink-pp"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Bad Girl",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Bad Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Pimenta Rosa, Flor de Laranjeira na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-bad-girl"
+        },
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Amêndoa, Flor de Laranjeira, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        }
+      ]
     }
   },
   {
@@ -4230,7 +5077,26 @@
           "linkedPerfumeId": "victoria-s-secret-bare-vanilla-cashmere"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Bad Girl",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Bad Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Bergamota, Café na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-bad-girl"
+        },
+        {
+          "name": "Kismet Magic",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 189 a R$ 259 (ref. BR)",
+          "searchQuery": "Maison Alhambra Kismet Magic comprar",
+          "description": "Compartilha notas de Canela, Pralinê, Sândalo na proposta oriental baunilha conhaque canela (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-kismet-magic"
+        }
+      ]
     }
   },
   {
@@ -4337,7 +5203,26 @@
           "linkedPerfumeId": "rabanne-olympea-parfum"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Amêndoa, Jasmim Sambac, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        },
+        {
+          "name": "Go Girl",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Go Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Jasmim Sambac, Tuberosa na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-go-girl"
+        }
+      ]
     }
   },
   {
@@ -4459,7 +5344,26 @@
           "linkedPerfumeId": "armani-my-way-edp"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Always On The Way",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Always On The Way comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim Sambac, Flor de Laranjeira na proposta floral branco doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-always-on-the-way"
+        },
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Amêndoa, Bergamota, Café na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        }
+      ]
     }
   },
   {
@@ -4581,7 +5485,26 @@
           "linkedPerfumeId": "lancome-idole-now"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Dhébora",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dhebora comprar",
+          "description": "Compartilha notas de Amêndoa, Bergamota, Café na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dhebora"
+        },
+        {
+          "name": "Go Girl",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Go Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Bergamota, Café na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-go-girl"
+        }
+      ]
     }
   },
   {
@@ -4687,7 +5610,26 @@
           "linkedPerfumeId": "lattafa-fakhar-rose"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Sweet",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Sweet comprar",
+          "description": "Compartilha notas de Tuberosa, Fava Tonka na proposta oriental floral mel cereja (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-sweet"
+        },
+        {
+          "name": "Bad Girl",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Bad Girl comprar",
+          "description": "Compartilha notas de Jasmim Egípcio, Tuberosa, Fava Tonka na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-bad-girl"
+        }
+      ]
     }
   },
   {
@@ -4798,7 +5740,26 @@
           "linkedPerfumeId": "agua-de-cheiro-absinto"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Gade",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Gade comprar",
+          "description": "Compartilha notas de Jasmim, Sândalo, Baunilha na proposta oriental floral salgado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-gade"
+        },
+        {
+          "name": "Itálica",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Italica comprar",
+          "description": "Compartilha notas de Amêndoa, Sândalo, Baunilha na proposta oriental baunilha amêndoa toffee (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-italica"
+        }
+      ]
     }
   },
   {
@@ -4920,7 +5881,26 @@
           "linkedPerfumeId": "mugler-angel-elixir"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Bad Girl",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Bad Girl comprar",
+          "description": "Compartilha notas de Amêndoa, Bergamota, Café na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-bad-girl"
+        },
+        {
+          "name": "N031",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N031 comprar",
+          "description": "Compartilha notas de Bergamota, Rosa Búlgara, Jasmim na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n031"
+        }
+      ]
     }
   },
   {
@@ -5038,7 +6018,17 @@
           "similarityLabel": "Contratipo nacional floral-frutado",
           "priceRange": "R$ 149 a R$ 175 (100ml)",
           "searchQuery": "Nuancielo Hills perfume",
-          "description": "Alternativa brasileira alinhada ao perfil luminoso de lichia, rosa e vetiver."
+          "description": "Alternativa brasileira alinhada ao perfil luminoso de lichia, rosa e vetiver.",
+          "linkedPerfumeId": "nuancielo-hills"
+        },
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (96%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Rosa, Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
         }
       ]
     }
@@ -5148,7 +6138,26 @@
           "linkedPerfumeId": "lancome-lveb-intensement"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Iraklia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Iraklia comprar",
+          "description": "Compartilha notas de Baunilha na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-iraklia"
+        },
+        {
+          "name": "Vida Bela",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Vida Bela comprar",
+          "description": "Compartilha notas de Baunilha na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-vida-bela"
+        }
+      ]
     }
   },
   {
@@ -5255,7 +6264,26 @@
           "linkedPerfumeId": "yves-saint-laurent-baby-doll"
         }
       ],
-      "inspirados": []
+      "inspirados": [
+        {
+          "name": "Vida Bela",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Vida Bela comprar",
+          "description": "Compartilha notas de Baunilha Bourbon na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-vida-bela"
+        },
+        {
+          "name": "N024",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N024 comprar",
+          "description": "Compartilha notas de Baunilha Bourbon na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n024"
+        }
+      ]
     }
   }
 ]
