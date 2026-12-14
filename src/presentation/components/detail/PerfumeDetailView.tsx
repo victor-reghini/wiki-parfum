@@ -554,29 +554,27 @@ export function PerfumeDetailView({
                           fallbackLiquidHex={perfume.bottleLiquidHex}
                           fallbackAccentHex="#5E716A"
                         />
-                        <div className="min-w-0 flex-1">
-                          <div className="flex items-start justify-between gap-2">
-                            <div className="min-w-0">
-                              {targetId ? (
-                                <button
-                                  type="button"
-                                  onClick={() => onSelectPerfume(targetId)}
-                                  className="text-left text-sm font-semibold text-charcoal group-hover:text-sage transition block cursor-pointer before:content-[''] before:absolute before:inset-0 before:z-0"
-                                >
-                                  {similar.name}
-                                </button>
-                              ) : (
-                                <strong className="text-sm font-semibold text-charcoal block">
-                                  {similar.name}
-                                </strong>
-                              )}
-                              <span className="text-xs text-slate block">{similar.brand}</span>
-                            </div>
-                            <span className="text-xs font-semibold text-charcoal shrink-0">
-                              {similar.priceRange}
-                            </span>
+                        <div className="min-w-0 flex-1 space-y-1">
+                          <div>
+                            {targetId ? (
+                              <button
+                                type="button"
+                                onClick={() => onSelectPerfume(targetId)}
+                                className="text-left text-sm font-semibold text-charcoal leading-snug break-words group-hover:text-sage transition block cursor-pointer before:content-[''] before:absolute before:inset-0 before:z-0"
+                              >
+                                {similar.name}
+                              </button>
+                            ) : (
+                              <strong className="text-sm font-semibold text-charcoal leading-snug break-words block">
+                                {similar.name}
+                              </strong>
+                            )}
+                            <span className="text-xs text-slate block mt-0.5">{similar.brand}</span>
                           </div>
-                          <span className="inline-block text-[11px] font-semibold text-sage mt-1">
+                          <p className="text-xs font-semibold text-charcoal">
+                            {similar.priceRange}
+                          </p>
+                          <span className="inline-block text-[11px] font-semibold text-sage">
                             {similar.similarityLabel}
                           </span>
                         </div>
@@ -645,29 +643,27 @@ export function PerfumeDetailView({
                           fallbackLiquidHex={perfume.bottleLiquidHex}
                           fallbackAccentHex="#B89B72"
                         />
-                        <div className="min-w-0 flex-1">
-                          <div className="flex items-start justify-between gap-2">
-                            <div className="min-w-0">
-                              {targetId ? (
-                                <button
-                                  type="button"
-                                  onClick={() => onSelectPerfume(targetId)}
-                                  className="text-left text-sm font-semibold text-charcoal group-hover:text-sage transition block cursor-pointer before:content-[''] before:absolute before:inset-0 before:z-0"
-                                >
-                                  {inspired.name}
-                                </button>
-                              ) : (
-                                <strong className="text-sm font-semibold text-charcoal block">
-                                  {inspired.name}
-                                </strong>
-                              )}
-                              <span className="text-xs text-slate block">{inspired.brand}</span>
-                            </div>
-                            <span className="text-xs font-semibold text-charcoal shrink-0">
-                              {inspired.priceRange}
-                            </span>
+                        <div className="min-w-0 flex-1 space-y-1">
+                          <div>
+                            {targetId ? (
+                              <button
+                                type="button"
+                                onClick={() => onSelectPerfume(targetId)}
+                                className="text-left text-sm font-semibold text-charcoal leading-snug break-words group-hover:text-sage transition block cursor-pointer before:content-[''] before:absolute before:inset-0 before:z-0"
+                              >
+                                {inspired.name}
+                              </button>
+                            ) : (
+                              <strong className="text-sm font-semibold text-charcoal leading-snug break-words block">
+                                {inspired.name}
+                              </strong>
+                            )}
+                            <span className="text-xs text-slate block mt-0.5">{inspired.brand}</span>
                           </div>
-                          <span className="inline-block text-[11px] font-semibold text-gold-ink mt-1">
+                          <p className="text-xs font-semibold text-charcoal">
+                            {inspired.priceRange}
+                          </p>
+                          <span className="inline-block text-[11px] font-semibold text-gold-ink">
                             {inspired.similarityLabel}
                           </span>
                         </div>
