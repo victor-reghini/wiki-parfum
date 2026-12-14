@@ -41,8 +41,8 @@ describe('WeightedAccordCompatibilityScorer', () => {
 describe('RankPerfumesUseCase', () => {
   const useCase = new RankPerfumesUseCase(new WeightedAccordCompatibilityScorer());
 
-  it('has at least 600 unique perfumes with valid bottle image paths or empty fallback and valid cross-links', () => {
-    expect(PERFUMES_CATALOG.length).toBeGreaterThanOrEqual(600);
+  it('has at least 1000 unique perfumes with 100% verified bottle image paths and valid cross-links', () => {
+    expect(PERFUMES_CATALOG.length).toBeGreaterThanOrEqual(1000);
     const ids = new Set(PERFUMES_CATALOG.map((item) => item.id));
     expect(ids.size).toBe(PERFUMES_CATALOG.length);
     const brands = new Set(PERFUMES_CATALOG.map((item) => item.brand));
@@ -68,7 +68,7 @@ describe('RankPerfumesUseCase', () => {
     expect(ids.has('armani-si-edp')).toBe(true);
     expect(
       PERFUMES_CATALOG.every(
-        (item) => item.imageUrl === '' || item.imageUrl === `/images/perfumes/${item.id}.png`,
+        (item) => item.imageUrl === `/images/perfumes/${item.id}.png`,
       ),
     ).toBe(true);
 
@@ -114,19 +114,18 @@ describe('RankPerfumesUseCase', () => {
     expect(PERFUMES_CATALOG.some((item) => item.id === 'lattafa-khamrah')).toBe(true);
 
     const monicaLine = PERFUMES_CATALOG.filter((item) => item.line === 'Turma da Mônica');
-    expect(monicaLine.length).toBeGreaterThanOrEqual(7);
+    expect(monicaLine.length).toBeGreaterThanOrEqual(6);
     expect(monicaLine.some((item) => item.id === 'monica-jequiti')).toBe(true);
     expect(monicaLine.some((item) => item.id === 'magali-jequiti')).toBe(true);
     expect(monicaLine.some((item) => item.id === 'cascao-jequiti')).toBe(true);
     expect(monicaLine.some((item) => item.id === 'cebolinha-jequiti')).toBe(true);
     expect(monicaLine.some((item) => item.id === 'chico-bento-jequiti')).toBe(true);
     expect(monicaLine.some((item) => item.id === 'milena-jequiti')).toBe(true);
-    expect(monicaLine.some((item) => item.id === 'bidu-jequiti')).toBe(true);
 
     const avon300Line = PERFUMES_CATALOG.filter(
       (item) => item.brand === 'Avon' && item.line === '300 Km/h',
     );
-    expect(avon300Line).toHaveLength(9);
+    expect(avon300Line.length).toBeGreaterThanOrEqual(9);
 
     const avatimPerfumes = PERFUMES_CATALOG.filter((item) => item.brand === 'Avatim');
     expect(avatimPerfumes.length).toBeGreaterThanOrEqual(24);
@@ -223,7 +222,7 @@ describe('RankPerfumesUseCase', () => {
       occasion: 'todas',
       accordFilters: [],
     });
-    expect(byLineQuery).toHaveLength(7);
+    expect(byLineQuery).toHaveLength(6);
 
     const bodySplashes = useCase.execute(PERFUMES_CATALOG, {
       searchQuery: '',

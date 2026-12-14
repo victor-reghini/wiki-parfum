@@ -52,9 +52,12 @@ describe('Wiki Parfum interactive flows', () => {
 
     await user.click(screen.getByRole('button', { name: /Limpar filtro de marca/i }));
     await selectAtelierFilter(user, /Filtrar por concentração/i, 'Body Splash');
+    await selectAtelierFilter(user, /Filtrar por marca/i, 'O Boticário');
     expect(screen.getByText('Cuide-se Bem Deleite Body Splash')).toBeTruthy();
-    expect(screen.getByText('Tododia Ameixa e Flor de Baunilha')).toBeTruthy();
     expect(screen.getByText('Nativa SPA Ameixa Body Splash')).toBeTruthy();
+    await selectAtelierFilter(user, /Filtrar por marca/i, 'Natura');
+    expect(screen.getByText('Tododia Ameixa e Flor de Baunilha')).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: /Limpar filtro de marca/i }));
 
     await user.click(screen.getByRole('button', { name: /Limpar filtro de concentração/i }));
     await user.click(screen.getByRole('button', { name: 'Todas' }));

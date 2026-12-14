@@ -1585,6 +1585,7 @@ export const INTL_DESIGNER_MODERN_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'dg-the-one-fem-edp',
+    imageUrl: '/images/perfumes/dg-the-one-fem-edp.png',
     name: 'The One Eau de Parfum Feminino',
     brand: 'Dolce & Gabbana',
     line: 'The One',

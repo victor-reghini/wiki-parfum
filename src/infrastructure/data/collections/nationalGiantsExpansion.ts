@@ -5,6 +5,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   // O BOTICÁRIO (MALBEC, LILY, EGEO, FLORATTA, ZAAD, THE BLEND, COFFEE, GLAMOUR, QUASAR, BODY SPLASH)
   buildPerfume({
     id: 'malbec-elegant',
+    imageUrl: '/images/perfumes/malbec-elegant.png',
     name: 'Malbec Elegant',
     brand: 'O Boticário',
     line: 'Malbec',
@@ -47,6 +48,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'malbec-body-spray',
+    imageUrl: '/images/perfumes/malbec-body-spray.png',
     name: 'Malbec Desodorante Body Spray',
     brand: 'O Boticário',
     line: 'Malbec',
@@ -80,6 +82,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'lily-lumiere-edp',
+    imageUrl: '/images/perfumes/lily-lumiere-edp.png',
     name: 'Lily Lumière Eau de Parfum',
     brand: 'O Boticário',
     line: 'Lily',
@@ -123,6 +126,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'lily-le-parfum',
+    imageUrl: '/images/perfumes/lily-le-parfum.png',
     name: 'Lily Le Parfum',
     brand: 'O Boticário',
     line: 'Lily',
@@ -155,6 +159,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'love-lily-edp',
+    imageUrl: '/images/perfumes/love-lily-edp.png',
     name: 'Love Lily Eau de Parfum',
     brand: 'O Boticário',
     line: 'Lily',
@@ -187,6 +192,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'lily-body-splash',
+    imageUrl: '/images/perfumes/lily-body-splash.png',
     name: 'Lily Acetinado Body Splash',
     brand: 'O Boticário',
     line: 'Lily',
@@ -220,6 +226,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'egeo-dolce-colors',
+    imageUrl: '/images/perfumes/egeo-dolce-colors.png',
     name: 'Egeo Dolce Colors Desodorante Colônia',
     brand: 'O Boticário',
     line: 'Egeo',
@@ -252,6 +259,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'egeo-vanilla-vibe',
+    imageUrl: '/images/perfumes/egeo-vanilla-vibe.png',
     name: 'Egeo Vanilla Vibe Desodorante Colônia',
     brand: 'O Boticário',
     line: 'Egeo',
@@ -284,6 +292,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'egeo-spicy-vibe',
+    imageUrl: '/images/perfumes/egeo-spicy-vibe.png',
     name: 'Egeo Spicy Vibe Desodorante Colônia',
     brand: 'O Boticário',
     line: 'Egeo',
@@ -316,22 +325,25 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'egeo-dolce-body-splash',
-    name: 'Egeo Dolce Body Splash',
+    imageUrl: '/images/perfumes/egeo-dolce-body-splash.png',
+    name: 'Egeo Dolce Desodorante Body Spray',
     brand: 'O Boticário',
     line: 'Egeo',
     origin: 'Nacional',
     country: 'Brasil',
     concentrationType: 'Body Splash',
-    volumeOptions: '200ml',
+    concentration: 'Desodorante Body Spray',
+    concentrationShort: 'Body Spray (2 a 4%)',
+    volumeOptions: '100ml',
     audience: 'Feminino',
     olfactoryFamily: 'Oriental Gourmand Marshmallow Leve',
     perfumer: 'Frank Voelkl',
     isPartialSheet: true,
-    priceRange: 'R$ 74 a R$ 94 (ref. BR)',
+    priceRange: 'R$ 44 a R$ 65 (ref. BR)',
     bottleLiquidHex: '#F3A8BA',
     bottleAccentHex: '#D16D88',
     summary:
-      'Bruma desodorante corporal com o famoso acorde doce de marshmallow, sorvete de framboesa, algodão-doce e baunilha do Egeo Dolce.',
+      'Versão desodorante body spray com o famoso acorde doce de marshmallow, sorvete de framboesa, algodão-doce e baunilha do Egeo Dolce.',
     occasions: ['Dia', 'Outono', 'Primavera', 'Noite'],
     climateStats: { inverno: 76, primavera: 78, verao: 48, outono: 82, dia: 78, noite: 78 },
     accords: [
@@ -347,6 +359,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'floratta-red-blossom',
+    imageUrl: '/images/perfumes/floratta-red-blossom.png',
     name: 'Floratta Red Blossom',
     brand: 'O Boticário',
     line: 'Floratta',
@@ -379,6 +392,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'floratta-my-blue',
+    imageUrl: '/images/perfumes/floratta-my-blue.png',
     name: 'Floratta My Blue',
     brand: 'O Boticário',
     line: 'Floratta',
@@ -411,6 +425,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'floratta-blue-body-splash',
+    imageUrl: '/images/perfumes/floratta-blue-body-splash.png',
     name: 'Floratta Blue Body Splash',
     brand: 'O Boticário',
     line: 'Floratta',
@@ -442,6 +457,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'zaad-santal-edp',
+    imageUrl: '/images/perfumes/zaad-santal-edp.png',
     name: 'Zaad Santal Eau de Parfum',
     brand: 'O Boticário',
     line: 'Zaad',
@@ -474,6 +490,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'zaad-expedition-edp',
+    imageUrl: '/images/perfumes/zaad-expedition-edp.png',
     name: 'Zaad Expedition Eau de Parfum',
     brand: 'O Boticário',
     line: 'Zaad',
@@ -506,6 +523,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'zaad-arctic-edp',
+    imageUrl: '/images/perfumes/zaad-arctic-edp.png',
     name: 'Zaad Arctic Eau de Parfum',
     brand: 'O Boticário',
     line: 'Zaad',
@@ -538,6 +556,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'the-blend-edp',
+    imageUrl: '/images/perfumes/the-blend-edp.png',
     name: 'The Blend Eau de Parfum',
     brand: 'O Boticário',
     line: 'The Blend',
@@ -570,6 +589,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'the-blend-cardamom-edp',
+    imageUrl: '/images/perfumes/the-blend-cardamom-edp.png',
     name: 'The Blend Cardamom Eau de Parfum',
     brand: 'O Boticário',
     line: 'The Blend',
@@ -602,6 +622,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'cuide-se-bem-nuvem-splash',
+    imageUrl: '/images/perfumes/cuide-se-bem-nuvem-splash.png',
     name: 'Cuide-se Bem Nuvem Body Splash',
     brand: 'O Boticário',
     line: 'Cuide-se Bem',
@@ -633,6 +654,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'cuide-se-bem-rosa-algodao-splash',
+    imageUrl: '/images/perfumes/cuide-se-bem-rosa-algodao-splash.png',
     name: 'Cuide-se Bem Rosa e Algodão Body Splash',
     brand: 'O Boticário',
     line: 'Cuide-se Bem',
@@ -664,6 +686,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'cuide-se-bem-pessegura-splash',
+    imageUrl: '/images/perfumes/cuide-se-bem-pessegura-splash.png',
     name: 'Cuide-se Bem Pessegura Body Splash',
     brand: 'O Boticário',
     line: 'Cuide-se Bem',
@@ -695,6 +718,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'nativa-spa-ameixa-negra-splash',
+    imageUrl: '/images/perfumes/nativa-spa-ameixa-negra-splash.png',
     name: 'Nativa SPA Ameixa Negra Body Splash',
     brand: 'O Boticário',
     line: 'Nativa SPA',
@@ -727,6 +751,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'nativa-spa-quinoa-splash',
+    imageUrl: '/images/perfumes/nativa-spa-quinoa-splash.png',
     name: 'Nativa SPA Quinoa Body Splash',
     brand: 'O Boticário',
     line: 'Nativa SPA',
@@ -758,6 +783,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'nativa-spa-baunilha-real-splash',
+    imageUrl: '/images/perfumes/nativa-spa-baunilha-real-splash.png',
     name: 'Nativa SPA Baunilha Real Body Splash',
     brand: 'O Boticário',
     line: 'Nativa SPA',
@@ -789,6 +815,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'coffee-man-seduction',
+    imageUrl: '/images/perfumes/coffee-man-seduction.png',
     name: 'Coffee Man Seduction Desodorante Colônia',
     brand: 'O Boticário',
     line: 'Coffee',
@@ -821,6 +848,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'coffee-man-sense',
+    imageUrl: '/images/perfumes/coffee-man-sense.png',
     name: 'Coffee Man Sense Desodorante Colônia',
     brand: 'O Boticário',
     line: 'Coffee',
@@ -853,6 +881,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'coffee-man-unique',
+    imageUrl: '/images/perfumes/coffee-man-unique.png',
     name: 'Coffee Man Unique Desodorante Colônia',
     brand: 'O Boticário',
     line: 'Coffee',
@@ -885,6 +914,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'glamour-classico',
+    imageUrl: '/images/perfumes/glamour-classico.png',
     name: 'Glamour Desodorante Colônia',
     brand: 'O Boticário',
     line: 'Glamour',
@@ -918,6 +948,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'quasar-ice',
+    imageUrl: '/images/perfumes/quasar-ice.png',
     name: 'Quasar Ice Desodorante Colônia',
     brand: 'O Boticário',
     line: 'Quasar',
@@ -1260,6 +1291,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'kaiak-classico-fem',
+    imageUrl: '/images/perfumes/kaiak-classico-fem.png',
     name: 'Kaiak Clássico Feminino Desodorante Colônia',
     brand: 'Natura',
     line: 'Kaiak',
@@ -1530,6 +1562,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'natura-homem-potence',
+    imageUrl: '/images/perfumes/natura-homem-potence.png',
     name: 'Natura Homem Potence Deo Parfum',
     brand: 'Natura',
     line: 'Homem',
@@ -1547,7 +1580,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
     bottleLiquidHex: '#592028',
     bottleAccentHex: '#251418',
     summary:
-      'Fusão envolvente e noturna de pimenta preta, ameixa suculenta, fava tonka e sândalo cremoso com excelente fixação.',
+      'Edição internacional correspondente ao Homem Sagaz no Brasil: fusão envolvente e noturna de pimenta preta, ameixa suculenta, fava tonka e sândalo cremoso.',
     occasions: ['Noite', 'Inverno', 'Encontros', 'Outono'],
     climateStats: { inverno: 90, primavera: 56, verao: 22, outono: 90, dia: 40, noite: 94 },
     accords: [
@@ -1599,6 +1632,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'natura-tododia-cereja-avela-splash',
+    imageUrl: '/images/perfumes/natura-tododia-cereja-avela-splash.png',
     name: 'Tododia Cereja e Avelã Body Splash',
     brand: 'Natura',
     line: 'Tododia',
@@ -1630,6 +1664,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'natura-tododia-macadamia-splash',
+    imageUrl: '/images/perfumes/natura-tododia-macadamia-splash.png',
     name: 'Tododia Macadâmia Body Splash',
     brand: 'Natura',
     line: 'Tododia',
@@ -1661,6 +1696,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'natura-tododia-framboesa-pimenta-rosa-splash',
+    imageUrl: '/images/perfumes/natura-tododia-framboesa-pimenta-rosa-splash.png',
     name: 'Tododia Framboesa e Pimenta Rosa Body Splash',
     brand: 'Natura',
     line: 'Tododia',
@@ -1692,6 +1728,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'natura-tododia-manga-rosa-coco-splash',
+    imageUrl: '/images/perfumes/natura-tododia-manga-rosa-coco-splash.png',
     name: 'Tododia Manga Rosa e Água de Coco Body Splash',
     brand: 'Natura',
     line: 'Tododia',
@@ -1723,6 +1760,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'natura-tododia-algodao-splash',
+    imageUrl: '/images/perfumes/natura-tododia-algodao-splash.png',
     name: 'Tododia Algodão Body Splash',
     brand: 'Natura',
     line: 'Tododia',
@@ -1754,6 +1792,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'natura-paz-e-humor',
+    imageUrl: '/images/perfumes/natura-paz-e-humor.png',
     name: 'Paz e Humor Desodorante Colônia',
     brand: 'Natura',
     line: 'Humor',
@@ -1786,6 +1825,7 @@ export const NATIONAL_GIANTS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'natura-meu-primeiro-humor',
+    imageUrl: '/images/perfumes/natura-meu-primeiro-humor.png',
     name: 'Meu Primeiro Humor Desodorante Colônia',
     brand: 'Natura',
     line: 'Humor',

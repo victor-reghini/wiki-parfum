@@ -261,6 +261,7 @@ export const INTL_DESIGNER_CLASSICS_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'miss-dior-hair-mist',
+    imageUrl: '/images/perfumes/miss-dior-hair-mist.png',
     name: 'Miss Dior Hair Mist',
     brand: 'Dior',
     line: 'Miss Dior',

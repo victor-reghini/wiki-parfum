@@ -5,6 +5,12 @@ import { INTL_DESIGNER_CLASSICS_EXPANSION } from './collections/intlDesignerClas
 import { INTL_DESIGNER_MODERN_EXPANSION } from './collections/intlDesignerModernExpansion';
 import { INTL_DESIGNER_PRESTIGE_EXPANSION } from './collections/intlDesignerPrestigeExpansion';
 import { INTL_NICHE_ARAB_MISTS_EXPANSION } from './collections/intlNicheArabMistsExpansion';
+import { EXPANSION_1000_INTL_CLASSICS } from './collections/expansion1000IntlClassics';
+import { EXPANSION_1000_INTL_DESIGNERS_A } from './collections/expansion1000IntlDesignersA';
+import { EXPANSION_1000_INTL_DESIGNERS_B } from './collections/expansion1000IntlDesignersB';
+import { EXPANSION_1000_INTL_DESIGNERS_C } from './collections/expansion1000IntlDesignersC';
+import { EXPANSION_1000_INTL_DESIGNERS_D } from './collections/expansion1000IntlDesignersD';
+import { EXPANSION_1000_INTL_NICHE_ARAB_MISTS } from './collections/expansion1000IntlNicheArabMists';
 import { NICHE_AND_ARAB_PERFUMES } from './collections/nicheAndArabPerfumes';
 import { INTERNATIONAL_PERFUMES } from './internationalPerfumes';
 import { NATIONAL_PERFUMES } from './nationalPerfumes';
@@ -17,6 +23,12 @@ export const PERFUMES_CATALOG: readonly Perfume[] = [
   ...INTL_DESIGNER_MODERN_EXPANSION,
   ...INTL_DESIGNER_PRESTIGE_EXPANSION,
   ...INTL_NICHE_ARAB_MISTS_EXPANSION,
+  ...EXPANSION_1000_INTL_CLASSICS,
+  ...EXPANSION_1000_INTL_DESIGNERS_A,
+  ...EXPANSION_1000_INTL_DESIGNERS_B,
+  ...EXPANSION_1000_INTL_DESIGNERS_C,
+  ...EXPANSION_1000_INTL_DESIGNERS_D,
+  ...EXPANSION_1000_INTL_NICHE_ARAB_MISTS,
   ...NICHE_AND_ARAB_PERFUMES,
   ...NATIONAL_PERFUMES,
 ];

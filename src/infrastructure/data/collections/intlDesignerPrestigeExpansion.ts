@@ -630,6 +630,7 @@ export const INTL_DESIGNER_PRESTIGE_EXPANSION: readonly Perfume[] = [
   }),
   buildPerfume({
     id: 'valentino-uomo-bir-intense',
+    imageUrl: '/images/perfumes/valentino-uomo-bir-intense.png',
     name: 'Uomo Born in Roma Intense',
     brand: 'Valentino',
     line: 'Born in Roma',
