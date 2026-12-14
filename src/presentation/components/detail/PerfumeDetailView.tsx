@@ -97,86 +97,55 @@ export function PerfumeDetailView({
 
   return (
     <div className="atelier-fade-in space-y-6 sm:space-y-8">
-      <div className="space-y-3">
-        <nav aria-label="Navegação estrutural" className="text-xs text-slate">
-          <ol className="flex flex-wrap items-center gap-1">
-            <li>
-              <button
-                type="button"
-                onClick={onBackToCatalog}
-                className="min-h-[36px] inline-flex items-center px-1.5 -ml-1.5 rounded-lg hover:text-charcoal hover:underline underline-offset-4 cursor-pointer transition"
-              >
-                Catálogo
-              </button>
-            </li>
-            <li aria-hidden="true" className="text-hairline select-none px-0.5">
-              &gt;
-            </li>
-            <li>
-              <button
-                type="button"
-                onClick={() => onFilterByBrand(perfume.brand)}
-                className="min-h-[36px] inline-flex items-center px-1.5 rounded-lg hover:text-charcoal hover:underline underline-offset-4 cursor-pointer transition"
-              >
-                {perfume.brand}
-              </button>
-            </li>
-            {perfume.line && (
-              <>
-                <li aria-hidden="true" className="text-hairline select-none px-0.5">
-                  &gt;
-                </li>
-                <li>
-                  <button
-                    type="button"
-                    onClick={() => onFilterByLine(perfume.brand, perfume.line!)}
-                    className="min-h-[36px] inline-flex items-center px-1.5 rounded-lg hover:text-charcoal hover:underline underline-offset-4 cursor-pointer transition"
-                  >
-                    {perfume.line}
-                  </button>
-                </li>
-              </>
-            )}
-            <li aria-hidden="true" className="text-hairline select-none px-0.5">
-              &gt;
-            </li>
-            <li>
-              <span aria-current="page" className="font-semibold text-charcoal px-1.5">
-                {perfume.name}
-              </span>
-            </li>
-          </ol>
-        </nav>
-
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <button
-            type="button"
-            onClick={onBackToCatalog}
-            className="min-h-[44px] inline-flex items-center gap-2 px-3 py-2 -ml-3 rounded-xl text-xs font-semibold text-slate hover:text-charcoal hover:bg-sand cursor-pointer transition"
-          >
-            <span aria-hidden="true">&larr;</span>
-            <span>Voltar ao catálogo</span>
-          </button>
-
-          <div className="flex items-center gap-2">
-            <label htmlFor="seletor-rapido-perfume" className="text-xs text-slate font-medium">
-              Trocar ficha:
-            </label>
-            <select
-              id="seletor-rapido-perfume"
-              value={perfume.id}
-              onChange={(event) => onSelectPerfume(event.target.value)}
-              className="min-h-[44px] max-w-[220px] sm:max-w-xs px-3 py-2 rounded-xl bg-white border border-hairline text-xs font-semibold text-charcoal focus:border-sage cursor-pointer"
+      <nav aria-label="Navegação estrutural" className="text-xs text-slate">
+        <ol className="flex flex-wrap items-center gap-1">
+          <li>
+            <button
+              type="button"
+              onClick={onBackToCatalog}
+              className="min-h-[36px] inline-flex items-center px-1.5 -ml-1.5 rounded-lg hover:text-charcoal hover:underline underline-offset-4 cursor-pointer transition"
             >
-              {allPerfumes.map((item) => (
-                <option key={item.id} value={item.id}>
-                  {item.name} ({item.brand})
-                </option>
-              ))}
-            </select>
-          </div>
-        </div>
-      </div>
+              Catálogo
+            </button>
+          </li>
+          <li aria-hidden="true" className="text-hairline select-none px-0.5">
+            &gt;
+          </li>
+          <li>
+            <button
+              type="button"
+              onClick={() => onFilterByBrand(perfume.brand)}
+              className="min-h-[36px] inline-flex items-center px-1.5 rounded-lg hover:text-charcoal hover:underline underline-offset-4 cursor-pointer transition"
+            >
+              {perfume.brand}
+            </button>
+          </li>
+          {perfume.line && (
+            <>
+              <li aria-hidden="true" className="text-hairline select-none px-0.5">
+                &gt;
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => onFilterByLine(perfume.brand, perfume.line!)}
+                  className="min-h-[36px] inline-flex items-center px-1.5 rounded-lg hover:text-charcoal hover:underline underline-offset-4 cursor-pointer transition"
+                >
+                  {perfume.line}
+                </button>
+              </li>
+            </>
+          )}
+          <li aria-hidden="true" className="text-hairline select-none px-0.5">
+            &gt;
+          </li>
+          <li>
+            <span aria-current="page" className="font-semibold text-charcoal px-1.5">
+              {perfume.name}
+            </span>
+          </li>
+        </ol>
+      </nav>
 
       <section className="bg-white rounded-3xl border border-hairline p-5 sm:p-7 lg:p-9">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-start">

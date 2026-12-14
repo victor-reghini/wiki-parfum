@@ -6,6 +6,7 @@ import type {
   PerfumeOrigin,
 } from '../../../domain/entities/Perfume';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
+import type { NoteOption } from '../../../domain/services/noteFilterUtils';
 import {
   ACCORD_PALETTE,
   ALL_ACCORD_NAMES,
@@ -14,9 +15,12 @@ import {
 } from '../../../infrastructure/data/accordPalette';
 import { CloseIcon, PlusIcon, SearchIcon, SlidersIcon } from '../icons/AtelierIcons';
 import { AtelierFilterSelect } from './AtelierFilterSelect';
+import { NoteFilterSection } from './NoteFilterSection';
 
 interface AccordSliderPanelProps {
   readonly accordFilters: readonly AccordFilter[];
+  readonly noteFilters: readonly string[];
+  readonly availableNotes: readonly NoteOption[];
   readonly searchQuery: string;
   readonly categoryFilter: 'todos' | PerfumeCategory;
   readonly originFilter: 'todas' | PerfumeOrigin;
@@ -30,6 +34,9 @@ interface AccordSliderPanelProps {
   readonly onUpdateAccordIntensity: (name: AccordName, value: number) => void;
   readonly onAddAccord: (name: AccordName) => void;
   readonly onRemoveAccord: (name: AccordName) => void;
+  readonly onToggleNote: (noteName: string) => void;
+  readonly onRemoveNote: (noteName: string) => void;
+  readonly onClearNotes: () => void;
   readonly onClearAll: () => void;
   readonly onSearchChange: (value: string) => void;
   readonly onCategoryChange: (value: 'todos' | PerfumeCategory) => void;
@@ -56,6 +63,8 @@ const ORIGINS: readonly { value: 'todas' | PerfumeOrigin; label: string }[] = [
 
 export function AccordSliderPanel({
   accordFilters,
+  noteFilters,
+  availableNotes,
   searchQuery,
   categoryFilter,
   originFilter,
@@ -69,6 +78,9 @@ export function AccordSliderPanel({
   onUpdateAccordIntensity,
   onAddAccord,
   onRemoveAccord,
+  onToggleNote,
+  onRemoveNote,
+  onClearNotes,
   onClearAll,
   onSearchChange,
   onCategoryChange,
@@ -89,6 +101,7 @@ export function AccordSliderPanel({
 
   const hasAnyFilter =
     accordFilters.length > 0 ||
+    noteFilters.length > 0 ||
     searchQuery.trim().length > 0 ||
     categoryFilter !== 'todos' ||
     originFilter !== 'todas' ||
@@ -151,7 +164,7 @@ export function AccordSliderPanel({
               className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
             >
               <PlusIcon className="w-3.5 h-3.5" />
-              <span>Adicionar nota</span>
+              <span>Adicionar acorde</span>
             </button>
 
             {showAddMenu && (
@@ -295,10 +308,20 @@ export function AccordSliderPanel({
         ) : (
           <div className="text-center py-5 px-4 bg-alabaster rounded-2xl border border-dashed border-hairline">
             <p className="text-xs text-slate">
-              Nenhum acorde ativo nos controles deslizantes. Use "Adicionar nota" acima para ordenar o catálogo por afinidade olfativa.
+              Nenhum acorde ativo nos controles deslizantes. Use &quot;Adicionar acorde&quot; acima para ordenar o catálogo por afinidade olfativa.
             </p>
           </div>
         )}
+
+        <div className="pt-4 border-t border-hairline">
+          <NoteFilterSection
+            selectedNotes={noteFilters}
+            availableNotes={availableNotes}
+            onToggleNote={onToggleNote}
+            onRemoveNote={onRemoveNote}
+            onClearNotes={onClearNotes}
+          />
+        </div>
 
         <div className="pt-4 border-t border-hairline space-y-3">
           <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">

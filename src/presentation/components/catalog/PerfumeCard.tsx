@@ -1,14 +1,21 @@
 import type { RankedPerfume } from '../../../application/useCases/RankPerfumesUseCase';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
+import {
+  getUniquePerfumeNotes,
+  normalizeNoteText,
+} from '../../../domain/services/noteFilterUtils';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
 import { CheckIcon, CompareScaleIcon } from '../icons/AtelierIcons';
+
+const MAX_CARD_NOTES = 8;
 
 interface PerfumeCardProps {
   readonly item: RankedPerfume;
   readonly rankIndex: number;
   readonly hasActiveSliders: boolean;
   readonly activeAccordFilters: readonly AccordFilter[];
+  readonly activeNoteFilters: readonly string[];
   readonly isInComparison: boolean;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
@@ -19,12 +26,25 @@ export function PerfumeCard({
   rankIndex,
   hasActiveSliders,
   activeAccordFilters,
+  activeNoteFilters,
   isInComparison,
   onOpenDetail,
   onToggleCompare,
 }: PerfumeCardProps) {
   const { perfume, compatibility } = item;
   const topAccords = perfume.accords.slice(0, 4);
+
+  const activeNoteSet = new Set(activeNoteFilters.map(normalizeNoteText).filter(Boolean));
+  const allNotes = getUniquePerfumeNotes(perfume);
+  const orderedNotes =
+    activeNoteSet.size > 0
+      ? [
+          ...allNotes.filter((note) => activeNoteSet.has(normalizeNoteText(note))),
+          ...allNotes.filter((note) => !activeNoteSet.has(normalizeNoteText(note))),
+        ]
+      : allNotes;
+  const visibleNotes = orderedNotes.slice(0, MAX_CARD_NOTES);
+  const hiddenNotesCount = Math.max(0, orderedNotes.length - visibleNotes.length);
 
   const badgeStyle =
     compatibility.tier === 'high'
@@ -144,6 +164,36 @@ export function PerfumeCard({
             );
           })}
         </div>
+
+        {visibleNotes.length > 0 && (
+          <div className="space-y-1.5">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-slate block">
+              Notas
+            </span>
+            <div className="flex flex-wrap items-center gap-1.5">
+              {visibleNotes.map((note) => {
+                const isFiltered = activeNoteSet.has(normalizeNoteText(note));
+                return (
+                  <span
+                    key={note}
+                    className={`text-[11px] px-2.5 py-0.5 rounded-full border ${
+                      isFiltered
+                        ? 'bg-sage/12 border-sage/40 text-charcoal font-semibold'
+                        : 'bg-alabaster border-hairline text-slate font-medium'
+                    }`}
+                  >
+                    {note}
+                  </span>
+                );
+              })}
+              {hiddenNotesCount > 0 && (
+                <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-sand text-slate">
+                  +{hiddenNotesCount}
+                </span>
+              )}
+            </div>
+          </div>
+        )}
 
         <div className="flex items-center justify-between gap-2 pt-1">
           <button

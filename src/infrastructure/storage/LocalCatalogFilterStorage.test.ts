@@ -45,6 +45,7 @@ describe('LocalCatalogFilterStorage', () => {
           { name: 'inexistente', intensity: 80 },
           { name: 'amadeirado', intensity: 3 },
         ],
+        noteFilters: ['  Bergamota ', 'bergamota', '', 123, 'Baunilha'],
         basedOnPerfumeLabel: '  Dior Sauvage  ',
       }),
     );
@@ -62,6 +63,7 @@ describe('LocalCatalogFilterStorage', () => {
         { name: 'cítrico', intensity: 100 },
         { name: 'amadeirado', intensity: 10 },
       ],
+      noteFilters: ['Bergamota', 'Baunilha'],
       basedOnPerfumeLabel: 'Dior Sauvage',
     });
 
@@ -70,9 +72,17 @@ describe('LocalCatalogFilterStorage', () => {
       brandFilter: 'O Boticário',
       lineFilter: 'Malbec',
       accordFilters: [{ name: 'amadeirado' as const, intensity: 80 }],
+      noteFilters: ['Patchouli'],
     };
     storage.save(customSnapshot);
     expect(storage.load()).toEqual(customSnapshot);
+
+    const noteOnlySnapshot = {
+      ...DEFAULT_CATALOG_FILTER_SNAPSHOT,
+      noteFilters: ['Lavanda'],
+    };
+    storage.save(noteOnlySnapshot);
+    expect(storage.load()).toEqual(noteOnlySnapshot);
   });
 
   it('clears persisted storage when saving an inactive default snapshot', () => {

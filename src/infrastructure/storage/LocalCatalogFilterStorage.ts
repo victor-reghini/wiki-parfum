@@ -11,6 +11,7 @@ import {
   type ICatalogFilterStorage,
 } from '../../domain/repositories/CatalogFilterStorage';
 import type { AccordFilter } from '../../domain/services/CompatibilityScorer';
+import { normalizeNoteText } from '../../domain/services/noteFilterUtils';
 import { ALL_ACCORD_NAMES, CONCENTRATION_TYPE_OPTIONS } from '../data/accordPalette';
 
 export const CATALOG_FILTER_STORAGE_KEY = 'wiki-parfum:catalog-filters-v1';
@@ -53,6 +54,27 @@ function sanitizeAccordFilters(rawAccords: unknown): readonly AccordFilter[] {
 
     seen.add(typedName);
     sanitized.push({ name: typedName, intensity });
+  }
+
+  return sanitized;
+}
+
+function sanitizeNoteFilters(rawNotes: unknown): readonly string[] {
+  if (!Array.isArray(rawNotes)) return [];
+
+  const seen = new Set<string>();
+  const sanitized: string[] = [];
+
+  for (const item of rawNotes) {
+    if (typeof item !== 'string') continue;
+    const trimmed = item.trim();
+    if (!trimmed) continue;
+
+    const normalized = normalizeNoteText(trimmed);
+    if (!normalized || seen.has(normalized)) continue;
+
+    seen.add(normalized);
+    sanitized.push(trimmed);
   }
 
   return sanitized;
@@ -104,6 +126,7 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
           ? record.basedOnPerfumeLabel.trim()
           : null;
       const accordFilters = sanitizeAccordFilters(record.accordFilters);
+      const noteFilters = sanitizeNoteFilters(record.noteFilters);
 
       const snapshot: CatalogFilterSnapshot = {
         searchQuery,
@@ -114,6 +137,7 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
         concentrationFilter,
         occasionFilter,
         accordFilters,
+        noteFilters,
         basedOnPerfumeLabel,
       };
 

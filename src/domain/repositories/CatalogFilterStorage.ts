@@ -14,6 +14,7 @@ export interface CatalogFilterSnapshot {
   readonly concentrationFilter: 'todas' | ConcentrationType;
   readonly occasionFilter: 'todas' | string;
   readonly accordFilters: readonly AccordFilter[];
+  readonly noteFilters: readonly string[];
   readonly basedOnPerfumeLabel: string | null;
 }
 
@@ -26,12 +27,14 @@ export const DEFAULT_CATALOG_FILTER_SNAPSHOT: CatalogFilterSnapshot = {
   concentrationFilter: 'todas',
   occasionFilter: 'todas',
   accordFilters: [],
+  noteFilters: [],
   basedOnPerfumeLabel: null,
 };
 
 export function hasActiveCatalogFilters(snapshot: CatalogFilterSnapshot): boolean {
   return (
     snapshot.accordFilters.length > 0 ||
+    snapshot.noteFilters.length > 0 ||
     snapshot.searchQuery.trim().length > 0 ||
     snapshot.categoryFilter !== 'todos' ||
     snapshot.originFilter !== 'todas' ||

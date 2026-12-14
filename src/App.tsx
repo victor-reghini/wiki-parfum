@@ -253,6 +253,8 @@ export function App() {
           rankedPerfumes={catalog.rankedPerfumes}
           totalCatalogCount={catalog.perfumes.length}
           accordFilters={catalog.accordFilters}
+          noteFilters={catalog.noteFilters}
+          availableNotes={catalog.availableNotes}
           searchQuery={catalog.searchQuery}
           categoryFilter={catalog.categoryFilter}
           originFilter={catalog.originFilter}
@@ -267,6 +269,9 @@ export function App() {
           onUpdateAccordIntensity={catalog.updateAccordIntensity}
           onAddAccord={catalog.addAccordFilter}
           onRemoveAccord={catalog.removeAccordFilter}
+          onToggleNote={catalog.toggleNoteFilter}
+          onRemoveNote={catalog.removeNoteFilter}
+          onClearNotes={catalog.clearNoteFilters}
           onClearAll={() => {
             catalog.clearAllFilters();
             pushBrowserRoute({ page: 'catalog' });

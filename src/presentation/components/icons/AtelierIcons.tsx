@@ -114,6 +114,18 @@ export function ChevronDownIcon(props: IconProps) {
   );
 }
 
+export function NoteLeafIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true" {...props}>
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M5 19c1.5-7 7-12 14-14-1 7-6 12.5-14 14Zm0 0 7-7"
+      />
+    </svg>
+  );
+}
+
 export function SeasonIcon({ kind, className }: { kind: 'primavera' | 'verao' | 'outono' | 'inverno' | 'dia' | 'noite'; className?: string }) {
   switch (kind) {
     case 'primavera':

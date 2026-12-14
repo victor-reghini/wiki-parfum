@@ -8,6 +8,7 @@ import type {
   PerfumeOrigin,
 } from '../../domain/entities/Perfume';
 import type { AccordFilter } from '../../domain/services/CompatibilityScorer';
+import { extractCatalogNotes, normalizeNoteText } from '../../domain/services/noteFilterUtils';
 import {
   DEFAULT_CATALOG_FILTER_SNAPSHOT,
   type CatalogFilterSnapshot,
@@ -45,6 +46,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
   const [accordFilters, setAccordFilters] = useState<readonly AccordFilter[]>(
     initialSnapshot.accordFilters,
   );
+  const [noteFilters, setNoteFilters] = useState<readonly string[]>(initialSnapshot.noteFilters);
   const [basedOnPerfumeLabel, setBasedOnPerfumeLabel] = useState<string | null>(
     initialSnapshot.basedOnPerfumeLabel,
   );
@@ -59,6 +61,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       concentrationFilter,
       occasionFilter,
       accordFilters,
+      noteFilters,
       basedOnPerfumeLabel,
     });
   }, [
@@ -71,6 +74,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     concentrationFilter,
     occasionFilter,
     accordFilters,
+    noteFilters,
     basedOnPerfumeLabel,
   ]);
 
@@ -104,6 +108,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     setOriginFilter('todas');
     setConcentrationFilter('todas');
     setOccasionFilter('todas');
+    setNoteFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.noteFilters);
     setBasedOnPerfumeLabel(null);
   }, []);
 
@@ -125,6 +130,8 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     return Array.from(unique).sort((a, b) => a.localeCompare(b, 'pt-BR'));
   }, [perfumes, brandFilter]);
 
+  const availableNotes = useMemo(() => extractCatalogNotes(perfumes), [perfumes]);
+
   const rankedPerfumes = useMemo(
     () =>
       dependencies.rankPerfumes.execute(perfumes, {
@@ -136,6 +143,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
         concentrationType: concentrationFilter,
         occasion: occasionFilter,
         accordFilters,
+        noteFilters,
       }),
     [
       dependencies.rankPerfumes,
@@ -148,6 +156,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       concentrationFilter,
       occasionFilter,
       accordFilters,
+      noteFilters,
     ],
   );
 
@@ -171,8 +180,32 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     setBasedOnPerfumeLabel(null);
   }, []);
 
+  const toggleNoteFilter = useCallback((noteName: string) => {
+    const trimmed = noteName.trim();
+    const targetNorm = normalizeNoteText(trimmed);
+    if (!targetNorm) return;
+
+    setNoteFilters((prev) => {
+      const exists = prev.some((item) => normalizeNoteText(item) === targetNorm);
+      if (exists) {
+        return prev.filter((item) => normalizeNoteText(item) !== targetNorm);
+      }
+      return [...prev, trimmed];
+    });
+  }, []);
+
+  const removeNoteFilter = useCallback((noteName: string) => {
+    const targetNorm = normalizeNoteText(noteName);
+    setNoteFilters((prev) => prev.filter((item) => normalizeNoteText(item) !== targetNorm));
+  }, []);
+
+  const clearNoteFilters = useCallback(() => {
+    setNoteFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.noteFilters);
+  }, []);
+
   const clearAllFilters = useCallback(() => {
     setAccordFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.accordFilters);
+    setNoteFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.noteFilters);
     setCategoryFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.categoryFilter);
     setOriginFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.originFilter);
     setBrandFilterState(DEFAULT_CATALOG_FILTER_SNAPSHOT.brandFilter);
@@ -198,6 +231,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     setLineFilter('todas');
     setConcentrationFilter('todas');
     setOccasionFilter('todas');
+    setNoteFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.noteFilters);
     setSearchQuery('');
   }, []);
 
@@ -213,6 +247,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     rankedPerfumes,
     availableBrands,
     availableLines,
+    availableNotes,
     status,
     errorMessage,
     retryLoad: loadCatalog,
@@ -231,11 +266,15 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     occasionFilter,
     setOccasionFilter,
     accordFilters,
+    noteFilters,
     basedOnPerfumeLabel,
     clearBasedOnLabel: () => setBasedOnPerfumeLabel(null),
     updateAccordIntensity,
     addAccordFilter,
     removeAccordFilter,
+    toggleNoteFilter,
+    removeNoteFilter,
+    clearNoteFilters,
     clearAllFilters,
     applyBrandAndLineFilter,
     loadFromPerfume,

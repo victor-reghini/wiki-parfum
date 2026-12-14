@@ -3,6 +3,12 @@ import { ManageComparisonUseCase } from '../../application/useCases/ManageCompar
 import { RankPerfumesUseCase } from '../../application/useCases/RankPerfumesUseCase';
 import type { IComparisonStorage } from '../../domain/repositories/ComparisonStorage';
 import { WeightedAccordCompatibilityScorer } from '../../domain/services/CompatibilityScorer';
+import {
+  extractCatalogNotes,
+  getMatchedPerfumeNotes,
+  getUniquePerfumeNotes,
+  perfumeHasAllNotes,
+} from '../../domain/services/noteFilterUtils';
 import { PERFUMES_CATALOG } from '../../infrastructure/data/perfumesCatalog';
 
 class InMemoryComparisonStorage implements IComparisonStorage {
@@ -276,6 +282,63 @@ describe('RankPerfumesUseCase', () => {
       accordFilters: [],
     });
     expect(byNote.some((entry) => entry.perfume.id === 'la-vie-est-belle')).toBe(true);
+  });
+
+  it('extracts deduplicated catalog notes and filters strictly by exact normalized note match (AND semantics)', () => {
+    const extracted = extractCatalogNotes(PERFUMES_CATALOG);
+    expect(extracted.length).toBeGreaterThan(100);
+    expect(extracted[0].count).toBeGreaterThanOrEqual(extracted[1].count);
+
+    // Accent/casing variants collapse into a single canonical option
+    const neroliVariants = extracted.filter(
+      (item) => item.name.toLowerCase() === 'néroli' || item.name.toLowerCase() === 'neroli',
+    );
+    expect(neroliVariants).toHaveLength(1);
+
+    // Exact normalized note matching avoids substring false positives ("Rosa" must not match "Pimenta Rosa")
+    const pimentaRosaOnly = PERFUMES_CATALOG.find((perfume) => {
+      const all = [...perfume.pyramid.topo, ...perfume.pyramid.coracao, ...perfume.pyramid.fundo];
+      return all.some((n) => n === 'Pimenta Rosa') && !all.some((n) => n === 'Rosa');
+    });
+    expect(pimentaRosaOnly).toBeDefined();
+    expect(perfumeHasAllNotes(pimentaRosaOnly!, ['Rosa'])).toBe(false);
+    expect(perfumeHasAllNotes(pimentaRosaOnly!, ['pimenta rosa'])).toBe(true);
+
+    // Multi-note AND filtering + layer extraction
+    const byMultipleNotes = useCase.execute(PERFUMES_CATALOG, {
+      searchQuery: '',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'todas',
+      line: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+      noteFilters: ['Bergamota', 'Baunilha'],
+    });
+    expect(byMultipleNotes.length).toBeGreaterThan(0);
+    expect(
+      byMultipleNotes.every((entry) => perfumeHasAllNotes(entry.perfume, ['Bergamota', 'Baunilha'])),
+    ).toBe(true);
+
+    const matchedLayers = getMatchedPerfumeNotes(byMultipleNotes[0].perfume, ['Bergamota', 'Baunilha']);
+    expect(matchedLayers).toHaveLength(2);
+    expect(matchedLayers.every((m) => m.layers.length > 0)).toBe(true);
+
+    const sampleWithDuplicates = {
+      ...PERFUMES_CATALOG[0],
+      pyramid: {
+        topo: ['Bergamota', 'Limão'],
+        coracao: ['bergamota', 'Lavanda'],
+        fundo: ['Baunilha', 'Limão'],
+      },
+    };
+    expect(getUniquePerfumeNotes(sampleWithDuplicates)).toEqual([
+      'Bergamota',
+      'Limão',
+      'Lavanda',
+      'Baunilha',
+    ]);
   });
 });
 

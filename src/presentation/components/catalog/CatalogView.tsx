@@ -7,6 +7,7 @@ import type {
   PerfumeOrigin,
 } from '../../../domain/entities/Perfume';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
+import type { NoteOption } from '../../../domain/services/noteFilterUtils';
 import type { AsyncStatus } from '../../hooks/usePerfumeCatalog';
 import { EmptyState, ErrorState, LoadingState } from '../common/StateFeedback';
 import { AccordSliderPanel } from './AccordSliderPanel';
@@ -21,6 +22,8 @@ interface CatalogViewProps {
   readonly rankedPerfumes: readonly RankedPerfume[];
   readonly totalCatalogCount: number;
   readonly accordFilters: readonly AccordFilter[];
+  readonly noteFilters: readonly string[];
+  readonly availableNotes: readonly NoteOption[];
   readonly searchQuery: string;
   readonly categoryFilter: 'todos' | PerfumeCategory;
   readonly originFilter: 'todas' | PerfumeOrigin;
@@ -35,6 +38,9 @@ interface CatalogViewProps {
   readonly onUpdateAccordIntensity: (name: AccordName, value: number) => void;
   readonly onAddAccord: (name: AccordName) => void;
   readonly onRemoveAccord: (name: AccordName) => void;
+  readonly onToggleNote: (noteName: string) => void;
+  readonly onRemoveNote: (noteName: string) => void;
+  readonly onClearNotes: () => void;
   readonly onClearAll: () => void;
   readonly onSearchChange: (value: string) => void;
   readonly onCategoryChange: (value: 'todos' | PerfumeCategory) => void;
@@ -57,6 +63,8 @@ export function CatalogView({
   rankedPerfumes,
   totalCatalogCount,
   accordFilters,
+  noteFilters,
+  availableNotes,
   searchQuery,
   categoryFilter,
   originFilter,
@@ -71,6 +79,9 @@ export function CatalogView({
   onUpdateAccordIntensity,
   onAddAccord,
   onRemoveAccord,
+  onToggleNote,
+  onRemoveNote,
+  onClearNotes,
   onClearAll,
   onSearchChange,
   onCategoryChange,
@@ -98,6 +109,7 @@ export function CatalogView({
     concentrationFilter,
     occasionFilter,
     accordFilters,
+    noteFilters,
   ]);
 
   const hasActiveSliders = accordFilters.length > 0;
@@ -109,10 +121,10 @@ export function CatalogView({
       <section className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div className="max-w-2xl space-y-2">
           <h1 className="font-serif text-[clamp(2rem,4.5vw,2.9rem)] font-semibold text-charcoal leading-[1.08] tracking-tight">
-            Busque perfumes pela intensidade de cada acorde.
+            Busque perfumes por acordes e notas olfativas.
           </h1>
           <p className="text-sm text-slate leading-relaxed">
-            Ajuste os controles deslizantes de notas para ranquear originais, similares e contratipos do mais compatível ao menos próximo, ou consulte o guia de concentrações e frascos.
+            Ajuste os controles deslizantes de acordes, filtre por notas da pirâmide para ranquear originais, similares e contratipos do mais compatível ao menos próximo, ou consulte o guia de concentrações e frascos.
           </p>
         </div>
 
@@ -136,6 +148,8 @@ export function CatalogView({
 
       <AccordSliderPanel
         accordFilters={accordFilters}
+        noteFilters={noteFilters}
+        availableNotes={availableNotes}
         searchQuery={searchQuery}
         categoryFilter={categoryFilter}
         originFilter={originFilter}
@@ -149,6 +163,9 @@ export function CatalogView({
         onUpdateAccordIntensity={onUpdateAccordIntensity}
         onAddAccord={onAddAccord}
         onRemoveAccord={onRemoveAccord}
+        onToggleNote={onToggleNote}
+        onRemoveNote={onRemoveNote}
+        onClearNotes={onClearNotes}
         onClearAll={onClearAll}
         onSearchChange={onSearchChange}
         onCategoryChange={onCategoryChange}
@@ -196,7 +213,7 @@ export function CatalogView({
           {rankedPerfumes.length === 0 ? (
             <EmptyState
               title="Nenhum perfume encontrado com esses filtros"
-              description="A combinação atual de busca, marca, categoria e ocasião não retornou fragrâncias. Limpe os filtros para visualizar todo o catálogo."
+              description="A combinação atual de busca, notas, marca, categoria e ocasião não retornou fragrâncias. Limpe os filtros para visualizar todo o catálogo."
               actionLabel="Mostrar todos os perfumes"
               onAction={onClearAll}
             />
@@ -210,6 +227,7 @@ export function CatalogView({
                     rankIndex={index}
                     hasActiveSliders={hasActiveSliders}
                     activeAccordFilters={accordFilters}
+                    activeNoteFilters={noteFilters}
                     isInComparison={comparisonIds.includes(item.perfume.id)}
                     onOpenDetail={onOpenDetail}
                     onToggleCompare={onToggleCompare}

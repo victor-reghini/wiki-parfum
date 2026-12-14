@@ -74,7 +74,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.queryByText('Miss Dior Eau de Parfum (2021)')).toBeNull();
     await user.click(screen.getByRole('button', { name: /Limpar filtro de marca/i }));
 
-    await user.click(screen.getByRole('button', { name: /Adicionar nota/i }));
+    await user.click(screen.getByRole('button', { name: /Adicionar acorde/i }));
     await user.click(screen.getByRole('button', { name: '+ cítrico' }));
     expect(await screen.findByText('Ranking de Compatibilidade Olfativa')).toBeTruthy();
 
@@ -82,13 +82,13 @@ describe('Wiki Parfum interactive flows', () => {
     fireEvent.change(citrusSlider, { target: { value: '30' } });
     expect((citrusSlider as HTMLInputElement).value).toBe('30');
 
-    await user.click(screen.getByRole('button', { name: /Adicionar nota/i }));
+    await user.click(screen.getByRole('button', { name: /Adicionar acorde/i }));
     expect(screen.getByRole('dialog', { name: /Escolher acorde para adicionar/i })).toBeTruthy();
 
     await user.keyboard('{Escape}');
     expect(screen.queryByRole('dialog', { name: /Escolher acorde para adicionar/i })).toBeNull();
 
-    await user.click(screen.getByRole('button', { name: /Adicionar nota/i }));
+    await user.click(screen.getByRole('button', { name: /Adicionar acorde/i }));
     await user.click(screen.getByRole('button', { name: '+ amadeirado' }));
     expect(screen.getByLabelText('Intensidade desejada de amadeirado')).toBeTruthy();
 
@@ -149,8 +149,13 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(within(lineSection).getByRole('button', { name: /Malbec Black/i }));
     expect(await screen.findByRole('heading', { name: 'Malbec Black' })).toBeTruthy();
 
-    // Check honest partial sheet rendering on Chico Bento
-    await user.click(screen.getByRole('button', { name: /Voltar ao catálogo/i }));
+    // Verify redundant back button and quick selector were removed from detail view
+    expect(screen.queryByRole('button', { name: /Voltar ao catálogo/i })).toBeNull();
+    expect(screen.queryByLabelText(/Trocar ficha/i)).toBeNull();
+
+    // Check honest partial sheet rendering on Chico Bento via breadcrumb Catálogo
+    const detailBreadcrumb = screen.getByRole('navigation', { name: 'Navegação estrutural' });
+    await user.click(within(detailBreadcrumb).getByRole('button', { name: 'Catálogo' }));
     await user.click(screen.getByRole('button', { name: /Limpar filtros/i }));
     const searchAgain = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
     await user.type(searchAgain, 'Chico Bento');
@@ -213,6 +218,18 @@ describe('Wiki Parfum interactive flows', () => {
     ) as HTMLImageElement;
     expect(catalogImg.getAttribute('src')).toBe('/images/perfumes/bleu-de-chanel-edp.png');
 
+    // Catalog card shows flat notes without differentiating Topo / Coração / Fundo
+    const bleuCard = screen
+      .getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' })
+      .closest('article')!;
+    expect(within(bleuCard).getByText('Notas')).toBeTruthy();
+    expect(within(bleuCard).getByText('Toranja')).toBeTruthy();
+    expect(within(bleuCard).getByText('Limão')).toBeTruthy();
+    expect(within(bleuCard).getByText('+10')).toBeTruthy();
+    expect(within(bleuCard).queryByText('Topo')).toBeNull();
+    expect(within(bleuCard).queryByText('Coração')).toBeNull();
+    expect(within(bleuCard).queryByText('Fundo')).toBeNull();
+
     const compareButtons = screen.getAllByRole('button', { name: /^Comparar$/i });
     await user.click(compareButtons[0]);
     await user.click(
@@ -228,6 +245,13 @@ describe('Wiki Parfum interactive flows', () => {
     expect(within(comparisonDialog).getByText('aromático 78%')).toBeTruthy();
     expect(within(comparisonDialog).getByText('especiado 72%')).toBeTruthy();
     expect(within(comparisonDialog).getByText('fresco 66%')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('Notas')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('Topo')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('Coração')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('Fundo')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('Toranja')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('Gengibre')).toBeTruthy();
+    expect(within(comparisonDialog).getByText('Incenso')).toBeTruthy();
     await user.keyboard('{Escape}');
 
     await user.click(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' }));
@@ -386,8 +410,9 @@ describe('Wiki Parfum interactive flows', () => {
     // Apply filters and accord sliders in this session
     await user.click(screen.getByRole('button', { name: 'Internacionais' }));
     await selectAtelierFilter(user, /Filtrar por marca/i, 'Dior');
-    await user.click(screen.getByRole('button', { name: /Adicionar nota/i }));
+    await user.click(screen.getByRole('button', { name: /Adicionar acorde/i }));
     await user.click(screen.getByRole('button', { name: '+ cítrico' }));
+    await user.click(screen.getByRole('button', { name: '+ Bergamota' }));
 
     expect(await screen.findByText('Ranking de Compatibilidade Olfativa')).toBeTruthy();
     expect(window.localStorage.getItem('wiki-parfum:catalog-filters-v1')).not.toBeNull();
@@ -398,8 +423,10 @@ describe('Wiki Parfum interactive flows', () => {
     const secondRender = render(<App />);
     expect(await screen.findByText('Ranking de Compatibilidade Olfativa')).toBeTruthy();
     expect(screen.getByLabelText('Intensidade desejada de cítrico')).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Remover nota Bergamota' })).toBeTruthy();
     expect(screen.getByRole('button', { name: /Limpar filtros/i })).toBeTruthy();
-    expect(screen.getByText('Dior Homme Cologne')).toBeTruthy();
+    expect(screen.getByText('Dior Homme Sport')).toBeTruthy();
+    expect(screen.queryByText('Dior Homme Cologne')).toBeNull();
     expect(screen.queryByText('Malbec Tradicional')).toBeNull();
 
     // Clear all filters and remount: app starts cleanly without filters
@@ -413,5 +440,46 @@ describe('Wiki Parfum interactive flows', () => {
     await screen.findByText('Catálogo Curado');
     expect(screen.queryByRole('button', { name: /Limpar filtros/i })).toBeNull();
     expect(screen.queryByLabelText(/Intensidade desejada de/i)).toBeNull();
+  });
+
+  it('filters catalog by olfactory pyramid notes via searchable popover and quick-picks', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await screen.findByText('Catálogo Curado');
+
+    // Open note selector dialog and search for a note
+    await user.click(screen.getByRole('button', { name: /Adicionar nota/i }));
+    const noteDialog = screen.getByRole('dialog', { name: /Escolher notas olfativas para filtrar/i });
+    const noteSearch = within(noteDialog).getByLabelText('Buscar nota olfativa');
+    await user.type(noteSearch, 'Íris');
+
+    await user.click(within(noteDialog).getByRole('button', { name: /^Íris\s*\d+$/i }));
+    await user.clear(noteSearch);
+    await user.type(noteSearch, 'Baunilha');
+    await user.click(within(noteDialog).getByRole('button', { name: /^Baunilha\s*\d+$/i }));
+
+    await user.keyboard('{Escape}');
+    expect(screen.queryByRole('dialog', { name: /Escolher notas olfativas para filtrar/i })).toBeNull();
+
+    expect(screen.getByRole('button', { name: 'Remover nota Íris' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Remover nota Baunilha' })).toBeTruthy();
+    expect(screen.getByText('Chance Eau de Parfum')).toBeTruthy();
+    expect(screen.getByText('Essencial Supreme')).toBeTruthy();
+    expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
+    const resultsRegion = screen.getByRole('region', { name: 'Resultados do catálogo' });
+    expect(within(resultsRegion).getAllByText('Baunilha').length).toBeGreaterThan(0);
+    expect(within(resultsRegion).getAllByText('Íris').length).toBeGreaterThan(0);
+    expect(within(resultsRegion).queryByText(/Baunilha \((Topo|Coração|Fundo)/i)).toBeNull();
+
+    // Remove single note chip
+    await user.click(screen.getByRole('button', { name: 'Remover nota Íris' }));
+    expect(screen.queryByRole('button', { name: 'Remover nota Íris' })).toBeNull();
+    expect(screen.getByRole('button', { name: 'Remover nota Baunilha' })).toBeTruthy();
+
+    // Clear all note filters
+    await user.click(screen.getByRole('button', { name: /Limpar notas/i }));
+    expect(screen.queryByRole('button', { name: 'Remover nota Baunilha' })).toBeNull();
+    expect(screen.getByText('Populares:')).toBeTruthy();
   });
 });

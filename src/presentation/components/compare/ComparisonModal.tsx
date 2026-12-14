@@ -55,7 +55,7 @@ export function ComparisonModal({
               Mesa Comparadora ({perfumes.length}/3)
             </h2>
             <p className="text-xs text-slate">
-              Compare concentração, fixação, acordes e faixa de referência lado a lado.
+              Compare concentração, fixação, acordes, notas e faixa de referência lado a lado.
             </p>
           </div>
 
@@ -186,6 +186,39 @@ export function ComparisonModal({
                           );
                         })}
                       </div>
+                    </div>
+
+                    <div className="space-y-2.5 border-t border-hairline pt-3">
+                      <span className="text-[11px] uppercase tracking-wider text-slate font-semibold block">
+                        Notas
+                      </span>
+                      {(
+                        [
+                          { label: 'Topo', notes: perfume.pyramid.topo },
+                          { label: 'Coração', notes: perfume.pyramid.coracao },
+                          { label: 'Fundo', notes: perfume.pyramid.fundo },
+                        ] as const
+                      ).map((layer) => (
+                        <div key={layer.label} className="space-y-1">
+                          <span className="text-[10px] font-semibold uppercase tracking-wider text-sage block">
+                            {layer.label}
+                          </span>
+                          {layer.notes.length > 0 ? (
+                            <div className="flex flex-wrap gap-1">
+                              {layer.notes.map((note) => (
+                                <span
+                                  key={note}
+                                  className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-alabaster border border-hairline text-charcoal"
+                                >
+                                  {note}
+                                </span>
+                              ))}
+                            </div>
+                          ) : (
+                            <p className="text-[11px] italic text-slate">Não detalhado</p>
+                          )}
+                        </div>
+                      ))}
                     </div>
 
                     <div className="space-y-1 border-t border-hairline pt-3 text-xs">

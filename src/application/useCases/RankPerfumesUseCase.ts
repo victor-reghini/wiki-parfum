@@ -9,6 +9,7 @@ import type {
   CompatibilityResult,
   ICompatibilityScorer,
 } from '../../domain/services/CompatibilityScorer';
+import { perfumeHasAllNotes } from '../../domain/services/noteFilterUtils';
 
 export interface CatalogFilterCriteria {
   readonly searchQuery: string;
@@ -19,6 +20,7 @@ export interface CatalogFilterCriteria {
   readonly concentrationType: 'todas' | ConcentrationType;
   readonly occasion: 'todas' | string;
   readonly accordFilters: readonly AccordFilter[];
+  readonly noteFilters?: readonly string[];
 }
 
 export interface RankedPerfume {
@@ -76,6 +78,14 @@ function matchesCriteria(
   }
 
   if (criteria.occasion !== 'todas' && !perfume.occasions.includes(criteria.occasion)) {
+    return false;
+  }
+
+  if (
+    criteria.noteFilters &&
+    criteria.noteFilters.length > 0 &&
+    !perfumeHasAllNotes(perfume, criteria.noteFilters)
+  ) {
     return false;
   }
 
