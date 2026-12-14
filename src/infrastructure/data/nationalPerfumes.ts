@@ -14,6 +14,8 @@ import { BRAZILIAN_CATALOG_DEPTH_EXPANSION } from './collections/brazilianCatalo
 import { BRAZILIAN_BOUTIQUE_EXPANSION } from './collections/brazilianBoutiqueExpansion';
 import { BRAZILIAN_INDEPENDENT_HOUSES_PERFUMES } from './collections/brazilianIndependentHousesPerfumes';
 import { BRAZILIAN_CONTRATIPOS_PERFUMES } from './collections/brazilianContratiposPerfumes';
+import { NATIONAL_GIANTS_EXPANSION } from './collections/nationalGiantsExpansion';
+import { NATIONAL_HOUSES_COMPLETE_EXPANSION } from './collections/nationalHousesCompleteExpansion';
 
 export const NATIONAL_PERFUMES: readonly Perfume[] = [
   ...MALBEC_LINE_PERFUMES,
@@ -31,4 +33,6 @@ export const NATIONAL_PERFUMES: readonly Perfume[] = [
   ...BRAZILIAN_BOUTIQUE_EXPANSION,
   ...BRAZILIAN_INDEPENDENT_HOUSES_PERFUMES,
   ...BRAZILIAN_CONTRATIPOS_PERFUMES,
+  ...NATIONAL_GIANTS_EXPANSION,
+  ...NATIONAL_HOUSES_COMPLETE_EXPANSION,
 ];

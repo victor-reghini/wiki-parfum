@@ -3,6 +3,7 @@ import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-li
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
+import { PERFUMES_CATALOG } from './infrastructure/data/perfumesCatalog';
 
 async function selectAtelierFilter(
   user: ReturnType<typeof userEvent.setup>,
@@ -100,7 +101,9 @@ describe('Wiki Parfum interactive flows', () => {
 
     // Test pagination expansion
     await user.click(screen.getByRole('button', { name: /Mostrar mais fragrâncias/i }));
-    expect(screen.getByText(/Exibindo 48 de 321 fragrâncias/i)).toBeTruthy();
+    expect(
+      screen.getByText(new RegExp(`Exibindo 48 de ${PERFUMES_CATALOG.length} fragrâncias`, 'i')),
+    ).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: 'Inspirados' }));
     expect(screen.getByText('Tropical Drink')).toBeTruthy();
@@ -200,7 +203,7 @@ describe('Wiki Parfum interactive flows', () => {
     await screen.findByText('Catálogo Curado');
 
     const searchInput = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
-    await user.type(searchInput, 'Bleu de Chanel');
+    await user.type(searchInput, 'Bleu de Chanel Eau de Parfum');
 
     const catalogImg = screen.getByAltText(
       'Frasco do perfume Bleu de Chanel Eau de Parfum de Chanel',
@@ -393,7 +396,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(await screen.findByText('Ranking de Compatibilidade Olfativa')).toBeTruthy();
     expect(screen.getByLabelText('Intensidade desejada de cítrico')).toBeTruthy();
     expect(screen.getByRole('button', { name: /Limpar filtros/i })).toBeTruthy();
-    expect(screen.getByText('Sauvage Elixir')).toBeTruthy();
+    expect(screen.getByText('Dior Homme Cologne')).toBeTruthy();
     expect(screen.queryByText('Malbec Tradicional')).toBeNull();
 
     // Clear all filters and remount: app starts cleanly without filters

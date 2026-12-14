@@ -92,6 +92,7 @@ function matchesCriteria(
     perfume.perfumer,
     perfume.olfactoryFamily,
     perfume.concentration,
+    perfume.concentrationShort,
     perfume.concentrationType,
     ...perfume.accords.map((accord) => accord.name),
     ...perfume.pyramid.topo,

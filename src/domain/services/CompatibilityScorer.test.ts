@@ -41,10 +41,10 @@ describe('WeightedAccordCompatibilityScorer', () => {
 describe('RankPerfumesUseCase', () => {
   const useCase = new RankPerfumesUseCase(new WeightedAccordCompatibilityScorer());
 
-  it('has 282 unique perfumes with valid local bottle PNG paths or explicit empty fallback and valid cross-links', () => {
-    expect(PERFUMES_CATALOG).toHaveLength(321);
+  it('has at least 600 unique perfumes with valid bottle image paths or empty fallback and valid cross-links', () => {
+    expect(PERFUMES_CATALOG.length).toBeGreaterThanOrEqual(600);
     const ids = new Set(PERFUMES_CATALOG.map((item) => item.id));
-    expect(ids.size).toBe(321);
+    expect(ids.size).toBe(PERFUMES_CATALOG.length);
     const brands = new Set(PERFUMES_CATALOG.map((item) => item.brand));
     expect(brands.size).toBeGreaterThanOrEqual(55);
     expect(ids.has('scandal-le-parfum')).toBe(true);
@@ -101,15 +101,15 @@ describe('RankPerfumesUseCase', () => {
     expect(malbecTrad.pyramid.coracao).toContain('Malbec Headspace');
 
     const sauvageLine = PERFUMES_CATALOG.filter((item) => item.line === 'Sauvage');
-    expect(sauvageLine).toHaveLength(4);
+    expect(sauvageLine.length).toBeGreaterThanOrEqual(4);
     const sauvageEdt = PERFUMES_CATALOG.find((item) => item.id === 'sauvage-edt')!;
     expect(sauvageEdt.buyingGuide.inspirados.some((i) => i.name === 'Ventana')).toBe(true);
 
     const libreLine = PERFUMES_CATALOG.filter((item) => item.line === 'Libre');
-    expect(libreLine).toHaveLength(4);
+    expect(libreLine.length).toBeGreaterThanOrEqual(4);
 
     const goodGirlLine = PERFUMES_CATALOG.filter((item) => item.line === 'Good Girl');
-    expect(goodGirlLine).toHaveLength(4);
+    expect(goodGirlLine.length).toBeGreaterThanOrEqual(4);
 
     expect(PERFUMES_CATALOG.some((item) => item.id === 'lattafa-khamrah')).toBe(true);
 
@@ -159,7 +159,7 @@ describe('RankPerfumesUseCase', () => {
       occasion: 'todas',
       accordFilters: [],
     });
-    expect(nacionais.length).toBe(234);
+    expect(nacionais.length).toBeGreaterThanOrEqual(300);
     expect(nacionais.every((entry) => entry.perfume.origin === 'Nacional')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'Avon')).toBe(true);
     expect(nacionais.some((entry) => entry.perfume.brand === 'O Boticário')).toBe(true);
@@ -235,10 +235,36 @@ describe('RankPerfumesUseCase', () => {
       occasion: 'todas',
       accordFilters: [],
     });
-    expect(bodySplashes).toHaveLength(6);
+    expect(bodySplashes.length).toBeGreaterThanOrEqual(40);
     expect(bodySplashes.every((entry) => entry.perfume.concentrationType === 'Body Splash')).toBe(
       true,
     );
+
+    const byConcentrationShort = useCase.execute(PERFUMES_CATALOG, {
+      searchQuery: 'hair mist',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'todas',
+      line: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(byConcentrationShort.some((entry) => entry.perfume.id === 'miss-dior-hair-mist')).toBe(
+      true,
+    );
+
+    const byElixir = useCase.execute(PERFUMES_CATALOG, {
+      searchQuery: 'elixir',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'todas',
+      line: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(byElixir.some((entry) => entry.perfume.id === 'rabanne-1-million-elixir')).toBe(true);
 
     const byNote = useCase.execute(PERFUMES_CATALOG, {
       searchQuery: 'iris',
