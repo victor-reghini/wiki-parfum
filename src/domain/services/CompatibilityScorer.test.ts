@@ -72,11 +72,28 @@ describe('RankPerfumesUseCase', () => {
     expect(ids.has('dior-jadore-edp')).toBe(true);
     expect(ids.has('lancome-idole-edp')).toBe(true);
     expect(ids.has('armani-si-edp')).toBe(true);
+    expect(ids.has('dg-limperatrice-3')).toBe(true);
+    expect(ids.has('jhag-vanilla-vibes')).toBe(true);
+    expect(ids.has('simone-andreoli-malibu')).toBe(true);
+    expect(ids.has('tommy-bahama-set-sail-st-barts')).toBe(true);
+    expect(ids.has('givenchy-linterdit-edp')).toBe(true);
+    expect(ids.has('gucci-bloom-edp')).toBe(true);
+    expect(ids.has('chloe-edp')).toBe(true);
+    expect(ids.has('jo-malone-peony-blush-suede')).toBe(true);
+    expect(ids.has('issey-miyake-leau-dissey-pour-homme')).toBe(true);
+    expect(ids.has('dkny-be-delicious-edp')).toBe(true);
     expect(
       PERFUMES_CATALOG.every(
         (item) => item.imageUrl === `/images/perfumes/${item.id}.png`,
       ),
     ).toBe(true);
+    expect(PERFUMES_CATALOG.every((item) => item.buyingGuide.similares.length >= 1)).toBe(true);
+
+    const byId = new Map(PERFUMES_CATALOG.map((item) => [item.id, item]));
+    expect(byId.get('ch-212-vip-feminino')?.buyingGuide.similares.length).toBeGreaterThanOrEqual(2);
+    expect(byId.get('carolina-herrera-good-girl-blush-bowtastic-edition')?.audience).toBe('Feminino');
+    expect(byId.get('carolina-herrera-good-girl-bowtastic-edition')?.audience).toBe('Feminino');
+    expect(byId.get('jean-paul-gaultier-le-male-pride-2024')?.audience).toBe('Compartilhável');
 
     for (const perfume of PERFUMES_CATALOG) {
       if (perfume.buyingGuide.original.linkedPerfumeId) {
@@ -84,6 +101,7 @@ describe('RankPerfumesUseCase', () => {
       }
       for (const item of perfume.buyingGuide.similares) {
         if (item.linkedPerfumeId) {
+          expect(item.linkedPerfumeId).not.toBe(perfume.id);
           expect(ids.has(item.linkedPerfumeId)).toBe(true);
         }
       }

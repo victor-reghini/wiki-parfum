@@ -1,4 +1,6 @@
 import type { Perfume } from '../../domain/entities/Perfume';
+import { enrichCatalogWithSimilares } from '../../domain/services/similarPerfumesResolver';
+import { CURATED_SIMILARES_EXPANSION } from './collections/curatedSimilaresExpansion';
 import { DESIGNER_EXPANSION_PERFUMES } from './collections/designerExpansionPerfumes';
 import { EXISTING_INTERNATIONAL_EXPANSION } from './collections/existingInternationalExpansion';
 import { INTL_DESIGNER_CLASSICS_EXPANSION } from './collections/intlDesignerClassicsExpansion';
@@ -15,8 +17,9 @@ import { NICHE_AND_ARAB_PERFUMES } from './collections/nicheAndArabPerfumes';
 import { INTERNATIONAL_PERFUMES } from './internationalPerfumes';
 import { NATIONAL_PERFUMES } from './nationalPerfumes';
 
-export const PERFUMES_CATALOG: readonly Perfume[] = [
+const RAW_PERFUMES_CATALOG: readonly Perfume[] = [
   ...INTERNATIONAL_PERFUMES,
+  ...CURATED_SIMILARES_EXPANSION,
   ...DESIGNER_EXPANSION_PERFUMES,
   ...EXISTING_INTERNATIONAL_EXPANSION,
   ...INTL_DESIGNER_CLASSICS_EXPANSION,
@@ -32,3 +35,6 @@ export const PERFUMES_CATALOG: readonly Perfume[] = [
   ...NICHE_AND_ARAB_PERFUMES,
   ...NATIONAL_PERFUMES,
 ];
+
+export const PERFUMES_CATALOG: readonly Perfume[] =
+  enrichCatalogWithSimilares(RAW_PERFUMES_CATALOG);
