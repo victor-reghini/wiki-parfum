@@ -228,6 +228,121 @@
     }
   },
   {
+    "id": "natura-aura-alba",
+    "name": "Aura Alba",
+    "brand": "Natura",
+    "line": "Aura",
+    "imageUrl": "/images/perfumes/natura-aura-alba.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "75ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta floral",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e floral branco.",
+    "summary": "Aura Alba, da Natura, é uma fragrância nacional floral voltada para o público feminino. Combina Lichia e Flor do mel na saída, Rosa alba no coração e fundo de Sândalo e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lichia",
+        "Flor do mel"
+      ],
+      "coracao": [
+        "Rosa alba"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Aura Alba (75ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 290 a R$ 355 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Aura Alba comprar",
+        "note": "Versão oficial EDP (15 a 20%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Club de Nuit Maleka",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (91%)",
+          "priceRange": "R$ 249 a R$ 329 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Maleka comprar",
+          "description": "Compartilha notas de Lichia, Rosa alba, Sândalo na proposta floral frutado pralinê (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-cdn-maleka"
+        },
+        {
+          "name": "Inebriante For Her",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (97%)",
+          "priceRange": "R$ 250 a R$ 310 (ref. BR)",
+          "searchQuery": "Hinode Inebriante For Her comprar",
+          "description": "Compartilha notas de Rosa alba, Patchouli na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hinode-inebriante-for-her"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Cher",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Cher comprar",
+          "description": "Segue a mesma proposta oriental floral romã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cher"
+        }
+      ]
+    }
+  },
+  {
     "id": "natura-biografia-classico-feminino",
     "name": "Biografia Clássico Feminino Desodorante Colônia",
     "brand": "Natura",
@@ -931,6 +1046,257 @@
           "searchQuery": "Jequiti Magali colonia 25ml comprar",
           "description": "Compartilha notas de Mandarina, Pêssego, Sândalo na proposta frutal alegre (Deo Colônia (4 a 6%)).",
           "linkedPerfumeId": "magali-jequiti"
+        }
+      ]
+    }
+  },
+  {
+    "id": "natura-ekos-pedra",
+    "name": "Ekos Pedra",
+    "brand": "Natura",
+    "line": "Ekos",
+    "imageUrl": "/images/perfumes/natura-ekos-pedra.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta amadeirado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e floral branco.",
+    "summary": "Ekos Pedra, da Natura, é uma fragrância nacional amadeirado voltada para o público compartilhável. Combina Pimenta Preta e Maçã na saída, Gerânio e Íris no coração e fundo de Coco e Mel.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Preta",
+        "Maçã",
+        "Menta"
+      ],
+      "coracao": [
+        "Gerânio",
+        "Íris",
+        "Violeta"
+      ],
+      "fundo": [
+        "Coco",
+        "Mel",
+        "Sândalo",
+        "Breu Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Ekos Pedra (50ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 325 a R$ 395 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Ekos Pedra comprar",
+        "note": "Versão oficial EDP (15 a 20%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Inebriante For Her",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (97%)",
+          "priceRange": "R$ 250 a R$ 310 (ref. BR)",
+          "searchQuery": "Hinode Inebriante For Her comprar",
+          "description": "Compartilha notas de Maçã, Coco, Mel na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hinode-inebriante-for-her"
+        },
+        {
+          "name": "Homem",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (97%)",
+          "priceRange": "R$ 115 a R$ 140 (ref. BR)",
+          "searchQuery": "Natura Homem comprar",
+          "description": "Compartilha notas de Pimenta Preta, Sândalo na proposta amadeirado (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "natura-homem"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Cher",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Cher comprar",
+          "description": "Compartilha notas de Violeta na proposta oriental floral romã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cher"
+        },
+        {
+          "name": "Passione",
+          "brand": "Fiorucci",
+          "similarityLabel": "Alternativa acessível (81% afim)",
+          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
+          "searchQuery": "Fiorucci Passione comprar",
+          "description": "Compartilha notas de Pimenta Preta, Sândalo na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-passione"
+        }
+      ]
+    }
+  },
+  {
+    "id": "natura-essencial",
+    "name": "Essencial",
+    "brand": "Natura",
+    "line": "Essencial",
+    "imageUrl": "/images/perfumes/natura-essencial.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta amadeirado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Essencial, da Natura, é uma fragrância nacional amadeirado voltada para o público masculino. Combina Bergamota e Lavanda na saída, Gerânio e Patchuli no coração e fundo de Cedro e Musc.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "lavanda",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 76
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Lavanda",
+        "Gálbano",
+        "Zimbro"
+      ],
+      "coracao": [
+        "Gerânio",
+        "Patchuli",
+        "Alecrim",
+        "Sálvia"
+      ],
+      "fundo": [
+        "Cedro",
+        "Musc",
+        "Musgo de carvalho",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Essencial (100ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 245 a R$ 300 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Essencial comprar",
+        "note": "Versão oficial EDP (15 a 20%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Lattitude Ultra",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 150 a R$ 185 (ref. BR)",
+          "searchQuery": "Hinode Lattitude Ultra comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Gerânio na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-lattitude-ultra"
+        },
+        {
+          "name": "Malte Black",
+          "brand": "Jequiti",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
+          "priceRange": "R$ 105 a R$ 130 (ref. BR)",
+          "searchQuery": "Jequiti Malte Black comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Gerânio na proposta floral branco amadeirado (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-malte-black"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XLIX (Green Irísh Tweed)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLIX (Green Irish Tweed) comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Gerânio na proposta fougère amadeirado verde (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
         }
       ]
     }
@@ -1692,6 +2058,128 @@
     }
   },
   {
+    "id": "natura-essencial-exclusivo",
+    "name": "Essencial Exclusivo",
+    "brand": "Natura",
+    "line": "Essencial",
+    "imageUrl": "/images/perfumes/natura-essencial-exclusivo.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta amadeirado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Essencial Exclusivo, da Natura, é uma fragrância nacional amadeirado voltada para o público masculino. Combina Aromático fresco e Cardamomo lmr na saída, Gerânio e Lavanda no coração e fundo de Cedro e Musgo.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "lavanda",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 76
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Aromático fresco",
+        "Cardamomo lmr",
+        "Maçã",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Gerânio",
+        "Lavanda",
+        "Pimenta rosa",
+        "Artemisia"
+      ],
+      "fundo": [
+        "Cedro",
+        "Musgo",
+        "Patchouli",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Essencial Exclusivo (100ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 155 a R$ 185 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Essencial Exclusivo comprar",
+        "note": "Versão oficial EDP (15 a 20%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Spot Celebration For Him",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 150 a R$ 185 (ref. BR)",
+          "searchQuery": "Hinode Spot Celebration For Him comprar",
+          "description": "Compartilha notas de Gerânio, Lavanda, Cedro na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-spot-celebration-for-him"
+        },
+        {
+          "name": "Malte Black",
+          "brand": "Jequiti",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
+          "priceRange": "R$ 105 a R$ 130 (ref. BR)",
+          "searchQuery": "Jequiti Malte Black comprar",
+          "description": "Compartilha notas de Gerânio, Lavanda, Pimenta rosa na proposta floral branco amadeirado (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-malte-black"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XLIX (Green Irísh Tweed)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLIX (Green Irish Tweed) comprar",
+          "description": "Compartilha notas de Gerânio, Lavanda, Pimenta rosa na proposta fougère amadeirado verde (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
+        }
+      ]
+    }
+  },
+  {
     "id": "essencial-exclusivo-feminino",
     "name": "Essencial Exclusivo Feminino",
     "brand": "Natura",
@@ -2447,6 +2935,128 @@
     }
   },
   {
+    "id": "natura-essencial-oud",
+    "name": "Essencial Oud",
+    "brand": "Natura",
+    "line": "Essencial",
+    "imageUrl": "/images/perfumes/natura-essencial-oud.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta amadeirado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Essencial Oud, da Natura, é uma fragrância nacional amadeirado voltada para o público masculino. Combina Bergamota e Cardamomo na saída, Gerânio e Cypriol no coração e fundo de Coco e Praliné.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Cardamomo",
+        "Elimi",
+        "Saffron"
+      ],
+      "coracao": [
+        "Gerânio",
+        "Cypriol",
+        "Canela de madagascar",
+        "Praline"
+      ],
+      "fundo": [
+        "Coco",
+        "Praliné",
+        "Mel",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Essencial Oud (100ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 255 a R$ 315 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Essencial Oud comprar",
+        "note": "Versão oficial EDP (15 a 20%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Le Beau Eau de Toilette",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
+          "priceRange": "R$ 530 a R$ 690 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Le Beau Eau de Toilette comprar",
+          "description": "Compartilha notas de Bergamota, Coco na proposta amadeirado aromático coco (EDT (8 a 14%)).",
+          "linkedPerfumeId": "jpg-le-beau-edt"
+        },
+        {
+          "name": "H Men Impact",
+          "brand": "Hinode",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
+          "priceRange": "R$ 125 a R$ 150 (ref. BR)",
+          "searchQuery": "Hinode H Men Impact comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo, Gerânio na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-h-men-impact"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Apolo",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Apolo comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo na proposta aromático fougère maçã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-apolo"
+        }
+      ]
+    }
+  },
+  {
     "id": "essencial-oud-fem",
     "name": "Essencial Oud Feminino Deo Parfum",
     "brand": "Natura",
@@ -3046,6 +3656,128 @@
     }
   },
   {
+    "id": "natura-essencial-safran",
+    "name": "Essencial Safran",
+    "brand": "Natura",
+    "line": "Essencial",
+    "imageUrl": "/images/perfumes/natura-essencial-safran.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta amadeirado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Essencial Safran, da Natura, é uma fragrância nacional amadeirado voltada para o público masculino. Combina Bergamota e Lavandin na saída, Elemi e Pimenta-preta no coração e fundo de Sândalo e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "lavanda",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 76
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Lavandin",
+        "Cardamomo",
+        "Zimbro"
+      ],
+      "coracao": [
+        "Elemi",
+        "Pimenta-preta",
+        "Pimenta-rosa",
+        "Ishpink"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Âmbar",
+        "Acorde oud (cipriol",
+        "Guaiacwood"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Essencial Safran (100ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 255 a R$ 315 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Essencial Safran comprar",
+        "note": "Versão oficial EDP (15 a 20%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Desert Code",
+          "brand": "Mahogany",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 115 a R$ 140 (ref. BR)",
+          "searchQuery": "Mahogany Desert Code comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta-rosa, Sândalo na proposta fougère amadeirado (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "mahogany-desert-code"
+        },
+        {
+          "name": "Passione",
+          "brand": "Fiorucci",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
+          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
+          "searchQuery": "Fiorucci Passione comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo, Pimenta-rosa na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-passione"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XLIX (Green Irísh Tweed)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLIX (Green Irish Tweed) comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta-rosa na proposta fougère amadeirado verde (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
+        }
+      ]
+    }
+  },
+  {
     "id": "natura-essencial-sentir",
     "name": "Essencial Sentir",
     "brand": "Natura",
@@ -3419,6 +4151,249 @@
     }
   },
   {
+    "id": "natura-homem",
+    "name": "Homem",
+    "brand": "Natura",
+    "line": "Homem",
+    "imageUrl": "/images/perfumes/natura-homem.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Deo Colônia",
+    "concentrationShort": "Deo Colônia (5 a 12%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta amadeirado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e floral branco.",
+    "summary": "Homem, da Natura, é uma fragrância nacional amadeirado voltada para o público masculino. Combina Noz moscada e Pimenta preta na saída, Pêra e Pêssego no coração e fundo de Musc e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Noz moscada",
+        "Pimenta preta",
+        "Gengibre",
+        "Manjericão"
+      ],
+      "coracao": [
+        "Pêra",
+        "Pêssego",
+        "Rosa chá"
+      ],
+      "fundo": [
+        "Musc",
+        "Sândalo",
+        "Cedro",
+        "Bambú"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Homem (100ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 115 a R$ 140 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Homem comprar",
+        "note": "Versão oficial Deo Colônia (5 a 12%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Passione",
+          "brand": "Fiorucci",
+          "similarityLabel": "Proposta amadeirado e floral branco semelhante (81%)",
+          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
+          "searchQuery": "Fiorucci Passione comprar",
+          "description": "Compartilha notas de Pimenta preta, Rosa chá, Sândalo na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-passione"
+        },
+        {
+          "name": "Feelin' Flame For Him",
+          "brand": "Hinode",
+          "similarityLabel": "Proposta amadeirado e floral branco semelhante (81%)",
+          "priceRange": "R$ 165 a R$ 205 (ref. BR)",
+          "searchQuery": "Hinode Feelin' Flame For Him comprar",
+          "description": "Compartilha notas de Pêssego, Rosa chá, Sândalo na proposta amadeirado lavanda (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-feelin-flame-for-him"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Rosa chá na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        }
+      ]
+    }
+  },
+  {
+    "id": "natura-homem-coragio",
+    "name": "Homem Coragio",
+    "brand": "Natura",
+    "line": "Homem",
+    "imageUrl": "/images/perfumes/natura-homem-coragio.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta amadeirado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Homem Coragio, da Natura, é uma fragrância nacional amadeirado voltada para o público masculino. Combina Bergamota e Pimenta preta na saída, Lavandin e Muguet no coração e fundo de Cedro e Cistus lábdano.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "baunilha",
+        "pct": 80
+      },
+      {
+        "name": "lavanda",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 73
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Pimenta preta",
+        "Maçã",
+        "Grapefruit"
+      ],
+      "coracao": [
+        "Lavandin",
+        "Muguet",
+        "Rosa",
+        "Angélica"
+      ],
+      "fundo": [
+        "Cedro",
+        "Cistus lábdano",
+        "Cumaru",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Homem Coragio (100ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 290 a R$ 355 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Homem Coragio comprar",
+        "note": "Versão oficial EDP (15 a 20%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Influence",
+          "brand": "Fiorucci",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
+          "searchQuery": "Fiorucci Influence comprar",
+          "description": "Compartilha notas de Bergamota, Maçã na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-influence"
+        },
+        {
+          "name": "Rosa & Fava Tonka",
+          "brand": "Granado",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Granado Rosa & Fava Tonka comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Âmbar na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "granado-rosa-fava-tonka"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Blu Fresh",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala Blu Fresh comprar",
+          "description": "Compartilha notas de Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-blu-fresh"
+        }
+      ]
+    }
+  },
+  {
     "id": "homem-dom",
     "name": "Homem Dom",
     "brand": "Natura",
@@ -3539,6 +4514,248 @@
           "searchQuery": "O Boticario The Blend Bourbon comprar",
           "description": "Mais especiado de pimenta e cravo sobre base quente semelhante.",
           "linkedPerfumeId": "the-blend-bourbon"
+        }
+      ]
+    }
+  },
+  {
+    "id": "natura-homem-evolut-io",
+    "name": "Homem Evolut.io",
+    "brand": "Natura",
+    "line": "Homem",
+    "imageUrl": "/images/perfumes/natura-homem-evolut-io.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta amadeirado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Homem Evolut.io, da Natura, é uma fragrância nacional amadeirado voltada para o público masculino. Combina Bergamota e Alecrim na saída, Cardamomo e Noz moscada no coração e fundo de Cumaru e Benjoim.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "baunilha",
+        "pct": 80
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Alecrim",
+        "Lavandim",
+        "Grapefruit"
+      ],
+      "coracao": [
+        "Cardamomo",
+        "Noz moscada",
+        "Canela"
+      ],
+      "fundo": [
+        "Cumaru",
+        "Benjoim",
+        "Âmbar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Homem Evolut.io (100ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 230 a R$ 285 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Homem Evolut.io comprar",
+        "note": "Versão oficial EDP (15 a 20%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Touch",
+          "brand": "Fiorucci",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
+          "searchQuery": "Fiorucci Touch comprar",
+          "description": "Compartilha notas de Bergamota, Âmbar, Sândalo na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-touch"
+        },
+        {
+          "name": "Le Beau Eau de Toilette",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (80%)",
+          "priceRange": "R$ 530 a R$ 690 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Le Beau Eau de Toilette comprar",
+          "description": "Compartilha notas de Bergamota na proposta amadeirado aromático coco (EDT (8 a 14%)).",
+          "linkedPerfumeId": "jpg-le-beau-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lemon Vanilla & Wood",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 135 a R$ 175",
+          "searchQuery": "In The Box Perfumes Lemon Vanilla & Wood comprar",
+          "description": "Compartilha notas de Bergamota, Sândalo na proposta cítrico amadeirado cremoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-lemon-vanilla-wood"
+        }
+      ]
+    }
+  },
+  {
+    "id": "natura-homem-sagaz",
+    "name": "Homem Sagaz",
+    "brand": "Natura",
+    "line": "Homem",
+    "imageUrl": "/images/perfumes/natura-homem-sagaz.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta amadeirado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Homem Sagaz, da Natura, é uma fragrância nacional amadeirado voltada para o público masculino. Combina Mandarina verde e Erva cidreira na saída, Pimenta preta e Noz moscada no coração e fundo de Cedro e Acorde amber.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "baunilha",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina verde",
+        "Erva cidreira",
+        "Cypress",
+        "Sálvia"
+      ],
+      "coracao": [
+        "Pimenta preta",
+        "Noz moscada",
+        "Ameixa preta"
+      ],
+      "fundo": [
+        "Cedro",
+        "Acorde amber",
+        "Sândalo",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Homem Sagaz (100ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 215 a R$ 265 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Homem Sagaz comprar",
+        "note": "Versão oficial EDP (15 a 20%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Empire Club 1988",
+          "brand": "Hinode",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 175 a R$ 215 (ref. BR)",
+          "searchQuery": "Hinode Empire Club 1988 comprar",
+          "description": "Compartilha notas de Sálvia, Sândalo, Baunilha na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-empire-club-1988"
+        },
+        {
+          "name": "Lattitude Extreme",
+          "brand": "Hinode",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 150 a R$ 185 (ref. BR)",
+          "searchQuery": "Hinode Lattitude Extreme comprar",
+          "description": "Compartilha notas de Acorde amber, Sândalo na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-lattitude-extreme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lemon Vanilla & Wood",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 135 a R$ 175",
+          "searchQuery": "In The Box Perfumes Lemon Vanilla & Wood comprar",
+          "description": "Compartilha notas de Sândalo, Baunilha na proposta cítrico amadeirado cremoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-lemon-vanilla-wood"
         }
       ]
     }
@@ -4254,6 +5471,248 @@
           "searchQuery": "Thera Cosmeticos Clyde comprar",
           "description": "Compartilha notas de Aldeídos, Âmbar, Almíscar na proposta cítrico amadeirado (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-clyde"
+        }
+      ]
+    }
+  },
+  {
+    "id": "natura-humor-envolve",
+    "name": "Humor Envolve",
+    "brand": "Natura",
+    "line": "Humor",
+    "imageUrl": "/images/perfumes/natura-humor-envolve.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "75ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Deo Colônia",
+    "concentrationShort": "Deo Colônia (5 a 12%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta floral",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Humor Envolve, da Natura, é uma fragrância nacional floral voltada para o público compartilhável. Combina Bergamota e Laranja na saída, Pêssego e Ameixa no coração e fundo de Mel e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 79
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Laranja",
+        "Maçã",
+        "Pera"
+      ],
+      "coracao": [
+        "Pêssego",
+        "Ameixa",
+        "Gerânio",
+        "Rosa"
+      ],
+      "fundo": [
+        "Mel",
+        "Sândalo",
+        "Cedro",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Humor Envolve (75ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 145 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Humor Envolve comprar",
+        "note": "Versão oficial Deo Colônia (5 a 12%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Light Blue Summer Vibes",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (89%)",
+          "priceRange": "R$ 550 a R$ 710 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana Light Blue Summer Vibes comprar",
+          "description": "Compartilha notas de Bergamota, Pêssego, Cedro na proposta floral frutado pêssego (EDT (8 a 14%)).",
+          "linkedPerfumeId": "dg-light-blue-summer-vibes"
+        },
+        {
+          "name": "La Villette 470",
+          "brand": "O.U.i Paris",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 299 a R$ 359 (ref. BR)",
+          "searchQuery": "OUi Paris La Villette 470 Eau de Parfum 75ml comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Sândalo na proposta chipre moderno floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "oui-la-villette-470"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Femme",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Femme comprar",
+          "description": "Compartilha notas de Bergamota, Laranja, Rosa na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-femme"
+        }
+      ]
+    }
+  },
+  {
+    "id": "natura-humor-primeiro",
+    "name": "Humor Primeiro",
+    "brand": "Natura",
+    "line": "Humor",
+    "imageUrl": "/images/perfumes/natura-humor-primeiro.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "75ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Frutal",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Deo Colônia",
+    "concentrationShort": "Deo Colônia (5 a 12%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta frutal",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Humor Primeiro, da Natura, é uma fragrância nacional frutal voltada para o público compartilhável. Combina Bergamota e Laranja na saída, Jasmim e Lírio do Vale no coração e fundo de Coco e Mel.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 79
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Laranja",
+        "Maçã",
+        "Pera"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Lírio do Vale"
+      ],
+      "fundo": [
+        "Coco",
+        "Mel",
+        "Sândalo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Humor Primeiro (75ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 145 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Humor Primeiro comprar",
+        "note": "Versão oficial Deo Colônia (5 a 12%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Viki Dark",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 290 a R$ 355 (ref. BR)",
+          "searchQuery": "WePink Viki Dark comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Mel na proposta floral branco amadeirado (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "wepink-viki-dark"
+        },
+        {
+          "name": "Ella Aurora",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 130 a R$ 160 (ref. BR)",
+          "searchQuery": "Hinode Ella Aurora comprar",
+          "description": "Compartilha notas de Bergamota, Pera, Coco na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-ella-aurora"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Bergamota, Laranja, Jasmim na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
         }
       ]
     }
@@ -5092,6 +6551,127 @@
           "searchQuery": "Floratta Red O Boticario comprar",
           "description": "Substitui a uva por maçã de Vermont e o ishpink por chocolate amargo.",
           "linkedPerfumeId": "floratta-red"
+        }
+      ]
+    }
+  },
+  {
+    "id": "natura-ilia-ser-floral-adocicado",
+    "name": "Ilía Ser - Floral Adocicado",
+    "brand": "Natura",
+    "line": "Ilía",
+    "imageUrl": "/images/perfumes/natura-ilia-ser-floral-adocicado.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Natura centrada nos acordes amadeirado e baunilha.",
+    "summary": "Ilía Ser - Floral Adocicado, de Natura, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Bergamota e Lavanda, evolui com Rosa e Jasmim e firma base de Vanilla de Madagascar e Heliotropina.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Lavanda"
+      ],
+      "coracao": [
+        "Rosa",
+        "Jasmim",
+        "Lírio-do-Vale"
+      ],
+      "fundo": [
+        "Vanilla de Madagascar",
+        "Heliotropina",
+        "Cumaru",
+        "Âmbar",
+        "Benjoim",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Ilía Ser - Floral Adocicado (100ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 120 a R$ 170 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Natura Ilía Ser - Floral Adocicado comprar",
+        "note": "Versão oficial EDP de Natura comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Al Oud Amethyst Lattafa",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+        },
+        {
+          "name": "Tubéreuse Indiana",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 2.610 a R$ 3.330 (ref. BR)",
+          "searchQuery": "Creed Tubéreuse Indiana comprar",
+          "description": "Compartilha notas de Bergamota, Vanilla de Madagascar, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-tubereuse-indiana"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Vanilla de Madagascar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
         }
       ]
     }
@@ -6282,6 +7862,125 @@
     }
   },
   {
+    "id": "natura-kaiak-pulso",
+    "name": "Kaiak Pulso",
+    "brand": "Natura",
+    "line": "Kaiak",
+    "imageUrl": "/images/perfumes/natura-kaiak-pulso.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Deo Colônia",
+    "concentrationShort": "Deo Colônia (5 a 12%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta aromático",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Kaiak Pulso, da Natura, é uma fragrância nacional aromático voltada para o público masculino. Combina Limão e Notas verdes na saída, Ozônico e Muguet no coração e fundo de Vetiver e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 79
+      },
+      {
+        "name": "coco",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão",
+        "Notas verdes",
+        "Manjericão"
+      ],
+      "coracao": [
+        "Ozônico",
+        "Muguet",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Sândalo",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Kaiak Pulso (100ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Kaiak Pulso comprar",
+        "note": "Versão oficial Deo Colônia (5 a 12%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "CK One Collector's Bottle",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (80%)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
+          "searchQuery": "Calvin Klein CK One Collector's Bottle comprar",
+          "description": "Compartilha notas de Limão, Notas verdes, Jasmim na proposta cítrico aromático (EDT (8 a 14%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-collector-s-bottle"
+        },
+        {
+          "name": "Água de Cheiro Tenerife",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
+          "priceRange": "R$ 110 a R$ 135 (ref. BR)",
+          "searchQuery": "Água de Cheiro Água de Cheiro Tenerife comprar",
+          "description": "Compartilha notas de Limão, Jasmim, Sândalo na proposta aromático floral branco (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-agua-de-cheiro-tenerife"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aire Evolution",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (80% afim)",
+          "priceRange": "R$ 49 a R$ 139 (ref. BR)",
+          "searchQuery": "Jequiti Aire Evolution comprar",
+          "description": "Compartilha notas de Jasmim, Sândalo na proposta aromático fougère (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "jequiti-aire-evolution"
+        }
+      ]
+    }
+  },
+  {
     "id": "kaiak-pulso",
     "name": "Kaiak Pulso Desodorante Colônia",
     "brand": "Natura",
@@ -7279,6 +8978,128 @@
     }
   },
   {
+    "id": "natura-luna",
+    "name": "Luna",
+    "brand": "Natura",
+    "line": "Luna",
+    "imageUrl": "/images/perfumes/natura-luna.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "75ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Chypre",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Deo Colônia",
+    "concentrationShort": "Deo Colônia (5 a 12%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta chypre",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e cítrico.",
+    "summary": "Luna, da Natura, é uma fragrância nacional chypre voltada para o público feminino. Combina Frutas vermelhas e Maçã na saída, Jasmim-sambac e Jasmim do Egito no coração e fundo de Patchouli heart e Musk.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "baunilha",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 76
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Frutas vermelhas",
+        "Maçã",
+        "Pêssego",
+        "Ameixa"
+      ],
+      "coracao": [
+        "Jasmim-sambac",
+        "Jasmim do Egito",
+        "Óleo de néroli da Tunísia",
+        "Rosa"
+      ],
+      "fundo": [
+        "Patchouli heart",
+        "Musk",
+        "Cedro",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Luna (75ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Luna comprar",
+        "note": "Versão oficial Deo Colônia (5 a 12%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Feelin Sexy For Her",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 165 a R$ 205 (ref. BR)",
+          "searchQuery": "Hinode Feelin Sexy For Her comprar",
+          "description": "Compartilha notas de Jasmim-sambac, Rosa, Patchouli heart na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-feelin-sexy-for-her"
+        },
+        {
+          "name": "Angeline",
+          "brand": "LAB 8",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (85%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Angeline comprar",
+          "description": "Compartilha notas de Frutas vermelhas, Pêssego, Ameixa na proposta âmbar baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-angeline"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Tentation",
+          "brand": "Fiorucci",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
+          "searchQuery": "Fiorucci Tentation comprar",
+          "description": "Compartilha notas de Rosa, Âmbar na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-tentation"
+        }
+      ]
+    }
+  },
+  {
     "id": "luna-natura",
     "name": "Luna Clássico",
     "brand": "Natura",
@@ -7529,6 +9350,125 @@
           "searchQuery": "Eudora Eau de Parfum Roxo comprar",
           "description": "Traz damasco e gardênia sobre base ambarada intensa.",
           "linkedPerfumeId": "eudora-roxo-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "natura-luna-nuit",
+    "name": "Luna Nuit",
+    "brand": "Natura",
+    "line": "Luna",
+    "imageUrl": "/images/perfumes/natura-luna-nuit.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "75ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Chypre",
+    "perfumer": "Verônica Kato & Equipe Natura",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Natura destacando a proposta chypre",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E6A34",
+    "bottleAccentHex": "#C7965B",
+    "bottleMeaning": "Identidade visual de Natura centrada em acordes amadeirado e floral branco.",
+    "summary": "Luna Nuit, da Natura, é uma fragrância nacional chypre voltada para o público feminino. Combina Pimenta preta e Ameixa na saída, Davana e Jasmim no coração e fundo de Âmbar e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 54,
+      "outono": 86,
+      "dia": 66,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta preta",
+        "Ameixa",
+        "Priprioca"
+      ],
+      "coracao": [
+        "Davana",
+        "Jasmim",
+        "Flor de laranjeira"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Patchouli",
+        "Breu branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Natura Luna Nuit (75ml)",
+        "brand": "Natura",
+        "priceRange": "R$ 165 a R$ 200 (ref. BR)",
+        "stores": "Loja oficial Natura e perfumarias nacionais",
+        "searchQuery": "Natura Luna Nuit comprar",
+        "note": "Versão oficial EDP (15 a 20%) da marca brasileira Natura."
+      },
+      "similares": [
+        {
+          "name": "Inebriante For Her",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (97%)",
+          "priceRange": "R$ 250 a R$ 310 (ref. BR)",
+          "searchQuery": "Hinode Inebriante For Her comprar",
+          "description": "Compartilha notas de Jasmim, Flor de laranjeira, Patchouli na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hinode-inebriante-for-her"
+        },
+        {
+          "name": "VF Virginia Fonseca",
+          "brand": "WePink",
+          "similarityLabel": "Proposta amadeirado e floral branco semelhante (80%)",
+          "priceRange": "R$ 119 a R$ 199 (ref. BR)",
+          "searchQuery": "WePink VF Virginia Fonseca Colonia 75ml comprar",
+          "description": "Compartilha notas de Jasmim, Flor de laranjeira, Âmbar na proposta floral branco ambarado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "vf-virginia-fonseca"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Cher",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Cher comprar",
+          "description": "Compartilha notas de Âmbar na proposta oriental floral romã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cher"
         }
       ]
     }

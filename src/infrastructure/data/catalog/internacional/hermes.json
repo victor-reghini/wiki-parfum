@@ -1,5 +1,1488 @@
 [
   {
+    "id": "hermes-24-faubourg",
+    "name": "24 Faubourg",
+    "brand": "Hermès",
+    "line": "24",
+    "imageUrl": "/images/perfumes/hermes-24-faubourg.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Hermès",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes baunilha e âmbar.",
+    "summary": "24 Faubourg, de Hermès, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Íris e Baunilha, evolui com Âmbar e Âmbar Cinzento e firma base de Baunilha e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Íris",
+        "Baunilha",
+        "Âmbar"
+      ],
+      "coracao": [
+        "Âmbar",
+        "Âmbar Cinzento"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar",
+        "Âmbar Cinzento"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès 24 Faubourg (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès 24 Faubourg comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "360 Blue",
+          "brand": "Perry Ellis",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
+          "searchQuery": "Perry Ellis 360 Blue comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "perry-ellis-360-blue"
+        },
+        {
+          "name": "Fantasy Midnight",
+          "brand": "Britney Spears",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (74%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Britney Spears Fantasy Midnight comprar",
+          "description": "Compartilha notas de Íris, Baunilha, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "britney-spears-fantasy-midnight"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Scentasy Noir de Peche",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 130 a R$ 180 (ref. BR)",
+          "searchQuery": "Armaf Scentasy Noir de Peche comprar",
+          "description": "Compartilha notas de Íris, Âmbar na proposta âmbar floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-scentasy-noir-de-peche"
+        },
+        {
+          "name": "BORN INTENSE",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala BORN INTENSE comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta oriental floral baunilha bourbon (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-born-intense"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-barenia",
+    "name": "Barénia",
+    "brand": "Hermès",
+    "line": "Barénia",
+    "imageUrl": "/images/perfumes/hermes-barenia.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e cítrico.",
+    "summary": "Barénia, de Hermès, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Miracle berry e Bergamota, evolui com Lírio e Patchouli e firma base de Patchouli e Akigalawood.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Miracle berry",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Lírio",
+        "Patchouli",
+        "Akigalawood"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Akigalawood",
+        "Oak"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Barénia (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 630 a R$ 830 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Barénia comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Ella Juicy",
+          "brand": "Hinode",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (79%)",
+          "priceRange": "R$ 150 a R$ 185 (ref. BR)",
+          "searchQuery": "Hinode Ella Juicy comprar",
+          "description": "Compartilha notas de Bergamota, Lírio, Patchouli na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-ella-juicy"
+        },
+        {
+          "name": "Myslf Yves Saint Laurent Men",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (89%)",
+          "priceRange": "R$ 710 a R$ 940 (ref. BR)",
+          "searchQuery": "Yves Saint Laurent Myslf Yves Saint Laurent Men comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "yves-saint-laurent-myslf-yves-saint-laurent-men"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fany",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Fany comprar",
+          "description": "Compartilha notas de Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-fany"
+        },
+        {
+          "name": "Hannishe",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Azza Parfums Hannishe comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-hannishe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-barenia-eau-de-parfum",
+    "name": "Barénia Eau de Parfum",
+    "brand": "Hermès",
+    "line": "Barénia",
+    "imageUrl": "/images/perfumes/hermes-barenia-eau-de-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Chipre Amadeirado",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oval inspirado na pulseira Collier de Chien Hermès",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#D18D49",
+    "bottleAccentHex": "#B5712E",
+    "bottleMeaning": "Frasco original de Hermès alinhado à assinatura chipre amadeirado.",
+    "summary": "Primeiro chipre moderno de Christine Nagel para Hermès unindo lírio borboleta, bagas milagrosas exóticas, carvalho e patchouli.",
+    "occasions": [
+      "Outono",
+      "Noite",
+      "Trabalho",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 80,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "frutado",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 82
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Fruta do Milagre"
+      ],
+      "coracao": [
+        "Lírio Borboleta"
+      ],
+      "fundo": [
+        "Carvalho",
+        "Patchouli",
+        "Akigalawood"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Barénia Eau de Parfum (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 890 a R$ 1180 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Hermès Barénia Eau de Parfum comprar",
+        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "CK One Gold",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e frutado (88%)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
+          "searchQuery": "Calvin Klein CK One Gold comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta amadeirado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-gold"
+        },
+        {
+          "name": "Hawas Blanche Imrasasi",
+          "brand": "Rasasi",
+          "similarityLabel": "Alta afinidade amadeirado e frutado (88%)",
+          "priceRange": "R$ 320 a R$ 420 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Blanche Imrasasi comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-blanche-imrasasi"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Elena",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Elena comprar",
+          "description": "Compartilha notas de Bergamota na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-elena"
+        },
+        {
+          "name": "Luna Viva Desodorante Colônia",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (78% afim)",
+          "priceRange": "R$ 159 a R$ 189 (ref. BR)",
+          "searchQuery": "Natura Luna Viva Desodorante Colonia comprar",
+          "description": "Compartilha notas de Lírio Borboleta, Patchouli na proposta chipre floral nectarina flor de laranjeira (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "luna-viva"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-bel-ami",
+    "name": "Bel Ami",
+    "brand": "Hermès",
+    "line": "Bel",
+    "imageUrl": "/images/perfumes/hermes-bel-ami.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Jean-Louis Sieuzac",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e baunilha.",
+    "summary": "Bel Ami, de Hermès, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Sálvia e Bergamota, evolui com Carnation e Patchouli e firma base de Couro e Musgo de Carvalho.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Sálvia",
+        "Bergamota",
+        "Cardamomo",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Carnation",
+        "Patchouli",
+        "Cedro",
+        "Íris"
+      ],
+      "fundo": [
+        "Couro",
+        "Musgo de Carvalho",
+        "Styrax",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Bel Ami (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 650 a R$ 850 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Bel Ami comprar",
+        "note": "Versão EDT de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Brit",
+          "brand": "Burberry",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Burberry Brit comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo, Mandarina na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "burberry-brit"
+        },
+        {
+          "name": "Moustache",
+          "brand": "Rochas",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Rochas Moustache comprar",
+          "description": "Compartilha notas de Mandarina, Patchouli, Cedro na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rochas-moustache"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli, Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        },
+        {
+          "name": "Perfume Nº LVIII",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli, Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-caleche-soie-de-perfume",
+    "name": "Caleche Soie de Perfume",
+    "brand": "Hermès",
+    "line": "Caleche",
+    "imageUrl": "/images/perfumes/hermes-caleche-soie-de-perfume.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Hermès",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e cítrico.",
+    "summary": "Caleche Soie de Perfume, de Hermès, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Aldehydes e Cidra, evolui com Rosa de Maio e Rosa Damascena e firma base de Musgo de Carvalho e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Aldehydes",
+        "Cidra",
+        "Néroli",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Rosa de Maio",
+        "Rosa Damascena",
+        "Íris",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Musgo de Carvalho",
+        "Sândalo",
+        "Vetiver",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Caleche Soie de Perfume (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 760 a R$ 1.000 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Caleche Soie de Perfume comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Far Away Infinity Intense",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (94%)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Infinity Intense comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Sândalo na proposta floral amadeirado almiscarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-far-away-infinity-intense"
+        },
+        {
+          "name": "Fleurissimo",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.550 a R$ 1.820 (ref. BR)",
+          "searchQuery": "Creed Fleurissimo comprar",
+          "description": "Compartilha notas de Bergamota, Rosa de Maio, Íris na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-fleurissimo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Passion D'iris",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Passion D'iris comprar",
+          "description": "Compartilha notas de Néroli, Íris, Vetiver na proposta floral amadeirado atalcado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-passion-diris"
+        },
+        {
+          "name": "Branco Pat",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Branco Pat comprar",
+          "description": "Compartilha notas de Bergamota, Rosa de Maio, Jasmim na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-branco-pat"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-eau-d-orange-verte",
+    "name": "Eau d'Orange Verte",
+    "brand": "Hermès",
+    "line": "Colognes",
+    "imageUrl": "/images/perfumes/hermes-eau-d-orange-verte.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Verde",
+    "perfumer": "Françoise Caron",
+    "concentration": "Eau de Cologne",
+    "concentrationShort": "EDC (3 a 6%)",
+    "longevityHours": "4h a 6h",
+    "projection": "Moderada (1h15)",
+    "bottleColorType": "Frasco clássico lanterna verde-esmeralda profundo com tampa preta",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#1E5C2E",
+    "bottleAccentHex": "#133B1D",
+    "bottleMeaning": "Frasco original de Hermès alinhado à assinatura cítrico verde.",
+    "summary": "Obra-prima cítrica fundada em laranja amarga recém-esmagada, folhas verdes frescas, hortelã e musgo de carvalho.",
+    "occasions": [
+      "Verão",
+      "Dia a dia",
+      "Esporte",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 52,
+      "primavera": 90,
+      "verao": 94,
+      "outono": 76,
+      "dia": 92,
+      "noite": 60
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 98
+      },
+      {
+        "name": "fresco",
+        "pct": 88
+      },
+      {
+        "name": "aromático",
+        "pct": 80
+      },
+      {
+        "name": "amadeirado",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Limão",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Hortelã",
+        "Groselha Preta"
+      ],
+      "fundo": [
+        "Musgo de Carvalho",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Eau d'Orange Verte (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 640 a R$ 840 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Hermès Eau d'Orange Verte comprar",
+        "note": "Versão oficial Deo Colônia comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Jair Bolsonaro Cítrico Oceânico",
+          "brand": "AF Beauty",
+          "similarityLabel": "Alta afinidade cítrico e fresco (89%)",
+          "priceRange": "R$ 179 a R$ 249 (ref. BR)",
+          "searchQuery": "AF Beauty Jair Bolsonaro Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Laranja, Limão, Mandarina na proposta cítrico oceânico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "af-beauty-jair-bolsonaro"
+        },
+        {
+          "name": "Terroir Nº 06",
+          "brand": "Avatim",
+          "similarityLabel": "Alta afinidade cítrico e fresco (93%)",
+          "priceRange": "R$ 320 a R$ 390 (ref. BR)",
+          "searchQuery": "Avatim Terroir N 06 Deo Parfum comprar",
+          "description": "Compartilha notas de Mandarina, Groselha Preta, Patchouli na proposta aromático cítrico verde (Deo Parfum (18 a 22%)).",
+          "linkedPerfumeId": "avatim-terroir-06"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Rayhaan Pacific Aura",
+          "brand": "Rayhaan",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Rayhaan Rayhaan Pacific Aura comprar",
+          "description": "Compartilha notas de Laranja, Hortelã, Groselha Preta na proposta cítrico frutado verde (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rayhaan-pacific-aura"
+        },
+        {
+          "name": "Amalfi",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Amalfi comprar",
+          "description": "Compartilha notas de Limão, Mandarina, Hortelã na proposta cítrico aromático mediterrâneo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-amalfi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-eau-de-rhubarbe-ecarlate",
+    "name": "Eau de Rhubarbe Écarlate",
+    "brand": "Hermès",
+    "line": "Colognes",
+    "imageUrl": "/images/perfumes/hermes-eau-de-rhubarbe-ecarlate.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Frutado Floral",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Cologne",
+    "concentrationShort": "EDC (3 a 6%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco lanterna icônico em vidro vermelho-rubi vibrante",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B81D38",
+    "bottleAccentHex": "#7A1224",
+    "bottleMeaning": "Frasco original de Hermès alinhado à assinatura frutado floral.",
+    "summary": "Colônia brilhante e acidulada de ruibarbo crocante combinada com frutos vermelhos silvestres e almíscar branco limpo.",
+    "occasions": [
+      "Verão",
+      "Dia a dia",
+      "Primavera",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 80,
+      "verao": 70,
+      "outono": 76,
+      "dia": 80,
+      "noite": 80
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 94
+      },
+      {
+        "name": "fresco",
+        "pct": 88
+      },
+      {
+        "name": "almiscarado",
+        "pct": 78
+      },
+      {
+        "name": "doce",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Ruibarbo"
+      ],
+      "coracao": [
+        "Frutas Vermelhas"
+      ],
+      "fundo": [
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Eau de Rhubarbe Écarlate (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 660 a R$ 870 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Hermès Eau de Rhubarbe Écarlate comprar",
+        "note": "Versão oficial Deo Colônia comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Burberry Her Eau de Toilette",
+          "brand": "Burberry",
+          "similarityLabel": "Alta afinidade frutado e fresco (91%)",
+          "priceRange": "R$ 560 a R$ 720 (ref. BR)",
+          "searchQuery": "Burberry Burberry Her Eau de Toilette comprar",
+          "description": "Compartilha notas de Frutas Vermelhas, Almíscar Branco na proposta floral frutado pera verde (EDT (8 a 14%)).",
+          "linkedPerfumeId": "burberry-her-edt"
+        },
+        {
+          "name": "Miss Dior Absolutely Blooming",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade frutado e fresco (89%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Dior Miss Dior Absolutely Blooming comprar",
+          "description": "Compartilha notas de Frutas Vermelhas, Almíscar Branco na proposta floral frutado vibrante (EDP (15 a 20%)).",
+          "linkedPerfumeId": "miss-dior-absolutely-blooming"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Betina",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Betina comprar",
+          "description": "Compartilha notas de Ruibarbo, Almíscar Branco na proposta floral frutado rosa lichia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-betina"
+        },
+        {
+          "name": "Aurora",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Aurora comprar",
+          "description": "Compartilha notas de Frutas Vermelhas, Almíscar Branco na proposta floral frutado framboesa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-aurora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-concentre-d-orange-verte",
+    "name": "Concentre D'Orange Verte",
+    "brand": "Hermès",
+    "line": "Concentre",
+    "imageUrl": "/images/perfumes/hermes-concentre-d-orange-verte.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Jean Guichard",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e âmbar.",
+    "summary": "Concentre D'Orange Verte, de Hermès, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Laranja e Manjericão, evolui com Cedro e Patchouli e firma base de Cedro e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Manjericão",
+        "Cedro"
+      ],
+      "coracao": [
+        "Cedro",
+        "Patchouli",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Cedro",
+        "Patchouli",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Concentre D'Orange Verte (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Concentre D'Orange Verte comprar",
+        "note": "Versão EDT de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hawas Nautilus",
+          "brand": "Rasasi",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (81%)",
+          "priceRange": "R$ 280 a R$ 370 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Nautilus comprar",
+          "description": "Compartilha notas de Cedro, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-nautilus"
+        },
+        {
+          "name": "Amórgos Absolu",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Thera Cosméticos Amórgos Absolu comprar",
+          "description": "Compartilha notas de Cedro, Patchouli, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cosmeticos-amorgos-absolu"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dark",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Dark comprar",
+          "description": "Compartilha notas de Cedro, Patchouli, Âmbar na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-dark"
+        },
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Cedro, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-eau-d",
+    "name": "Eau D'",
+    "brand": "Hermès",
+    "line": "Eau",
+    "imageUrl": "/images/perfumes/hermes-eau-d.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Hermès",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e âmbar.",
+    "summary": "Eau D', de Hermès, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Sândalo e Cedro, evolui com Musgo e Ládano e firma base de Cedro e Musgo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Sândalo",
+        "Cedro",
+        "Musgo"
+      ],
+      "coracao": [
+        "Musgo",
+        "Ládano"
+      ],
+      "fundo": [
+        "Cedro",
+        "Musgo",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Eau D' (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Eau D' comprar",
+        "note": "Versão EDT de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Caju Eau de Parfum",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (92%)",
+          "priceRange": "R$ 245 a R$ 295",
+          "searchQuery": "L'Occitane au Bresil Caju Eau de Parfum comprar",
+          "description": "Compartilha notas de Sândalo, Cedro, Musgo na proposta amadeirado frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "loccitane-br-caju-edp"
+        },
+        {
+          "name": "Nava Sol",
+          "brand": "Rayhaan",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (81%)",
+          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "searchQuery": "Rayhaan Nava Sol comprar",
+          "description": "Compartilha notas de Sândalo, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rayhaan-nava-sol"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Greenly",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+          "searchQuery": "Par Fun Greenly comprar",
+          "description": "Compartilha notas de Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-greenly"
+        },
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Segue a mesma proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-eau-de-gentiane-blanche",
+    "name": "Eau de Gentiane Blanche",
+    "brand": "Hermès",
+    "line": "Eau",
+    "imageUrl": "/images/perfumes/hermes-eau-de-gentiane-blanche.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Almiscarado Atalcado",
+    "perfumer": "Equipe Hermès",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta almiscarado atalcado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#D496AB",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes almiscarado e atalcado.",
+    "summary": "Eau de Gentiane Blanche, de Hermès, apresenta construção almiscarado atalcado voltada ao público feminino. Abre com Pinho e Íris, evolui com Almíscar e Almíscar Branco e firma base de Íris e Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 78,
+      "verao": 70,
+      "outono": 76,
+      "dia": 62,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "almiscarado",
+        "pct": 80
+      },
+      {
+        "name": "atalcado",
+        "pct": 75
+      },
+      {
+        "name": "fresco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pinho",
+        "Íris",
+        "Almíscar"
+      ],
+      "coracao": [
+        "Almíscar",
+        "Almíscar Branco"
+      ],
+      "fundo": [
+        "Íris",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Eau de Gentiane Blanche (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Eau de Gentiane Blanche comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Cuide-se Bem Nuvem Body Splash",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade almiscarado e atalcado (97%)",
+          "priceRange": "R$ 74 a R$ 94 (ref. BR)",
+          "searchQuery": "O Boticario Cuide-se Bem Nuvem Body Splash comprar",
+          "description": "Compartilha notas de Íris, Almíscar na proposta floral confortável algodão (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "cuide-se-bem-nuvem-splash"
+        },
+        {
+          "name": "Replica Lazy Sunday Morning",
+          "brand": "Maison Margiela",
+          "similarityLabel": "Proposta almiscarado e atalcado semelhante (87%)",
+          "priceRange": "R$ 849 a R$ 1.150 (ref. BR)",
+          "searchQuery": "Maison Margiela Replica Lazy Sunday Morning comprar",
+          "description": "Compartilha notas de Íris, Almíscar na proposta floral amadeirado almiscarado (EDT (8 a 15%)).",
+          "linkedPerfumeId": "mm-lazy-sunday-morning"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "V (Allure Homme Edition Blanc)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson V (Allure Homme Edition Blanc) comprar",
+          "description": "Compartilha notas de Almíscar na proposta floral aldeídico sabonete limpo (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-v-allure-homme-edition-blanc"
+        },
+        {
+          "name": "Glow",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Glow comprar",
+          "description": "Compartilha notas de Almíscar na proposta chipre floral rosa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-glow"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-eau-des-merveilles",
+    "name": "Eau Des Merveilles",
+    "brand": "Hermès",
+    "line": "Eau",
+    "imageUrl": "/images/perfumes/hermes-eau-des-merveilles.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Hermès",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e âmbar.",
+    "summary": "Eau Des Merveilles, de Hermès, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Limão Siciliano e Laranja, evolui com Pimenta Rosa e Pimenta e firma base de Cedro e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Laranja",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Pimenta Rosa",
+        "Pimenta",
+        "Cedro"
+      ],
+      "fundo": [
+        "Cedro",
+        "Vetiver",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Eau Des Merveilles (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Eau Des Merveilles comprar",
+        "note": "Versão EDT de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Gold",
+          "brand": "Guess",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Guess Gold comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Pimenta, Vetiver na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "guess-gold"
+        },
+        {
+          "name": "Downtown",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Calvin Klein Downtown comprar",
+          "description": "Compartilha notas de Limão Siciliano, Pimenta Rosa, Pimenta na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "calvin-klein-downtown"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vetiver",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+          "searchQuery": "Par Fun Vetiver comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Cedro, Vetiver na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-vetiver"
+        },
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Cedro, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-elixir-des-merveilles",
+    "name": "Elixir Des Merveilles",
+    "brand": "Hermès",
+    "line": "Elixir",
+    "imageUrl": "/images/perfumes/hermes-elixir-des-merveilles.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Jean-Claude Ellena",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e baunilha.",
+    "summary": "Elixir Des Merveilles, de Hermès, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Laranja e Baunilha, evolui com Fava Tonka e Caramelo e firma base de Patchouli e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Baunilha",
+        "Fava Tonka"
+      ],
+      "coracao": [
+        "Fava Tonka",
+        "Caramelo",
+        "Açúcar"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Âmbar",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Elixir Des Merveilles (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 620 a R$ 820 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Elixir Des Merveilles comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Sweet |Inspiração Olfativa Scandal By Night",
+          "brand": "Sacratu",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Sacratu Sweet |Inspiração Olfativa Scandal By Night comprar",
+          "description": "Compartilha notas de Laranja, Baunilha, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-sweet-inspiracao-olfativa-scandal-by-night"
+        },
+        {
+          "name": "Brit for Her",
+          "brand": "Burberry",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+          "searchQuery": "Burberry Brit for Her comprar",
+          "description": "Compartilha notas de Baunilha, Fava Tonka, Açúcar na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "burberry-brit-for-her"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Moiselle",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Moiselle comprar",
+          "description": "Compartilha notas de Laranja, Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-moiselle"
+        },
+        {
+          "name": "KAY SUGAR 42",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala KAY SUGAR 42 comprar",
+          "description": "Compartilha notas de Baunilha, Fava Tonka, Açúcar na proposta oriental baunilhado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-kay-sugar-42"
+        }
+      ]
+    }
+  },
+  {
     "id": "hermes-h24-eau-de-parfum",
     "name": "H24 Eau de Parfum",
     "brand": "Hermès",
@@ -362,6 +1845,376 @@
           "searchQuery": "Thera Cosmeticos Niro comprar",
           "description": "Segue a mesma proposta amadeirado aromático resinoso (Parfum (20 a 30%)).",
           "linkedPerfumeId": "thera-niro"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-hiris",
+    "name": "Hiris",
+    "brand": "Hermès",
+    "line": "Hiris",
+    "imageUrl": "/images/perfumes/hermes-hiris.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Hermès",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e baunilha.",
+    "summary": "Hiris, de Hermès, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Rosa e Íris, evolui com Baunilha e Cedro e firma base de Íris e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Íris",
+        "Baunilha"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Cedro"
+      ],
+      "fundo": [
+        "Íris",
+        "Baunilha",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Hiris (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Hiris comprar",
+        "note": "Versão EDT de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Delox",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi Delox comprar",
+          "description": "Compartilha notas de Rosa, Íris, Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "tiziana-terenzi-delox"
+        },
+        {
+          "name": "La Victorie Eau de Parfum",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 219 a R$ 255 (ref. BR)",
+          "searchQuery": "Eudora La Victorie EDP 75ml comprar",
+          "description": "Compartilha notas de Rosa, Íris, Baunilha na proposta floriental amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "la-victorie-eudora"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Black Coutore",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Black Coutore comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Cedro na proposta oriental baunilha café (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-black-coutore"
+        },
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-le-jardin-de-monsieur-li",
+    "name": "Le Jardin de Monsieur Li",
+    "brand": "Hermès",
+    "line": "Jardins",
+    "imageUrl": "/images/perfumes/hermes-le-jardin-de-monsieur-li.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Aromático",
+    "perfumer": "Jean-Claude Ellena",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco clássico degradê amarelo-açafrão transparente",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#E8C95A",
+    "bottleAccentHex": "#C7A73B",
+    "bottleMeaning": "Frasco original de Hermès alinhado à assinatura cítrico aromático.",
+    "summary": "Jardim chinês contemplativo de kumquat luminoso, jasmim delicado, hortelã fresca e bambu úmido criado por Jean-Claude Ellena.",
+    "occasions": [
+      "Primavera",
+      "Verão",
+      "Dia a dia",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 52,
+      "primavera": 90,
+      "verao": 94,
+      "outono": 76,
+      "dia": 92,
+      "noite": 60
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 94
+      },
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "fresco",
+        "pct": 82
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Kumquat"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Hortelã"
+      ],
+      "fundo": [
+        "Bambu",
+        "Seixos"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Le Jardin de Monsieur Li (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Hermès Le Jardin de Monsieur Li comprar",
+        "note": "Versão oficial EDT comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Mandarino di Amalfi",
+          "brand": "Tom Ford",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (97%)",
+          "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
+          "searchQuery": "Tom Ford Mandarino di Amalfi comprar",
+          "description": "Compartilha notas de Jasmim, Hortelã na proposta cítrico aromático mediterrâneo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tf-mandarino-di-amalfi"
+        },
+        {
+          "name": "XJ 1861 Renaissance",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (97%)",
+          "priceRange": "R$ 1.690 a R$ 2.190 (ref. BR)",
+          "searchQuery": "Xerjoff XJ 1861 Renaissance comprar",
+          "description": "Compartilha notas de Hortelã na proposta cítrico aromático hortelã limão (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-renaissance-1861"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Amalfi",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Amalfi comprar",
+          "description": "Compartilha notas de Jasmim, Hortelã na proposta cítrico aromático mediterrâneo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-amalfi"
+        },
+        {
+          "name": "El Patrón",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo El Patron comprar",
+          "description": "Compartilha notas de Jasmim na proposta cítrico aromático néroli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-el-patron"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-l-ombre-des-merveilles",
+    "name": "L'Ombre des Merveilles",
+    "brand": "Hermès",
+    "line": "L'Ombre",
+    "imageUrl": "/images/perfumes/hermes-l-ombre-des-merveilles.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e baunilha.",
+    "summary": "L'Ombre des Merveilles, de Hermès, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Chá e Fava Tonka, evolui com Âmbar e Incenso e firma base de Fava Tonka e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Chá",
+        "Fava Tonka",
+        "Âmbar"
+      ],
+      "coracao": [
+        "Âmbar",
+        "Incenso"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Âmbar",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès L'Ombre des Merveilles (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès L'Ombre des Merveilles comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hawas Venom",
+          "brand": "Rasasi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 310 a R$ 410 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Venom comprar",
+          "description": "Compartilha notas de Âmbar, Incenso na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-venom"
+        },
+        {
+          "name": "Material",
+          "brand": "Amouage",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (89%)",
+          "priceRange": "R$ 1.350 a R$ 1.510 (ref. BR)",
+          "searchQuery": "Amouage Material comprar",
+          "description": "Compartilha notas de Fava Tonka, Incenso na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amouage-material"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Scan",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Scan comprar",
+          "description": "Compartilha notas de Fava Tonka, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-scan"
+        },
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Incenso na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
         }
       ]
     }
@@ -737,6 +2590,125 @@
     }
   },
   {
+    "id": "hermes-eau-des-merveilles-bleue",
+    "name": "Eau des Merveilles Bleue",
+    "brand": "Hermès",
+    "line": "Merveilles",
+    "imageUrl": "/images/perfumes/hermes-eau-des-merveilles-bleue.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Aquático",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "7h a 9h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco redondo inclinado azul-turquesa polvilhado com estrelas",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#7CB9D4",
+    "bottleAccentHex": "#D1E2EB",
+    "bottleMeaning": "Frasco original de Hermès alinhado à assinatura amadeirado aquático.",
+    "summary": "Elegância salina surpreendente sem notas florais: brisa marinha mineral, seixos úmidos, patchouli claro e notas amadeiradas solares.",
+    "occasions": [
+      "Dia a dia",
+      "Verão",
+      "Trabalho",
+      "Primavera"
+    ],
+    "climateStats": {
+      "inverno": 52,
+      "primavera": 90,
+      "verao": 94,
+      "outono": 76,
+      "dia": 92,
+      "noite": 60
+    },
+    "accords": [
+      {
+        "name": "aquático",
+        "pct": 92
+      },
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "aromático",
+        "pct": 80
+      },
+      {
+        "name": "fresco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Notas Marinhas",
+        "Seixos"
+      ],
+      "coracao": [
+        "Patchouli"
+      ],
+      "fundo": [
+        "Notas Amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Eau des Merveilles Bleue (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Hermès Eau des Merveilles Bleue comprar",
+        "note": "Versão oficial EDT comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Replica Sailing Day",
+          "brand": "Maison Margiela",
+          "similarityLabel": "Alta afinidade aquático e amadeirado (97%)",
+          "priceRange": "R$ 849 a R$ 1.150 (ref. BR)",
+          "searchQuery": "Maison Margiela Replica Sailing Day comprar",
+          "description": "Compartilha notas de Notas Marinhas na proposta aquático amadeirado oceânico (EDT (8 a 15%)).",
+          "linkedPerfumeId": "mm-sailing-day"
+        },
+        {
+          "name": "CK Everyone",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Proposta aquático e amadeirado semelhante (83%)",
+          "priceRange": "R$ 260 a R$ 390 (ref. BR)",
+          "searchQuery": "Calvin Klein CK Everyone EDT 100ml comprar",
+          "description": "Compartilha notas de Patchouli na proposta cítrico aromático aquático (EDT (5 a 10%)).",
+          "linkedPerfumeId": "ck-everyone-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Megara",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 189 a R$ 259 (ref. BR)",
+          "searchQuery": "Maison Alhambra Megara comprar",
+          "description": "Compartilha notas de Notas Marinhas na proposta aquático mineral marinho (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-megara"
+        },
+        {
+          "name": "Atlas Eau de Parfum",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Atlas Eau de Parfum comprar",
+          "description": "Compartilha notas de Notas Marinhas na proposta aquático amadeirado salgado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-atlas"
+        }
+      ]
+    }
+  },
+  {
     "id": "hermes-eau-des-merveilles-edt",
     "name": "Eau des Merveilles Eau de Toilette",
     "brand": "Hermès",
@@ -857,6 +2829,620 @@
           "searchQuery": "Maison Alhambra Amber & Leather comprar",
           "description": "Compartilha notas de Âmbar Gris, Musgo na proposta couro floral âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "maison-alhambra-amber-leather"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-rouge",
+    "name": "Rouge",
+    "brand": "Hermès",
+    "line": "Rouge",
+    "imageUrl": "/images/perfumes/hermes-rouge.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Hermès",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e âmbar.",
+    "summary": "Rouge, de Hermès, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Rosa e Íris, evolui com Cedro e Âmbar e firma base de Cedro e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Íris",
+        "Cedro"
+      ],
+      "coracao": [
+        "Cedro",
+        "Âmbar",
+        "Mirra"
+      ],
+      "fundo": [
+        "Cedro",
+        "Âmbar",
+        "Mirra"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Rouge (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Rouge comprar",
+        "note": "Versão EDT de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Explorer",
+          "brand": "Boadicea The Victorious",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
+          "priceRange": "R$ 1.800 a R$ 1.860 (ref. BR)",
+          "searchQuery": "Boadicea The Victorious Explorer comprar",
+          "description": "Compartilha notas de Rosa, Íris, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "boadicea-the-victorious-explorer"
+        },
+        {
+          "name": "Violet Blonde",
+          "brand": "Tom Ford",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (91%)",
+          "priceRange": "R$ 1.200 a R$ 1.260 (ref. BR)",
+          "searchQuery": "Tom Ford Violet Blonde comprar",
+          "description": "Compartilha notas de Rosa, Íris, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tom-ford-violet-blonde"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXX (Paradoxe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXX (Paradoxe) comprar",
+          "description": "Compartilha notas de Rosa, Cedro, Âmbar na proposta âmbar floral branco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxx-paradoxe"
+        },
+        {
+          "name": "MOJAV",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala MOJAV comprar",
+          "description": "Compartilha notas de Cedro, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-mojav"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-terre-d-hermes-eau-givree",
+    "name": "Terre d'Hermes Eau Givree",
+    "brand": "Hermès",
+    "line": "Terre",
+    "imageUrl": "/images/perfumes/hermes-terre-d-hermes-eau-givree.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e cítrico.",
+    "summary": "Terre d'Hermes Eau Givree, de Hermès, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Cidra e Bagas de Zimbro, evolui com Bagas de Zimbro e Timur e firma base de Notas Amadeiradas e Mineral notes.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cidra",
+        "Bagas de Zimbro",
+        "Zimbro"
+      ],
+      "coracao": [
+        "Bagas de Zimbro",
+        "Timur"
+      ],
+      "fundo": [
+        "Notas Amadeiradas",
+        "Mineral notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Terre d'Hermes Eau Givree (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Terre d'Hermes Eau Givree comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Scent of Peace",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.720 (ref. BR)",
+          "searchQuery": "Bond No. 9 Scent of Peace comprar",
+          "description": "Compartilha notas de Bagas de Zimbro, Zimbro na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-scent-of-peace"
+        },
+        {
+          "name": "Summer 2013",
+          "brand": "Burberry",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (90%)",
+          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+          "searchQuery": "Burberry Summer 2013 comprar",
+          "description": "Compartilha notas de Zimbro na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "burberry-summer-2013"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Jimmi Man",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
+          "searchQuery": "Par Fun Jimmi Man comprar",
+          "description": "Compartilha notas de Cidra na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-jimmi-man"
+        },
+        {
+          "name": "Hawas Black",
+          "brand": "Rasasi",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 259 a R$ 349 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Black comprar",
+          "description": "Compartilha notas de Notas Amadeiradas na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-black"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-terre-d-hermes-eau-intense-vetiver",
+    "name": "Terre D'Hermes Eau Intense Vetiver",
+    "brand": "Hermès",
+    "line": "Terre",
+    "imageUrl": "/images/perfumes/hermes-terre-d-hermes-eau-intense-vetiver.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e âmbar.",
+    "summary": "Terre D'Hermes Eau Intense Vetiver, de Hermès, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Bergamota e Toranja, evolui com Pimenta e Gerânio e firma base de Vetiver e Olíbano.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Toranja",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Olíbano",
+        "Patchouli",
+        "Madeira de Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Terre D'Hermes Eau Intense Vetiver (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 730 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Terre D'Hermes Eau Intense Vetiver comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Draconis",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi Draconis comprar",
+          "description": "Compartilha notas de Bergamota, Toranja, Limão Siciliano na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "tiziana-terenzi-draconis"
+        },
+        {
+          "name": "Sport",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Issey Miyake Sport comprar",
+          "description": "Compartilha notas de Bergamota, Toranja, Vetiver na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "issey-miyake-sport"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Bergamota, Toranja, Vetiver na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        },
+        {
+          "name": "N015",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N015 comprar",
+          "description": "Compartilha notas de Toranja, Limão Siciliano, Patchouli na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n015"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-terre-d-hermes-intense",
+    "name": "Terre d'Hermes Intense",
+    "brand": "Hermès",
+    "line": "Terre",
+    "imageUrl": "/images/perfumes/hermes-terre-d-hermes-intense.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e cítrico.",
+    "summary": "Terre d'Hermes Intense, de Hermès, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Bergamota e Pimenta Preta, evolui com Café e Licorice e firma base de Notas Amadeiradas e Lava.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Pimenta Preta"
+      ],
+      "coracao": [
+        "Café",
+        "Licorice"
+      ],
+      "fundo": [
+        "Notas Amadeiradas",
+        "Lava",
+        "Stone"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Terre d'Hermes Intense (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Terre d'Hermes Intense comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Gentlemen Only Absolute",
+          "brand": "Givenchy",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 440 a R$ 500 (ref. BR)",
+          "searchQuery": "Givenchy Gentlemen Only Absolute comprar",
+          "description": "Compartilha notas de Bergamota na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "givenchy-gentlemen-only-absolute"
+        },
+        {
+          "name": "New York",
+          "brand": "Coach",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 350 a R$ 470 (ref. BR)",
+          "searchQuery": "Coach New York comprar",
+          "description": "Compartilha notas de Bergamota na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "coach-new-york"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eau Fraîche",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Eau Fraiche comprar",
+          "description": "Compartilha notas de Notas Amadeiradas na proposta amadeirado cítrico gelado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-eau-fraiche"
+        },
+        {
+          "name": "Kastler",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 161 a R$ 209 (ref. BR)",
+          "searchQuery": "Par Fun Kastler comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Preta na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-kastler"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-terre-d-hermes-pure-perfume",
+    "name": "Terre D'Hermes Pure Perfume",
+    "brand": "Hermès",
+    "line": "Terre",
+    "imageUrl": "/images/perfumes/hermes-terre-d-hermes-pure-perfume.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Jean-Claude Ellena",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e âmbar.",
+    "summary": "Terre D'Hermes Pure Perfume, de Hermès, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Toranja e Laranja, evolui com Musgo e Benjoim e firma base de Woodsy notes e Musgo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Laranja"
+      ],
+      "coracao": [
+        "Musgo",
+        "Benjoim"
+      ],
+      "fundo": [
+        "Woodsy notes",
+        "Musgo",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Terre D'Hermes Pure Perfume (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 660 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Terre D'Hermes Pure Perfume comprar",
+        "note": "Versão Parfum de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hespéridé Colognisé",
+          "brand": "Nishane",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (91%)",
+          "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+          "searchQuery": "Nishane Hespéridé Colognisé comprar",
+          "description": "Compartilha notas de Laranja, Musgo, Woodsy notes na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "nishane-hesperide-colognise"
+        },
+        {
+          "name": "Chrome Legend",
+          "brand": "Azzaro",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (91%)",
+          "priceRange": "R$ 310 a R$ 370 (ref. BR)",
+          "searchQuery": "Azzaro Chrome Legend comprar",
+          "description": "Compartilha notas de Laranja, Musgo na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "azzaro-chrome-legend"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Imagine",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 161 a R$ 209 (ref. BR)",
+          "searchQuery": "Par Fun Imagine comprar",
+          "description": "Compartilha notas de Laranja, Woodsy notes na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-imagine"
+        },
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Toranja na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
         }
       ]
     }
@@ -988,7 +3574,8 @@
           "similarityLabel": "Inspirado direto",
           "priceRange": "R$ 149 a R$ 175 (100ml)",
           "searchQuery": "Nuancielo Orange and Vetiver perfume",
-          "description": "Releitura nítida da combinação cítrico-terrosa de Jean-Claude Ellena."
+          "description": "Releitura nítida da combinação cítrico-terrosa de Jean-Claude Ellena.",
+          "linkedPerfumeId": "nuancielo-orange-vetiver"
         }
       ]
     }
@@ -1361,6 +3948,370 @@
           "searchQuery": "Sacratu Dark comprar",
           "description": "Compartilha notas de Toranja na proposta amadeirado aromático azul (EDP (15 a 20%)).",
           "linkedPerfumeId": "sacratu-dark"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-twilly-d-hermes",
+    "name": "Twilly d'Hermes",
+    "brand": "Hermès",
+    "line": "Twilly",
+    "imageUrl": "/images/perfumes/hermes-twilly-d-hermes.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e especiado.",
+    "summary": "Twilly d'Hermes, de Hermès, apresenta construção amadeirado especiado voltada ao público feminino. Abre com Gengibre e Rosa, evolui com Tuberosa e Sândalo e firma base de Rosa e Tuberosa.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "fresco",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gengibre",
+        "Rosa",
+        "Tuberosa"
+      ],
+      "coracao": [
+        "Tuberosa",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Rosa",
+        "Tuberosa",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Twilly d'Hermes (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Twilly d'Hermes comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Gold (Luxe Edition)",
+          "brand": "Michael Kors",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
+          "priceRange": "R$ 380 a R$ 450 (ref. BR)",
+          "searchQuery": "Michael Kors Gold (Luxe Edition) comprar",
+          "description": "Compartilha notas de Rosa, Tuberosa, Sândalo na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "michael-kors-gold-luxe-edition"
+        },
+        {
+          "name": "Etéreo",
+          "brand": "Gávea Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (89%)",
+          "priceRange": "R$ 350 a R$ 450 (ref. BR)",
+          "searchQuery": "Gavea Perfumes Etereo comprar",
+          "description": "Compartilha notas de Gengibre, Rosa, Sândalo na proposta amadeirado floral especiado (Parfum (25%)).",
+          "linkedPerfumeId": "gavea-etereo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dácia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dacia comprar",
+          "description": "Compartilha notas de Rosa na proposta chipre floral pimenta rosa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dacia"
+        },
+        {
+          "name": "Powder",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+          "searchQuery": "Par Fun Powder comprar",
+          "description": "Segue a mesma proposta amadeirado especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-powder"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-twilly-d-hermes-eau-poivree",
+    "name": "Twilly d'Hermès Eau Poivrée",
+    "brand": "Hermès",
+    "line": "Twilly",
+    "imageUrl": "/images/perfumes/hermes-twilly-d-hermes-eau-poivree.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta amadeirado especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes amadeirado e especiado.",
+    "summary": "Twilly d'Hermès Eau Poivrée, de Hermès, apresenta construção amadeirado especiado voltada ao público feminino. Abre com Pimenta Rosa e Pimenta, evolui com Rosa e Patchouli e firma base de Pimenta e Rosa.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Pimenta",
+        "Rosa"
+      ],
+      "coracao": [
+        "Rosa",
+        "Patchouli"
+      ],
+      "fundo": [
+        "Pimenta",
+        "Rosa",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Twilly d'Hermès Eau Poivrée (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Twilly d'Hermès Eau Poivrée comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Perfect",
+          "brand": "Marc Jacobs",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (89%)",
+          "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+          "searchQuery": "Marc Jacobs Perfect comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Pimenta na proposta amadeirado especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "marc-jacobs-perfect"
+        },
+        {
+          "name": "Floral",
+          "brand": "Coach",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (79%)",
+          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+          "searchQuery": "Coach Floral comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Pimenta, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "coach-floral"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "La Folie",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
+          "searchQuery": "Par Fun La Folie comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-la-folie"
+        },
+        {
+          "name": "Odyssey Nexus",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 280 a R$ 370 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Nexus comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Patchouli na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-nexus"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-twilly-d-hermes-tutti",
+    "name": "Twilly d'Hermès Tutti",
+    "brand": "Hermès",
+    "line": "Twilly",
+    "imageUrl": "/images/perfumes/hermes-twilly-d-hermes-tutti.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Especiado Floral branco",
+    "perfumer": "Christine Nagel",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta especiado floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes especiado e floral branco.",
+    "summary": "Twilly d'Hermès Tutti, de Hermès, apresenta construção especiado floral branco voltada ao público feminino. Abre com Gengibre e Lichia, evolui com Almíscar e firma base de Gengibre e Lichia.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gengibre",
+        "Lichia",
+        "Almíscar"
+      ],
+      "coracao": [
+        "Almíscar"
+      ],
+      "fundo": [
+        "Gengibre",
+        "Lichia",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Twilly d'Hermès Tutti (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Twilly d'Hermès Tutti comprar",
+        "note": "Versão EDP de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Apoena",
+          "brand": "Avatim",
+          "similarityLabel": "Proposta especiado e floral branco semelhante (73%)",
+          "priceRange": "R$ 155 a R$ 199 (ref. BR)",
+          "searchQuery": "Avatim Apoena Colonia 100ml comprar",
+          "description": "Compartilha notas de Gengibre, Lichia, Almíscar na proposta floral frutado ambarado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "avatim-apoena"
+        },
+        {
+          "name": "Flower In The Air Kenzo",
+          "brand": "Kenzo",
+          "similarityLabel": "Alta afinidade especiado e floral branco (92%)",
+          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "searchQuery": "Kenzo Flower In The Air Kenzo comprar",
+          "description": "Compartilha notas de Almíscar na proposta especiado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "kenzo-flower-in-the-air-kenzo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eletric Dream",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Eletric Dream comprar",
+          "description": "Compartilha notas de Gengibre, Almíscar na proposta especiado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-eletric-dream"
+        },
+        {
+          "name": "LV (Classique Intense)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LV (Classique Intense) comprar",
+          "description": "Compartilha notas de Almíscar na proposta floral branco baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lv-classique-intense"
         }
       ]
     }
@@ -2116,6 +5067,251 @@
           "searchQuery": "Thera Cosmeticos Dacia comprar",
           "description": "Compartilha notas de Jasmim, Baunilha na proposta chipre floral pimenta rosa (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-dacia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-un-jardin-en-mediterranee",
+    "name": "Un Jardin En Mediterranee",
+    "brand": "Hermès",
+    "line": "Un",
+    "imageUrl": "/images/perfumes/hermes-un-jardin-en-mediterranee.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Cítrico Frutado",
+    "perfumer": "Equipe Hermès",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta cítrico frutado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes cítrico e frutado.",
+    "summary": "Un Jardin En Mediterranee, de Hermès, apresenta construção cítrico frutado voltada ao público masculino. Abre com Bergamota e Laranja, evolui com Figo e Flor de Laranjeira e firma base de Laranja e Figo.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "amadeirado",
+        "pct": 72
+      },
+      {
+        "name": "fresco",
+        "pct": 65
+      },
+      {
+        "name": "especiado",
+        "pct": 58
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Laranja",
+        "Figo"
+      ],
+      "coracao": [
+        "Figo",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Laranja",
+        "Figo",
+        "Flor de Laranjeira"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Un Jardin En Mediterranee (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Un Jardin En Mediterranee comprar",
+        "note": "Versão EDT de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tommy Jeans",
+          "brand": "Tommy Hilfiger",
+          "similarityLabel": "Alta afinidade cítrico e frutado (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Tommy Hilfiger Tommy Jeans comprar",
+          "description": "Compartilha notas de Laranja na proposta cítrico frutado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "tommy-hilfiger-tommy-jeans"
+        },
+        {
+          "name": "Fleur Du Male",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta cítrico e amadeirado semelhante (76%)",
+          "priceRange": "R$ 440 a R$ 500 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Fleur Du Male comprar",
+          "description": "Compartilha notas de Bergamota, Laranja na proposta cítrico aromático (EDT (5 a 15%)).",
+          "linkedPerfumeId": "jean-paul-gaultier-fleur-du-male"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "North Stag Expressions IV Quatre",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 249 a R$ 329 (ref. BR)",
+          "searchQuery": "Paris Corner North Stag Expressions IV Quatre comprar",
+          "description": "Compartilha notas de Bergamota, Laranja na proposta cítrico mandarina laranja (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-north-stag-quatre"
+        },
+        {
+          "name": "Hannishe",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (93%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Azza Parfums Hannishe comprar",
+          "description": "Compartilha notas de Bergamota na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-hannishe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hermes-un-jardin-sur-le-nil",
+    "name": "Un Jardin Sur Le Nil",
+    "brand": "Hermès",
+    "line": "Un",
+    "imageUrl": "/images/perfumes/hermes-un-jardin-sur-le-nil.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Frutado",
+    "perfumer": "Equipe Hermès",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Hermès alinhado à proposta âmbar frutado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Hermès centrada nos acordes âmbar e frutado.",
+    "summary": "Un Jardin Sur Le Nil, de Hermès, apresenta construção âmbar frutado voltada ao público feminino. Abre com Manga e Flor de Lótus, evolui com Incenso e firma base de Manga e Flor de Lótus.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "fresco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Manga",
+        "Flor de Lótus",
+        "Incenso"
+      ],
+      "coracao": [
+        "Incenso"
+      ],
+      "fundo": [
+        "Manga",
+        "Flor de Lótus",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Hermès Un Jardin Sur Le Nil (100ml)",
+        "brand": "Hermès",
+        "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Hermès Un Jardin Sur Le Nil comprar",
+        "note": "Versão EDT de Hermès comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Ibiza Hippie",
+          "brand": "Escada",
+          "similarityLabel": "Proposta âmbar e frutado semelhante (86%)",
+          "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+          "searchQuery": "Escada Ibiza Hippie comprar",
+          "description": "Segue a mesma proposta âmbar floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "escada-ibiza-hippie"
+        },
+        {
+          "name": "Amber Oud Future Dubai",
+          "brand": "Al Haramain",
+          "similarityLabel": "Proposta âmbar e frutado semelhante (70%)",
+          "priceRange": "R$ 270 a R$ 360 (ref. BR)",
+          "searchQuery": "Al Haramain Amber Oud Future Dubai comprar",
+          "description": "Compartilha notas de Manga, Flor de Lótus na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-haramain-amber-oud-future-dubai"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lina",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Lina comprar",
+          "description": "Compartilha notas de Incenso na proposta floral frutado rosa lichia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-lina"
+        },
+        {
+          "name": "Betina",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Betina comprar",
+          "description": "Compartilha notas de Incenso na proposta floral frutado rosa lichia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-betina"
         }
       ]
     }

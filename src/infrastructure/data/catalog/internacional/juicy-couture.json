@@ -1,0 +1,3428 @@
+[
+  {
+    "id": "juicy-couture-bye-bye-blues",
+    "name": "Bye Bye Blues",
+    "brand": "Juicy Couture",
+    "line": "Bye",
+    "imageUrl": "/images/perfumes/juicy-couture-bye-bye-blues.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e âmbar.",
+    "summary": "Bye Bye Blues, de Juicy Couture, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Watery Notes e Water Fruit, evolui com Almíscar e firma base de Driftwood e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Watery Notes",
+        "Water Fruit",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Almíscar"
+      ],
+      "fundo": [
+        "Driftwood",
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Bye Bye Blues (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Bye Bye Blues comprar",
+        "note": "Versão EDT de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Diamonds And Sapphires",
+          "brand": "Elizabeth Taylor",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 170 a R$ 230 (ref. BR)",
+          "searchQuery": "Elizabeth Taylor Diamonds And Sapphires comprar",
+          "description": "Compartilha notas de Limão Siciliano, Almíscar, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "elizabeth-taylor-diamonds-and-sapphires"
+        },
+        {
+          "name": "Italian Soul",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Italian Soul comprar",
+          "description": "Compartilha notas de Limão Siciliano, Almíscar, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-italian-soul"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Almíscar, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-couture-couture",
+    "name": "Couture Couture",
+    "brand": "Juicy Couture",
+    "line": "Couture",
+    "imageUrl": "/images/perfumes/juicy-couture-couture-couture.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e baunilha.",
+    "summary": "Couture Couture, de Juicy Couture, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Mandarina e Laranja, evolui com Jasmim e Mel e firma base de Âmbar e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Laranja",
+        "Toranja"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Mel",
+        "Ameixa"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Baunilha",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Couture Couture (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 450 a R$ 590 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Couture Couture comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hidden Fantasy",
+          "brand": "Britney Spears",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Britney Spears Hidden Fantasy comprar",
+          "description": "Compartilha notas de Mandarina, Laranja, Toranja na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "britney-spears-hidden-fantasy"
+        },
+        {
+          "name": "Viva La Juicy",
+          "brand": "Juicy Couture",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 340 a R$ 450 (ref. BR)",
+          "searchQuery": "Juicy Couture Viva La Juicy comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Mel na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "juicy-couture-viva-la-juicy"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Moiselle",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Moiselle comprar",
+          "description": "Compartilha notas de Laranja, Jasmim, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-moiselle"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-couture-la-la",
+    "name": "Couture La La",
+    "brand": "Juicy Couture",
+    "line": "Couture",
+    "imageUrl": "/images/perfumes/juicy-couture-couture-la-la.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Floral branco",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta cítrico floral branco",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes cítrico e floral branco.",
+    "summary": "Couture La La, de Juicy Couture, apresenta construção cítrico floral branco voltada ao público feminino. Abre com Laranja e Mandarina, evolui com Maçã e Maçã Verde e firma base de Lírio e Violeta.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Mandarina",
+        "Maçã"
+      ],
+      "coracao": [
+        "Maçã",
+        "Maçã Verde",
+        "Groselha Vermelha"
+      ],
+      "fundo": [
+        "Lírio",
+        "Violeta",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Couture La La (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Couture La La comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Love Story",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (92%)",
+          "priceRange": "R$ 460 a R$ 520 (ref. BR)",
+          "searchQuery": "Chloé Love Story comprar",
+          "description": "Compartilha notas de Laranja, Lírio, Almíscar na proposta cítrico floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "chloe-love-story"
+        },
+        {
+          "name": "Aqua Allegoria Floral Salvaggia",
+          "brand": "Guerlain",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (97%)",
+          "priceRange": "R$ 480 a R$ 540 (ref. BR)",
+          "searchQuery": "Guerlain Aqua Allegoria Floral Salvaggia comprar",
+          "description": "Compartilha notas de Violeta, Almíscar na proposta cítrico floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "guerlain-aqua-allegoria-floral-salvaggia"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Miss Vallerie",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Azza Parfums Miss Vallerie comprar",
+          "description": "Compartilha notas de Mandarina, Lírio, Almíscar na proposta floral frutado almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-miss-vallerie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-dirty-english",
+    "name": "Dirty English",
+    "brand": "Juicy Couture",
+    "line": "Dirty",
+    "imageUrl": "/images/perfumes/juicy-couture-dirty-english.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e âmbar.",
+    "summary": "Dirty English, de Juicy Couture, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Bergamota e Bergamota da Calábria, evolui com Mandarina e Pimenta e firma base de Âmbar e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Bergamota da Calábria",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Mandarina",
+        "Pimenta",
+        "Cardamomo"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Almíscar",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Dirty English (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Dirty English comprar",
+        "note": "Versão EDT de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Most Wanted",
+          "brand": "Azzaro",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (80%)",
+          "priceRange": "R$ 430 a R$ 570 (ref. BR)",
+          "searchQuery": "Azzaro Most Wanted comprar",
+          "description": "Compartilha notas de Cardamomo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azzaro-most-wanted"
+        },
+        {
+          "name": "Curve Appeal",
+          "brand": "Liz Claiborne",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Liz Claiborne Curve Appeal comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "liz-claiborne-curve-appeal"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Opera Hell",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Valentino Viegas Opera Hell comprar",
+          "description": "Compartilha notas de Mandarina, Âmbar, Couro na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-opera-hell"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-glistening-amber",
+    "name": "Glistening Amber",
+    "brand": "Juicy Couture",
+    "line": "Glistening",
+    "imageUrl": "/images/perfumes/juicy-couture-glistening-amber.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes baunilha e âmbar.",
+    "summary": "Glistening Amber, de Juicy Couture, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Frangipani e Framboesa, evolui com Íris e Baunilha e firma base de Âmbar e Cashmeran.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Frangipani",
+        "Framboesa"
+      ],
+      "coracao": [
+        "Íris",
+        "Baunilha",
+        "Incenso"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Cashmeran",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Glistening Amber (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 280 a R$ 370 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Glistening Amber comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Flora Bella",
+          "brand": "Lalique",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (90%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Lalique Flora Bella comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar, Almíscar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lalique-flora-bella"
+        },
+        {
+          "name": "24 Faubourg",
+          "brand": "Hermès",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (74%)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+          "searchQuery": "Hermès 24 Faubourg comprar",
+          "description": "Compartilha notas de Íris, Baunilha, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hermes-24-faubourg"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Taskeen Caramel Corner Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Paris Corner Taskeen Caramel Corner Paris Corner comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-taskeen-caramel-corner-paris-corner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-hollywood-royal",
+    "name": "Hollywood Royal",
+    "brand": "Juicy Couture",
+    "line": "Hollywood",
+    "imageUrl": "/images/perfumes/juicy-couture-hollywood-royal.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e baunilha.",
+    "summary": "Hollywood Royal, de Juicy Couture, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Maçã e Pera, evolui com Baunilha e Marshmallow e firma base de Marshmallow e Madeira de Caxemira.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã",
+        "Pera",
+        "Baunilha"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Marshmallow",
+        "Madeira de Caxemira"
+      ],
+      "fundo": [
+        "Marshmallow",
+        "Madeira de Caxemira",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Hollywood Royal (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Hollywood Royal comprar",
+        "note": "Versão EDT de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "5Th Avenue Style",
+          "brand": "Elizabeth Arden",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Elizabeth Arden 5Th Avenue Style comprar",
+          "description": "Compartilha notas de Maçã, Baunilha, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "elizabeth-arden-5th-avenue-style"
+        },
+        {
+          "name": "Pleats Please",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Issey Miyake Pleats Please comprar",
+          "description": "Compartilha notas de Maçã, Pera, Baunilha na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "issey-miyake-pleats-please"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Candy Sugar",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 161 a R$ 209 (ref. BR)",
+          "searchQuery": "Par Fun Candy Sugar comprar",
+          "description": "Compartilha notas de Pera, Baunilha, Marshmallow na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-candy-sugar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-i-am",
+    "name": "I Am",
+    "brand": "Juicy Couture",
+    "line": "I",
+    "imageUrl": "/images/perfumes/juicy-couture-i-am.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Doce",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta âmbar doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes âmbar e doce.",
+    "summary": "I Am, de Juicy Couture, apresenta construção âmbar doce voltada ao público feminino. Abre com Framboesa e Rosa, evolui com Heliotrópio e Gardênia e firma base de Gardênia e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Framboesa",
+        "Rosa",
+        "Heliotrópio"
+      ],
+      "coracao": [
+        "Heliotrópio",
+        "Gardênia",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Gardênia",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture I Am (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture I Am comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Black Pearls",
+          "brand": "Elizabeth Taylor",
+          "similarityLabel": "Proposta âmbar e doce semelhante (81%)",
+          "priceRange": "R$ 170 a R$ 230 (ref. BR)",
+          "searchQuery": "Elizabeth Taylor Black Pearls comprar",
+          "description": "Compartilha notas de Rosa, Âmbar na proposta âmbar cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "elizabeth-taylor-black-pearls"
+        },
+        {
+          "name": "Cherry Eclipse REM",
+          "brand": "Ariana Grande",
+          "similarityLabel": "Alta afinidade âmbar e doce (97%)",
+          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
+          "searchQuery": "Ariana Grande Cherry Eclipse REM comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta âmbar doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ariana-grande-cherry-eclipse-rem"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Supremacy Purple",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Afnan Supremacy Purple comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta frutado âmbar almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-supremacy-purple"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-i-am-juicy-couture",
+    "name": "I Am Juicy Couture",
+    "brand": "Juicy Couture",
+    "line": "I",
+    "imageUrl": "/images/perfumes/juicy-couture-i-am-juicy-couture.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e âmbar.",
+    "summary": "I Am Juicy Couture, de Juicy Couture, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Framboesa e Sunny pomelo, evolui com Gardênia e Rosa e firma base de Madeira de Caxemira e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Framboesa",
+        "Sunny pomelo",
+        "And passion fruit"
+      ],
+      "coracao": [
+        "Gardênia",
+        "Rosa",
+        "Heliotrópio",
+        "And sweet pea"
+      ],
+      "fundo": [
+        "Madeira de Caxemira",
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture I Am Juicy Couture (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Juicy Couture I Am Juicy Couture comprar",
+        "note": "Versão oficial EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hot Couture",
+          "brand": "Givenchy",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 440 a R$ 500 (ref. BR)",
+          "searchQuery": "Givenchy Hot Couture comprar",
+          "description": "Compartilha notas de Framboesa, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "givenchy-hot-couture"
+        },
+        {
+          "name": "Pure Petale de Nectar",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 240 a R$ 320 (ref. BR)",
+          "searchQuery": "Issey Miyake Pure Petale de Nectar comprar",
+          "description": "Compartilha notas de Madeira de Caxemira, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "issey-miyake-pure-petale-de-nectar"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Madeira de Caxemira, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-i-love-juicy-couture",
+    "name": "I Love Juicy Couture",
+    "brand": "Juicy Couture",
+    "line": "I",
+    "imageUrl": "/images/perfumes/juicy-couture-i-love-juicy-couture.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e âmbar.",
+    "summary": "I Love Juicy Couture, de Juicy Couture, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Groselha Vermelha e Mandarina, evolui com Mel e Jasmim e firma base de Patchouli e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Vermelha",
+        "Mandarina",
+        "Setting a sweet",
+        "Invigorating tone"
+      ],
+      "coracao": [
+        "Mel",
+        "Jasmim",
+        "Lírio"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture I Love Juicy Couture (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Juicy Couture I Love Juicy Couture comprar",
+        "note": "Versão oficial EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "VF Ballet",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 76 a R$ 101 (ref. BR)",
+          "searchQuery": "WePink VF Ballet comprar",
+          "description": "Compartilha notas de Mandarina, Mel, Lírio na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "wepink-vf-ballet"
+        },
+        {
+          "name": "Desire",
+          "brand": "Bebe",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Bebe Desire comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bebe-desire"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-oui",
+    "name": "Oui",
+    "brand": "Juicy Couture",
+    "line": "Oui",
+    "imageUrl": "/images/perfumes/juicy-couture-oui.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Doce",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta âmbar doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes âmbar e doce.",
+    "summary": "Oui, de Juicy Couture, apresenta construção âmbar doce voltada ao público feminino. Abre com Melancia e Acai berry, evolui com Jasmim e Tuberosa e firma base de Woodsy notes e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Melancia",
+        "Acai berry",
+        "Chá",
+        "Pera"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Tuberosa",
+        "Mel"
+      ],
+      "fundo": [
+        "Woodsy notes",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Oui (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Oui comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "White Luminous Gold",
+          "brand": "Michael Kors",
+          "similarityLabel": "Alta afinidade âmbar e floral branco (89%)",
+          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+          "searchQuery": "Michael Kors White Luminous Gold comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Âmbar na proposta âmbar floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "michael-kors-white-luminous-gold"
+        },
+        {
+          "name": "New York Spring Fling",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade âmbar e doce (97%)",
+          "priceRange": "R$ 1.400 a R$ 1.460 (ref. BR)",
+          "searchQuery": "Bond No. 9 New York Spring Fling comprar",
+          "description": "Compartilha notas de Chá, Jasmim, Mel na proposta âmbar doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-new-york-spring-fling"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "My Duality",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 149 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes My Duality comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Âmbar na proposta oriental floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-my-duality"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-oui-splash",
+    "name": "Oui Splash",
+    "brand": "Juicy Couture",
+    "line": "Oui",
+    "imageUrl": "/images/perfumes/juicy-couture-oui-splash.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e cítrico.",
+    "summary": "Oui Splash, de Juicy Couture, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Abacaxi e Sorbet, evolui com Magnólia e Flor de Laranjeira e firma base de Ambroxan e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Abacaxi",
+        "Sorbet",
+        "Limão Siciliano",
+        "Maçã"
+      ],
+      "coracao": [
+        "Magnólia",
+        "Flor de Laranjeira",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Ambroxan",
+        "Cedro",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Oui Splash (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 400 a R$ 520 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Oui Splash comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Bergamota & Flor de Laranjeira",
+          "brand": "Granado",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (90%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Granado Bergamota & Flor de Laranjeira comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Cedro, Almíscar Branco na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "granado-bergamota-flor-de-laranjeira"
+        },
+        {
+          "name": "Telea Tiziana Terenzi",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi Telea Tiziana Terenzi comprar",
+          "description": "Compartilha notas de Limão Siciliano, Jasmim, Almíscar Branco na proposta amadeirado cítrico (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "tiziana-terenzi-telea-tiziana-terenzi"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Adisa",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Adisa comprar",
+          "description": "Compartilha notas de Limão Siciliano, Maçã, Jasmim na proposta floral frutado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-adisa"
+        },
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Jasmim, Almíscar Branco na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-peace-love-and",
+    "name": "Peace Love And",
+    "brand": "Juicy Couture",
+    "line": "Peace",
+    "imageUrl": "/images/perfumes/juicy-couture-peace-love-and.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e cítrico.",
+    "summary": "Peace Love And, de Juicy Couture, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Limão Siciliano e Maçã, evolui com Groselha Preta e Jasmim e firma base de Mel e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Maçã",
+        "Groselha Preta"
+      ],
+      "coracao": [
+        "Groselha Preta",
+        "Jasmim",
+        "Íris"
+      ],
+      "fundo": [
+        "Mel",
+        "Patchouli",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Peace Love And (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Peace Love And comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Bella Notte",
+          "brand": "Vince Camuto",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Vince Camuto Bella Notte comprar",
+          "description": "Compartilha notas de Groselha Preta, Íris, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vince-camuto-bella-notte"
+        },
+        {
+          "name": "136 - Inspiração Scandal",
+          "brand": "Brand Collection",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 70 a R$ 120 (ref. BR)",
+          "searchQuery": "Brand Collection 136 - Inspiração Scandal comprar",
+          "description": "Compartilha notas de Mel, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brand-collection-136-inspiracao-scandal"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fany",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Fany comprar",
+          "description": "Compartilha notas de Íris, Patchouli, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-fany"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-rah-rah-rouge",
+    "name": "RAH RAH ROUGE",
+    "brand": "Juicy Couture",
+    "line": "RAH",
+    "imageUrl": "/images/perfumes/juicy-couture-rah-rah-rouge.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e baunilha.",
+    "summary": "RAH RAH ROUGE, de Juicy Couture, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Mandarina e Maçã, evolui com Ameixa e Abacaxi e firma base de Baunilha e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Maçã",
+        "Ameixa"
+      ],
+      "coracao": [
+        "Ameixa",
+        "Abacaxi",
+        "Pinho"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture RAH RAH ROUGE (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture RAH RAH ROUGE comprar",
+        "note": "Versão EDT de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tendre Poison",
+          "brand": "Dior",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Dior Tendre Poison comprar",
+          "description": "Compartilha notas de Mandarina, Baunilha, Sândalo na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dior-tendre-poison"
+        },
+        {
+          "name": "Narcisse",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 460 a R$ 520 (ref. BR)",
+          "searchQuery": "Chloé Narcisse comprar",
+          "description": "Compartilha notas de Maçã, Abacaxi, Pinho na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "chloe-narcisse"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Très Chic",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Très Chic comprar",
+          "description": "Compartilha notas de Baunilha, Sândalo, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-tres-chic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-royal-rose",
+    "name": "Royal Rose",
+    "brand": "Juicy Couture",
+    "line": "Royal",
+    "imageUrl": "/images/perfumes/juicy-couture-royal-rose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Floral branco",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta âmbar floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes âmbar e floral branco.",
+    "summary": "Royal Rose, de Juicy Couture, apresenta construção âmbar floral branco voltada ao público feminino. Abre com Rosa e Heliotrópio, evolui com Almíscar e Incenso e firma base de Heliotrópio e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Heliotrópio",
+        "Almíscar"
+      ],
+      "coracao": [
+        "Almíscar",
+        "Incenso"
+      ],
+      "fundo": [
+        "Heliotrópio",
+        "Almíscar",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Royal Rose (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Royal Rose comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Noa",
+          "brand": "Cacharel",
+          "similarityLabel": "Alta afinidade âmbar e floral branco (89%)",
+          "priceRange": "R$ 260 a R$ 340 (ref. BR)",
+          "searchQuery": "Cacharel Noa comprar",
+          "description": "Compartilha notas de Rosa, Almíscar, Incenso na proposta âmbar floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "cacharel-noa"
+        },
+        {
+          "name": "Sparkling White Diamonds",
+          "brand": "Elizabeth Taylor",
+          "similarityLabel": "Alta afinidade âmbar e floral branco (90%)",
+          "priceRange": "R$ 170 a R$ 230 (ref. BR)",
+          "searchQuery": "Elizabeth Taylor Sparkling White Diamonds comprar",
+          "description": "Compartilha notas de Rosa, Almíscar na proposta âmbar floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "elizabeth-taylor-sparkling-white-diamonds"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Shagaf Al Ward",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
+          "searchQuery": "Al Wataniah Shagaf Al Ward comprar",
+          "description": "Compartilha notas de Rosa na proposta floral branco rosa osmanto (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-shagaf-al-ward"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy",
+    "name": "Viva La Juicy",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e baunilha.",
+    "summary": "Viva La Juicy, de Juicy Couture, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Mandarina e Jasmim, evolui com Gardênia e Baunilha e firma base de Mel e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Jasmim",
+        "Gardênia"
+      ],
+      "coracao": [
+        "Gardênia",
+        "Baunilha",
+        "Caramelo"
+      ],
+      "fundo": [
+        "Mel",
+        "Sândalo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 340 a R$ 450 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Couture Couture",
+          "brand": "Juicy Couture",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 450 a R$ 590 (ref. BR)",
+          "searchQuery": "Juicy Couture Couture Couture comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "juicy-couture-couture-couture"
+        },
+        {
+          "name": "Angeline",
+          "brand": "LAB 8",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Angeline comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Baunilha na proposta âmbar baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-angeline"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Classe Co",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Classe Co comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-classe-co"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Âmbar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-bowdacious",
+    "name": "Viva la Juicy Bowdacious",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-bowdacious.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Honorine Blanc",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes baunilha e cítrico.",
+    "summary": "Viva la Juicy Bowdacious, de Juicy Couture, apresenta construção baunilha cítrico voltada ao público feminino. Abre com Mandarina e Pera, evolui com Tiare flower e Jasmim Sambac e firma base de Coco e Fava Tonka.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Pera",
+        "Melão"
+      ],
+      "coracao": [
+        "Tiare flower",
+        "Jasmim Sambac",
+        "Gengibre"
+      ],
+      "fundo": [
+        "Coco",
+        "Fava Tonka",
+        "Driftwood"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva la Juicy Bowdacious (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 350 a R$ 470 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva la Juicy Bowdacious comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "I Want Choo",
+          "brand": "Jimmy Choo",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (90%)",
+          "priceRange": "R$ 470 a R$ 620 (ref. BR)",
+          "searchQuery": "Jimmy Choo I Want Choo comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim Sambac na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jimmy-choo-i-want-choo"
+        },
+        {
+          "name": "Good Girl Jasmine Absolute",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (81%)",
+          "priceRange": "R$ 850 a R$ 1.120 (ref. BR)",
+          "searchQuery": "Carolina Herrera Good Girl Jasmine Absolute comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim Sambac, Fava Tonka na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "carolina-herrera-good-girl-jasmine-absolute"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Idol",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
+          "searchQuery": "Par Fun Idol comprar",
+          "description": "Compartilha notas de Pera, Jasmim Sambac na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-idol"
+        },
+        {
+          "name": "OMNI AMY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala OMNI AMY comprar",
+          "description": "Compartilha notas de Jasmim Sambac na proposta cítrico especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-omni-amy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-glace",
+    "name": "Viva La Juicy Glace",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-glace.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e baunilha.",
+    "summary": "Viva La Juicy Glace, de Juicy Couture, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Laranja e Mandarina, evolui com Pera e Cassis e firma base de Baunilha e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Mandarina",
+        "Pera"
+      ],
+      "coracao": [
+        "Pera",
+        "Cassis",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Sândalo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy Glace (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 470 a R$ 620 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy Glace comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Bamboo",
+          "brand": "Gucci",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 400 a R$ 520 (ref. BR)",
+          "searchQuery": "Gucci Bamboo comprar",
+          "description": "Compartilha notas de Mandarina, Pera, Jasmim na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "gucci-bamboo"
+        },
+        {
+          "name": "Tendre Poison",
+          "brand": "Dior",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Dior Tendre Poison comprar",
+          "description": "Compartilha notas de Mandarina, Baunilha, Sândalo na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dior-tendre-poison"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "One Dolce",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun One Dolce comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-one-dolce"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-la-fleur",
+    "name": "Viva La Juicy La Fleur",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-la-fleur.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e baunilha.",
+    "summary": "Viva La Juicy La Fleur, de Juicy Couture, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Mandarina e Jasmim, evolui com Gardênia e Baunilha e firma base de Caramelo e Mel.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Jasmim",
+        "Gardênia"
+      ],
+      "coracao": [
+        "Gardênia",
+        "Baunilha",
+        "Caramelo"
+      ],
+      "fundo": [
+        "Caramelo",
+        "Mel",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy La Fleur (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy La Fleur comprar",
+        "note": "Versão EDT de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tendre Poison",
+          "brand": "Dior",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Dior Tendre Poison comprar",
+          "description": "Compartilha notas de Mandarina, Baunilha, Sândalo na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dior-tendre-poison"
+        },
+        {
+          "name": "Pure Couture Noir",
+          "brand": "Karen Low",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
+          "priceRange": "R$ 130 a R$ 190 (ref. BR)",
+          "searchQuery": "Karen Low Pure Couture Noir comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Gardênia na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "karen-low-pure-couture-noir"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Two Sexy",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Two Sexy comprar",
+          "description": "Compartilha notas de Mandarina, Baunilha, Caramelo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-two-sexy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-le-bubbly",
+    "name": "Viva La Juicy Le Bubbly",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-le-bubbly.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes baunilha e âmbar.",
+    "summary": "Viva La Juicy Le Bubbly, de Juicy Couture, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Champagne e Laranja Sanguínea, evolui com Gardênia e Orquídea e firma base de Praliné e Woodsy Notes.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Champagne",
+        "Laranja Sanguínea",
+        "Mandarina",
+        "Frésia"
+      ],
+      "coracao": [
+        "Gardênia",
+        "Orquídea",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Praliné",
+        "Woodsy Notes",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy Le Bubbly (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy Le Bubbly comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Jardin Jaune",
+          "brand": "Condé Parfum",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
+          "priceRange": "R$ 360 a R$ 440 (ref. BR)",
+          "searchQuery": "Condé Parfum Jardin Jaune comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim na proposta baunilha âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "conde-parfum-jardin-jaune"
+        },
+        {
+          "name": "Absinto Arabian Nights",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (81%)",
+          "priceRange": "R$ 79 a R$ 149 (ref. BR)",
+          "searchQuery": "Agua de Cheiro Absinto Arabian Nights comprar",
+          "description": "Compartilha notas de Laranja Sanguínea, Jasmim, Âmbar na proposta oriental floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-absinto-arabian-nights"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "BORN INTENSE",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala BORN INTENSE comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta oriental floral baunilha bourbon (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-born-intense"
+        },
+        {
+          "name": "Club de Nuit Bling Gold",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 350 a R$ 470 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Bling Gold comprar",
+          "description": "Compartilha notas de Laranja Sanguínea, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-bling-gold"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-luxe-pure",
+    "name": "Viva La Juicy Luxe Pure",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-luxe-pure.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes baunilha e âmbar.",
+    "summary": "Viva La Juicy Luxe Pure, de Juicy Couture, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Wild berries e Mandarina, evolui com Gardênia e Mel e firma base de Caramelo e Praliné.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Wild berries",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Gardênia",
+        "Mel",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Caramelo",
+        "Praliné",
+        "Baunilha",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy Luxe Pure (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 400 a R$ 520 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy Luxe Pure comprar",
+        "note": "Versão Parfum de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Jardin Jaune",
+          "brand": "Condé Parfum",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
+          "priceRange": "R$ 360 a R$ 440 (ref. BR)",
+          "searchQuery": "Condé Parfum Jardin Jaune comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Baunilha na proposta baunilha âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "conde-parfum-jardin-jaune"
+        },
+        {
+          "name": "VIVA LA JUICY GOLD COUTURE",
+          "brand": "Juicy Couture",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (80%)",
+          "priceRange": "R$ 370 a R$ 490 (ref. BR)",
+          "searchQuery": "Juicy Couture VIVA LA JUICY GOLD COUTURE comprar",
+          "description": "Compartilha notas de Mel, Caramelo, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "juicy-couture-viva-la-juicy-gold-couture"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "BORN INTENSE",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala BORN INTENSE comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Âmbar na proposta oriental floral baunilha bourbon (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-born-intense"
+        },
+        {
+          "name": "Euforia",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Euforia comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Baunilha na proposta oriental floral salgado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-euforia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-neon",
+    "name": "Viva La Juicy Neon",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-neon.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes baunilha e cítrico.",
+    "summary": "Viva La Juicy Neon, de Juicy Couture, apresenta construção baunilha cítrico voltada ao público feminino. Abre com Toranja e Toranja Rosa, evolui com Laranja e Flor de Laranjeira e firma base de Fava Tonka e Woodsy Notes.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Toranja Rosa",
+        "Laranja"
+      ],
+      "coracao": [
+        "Laranja",
+        "Flor de Laranjeira",
+        "Fava Tonka"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Woodsy Notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy Neon (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 400 a R$ 520 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy Neon comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Fleur de Orientica",
+          "brand": "Orientica",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (92%)",
+          "priceRange": "R$ 350 a R$ 460 (ref. BR)",
+          "searchQuery": "Orientica Fleur de Orientica comprar",
+          "description": "Compartilha notas de Toranja Rosa, Fava Tonka na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "orientica-fleur-de-orientica"
+        },
+        {
+          "name": "Dot",
+          "brand": "Marc Jacobs",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (90%)",
+          "priceRange": "R$ 300 a R$ 400 (ref. BR)",
+          "searchQuery": "Marc Jacobs Dot comprar",
+          "description": "Compartilha notas de Laranja, Flor de Laranjeira na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "marc-jacobs-dot"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Toranja, Toranja Rosa, Laranja na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        },
+        {
+          "name": "Forbidden Sugar Emir Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
+          "description": "Compartilha notas de Flor de Laranjeira na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-noir",
+    "name": "Viva La Juicy Noir",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-noir.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e baunilha.",
+    "summary": "Viva La Juicy Noir, de Juicy Couture, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Mandarina e Jasmim, evolui com Gardênia e Baunilha e firma base de Mel e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Jasmim",
+        "Gardênia"
+      ],
+      "coracao": [
+        "Gardênia",
+        "Baunilha",
+        "Caramelo"
+      ],
+      "fundo": [
+        "Mel",
+        "Sândalo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy Noir (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy Noir comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Pure Couture Noir",
+          "brand": "Karen Low",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 130 a R$ 190 (ref. BR)",
+          "searchQuery": "Karen Low Pure Couture Noir comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Gardênia na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "karen-low-pure-couture-noir"
+        },
+        {
+          "name": "Couture Couture",
+          "brand": "Juicy Couture",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 450 a R$ 590 (ref. BR)",
+          "searchQuery": "Juicy Couture Couture Couture comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "juicy-couture-couture-couture"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Classe Co",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Classe Co comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-classe-co"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-petals-please",
+    "name": "Viva La Juicy Petals Please",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-petals-please.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e baunilha.",
+    "summary": "Viva La Juicy Petals Please, de Juicy Couture, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Oud e Lírio, evolui com Rosa e Gardênia e firma base de Caramelo e Baunilha de Madagascar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Oud",
+        "Lírio",
+        "Magnólia"
+      ],
+      "coracao": [
+        "Rosa",
+        "Gardênia",
+        "Frésia",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Caramelo",
+        "Baunilha de Madagascar",
+        "Âmbar",
+        "Woodsy Notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy Petals Please (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 240 a R$ 310 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy Petals Please comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Absolue",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
+          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
+          "searchQuery": "Chloé Absolue comprar",
+          "description": "Compartilha notas de Rosa, Baunilha de Madagascar, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-absolue"
+        },
+        {
+          "name": "Alien",
+          "brand": "Mugler",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (80%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Mugler Alien Eau de Parfum 90ml comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar, Woodsy Notes na proposta âmbar amadeirado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-alien-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar, Woodsy Notes na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-pink-couture",
+    "name": "Viva La Juicy Pink Couture",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-pink-couture.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e baunilha.",
+    "summary": "Viva La Juicy Pink Couture, de Juicy Couture, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Cassis e Lírio, evolui com Jasmim e Jasmim Sambac e firma base de Baunilha e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cassis",
+        "Lírio",
+        "Melancia",
+        "Quince"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Jasmim Sambac",
+        "Frangipani",
+        "Morango"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Sândalo",
+        "Praliné",
+        "Driftwood"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy Pink Couture (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 320 a R$ 430 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy Pink Couture comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Fantasy Festive",
+          "brand": "Britney Spears",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Britney Spears Fantasy Festive comprar",
+          "description": "Compartilha notas de Lírio, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "britney-spears-fantasy-festive"
+        },
+        {
+          "name": "Latina",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 100 a R$ 125 (ref. BR)",
+          "searchQuery": "WePink Latina comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Sândalo na proposta floral branco baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-latina-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Hyp",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Hyp comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-hyp"
+        },
+        {
+          "name": "Juicy Melange Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
+          "description": "Compartilha notas de Lírio, Jasmim, Morango na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-rose",
+    "name": "Viva La Juicy Rose",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-rose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Floral branco",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta âmbar floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes âmbar e floral branco.",
+    "summary": "Viva La Juicy Rose, de Juicy Couture, apresenta construção âmbar floral branco voltada ao público feminino. Abre com Rosa e Jasmim, evolui com Íris e Peônia e firma base de Peônia e Ambroxan.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Jasmim",
+        "Íris"
+      ],
+      "coracao": [
+        "Íris",
+        "Peônia",
+        "Ambroxan"
+      ],
+      "fundo": [
+        "Peônia",
+        "Ambroxan",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy Rose (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy Rose comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "New York Flowers",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade âmbar e floral branco (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.720 (ref. BR)",
+          "searchQuery": "Bond No. 9 New York Flowers comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Íris na proposta âmbar floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-new-york-flowers"
+        },
+        {
+          "name": "Love Mimosa",
+          "brand": "Amouage",
+          "similarityLabel": "Alta afinidade âmbar e floral branco (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.510 (ref. BR)",
+          "searchQuery": "Amouage Love Mimosa comprar",
+          "description": "Compartilha notas de Íris, Ambroxan na proposta âmbar floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amouage-love-mimosa"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Scentasy Noir de Peche",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 130 a R$ 180 (ref. BR)",
+          "searchQuery": "Armaf Scentasy Noir de Peche comprar",
+          "description": "Compartilha notas de Íris na proposta âmbar floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-scentasy-noir-de-peche"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-soiree",
+    "name": "Viva La Juicy Soiree",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-soiree.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e âmbar.",
+    "summary": "Viva La Juicy Soiree, de Juicy Couture, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Kiwi e Mandarina, evolui com Jasmim Sambac e Jasmim e firma base de Almíscar e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Kiwi",
+        "Mandarina",
+        "Cassis"
+      ],
+      "coracao": [
+        "Jasmim Sambac",
+        "Jasmim",
+        "Lírio"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Âmbar",
+        "Woodsy notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy Soiree (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 350 a R$ 470 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy Soiree comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Alien",
+          "brand": "Mugler",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Mugler Alien Eau de Parfum 90ml comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Âmbar, Woodsy notes na proposta âmbar amadeirado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-alien-edp"
+        },
+        {
+          "name": "Armani Mania",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 460 a R$ 530 (ref. BR)",
+          "searchQuery": "Giorgio Armani Armani Mania comprar",
+          "description": "Compartilha notas de Mandarina, Lírio, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-armani-mania"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Âmbar, Woodsy notes na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        },
+        {
+          "name": "One Dolce",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun One Dolce comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim Sambac, Lírio na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-one-dolce"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-sucre",
+    "name": "Viva La Juicy Sucre",
+    "brand": "Juicy Couture",
+    "line": "Viva",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-sucre.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes amadeirado e baunilha.",
+    "summary": "Viva La Juicy Sucre, de Juicy Couture, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Gardênia e Mandarina, evolui com Flor de Laranjeira e Jasmim e firma base de Chantilly e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gardênia",
+        "Mandarina",
+        "Groselha Vermelha"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Jasmim",
+        "Pêssego",
+        "Amêndoa"
+      ],
+      "fundo": [
+        "Chantilly",
+        "Baunilha",
+        "Sândalo",
+        "Cacau"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture Viva La Juicy Sucre (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 300 a R$ 400 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture Viva La Juicy Sucre comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Day Dreams",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+          "searchQuery": "Montale Day Dreams comprar",
+          "description": "Compartilha notas de Mandarina, Flor de Laranjeira, Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-day-dreams"
+        },
+        {
+          "name": "Tendre Poison",
+          "brand": "Dior",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Dior Tendre Poison comprar",
+          "description": "Compartilha notas de Mandarina, Baunilha, Sândalo na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dior-tendre-poison"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Très Chic",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Très Chic comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-tres-chic"
+        },
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Jasmim, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "juicy-couture-viva-la-juicy-gold-couture",
+    "name": "VIVA LA JUICY GOLD COUTURE",
+    "brand": "Juicy Couture",
+    "line": "VIVA",
+    "imageUrl": "/images/perfumes/juicy-couture-viva-la-juicy-gold-couture.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Juicy Couture",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Juicy Couture alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Juicy Couture centrada nos acordes baunilha e âmbar.",
+    "summary": "VIVA LA JUICY GOLD COUTURE, de Juicy Couture, apresenta construção baunilha âmbar voltada ao público compartilhável. Abre com Baunilha e Caramelo, evolui com Mel e Âmbar e firma base de Caramelo e Mel.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Baunilha",
+        "Caramelo",
+        "Mel"
+      ],
+      "coracao": [
+        "Mel",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Caramelo",
+        "Mel",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Juicy Couture VIVA LA JUICY GOLD COUTURE (100ml)",
+        "brand": "Juicy Couture",
+        "priceRange": "R$ 370 a R$ 490 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Juicy Couture VIVA LA JUICY GOLD COUTURE comprar",
+        "note": "Versão EDP de Juicy Couture comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Viva La Juicy Luxe Pure",
+          "brand": "Juicy Couture",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (80%)",
+          "priceRange": "R$ 400 a R$ 520 (ref. BR)",
+          "searchQuery": "Juicy Couture Viva La Juicy Luxe Pure comprar",
+          "description": "Compartilha notas de Baunilha, Caramelo, Mel na proposta baunilha âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "juicy-couture-viva-la-juicy-luxe-pure"
+        },
+        {
+          "name": "Angeline",
+          "brand": "LAB 8",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (72%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Angeline comprar",
+          "description": "Compartilha notas de Baunilha, Caramelo, Mel na proposta âmbar baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-angeline"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Cream Velvet",
+          "brand": "Khadlaj",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Khadlaj Cream Velvet comprar",
+          "description": "Compartilha notas de Baunilha, Caramelo, Mel na proposta gourmand caramelo manteiga baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "khadlaj-cream-velvet"
+        },
+        {
+          "name": "Tiramisu Caramel",
+          "brand": "Zimaya",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
+          "searchQuery": "Zimaya Tiramisu Caramel comprar",
+          "description": "Compartilha notas de Baunilha, Caramelo, Mel na proposta gourmand caramelo mel baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "zimaya-tiramisu-caramel"
+        }
+      ]
+    }
+  }
+]

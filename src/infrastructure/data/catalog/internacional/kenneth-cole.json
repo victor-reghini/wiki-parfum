@@ -1,0 +1,1907 @@
+[
+  {
+    "id": "kenneth-cole-black",
+    "name": "Black",
+    "brand": "Kenneth Cole",
+    "line": "Black",
+    "imageUrl": "/images/perfumes/kenneth-cole-black.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Âmbar Cítrico",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta âmbar cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes âmbar e cítrico.",
+    "summary": "Black, de Kenneth Cole, apresenta construção âmbar cítrico voltada ao público masculino. Abre com Mandarina e Gengibre, evolui com Noz-moscada e Hortelã e firma base de Almíscar e Incenso.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Gengibre",
+        "Noz-moscada"
+      ],
+      "coracao": [
+        "Noz-moscada",
+        "Hortelã",
+        "Manjericão"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Incenso",
+        "Camurça"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Black (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole Black comprar",
+        "note": "Versão EDT de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Eau de Lacoste L.12.12 Rouge",
+          "brand": "Lacoste",
+          "similarityLabel": "Alta afinidade âmbar e cítrico (97%)",
+          "priceRange": "R$ 250 a R$ 330 (ref. BR)",
+          "searchQuery": "Lacoste Eau de Lacoste L.12.12 Rouge comprar",
+          "description": "Compartilha notas de Mandarina, Gengibre na proposta âmbar cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lacoste-eau-de-lacoste-l-12-12-rouge"
+        },
+        {
+          "name": "Hawas Ice Freeze",
+          "brand": "Rasasi",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (80%)",
+          "priceRange": "R$ 250 a R$ 330 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Ice Freeze comprar",
+          "description": "Compartilha notas de Mandarina, Gengibre, Hortelã na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-ice-freeze"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "N015",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N015 comprar",
+          "description": "Compartilha notas de Gengibre, Noz-moscada, Hortelã na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n015"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-black-bold",
+    "name": "Black Bold",
+    "brand": "Kenneth Cole",
+    "line": "Black",
+    "imageUrl": "/images/perfumes/kenneth-cole-black-bold.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Cítrico Especiado",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta cítrico especiado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes cítrico e especiado.",
+    "summary": "Black Bold, de Kenneth Cole, apresenta construção cítrico especiado voltada ao público masculino. Abre com Noz-moscada e Flor de Lótus, evolui com Almíscar e Couro e firma base de Flor de Lótus e Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Noz-moscada",
+        "Flor de Lótus",
+        "Almíscar"
+      ],
+      "coracao": [
+        "Almíscar",
+        "Couro"
+      ],
+      "fundo": [
+        "Flor de Lótus",
+        "Almíscar",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Black Bold (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole Black Bold comprar",
+        "note": "Versão EDP de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Aqua Allegoria Bergamote Calabria",
+          "brand": "Guerlain",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (84%)",
+          "priceRange": "R$ 560 a R$ 980 (ref. BR)",
+          "searchQuery": "Guerlain Aqua Allegoria Bergamote Calabria comprar",
+          "description": "Compartilha notas de Almíscar na proposta cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "guerlain-aqua-allegoria-bergamote-calabria"
+        },
+        {
+          "name": "Limão Taiti & Neroli",
+          "brand": "Granado",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (82%)",
+          "priceRange": "R$ 115 a R$ 310 (ref. BR)",
+          "searchQuery": "Granado Limao Taiti & Neroli comprar",
+          "description": "Compartilha notas de Almíscar na proposta cítrico (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "granado-limao-taiti-neroli"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Capim-Limão Alfazema L’Occitane Au Brésil",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Alternativa acessível (79% afim)",
+          "priceRange": "R$ 115 a R$ 195 (ref. BR)",
+          "searchQuery": "L'Occitane au Bresil Capim-Limao Alfazema L’Occitane Au Bresil comprar",
+          "description": "Compartilha notas de Almíscar na proposta cítrico aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "l-occitane-au-bresil-capim-limao-alfazema"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-blush-for-her",
+    "name": "Blush for Her",
+    "brand": "Kenneth Cole",
+    "line": "Blush",
+    "imageUrl": "/images/perfumes/kenneth-cole-blush-for-her.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e baunilha.",
+    "summary": "Blush for Her, de Kenneth Cole, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com A sweet e Açúcar, evolui com Peônia e Jasmim e firma base de Baunilha e Almíscar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "A sweet",
+        "Açúcar",
+        "Framboesa",
+        "Laranja"
+      ],
+      "coracao": [
+        "Peônia",
+        "Jasmim",
+        "Tuberosa"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Almíscar Branco",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Blush for Her (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Kenneth Cole Blush for Her comprar",
+        "note": "Versão oficial EDP de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "LA LACE inspirado em Vanilla Lace - VS",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala LA LACE inspirado em Vanilla Lace - VS comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar Branco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-la-lace-inspirado-em-vanilla-lace-vs"
+        },
+        {
+          "name": "Jouri",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 320 a R$ 390 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Jouri comprar",
+          "description": "Compartilha notas de Framboesa, Laranja, Peônia na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-jouri"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Très Chic",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Très Chic comprar",
+          "description": "Compartilha notas de Peônia, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-tres-chic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-energy",
+    "name": "Energy",
+    "brand": "Kenneth Cole",
+    "line": "Energy",
+    "imageUrl": "/images/perfumes/kenneth-cole-energy.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e cítrico.",
+    "summary": "Energy, de Kenneth Cole, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Laranja e Rosa, evolui com Flor de Laranjeira e Tuberosa e firma base de Tuberosa e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Rosa",
+        "Flor de Laranjeira"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Tuberosa",
+        "Vetiver"
+      ],
+      "fundo": [
+        "Tuberosa",
+        "Vetiver",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Energy (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole Energy comprar",
+        "note": "Versão EDP de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Eros Energy Eau de Parfum",
+          "brand": "Versace",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
+          "priceRange": "R$ 610 a R$ 790 (ref. BR)",
+          "searchQuery": "Versace Eros Energy Eau de Parfum comprar",
+          "description": "Compartilha notas de Laranja, Rosa, Almíscar na proposta cítrico amadeirado solar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "versace-eros-energy"
+        },
+        {
+          "name": "Bergamota & Flor de Laranjeira",
+          "brand": "Granado",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (92%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Granado Bergamota & Flor de Laranjeira comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Almíscar na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "granado-bergamota-flor-de-laranjeira"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dio Cologne",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Dio Cologne comprar",
+          "description": "Compartilha notas de Almíscar na proposta cítrico almiscarado limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-dio-cologne"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-for-her",
+    "name": "for Her",
+    "brand": "Kenneth Cole",
+    "line": "for",
+    "imageUrl": "/images/perfumes/kenneth-cole-for-her.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Nicole Mancini",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e cítrico.",
+    "summary": "for Her, de Kenneth Cole, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Carrot Seeds e Peônia, evolui com Lírio do Vale e Violeta e firma base de Almíscar e Heliotrópio.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Carrot Seeds",
+        "Peônia",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Lírio do Vale",
+        "Violeta",
+        "Jasmim",
+        "Cyclamen"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Heliotrópio",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole for Her (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole for Her comprar",
+        "note": "Versão EDP de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Aqua Universalis Forte",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (92%)",
+          "priceRange": "R$ 1.450 a R$ 1.510 (ref. BR)",
+          "searchQuery": "Maison Francis Kurkdjian Aqua Universalis Forte comprar",
+          "description": "Compartilha notas de Limão Siciliano, Jasmim, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-francis-kurkdjian-aqua-universalis-forte"
+        },
+        {
+          "name": "Bergamota & Flor de Laranjeira",
+          "brand": "Granado",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (92%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Granado Bergamota & Flor de Laranjeira comprar",
+          "description": "Compartilha notas de Almíscar, Sândalo na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "granado-bergamota-flor-de-laranjeira"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "MOJAV",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala MOJAV comprar",
+          "description": "Compartilha notas de Violeta, Almíscar, Sândalo na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-mojav"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-for-him",
+    "name": "for Him",
+    "brand": "Kenneth Cole",
+    "line": "for",
+    "imageUrl": "/images/perfumes/kenneth-cole-for-him.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Âmbar Cítrico",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta âmbar cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes âmbar e cítrico.",
+    "summary": "for Him, de Kenneth Cole, apresenta construção âmbar cítrico voltada ao público masculino. Abre com Mineral notes e Sea salt, evolui com Jasmim e Gengibre e firma base de Woodsy notes e Âmbar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mineral notes",
+        "Sea salt",
+        "Citruses"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Gengibre"
+      ],
+      "fundo": [
+        "Woodsy notes",
+        "Âmbar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole for Him (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole for Him comprar",
+        "note": "Versão EDP de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Club de Nuit Iconic",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (79%)",
+          "priceRange": "R$ 270 a R$ 350 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Iconic comprar",
+          "description": "Compartilha notas de Citruses, Jasmim, Gengibre na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-iconic"
+        },
+        {
+          "name": "Effervescent",
+          "brand": "LAB 8",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (77%)",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
+          "searchQuery": "LAB 8 Effervescent comprar",
+          "description": "Compartilha notas de Jasmim, Gengibre, Âmbar Branco na proposta cítrico amadeirado ambarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-effervescent"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Citrus Éclat",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Valentino Viegas Citrus Eclat comprar",
+          "description": "Compartilha notas de Gengibre, Âmbar Branco na proposta cítrico frutado mandarina laranja (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-citrus-eclat"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-hyper-violet",
+    "name": "Hyper Violet",
+    "brand": "Kenneth Cole",
+    "line": "Hyper",
+    "imageUrl": "/images/perfumes/kenneth-cole-hyper-violet.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e baunilha.",
+    "summary": "Hyper Violet, de Kenneth Cole, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Maçã e Tangerina, evolui com Jasmim Sambac e Tuberosa e firma base de Baunilha e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã",
+        "Tangerina",
+        "Delivering an energizing",
+        "Playful introduction"
+      ],
+      "coracao": [
+        "Jasmim Sambac",
+        "Tuberosa",
+        "Ameixa",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Sândalo",
+        "Patchouli",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Hyper Violet (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Kenneth Cole Hyper Violet comprar",
+        "note": "Versão oficial EDP de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tendre Poison",
+          "brand": "Dior",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Dior Tendre Poison comprar",
+          "description": "Compartilha notas de Tangerina, Baunilha, Sândalo na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dior-tendre-poison"
+        },
+        {
+          "name": "My Way Intense",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+          "searchQuery": "Giorgio Armani My Way Intense comprar",
+          "description": "Compartilha notas de Tuberosa, Flor de Laranjeira, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-my-way-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Tuberosa, Flor de Laranjeira na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-intensity",
+    "name": "Intensity",
+    "brand": "Kenneth Cole",
+    "line": "Intensity",
+    "imageUrl": "/images/perfumes/kenneth-cole-intensity.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e baunilha.",
+    "summary": "Intensity, de Kenneth Cole, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Cardamomo e Pimenta Rosa, evolui com Tabaco e Açafrão e firma base de Notas Amadeiradas e Café.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo",
+        "Pimenta Rosa",
+        "Couro"
+      ],
+      "coracao": [
+        "Tabaco",
+        "Açafrão",
+        "Noz-moscada"
+      ],
+      "fundo": [
+        "Notas Amadeiradas",
+        "Café",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Intensity (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole Intensity comprar",
+        "note": "Versão EDP de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Stronger With You Tobacco",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 790 a R$ 1.040 (ref. BR)",
+          "searchQuery": "Giorgio Armani Stronger With You Tobacco comprar",
+          "description": "Compartilha notas de Cardamomo, Pimenta Rosa, Tabaco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-stronger-with-you-tobacco"
+        },
+        {
+          "name": "Black Noir",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 780 a R$ 880 (ref. BR)",
+          "searchQuery": "Mancera Black Noir comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Couro, Tabaco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-black-noir"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Perfume Nº LVIII",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
+          "description": "Compartilha notas de Noz-moscada, Fava Tonka na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-mankind",
+    "name": "Mankind",
+    "brand": "Kenneth Cole",
+    "line": "Mankind",
+    "imageUrl": "/images/perfumes/kenneth-cole-mankind.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e baunilha.",
+    "summary": "Mankind, de Kenneth Cole, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Cardamomo e Gengibre, evolui com Canela e Maçã e firma base de Vetiver e Musgo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo",
+        "Gengibre",
+        "Canela"
+      ],
+      "coracao": [
+        "Canela",
+        "Maçã",
+        "Abacaxi"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Musgo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Mankind (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole Mankind comprar",
+        "note": "Versão EDT de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Gentleman Society",
+          "brand": "Givenchy",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "searchQuery": "Givenchy Gentleman Society comprar",
+          "description": "Compartilha notas de Cardamomo, Vetiver na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "givenchy-gentleman-society"
+        },
+        {
+          "name": "Star Usa",
+          "brand": "John Varvatos",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
+          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
+          "searchQuery": "John Varvatos Star Usa comprar",
+          "description": "Compartilha notas de Cardamomo, Gengibre, Vetiver na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "john-varvatos-star-usa"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Envoy",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Envoy comprar",
+          "description": "Compartilha notas de Cardamomo, Maçã, Vetiver na proposta amadeirado aromático frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-envoy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-mankind-hero",
+    "name": "Mankind Hero",
+    "brand": "Kenneth Cole",
+    "line": "Mankind",
+    "imageUrl": "/images/perfumes/kenneth-cole-mankind-hero.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e baunilha.",
+    "summary": "Mankind Hero, de Kenneth Cole, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Mountain Air e Limão Siciliano, evolui com Baunilha e Lavanda e firma base de Almíscar Branco e Coumarin.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mountain Air",
+        "Limão Siciliano",
+        "Coentro"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Lavanda",
+        "Sálvia Esclareia",
+        "Ameixa"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Coumarin",
+        "Musgo de Carvalho",
+        "Madeira de Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Mankind Hero (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole Mankind Hero comprar",
+        "note": "Versão EDT de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Stronger With You Powerfully",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 760 a R$ 1.000 (ref. BR)",
+          "searchQuery": "Giorgio Armani Stronger With You Powerfully comprar",
+          "description": "Compartilha notas de Baunilha, Lavanda, Madeira de Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-stronger-with-you-powerfully"
+        },
+        {
+          "name": "Momentum Intense",
+          "brand": "Bentley",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+          "searchQuery": "Bentley Momentum Intense comprar",
+          "description": "Compartilha notas de Lavanda, Almíscar Branco, Madeira de Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bentley-momentum-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Blu Fresh",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala Blu Fresh comprar",
+          "description": "Compartilha notas de Limão Siciliano, Baunilha, Lavanda na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-blu-fresh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-mankind-ultimate",
+    "name": "Mankind Ultimate",
+    "brand": "Kenneth Cole",
+    "line": "Mankind",
+    "imageUrl": "/images/perfumes/kenneth-cole-mankind-ultimate.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e baunilha.",
+    "summary": "Mankind Ultimate, de Kenneth Cole, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Sândalo e Vetiver, evolui com Musgo e Almíscar e firma base de Vetiver e Musgo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aquático",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Sândalo",
+        "Vetiver",
+        "Musgo"
+      ],
+      "coracao": [
+        "Musgo",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Musgo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Mankind Ultimate (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole Mankind Ultimate comprar",
+        "note": "Versão EDT de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Jump",
+          "brand": "Joop!",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Joop! Jump comprar",
+          "description": "Compartilha notas de Vetiver, Almíscar na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "joop-jump"
+        },
+        {
+          "name": "Of The Wild",
+          "brand": "Mancera",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
+          "searchQuery": "Mancera Of The Wild comprar",
+          "description": "Compartilha notas de Vetiver, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-of-the-wild"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Alpha Blanche Eau de Parfum",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo Alpha Blanche Eau de Parfum comprar",
+          "description": "Compartilha notas de Sândalo, Vetiver, Almíscar na proposta cítrico cremoso baunilha limão (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-alpha-blanche"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-r-s-v-p",
+    "name": "R.S.V.P.",
+    "brand": "Kenneth Cole",
+    "line": "R.S.V.P.",
+    "imageUrl": "/images/perfumes/kenneth-cole-r-s-v-p.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e cítrico.",
+    "summary": "R.S.V.P., de Kenneth Cole, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Lavanda e Pimenta, evolui com Íris e Orquídea e firma base de Sândalo e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "lavanda",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Pimenta",
+        "Toranja"
+      ],
+      "coracao": [
+        "Íris",
+        "Orquídea",
+        "Cedro"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Patchouli",
+        "Vetiver",
+        "Madeira de Caxemira"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole R.S.V.P. (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole R.S.V.P. comprar",
+        "note": "Versão EDT de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Open Road",
+          "brand": "Coach",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "searchQuery": "Coach Open Road comprar",
+          "description": "Compartilha notas de Lavanda, Pimenta, Cedro na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "coach-open-road"
+        },
+        {
+          "name": "Club de Nuit Urban Man Armaf",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Urban Man Armaf comprar",
+          "description": "Compartilha notas de Lavanda, Toranja, Cedro na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-urban-man-armaf"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "TORINI",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Ohana Kameala TORINI comprar",
+          "description": "Compartilha notas de Lavanda, Íris, Cedro na proposta amadeirado cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-torini"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-reaction",
+    "name": "Reaction",
+    "brand": "Kenneth Cole",
+    "line": "Reaction",
+    "imageUrl": "/images/perfumes/kenneth-cole-reaction.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e âmbar.",
+    "summary": "Reaction, de Kenneth Cole, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Melão e Mandarina, evolui com Jasmim e Folha de Violeta e firma base de Coton candy e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Melão",
+        "Mandarina",
+        "Framboesa",
+        "Toranja"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Folha de Violeta",
+        "Lírio do Vale",
+        "Orquídea"
+      ],
+      "fundo": [
+        "Coton candy",
+        "Almíscar",
+        "Vetiver",
+        "Âmbar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Reaction (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole Reaction comprar",
+        "note": "Versão EDP de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Lucky You",
+          "brand": "Liz Claiborne",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Liz Claiborne Lucky You comprar",
+          "description": "Compartilha notas de Toranja, Jasmim, Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "liz-claiborne-lucky-you"
+        },
+        {
+          "name": "Diamonds And Sapphires",
+          "brand": "Elizabeth Taylor",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 170 a R$ 230 (ref. BR)",
+          "searchQuery": "Elizabeth Taylor Diamonds And Sapphires comprar",
+          "description": "Compartilha notas de Melão, Jasmim, Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "elizabeth-taylor-diamonds-and-sapphires"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Framboesa, Jasmim, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-signature",
+    "name": "Signature",
+    "brand": "Kenneth Cole",
+    "line": "Signature",
+    "imageUrl": "/images/perfumes/kenneth-cole-signature.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e âmbar.",
+    "summary": "Signature, de Kenneth Cole, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Toranja e Laranja, evolui com Cardamomo e Lírio e firma base de Patchouli e Madeira Guaiaco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Laranja",
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Cardamomo",
+        "Lírio",
+        "Íris"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Madeira Guaiaco",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Signature (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole Signature comprar",
+        "note": "Versão EDT de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "The Most Wanted EDP Intense",
+          "brand": "Azzaro",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (81%)",
+          "priceRange": "R$ 520 a R$ 680 (ref. BR)",
+          "searchQuery": "Azzaro The Most Wanted EDP Intense 100ml comprar",
+          "description": "Compartilha notas de Cardamomo, Madeira Guaiaco, Âmbar na proposta fougère âmbar amadeirado (EDP Intense (15 a 20%)).",
+          "linkedPerfumeId": "azzaro-the-most-wanted-edp"
+        },
+        {
+          "name": "Coffee Man",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (81%)",
+          "priceRange": "R$ 189 a R$ 219 (ref. BR)",
+          "searchQuery": "Coffee Man O Boticario 100ml comprar",
+          "description": "Compartilha notas de Toranja, Cardamomo, Íris na proposta amadeirado ambarado couro (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "coffee-man"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Opera Hell",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Valentino Viegas Opera Hell comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-opera-hell"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-vintage-blak",
+    "name": "Vintage Blak",
+    "brand": "Kenneth Cole",
+    "line": "Vintage",
+    "imageUrl": "/images/perfumes/kenneth-cole-vintage-blak.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e cítrico.",
+    "summary": "Vintage Blak, de Kenneth Cole, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Toranja e Toranja Rosa, evolui com Lima e Pimenta Branca e firma base de Pimenta e Lavanda.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Toranja Rosa",
+        "Lima"
+      ],
+      "coracao": [
+        "Lima",
+        "Pimenta Branca",
+        "Pimenta"
+      ],
+      "fundo": [
+        "Pimenta",
+        "Lavanda",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole Vintage Blak (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 260 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole Vintage Blak comprar",
+        "note": "Versão EDT de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "R.S.V.P.",
+          "brand": "Kenneth Cole",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Kenneth Cole R.S.V.P. comprar",
+          "description": "Compartilha notas de Toranja, Pimenta, Lavanda na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "kenneth-cole-r-s-v-p"
+        },
+        {
+          "name": "Regio Casamorati",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Xerjoff Regio Casamorati comprar",
+          "description": "Compartilha notas de Toranja, Lavanda na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-regio-casamorati"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XLIX (Green Irísh Tweed)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLIX (Green Irish Tweed) comprar",
+          "description": "Compartilha notas de Toranja Rosa, Lavanda na proposta fougère amadeirado verde (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenneth-cole-white",
+    "name": "White",
+    "brand": "Kenneth Cole",
+    "line": "White",
+    "imageUrl": "/images/perfumes/kenneth-cole-white.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Kenneth Cole",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenneth Cole alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenneth Cole centrada nos acordes amadeirado e baunilha.",
+    "summary": "White, de Kenneth Cole, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Groselha Preta e Mandarina, evolui com Canela e Jasmim e firma base de Sândalo e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Preta",
+        "Mandarina",
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Canela",
+        "Jasmim",
+        "Rosa",
+        "Mel"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Cedro",
+        "Couro",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenneth Cole White (100ml)",
+        "brand": "Kenneth Cole",
+        "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenneth Cole White comprar",
+        "note": "Versão EDP de Kenneth Cole comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hidden Fantasy",
+          "brand": "Britney Spears",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Britney Spears Hidden Fantasy comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "britney-spears-hidden-fantasy"
+        },
+        {
+          "name": "Tuscany Per Donna",
+          "brand": "Estée Lauder",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+          "searchQuery": "Estée Lauder Tuscany Per Donna comprar",
+          "description": "Compartilha notas de Rosa, Mel, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "estee-lauder-tuscany-per-donna"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  }
+]

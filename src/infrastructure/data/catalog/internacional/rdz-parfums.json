@@ -1,0 +1,1945 @@
+[
+  {
+    "id": "rdz-parfums-art-museum",
+    "name": "Art Museum",
+    "brand": "RDZ Parfums",
+    "line": "Art",
+    "imageUrl": "/images/perfumes/rdz-parfums-art-museum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e baunilha.",
+    "summary": "Art Museum, de RDZ Parfums, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Lavanda e Heliotrópio, evolui com Papyrus e Palo Santo e firma base de Fava Tonka e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Heliotrópio",
+        "Chamomile",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Papyrus",
+        "Palo Santo",
+        "Carrot",
+        "Amyris"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Sândalo",
+        "Gengibre",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Art Museum (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Art Museum comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Prophetic Saffron",
+          "brand": "Nomad Noé",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.160 a R$ 1.450 (ref. BR)",
+          "searchQuery": "Nomad Noé Prophetic Saffron comprar",
+          "description": "Compartilha notas de Papyrus, Fava Tonka, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nomad-noe-prophetic-saffron"
+        },
+        {
+          "name": "Feminina Claudia Leitte,",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "Jequiti Feminina Claudia Leitte, comprar",
+          "description": "Compartilha notas de Sândalo, Gengibre, Patchouli na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "jequiti-feminina-claudia-leitte"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Pimenta Rosa na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        },
+        {
+          "name": "CVII - Inspiração Olfativa Kalan | Parfums de Marly -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CVII - Inspiração Olfativa Kalan | Parfums de Marly - comprar",
+          "description": "Compartilha notas de Lavanda, Fava Tonka, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cvii-inspiracao-olfativa-kalan-parfums-de-marly"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-cafecito",
+    "name": "Cafecito",
+    "brand": "RDZ Parfums",
+    "line": "Cafecito",
+    "imageUrl": "/images/perfumes/rdz-parfums-cafecito.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e baunilha.",
+    "summary": "Cafecito, de RDZ Parfums, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Amêndoa e Herbal Notes, evolui com Rosa e Apricot e firma base de Patchouli e Ambroxan.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Amêndoa",
+        "Herbal Notes",
+        "Floral Notes"
+      ],
+      "coracao": [
+        "Rosa",
+        "Apricot",
+        "Baunilha",
+        "Flowers"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Ambroxan",
+        "Notas Amadeiradas",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Cafecito (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Cafecito comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Coeur Noir",
+          "brand": "Heretic",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.240 a R$ 1.550 (ref. BR)",
+          "searchQuery": "Heretic Coeur Noir comprar",
+          "description": "Compartilha notas de Baunilha, Ládano na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "heretic-coeur-noir"
+        },
+        {
+          "name": "Fatal Embrace",
+          "brand": "Paris Corner",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 260 a R$ 330 (ref. BR)",
+          "searchQuery": "Paris Corner Fatal Embrace comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-fatal-embrace"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Lumière Enchantée - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Patchouli na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-capicu",
+    "name": "Capicú",
+    "brand": "RDZ Parfums",
+    "line": "Capicú",
+    "imageUrl": "/images/perfumes/rdz-parfums-capicu.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e baunilha.",
+    "summary": "Capicú, de RDZ Parfums, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Banana e Cocaine, evolui com Conhaque e Tabaco e firma base de Baunilha Bourbon e Notas Amadeiradas.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Banana",
+        "Cocaine",
+        "Ameixa",
+        "Walnut"
+      ],
+      "coracao": [
+        "Conhaque",
+        "Tabaco",
+        "Fava Tonka"
+      ],
+      "fundo": [
+        "Baunilha Bourbon",
+        "Notas Amadeiradas",
+        "Ládano",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Capicú (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Capicú comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Coeur Noir",
+          "brand": "Heretic",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.240 a R$ 1.550 (ref. BR)",
+          "searchQuery": "Heretic Coeur Noir comprar",
+          "description": "Compartilha notas de Baunilha Bourbon, Ládano na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "heretic-coeur-noir"
+        },
+        {
+          "name": "Savor",
+          "brand": "Free Yourself",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Free Yourself Savor comprar",
+          "description": "Compartilha notas de Ameixa, Tabaco, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "free-yourself-savor"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Baunilha Bourbon, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Baunilha Bourbon, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-cereza",
+    "name": "Cereza",
+    "brand": "RDZ Parfums",
+    "line": "Cereza",
+    "imageUrl": "/images/perfumes/rdz-parfums-cereza.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e âmbar.",
+    "summary": "Cereza, de RDZ Parfums, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Cereja e Ameixa, evolui com Rosa e Açafrão e firma base de Sândalo e Âmbar Cinzento.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cereja",
+        "Ameixa",
+        "Amêndoa",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Rosa",
+        "Açafrão",
+        "Patchouli",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Âmbar Cinzento",
+        "Cashmeran"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Cereza (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Cereza comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tabu",
+          "brand": "Dana",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Dana Tabu comprar",
+          "description": "Compartilha notas de Rosa, Patchouli, Jasmim na proposta amadeirado âmbar (EDC (3 a 6%)).",
+          "linkedPerfumeId": "dana-tabu"
+        },
+        {
+          "name": "Aristocrat",
+          "brand": "Ajmal",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "Ajmal Aristocrat comprar",
+          "description": "Compartilha notas de Bergamota, Açafrão, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ajmal-aristocrat"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Unique Red",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 162 a R$ 207 (ref. BR)",
+          "searchQuery": "In The Box Unique Red comprar",
+          "description": "Compartilha notas de Açafrão, Jasmim, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-unique-red"
+        },
+        {
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXLVII - Inspiração Olfativa Vibrato / Sospiro - comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxlvii-inspiracao-olfativa-vibrato-sospiro"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-el-coqui",
+    "name": "El Coqui",
+    "brand": "RDZ Parfums",
+    "line": "El",
+    "imageUrl": "/images/perfumes/rdz-parfums-el-coqui.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e âmbar.",
+    "summary": "El Coqui, de RDZ Parfums, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Quenepa e Ivy, evolui com Its rich heritage e firma base de Cedro e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Quenepa",
+        "Ivy",
+        "Limão Siciliano",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Its rich heritage"
+      ],
+      "fundo": [
+        "Cedro",
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums El Coqui (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums El Coqui comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "273 Indigo",
+          "brand": "Fred Hayman",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+          "searchQuery": "Fred Hayman 273 Indigo comprar",
+          "description": "Compartilha notas de Limão Siciliano, Cedro, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "fred-hayman-273-indigo"
+        },
+        {
+          "name": "Visions Of Venice",
+          "brand": "Birkholz",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.950 a R$ 2.440 (ref. BR)",
+          "searchQuery": "Birkholz Visions Of Venice comprar",
+          "description": "Compartilha notas de Limão Siciliano, Cedro, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "birkholz-visions-of-venice"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Li",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Li comprar",
+          "description": "Compartilha notas de Limão Siciliano, Cedro, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-li"
+        },
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Mandarina, Cedro, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-flan",
+    "name": "Flan",
+    "brand": "RDZ Parfums",
+    "line": "Flan",
+    "imageUrl": "/images/perfumes/rdz-parfums-flan.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e baunilha.",
+    "summary": "Flan, de RDZ Parfums, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Leite, evolui com Caramelo e Fava Tonka e firma base de Baunilha e Coumarin.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Leite"
+      ],
+      "coracao": [
+        "Caramelo",
+        "Fava Tonka",
+        "Almíscar",
+        "Iso E Super"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Coumarin",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Flan (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Flan comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Yara Perfume Mist",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 190 a R$ 260 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Yara Perfume Mist comprar",
+          "description": "Compartilha notas de Almíscar, Baunilha, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-yara-perfume-mist"
+        },
+        {
+          "name": "Mille Douce by Hekayat Attar",
+          "brand": "HEKAYAT ATTAR",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 280 a R$ 350 (ref. BR)",
+          "searchQuery": "HEKAYAT ATTAR Mille Douce by Hekayat Attar comprar",
+          "description": "Compartilha notas de Caramelo, Almíscar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hekayat-attar-mille-douce-by-hekayat-attar"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ceres",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Ceres comprar",
+          "description": "Compartilha notas de Caramelo, Fava Tonka, Baunilha na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-ceres"
+        },
+        {
+          "name": "Candy Sugar",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 161 a R$ 209 (ref. BR)",
+          "searchQuery": "Par Fun Candy Sugar comprar",
+          "description": "Compartilha notas de Caramelo, Fava Tonka, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-candy-sugar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-freedom",
+    "name": "Freedom",
+    "brand": "RDZ Parfums",
+    "line": "Freedom",
+    "imageUrl": "/images/perfumes/rdz-parfums-freedom.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e âmbar.",
+    "summary": "Freedom, de RDZ Parfums, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com A breath of crisp e Airy freshness, evolui com Pera e Néroli e firma base de Madeira Guaiaco e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "A breath of crisp",
+        "Airy freshness",
+        "Unfolds into white florals",
+        "Notas Verdes"
+      ],
+      "coracao": [
+        "Pera",
+        "Néroli",
+        "Fennel",
+        "Tuberosa"
+      ],
+      "fundo": [
+        "Madeira Guaiaco",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Freedom (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Freedom comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Be Delicious",
+          "brand": "DKNY",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 290 a R$ 370 (ref. BR)",
+          "searchQuery": "DKNY Be Delicious comprar",
+          "description": "Compartilha notas de Notas Verdes, Tuberosa, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dkny-be-delicious"
+        },
+        {
+          "name": "Lucky You",
+          "brand": "Liz Claiborne",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Liz Claiborne Lucky You comprar",
+          "description": "Compartilha notas de Notas Verdes, Âmbar, Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "liz-claiborne-lucky-you"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-leyenda-21",
+    "name": "Leyenda 21",
+    "brand": "RDZ Parfums",
+    "line": "Leyenda",
+    "imageUrl": "/images/perfumes/rdz-parfums-leyenda-21.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e baunilha.",
+    "summary": "Leyenda 21, de RDZ Parfums, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Abacaxi e Bergamota, evolui com Rosa e Baunilha e firma base de Musgo e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Abacaxi",
+        "Bergamota",
+        "Açafrão",
+        "Jasmim"
+      ],
+      "coracao": [
+        "Rosa",
+        "Baunilha",
+        "Patchouli",
+        "Âmbar Cinzento"
+      ],
+      "fundo": [
+        "Musgo",
+        "Sândalo",
+        "Fir Resin"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Leyenda 21 (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.350 a R$ 1.690 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Leyenda 21 comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Travel Size Amyi IX",
+          "brand": "Amyi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
+          "searchQuery": "Amyi Travel Size Amyi IX comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar Cinzento, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amyi-travel-size-amyi-ix"
+        },
+        {
+          "name": "Al Oud Amethyst Lattafa",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dubai Gold",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Dubai Gold comprar",
+          "description": "Compartilha notas de Açafrão, Jasmim, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-dubai-gold"
+        },
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar Cinzento na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-p-fkn-r",
+    "name": "P Fkn R",
+    "brand": "RDZ Parfums",
+    "line": "P",
+    "imageUrl": "/images/perfumes/rdz-parfums-p-fkn-r.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e âmbar.",
+    "summary": "P Fkn R, de RDZ Parfums, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Mojito e Manga, evolui com Notas Marinhas e Coco e firma base de Café e Notas Amadeiradas.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mojito",
+        "Manga",
+        "Maracujá",
+        "Notas Verdes"
+      ],
+      "coracao": [
+        "Notas Marinhas",
+        "Coco",
+        "Lírio"
+      ],
+      "fundo": [
+        "Café",
+        "Notas Amadeiradas",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums P Fkn R (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.580 a R$ 1.980 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums P Fkn R comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Miami Sunrise",
+          "brand": "Precious Liquid",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 2.060 a R$ 2.580 (ref. BR)",
+          "searchQuery": "Precious Liquid Miami Sunrise comprar",
+          "description": "Compartilha notas de Manga, Coco, Lírio na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "precious-liquid-miami-sunrise"
+        },
+        {
+          "name": "Lucky You",
+          "brand": "Liz Claiborne",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Liz Claiborne Lucky You comprar",
+          "description": "Compartilha notas de Notas Verdes, Âmbar, Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "liz-claiborne-lucky-you"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lxxxv",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Lxxxv comprar",
+          "description": "Compartilha notas de Coco, Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxv"
+        },
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-pasion",
+    "name": "Pasión",
+    "brand": "RDZ Parfums",
+    "line": "Pasión",
+    "imageUrl": "/images/perfumes/rdz-parfums-pasion.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e baunilha.",
+    "summary": "Pasión, de RDZ Parfums, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Maracujá e Laranja, evolui com Gardênia e Rosa e firma base de Rum e Madeira de Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Laranja",
+        "Maçã",
+        "Tangerina"
+      ],
+      "coracao": [
+        "Gardênia",
+        "Rosa",
+        "Manga",
+        "Lírio"
+      ],
+      "fundo": [
+        "Rum",
+        "Madeira de Âmbar",
+        "Baunilha",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Pasión (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.350 a R$ 1.690 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Pasión comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Pure Turquoise",
+          "brand": "Ralph Lauren",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Ralph Lauren Pure Turquoise comprar",
+          "description": "Compartilha notas de Laranja, Rosa, Lírio na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ralph-lauren-pure-turquoise"
+        },
+        {
+          "name": "Ambre Premier",
+          "brand": "Amerikas Jovoy",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.130 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Amerikas Jovoy Ambre Premier comprar",
+          "description": "Compartilha notas de Laranja, Rosa, Madeira de Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amerikas-jovoy-ambre-premier"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Moiselle",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Moiselle comprar",
+          "description": "Compartilha notas de Laranja, Maçã, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-moiselle"
+        },
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Madeira de Âmbar, Baunilha, Almíscar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-philadelphia",
+    "name": "Philadelphia",
+    "brand": "RDZ Parfums",
+    "line": "Philadelphia",
+    "imageUrl": "/images/perfumes/rdz-parfums-philadelphia.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e cítrico.",
+    "summary": "Philadelphia, de RDZ Parfums, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Cereja e Maçã, evolui com Cannabis e Salt e firma base de Tabaco e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cereja",
+        "Maçã",
+        "Blackcurrant",
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Cannabis",
+        "Salt",
+        "Açafrão",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Tabaco",
+        "Sândalo",
+        "Amyris",
+        "Madeira Guaiaco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Philadelphia (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Philadelphia comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Al Emarat",
+          "brand": "Emirates Pride",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 2.480 a R$ 3.100 (ref. BR)",
+          "searchQuery": "Emirates Pride Al Emarat comprar",
+          "description": "Compartilha notas de Açafrão, Sândalo na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "emirates-pride-al-emarat"
+        },
+        {
+          "name": "Torino22",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.440 a R$ 1.880 (ref. BR)",
+          "searchQuery": "Xerjoff Torino22 comprar",
+          "description": "Compartilha notas de Açafrão, Madeira Guaiaco na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-torino22"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "I - Inspiração Olfativa the One EDP / Dolce & Gabbana -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson I - Inspiração Olfativa the One EDP / Dolce & Gabbana - comprar",
+          "description": "Compartilha notas de Cardamomo, Tabaco na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-i-inspiracao-olfativa-the-one-edp-dolce-gabbana"
+        },
+        {
+          "name": "TORINI",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Ohana Kameala TORINI comprar",
+          "description": "Compartilha notas de Cardamomo, Sândalo na proposta amadeirado cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-torini"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-philly-blunt",
+    "name": "Philly Blunt",
+    "brand": "RDZ Parfums",
+    "line": "Philly",
+    "imageUrl": "/images/perfumes/rdz-parfums-philly-blunt.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e baunilha.",
+    "summary": "Philly Blunt, de RDZ Parfums, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Framboesa e Blackcurrant, evolui com Café e Tabaco e firma base de Baunilha e Tonka.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Framboesa",
+        "Blackcurrant",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Café",
+        "Tabaco",
+        "Cardamomo",
+        "Pimenta"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Tonka",
+        "Âmbar",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Philly Blunt (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Philly Blunt comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tubéreuse Indiana",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 2.610 a R$ 3.330 (ref. BR)",
+          "searchQuery": "Creed Tubéreuse Indiana comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-tubereuse-indiana"
+        },
+        {
+          "name": "Daarej Femme Magnetic",
+          "brand": "Rasasi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Rasasi Daarej Femme Magnetic comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo, Pimenta na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-daarej-femme-magnetic"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        },
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-playa-crashboat",
+    "name": "Playa Crashboat",
+    "brand": "RDZ Parfums",
+    "line": "Playa",
+    "imageUrl": "/images/perfumes/rdz-parfums-playa-crashboat.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e baunilha.",
+    "summary": "Playa Crashboat, de RDZ Parfums, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Notas Marinhas e Âmbar, evolui com Manga e Gengibre e firma base de Almíscar e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Notas Marinhas",
+        "Âmbar",
+        "Baunilha",
+        "Salt"
+      ],
+      "coracao": [
+        "Manga",
+        "Gengibre",
+        "Sândalo",
+        "Cedro"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Patchouli",
+        "Musgo",
+        "Olíbano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Playa Crashboat (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Playa Crashboat comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Travel Size Amyi IX",
+          "brand": "Amyi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
+          "searchQuery": "Amyi Travel Size Amyi IX comprar",
+          "description": "Compartilha notas de Âmbar, Baunilha, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amyi-travel-size-amyi-ix"
+        },
+        {
+          "name": "365 - Inspiração Fame Paco Rabanne",
+          "brand": "Brand Collection",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+          "searchQuery": "Brand Collection 365 - Inspiração Fame Paco Rabanne comprar",
+          "description": "Compartilha notas de Baunilha, Manga, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brand-collection-365-inspiracao-fame-paco-rabanne"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Âmbar, Baunilha, Almíscar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        },
+        {
+          "name": "Dubai Gold",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Dubai Gold comprar",
+          "description": "Compartilha notas de Notas Marinhas, Âmbar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-dubai-gold"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-taino",
+    "name": "Taino",
+    "brand": "RDZ Parfums",
+    "line": "Taino",
+    "imageUrl": "/images/perfumes/rdz-parfums-taino.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes amadeirado e baunilha.",
+    "summary": "Taino, de RDZ Parfums, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Mandarina e Maçã Verde, evolui com White Flowers e Watery Notes e firma base de Madeira Guaiaco e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Maçã Verde",
+        "Coco"
+      ],
+      "coracao": [
+        "White Flowers",
+        "Watery Notes",
+        "Rosa",
+        "Leite"
+      ],
+      "fundo": [
+        "Madeira Guaiaco",
+        "Sândalo",
+        "Baunilha",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Taino (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Taino comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tendre Poison",
+          "brand": "Dior",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Dior Tendre Poison comprar",
+          "description": "Compartilha notas de Mandarina, Sândalo, Baunilha na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dior-tendre-poison"
+        },
+        {
+          "name": "Play It Sexy",
+          "brand": "Playboy",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 130 a R$ 190 (ref. BR)",
+          "searchQuery": "Playboy Play It Sexy comprar",
+          "description": "Compartilha notas de Mandarina, Rosa, Sândalo na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "playboy-play-it-sexy"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Liii",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Liii comprar",
+          "description": "Compartilha notas de Mandarina, Maçã Verde, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-liii"
+        },
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rdz-parfums-wooder-ice",
+    "name": "Wooder Ice",
+    "brand": "RDZ Parfums",
+    "line": "Wooder",
+    "imageUrl": "/images/perfumes/rdz-parfums-wooder-ice.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe RDZ Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial RDZ Parfums alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação RDZ Parfums centrada nos acordes baunilha e cítrico.",
+    "summary": "Wooder Ice, de RDZ Parfums, apresenta construção baunilha cítrico voltada ao público feminino. Abre com Laranja Sanguínea e And Calabrian, evolui com Blackcurrant e Hedione e firma base de Soft sweetness.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja Sanguínea",
+        "And Calabrian"
+      ],
+      "coracao": [
+        "Blackcurrant",
+        "Hedione",
+        "Maçã"
+      ],
+      "fundo": [
+        "Soft sweetness"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "RDZ Parfums Wooder Ice (100ml)",
+        "brand": "RDZ Parfums",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "RDZ Parfums Wooder Ice comprar",
+        "note": "Versão oficial EDP de RDZ Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Candy Gloss",
+          "brand": "Prada",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (97%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Prada Candy Gloss comprar",
+          "description": "Compartilha notas de Laranja Sanguínea na proposta baunilha cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "prada-candy-gloss"
+        },
+        {
+          "name": "Love Story Eau Sensuelle",
+          "brand": "Chloé",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (85%)",
+          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
+          "searchQuery": "Chloé Love Story Eau Sensuelle comprar",
+          "description": "Compartilha notas de Laranja Sanguínea na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-love-story-eau-sensuelle"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Laranja Sanguínea na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        },
+        {
+          "name": "XV (Erba Pura)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XV (Erba Pura) comprar",
+          "description": "Compartilha notas de Laranja Sanguínea na proposta oriental frutado almíscar baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xv-erba-pura"
+        }
+      ]
+    }
+  }
+]

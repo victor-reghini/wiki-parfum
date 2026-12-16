@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "i-scents-black-scent",
+    "name": "Black Scent",
+    "brand": "I-Scents",
+    "line": "Black",
+    "imageUrl": "/images/perfumes/i-scents-black-scent.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e baunilha.",
+    "summary": "Black Scent, de I-Scents, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Aromático e Doce, evolui com Lavanda e Bergamota e firma base de Sândalo e Fava Tonka.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Aromático",
+        "Doce",
+        "Frutado",
+        "Especiado fresco",
+        "Amadeirado",
+        "Citrinos"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Bergamota",
+        "Lúcia-lima",
+        "Abacaxi"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Black Scent (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Black Scent comprar",
+        "note": "Versão oficial EDT de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Zeus Stormbreak - - Arquetypus",
+          "brand": "Arquétypus Parfum",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+          "searchQuery": "Arquétypus Parfum Zeus Stormbreak - - Arquetypus comprar",
+          "description": "Compartilha notas de Lavanda, Bergamota, Sândalo na proposta amadeirado baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "arquetypus-parfum-zeus-stormbreak-arquetypus"
+        },
+        {
+          "name": "Flame",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Flame comprar",
+          "description": "Compartilha notas de Bergamota, Sândalo, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-flame"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Bess Sense Giovanna Baby",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Alternativa acessível (83% afim)",
+          "priceRange": "R$ 54 a R$ 79 (ref. BR)",
+          "searchQuery": "Giovanna Baby Bess Sense Giovanna Baby comprar",
+          "description": "Compartilha notas de Bergamota na proposta amadeirado baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "giovanna-baby-bess-sense-giovanna-baby"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-buzz",
+    "name": "Buzz",
+    "brand": "I-Scents",
+    "line": "Buzz",
+    "imageUrl": "/images/perfumes/i-scents-buzz.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e cítrico.",
+    "summary": "Buzz, de I-Scents, apresenta construção familia olfativa: voltada ao público feminino. Abre com Laranja sanguínea e Gardênia, evolui com Mel e Caramelo e firma base de Pachouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja sanguínea",
+        "Gardênia",
+        "Jasmim"
+      ],
+      "coracao": [
+        "Mel",
+        "Caramelo"
+      ],
+      "fundo": [
+        "Pachouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Buzz (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Buzz comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Scandal Eau de Parfum",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (89%)",
+          "priceRange": "R$ 610 a R$ 790 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Scandal Eau de Parfum comprar",
+          "description": "Compartilha notas de Laranja sanguínea, Gardênia, Jasmim na proposta chipre floral mel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jpg-scandal-edp"
+        },
+        {
+          "name": "Jawhara",
+          "brand": "AL KHALEEJ",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (90%)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+          "searchQuery": "AL KHALEEJ Jawhara comprar",
+          "description": "Compartilha notas de Laranja sanguínea, Gardênia, Mel na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-khaleej-jawhara"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Cici Zoe 12+",
+          "brand": "Ciclo Cosméticos",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos Cici Zoe 12+ comprar",
+          "description": "Compartilha notas de Jasmim, Caramelo na proposta amadeirado cítrico (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-cici-zoe-12"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-carol-girl",
+    "name": "Carol Girl",
+    "brand": "I-Scents",
+    "line": "Carol",
+    "imageUrl": "/images/perfumes/i-scents-carol-girl.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Especiado Floral branco",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta especiado floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes especiado e floral branco.",
+    "summary": "Carol Girl, de I-Scents, apresenta construção especiado floral branco voltada ao público feminino. Abre com não informadas, evolui com não informadas e firma base de não informadas123.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "coco",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "não informadas"
+      ],
+      "coracao": [
+        "não informadas"
+      ],
+      "fundo": [
+        "não informadas123"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Carol Girl (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Carol Girl comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Soul Brasileira Cheia de Graça",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade especiado e floral branco (97%)",
+          "priceRange": "R$ 90 a R$ 115 (ref. BR)",
+          "searchQuery": "Hinode Soul Brasileira Cheia de Graça comprar",
+          "description": "Segue a mesma proposta especiado floral branco (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "hinode-soul-brasileira-cheia-de-graca"
+        },
+        {
+          "name": "Neon Tropic",
+          "brand": "Victoria's Secret",
+          "similarityLabel": "Alta afinidade especiado e floral branco (97%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Victoria's Secret Neon Tropic comprar",
+          "description": "Segue a mesma proposta especiado floral branco (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "victoria-s-secret-neon-tropic"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "OMNI AMY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala OMNI AMY comprar",
+          "description": "Segue a mesma proposta cítrico especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-omni-amy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-excess",
+    "name": "Excess",
+    "brand": "I-Scents",
+    "line": "Excess",
+    "imageUrl": "/images/perfumes/i-scents-excess.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e âmbar.",
+    "summary": "Excess, de I-Scents, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Sálvia e Limão Siciliano, evolui com Canela e Pralinê e firma base de Patchouli e Âmbar Negro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Sálvia",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Canela",
+        "Pralinê",
+        "Cardamomo Preto",
+        "Bálsamo-de-Tolu"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Âmbar Negro",
+        "Pau-Rosa"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Excess (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Excess comprar",
+        "note": "Versão oficial EDT de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Rose Narciz",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala Rose Narciz comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar Negro, Pau-Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-rose-narciz"
+        },
+        {
+          "name": "Sereia Ocean Breeze - - Arquetypus",
+          "brand": "Arquétypus Parfum",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+          "searchQuery": "Arquétypus Parfum Sereia Ocean Breeze - - Arquetypus comprar",
+          "description": "Compartilha notas de Limão Siciliano, Canela, Âmbar Negro na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "arquetypus-parfum-sereia-ocean-breeze-arquetypus"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Pau-Rosa na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-fantasia",
+    "name": "Fantasia",
+    "brand": "I-Scents",
+    "line": "Fantasia",
+    "imageUrl": "/images/perfumes/i-scents-fantasia.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Doce",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e doce.",
+    "summary": "Fantasia, de I-Scents, apresenta construção amadeirado doce voltada ao público feminino. Abre com lichia vermelha e marmelo dourado, evolui com caramelo e pétalas de jasmim e firma base de almíscar cremoso e raiz de íris.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "lichia vermelha",
+        "marmelo dourado",
+        "kiwi"
+      ],
+      "coracao": [
+        "caramelo",
+        "pétalas de jasmim",
+        "orquídea"
+      ],
+      "fundo": [
+        "almíscar cremoso",
+        "raiz de íris",
+        "notas amadeiradas12"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Fantasia (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Fantasia comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Pure Girl",
+          "brand": "Karen Low",
+          "similarityLabel": "Proposta amadeirado e doce semelhante (79%)",
+          "priceRange": "R$ 130 a R$ 190 (ref. BR)",
+          "searchQuery": "Karen Low Pure Girl comprar",
+          "description": "Compartilha notas de caramelo, orquídea na proposta amadeirado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "karen-low-pure-girl"
+        },
+        {
+          "name": "Euphoria Essence",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e doce (97%)",
+          "priceRange": "R$ 240 a R$ 310 (ref. BR)",
+          "searchQuery": "Calvin Klein Euphoria Essence comprar",
+          "description": "Compartilha notas de pétalas de jasmim, orquídea na proposta amadeirado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "calvin-klein-euphoria-essence"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Celebrate Life",
+          "brand": "WePink",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
+          "searchQuery": "WePink Celebrate Life comprar",
+          "description": "Compartilha notas de pétalas de jasmim na proposta amadeirado doce (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-celebrate-life"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-importado-belle",
+    "name": "Importado Belle",
+    "brand": "I-Scents",
+    "line": "Importado",
+    "imageUrl": "/images/perfumes/i-scents-importado-belle.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes baunilha e âmbar.",
+    "summary": "Importado Belle, de I-Scents, apresenta construção baunilha âmbar voltada ao público feminino. Abre com bergamota e proporcionando uma entrada fresca, evolui com No coração da fragrância e as notas de rosa e firma base de Finalmente e a base é marcada por notas de baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "bergamota",
+        "proporcionando uma entrada fresca",
+        "cintilante"
+      ],
+      "coracao": [
+        "No coração da fragrância",
+        "as notas de rosa",
+        "romântica que evoca feminilidade",
+        "elegância"
+      ],
+      "fundo": [
+        "Finalmente",
+        "a base é marcada por notas de baunilha",
+        "âmbar",
+        "que conferem uma profundidade doce",
+        "duradoura à fragrância"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Importado Belle (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Importado Belle comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "\"Classique\"",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 440 a R$ 500 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier \"Classique\" comprar",
+          "description": "Compartilha notas de as notas de rosa, a base é marcada por notas de baunilha, âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jean-paul-gaultier-classique"
+        },
+        {
+          "name": "Durrat Al Aroos Love",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 2.530 a R$ 3.230 (ref. BR)",
+          "searchQuery": "Al Wataniah Durrat Al Aroos Love comprar",
+          "description": "Compartilha notas de bergamota, as notas de rosa, a base é marcada por notas de baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-durrat-al-aroos-love"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de bergamota, as notas de rosa, a base é marcada por notas de baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-importado-buzz",
+    "name": "Importado Buzz",
+    "brand": "I-Scents",
+    "line": "Importado",
+    "imageUrl": "/images/perfumes/i-scents-importado-buzz.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e baunilha.",
+    "summary": "Importado Buzz, de I-Scents, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com pêra e proporcionando uma entrada doce, evolui com No coração da fragrância e as notas de rosa e firma base de Finalmente e âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "pêra",
+        "proporcionando uma entrada doce",
+        "envolvente"
+      ],
+      "coracao": [
+        "No coração da fragrância",
+        "as notas de rosa",
+        "romântica que exala feminilidade",
+        "elegância"
+      ],
+      "fundo": [
+        "Finalmente",
+        "âmbar",
+        "baunilha",
+        "que conferem uma profundidade",
+        "sensualidade duradoura à fragrância"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Importado Buzz (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Importado Buzz comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Divine Maghri",
+          "brand": "Al Absar",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 340 a R$ 440 (ref. BR)",
+          "searchQuery": "Al Absar Divine Maghri comprar",
+          "description": "Compartilha notas de as notas de rosa, âmbar, baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-absar-divine-maghri"
+        },
+        {
+          "name": "Fakhar Rose Lattafa",
+          "brand": "Lataffa",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 270 a R$ 340 (ref. BR)",
+          "searchQuery": "Lataffa Fakhar Rose Lattafa comprar",
+          "description": "Compartilha notas de as notas de rosa, âmbar, baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lataffa-fakhar-rose-lattafa"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de as notas de rosa, baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-importado-dublin",
+    "name": "Importado Dublin",
+    "brand": "I-Scents",
+    "line": "Importado",
+    "imageUrl": "/images/perfumes/i-scents-importado-dublin.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e cítrico.",
+    "summary": "Importado Dublin, de I-Scents, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com bergamota e proporcionando uma entrada fresca, evolui com No coração da fragrância e as notas de cardamomo e firma base de Finalmente e vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "bergamota",
+        "proporcionando uma entrada fresca",
+        "vibrante"
+      ],
+      "coracao": [
+        "No coração da fragrância",
+        "as notas de cardamomo",
+        "lavanda se combinam harmoniosamente",
+        "criando uma sensação aromática",
+        "envolvente"
+      ],
+      "fundo": [
+        "Finalmente",
+        "vetiver",
+        "que conferem uma profundidade",
+        "masculinidade duradoura à fragrância"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Importado Dublin (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Importado Dublin comprar",
+        "note": "Versão oficial EDT de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "N° 102 Hero Save Edp",
+          "brand": "Avar Collection",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+          "searchQuery": "Avar Collection N° 102 Hero Save Edp comprar",
+          "description": "Compartilha notas de bergamota, lavanda se combinam harmoniosamente, vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "avar-collection-n-102-hero-save-edp"
+        },
+        {
+          "name": "Saeada Edp",
+          "brand": "AL KHALEEJ",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+          "searchQuery": "AL KHALEEJ Saeada Edp comprar",
+          "description": "Compartilha notas de bergamota, lavanda se combinam harmoniosamente, vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-khaleej-saeada-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Blu Fresh",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala Blu Fresh comprar",
+          "description": "Compartilha notas de lavanda se combinam harmoniosamente na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-blu-fresh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-importado-ebon",
+    "name": "Importado Ebon",
+    "brand": "I-Scents",
+    "line": "Importado",
+    "imageUrl": "/images/perfumes/i-scents-importado-ebon.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e baunilha.",
+    "summary": "Importado Ebon, de I-Scents, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com frutas vermelhas e proporcionando uma entrada fresca, evolui com No coração da fragrância e as notas de rosa e firma base de Finalmente e a base é enriquecida com notas de âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "frutas vermelhas",
+        "proporcionando uma entrada fresca",
+        "vibrante"
+      ],
+      "coracao": [
+        "No coração da fragrância",
+        "as notas de rosa",
+        "jasmim se combinam harmoniosamente",
+        "criando uma sensação floral",
+        "romântica que evoca feminilidade",
+        "elegância"
+      ],
+      "fundo": [
+        "Finalmente",
+        "a base é enriquecida com notas de âmbar",
+        "baunilha",
+        "patchouli",
+        "que conferem uma profundidade",
+        "sensualidade duradoura à fragrância"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Importado Ebon (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Importado Ebon comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Divine Maghri",
+          "brand": "Al Absar",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
+          "priceRange": "R$ 340 a R$ 440 (ref. BR)",
+          "searchQuery": "Al Absar Divine Maghri comprar",
+          "description": "Compartilha notas de frutas vermelhas, as notas de rosa, jasmim se combinam harmoniosamente na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-absar-divine-maghri"
+        },
+        {
+          "name": "Al Oud Amethyst Lattafa",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
+          "description": "Compartilha notas de as notas de rosa, jasmim se combinam harmoniosamente, a base é enriquecida com notas de âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de as notas de rosa, baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-importado-red-royal",
+    "name": "Importado Red Royal",
+    "brand": "I-Scents",
+    "line": "Importado",
+    "imageUrl": "/images/perfumes/i-scents-importado-red-royal.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e baunilha.",
+    "summary": "Importado Red Royal, de I-Scents, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com cassis e proporcionando uma entrada doce, evolui com No coração da fragrância e as notas de rosa e firma base de Finalmente e âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "cassis",
+        "proporcionando uma entrada doce",
+        "vibrante"
+      ],
+      "coracao": [
+        "No coração da fragrância",
+        "as notas de rosa",
+        "peônia se combinam harmoniosamente",
+        "criando uma sensação floral",
+        "romântica que exala feminilidade",
+        "elegância"
+      ],
+      "fundo": [
+        "Finalmente",
+        "âmbar",
+        "baunilha",
+        "que conferem uma profundidade",
+        "sensualidade duradoura à fragrância"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Importado Red Royal (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Importado Red Royal comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Divine Maghri",
+          "brand": "Al Absar",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 340 a R$ 440 (ref. BR)",
+          "searchQuery": "Al Absar Divine Maghri comprar",
+          "description": "Compartilha notas de as notas de rosa, âmbar, baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-absar-divine-maghri"
+        },
+        {
+          "name": "Love",
+          "brand": "Ciclo Cosméticos",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 49 a R$ 74 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos Love comprar",
+          "description": "Compartilha notas de cassis, âmbar, baunilha na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-love"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de as notas de rosa, peônia se combinam harmoniosamente, baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-importado-super-rich",
+    "name": "Importado Super Rich",
+    "brand": "I-Scents",
+    "line": "Importado",
+    "imageUrl": "/images/perfumes/i-scents-importado-super-rich.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e âmbar.",
+    "summary": "Importado Super Rich, de I-Scents, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com limão e proporcionando uma entrada fresca, evolui com No coração da fragrância e as notas de pimenta negra e firma base de Finalmente e âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "limão",
+        "proporcionando uma entrada fresca",
+        "dinâmica"
+      ],
+      "coracao": [
+        "No coração da fragrância",
+        "as notas de pimenta negra",
+        "canela se combinam harmoniosamente",
+        "criando uma sensação picante",
+        "envolvente"
+      ],
+      "fundo": [
+        "Finalmente",
+        "âmbar",
+        "que conferem profundidade",
+        "masculinidade duradoura à fragrância"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Importado Super Rich (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Importado Super Rich comprar",
+        "note": "Versão oficial EDT de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Silverlake",
+          "brand": "Bentley",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+          "searchQuery": "Bentley Silverlake comprar",
+          "description": "Compartilha notas de limão, âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bentley-silverlake"
+        },
+        {
+          "name": "Cool Blend",
+          "brand": "Aramis",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 240 a R$ 310 (ref. BR)",
+          "searchQuery": "Aramis Cool Blend comprar",
+          "description": "Compartilha notas de limão, âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "aramis-cool-blend"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Inebriante For Her Eua Parfum Pocket",
+          "brand": "Hinode",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 45 a R$ 70 (ref. BR)",
+          "searchQuery": "Hinode Inebriante For Her Eua Parfum Pocket comprar",
+          "description": "Compartilha notas de âmbar na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "hinode-inebriante-for-her-eua-parfum-pocket"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-purple-rose-iscents",
+    "name": "Purple Rose Iscents",
+    "brand": "I-Scents",
+    "line": "Purple",
+    "imageUrl": "/images/perfumes/i-scents-purple-rose-iscents.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e baunilha.",
+    "summary": "Purple Rose Iscents, de I-Scents, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com equilibradas pela cintilante bergamota e uma pitada de pimenta rosa, evolui com destacando-se a rosa romântica e a violeta delicada e firma base de As notas de base conferem profundidade e calor.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "equilibradas pela cintilante bergamota",
+        "uma pitada de pimenta rosa"
+      ],
+      "coracao": [
+        "destacando-se a rosa romântica",
+        "a violeta delicada",
+        "a sensualidade do jasmim"
+      ],
+      "fundo": [
+        "As notas de base conferem profundidade",
+        "calor",
+        "com a doçura envolvente da baunilha",
+        "a terra do patchouli",
+        "a suavidade do almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Purple Rose Iscents (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Purple Rose Iscents comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Elegance |Inspiração Olfativa Idôle",
+          "brand": "Sacratu",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Sacratu Elegance |Inspiração Olfativa Idôle comprar",
+          "description": "Compartilha notas de equilibradas pela cintilante bergamota, uma pitada de pimenta rosa, a sensualidade do jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-elegance-inspiracao-olfativa-idole"
+        },
+        {
+          "name": "Nº 17 Flor Sensual",
+          "brand": "Victorio & Lucchino",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 240 (ref. BR)",
+          "searchQuery": "Victorio & Lucchino Nº 17 Flor Sensual comprar",
+          "description": "Compartilha notas de equilibradas pela cintilante bergamota, uma pitada de pimenta rosa, a sensualidade do jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "victorio-lucchino-n-17-flor-sensual"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Compartilha notas de uma pitada de pimenta rosa, a sensualidade do jasmim, com a doçura envolvente da baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-secret",
+    "name": "Secret",
+    "brand": "I-Scents",
+    "line": "Secret",
+    "imageUrl": "/images/perfumes/i-scents-secret.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e baunilha.",
+    "summary": "Secret, de I-Scents, apresenta construção familia olfativa: voltada ao público feminino. Abre com Pimenta rosa e Flor de Laranjeira, evolui com Café e Jasmim e firma base de Baunilha e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta rosa",
+        "Flor de Laranjeira",
+        "Pêra"
+      ],
+      "coracao": [
+        "Café",
+        "Jasmim",
+        "Amêndoa amarga",
+        "Alcaçuz"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Patchouli",
+        "Oriza",
+        "Cedro",
+        "Madeira de Cashmere"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Secret (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Secret comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tresor Midnight Rose",
+          "brand": "Lancôme",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 450 a R$ 590 (ref. BR)",
+          "searchQuery": "Lancôme Tresor Midnight Rose comprar",
+          "description": "Compartilha notas de Pimenta rosa, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-tresor-midnight-rose"
+        },
+        {
+          "name": "Black Opium",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (77%)",
+          "priceRange": "R$ 680 a R$ 860 (ref. BR)",
+          "searchQuery": "YSL Black Opium Eau de Parfum 90ml comprar",
+          "description": "Compartilha notas de Pimenta rosa, Flor de Laranjeira, Pêra na proposta âmbar baunilha gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "black-opium-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Compartilha notas de Pimenta rosa, Jasmim, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-secret-100m",
+    "name": "Secret - 100m",
+    "brand": "I-Scents",
+    "line": "Secret",
+    "imageUrl": "/images/perfumes/i-scents-secret-100m.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Doce",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e doce.",
+    "summary": "Secret - 100m, de I-Scents, apresenta construção amadeirado doce voltada ao público feminino. Abre com Lavanda selvagem e alecrim, evolui com Absinto e couro saffiano e firma base de Vetiver e patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "lavanda",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda selvagem",
+        "alecrim"
+      ],
+      "coracao": [
+        "Absinto",
+        "couro saffiano"
+      ],
+      "fundo": [
+        "Vetiver",
+        "patchouli",
+        "toque de couro rústico"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Secret - 100m (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 70 a R$ 120 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Secret - 100m comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tenerife",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Proposta amadeirado e doce semelhante (84%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro Tenerife comprar",
+          "description": "Compartilha notas de Lavanda selvagem, alecrim, patchouli na proposta amadeirado doce (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-tenerife"
+        },
+        {
+          "name": "Cosmic Intense",
+          "brand": "KYLIE JENNER",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (79%)",
+          "priceRange": "R$ 320 a R$ 410 (ref. BR)",
+          "searchQuery": "KYLIE JENNER Cosmic Intense comprar",
+          "description": "Compartilha notas de Lavanda selvagem, couro saffiano, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "kylie-jenner-cosmic-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lavanda Calm",
+          "brand": "WePink",
+          "similarityLabel": "Alternativa acessível (83% afim)",
+          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
+          "searchQuery": "WePink Lavanda Calm comprar",
+          "description": "Compartilha notas de Lavanda selvagem na proposta amadeirado doce (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-lavanda-calm"
+        }
+      ]
+    }
+  },
+  {
+    "id": "i-scents-touch-of-woman-la-rive",
+    "name": "Touch of Woman La Rive",
+    "brand": "I-Scents",
+    "line": "Touch",
+    "imageUrl": "/images/perfumes/i-scents-touch-of-woman-la-rive.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe I-Scents",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial I-Scents alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação I-Scents centrada nos acordes amadeirado e baunilha.",
+    "summary": "Touch of Woman La Rive, de I-Scents, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Pimenta rosa e Flor de Laranjeira, evolui com Jasmim e Regaliz e firma base de são: Cedro e Madeira de Caxemira.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta rosa",
+        "Flor de Laranjeira"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Regaliz"
+      ],
+      "fundo": [
+        "são: Cedro",
+        "Madeira de Caxemira",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "I-Scents Touch of Woman La Rive (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 90 a R$ 140 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "I-Scents Touch of Woman La Rive comprar",
+        "note": "Versão oficial EDP de I-Scents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Good Girl Glorious Gold",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 530 a R$ 690 (ref. BR)",
+          "searchQuery": "Carolina Herrera Good Girl Glorious Gold comprar",
+          "description": "Compartilha notas de Pimenta rosa, Flor de Laranjeira, Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "carolina-herrera-good-girl-glorious-gold"
+        },
+        {
+          "name": "IDOL LUMINOUS inspirado em Idôle Aura - LAN",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala IDOL LUMINOUS inspirado em Idôle Aura - LAN comprar",
+          "description": "Compartilha notas de Pimenta rosa, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-idol-luminous-inspirado-em-idole-aura-lan"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Pimenta rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  }
+]

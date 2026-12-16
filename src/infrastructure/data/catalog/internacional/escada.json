@@ -1,0 +1,2474 @@
+[
+  {
+    "id": "escada-brisa-cubana",
+    "name": "Brisa Cubana",
+    "brand": "Escada",
+    "line": "Brisa",
+    "imageUrl": "/images/perfumes/escada-brisa-cubana.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Floral branco",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta cítrico floral branco",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes cítrico e floral branco.",
+    "summary": "Brisa Cubana, de Escada, apresenta construção cítrico floral branco voltada ao público feminino. Abre com Lima e Mojito, evolui com The spirited essence of mojito e firma base de The soft e Lírio.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lima",
+        "Mojito"
+      ],
+      "coracao": [
+        "The spirited essence of mojito"
+      ],
+      "fundo": [
+        "The soft",
+        "Lírio",
+        "Adding a gentle",
+        "Lingering warmth that captivates"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Brisa Cubana (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Escada Brisa Cubana comprar",
+        "note": "Versão oficial EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Charlie Silver",
+          "brand": "Revlon",
+          "similarityLabel": "Proposta cítrico e floral branco semelhante (82%)",
+          "priceRange": "R$ 110 a R$ 170 (ref. BR)",
+          "searchQuery": "Revlon Charlie Silver comprar",
+          "description": "Compartilha notas de Lima, Lírio na proposta cítrico floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "revlon-charlie-silver"
+        },
+        {
+          "name": "Be My Wife",
+          "brand": "Franck Boclet",
+          "similarityLabel": "Proposta cítrico e floral branco semelhante (85%)",
+          "priceRange": "R$ 1.790 a R$ 2.240 (ref. BR)",
+          "searchQuery": "Franck Boclet Be My Wife comprar",
+          "description": "Compartilha notas de Lírio na proposta cítrico floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "franck-boclet-be-my-wife"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Pacific",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 161 a R$ 209 (ref. BR)",
+          "searchQuery": "Par Fun Pacific comprar",
+          "description": "Segue a mesma proposta cítrico floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-pacific"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-celebrate-now",
+    "name": "Celebrate Now",
+    "brand": "Escada",
+    "line": "Celebrate",
+    "imageUrl": "/images/perfumes/escada-celebrate-now.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Especiado",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta baunilha especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes baunilha e especiado.",
+    "summary": "Celebrate Now, de Escada, apresenta construção baunilha especiado voltada ao público feminino. Abre com Gengibre e Canela, evolui com Magnólia e Baunilha e firma base de Canela e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gengibre",
+        "Canela",
+        "Magnólia"
+      ],
+      "coracao": [
+        "Magnólia",
+        "Baunilha",
+        "Fava Tonka"
+      ],
+      "fundo": [
+        "Canela",
+        "Baunilha",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Celebrate Now (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Celebrate Now comprar",
+        "note": "Versão EDP de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Her Secret",
+          "brand": "Antonio Banderas",
+          "similarityLabel": "Alta afinidade baunilha e especiado (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Antonio Banderas Her Secret comprar",
+          "description": "Compartilha notas de Canela, Baunilha na proposta baunilha especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "antonio-banderas-her-secret"
+        },
+        {
+          "name": "Dolce Vita",
+          "brand": "Dior",
+          "similarityLabel": "Proposta baunilha e especiado semelhante (82%)",
+          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+          "searchQuery": "Dior Dolce Vita comprar",
+          "description": "Compartilha notas de Canela, Magnólia, Baunilha na proposta baunilha especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dior-dolce-vita"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CIV (Alien)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CIV (Alien) comprar",
+          "description": "Compartilha notas de Canela, Magnólia, Baunilha na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-civ-alien"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-cherry-in-the-air",
+    "name": "Cherry In The Air",
+    "brand": "Escada",
+    "line": "Cherry",
+    "imageUrl": "/images/perfumes/escada-cherry-in-the-air.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Doce",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta amadeirado doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes amadeirado e doce.",
+    "summary": "Cherry In The Air, de Escada, apresenta construção amadeirado doce voltada ao público feminino. Abre com Cereja e Cereja Ácida, evolui com Marshmallow e Sândalo e firma base de Cereja Ácida e Marshmallow.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cereja",
+        "Cereja Ácida",
+        "Marshmallow"
+      ],
+      "coracao": [
+        "Marshmallow",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Cereja Ácida",
+        "Marshmallow",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Cherry In The Air (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 340 a R$ 450 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Cherry In The Air comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Caju Eau de Parfum",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Proposta amadeirado e doce semelhante (78%)",
+          "priceRange": "R$ 245 a R$ 295",
+          "searchQuery": "L'Occitane au Bresil Caju Eau de Parfum comprar",
+          "description": "Compartilha notas de Cereja, Sândalo na proposta amadeirado frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "loccitane-br-caju-edp"
+        },
+        {
+          "name": "Paragon",
+          "brand": "Initio Parfums Privés",
+          "similarityLabel": "Proposta amadeirado e doce semelhante (79%)",
+          "priceRange": "R$ 2.050 a R$ 2.650 (ref. BR)",
+          "searchQuery": "Initio Parfums Prives Paragon comprar",
+          "description": "Compartilha notas de Sândalo na proposta amadeirado aromático palo santo ameixa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "initio-paragon"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Mix",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Mix comprar",
+          "description": "Segue a mesma proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mix"
+        },
+        {
+          "name": "Vintage Radio",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Vintage Radio comprar",
+          "description": "Compartilha notas de Sândalo na proposta amadeirado frutado ameixa palo santo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-vintage-radio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-cologne",
+    "name": "Cologne",
+    "brand": "Escada",
+    "line": "Cologne",
+    "imageUrl": "/images/perfumes/escada-cologne.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes amadeirado e cítrico.",
+    "summary": "Cologne, de Escada, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Laranja e Pêssego, evolui com Coco e Sândalo e firma base de Coco e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "coco",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Pêssego",
+        "Coco"
+      ],
+      "coracao": [
+        "Coco",
+        "Sândalo",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Coco",
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Cologne (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 290 a R$ 350 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Cologne comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Essencial Oud",
+          "brand": "Natura",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 255 a R$ 315 (ref. BR)",
+          "searchQuery": "Natura Essencial Oud comprar",
+          "description": "Compartilha notas de Coco, Sândalo na proposta amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "natura-essencial-oud"
+        },
+        {
+          "name": "Pour Homme",
+          "brand": "Salvatore Ferragamo",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Salvatore Ferragamo Pour Homme comprar",
+          "description": "Compartilha notas de Almíscar na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "salvatore-ferragamo-pour-homme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Supremacy Silver",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Afnan Supremacy Silver comprar",
+          "description": "Compartilha notas de Almíscar na proposta amadeirado floral almiscarado abacaxi (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-supremacy-silver"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-desire-me",
+    "name": "Desire Me",
+    "brand": "Escada",
+    "line": "Desire",
+    "imageUrl": "/images/perfumes/escada-desire-me.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Doce Floral branco",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta doce floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes doce e floral branco.",
+    "summary": "Desire Me, de Escada, apresenta construção doce floral branco voltada ao público feminino. Abre com Chocolate e Chocolate Amargo, evolui com Café e firma base de Chocolate e Chocolate Amargo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Chocolate",
+        "Chocolate Amargo",
+        "Café"
+      ],
+      "coracao": [
+        "Café"
+      ],
+      "fundo": [
+        "Chocolate",
+        "Chocolate Amargo",
+        "Café"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Desire Me (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Desire Me comprar",
+        "note": "Versão EDP de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Lady Million Lucky",
+          "brand": "Rabanne",
+          "similarityLabel": "Alta afinidade doce e floral branco (90%)",
+          "priceRange": "R$ 400 a R$ 470 (ref. BR)",
+          "searchQuery": "Rabanne Lady Million Lucky comprar",
+          "description": "Segue a mesma proposta doce floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rabanne-lady-million-lucky"
+        },
+        {
+          "name": "Red 2",
+          "brand": "Giorgio Beverly Hills",
+          "similarityLabel": "Alta afinidade doce e floral branco (90%)",
+          "priceRange": "R$ 170 a R$ 230 (ref. BR)",
+          "searchQuery": "Giorgio Beverly Hills Red 2 comprar",
+          "description": "Segue a mesma proposta doce floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "giorgio-beverly-hills-red-2"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aurora",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Aurora comprar",
+          "description": "Segue a mesma proposta floral frutado framboesa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-aurora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-especially",
+    "name": "Especially",
+    "brand": "Escada",
+    "line": "Especially",
+    "imageUrl": "/images/perfumes/escada-especially.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral branco Frutado",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta floral branco frutado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#D496AB",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes floral branco e frutado.",
+    "summary": "Especially, de Escada, apresenta construção floral branco frutado voltada ao público feminino. Abre com Pera e Rosa, evolui com Almíscar e Ambrette e firma base de Rosa e Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 78,
+      "verao": 70,
+      "outono": 76,
+      "dia": 62,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "aquático",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Rosa",
+        "Almíscar"
+      ],
+      "coracao": [
+        "Almíscar",
+        "Ambrette"
+      ],
+      "fundo": [
+        "Rosa",
+        "Almíscar",
+        "Ambrette"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Especially (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 290 a R$ 350 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Especially comprar",
+        "note": "Versão EDP de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Flor de Mandacaru",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "LOccitane au Bresil Flor de Mandacaru comprar",
+          "description": "Compartilha notas de Pera, Rosa, Almíscar na proposta floral aveludado fresco (Bruma Corporal (3 a 5%)).",
+          "linkedPerfumeId": "loccitane-flor-de-mandacaru"
+        },
+        {
+          "name": "Delina La Rosée Eau de Parfum",
+          "brand": "Parfums de Marly",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 1.990 a R$ 2.490 (ref. BR)",
+          "searchQuery": "Parfums de Marly Delina La Rosee Eau de Parfum comprar",
+          "description": "Compartilha notas de Pera, Rosa, Almíscar na proposta floral frutado aquático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "pdm-delina-la-rosee"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Elegance Eau de Parfum",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
+          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
+          "description": "Compartilha notas de Pera, Rosa, Almíscar na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-elegance-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-ibiza-hippie",
+    "name": "Ibiza Hippie",
+    "brand": "Escada",
+    "line": "Ibiza",
+    "imageUrl": "/images/perfumes/escada-ibiza-hippie.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Floral branco",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta âmbar floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes âmbar e floral branco.",
+    "summary": "Ibiza Hippie, de Escada, apresenta construção âmbar floral branco voltada ao público feminino. Abre com Pera e Frésia, evolui com Âmbar e firma base de Pera e Frésia.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "fresco",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Frésia",
+        "Âmbar"
+      ],
+      "coracao": [
+        "Âmbar"
+      ],
+      "fundo": [
+        "Pera",
+        "Frésia",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Ibiza Hippie (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Ibiza Hippie comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Cheirosa '76 Perfume Mist",
+          "brand": "Sol de Janeiro",
+          "similarityLabel": "Proposta âmbar e floral branco semelhante (78%)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
+          "searchQuery": "Sol de Janeiro Cheirosa '76 Perfume Mist comprar",
+          "description": "Compartilha notas de Pera, Âmbar na proposta floral âmbar jasmim noturno (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "sdj-cheirosa-76"
+        },
+        {
+          "name": "Love Lily Eau de Parfum",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e frutado semelhante (73%)",
+          "priceRange": "R$ 269 a R$ 319 (ref. BR)",
+          "searchQuery": "O Boticario Love Lily Eau de Parfum comprar",
+          "description": "Compartilha notas de Frésia, Âmbar na proposta floral rosa romântico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "love-lily-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Scentasy Noir de Peche",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 130 a R$ 180 (ref. BR)",
+          "searchQuery": "Armaf Scentasy Noir de Peche comprar",
+          "description": "Compartilha notas de Âmbar na proposta âmbar floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-scentasy-noir-de-peche"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-joyful",
+    "name": "Joyful",
+    "brand": "Escada",
+    "line": "Joyful",
+    "imageUrl": "/images/perfumes/escada-joyful.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Doce",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta cítrico doce",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes cítrico e doce.",
+    "summary": "Joyful, de Escada, apresenta construção cítrico doce voltada ao público feminino. Abre com Groselha Preta e Melão, evolui com Melão e Violeta e firma base de Peônia e Magnólia.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Preta",
+        "Melão",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Melão",
+        "Violeta",
+        "Folha de Violeta"
+      ],
+      "fundo": [
+        "Peônia",
+        "Magnólia",
+        "Mel"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Joyful (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 290 a R$ 350 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Joyful comprar",
+        "note": "Versão EDP de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Golden",
+          "brand": "Fiorucci",
+          "similarityLabel": "Alta afinidade cítrico e doce (92%)",
+          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
+          "searchQuery": "Fiorucci Golden comprar",
+          "description": "Compartilha notas de Mandarina, Mel na proposta cítrico floral branco (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-golden"
+        },
+        {
+          "name": "L'Eau d'Issey Pure Nectar de",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Proposta cítrico e doce semelhante (80%)",
+          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "searchQuery": "Issey Miyake L'Eau d'Issey Pure Nectar de comprar",
+          "description": "Compartilha notas de Peônia, Mel na proposta amadeirado cítrico (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "issey-miyake-l-eau-d-issey-pure-nectar-de"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Antiókia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Antiokia comprar",
+          "description": "Compartilha notas de Melão, Mandarina, Magnólia na proposta floral frutado luminoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-antiokia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-magnetism",
+    "name": "Magnetism",
+    "brand": "Escada",
+    "line": "Magnetism",
+    "imageUrl": "/images/perfumes/escada-magnetism.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes amadeirado e baunilha.",
+    "summary": "Magnetism, de Escada, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Abacaxi e Groselha Preta, evolui com Magnólia e Íris e firma base de Sândalo e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Abacaxi",
+        "Groselha Preta",
+        "Melão",
+        "Red berries"
+      ],
+      "coracao": [
+        "Magnólia",
+        "Íris",
+        "Green leaves",
+        "Frésia"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Âmbar",
+        "Patchouli",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Magnetism (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Magnetism comprar",
+        "note": "Versão EDP de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Desire",
+          "brand": "Dunhill",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "searchQuery": "Dunhill Desire comprar",
+          "description": "Compartilha notas de Frésia, Sândalo, Âmbar na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dunhill-desire"
+        },
+        {
+          "name": "Yara Candy",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Yara Candy comprar",
+          "description": "Compartilha notas de Groselha Preta, Sândalo, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-yara-candy"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Girl",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Girl comprar",
+          "description": "Compartilha notas de Magnólia, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-girl"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-marine-groove",
+    "name": "Marine Groove",
+    "brand": "Escada",
+    "line": "Marine",
+    "imageUrl": "/images/perfumes/escada-marine-groove.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral branco Frutado",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta floral branco frutado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#D496AB",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes floral branco e frutado.",
+    "summary": "Marine Groove, de Escada, apresenta construção floral branco frutado voltada ao público feminino. Abre com Maracujá e Jasmim, evolui com Peônia e Almíscar e firma base de Jasmim e Peônia.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 78,
+      "verao": 70,
+      "outono": 76,
+      "dia": 62,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Jasmim",
+        "Peônia"
+      ],
+      "coracao": [
+        "Peônia",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Jasmim",
+        "Peônia",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Marine Groove (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Marine Groove comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Love Lily Eau de Parfum",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade floral branco e frutado (88%)",
+          "priceRange": "R$ 269 a R$ 319 (ref. BR)",
+          "searchQuery": "O Boticario Love Lily Eau de Parfum comprar",
+          "description": "Compartilha notas de Jasmim, Peônia, Almíscar na proposta floral rosa romântico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "love-lily-edp"
+        },
+        {
+          "name": "J'Adore L'Absolu",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+          "searchQuery": "Dior J'Adore L'Absolu comprar",
+          "description": "Compartilha notas de Jasmim, Almíscar na proposta floral branco frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dior-j-adore-l-absolu"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Antiókia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Antiokia comprar",
+          "description": "Compartilha notas de Jasmim, Almíscar na proposta floral frutado luminoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-antiokia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-moon-sparkle",
+    "name": "Moon Sparkle",
+    "brand": "Escada",
+    "line": "Moon",
+    "imageUrl": "/images/perfumes/escada-moon-sparkle.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes amadeirado e cítrico.",
+    "summary": "Moon Sparkle, de Escada, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Gengibre e Mandarina, evolui com Vodka e Floral Notes e firma base de Cedro e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gengibre",
+        "Mandarina",
+        "Pimenta",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Vodka",
+        "Floral Notes",
+        "Violeta"
+      ],
+      "fundo": [
+        "Cedro",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Moon Sparkle (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Moon Sparkle comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Declaration Cologne",
+          "brand": "Cartier",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "Cartier Declaration Cologne comprar",
+          "description": "Compartilha notas de Gengibre, Mandarina, Bergamota na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "cartier-declaration-cologne"
+        },
+        {
+          "name": "Boss Selection",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Hugo Boss Boss Selection comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta, Vetiver na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "hugo-boss-boss-selection"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Kastler",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 161 a R$ 209 (ref. BR)",
+          "searchQuery": "Par Fun Kastler comprar",
+          "description": "Compartilha notas de Gengibre, Bergamota na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-kastler"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-ocean-lounge",
+    "name": "Ocean Lounge",
+    "brand": "Escada",
+    "line": "Ocean",
+    "imageUrl": "/images/perfumes/escada-ocean-lounge.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes baunilha e âmbar.",
+    "summary": "Ocean Lounge, de Escada, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Lichia e Ameixa, evolui com Violeta e Mimose blossom e firma base de Âmbar e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lichia",
+        "Ameixa",
+        "Pera",
+        "Morango"
+      ],
+      "coracao": [
+        "Violeta",
+        "Mimose blossom",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Baunilha",
+        "Chá"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Ocean Lounge (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 290 a R$ 350 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Ocean Lounge comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "360 Blue",
+          "brand": "Perry Ellis",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (73%)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
+          "searchQuery": "Perry Ellis 360 Blue comprar",
+          "description": "Compartilha notas de Violeta, Âmbar, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "perry-ellis-360-blue"
+        },
+        {
+          "name": "Fantasy Midnight",
+          "brand": "Britney Spears",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (85%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Britney Spears Fantasy Midnight comprar",
+          "description": "Compartilha notas de Ameixa, Âmbar, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "britney-spears-fantasy-midnight"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "My Duality",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 149 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes My Duality comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Âmbar na proposta oriental floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-my-duality"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-party-love",
+    "name": "Party Love",
+    "brand": "Escada",
+    "line": "Party",
+    "imageUrl": "/images/perfumes/escada-party-love.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Frutado",
+    "perfumer": "Nathalie Lorson",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta baunilha frutado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes baunilha e frutado.",
+    "summary": "Party Love, de Escada, apresenta construção baunilha frutado voltada ao público feminino. Abre com Cereja e Baunilha, evolui com Chantilly e firma base de Cupcake e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cereja",
+        "Baunilha",
+        "Chantilly"
+      ],
+      "coracao": [
+        "Chantilly"
+      ],
+      "fundo": [
+        "Cupcake",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Party Love (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Party Love comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Chaos French Avenue",
+          "brand": "French Avenue",
+          "similarityLabel": "Proposta baunilha e frutado semelhante (78%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "French Avenue Chaos French Avenue comprar",
+          "description": "Compartilha notas de Cereja, Baunilha na proposta amadeirado baunilha (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "french-avenue-chaos-french-avenue"
+        },
+        {
+          "name": "Flowerbomb Midnight",
+          "brand": "Viktor & Rolf",
+          "similarityLabel": "Proposta baunilha e frutado semelhante (79%)",
+          "priceRange": "R$ 650 a R$ 850 (ref. BR)",
+          "searchQuery": "Viktor & Rolf Flowerbomb Midnight comprar",
+          "description": "Compartilha notas de Baunilha na proposta baunilha floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "viktor-rolf-flowerbomb-midnight"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Idol",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
+          "searchQuery": "Par Fun Idol comprar",
+          "description": "Compartilha notas de Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-idol"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-party-love-limited-edition",
+    "name": "Party Love Limited Edition",
+    "brand": "Escada",
+    "line": "Party",
+    "imageUrl": "/images/perfumes/escada-party-love-limited-edition.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes baunilha e âmbar.",
+    "summary": "Party Love Limited Edition, de Escada, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Cereja e Fruity aroma, evolui com Chantilly e firma base de Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cereja",
+        "Fruity aroma"
+      ],
+      "coracao": [
+        "Chantilly"
+      ],
+      "fundo": [
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Party Love Limited Edition (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Escada Party Love Limited Edition comprar",
+        "note": "Versão oficial EDP de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "La Bomba",
+          "brand": "ch",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (83%)",
+          "priceRange": "R$ 700 a R$ 900 (ref. BR)",
+          "searchQuery": "ch La Bomba comprar",
+          "description": "Compartilha notas de Cereja, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ch-la-bomba"
+        },
+        {
+          "name": "Donna Born In Roma Extradose",
+          "brand": "Valentino",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (92%)",
+          "priceRange": "R$ 1.170 a R$ 1.460 (ref. BR)",
+          "searchQuery": "Valentino Donna Born In Roma Extradose comprar",
+          "description": "Compartilha notas de Baunilha na proposta baunilha âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "valentino-donna-born-in-roma-extradose"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Love Expresso",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 157 a R$ 203 (ref. BR)",
+          "searchQuery": "Par Fun Love Expresso comprar",
+          "description": "Compartilha notas de Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-love-expresso"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-rockin-n-rio",
+    "name": "Rockin N Rio",
+    "brand": "Escada",
+    "line": "Rockin",
+    "imageUrl": "/images/perfumes/escada-rockin-n-rio.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Frutado",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta amadeirado frutado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes amadeirado e frutado.",
+    "summary": "Rockin N Rio, de Escada, apresenta construção amadeirado frutado voltada ao público feminino. Abre com Tangerina e Maçã, evolui com Pêssego e Abacaxi e firma base de Pinho e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "coco",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Tangerina",
+        "Maçã",
+        "Pêssego"
+      ],
+      "coracao": [
+        "Pêssego",
+        "Abacaxi",
+        "Coco"
+      ],
+      "fundo": [
+        "Pinho",
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Rockin N Rio (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Rockin N Rio comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Nomade Absolu de",
+          "brand": "Chloé",
+          "similarityLabel": "Proposta amadeirado e frutado semelhante (81%)",
+          "priceRange": "R$ 460 a R$ 570 (ref. BR)",
+          "searchQuery": "Chloé Nomade Absolu de comprar",
+          "description": "Compartilha notas de Sândalo, Almíscar na proposta amadeirado frutado (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "chloe-nomade-absolu-de"
+        },
+        {
+          "name": "Tododia Manga Rosa e Água de Coco Body Splash",
+          "brand": "Natura",
+          "similarityLabel": "Proposta frutado e coco semelhante (75%)",
+          "priceRange": "R$ 69 a R$ 84 (ref. BR)",
+          "searchQuery": "Natura Tododia Manga Rosa e Agua de Coco Body Splash comprar",
+          "description": "Compartilha notas de Coco, Sândalo, Almíscar na proposta frutado tropical solar (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-tododia-manga-rosa-coco-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Perfume Nº XII",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Perfume Nº XII comprar",
+          "description": "Compartilha notas de Pêssego, Almíscar na proposta floral frutado amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-perfume-n-xii"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-sentiment",
+    "name": "Sentiment",
+    "brand": "Escada",
+    "line": "Sentiment",
+    "imageUrl": "/images/perfumes/escada-sentiment.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes amadeirado e cítrico.",
+    "summary": "Sentiment, de Escada, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Lima e Bagas de Zimbro, evolui com Noz-moscada e Pimenta Rosa e firma base de Sândalo e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lima",
+        "Bagas de Zimbro"
+      ],
+      "coracao": [
+        "Noz-moscada",
+        "Pimenta Rosa"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Vetiver",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Sentiment (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Sentiment comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Orange",
+          "brand": "Cuba",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 85 a R$ 145 (ref. BR)",
+          "searchQuery": "Cuba Orange comprar",
+          "description": "Compartilha notas de Sândalo, Cedro na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "cuba-orange"
+        },
+        {
+          "name": "Roses on Ice",
+          "brand": "By Kilian",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 1.250 a R$ 1.580 (ref. BR)",
+          "searchQuery": "By Kilian Roses on Ice comprar",
+          "description": "Compartilha notas de Lima, Bagas de Zimbro, Pimenta Rosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "by-kilian-roses-on-ice"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Last Man",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 150 a R$ 195 (ref. BR)",
+          "searchQuery": "Par Fun Last Man comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Vetiver, Cedro na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-last-man"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-sexy-graffiti",
+    "name": "Sexy Graffiti",
+    "brand": "Escada",
+    "line": "Sexy",
+    "imageUrl": "/images/perfumes/escada-sexy-graffiti.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes amadeirado e baunilha.",
+    "summary": "Sexy Graffiti, de Escada, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Lírio e Violeta, evolui com Peônia e Baunilha e firma base de Peônia e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lírio",
+        "Violeta",
+        "Peônia"
+      ],
+      "coracao": [
+        "Peônia",
+        "Baunilha",
+        "Madeira de Caxemira"
+      ],
+      "fundo": [
+        "Peônia",
+        "Baunilha",
+        "Madeira de Caxemira"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Sexy Graffiti (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Sexy Graffiti comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Love In Paris",
+          "brand": "Nina Ricci",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+          "searchQuery": "Nina Ricci Love In Paris comprar",
+          "description": "Compartilha notas de Violeta, Peônia, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nina-ricci-love-in-paris"
+        },
+        {
+          "name": "Emporio Armani Diamonds Intense",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (93%)",
+          "priceRange": "R$ 410 a R$ 540 (ref. BR)",
+          "searchQuery": "Giorgio Armani Emporio Armani Diamonds Intense comprar",
+          "description": "Compartilha notas de Lírio, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-emporio-armani-diamonds-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Rose Extra",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Rose Extra comprar",
+          "description": "Compartilha notas de Lírio, Peônia, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-rose-extra"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-sexy-graffiti-limited-edition",
+    "name": "Sexy Graffiti (Limited Edition)",
+    "brand": "Escada",
+    "line": "Sexy",
+    "imageUrl": "/images/perfumes/escada-sexy-graffiti-limited-edition.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes amadeirado e baunilha.",
+    "summary": "Sexy Graffiti (Limited Edition), de Escada, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Lírio e Violeta, evolui com Peônia e Baunilha e firma base de Peônia e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lírio",
+        "Violeta",
+        "Peônia"
+      ],
+      "coracao": [
+        "Peônia",
+        "Baunilha",
+        "Madeira de Caxemira"
+      ],
+      "fundo": [
+        "Peônia",
+        "Baunilha",
+        "Madeira de Caxemira"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Sexy Graffiti (Limited Edition) (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 290 a R$ 350 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Sexy Graffiti (Limited Edition) comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Emporio Armani Diamonds Intense",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (93%)",
+          "priceRange": "R$ 410 a R$ 540 (ref. BR)",
+          "searchQuery": "Giorgio Armani Emporio Armani Diamonds Intense comprar",
+          "description": "Compartilha notas de Lírio, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-emporio-armani-diamonds-intense"
+        },
+        {
+          "name": "Biblotheque",
+          "brand": "Byredo",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (86%)",
+          "priceRange": "R$ 1.680 a R$ 2.170 (ref. BR)",
+          "searchQuery": "Byredo Biblotheque comprar",
+          "description": "Compartilha notas de Violeta, Peônia, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "byredo-biblotheque"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-sunset-heat",
+    "name": "Sunset Heat",
+    "brand": "Escada",
+    "line": "Sunset",
+    "imageUrl": "/images/perfumes/escada-sunset-heat.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Jean-Louis Grauby",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes amadeirado e âmbar.",
+    "summary": "Sunset Heat, de Escada, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Carambola (Star Fruit) e Toranja, evolui com Green Leaves e Hibiscus e firma base de Almíscar e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "lavanda",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Carambola (Star Fruit)",
+        "Toranja",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Green Leaves",
+        "Hibiscus",
+        "Lavanda"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Sunset Heat (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 650 a R$ 850 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Sunset Heat comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Forever Sailing",
+          "brand": "Moschino",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Moschino Forever Sailing comprar",
+          "description": "Compartilha notas de Toranja, Limão Siciliano, Lavanda na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "moschino-forever-sailing"
+        },
+        {
+          "name": "Wall Street",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.570 (ref. BR)",
+          "searchQuery": "Bond No. 9 Wall Street comprar",
+          "description": "Compartilha notas de Limão Siciliano, Lavanda, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-wall-street"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Toranja, Lavanda, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        },
+        {
+          "name": "Instinct",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Sacratu Instinct comprar",
+          "description": "Compartilha notas de Limão Siciliano, Almíscar na proposta chipre frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-instinct"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-taj-sunset",
+    "name": "Taj Sunset",
+    "brand": "Escada",
+    "line": "Taj",
+    "imageUrl": "/images/perfumes/escada-taj-sunset.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes amadeirado e cítrico.",
+    "summary": "Taj Sunset, de Escada, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Laranja e Laranja Sanguínea, evolui com Maçã e Framboesa e firma base de Coco e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aquático",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Laranja Sanguínea",
+        "Maçã"
+      ],
+      "coracao": [
+        "Maçã",
+        "Framboesa",
+        "Manga"
+      ],
+      "fundo": [
+        "Coco",
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Taj Sunset (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 290 a R$ 350 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Taj Sunset comprar",
+        "note": "Versão EDT de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Blossom",
+          "brand": "Jimmy Choo",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
+          "priceRange": "R$ 310 a R$ 410 (ref. BR)",
+          "searchQuery": "Jimmy Choo Blossom comprar",
+          "description": "Compartilha notas de Framboesa, Sândalo, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jimmy-choo-blossom"
+        },
+        {
+          "name": "Dolce Shine",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 320 a R$ 420 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana Dolce Shine comprar",
+          "description": "Compartilha notas de Manga, Sândalo, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dolce-gabbana-dolce-shine"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Maçã, Framboesa, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "escada-yum-me-sunny",
+    "name": "Yum Me Sunny",
+    "brand": "Escada",
+    "line": "Yum",
+    "imageUrl": "/images/perfumes/escada-yum-me-sunny.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Alemanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Doce Floral branco",
+    "perfumer": "Equipe Escada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Escada alinhado à proposta doce floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Escada centrada nos acordes doce e floral branco.",
+    "summary": "Yum Me Sunny, de Escada, apresenta construção doce floral branco voltada ao público feminino. Abre com Maracujá e Coco, evolui com Ylang-Ylang e firma base de Maracujá e Coco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "coco",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Coco",
+        "Ylang-Ylang"
+      ],
+      "coracao": [
+        "Ylang-Ylang"
+      ],
+      "fundo": [
+        "Maracujá",
+        "Coco",
+        "Ylang-Ylang"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Escada Yum Me Sunny (100ml)",
+        "brand": "Escada",
+        "priceRange": "R$ 470 a R$ 620 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Escada Yum Me Sunny comprar",
+        "note": "Versão EDP de Escada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Yara Tous (Laranja) Eau de Parfum",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Proposta doce e floral branco semelhante (84%)",
+          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Yara Tous (Laranja) Eau de Parfum comprar",
+          "description": "Compartilha notas de Maracujá, Coco na proposta floral frutado tropical manga coco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-yara-tous"
+        },
+        {
+          "name": "Wild Orchid",
+          "brand": "Beyoncé",
+          "similarityLabel": "Alta afinidade doce e floral branco (92%)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
+          "searchQuery": "Beyoncé Wild Orchid comprar",
+          "description": "Compartilha notas de Coco na proposta doce floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "beyonce-wild-orchid"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Di Ador Joy",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
+          "searchQuery": "Par Fun Di Ador Joy comprar",
+          "description": "Segue a mesma proposta floral branco frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-di-ador-joy"
+        },
+        {
+          "name": "Pear Potion Emir Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Paris Corner Pear Potion Emir Paris Corner comprar",
+          "description": "Segue a mesma proposta doce floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-pear-potion-emir-paris-corner"
+        }
+      ]
+    }
+  }
+]

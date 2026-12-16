@@ -1,0 +1,2268 @@
+[
+  {
+    "id": "estee-lauder-beautiful",
+    "name": "Beautiful",
+    "brand": "Estée Lauder",
+    "line": "Beautiful",
+    "imageUrl": "/images/perfumes/estee-lauder-beautiful.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Floral branco",
+    "perfumer": "Estee Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta cítrico floral branco",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes cítrico e floral branco.",
+    "summary": "Beautiful, de Estée Lauder, apresenta construção cítrico floral branco voltada ao público feminino. Abre com Pêssego e Ameixa, evolui com Melão e Rosa e firma base de Melão e Rosa.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "fresco",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pêssego",
+        "Ameixa",
+        "Melão"
+      ],
+      "coracao": [
+        "Melão",
+        "Rosa",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Melão",
+        "Rosa",
+        "Jasmim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Beautiful (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Beautiful comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Love Story Eau de Parfum",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (97%)",
+          "priceRange": "R$ 540 a R$ 740 (ref. BR)",
+          "searchQuery": "Chloe Love Story Eau de Parfum comprar",
+          "description": "Compartilha notas de Pêssego, Rosa, Jasmim na proposta floral branco néroli jasmim (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-love-story-edp"
+        },
+        {
+          "name": "Amaú",
+          "brand": "Avatim",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (89%)",
+          "priceRange": "R$ 149 a R$ 189 (ref. BR)",
+          "searchQuery": "Avatim Amau Relicario 100ml comprar",
+          "description": "Compartilha notas de Pêssego, Jasmim na proposta floral frutal (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "avatim-amau"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Antiókia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Antiokia comprar",
+          "description": "Compartilha notas de Pêssego, Melão, Rosa na proposta floral frutado luminoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-antiokia"
+        },
+        {
+          "name": "OMNI AMY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala OMNI AMY comprar",
+          "description": "Compartilha notas de Rosa, Jasmim na proposta cítrico especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-omni-amy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-beautiful-belle",
+    "name": "Beautiful Belle",
+    "brand": "Estée Lauder",
+    "line": "Beautiful",
+    "imageUrl": "/images/perfumes/estee-lauder-beautiful-belle.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Cítrico",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta âmbar cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes âmbar e cítrico.",
+    "summary": "Beautiful Belle, de Estée Lauder, apresenta construção âmbar cítrico voltada ao público feminino. Abre com Mimosa e Lichia, evolui com Tuberosa e Gardênia e firma base de Marzipan e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mimosa",
+        "Lichia",
+        "Rosa"
+      ],
+      "coracao": [
+        "Tuberosa",
+        "Gardênia",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Marzipan",
+        "Almíscar",
+        "Ambroxan",
+        "Íris"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Beautiful Belle (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Beautiful Belle comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hugo Xx",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Alta afinidade âmbar e cítrico (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Hugo Boss Hugo Xx comprar",
+          "description": "Compartilha notas de Lichia, Rosa, Almíscar na proposta âmbar cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "hugo-boss-hugo-xx"
+        },
+        {
+          "name": "Sunkissed Glow",
+          "brand": "Jennifer Lopez",
+          "similarityLabel": "Alta afinidade âmbar e cítrico (97%)",
+          "priceRange": "R$ 470 a R$ 620 (ref. BR)",
+          "searchQuery": "Jennifer Lopez Sunkissed Glow comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Almíscar na proposta âmbar cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "jennifer-lopez-sunkissed-glow"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Rosa, Flor de Laranjeira, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "Miss Vallerie",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Azza Parfums Miss Vallerie comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Almíscar, Ambroxan na proposta floral frutado almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-miss-vallerie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-beyond-paradise",
+    "name": "Beyond Paradise",
+    "brand": "Estée Lauder",
+    "line": "Beyond",
+    "imageUrl": "/images/perfumes/estee-lauder-beyond-paradise.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Doce",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta cítrico doce",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes cítrico e doce.",
+    "summary": "Beyond Paradise, de Estée Lauder, apresenta construção cítrico doce voltada ao público feminino. Abre com Eden's Mist e Blue Hyacinth, evolui com Orquídea e Crepe Jasmin e firma base de Ameixa e Ambrette.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Eden's Mist",
+        "Blue Hyacinth",
+        "Laranja",
+        "Jabuticaba Fruit"
+      ],
+      "coracao": [
+        "Orquídea",
+        "Crepe Jasmin",
+        "Mahonia Japonica",
+        "Mel"
+      ],
+      "fundo": [
+        "Ameixa",
+        "Ambrette",
+        "Zebrano Wood",
+        "Golden Melaleuca Bark"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Beyond Paradise (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Beyond Paradise comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Shi",
+          "brand": "Alfred Sung",
+          "similarityLabel": "Alta afinidade cítrico e doce (92%)",
+          "priceRange": "R$ 170 a R$ 230 (ref. BR)",
+          "searchQuery": "Alfred Sung Shi comprar",
+          "description": "Compartilha notas de Laranja na proposta cítrico doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "alfred-sung-shi"
+        },
+        {
+          "name": "Alien Pulp",
+          "brand": "Mugler",
+          "similarityLabel": "Alta afinidade cítrico e doce (89%)",
+          "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+          "searchQuery": "Mugler Alien Pulp comprar",
+          "description": "Compartilha notas de Laranja na proposta cítrico doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-alien-pulp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Antiókia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Antiokia comprar",
+          "description": "Compartilha notas de Orquídea na proposta floral frutado luminoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-antiokia"
+        },
+        {
+          "name": "XV (Erba Pura)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XV (Erba Pura) comprar",
+          "description": "Compartilha notas de Laranja na proposta oriental frutado almíscar baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xv-erba-pura"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-cinnabar",
+    "name": "Cinnabar",
+    "brand": "Estée Lauder",
+    "line": "Cinnabar",
+    "imageUrl": "/images/perfumes/estee-lauder-cinnabar.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e baunilha.",
+    "summary": "Cinnabar, de Estée Lauder, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Spices e Pêssego, evolui com Carnation e Canela e firma base de Tolu balsam e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Spices",
+        "Pêssego",
+        "Cravo",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Carnation",
+        "Canela",
+        "Jasmim",
+        "Ylang-Ylang"
+      ],
+      "fundo": [
+        "Tolu balsam",
+        "Sândalo",
+        "Âmbar",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Cinnabar (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Cinnabar comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Al Oud Amethyst Lattafa",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+        },
+        {
+          "name": "Cashmere Mist",
+          "brand": "DKNY",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "searchQuery": "DKNY Cashmere Mist comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Ylang-Ylang na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dkny-cashmere-mist"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Brooch",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 280 a R$ 370 (ref. BR)",
+          "searchQuery": "Paris Corner Brooch comprar",
+          "description": "Compartilha notas de Pêssego, Canela, Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-brooch"
+        },
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Bergamota na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-dazzling-silver",
+    "name": "Dazzling Silver",
+    "brand": "Estée Lauder",
+    "line": "Dazzling",
+    "imageUrl": "/images/perfumes/estee-lauder-dazzling-silver.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e baunilha.",
+    "summary": "Dazzling Silver, de Estée Lauder, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Rosa e Lírio, evolui com Magnólia e Orquídea e firma base de Magnólia e Lírio.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Lírio",
+        "Magnólia"
+      ],
+      "coracao": [
+        "Magnólia",
+        "Orquídea",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Magnólia",
+        "Lírio",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Dazzling Silver (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Dazzling Silver comprar",
+        "note": "Versão EDT de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Intense",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (88%)",
+          "priceRange": "R$ 390 a R$ 510 (ref. BR)",
+          "searchQuery": "Chloé Intense comprar",
+          "description": "Compartilha notas de Rosa, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-intense"
+        },
+        {
+          "name": "Pure DKNY Drop of Vanilla",
+          "brand": "DKNY",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (87%)",
+          "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+          "searchQuery": "DKNY Pure DKNY Drop of Vanilla comprar",
+          "description": "Compartilha notas de Rosa, Orquídea, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dkny-pure-dkny-drop-of-vanilla"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "Juicy Melange Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
+          "description": "Compartilha notas de Lírio, Orquídea, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-eau-de-private-collection",
+    "name": "Eau de Private Collection",
+    "brand": "Estée Lauder",
+    "line": "Eau",
+    "imageUrl": "/images/perfumes/estee-lauder-eau-de-private-collection.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e âmbar.",
+    "summary": "Eau de Private Collection, de Estée Lauder, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Laranja e Rosa, evolui com Jasmim e Flor de Laranjeira e firma base de Sândalo e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Rosa",
+        "Jasmim"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Flor de Laranjeira",
+        "Heliotrópio"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Eau de Private Collection (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Eau de Private Collection comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Narciso Cristal",
+          "brand": "Narciso Rodriguez",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 390 a R$ 510 (ref. BR)",
+          "searchQuery": "Narciso Rodriguez Narciso Cristal comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Flor de Laranjeira na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "narciso-rodriguez-narciso-cristal"
+        },
+        {
+          "name": "Live In Love",
+          "brand": "Oscar de la Renta",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Oscar de la Renta Live In Love comprar",
+          "description": "Compartilha notas de Laranja, Rosa, Jasmim na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "oscar-de-la-renta-live-in-love"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Flor de Laranjeira na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Jasmim, Flor de Laranjeira, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-estee",
+    "name": "Estee",
+    "brand": "Estée Lauder",
+    "line": "Estee",
+    "imageUrl": "/images/perfumes/estee-lauder-estee.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Floral branco",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e floral branco.",
+    "summary": "Estee, de Estée Lauder, apresenta construção amadeirado floral branco voltada ao público feminino. Abre com Coentro e Rosa, evolui com Jasmim e firma base de Coentro e Rosa.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Coentro",
+        "Rosa",
+        "Jasmim"
+      ],
+      "coracao": [
+        "Jasmim"
+      ],
+      "fundo": [
+        "Coentro",
+        "Rosa",
+        "Jasmim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Estee (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Estee comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Flower Market",
+          "brand": "Maison Margiela",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (97%)",
+          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
+          "searchQuery": "Maison Margiela Flower Market comprar",
+          "description": "Compartilha notas de Rosa, Jasmim na proposta amadeirado floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "maison-margiela-flower-market"
+        },
+        {
+          "name": "Accordes Desodorante Colônia",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (90%)",
+          "priceRange": "R$ 175 a R$ 205",
+          "searchQuery": "O Boticario Accordes Desodorante Colonia comprar",
+          "description": "Compartilha notas de Rosa, Jasmim na proposta floral amadeirado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-accordes-classico"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Elena",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Elena comprar",
+          "description": "Compartilha notas de Rosa na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-elena"
+        },
+        {
+          "name": "Perfume Nº XII",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Perfume Nº XII comprar",
+          "description": "Compartilha notas de Rosa na proposta floral frutado amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-perfume-n-xii"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-knowing",
+    "name": "Knowing",
+    "brand": "Estée Lauder",
+    "line": "Knowing",
+    "imageUrl": "/images/perfumes/estee-lauder-knowing.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Doce",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e doce.",
+    "summary": "Knowing, de Estée Lauder, apresenta construção amadeirado doce voltada ao público feminino. Abre com Cravo e Ameixa, evolui com Melão e Rosa e firma base de Musgo de Carvalho e Musgo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cravo",
+        "Ameixa",
+        "Melão"
+      ],
+      "coracao": [
+        "Melão",
+        "Rosa",
+        "Tuberosa"
+      ],
+      "fundo": [
+        "Musgo de Carvalho",
+        "Musgo",
+        "Rum"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Knowing (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Knowing comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Radiance",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade amadeirado e doce (97%)",
+          "priceRange": "R$ 130 a R$ 160 (ref. BR)",
+          "searchQuery": "Jequiti Radiance comprar",
+          "description": "Compartilha notas de Rosa na proposta floral branco amadeirado (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-radiance"
+        },
+        {
+          "name": "Scandal Absolu",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta amadeirado e floral branco semelhante (77%)",
+          "priceRange": "R$ 660 a R$ 870 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Scandal Absolu comprar",
+          "description": "Compartilha notas de Rosa, Tuberosa na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jean-paul-gaultier-scandal-absolu"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Rosa na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        },
+        {
+          "name": "Afriq",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Afriq comprar",
+          "description": "Compartilha notas de Rosa na proposta oriental amadeirado vetiver cravo-de-defunto (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-afriq"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-modern-muse",
+    "name": "Modern Muse",
+    "brand": "Estée Lauder",
+    "line": "Modern",
+    "imageUrl": "/images/perfumes/estee-lauder-modern-muse.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e baunilha.",
+    "summary": "Modern Muse, de Estée Lauder, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Mandarina e Rosa, evolui com Jasmim e Tuberosa e firma base de Patchouli e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Rosa",
+        "Jasmim"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Tuberosa",
+        "Lírio"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Modern Muse (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Modern Muse comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Angeline",
+          "brand": "LAB 8",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Angeline comprar",
+          "description": "Compartilha notas de Mandarina, Rosa, Jasmim na proposta âmbar baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-angeline"
+        },
+        {
+          "name": "Glow",
+          "brand": "Jennifer Lopez",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Jennifer Lopez Glow comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Âmbar na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "jennifer-lopez-glow"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Tuberosa na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "Club de Nuit Intenso Fuego",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 390 a R$ 510 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Intenso Fuego comprar",
+          "description": "Compartilha notas de Mandarina, Rosa, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-intenso-fuego"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-modern-muse-le-rouge",
+    "name": "Modern Muse Le Rouge",
+    "brand": "Estée Lauder",
+    "line": "Modern",
+    "imageUrl": "/images/perfumes/estee-lauder-modern-muse-le-rouge.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e baunilha.",
+    "summary": "Modern Muse Le Rouge, de Estée Lauder, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Groselha Vermelha e Framboesa, evolui com Rosa Búlgara e Rosa de Maio e firma base de Patchouli e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Vermelha",
+        "Framboesa",
+        "Pimenta Rosa",
+        "Açafrão"
+      ],
+      "coracao": [
+        "Rosa Búlgara",
+        "Rosa de Maio",
+        "Jasmim",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Vetiver",
+        "Baunilha de Madagascar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Modern Muse Le Rouge (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 420 a R$ 490 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Modern Muse Le Rouge comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "La Belle Flower Edition JPG",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (90%)",
+          "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier La Belle Flower Edition JPG comprar",
+          "description": "Compartilha notas de Jasmim, Magnólia, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jean-paul-gaultier-la-belle-flower-edition-jpg"
+        },
+        {
+          "name": "Black XS Paco Rabanne",
+          "brand": "Rabanne",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 320 a R$ 420 (ref. BR)",
+          "searchQuery": "Rabanne Black XS Paco Rabanne comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Patchouli, Baunilha de Madagascar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rabanne-black-xs-paco-rabanne"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Jasmim, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
+        },
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Jasmim, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-pleasures",
+    "name": "Pleasures",
+    "brand": "Estée Lauder",
+    "line": "Pleasures",
+    "imageUrl": "/images/perfumes/estee-lauder-pleasures.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Floral branco",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e floral branco.",
+    "summary": "Pleasures, de Estée Lauder, apresenta construção amadeirado floral branco voltada ao público feminino. Abre com Rosa e Lírio, evolui com Violeta e Sândalo e firma base de Lírio e Violeta.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "atalcado",
+        "pct": 72
+      },
+      {
+        "name": "fresco",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Lírio",
+        "Violeta"
+      ],
+      "coracao": [
+        "Violeta",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Lírio",
+        "Violeta",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Pleasures (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Pleasures comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Eternity Eau de Parfum Feminino",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (89%)",
+          "priceRange": "R$ 390 a R$ 540 (ref. BR)",
+          "searchQuery": "Calvin Klein Eternity Eau de Parfum Feminino comprar",
+          "description": "Compartilha notas de Rosa, Lírio, Violeta na proposta floral branco clássico limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ck-eternity-fem-edp"
+        },
+        {
+          "name": "Essencial Clássico Feminino Deo Parfum",
+          "brand": "Natura",
+          "similarityLabel": "Proposta amadeirado e floral branco semelhante (79%)",
+          "priceRange": "R$ 239 a R$ 279 (ref. BR)",
+          "searchQuery": "Natura Essencial Classico Feminino Deo Parfum comprar",
+          "description": "Compartilha notas de Rosa, Lírio, Violeta na proposta floral branco intenso jasmim violeta (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "essencial-classico-fem"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Belle Femme",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Belle Femme comprar",
+          "description": "Compartilha notas de Rosa, Sândalo na proposta floral almíscar amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-belle-femme"
+        },
+        {
+          "name": "Elena",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Elena comprar",
+          "description": "Compartilha notas de Rosa na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-elena"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-pleasures-intense",
+    "name": "Pleasures Intense",
+    "brand": "Estée Lauder",
+    "line": "Pleasures",
+    "imageUrl": "/images/perfumes/estee-lauder-pleasures-intense.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes baunilha e âmbar.",
+    "summary": "Pleasures Intense, de Estée Lauder, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Peônia e Groselha Preta, evolui com Lírio e Tiare flower e firma base de Maple e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Peônia",
+        "Groselha Preta",
+        "Ylang-Ylang",
+        "Lírio"
+      ],
+      "coracao": [
+        "Lírio",
+        "Tiare flower",
+        "Jasmim",
+        "Rosa"
+      ],
+      "fundo": [
+        "Maple",
+        "Baunilha",
+        "Styrax",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Pleasures Intense (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Pleasures Intense comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "360 Blue",
+          "brand": "Perry Ellis",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (90%)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
+          "searchQuery": "Perry Ellis 360 Blue comprar",
+          "description": "Compartilha notas de Peônia, Lírio, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "perry-ellis-360-blue"
+        },
+        {
+          "name": "The Coveted Duchess Rose",
+          "brand": "Penhaligon's",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (81%)",
+          "priceRange": "R$ 3.040 a R$ 3.940 (ref. BR)",
+          "searchQuery": "Penhaligon's The Coveted Duchess Rose comprar",
+          "description": "Compartilha notas de Rosa, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "penhaligon-s-the-coveted-duchess-rose"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "BORN INTENSE",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala BORN INTENSE comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Benjoim na proposta oriental floral baunilha bourbon (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-born-intense"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Jasmim, Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-sensuous",
+    "name": "Sensuous",
+    "brand": "Estée Lauder",
+    "line": "Sensuous",
+    "imageUrl": "/images/perfumes/estee-lauder-sensuous.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e âmbar.",
+    "summary": "Sensuous, de Estée Lauder, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Mandarina e Pimenta Preta, evolui com Pimenta e Jasmim e firma base de Mel e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Pimenta Preta",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Jasmim",
+        "Lírio"
+      ],
+      "fundo": [
+        "Mel",
+        "Sândalo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Sensuous (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Sensuous comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Illicit",
+          "brand": "Jimmy Choo",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Jimmy Choo Illicit comprar",
+          "description": "Compartilha notas de Jasmim, Mel, Sândalo na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jimmy-choo-illicit"
+        },
+        {
+          "name": "Eau Parfume Eau The Vert",
+          "brand": "Bvlgari",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
+          "priceRange": "R$ 450 a R$ 510 (ref. BR)",
+          "searchQuery": "Bvlgari Eau Parfume Eau The Vert comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Lírio na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bvlgari-eau-parfume-eau-the-vert"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XLVII (Baccarat Rouge)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLVII (Baccarat Rouge) comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar floral amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xlvii-baccarat-rouge"
+        },
+        {
+          "name": "FRAICHY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala FRAICHY comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Âmbar na proposta chipre amadeirado cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-fraichy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-sensuous-nude",
+    "name": "Sensuous Nude",
+    "brand": "Estée Lauder",
+    "line": "Sensuous",
+    "imageUrl": "/images/perfumes/estee-lauder-sensuous-nude.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e baunilha.",
+    "summary": "Sensuous Nude, de Estée Lauder, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Bergamota e Mandarina, evolui com Pimenta Rosa e Pimenta e firma base de Notas Amadeiradas e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Mandarina",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Pimenta Rosa",
+        "Pimenta",
+        "Coco"
+      ],
+      "fundo": [
+        "Notas Amadeiradas",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Sensuous Nude (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Sensuous Nude comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "FiDi",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.400 a R$ 1.460 (ref. BR)",
+          "searchQuery": "Bond No. 9 FiDi comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-fidi"
+        },
+        {
+          "name": "Instant Crush Intense",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 740 a R$ 970 (ref. BR)",
+          "searchQuery": "Mancera Instant Crush Intense comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-instant-crush-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Moiselle",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Moiselle comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Âmbar, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-moiselle"
+        },
+        {
+          "name": "Club de Nuit Intenso Fuego",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 390 a R$ 510 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Intenso Fuego comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-intenso-fuego"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-spell-bound",
+    "name": "Spell Bound",
+    "brand": "Estée Lauder",
+    "line": "Spell",
+    "imageUrl": "/images/perfumes/estee-lauder-spell-bound.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e baunilha.",
+    "summary": "Spell Bound, de Estée Lauder, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Laranja e Cardamomo, evolui com Rosa e Flor de Laranjeira e firma base de Sândalo e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Cardamomo",
+        "Rosa"
+      ],
+      "coracao": [
+        "Rosa",
+        "Flor de Laranjeira",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Vetiver",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Spell Bound (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Spell Bound comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Sparkling Blush",
+          "brand": "Michael Kors",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 430 a R$ 570 (ref. BR)",
+          "searchQuery": "Michael Kors Sparkling Blush comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "michael-kors-sparkling-blush"
+        },
+        {
+          "name": "Femme",
+          "brand": "Vince Camuto",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Vince Camuto Femme comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Vetiver na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vince-camuto-femme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Rosa, Flor de Laranjeira, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-tuscany-per-donna",
+    "name": "Tuscany Per Donna",
+    "brand": "Estée Lauder",
+    "line": "Tuscany",
+    "imageUrl": "/images/perfumes/estee-lauder-tuscany-per-donna.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e baunilha.",
+    "summary": "Tuscany Per Donna, de Estée Lauder, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Rosa e Citrus, evolui com Peônia e Baunilha e firma base de Mel e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Citrus",
+        "Mediterranean herbs"
+      ],
+      "coracao": [
+        "Peônia",
+        "Baunilha",
+        "Mel"
+      ],
+      "fundo": [
+        "Mel",
+        "Sândalo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Tuscany Per Donna (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Tuscany Per Donna comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Glow",
+          "brand": "Jennifer Lopez",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Jennifer Lopez Glow comprar",
+          "description": "Compartilha notas de Rosa, Sândalo, Âmbar na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "jennifer-lopez-glow"
+        },
+        {
+          "name": "Angeline",
+          "brand": "LAB 8",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Angeline comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Mel na proposta âmbar baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-angeline"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Rosa, Peônia, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Âmbar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-white-linen",
+    "name": "White Linen",
+    "brand": "Estée Lauder",
+    "line": "White",
+    "imageUrl": "/images/perfumes/estee-lauder-white-linen.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Floral branco",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta amadeirado floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes amadeirado e floral branco.",
+    "summary": "White Linen, de Estée Lauder, apresenta construção amadeirado floral branco voltada ao público feminino. Abre com Rosa e Jasmim, evolui com Íris e Violeta e firma base de Vetiver e Musgo de Carvalho.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "atalcado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Jasmim",
+        "Íris"
+      ],
+      "coracao": [
+        "Íris",
+        "Violeta",
+        "Vetiver"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Musgo de Carvalho",
+        "Musgo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder White Linen (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder White Linen comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Irresistible Givenchy Rose Velvet",
+          "brand": "Givenchy",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (97%)",
+          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
+          "searchQuery": "Givenchy Irresistible Givenchy Rose Velvet comprar",
+          "description": "Compartilha notas de Rosa, Íris na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "givenchy-irresistible-givenchy-rose-velvet"
+        },
+        {
+          "name": "No 5 Eau de Cologne",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta amadeirado e floral branco semelhante (80%)",
+          "priceRange": "R$ 740 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Chanel No 5 Eau de Cologne comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Íris na proposta floral aldeídico (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "chanel-chanel-no-5-eau-de-cologne"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Puissant",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Sacratu Puissant comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Íris na proposta chipre floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-puissant"
+        },
+        {
+          "name": "Elena",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Elena comprar",
+          "description": "Compartilha notas de Rosa, Vetiver na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-elena"
+        }
+      ]
+    }
+  },
+  {
+    "id": "estee-lauder-youth-dew",
+    "name": "Youth Dew",
+    "brand": "Estée Lauder",
+    "line": "Youth",
+    "imageUrl": "/images/perfumes/estee-lauder-youth-dew.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Especiado",
+    "perfumer": "Equipe Estée Lauder",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Estée Lauder alinhado à proposta cítrico especiado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Estée Lauder centrada nos acordes cítrico e especiado.",
+    "summary": "Youth Dew, de Estée Lauder, apresenta construção cítrico especiado voltada ao público feminino. Abre com Bergamota e Laranja, evolui com Canela e Cravo e firma base de Cravo e Pêssego.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Laranja",
+        "Canela"
+      ],
+      "coracao": [
+        "Canela",
+        "Cravo",
+        "Pêssego"
+      ],
+      "fundo": [
+        "Cravo",
+        "Pêssego",
+        "Lavanda"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Estée Lauder Youth Dew (100ml)",
+        "brand": "Estée Lauder",
+        "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Estée Lauder Youth Dew comprar",
+        "note": "Versão EDP de Estée Lauder comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Club De Nuit Urban",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (87%)",
+          "priceRange": "R$ 200 a R$ 260 (ref. BR)",
+          "searchQuery": "Armaf Club De Nuit Urban comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-urban"
+        },
+        {
+          "name": "9 AM For Women",
+          "brand": "Afnan",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (76%)",
+          "priceRange": "R$ 199 a R$ 269 (ref. BR)",
+          "searchQuery": "Afnan 9 AM For Women comprar",
+          "description": "Compartilha notas de Bergamota, Laranja na proposta cítrico frutado almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-9am"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "North Stag Expressions IV Quatre",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 249 a R$ 329 (ref. BR)",
+          "searchQuery": "Paris Corner North Stag Expressions IV Quatre comprar",
+          "description": "Compartilha notas de Bergamota, Laranja na proposta cítrico mandarina laranja (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-north-stag-quatre"
+        },
+        {
+          "name": "Capim-Limão Alfazema L’Occitane Au Brésil",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Alternativa acessível (74% afim)",
+          "priceRange": "R$ 115 a R$ 195 (ref. BR)",
+          "searchQuery": "L'Occitane au Bresil Capim-Limao Alfazema L’Occitane Au Bresil comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda na proposta cítrico aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "l-occitane-au-bresil-capim-limao-alfazema"
+        }
+      ]
+    }
+  }
+]

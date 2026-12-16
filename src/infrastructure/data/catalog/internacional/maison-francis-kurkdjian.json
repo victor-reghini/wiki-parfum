@@ -122,6 +122,133 @@
     }
   },
   {
+    "id": "maison-francis-kurkdjian-a-la-rose",
+    "name": "A la Rose",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "A",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-a-la-rose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "A la Rose, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Bergamota da Calábria e Laranja, evolui com Rosa Búlgara e Rosa e firma base de Cedro e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota da Calábria",
+        "Laranja"
+      ],
+      "coracao": [
+        "Rosa Búlgara",
+        "Rosa",
+        "Violeta",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Cedro",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian A la Rose (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.560 a R$ 2.020 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Maison Francis Kurkdjian A la Rose comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "La Vie est Belle Rose Extraordinaire",
+          "brand": "Lancôme",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 760 a R$ 1.000 (ref. BR)",
+          "searchQuery": "Lancôme La Vie est Belle Rose Extraordinaire comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Laranja, Rosa Búlgara na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-la-vie-est-belle-rose-extraordinaire"
+        },
+        {
+          "name": "Scandal Pour Femme Essence De",
+          "brand": "Roja Parfums",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.600 a R$ 1.660 (ref. BR)",
+          "searchQuery": "Roja Parfums Scandal Pour Femme Essence De comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Laranja, Rosa Búlgara na proposta amadeirado cítrico (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "roja-parfums-scandal-pour-femme-essence-de"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Rosa Búlgara, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "Belle Femme",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Belle Femme comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Almíscar na proposta floral almíscar amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-belle-femme"
+        }
+      ]
+    }
+  },
+  {
     "id": "mfk-a-la-rose-edp",
     "name": "À la Rose Eau de Parfum",
     "brand": "Maison Francis Kurkdjian",
@@ -240,6 +367,1367 @@
           "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
           "description": "Compartilha notas de Bergamota da Calábria, Rosa Damascena, Cedro na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
           "linkedPerfumeId": "sacratu-elegance-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-724",
+    "name": "724",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-724.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "724, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Aldehydes e Bergamota da Calábria, evolui com Jasmim e Laranja e firma base de Almíscar Branco e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Aldehydes",
+        "Bergamota da Calábria"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Laranja",
+        "Sweet Pea"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian 724 (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.450 a R$ 1.510 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Iguatemi, Cidade Jardim)",
+        "searchQuery": "Maison Francis Kurkdjian 724 comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Bergamota & Flor de Laranjeira",
+          "brand": "Granado",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (90%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Granado Bergamota & Flor de Laranjeira comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Almíscar Branco, Sândalo na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "granado-bergamota-flor-de-laranjeira"
+        },
+        {
+          "name": "Blush",
+          "brand": "Marc Jacobs",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+          "searchQuery": "Marc Jacobs Blush comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Jasmim, Laranja na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "marc-jacobs-blush"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Jasmim, Laranja na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        },
+        {
+          "name": "Selline",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Selline comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Jasmim, Laranja na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-selline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-amyris-femme",
+    "name": "Amyris Femme",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-amyris-femme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e âmbar.",
+    "summary": "Amyris Femme, de Maison Francis Kurkdjian, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Limão Siciliano e Laranja, evolui com Amyris e Íris e firma base de Vetiver e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Laranja"
+      ],
+      "coracao": [
+        "Amyris",
+        "Íris"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Amyris Femme (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.520 a R$ 1.970 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Iguatemi, Cidade Jardim)",
+        "searchQuery": "Maison Francis Kurkdjian Amyris Femme comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Eau des Merveilles Eau de Toilette",
+          "brand": "Hermès",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (78%)",
+          "priceRange": "R$ 620 a R$ 790",
+          "searchQuery": "Hermes Eau des Merveilles Eau de Toilette comprar",
+          "description": "Compartilha notas de Limão Siciliano, Laranja, Vetiver na proposta amadeirado ambarado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "hermes-eau-des-merveilles-edt"
+        },
+        {
+          "name": "Elle Xerjoff 17/17",
+          "brand": "Xerjoff",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 1.480 a R$ 1.920 (ref. BR)",
+          "searchQuery": "Xerjoff Elle Xerjoff 17/17 comprar",
+          "description": "Compartilha notas de Limão Siciliano, Laranja, Íris na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-elle-xerjoff-17-17"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Almíscar, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "MOJAV",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala MOJAV comprar",
+          "description": "Compartilha notas de Almíscar, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-mojav"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-amyris-homme",
+    "name": "Amyris Homme",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-amyris-homme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e baunilha.",
+    "summary": "Amyris Homme, de Maison Francis Kurkdjian, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Mandarina e Alecrim, evolui com Amyris e Íris e firma base de Fava Tonka e Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Alecrim"
+      ],
+      "coracao": [
+        "Amyris",
+        "Íris",
+        "Chocolate",
+        "Coco"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Oud"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Amyris Homme (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 2.030 a R$ 2.630 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Iguatemi, Cidade Jardim)",
+        "searchQuery": "Maison Francis Kurkdjian Amyris Homme comprar",
+        "note": "Versão Parfum de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Pour Homme",
+          "brand": "Lalique",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
+          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "searchQuery": "Lalique Pour Homme comprar",
+          "description": "Compartilha notas de Mandarina, Alecrim, Íris na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lalique-pour-homme"
+        },
+        {
+          "name": "Le Beau Eau de Toilette",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (79%)",
+          "priceRange": "R$ 530 a R$ 690 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Le Beau Eau de Toilette comprar",
+          "description": "Compartilha notas de Coco, Fava Tonka na proposta amadeirado aromático coco (EDT (8 a 14%)).",
+          "linkedPerfumeId": "jpg-le-beau-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Blu Fresh",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala Blu Fresh comprar",
+          "description": "Segue a mesma proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-blu-fresh"
+        },
+        {
+          "name": "LXXXV (Goldea)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXV (Goldea) comprar",
+          "description": "Segue a mesma proposta floral branco baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxv-goldea"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-aqua-universalis-cologne-forte",
+    "name": "Aqua Universalis Cologne Forte",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-aqua-universalis-cologne-forte.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Doce",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Cologne",
+    "concentrationShort": "EDC (3 a 6%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta cítrico doce",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes cítrico e doce.",
+    "summary": "Aqua Universalis Cologne Forte, de Maison Francis Kurkdjian, apresenta construção cítrico doce voltada ao público compartilhável. Abre com Bergamota e Laranja, evolui com Sweet Pea e Laranja e firma base de Laranja e Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Laranja",
+        "Almíscar"
+      ],
+      "coracao": [
+        "Sweet Pea",
+        "Laranja"
+      ],
+      "fundo": [
+        "Laranja",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Aqua Universalis Cologne Forte (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.450 a R$ 1.620 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Iguatemi, Cidade Jardim)",
+        "searchQuery": "Maison Francis Kurkdjian Aqua Universalis Cologne Forte comprar",
+        "note": "Versão Deo Colônia de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Ck One Electric",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Proposta cítrico e almiscarado semelhante (73%)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
+          "searchQuery": "Calvin Klein Ck One Electric comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta cítrico aromático (EDT (8 a 14%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-electric"
+        },
+        {
+          "name": "Marshmallow Blush Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Proposta cítrico e doce semelhante (87%)",
+          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "searchQuery": "Paris Corner Marshmallow Blush Paris Corner comprar",
+          "description": "Compartilha notas de Almíscar na proposta cítrico doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-marshmallow-blush-paris-corner"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Caribbean",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Caribbean comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta cítrico coco rum tropical (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-caribbean"
+        },
+        {
+          "name": "XV (Erba Pura)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XV (Erba Pura) comprar",
+          "description": "Compartilha notas de Bergamota, Laranja, Almíscar na proposta oriental frutado almíscar baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xv-erba-pura"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-aqua-universalis-forte",
+    "name": "Aqua Universalis Forte",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-aqua-universalis-forte.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "Aqua Universalis Forte, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Limão de Amalfi e Bergamota, evolui com White Flowers e Jasmim e firma base de Almíscar e Woodsy Notes.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão de Amalfi",
+        "Bergamota"
+      ],
+      "coracao": [
+        "White Flowers",
+        "Jasmim",
+        "Rosa"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Woodsy Notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Aqua Universalis Forte (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.450 a R$ 1.510 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Iguatemi, Cidade Jardim)",
+        "searchQuery": "Maison Francis Kurkdjian Aqua Universalis Forte comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Daisy Love Glow",
+          "brand": "Marc Jacobs",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "searchQuery": "Marc Jacobs Daisy Love Glow comprar",
+          "description": "Compartilha notas de Limão de Amalfi, Bergamota, Almíscar na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "marc-jacobs-daisy-love-glow"
+        },
+        {
+          "name": "Telea Tiziana Terenzi",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi Telea Tiziana Terenzi comprar",
+          "description": "Compartilha notas de Limão de Amalfi, Jasmim, Rosa na proposta amadeirado cítrico (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "tiziana-terenzi-telea-tiziana-terenzi"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Bergamota, White Flowers, Jasmim na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-aqua-vitae-cologne-forte-mfk",
+    "name": "Aqua Vitae Cologne Forte MFK",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-aqua-vitae-cologne-forte-mfk.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Cologne",
+    "concentrationShort": "EDC (3 a 6%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "Aqua Vitae Cologne Forte MFK, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Mandarina e Bergamota, evolui com Floral Notes e Solar Notes e firma base de Almíscar e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Floral Notes",
+        "Solar Notes"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Aqua Vitae Cologne Forte MFK (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.450 a R$ 1.870 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Iguatemi, Cidade Jardim)",
+        "searchQuery": "Maison Francis Kurkdjian Aqua Vitae Cologne Forte MFK comprar",
+        "note": "Versão Deo Colônia de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Bergamota & Flor de Laranjeira",
+          "brand": "Granado",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Granado Bergamota & Flor de Laranjeira comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar, Sândalo na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "granado-bergamota-flor-de-laranjeira"
+        },
+        {
+          "name": "Ninfa das Águas Encanto",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 200 a R$ 250 (ref. BR)",
+          "searchQuery": "L'Occitane au Brésil Ninfa das Águas Encanto comprar",
+          "description": "Compartilha notas de Mandarina, Bergamota, Almíscar na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "l-occitane-au-bresil-ninfa-das-aguas-encanto"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "Feme Side",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Feme Side comprar",
+          "description": "Compartilha notas de Mandarina, Bergamota, Almíscar na proposta floral frutado almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-feme-side"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-grand-soir",
+    "name": "Grand Soir",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-grand-soir.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes baunilha e âmbar.",
+    "summary": "Grand Soir, de Maison Francis Kurkdjian, apresenta construção baunilha âmbar voltada ao público compartilhável. Abre com Baunilha e Fava Tonka, evolui com Âmbar e Benjoim e firma base de Âmbar e Benjoim.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "amadeirado",
+        "pct": 72
+      },
+      {
+        "name": "fresco",
+        "pct": 65
+      },
+      {
+        "name": "especiado",
+        "pct": 58
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Baunilha",
+        "Fava Tonka",
+        "Âmbar"
+      ],
+      "coracao": [
+        "Âmbar",
+        "Benjoim",
+        "Ládano"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Benjoim",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Grand Soir (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.720 a R$ 2.220 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Iguatemi, Cidade Jardim)",
+        "searchQuery": "Maison Francis Kurkdjian Grand Soir comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Oajan Parfums de Marly",
+          "brand": "Parfums de Marly",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (83%)",
+          "priceRange": "R$ 1.700 a R$ 2.200 (ref. BR)",
+          "searchQuery": "Parfums de Marly Oajan Parfums de Marly comprar",
+          "description": "Compartilha notas de Fava Tonka, Âmbar, Benjoim na proposta amadeirado âmbar (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "parfums-de-marly-oajan-parfums-de-marly"
+        },
+        {
+          "name": "Material",
+          "brand": "Amouage",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (85%)",
+          "priceRange": "R$ 1.350 a R$ 1.510 (ref. BR)",
+          "searchQuery": "Amouage Material comprar",
+          "description": "Compartilha notas de Baunilha, Fava Tonka, Benjoim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amouage-material"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LIII (Layton)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LIII (Layton) comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta âmbar floral especiado (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-liii-layton"
+        },
+        {
+          "name": "PEACH RUM",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala PEACH RUM comprar",
+          "description": "Compartilha notas de Baunilha, Fava Tonka, Benjoim na proposta oriental baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-peach-rum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-kurky",
+    "name": "Kurky",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-kurky.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Floral branco",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta baunilha floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes baunilha e floral branco.",
+    "summary": "Kurky, de Maison Francis Kurkdjian, apresenta construção baunilha floral branco voltada ao público compartilhável. Abre com Pêssego e Framboesa, evolui com Gummy Candies e Fruity Notes e firma base de Almíscar Branco e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pêssego",
+        "Framboesa"
+      ],
+      "coracao": [
+        "Gummy Candies",
+        "Fruity Notes"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Kurky (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.640 a R$ 2.120 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Iguatemi, Cidade Jardim)",
+        "searchQuery": "Maison Francis Kurkdjian Kurky comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Jardin Flor de Cerejeira",
+          "brand": "Ciclo Cosméticos",
+          "similarityLabel": "Alta afinidade baunilha e floral branco (91%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos Jardin Flor de Cerejeira comprar",
+          "description": "Compartilha notas de Framboesa, Almíscar Branco, Baunilha na proposta floral branco baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-jardin-flor-de-cerejeira-splash"
+        },
+        {
+          "name": "Ilía Clássico",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade baunilha e floral branco (90%)",
+          "priceRange": "R$ 175 a R$ 209 (ref. BR)",
+          "searchQuery": "Natura Ilia Classico Deo Parfum 50ml comprar",
+          "description": "Compartilha notas de Framboesa, Almíscar Branco, Baunilha na proposta floral branco adocicado (Deo Parfum (15 a 18%)).",
+          "linkedPerfumeId": "ilia-classico"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LV (Classique Intense)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LV (Classique Intense) comprar",
+          "description": "Compartilha notas de Pêssego, Almíscar Branco na proposta floral branco baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lv-classique-intense"
+        },
+        {
+          "name": "Gardenia Eau de Parfum",
+          "brand": "Zara",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
+          "searchQuery": "Zara Gardenia Eau de Parfum comprar",
+          "description": "Compartilha notas de Pêssego, Framboesa, Almíscar Branco na proposta floral branco café baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "zara-gardenia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-l-eau-a-la-rose",
+    "name": "L'eau a la Rose",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-l-eau-a-la-rose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral branco Frutado",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta floral branco frutado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#D496AB",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes floral branco e frutado.",
+    "summary": "L'eau a la Rose, de Maison Francis Kurkdjian, apresenta construção floral branco frutado voltada ao público feminino. Abre com Lichia e Pera, evolui com Rosa Damascena e Rosa e firma base de Violeta e Peônia.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 78,
+      "verao": 70,
+      "outono": 76,
+      "dia": 62,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lichia",
+        "Pera"
+      ],
+      "coracao": [
+        "Rosa Damascena",
+        "Rosa",
+        "Peônia",
+        "Violeta"
+      ],
+      "fundo": [
+        "Violeta",
+        "Peônia",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian L'eau a la Rose (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.450 a R$ 1.510 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Iguatemi, Cidade Jardim)",
+        "searchQuery": "Maison Francis Kurkdjian L'eau a la Rose comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Delina",
+          "brand": "Parfums de Marly",
+          "similarityLabel": "Proposta floral branco e frutado semelhante (86%)",
+          "priceRange": "R$ 2.150 a R$ 2.650 (ref. BR)",
+          "searchQuery": "Parfums de Marly Delina 75ml comprar",
+          "description": "Compartilha notas de Lichia, Rosa Damascena, Peônia na proposta floral frutado almiscarado (EDP (18 a 20%)).",
+          "linkedPerfumeId": "pdm-delina"
+        },
+        {
+          "name": "5th Avenue Eau de Parfum",
+          "brand": "Elizabeth Arden",
+          "similarityLabel": "Alta afinidade floral branco e frutado (96%)",
+          "priceRange": "R$ 180 a R$ 260",
+          "searchQuery": "Elizabeth Arden 5th Avenue Eau de Parfum comprar",
+          "description": "Compartilha notas de Rosa Damascena, Violeta, Almíscar na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "elizabeth-arden-5th-avenue-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LV (Classique Intense)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LV (Classique Intense) comprar",
+          "description": "Compartilha notas de Rosa Damascena, Peônia, Almíscar na proposta floral branco baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lv-classique-intense"
+        },
+        {
+          "name": "LALINA ROSEE",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala LALINA ROSEE comprar",
+          "description": "Compartilha notas de Lichia, Rosa Damascena, Peônia na proposta floral frutado almiscarado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-lalina-rosee"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-oud-satin-mood",
+    "name": "Oud Satin Mood",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-oud-satin-mood.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e baunilha.",
+    "summary": "Oud Satin Mood, de Maison Francis Kurkdjian, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Rosa e Rosa Turca, evolui com Rosa Búlgara e Violeta e firma base de Baunilha e Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Rosa Turca",
+        "Rosa Búlgara"
+      ],
+      "coracao": [
+        "Rosa Búlgara",
+        "Violeta",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Oud",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Oud Satin Mood (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 3.900 a R$ 5.050 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Iguatemi, Cidade Jardim)",
+        "searchQuery": "Maison Francis Kurkdjian Oud Satin Mood comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Indian Leather",
+          "brand": "Memo Paris",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (93%)",
+          "priceRange": "R$ 1.350 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Memo Paris Indian Leather comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Oud na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "memo-paris-indian-leather"
+        },
+        {
+          "name": "Le Gemme Orom",
+          "brand": "Bvlgari",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 2.160 a R$ 2.850 (ref. BR)",
+          "searchQuery": "Bvlgari Le Gemme Orom comprar",
+          "description": "Compartilha notas de Baunilha, Oud, Benjoim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bvlgari-le-gemme-orom"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "Juicy Melange Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
+          "description": "Compartilha notas de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-ammyris-homme",
+    "name": "Ammyris Homme",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Ammyris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-ammyris-homme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e âmbar.",
+    "summary": "Ammyris Homme, de Maison Francis Kurkdjian, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Laranja e Mandarina, evolui com Notas Amadeiradas e Âmbar e firma base de Mandarina e Notas Amadeiradas.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Mandarina",
+        "Notas Amadeiradas"
+      ],
+      "coracao": [
+        "Notas Amadeiradas",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Mandarina",
+        "Notas Amadeiradas",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Ammyris Homme (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.850 a R$ 2.310 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Ammyris Homme comprar",
+        "note": "Versão oficial Parfum de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Aqua Pour Homme",
+          "brand": "Bvlgari",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (81%)",
+          "priceRange": "R$ 450 a R$ 510 (ref. BR)",
+          "searchQuery": "Bvlgari Aqua Pour Homme comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Notas Amadeiradas na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "bvlgari-aqua-pour-homme"
+        },
+        {
+          "name": "Gumin Tiziana Terenzi",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (82%)",
+          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi Gumin Tiziana Terenzi comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Âmbar na proposta amadeirado âmbar (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "tiziana-terenzi-gumin-tiziana-terenzi"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vortex",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Vortex comprar",
+          "description": "Compartilha notas de Laranja, Mandarina na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-vortex"
+        },
+        {
+          "name": "Lxix",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Lxix comprar",
+          "description": "Compartilha notas de Mandarina, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-lxix"
         }
       ]
     }
@@ -490,6 +1978,367 @@
     }
   },
   {
+    "id": "maison-francis-kurkdjian-aqua-celestia",
+    "name": "Aqua Celestia",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Aqua",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-aqua-celestia.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Floral branco",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta cítrico floral branco",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes cítrico e floral branco.",
+    "summary": "Aqua Celestia, de Maison Francis Kurkdjian, apresenta construção cítrico floral branco voltada ao público compartilhável. Abre com Lima e Hortelã, evolui com Mimosa e Notas Verdes e firma base de Mimosa e Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lima",
+        "Hortelã",
+        "Groselha Preta",
+        "Néroli"
+      ],
+      "coracao": [
+        "Mimosa",
+        "Notas Verdes",
+        "Rosa"
+      ],
+      "fundo": [
+        "Mimosa",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Aqua Celestia (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.400 a R$ 1.460 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Maison Francis Kurkdjian Aqua Celestia comprar",
+        "note": "Versão EDT de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Limão Taiti & Neroli",
+          "brand": "Granado",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (90%)",
+          "priceRange": "R$ 115 a R$ 310 (ref. BR)",
+          "searchQuery": "Granado Limao Taiti & Neroli comprar",
+          "description": "Compartilha notas de Lima, Néroli, Almíscar na proposta cítrico (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "granado-limao-taiti-neroli"
+        },
+        {
+          "name": "Memo Fleurs Bohemes Marfa",
+          "brand": "Memo Paris",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (89%)",
+          "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+          "searchQuery": "Memo Paris Memo Fleurs Bohemes Marfa comprar",
+          "description": "Compartilha notas de Rosa, Almíscar na proposta cítrico floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "memo-paris-memo-fleurs-bohemes-marfa"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ARCTIC",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Valentino Viegas ARCTIC comprar",
+          "description": "Compartilha notas de Notas Verdes, Almíscar na proposta cítrico floral branco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-arctic"
+        },
+        {
+          "name": "Dio Cologne",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Dio Cologne comprar",
+          "description": "Compartilha notas de Almíscar na proposta cítrico almiscarado limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-dio-cologne"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-aqua-celestia-cologne-forte-mfk",
+    "name": "Aqua Celestia Cologne Forte MFK",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Aqua",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-aqua-celestia-cologne-forte-mfk.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Floral branco",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Cologne",
+    "concentrationShort": "EDC (3 a 6%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta cítrico floral branco",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes cítrico e floral branco.",
+    "summary": "Aqua Celestia Cologne Forte MFK, de Maison Francis Kurkdjian, apresenta construção cítrico floral branco voltada ao público compartilhável. Abre com Groselha Preta e Bergamota, evolui com Mimosa e Jasmim e firma base de Jasmim e Mimosa.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Preta",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Mimosa",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Jasmim",
+        "Mimosa",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte MFK (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.400 a R$ 1.720 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Maison Francis Kurkdjian Aqua Celestia Cologne Forte MFK comprar",
+        "note": "Versão Deo Colônia de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Liberty Island",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Proposta cítrico e floral branco semelhante (77%)",
+          "priceRange": "R$ 1.350 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Bond No. 9 Liberty Island comprar",
+          "description": "Compartilha notas de Groselha Preta, Bergamota, Jasmim na proposta cítrico doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-liberty-island"
+        },
+        {
+          "name": "Terrapeutics Bergamota & Flor de Laranjeira Colônia",
+          "brand": "Granado",
+          "similarityLabel": "Proposta cítrico e floral branco semelhante (87%)",
+          "priceRange": "R$ 104 a R$ 125 (ref. BR)",
+          "searchQuery": "Granado Terrapeutics Bergamota & Flor de Laranjeira Colonia comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Almíscar na proposta cítrico floral luminoso (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "granado-terrap-cha-branco"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ARCTIC",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Valentino Viegas ARCTIC comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Almíscar na proposta cítrico floral branco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-arctic"
+        },
+        {
+          "name": "Dio Cologne",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Dio Cologne comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta cítrico almiscarado limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-dio-cologne"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-aqua-media-cologne-forte-mfk",
+    "name": "Aqua Media Cologne Forte MFK",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Aqua",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-aqua-media-cologne-forte-mfk.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Aromático",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Cologne",
+    "concentrationShort": "EDC (3 a 6%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta cítrico aromático",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes cítrico e aromático.",
+    "summary": "Aqua Media Cologne Forte MFK, de Maison Francis Kurkdjian, apresenta construção cítrico aromático voltada ao público compartilhável. Abre com Verbena e Bergamota, evolui com Fennel e Hedione e firma base de Chá e Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 79
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Verbena",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Fennel",
+        "Hedione"
+      ],
+      "fundo": [
+        "Chá",
+        "Almíscar",
+        "Woodsy Notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Aqua Media Cologne Forte MFK (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.560 a R$ 2.020 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Maison Francis Kurkdjian Aqua Media Cologne Forte MFK comprar",
+        "note": "Versão Deo Colônia de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Extreme Blue",
+          "brand": "Michael Kors",
+          "similarityLabel": "Alta afinidade cítrico e aromático (89%)",
+          "priceRange": "R$ 400 a R$ 520 (ref. BR)",
+          "searchQuery": "Michael Kors Extreme Blue comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta cítrico aromático (EDT (5 a 15%)).",
+          "linkedPerfumeId": "michael-kors-extreme-blue"
+        },
+        {
+          "name": "Ck One Electric",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade cítrico e aromático (97%)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
+          "searchQuery": "Calvin Klein Ck One Electric comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta cítrico aromático (EDT (8 a 14%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-electric"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Versus Pour Homme",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 175",
+          "searchQuery": "In The Box Perfumes Versus Pour Homme comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta aromático fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-versus-pour-homme"
+        },
+        {
+          "name": "SALE MARINO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala SALE MARINO comprar",
+          "description": "Segue a mesma proposta aromático marinho ambreta sálvia (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-sale-marino"
+        }
+      ]
+    }
+  },
+  {
     "id": "mfk-aqua-universalis-edt",
     "name": "Aqua Universalis Eau de Toilette",
     "brand": "Maison Francis Kurkdjian",
@@ -612,6 +2461,129 @@
     }
   },
   {
+    "id": "maison-francis-kurkdjian-aqua-vitae-forte-mfk",
+    "name": "Aqua Vitae Forte MFK",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Aqua",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-aqua-vitae-forte-mfk.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "Aqua Vitae Forte MFK, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Limão Siciliano e Cardamomo, evolui com Ylang-Ylang e Laranja e firma base de Sândalo e Vetiver do Haiti.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Cardamomo",
+        "Mandarina",
+        "Canela"
+      ],
+      "coracao": [
+        "Ylang-Ylang",
+        "Laranja"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Vetiver do Haiti"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Aqua Vitae Forte MFK (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.400 a R$ 1.460 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Maison Francis Kurkdjian Aqua Vitae Forte MFK comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Niche White Diamond",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 320 a R$ 430 (ref. BR)",
+          "searchQuery": "Armaf Niche White Diamond comprar",
+          "description": "Compartilha notas de Cardamomo, Mandarina, Laranja na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-niche-white-diamond"
+        },
+        {
+          "name": "Declaration Cologne",
+          "brand": "Cartier",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "Cartier Declaration Cologne comprar",
+          "description": "Compartilha notas de Cardamomo, Mandarina, Laranja na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "cartier-declaration-cologne"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Mandarine",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Mandarine comprar",
+          "description": "Compartilha notas de Mandarina na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mandarine"
+        },
+        {
+          "name": "LXV (Chloe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
+          "description": "Compartilha notas de Cardamomo, Sândalo na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
+        }
+      ]
+    }
+  },
+  {
     "id": "baccarat-rouge-540",
     "name": "Baccarat Rouge 540",
     "brand": "Maison Francis Kurkdjian",
@@ -727,7 +2699,8 @@
           "similarityLabel": "Inspirado direto",
           "priceRange": "R$ 165 a R$ 195 (100ml)",
           "searchQuery": "In The Box Unique Red perfume",
-          "description": "Contratipo brasileiro focado no contraste de açafrão, âmbar cinzento adocicado e cedro resinoso."
+          "description": "Contratipo brasileiro focado no contraste de açafrão, âmbar cinzento adocicado e cedro resinoso.",
+          "linkedPerfumeId": "in-the-box-perfumes-unique-red"
         },
         {
           "name": "Barakat Rouge",
@@ -2123,6 +4096,132 @@
     }
   },
   {
+    "id": "maison-francis-kurkdjian-l-homme-a-la-rose",
+    "name": "L'Homme A La Rose",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "L'Homme",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-l-homme-a-la-rose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "L'Homme A La Rose, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Bergamota e Bergamota da Calábria, evolui com Violeta e firma base de Cedro do Atlas e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Bergamota da Calábria",
+        "Rosa"
+      ],
+      "coracao": [
+        "Violeta"
+      ],
+      "fundo": [
+        "Cedro do Atlas",
+        "Vetiver",
+        "Character"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian L'Homme A La Rose (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.760 a R$ 2.200 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian L'Homme A La Rose comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Ktoret Aura by Michael Malul",
+          "brand": "MICHAEL MALUL",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 970 a R$ 1.210 (ref. BR)",
+          "searchQuery": "MICHAEL MALUL Ktoret Aura by Michael Malul comprar",
+          "description": "Compartilha notas de Rosa, Cedro do Atlas, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "michael-malul-ktoret-aura-by-michael-malul"
+        },
+        {
+          "name": "Ferragamo",
+          "brand": "Salvatore Ferragamo",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 320 a R$ 380 (ref. BR)",
+          "searchQuery": "Salvatore Ferragamo Ferragamo comprar",
+          "description": "Compartilha notas de Bergamota, Violeta, Cedro do Atlas na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "salvatore-ferragamo-ferragamo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Velvet Cedar",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Velvet Cedar comprar",
+          "description": "Compartilha notas de Bergamota, Cedro do Atlas na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-velvet-cedar"
+        },
+        {
+          "name": "XLIII - Inspiração Creed Aventus Absolu | Creed-",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLIII - Inspiração Creed Aventus Absolu | Creed- comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xliii-inspiracao-creed-aventus-absolu-creed"
+        }
+      ]
+    }
+  },
+  {
     "id": "mfk-petit-matin-edp",
     "name": "Petit Matin Eau de Parfum",
     "brand": "Maison Francis Kurkdjian",
@@ -2239,6 +4338,2275 @@
           "searchQuery": "Azza Parfums Miss Vallerie comprar",
           "description": "Compartilha notas de Flor de Laranjeira, Musk, Ambroxan na proposta floral frutado almiscarado (EDP (15 a 20%)).",
           "linkedPerfumeId": "azza-miss-vallerie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-oud-silk-mood",
+    "name": "Oud Silk Mood",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Oud",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-oud-silk-mood.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "Oud Silk Mood, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Bergamota e Chamomile, evolui com Hedione e Madeira Guaiaco e firma base de Papyrus e Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Chamomile",
+        "Rosa Búlgara"
+      ],
+      "coracao": [
+        "Hedione",
+        "Madeira Guaiaco"
+      ],
+      "fundo": [
+        "Papyrus",
+        "Oud"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Oud Silk Mood (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.790 a R$ 2.320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Maison Francis Kurkdjian Oud Silk Mood comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "CK One Gold",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (92%)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
+          "searchQuery": "Calvin Klein CK One Gold comprar",
+          "description": "Compartilha notas de Bergamota, Madeira Guaiaco na proposta amadeirado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-gold"
+        },
+        {
+          "name": "Ricci Ricci",
+          "brand": "Nina Ricci",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (89%)",
+          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "searchQuery": "Nina Ricci Ricci Ricci comprar",
+          "description": "Compartilha notas de Bergamota, Rosa Búlgara na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nina-ricci-ricci-ricci"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Branco Pat",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Branco Pat comprar",
+          "description": "Compartilha notas de Bergamota, Rosa Búlgara na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-branco-pat"
+        },
+        {
+          "name": "Dubai Nights Midnight",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "searchQuery": "Armaf Dubai Nights Midnight comprar",
+          "description": "Compartilha notas de Bergamota na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-dubai-nights-midnight"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-724",
+    "name": "Paris 724",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-724.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "Paris 724, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com A luminous burst of aldehydes e Bergamota da Calábria, evolui com Jasmim e Sândalo e firma base de Almíscar Branco e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "A luminous burst of aldehydes",
+        "Bergamota da Calábria",
+        "Setting the stage for a"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Sândalo",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Sândalo",
+        "Allure"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris 724 (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.690 a R$ 2.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris 724 comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Forum Sândalo Deo Colônia",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro Forum Sândalo Deo Colônia comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Sândalo na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-forum-sandalo-deo-colonia"
+        },
+        {
+          "name": "Divine",
+          "brand": "WePink",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 76 a R$ 101 (ref. BR)",
+          "searchQuery": "WePink Divine comprar",
+          "description": "Compartilha notas de Jasmim, Almíscar na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "wepink-divine"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Glorious - Inspirado Haltane Parfums de Marly",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Glorious - Inspirado Haltane Parfums de Marly comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-glorious-inspirado-haltane-parfums-de-marly"
+        },
+        {
+          "name": "Branco Pat",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Branco Pat comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Jasmim na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-branco-pat"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-a-la-rose",
+    "name": "Paris a La Rose",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-a-la-rose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "Paris a La Rose, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Rosa e Cedro, evolui com Almíscar e firma base de Rosa e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Cedro",
+        "Almíscar"
+      ],
+      "coracao": [
+        "Almíscar"
+      ],
+      "fundo": [
+        "Rosa",
+        "Cedro",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris a La Rose (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.340 a R$ 1.680 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris a La Rose comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Roses Jasmine",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 620 a R$ 680 (ref. BR)",
+          "searchQuery": "Mancera Roses Jasmine comprar",
+          "description": "Compartilha notas de Rosa, Cedro, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-roses-jasmine"
+        },
+        {
+          "name": "Pink Fresh Couture",
+          "brand": "Moschino",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 400 a R$ 520 (ref. BR)",
+          "searchQuery": "Moschino Pink Fresh Couture comprar",
+          "description": "Compartilha notas de Rosa, Cedro, Almíscar na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "moschino-pink-fresh-couture"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eleven Roses",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Eleven Roses comprar",
+          "description": "Compartilha notas de Rosa, Cedro, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-eleven-roses"
+        },
+        {
+          "name": "Velvet Cedar",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Velvet Cedar comprar",
+          "description": "Compartilha notas de Cedro, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-velvet-cedar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-amyris-femme",
+    "name": "Paris Amyris Femme",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-amyris-femme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e âmbar.",
+    "summary": "Paris Amyris Femme, de Maison Francis Kurkdjian, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com The fresh e Limão Siciliano, evolui com Íris e Vetiver e firma base de Vetiver e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "The fresh",
+        "Limão Siciliano",
+        "Laranja",
+        "Offering a bright"
+      ],
+      "coracao": [
+        "Íris",
+        "Vetiver",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Amyris Femme (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.380 a R$ 1.730 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Amyris Femme comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Amyris Femme",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.520 a R$ 1.970 (ref. BR)",
+          "searchQuery": "Maison Francis Kurkdjian Amyris Femme comprar",
+          "description": "Compartilha notas de Limão Siciliano, Laranja, Íris na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-francis-kurkdjian-amyris-femme"
+        },
+        {
+          "name": "Athalia",
+          "brand": "Parfums de Marly",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 1.670 a R$ 2.180 (ref. BR)",
+          "searchQuery": "Parfums de Marly Athalia comprar",
+          "description": "Compartilha notas de Laranja, Íris, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfums-de-marly-athalia"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "MOJAV",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala MOJAV comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-mojav"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-amyris-homme",
+    "name": "Paris Amyris Homme",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-amyris-homme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e baunilha.",
+    "summary": "Paris Amyris Homme, de Maison Francis Kurkdjian, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Alecrim, evolui com Alecrim e Rosa e firma base de Fava Tonka e Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Alecrim"
+      ],
+      "coracao": [
+        "Alecrim",
+        "Rosa",
+        "Íris"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Oud",
+        "Lasting finish",
+        "Night wear"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Amyris Homme (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.410 a R$ 1.760 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Amyris Homme comprar",
+        "note": "Versão oficial EDT de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "L'Initial",
+          "brand": "Guerlain",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 480 a R$ 570 (ref. BR)",
+          "searchQuery": "Guerlain L'Initial comprar",
+          "description": "Compartilha notas de Rosa, Íris, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "guerlain-l-initial"
+        },
+        {
+          "name": "Amyris Homme",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 2.030 a R$ 2.630 (ref. BR)",
+          "searchQuery": "Maison Francis Kurkdjian Amyris Homme comprar",
+          "description": "Compartilha notas de Alecrim, Íris, Fava Tonka na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "maison-francis-kurkdjian-amyris-homme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Euphoria Sensuale - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Rosa, Íris, Fava Tonka na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-euphoria-sensuale-colecao-match-of-senses-parfum"
+        },
+        {
+          "name": "III",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson III comprar",
+          "description": "Compartilha notas de Rosa, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-iii"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-apom",
+    "name": "Paris APOM",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-apom.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e baunilha.",
+    "summary": "Paris APOM, de Maison Francis Kurkdjian, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Laranja e Lavanda, evolui com Ylang-Ylang e Baunilha e firma base de Âmbar e Almíscar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Lavanda",
+        "Giving way to a rich",
+        "Warm"
+      ],
+      "coracao": [
+        "Ylang-Ylang",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Almíscar Branco",
+        "Cedro",
+        "Lingering finish"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris APOM (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.480 a R$ 1.850 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris APOM comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "GODDY inspirado em Goddess - BB",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala GODDY inspirado em Goddess - BB comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
+        },
+        {
+          "name": "Le Parfait Opus",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 290 a R$ 360 (ref. BR)",
+          "searchQuery": "Armaf Le Parfait Opus comprar",
+          "description": "Compartilha notas de Laranja, Lavanda, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-le-parfait-opus"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar, Almíscar Branco na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        },
+        {
+          "name": "Dubai Gold",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Dubai Gold comprar",
+          "description": "Compartilha notas de Laranja, Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-dubai-gold"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-aqua-universalis-cologne-forte",
+    "name": "Paris Aqua Universalis Cologne Forte",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-aqua-universalis-cologne-forte.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Deo Colônia",
+    "concentrationShort": "EDC (3 a 6%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "Paris Aqua Universalis Cologne Forte, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Bergamota e Citrus, evolui com Almíscar e firma base de Almíscar e Notas Amadeiradas.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      },
+      {
+        "name": "fresco",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Citrus",
+        "Radiating a sense of crisp",
+        "Invigorating freshness"
+      ],
+      "coracao": [
+        "Almíscar"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Notas Amadeiradas",
+        "Comforting finish",
+        "Harmonious"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Aqua Universalis Cologne Forte (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.190 a R$ 1.490 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Aqua Universalis Cologne Forte comprar",
+        "note": "Versão oficial Deo Colônia de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Source1",
+          "brand": "Hermetica",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (88%)",
+          "priceRange": "R$ 1.390 a R$ 1.740 (ref. BR)",
+          "searchQuery": "Hermetica Source1 comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hermetica-source1"
+        },
+        {
+          "name": "French Avenue Noble Cedar",
+          "brand": "Fragrance World",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (89%)",
+          "priceRange": "R$ 310 a R$ 420 (ref. BR)",
+          "searchQuery": "Fragrance World French Avenue Noble Cedar comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "fragrance-world-french-avenue-noble-cedar"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Everest",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
+          "searchQuery": "Nuancielo Everest comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta oriental amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-everest"
+        },
+        {
+          "name": "Dio Cologne",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Dio Cologne comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta cítrico almiscarado limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-dio-cologne"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-aqua-universalis-forte",
+    "name": "Paris Aqua Universalis Forte",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-aqua-universalis-forte.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Floral branco",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta cítrico floral branco",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes cítrico e floral branco.",
+    "summary": "Paris Aqua Universalis Forte, de Maison Francis Kurkdjian, apresenta construção cítrico floral branco voltada ao público compartilhável. Abre com Bergamota, evolui com Limão de Amalfi e Rosa e firma base de Almíscar e Woodsy notes.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      },
+      {
+        "name": "fresco",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota"
+      ],
+      "coracao": [
+        "Limão de Amalfi",
+        "Rosa",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Woodsy notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Aqua Universalis Forte (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.520 a R$ 1.900 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Aqua Universalis Forte comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Fidji",
+          "brand": "Guy Laroche",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (88%)",
+          "priceRange": "R$ 270 a R$ 360 (ref. BR)",
+          "searchQuery": "Guy Laroche Fidji comprar",
+          "description": "Compartilha notas de Bergamota, Limão de Amalfi, Rosa na proposta cítrico floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "guy-laroche-fidji"
+        },
+        {
+          "name": "Terrapeutics Bergamota & Flor de Laranjeira Colônia",
+          "brand": "Granado",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (97%)",
+          "priceRange": "R$ 104 a R$ 125 (ref. BR)",
+          "searchQuery": "Granado Terrapeutics Bergamota & Flor de Laranjeira Colonia comprar",
+          "description": "Compartilha notas de Bergamota, Limão de Amalfi, Jasmim na proposta cítrico floral luminoso (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "granado-terrap-cha-branco"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dio Cologne",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Dio Cologne comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta cítrico almiscarado limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-dio-cologne"
+        },
+        {
+          "name": "Porto Neroli",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 179 a R$ 249 (ref. BR)",
+          "searchQuery": "Maison Alhambra Porto Neroli comprar",
+          "description": "Compartilha notas de Bergamota, Limão de Amalfi, Jasmim na proposta cítrico aromático néroli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-porto-neroli"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-aqua-vitae-forte",
+    "name": "Paris Aqua Vitae Forte",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-aqua-vitae-forte.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "Paris Aqua Vitae Forte, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Limão Siciliano e Mandarina, evolui com Laranja e Mandarina e firma base de Sândalo e Vetiver do Haiti.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "aquático",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Mandarina",
+        "Bergamota",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Laranja",
+        "Mandarina",
+        "Pimenta Rosa"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Vetiver do Haiti",
+        "Unmistakably refined"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Aqua Vitae Forte (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.320 a R$ 1.650 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Aqua Vitae Forte comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Be Delicious Golden",
+          "brand": "DKNY",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (80%)",
+          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+          "searchQuery": "DKNY Be Delicious Golden comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Laranja, Sândalo na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dkny-be-delicious-golden"
+        },
+        {
+          "name": "Club De Nuit Sillage 3.6",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 330 a R$ 410 (ref. BR)",
+          "searchQuery": "Armaf Club De Nuit Sillage 3.6 comprar",
+          "description": "Compartilha notas de Limão Siciliano, Bergamota, Pimenta Rosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-sillage-3-6"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Mandarine",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Mandarine comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta Rosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mandarine"
+        },
+        {
+          "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
+          "description": "Compartilha notas de Mandarina, Sândalo na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-baccarat-rouge-540",
+    "name": "Paris Baccarat Rouge 540",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-baccarat-rouge-540.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e âmbar.",
+    "summary": "Paris Baccarat Rouge 540, de Maison Francis Kurkdjian, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Açafrão e Jasmim, evolui com Madeira de Âmbar e Âmbar Cinzento e firma base de Cedro e Fir Resin.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Açafrão",
+        "Jasmim",
+        "Cedro"
+      ],
+      "coracao": [
+        "Madeira de Âmbar",
+        "Âmbar Cinzento"
+      ],
+      "fundo": [
+        "Cedro",
+        "Fir Resin"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Baccarat Rouge 540 (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 4.230 a R$ 5.290 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Baccarat Rouge 540 comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Club De Nuit Untold 34770",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
+          "priceRange": "R$ 330 a R$ 410 (ref. BR)",
+          "searchQuery": "Armaf Club De Nuit Untold 34770 comprar",
+          "description": "Compartilha notas de Açafrão, Jasmim, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-untold-34770"
+        },
+        {
+          "name": "Baroque La Rouge Extreme",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "Maison Alhambra Baroque La Rouge Extreme comprar",
+          "description": "Compartilha notas de Açafrão, Jasmim, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-baroque-la-rouge-extreme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XLVII (Baccarat Rouge)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (96%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLVII (Baccarat Rouge) comprar",
+          "description": "Compartilha notas de Açafrão, Jasmim, Cedro na proposta âmbar floral amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xlvii-baccarat-rouge"
+        },
+        {
+          "name": "Unique Red",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 162 a R$ 207 (ref. BR)",
+          "searchQuery": "In The Box Unique Red comprar",
+          "description": "Compartilha notas de Açafrão, Jasmim, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-unique-red"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-baccarat-rouge-540-scented-body-oil",
+    "name": "Paris Baccarat Rouge 540 Scented Body Oil",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-baccarat-rouge-540-scented-body-oil.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Âmbar Especiado",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta âmbar especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes âmbar e especiado.",
+    "summary": "Paris Baccarat Rouge 540 Scented Body Oil, de Maison Francis Kurkdjian, apresenta construção âmbar especiado voltada ao público compartilhável. Abre com Açafrão e Jasmim, evolui com Âmbar e Âmbar Cinzento e firma base de Jasmim e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "aquático",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Açafrão",
+        "Jasmim",
+        "Âmbar"
+      ],
+      "coracao": [
+        "Âmbar",
+        "Âmbar Cinzento"
+      ],
+      "fundo": [
+        "Jasmim",
+        "Âmbar",
+        "Âmbar Cinzento"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Baccarat Rouge 540 Scented Body Oil (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Baccarat Rouge 540 Scented Body Oil comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Saffron Hamra Attar",
+          "brand": "Amouage",
+          "similarityLabel": "Alta afinidade âmbar e especiado (88%)",
+          "priceRange": "R$ 1.820 a R$ 2.380 (ref. BR)",
+          "searchQuery": "Amouage Saffron Hamra Attar comprar",
+          "description": "Compartilha notas de Açafrão, Âmbar na proposta âmbar especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amouage-saffron-hamra-attar"
+        },
+        {
+          "name": "Franck Boclet Leather",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Proposta âmbar e especiado semelhante (76%)",
+          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+          "searchQuery": "Calvin Klein Franck Boclet Leather comprar",
+          "description": "Compartilha notas de Açafrão, Jasmim, Âmbar na proposta âmbar cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "calvin-klein-franck-boclet-leather"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Leather",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Leather comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta couro floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-leather"
+        },
+        {
+          "name": "Amber & Leather",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 179 a R$ 249 (ref. BR)",
+          "searchQuery": "Maison Alhambra Amber & Leather comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta couro floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-amber-leather"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-gentle-fluidity-gold",
+    "name": "Paris Gentle Fluidity Gold",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-gentle-fluidity-gold.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes baunilha e âmbar.",
+    "summary": "Paris Gentle Fluidity Gold, de Maison Francis Kurkdjian, apresenta construção baunilha âmbar voltada ao público compartilhável. Abre com Coentro e Leading into the, evolui com Bagas de Zimbro e Zimbro e firma base de Baunilha e Enveloped by the deep.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Coentro",
+        "Leading into the"
+      ],
+      "coracao": [
+        "Bagas de Zimbro",
+        "Zimbro",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Enveloped by the deep",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Gentle Fluidity Gold (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.700 a R$ 2.130 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Gentle Fluidity Gold comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Absolute Aphrodisiac",
+          "brand": "Initio Parfums Privés",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (72%)",
+          "priceRange": "R$ 3.030 a R$ 3.790 (ref. BR)",
+          "searchQuery": "Initio Parfums Privés Absolute Aphrodisiac comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar, Almíscar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "initio-parfums-prives-absolute-aphrodisiac"
+        },
+        {
+          "name": "Your Touch Amber",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (83%)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+          "searchQuery": "Maison Alhambra Your Touch Amber comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-your-touch-amber"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XV - Inspiração Olfativa Erba Pura | Xerjoff -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XV - Inspiração Olfativa Erba Pura | Xerjoff - comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar, Almíscar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xv-inspiracao-olfativa-erba-pura-xerjoff"
+        },
+        {
+          "name": "Ag47",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 144 a R$ 186 (ref. BR)",
+          "searchQuery": "Par Fun Ag47 comprar",
+          "description": "Compartilha notas de Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-ag47"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-lumiere-noire",
+    "name": "Paris Lumiere Noire",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-lumiere-noire.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e âmbar.",
+    "summary": "Paris Lumiere Noire, de Maison Francis Kurkdjian, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Rosa e Patchouli, evolui com Incenso e firma base de Rosa e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Patchouli",
+        "Incenso"
+      ],
+      "coracao": [
+        "Incenso"
+      ],
+      "fundo": [
+        "Rosa",
+        "Patchouli",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Lumiere Noire (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.400 a R$ 1.460 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Maison Francis Kurkdjian Paris Lumiere Noire comprar",
+        "note": "Versão EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Angelique Encens",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (92%)",
+          "priceRange": "R$ 1.550 a R$ 1.610 (ref. BR)",
+          "searchQuery": "Creed Angelique Encens comprar",
+          "description": "Compartilha notas de Rosa, Patchouli, Incenso na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-angelique-encens"
+        },
+        {
+          "name": "Oud Immortel",
+          "brand": "Byredo",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.310 a R$ 1.700 (ref. BR)",
+          "searchQuery": "Byredo Oud Immortel comprar",
+          "description": "Compartilha notas de Rosa, Patchouli, Incenso na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "byredo-oud-immortel"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Odyssey Nexus",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 280 a R$ 370 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Nexus comprar",
+          "description": "Compartilha notas de Rosa, Patchouli, Incenso na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-nexus"
+        },
+        {
+          "name": "Ventus Ela",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Ventus Ela comprar",
+          "description": "Compartilha notas de Patchouli na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-ventus-ela"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-masculin-pluriel",
+    "name": "Paris Masculin Pluriel",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-masculin-pluriel.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "Paris Masculin Pluriel, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Bergamota e Limão Siciliano, evolui com Noz-moscada e Anis Estrelado e firma base de Vetiver e Musgo de Carvalho.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "lavanda",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Limão Siciliano",
+        "Noz-moscada"
+      ],
+      "coracao": [
+        "Noz-moscada",
+        "Anis Estrelado"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Musgo de Carvalho",
+        "Musgo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Masculin Pluriel (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.340 a R$ 1.680 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Masculin Pluriel comprar",
+        "note": "Versão oficial EDT de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Egypt",
+          "brand": "Eight & Bob",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+          "searchQuery": "Eight & Bob Egypt comprar",
+          "description": "Compartilha notas de Limão Siciliano, Noz-moscada na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "eight-bob-egypt"
+        },
+        {
+          "name": "Club De Nuit Urban",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
+          "priceRange": "R$ 200 a R$ 260 (ref. BR)",
+          "searchQuery": "Armaf Club De Nuit Urban comprar",
+          "description": "Compartilha notas de Bergamota, Noz-moscada, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-urban"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "TORINI",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Ohana Kameala TORINI comprar",
+          "description": "Compartilha notas de Limão Siciliano na proposta amadeirado cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-torini"
+        },
+        {
+          "name": "Tag Him Pour Homme",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
+          "searchQuery": "Armaf Tag Him Pour Homme comprar",
+          "description": "Compartilha notas de Bergamota, Limão Siciliano, Noz-moscada na proposta amadeirado especiado azul (EDT (8 a 15%)).",
+          "linkedPerfumeId": "armaf-tag-him"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-oud",
+    "name": "Paris Oud",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-oud.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e baunilha.",
+    "summary": "Paris Oud, de Maison Francis Kurkdjian, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Açafrão e Elemi Resin, evolui com Cedro e Cedro do Atlas e firma base de Oud e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "aquático",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Açafrão",
+        "Elemi Resin"
+      ],
+      "coracao": [
+        "Cedro",
+        "Cedro do Atlas",
+        "Patchouli"
+      ],
+      "fundo": [
+        "Oud",
+        "Patchouli",
+        "Depth"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Oud (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 2.660 a R$ 3.330 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Oud comprar",
+        "note": "Versão oficial Parfum de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Fortis",
+          "brand": "Kintessence LLC Liquides Imaginaires",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
+          "priceRange": "R$ 1.130 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Kintessence LLC Liquides Imaginaires Fortis comprar",
+          "description": "Compartilha notas de Açafrão, Cedro, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "kintessence-llc-liquides-imaginaires-fortis"
+        },
+        {
+          "name": "Red Tabacco",
+          "brand": "Mancera",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+          "searchQuery": "Mancera Red Tabacco comprar",
+          "description": "Compartilha notas de Açafrão, Patchouli, Oud na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-red-tabacco"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXXII (Boss Bottled Night)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXXII (Boss Bottled Night) comprar",
+          "description": "Compartilha notas de Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxxii-boss-bottled-night"
+        },
+        {
+          "name": "Spectre Ghost",
+          "brand": "French Avenue",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 259 a R$ 349 (ref. BR)",
+          "searchQuery": "French Avenue Spectre Ghost comprar",
+          "description": "Compartilha notas de Cedro, Patchouli na proposta especiado baunilha amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "french-avenue-spectre-ghost"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-oud-satin-mood",
+    "name": "Paris Oud Satin Mood",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-oud-satin-mood.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e baunilha.",
+    "summary": "Paris Oud Satin Mood, de Maison Francis Kurkdjian, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Bergamota e Rosa, evolui com Rosa Turca e Violeta e firma base de Oud e Madeira Guaiaco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Rosa",
+        "Rosa Turca"
+      ],
+      "coracao": [
+        "Rosa Turca",
+        "Violeta"
+      ],
+      "fundo": [
+        "Oud",
+        "Madeira Guaiaco",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Oud Satin Mood (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 2.890 a R$ 3.610 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Oud Satin Mood comprar",
+        "note": "Versão oficial Parfum de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Royal Princess Oud",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.500 a R$ 1.560 (ref. BR)",
+          "searchQuery": "Creed Royal Princess Oud comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Violeta na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-royal-princess-oud"
+        },
+        {
+          "name": "Aoud Blue Notes",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
+          "searchQuery": "Mancera Aoud Blue Notes comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Violeta na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-aoud-blue-notes"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Bergamota, Rosa na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "Mithos",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 161 a R$ 209 (ref. BR)",
+          "searchQuery": "Par Fun Mithos comprar",
+          "description": "Compartilha notas de Bergamota, Madeira Guaiaco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mithos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-paris-oud-silk-mood",
+    "name": "Paris Oud Silk Mood",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Paris",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-paris-oud-silk-mood.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e baunilha.",
+    "summary": "Paris Oud Silk Mood, de Maison Francis Kurkdjian, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Bergamota e Bergamota da Calábria, evolui com Rosa Turca e Violeta e firma base de Cedro do Atlas e Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Bergamota da Calábria",
+        "Rosa"
+      ],
+      "coracao": [
+        "Rosa Turca",
+        "Violeta"
+      ],
+      "fundo": [
+        "Cedro do Atlas",
+        "Oud",
+        "Madeira Guaiaco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Paris Oud Silk Mood (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.960 a R$ 2.450 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Paris Oud Silk Mood comprar",
+        "note": "Versão oficial Parfum de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Number One",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.360 a R$ 1.770 (ref. BR)",
+          "searchQuery": "Bond No. 9 Number One comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Madeira Guaiaco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-number-one"
+        },
+        {
+          "name": "Roses & Chocolate",
+          "brand": "Mancera",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Mancera Roses & Chocolate comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Violeta na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-roses-chocolate"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXV (Chloe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
+          "description": "Compartilha notas de Bergamota, Violeta na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
+        },
+        {
+          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Euphoria Sensuale - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Rosa, Cedro do Atlas na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-euphoria-sensuale-colecao-match-of-senses-parfum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "maison-francis-kurkdjian-pluriel",
+    "name": "Pluriel",
+    "brand": "Maison Francis Kurkdjian",
+    "line": "Pluriel",
+    "imageUrl": "/images/perfumes/maison-francis-kurkdjian-pluriel.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Maison Francis Kurkdjian",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Maison Francis Kurkdjian alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Maison Francis Kurkdjian centrada nos acordes amadeirado e cítrico.",
+    "summary": "Pluriel, de Maison Francis Kurkdjian, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Bergamota e Bergamota da Calábria, evolui com Violeta e Jasmim e firma base de Patchouli e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Bergamota da Calábria",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Violeta",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Vetiver",
+        "Vetiver do Haiti"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Maison Francis Kurkdjian Pluriel (100ml)",
+        "brand": "Maison Francis Kurkdjian",
+        "priceRange": "R$ 1.320 a R$ 1.650 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Maison Francis Kurkdjian Pluriel comprar",
+        "note": "Versão oficial EDP de Maison Francis Kurkdjian comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "A Sent",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (92%)",
+          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+          "searchQuery": "Issey Miyake A Sent comprar",
+          "description": "Compartilha notas de Limão Siciliano, Jasmim na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "issey-miyake-a-sent"
+        },
+        {
+          "name": "Fleurissimo",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (92%)",
+          "priceRange": "R$ 1.550 a R$ 1.820 (ref. BR)",
+          "searchQuery": "Creed Fleurissimo comprar",
+          "description": "Compartilha notas de Bergamota, Violeta, Jasmim na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-fleurissimo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Branco Pat",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Branco Pat comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-branco-pat"
+        },
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Patchouli na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
         }
       ]
     }

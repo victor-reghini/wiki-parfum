@@ -140,21 +140,22 @@ function partitionByOriginAndBrand(perfumes: readonly Perfume[]): readonly Parti
     ['Internacional', 'internacional'],
   ] as const) {
     const scoped = perfumes.filter((p) => p.origin === origin);
-    const byBrand = new Map<string, Perfume[]>();
+    const bySlug = new Map<string, Perfume[]>();
 
     for (const perfume of scoped) {
-      const list = byBrand.get(perfume.brand) ?? [];
+      const slug = slugifyBrand(perfume.brand);
+      const list = bySlug.get(slug) ?? [];
       list.push(perfume);
-      byBrand.set(perfume.brand, list);
+      bySlug.set(slug, list);
     }
 
     const otherBrands: Perfume[] = [];
     const dedicatedBrands: { slug: string; items: Perfume[] }[] = [];
 
-    for (const [brand, brandPerfumes] of byBrand.entries()) {
+    for (const [slug, brandPerfumes] of bySlug.entries()) {
       if (brandPerfumes.length >= BRAND_FILE_THRESHOLD) {
         dedicatedBrands.push({
-          slug: slugifyBrand(brand),
+          slug,
           items: sortPerfumesDeterministically(brandPerfumes),
         });
       } else {

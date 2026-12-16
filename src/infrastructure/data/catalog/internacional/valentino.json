@@ -1,5 +1,371 @@
 [
   {
+    "id": "valentino-born-in-roma-donna-extradose-le-parfum",
+    "name": "Born In Roma Donna Extradose Le Parfum",
+    "brand": "Valentino",
+    "line": "Born",
+    "imageUrl": "/images/perfumes/valentino-born-in-roma-donna-extradose-le-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes baunilha e âmbar.",
+    "summary": "Born In Roma Donna Extradose Le Parfum, de Valentino, apresenta construção familia olfativa: voltada ao público feminino. Abre com Groselha Preta, evolui com Rum e firma base de Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Preta"
+      ],
+      "coracao": [
+        "Rum"
+      ],
+      "fundo": [
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Born In Roma Donna Extradose Le Parfum (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 570 a R$ 730 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Born In Roma Donna Extradose Le Parfum comprar",
+        "note": "Versão oficial Parfum de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Alira",
+          "brand": "Avatim",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 219 a R$ 269 (ref. BR)",
+          "searchQuery": "Avatim Alira Deo Parfum 100ml comprar",
+          "description": "Compartilha notas de Groselha Preta, Baunilha na proposta oriental floral (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "avatim-alira"
+        },
+        {
+          "name": "212 VIP Eau de Parfum",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 560 a R$ 720 (ref. BR)",
+          "searchQuery": "Carolina Herrera 212 VIP Eau de Parfum comprar",
+          "description": "Compartilha notas de Rum, Baunilha na proposta oriental baunilha rum (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ch-212-vip-feminino"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Divinae",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "Nuancielo Divinae comprar",
+          "description": "Compartilha notas de Rum, Baunilha na proposta oriental baunilha limão (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-divinae"
+        },
+        {
+          "name": "My Duality",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 149 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes My Duality comprar",
+          "description": "Compartilha notas de Baunilha na proposta oriental floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-my-duality"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-born-in-roma-uomo-extradose",
+    "name": "Born In Roma Uomo Extradose",
+    "brand": "Valentino",
+    "line": "Born",
+    "imageUrl": "/images/perfumes/valentino-born-in-roma-uomo-extradose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e âmbar.",
+    "summary": "Born In Roma Uomo Extradose, de Valentino, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Notas Especiadas, evolui com Lavanda Silvestre e firma base de Notas Amadeiradas.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Notas Especiadas"
+      ],
+      "coracao": [
+        "Lavanda Silvestre"
+      ],
+      "fundo": [
+        "Notas Amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Born In Roma Uomo Extradose (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 790 a R$ 1.010 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Born In Roma Uomo Extradose comprar",
+        "note": "Versão oficial EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Ocean |",
+          "brand": "Sacratu",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Sacratu Ocean | comprar",
+          "description": "Compartilha notas de Lavanda Silvestre, Notas Amadeiradas na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-ocean"
+        },
+        {
+          "name": "1 Million Paco",
+          "brand": "Rabanne",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 460 a R$ 590 (ref. BR)",
+          "searchQuery": "Rabanne 1 Million Paco comprar",
+          "description": "Compartilha notas de Notas Especiadas, Notas Amadeiradas na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "rabanne-1-million-paco"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Profondo",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Profondo comprar",
+          "description": "Compartilha notas de Lavanda Silvestre na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-profondo"
+        },
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Lavanda Silvestre na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-born-in-roma-uomo-purple",
+    "name": "Born In Roma Uomo Purple",
+    "brand": "Valentino",
+    "line": "Born",
+    "imageUrl": "/images/perfumes/valentino-born-in-roma-uomo-purple.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e âmbar.",
+    "summary": "Born In Roma Uomo Purple, de Valentino, apresenta construção familia olfativa: voltada ao público masculino. Abre com Cardomomo, evolui com Lavadin e firma base de Coco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardomomo"
+      ],
+      "coracao": [
+        "Lavadin"
+      ],
+      "fundo": [
+        "Coco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Born In Roma Uomo Purple (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 610 a R$ 780 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Born In Roma Uomo Purple comprar",
+        "note": "Versão oficial EDT de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hawas Exotic",
+          "brand": "Rasasi",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (82%)",
+          "priceRange": "R$ 300 a R$ 400 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Exotic comprar",
+          "description": "Compartilha notas de Coco na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-exotic"
+        },
+        {
+          "name": "Original Aqua",
+          "brand": "Lacoste",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 530 a R$ 680 (ref. BR)",
+          "searchQuery": "Lacoste Original Aqua comprar",
+          "description": "Segue a mesma proposta familia olfativa: (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lacoste-original-aqua"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Elixir",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Elixir comprar",
+          "description": "Segue a mesma proposta aromático especiado intenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-elixir"
+        },
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Segue a mesma proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        }
+      ]
+    }
+  },
+  {
     "id": "valentino-born-in-roma-extradose-donna",
     "name": "Born in Roma Extradose Donna",
     "brand": "Valentino",
@@ -1610,6 +1976,2973 @@
     }
   },
   {
+    "id": "valentino-coral-fantasy-donna-born-in-roma",
+    "name": "Coral Fantasy Donna Born In Roma",
+    "brand": "Valentino",
+    "line": "Coral",
+    "imageUrl": "/images/perfumes/valentino-coral-fantasy-donna-born-in-roma.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes cítrico e doce.",
+    "summary": "Coral Fantasy Donna Born In Roma, de Valentino, apresenta construção familia olfativa: voltada ao público feminino. Abre com Laranja, evolui com Acorde de Rosa e firma base de Jasmim.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja"
+      ],
+      "coracao": [
+        "Acorde de Rosa"
+      ],
+      "fundo": [
+        "Jasmim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Coral Fantasy Donna Born In Roma (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 520 a R$ 660 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Coral Fantasy Donna Born In Roma comprar",
+        "note": "Versão oficial EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Haya Eau de Parfum",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade cítrico e doce (91%)",
+          "priceRange": "R$ 189 a R$ 259 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Haya Eau de Parfum comprar",
+          "description": "Compartilha notas de Laranja, Acorde de Rosa, Jasmim na proposta floral frutado espumante (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-haya"
+        },
+        {
+          "name": "Donna Born in Roma Coral Fantasy",
+          "brand": "Valentino",
+          "similarityLabel": "Proposta cítrico e doce semelhante (83%)",
+          "priceRange": "R$ 620 a R$ 810 (ref. BR)",
+          "searchQuery": "Valentino Donna Born in Roma Coral Fantasy comprar",
+          "description": "Compartilha notas de Laranja, Acorde de Rosa, Jasmim na proposta floral frutado kiwi rosa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-donna-bir-coral-fantasy"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Laranja, Acorde de Rosa, Jasmim na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        },
+        {
+          "name": "SCARPOPPY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala SCARPOPPY comprar",
+          "description": "Compartilha notas de Laranja, Acorde de Rosa na proposta floral branco baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-scarpoppy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-coral-fantasy-uomo-born-in-roma",
+    "name": "Coral Fantasy Uomo Born In Roma",
+    "brand": "Valentino",
+    "line": "Coral",
+    "imageUrl": "/images/perfumes/valentino-coral-fantasy-uomo-born-in-roma.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Âmbar Doce",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta âmbar doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes âmbar e doce.",
+    "summary": "Coral Fantasy Uomo Born In Roma, de Valentino, apresenta construção âmbar doce voltada ao público masculino. Abre com Maçã, evolui com Sálvia e firma base de Tabaco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã"
+      ],
+      "coracao": [
+        "Sálvia"
+      ],
+      "fundo": [
+        "Tabaco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Coral Fantasy Uomo Born In Roma (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 590 a R$ 750 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Coral Fantasy Uomo Born In Roma comprar",
+        "note": "Versão oficial EDT de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "She",
+          "brand": "Usher",
+          "similarityLabel": "Proposta âmbar e doce semelhante (79%)",
+          "priceRange": "R$ 170 a R$ 230 (ref. BR)",
+          "searchQuery": "Usher She comprar",
+          "description": "Compartilha notas de Maçã na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "usher-she"
+        },
+        {
+          "name": "Ruby",
+          "brand": "Kajal",
+          "similarityLabel": "Proposta âmbar e doce semelhante (78%)",
+          "priceRange": "R$ 1.150 a R$ 1.430 (ref. BR)",
+          "searchQuery": "Kajal Ruby comprar",
+          "description": "Compartilha notas de Maçã na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "kajal-ruby"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lxv",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Lxv comprar",
+          "description": "Segue a mesma proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-lxv"
+        },
+        {
+          "name": "Andrô",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Andrô comprar",
+          "description": "Segue a mesma proposta âmbar floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-andro"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-donna",
+    "name": "Donna",
+    "brand": "Valentino",
+    "line": "Donna",
+    "imageUrl": "/images/perfumes/valentino-donna.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Sonia Constant",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e baunilha.",
+    "summary": "Donna, de Valentino, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Bergamota e Rosa, evolui com Rosa Búlgara e Íris e firma base de Baunilha e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Rosa",
+        "Rosa Búlgara"
+      ],
+      "coracao": [
+        "Rosa Búlgara",
+        "Íris",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Patchouli",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Donna (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Donna comprar",
+        "note": "Versão EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Rock 'N Rose",
+          "brand": "Valentino",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Valentino Rock 'N Rose comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Íris na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-rock-n-rose"
+        },
+        {
+          "name": "Royal Princess Oud",
+          "brand": "Creed",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 1.500 a R$ 1.560 (ref. BR)",
+          "searchQuery": "Creed Royal Princess Oud comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Íris na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-royal-princess-oud"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "Mad Coco",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Mad Coco comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mad-coco"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-donna-acqua",
+    "name": "Donna Acqua",
+    "brand": "Valentino",
+    "line": "Donna",
+    "imageUrl": "/images/perfumes/valentino-donna-acqua.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Doce",
+    "perfumer": "Sonia Constant",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e doce.",
+    "summary": "Donna Acqua, de Valentino, apresenta construção amadeirado doce voltada ao público feminino. Abre com Pera e Jasmim, evolui com Amêndoa e Sândalo e firma base de Jasmim e Amêndoa.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Jasmim",
+        "Amêndoa"
+      ],
+      "coracao": [
+        "Amêndoa",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Jasmim",
+        "Amêndoa",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Donna Acqua (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Donna Acqua comprar",
+        "note": "Versão EDT de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "I Want Choo Le",
+          "brand": "Jimmy Choo",
+          "similarityLabel": "Alta afinidade amadeirado e doce (92%)",
+          "priceRange": "R$ 550 a R$ 730 (ref. BR)",
+          "searchQuery": "Jimmy Choo I Want Choo Le comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Sândalo na proposta amadeirado doce (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "jimmy-choo-i-want-choo-le"
+        },
+        {
+          "name": "Luna Intenso",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade amadeirado e doce (88%)",
+          "priceRange": "R$ 179 a R$ 225 (ref. BR)",
+          "searchQuery": "Natura Luna Intenso Deo Parfum 50ml comprar",
+          "description": "Compartilha notas de Pera, Jasmim, Sândalo na proposta chipre amadeirado intenso (EDP (15 a 18%)).",
+          "linkedPerfumeId": "luna-intenso"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fields at Nightfall",
+          "brand": "Zara",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 189 a R$ 249 (ref. BR)",
+          "searchQuery": "Zara Fields at Nightfall comprar",
+          "description": "Compartilha notas de Jasmim, Sândalo na proposta oriental amadeirado pralinê (EDP (15 a 20%)).",
+          "linkedPerfumeId": "zara-fields-at-nightfall"
+        },
+        {
+          "name": "Candy Sugar",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 161 a R$ 209 (ref. BR)",
+          "searchQuery": "Par Fun Candy Sugar comprar",
+          "description": "Compartilha notas de Pera na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-candy-sugar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-donna-born-in-roma-extradose",
+    "name": "Donna Born In Roma Extradose",
+    "brand": "Valentino",
+    "line": "Donna",
+    "imageUrl": "/images/perfumes/valentino-donna-born-in-roma-extradose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes baunilha e âmbar.",
+    "summary": "Donna Born In Roma Extradose, de Valentino, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Baunilha e Âmbar, evolui com Rum e firma base de Baunilha e Seductive.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Baunilha",
+        "Âmbar",
+        "Rum"
+      ],
+      "coracao": [
+        "Rum"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Seductive"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Donna Born In Roma Extradose (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 1.170 a R$ 1.460 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Valentino Donna Born In Roma Extradose comprar",
+        "note": "Versão oficial Parfum de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Vanille Bourbon",
+          "brand": "Condé Parfum",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 420 a R$ 515 (ref. BR)",
+          "searchQuery": "Condé Parfum Vanille Bourbon comprar",
+          "description": "Compartilha notas de Baunilha, Rum na proposta baunilha doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "conde-parfum-vanille-bourbon"
+        },
+        {
+          "name": "Goddess Amber Vanilla",
+          "brand": "Burberry",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
+          "priceRange": "R$ 730 a R$ 970 (ref. BR)",
+          "searchQuery": "Burberry Goddess Amber Vanilla comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "burberry-goddess-amber-vanilla"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Love Expresso",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 157 a R$ 203 (ref. BR)",
+          "searchQuery": "Par Fun Love Expresso comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-love-expresso"
+        },
+        {
+          "name": "Nuit Eau de Parfum",
+          "brand": "Zara",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
+          "searchQuery": "Zara Nuit Eau de Parfum comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "zara-nuit-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-donna-born-in-roma-purple-melancholia",
+    "name": "Donna Born in Roma Purple Melancholia",
+    "brand": "Valentino",
+    "line": "Donna",
+    "imageUrl": "/images/perfumes/valentino-donna-born-in-roma-purple-melancholia.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Floral branco",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta baunilha floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes baunilha e floral branco.",
+    "summary": "Donna Born in Roma Purple Melancholia, de Valentino, apresenta construção baunilha floral branco voltada ao público feminino. Abre com Ameixa e Osmanthus, evolui com Baunilha e firma base de Ameixa e Osmanthus.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Ameixa",
+        "Osmanthus",
+        "Baunilha"
+      ],
+      "coracao": [
+        "Baunilha"
+      ],
+      "fundo": [
+        "Ameixa",
+        "Osmanthus",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Donna Born in Roma Purple Melancholia (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 1.010 a R$ 1.330 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Donna Born in Roma Purple Melancholia comprar",
+        "note": "Versão EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tododia Ameixa e Flor de Baunilha",
+          "brand": "Natura",
+          "similarityLabel": "Proposta baunilha e floral branco semelhante (82%)",
+          "priceRange": "R$ 64 a R$ 84 (ref. BR)",
+          "searchQuery": "Natura Tododia Ameixa e Flor de Baunilha Body Splash 200ml comprar",
+          "description": "Compartilha notas de Ameixa, Baunilha na proposta frutal floral adocicado (Body Splash (2 a 4%)).",
+          "linkedPerfumeId": "tododia-ameixa-baunilha-splash"
+        },
+        {
+          "name": "The One Eau de Parfum Feminino",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Proposta baunilha e floral branco semelhante (79%)",
+          "priceRange": "R$ 560 a R$ 740 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana The One Eau de Parfum Feminino comprar",
+          "description": "Compartilha notas de Ameixa, Baunilha na proposta oriental floral pêssego baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dg-the-one-fem-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        },
+        {
+          "name": "SCARPOPPY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala SCARPOPPY comprar",
+          "description": "Compartilha notas de Baunilha na proposta floral branco baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-scarpoppy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-donna-born-in-roma-the-gold-limited-edition",
+    "name": "Donna Born in Roma the Gold Limited Edition",
+    "brand": "Valentino",
+    "line": "Donna",
+    "imageUrl": "/images/perfumes/valentino-donna-born-in-roma-the-gold-limited-edition.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Doce",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta cítrico doce",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes cítrico e doce.",
+    "summary": "Donna Born in Roma the Gold Limited Edition, de Valentino, apresenta construção cítrico doce voltada ao público feminino. Abre com Mandarina e Coco, evolui com Gardênia e firma base de Mandarina e Coco.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Coco",
+        "Gardênia"
+      ],
+      "coracao": [
+        "Gardênia"
+      ],
+      "fundo": [
+        "Mandarina",
+        "Coco",
+        "Gardênia"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Donna Born in Roma the Gold Limited Edition (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 1.040 a R$ 1.380 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Donna Born in Roma the Gold Limited Edition comprar",
+        "note": "Versão EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Candy Land Marshmellow",
+          "brand": "Jequiti",
+          "similarityLabel": "Proposta cítrico e doce semelhante (83%)",
+          "priceRange": "R$ 35 a R$ 45 (ref. BR)",
+          "searchQuery": "Jequiti Candy Land Marshmellow comprar",
+          "description": "Compartilha notas de Mandarina, Coco na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-candy-land-marshmellow"
+        },
+        {
+          "name": "One Touch Warm",
+          "brand": "WePink",
+          "similarityLabel": "Proposta cítrico e doce semelhante (81%)",
+          "priceRange": "R$ 100 a R$ 125 (ref. BR)",
+          "searchQuery": "WePink One Touch Warm comprar",
+          "description": "Compartilha notas de Mandarina, Coco na proposta floral branco cítrico (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-one-touch-warm-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "IPNOTIC POZON",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala IPNOTIC POZON comprar",
+          "description": "Compartilha notas de Mandarina, Coco na proposta floral branco cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-ipnotic-pozon"
+        },
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Mandarina na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-donna-intense-born-in-roma",
+    "name": "Donna Intense Born In Roma",
+    "brand": "Valentino",
+    "line": "Donna",
+    "imageUrl": "/images/perfumes/valentino-donna-intense-born-in-roma.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e baunilha.",
+    "summary": "Donna Intense Born In Roma, de Valentino, apresenta construção familia olfativa: voltada ao público feminino. Abre com Baunilha, evolui com Jasmim e firma base de Benjoim.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Baunilha"
+      ],
+      "coracao": [
+        "Jasmim"
+      ],
+      "fundo": [
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Donna Intense Born In Roma (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 550 a R$ 700 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Donna Intense Born In Roma comprar",
+        "note": "Versão oficial EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Amore Bloom",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 81 a R$ 106 (ref. BR)",
+          "searchQuery": "Jequiti Amore Bloom comprar",
+          "description": "Compartilha notas de Baunilha, Jasmim, Benjoim na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "jequiti-amore-bloom"
+        },
+        {
+          "name": "Daisy Eau so Intense",
+          "brand": "Marc Jacobs",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
+          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
+          "searchQuery": "Marc Jacobs Daisy Eau so Intense comprar",
+          "description": "Compartilha notas de Baunilha, Jasmim, Benjoim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "marc-jacobs-daisy-eau-so-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PARADOX",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala PARADOX comprar",
+          "description": "Compartilha notas de Baunilha, Jasmim, Benjoim na proposta âmbar floral branco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-paradox"
+        },
+        {
+          "name": "Classe Co",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Classe Co comprar",
+          "description": "Compartilha notas de Baunilha, Jasmim, Benjoim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-classe-co"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-donna-rosa-verde",
+    "name": "Donna Rosa Verde",
+    "brand": "Valentino",
+    "line": "Donna",
+    "imageUrl": "/images/perfumes/valentino-donna-rosa-verde.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Especiado",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta cítrico especiado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes cítrico e especiado.",
+    "summary": "Donna Rosa Verde, de Valentino, apresenta construção cítrico especiado voltada ao público compartilhável. Abre com Bergamota e Gengibre, evolui com Chá e Rosa e firma base de Chá e Rosa.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Gengibre",
+        "Chá"
+      ],
+      "coracao": [
+        "Chá",
+        "Rosa",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Chá",
+        "Rosa",
+        "Magnólia"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Donna Rosa Verde (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Donna Rosa Verde comprar",
+        "note": "Versão EDT de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Neroli Portofino Acqua",
+          "brand": "Tom Ford",
+          "similarityLabel": "Alta afinidade cítrico e especiado (97%)",
+          "priceRange": "R$ 1.450 a R$ 2.450 (ref. BR)",
+          "searchQuery": "Tom Ford Neroli Portofino Acqua comprar",
+          "description": "Compartilha notas de Bergamota na proposta cítrico (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "tom-ford-neroli-portofino-acqua"
+        },
+        {
+          "name": "Capim-Limão Gengibre L’Occitane Au Brésil",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (83%)",
+          "priceRange": "R$ 115 a R$ 195 (ref. BR)",
+          "searchQuery": "L'Occitane au Bresil Capim-Limao Gengibre L’Occitane Au Bresil comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre na proposta cítrico (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "l-occitane-au-bresil-capim-limao-gengibre"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "OMNI AMY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala OMNI AMY comprar",
+          "description": "Compartilha notas de Rosa na proposta cítrico especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-omni-amy"
+        },
+        {
+          "name": "Amalfi",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Amalfi comprar",
+          "description": "Compartilha notas de Bergamota na proposta cítrico aromático mediterrâneo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-amalfi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-valentino-donna-eau-de-parfum",
+    "name": "Valentino Donna Eau de Parfum",
+    "brand": "Valentino",
+    "line": "Donna",
+    "imageUrl": "/images/perfumes/valentino-valentino-donna-eau-de-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Chipre Floral",
+    "perfumer": "Sonia Constant",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco icônico inteiro cravejado em Rockstuds rosados com placa dourada",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#E8A6B4",
+    "bottleAccentHex": "#D4AF37",
+    "bottleMeaning": "Frasco original de Valentino alinhado à assinatura chipre floral.",
+    "summary": "Elegância romana clássica construída ao redor de rosa búlgara e íris atalcada equilibradas por bergamota, couro macio e baunilha.",
+    "occasions": [
+      "Outono",
+      "Inverno",
+      "Noite",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 80,
+      "verao": 70,
+      "outono": 76,
+      "dia": 80,
+      "noite": 80
+    },
+    "accords": [
+      {
+        "name": "atalcado",
+        "pct": 90
+      },
+      {
+        "name": "floral branco",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 80
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota"
+      ],
+      "coracao": [
+        "Íris",
+        "Rosa Búlgara"
+      ],
+      "fundo": [
+        "Couro",
+        "Baunilha",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Valentino Donna Eau de Parfum (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Valentino Valentino Donna Eau de Parfum comprar",
+        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Lily Eau de Parfum",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta atalcado e floral branco semelhante (87%)",
+          "priceRange": "R$ 299 a R$ 339 (ref. BR)",
+          "searchQuery": "Lily Eau de Parfum O Boticario 75ml comprar",
+          "description": "Compartilha notas de Íris, Rosa Búlgara, Baunilha na proposta floral bouquet (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lily-edp"
+        },
+        {
+          "name": "N°5 Eau de Parfum",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta atalcado e floral branco semelhante (87%)",
+          "priceRange": "R$ 990 a R$ 1.290 (ref. BR)",
+          "searchQuery": "Chanel N 5 Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Íris, Rosa Búlgara na proposta floral aldeídico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chanel-n5-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Elena",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Elena comprar",
+          "description": "Compartilha notas de Bergamota, Rosa Búlgara, Baunilha na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-elena"
+        },
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Baunilha, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-gold",
+    "name": "Gold",
+    "brand": "Valentino",
+    "line": "Gold",
+    "imageUrl": "/images/perfumes/valentino-gold.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e cítrico.",
+    "summary": "Gold, de Valentino, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Mandarina e Lima, evolui com Cardamomo e Gengibre e firma base de Sândalo e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Lima",
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Cardamomo",
+        "Gengibre",
+        "Canela"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Gold (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Gold comprar",
+        "note": "Versão EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "The Beat Perfume",
+          "brand": "Burberry",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
+          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+          "searchQuery": "Burberry The Beat Perfume comprar",
+          "description": "Compartilha notas de Mandarina, Cardamomo, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "burberry-the-beat-perfume"
+        },
+        {
+          "name": "Extravagance",
+          "brand": "Givenchy",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
+          "priceRange": "R$ 440 a R$ 500 (ref. BR)",
+          "searchQuery": "Givenchy Extravagance comprar",
+          "description": "Compartilha notas de Mandarina, Sândalo, Almíscar na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "givenchy-extravagance"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Gabi",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Gabi comprar",
+          "description": "Compartilha notas de Mandarina, Sândalo, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-gabi"
+        },
+        {
+          "name": "Heer",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
+          "searchQuery": "Paris Corner Heer comprar",
+          "description": "Compartilha notas de Gengibre, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-heer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-green-born-in-roma-donna",
+    "name": "Green Born In Roma Donna",
+    "brand": "Valentino",
+    "line": "Green",
+    "imageUrl": "/images/perfumes/valentino-green-born-in-roma-donna.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e baunilha.",
+    "summary": "Green Born In Roma Donna, de Valentino, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Chá Lapsang Souchoung, evolui com Absoluto de Jasmim e firma base de Extrato de Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Chá Lapsang Souchoung"
+      ],
+      "coracao": [
+        "Absoluto de Jasmim"
+      ],
+      "fundo": [
+        "Extrato de Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Green Born In Roma Donna (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 500 a R$ 640 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Green Born In Roma Donna comprar",
+        "note": "Versão oficial EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Rawaa",
+          "brand": "Al Haramain",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Al Haramain Rawaa comprar",
+          "description": "Compartilha notas de Absoluto de Jasmim, Extrato de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-haramain-rawaa"
+        },
+        {
+          "name": "Boss Intense",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Hugo Boss Boss Intense comprar",
+          "description": "Compartilha notas de Absoluto de Jasmim, Extrato de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hugo-boss-boss-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Juicy Melange Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
+          "description": "Compartilha notas de Absoluto de Jasmim, Extrato de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Absoluto de Jasmim, Extrato de Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-green-stravaganza-uomo-born-in-roma",
+    "name": "Green Stravaganza Uomo Born In Roma",
+    "brand": "Valentino",
+    "line": "Green",
+    "imageUrl": "/images/perfumes/valentino-green-stravaganza-uomo-born-in-roma.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e âmbar.",
+    "summary": "Green Stravaganza Uomo Born In Roma, de Valentino, apresenta construção familia olfativa: voltada ao público masculino. Abre com Bergamota da Calábria, evolui com Café e firma base de Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota da Calábria"
+      ],
+      "coracao": [
+        "Café"
+      ],
+      "fundo": [
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Green Stravaganza Uomo Born In Roma (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 430 a R$ 560 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Green Stravaganza Uomo Born In Roma comprar",
+        "note": "Versão oficial EDT de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Uomo Born in Roma Green Stravaganza",
+          "brand": "Valentino",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (78%)",
+          "priceRange": "R$ 600 a R$ 800 (ref. BR)",
+          "searchQuery": "Valentino Uomo Born in Roma Green Stravaganza comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Café, Vetiver na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "valentino-uomo-born-in-roma-green-stravaganza"
+        },
+        {
+          "name": "Euphoria Amber Gold",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "searchQuery": "Calvin Klein Euphoria Amber Gold comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Vetiver na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "calvin-klein-euphoria-amber-gold"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Boy Extreme",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 157 a R$ 203 (ref. BR)",
+          "searchQuery": "Par Fun Boy Extreme comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Vetiver na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-boy-extreme"
+        },
+        {
+          "name": "Xiv",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Xiv comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Café na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xiv"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-rock-n-rose",
+    "name": "Rock 'N Rose",
+    "brand": "Valentino",
+    "line": "Rock",
+    "imageUrl": "/images/perfumes/valentino-rock-n-rose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e baunilha.",
+    "summary": "Rock 'N Rose, de Valentino, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Bergamota e Laranja, evolui com Rosa e Flor de Laranjeira e firma base de Gardênia e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Laranja",
+        "Rosa"
+      ],
+      "coracao": [
+        "Rosa",
+        "Flor de Laranjeira",
+        "Íris"
+      ],
+      "fundo": [
+        "Gardênia",
+        "Baunilha",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Rock 'N Rose (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Rock 'N Rose comprar",
+        "note": "Versão EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Donna",
+          "brand": "Valentino",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+          "searchQuery": "Valentino Donna comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Íris na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-donna"
+        },
+        {
+          "name": "Armani My Way Le",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (86%)",
+          "priceRange": "R$ 680 a R$ 900 (ref. BR)",
+          "searchQuery": "Giorgio Armani Armani My Way Le comprar",
+          "description": "Compartilha notas de Bergamota, Laranja, Rosa na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "giorgio-armani-armani-my-way-le"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Mad Coco",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Mad Coco comprar",
+          "description": "Compartilha notas de Bergamota, Laranja, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mad-coco"
+        },
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Rosa, Flor de Laranjeira, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-uomo-born-in-roma-green-stravaganza",
+    "name": "Uomo Born in Roma Green Stravaganza",
+    "brand": "Valentino",
+    "line": "Uomo",
+    "imageUrl": "/images/perfumes/valentino-uomo-born-in-roma-green-stravaganza.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Nathalie Lorson",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e cítrico.",
+    "summary": "Uomo Born in Roma Green Stravaganza, de Valentino, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Bergamota e Bergamota da Calábria, evolui com Café e Vetiver e firma base de Bergamota da Calábria e Café.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Bergamota da Calábria",
+        "Café"
+      ],
+      "coracao": [
+        "Café",
+        "Vetiver"
+      ],
+      "fundo": [
+        "Bergamota da Calábria",
+        "Café",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Uomo Born in Roma Green Stravaganza (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 600 a R$ 800 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Uomo Born in Roma Green Stravaganza comprar",
+        "note": "Versão EDT de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Scent of Peace",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (89%)",
+          "priceRange": "R$ 1.350 a R$ 1.720 (ref. BR)",
+          "searchQuery": "Bond No. 9 Scent of Peace comprar",
+          "description": "Compartilha notas de Bergamota, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-scent-of-peace"
+        },
+        {
+          "name": "Ferragamo",
+          "brand": "Salvatore Ferragamo",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
+          "priceRange": "R$ 320 a R$ 380 (ref. BR)",
+          "searchQuery": "Salvatore Ferragamo Ferragamo comprar",
+          "description": "Compartilha notas de Bergamota, Vetiver na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "salvatore-ferragamo-ferragamo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Absolu Premium",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 139 a R$ 175 (ref. BR)",
+          "searchQuery": "Azza Parfums Absolu Premium comprar",
+          "description": "Compartilha notas de Bergamota, Vetiver na proposta amadeirado frutado especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-absolu-premium"
+        },
+        {
+          "name": "Jimmi Man",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
+          "searchQuery": "Par Fun Jimmi Man comprar",
+          "description": "Compartilha notas de Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-jimmi-man"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-uomo-born-in-roma-the-gold",
+    "name": "Uomo Born in Roma the Gold",
+    "brand": "Valentino",
+    "line": "Uomo",
+    "imageUrl": "/images/perfumes/valentino-uomo-born-in-roma-the-gold.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e baunilha.",
+    "summary": "Uomo Born in Roma the Gold, de Valentino, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Solar Notes e Spicy Notes, evolui com Cedro e Cedro da Virgínia e firma base de Baunilha e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Solar Notes",
+        "Spicy Notes",
+        "Noz-moscada"
+      ],
+      "coracao": [
+        "Cedro",
+        "Cedro da Virgínia",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Uomo Born in Roma the Gold (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 810 a R$ 1.070 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Uomo Born in Roma the Gold comprar",
+        "note": "Versão EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Malbec Magnetic",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (92%)",
+          "priceRange": "R$ 219 a R$ 249 (ref. BR)",
+          "searchQuery": "Malbec Magnetic O Boticario 100ml comprar",
+          "description": "Compartilha notas de Noz-moscada, Cedro, Âmbar na proposta amadeirado frutal (Deo Colônia (10 a 12%)).",
+          "linkedPerfumeId": "malbec-magnetic"
+        },
+        {
+          "name": "Derby Club House",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Armaf Derby Club House comprar",
+          "description": "Compartilha notas de Spicy Notes, Cedro, Âmbar na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "armaf-derby-club-house"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Sport Alura",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Sport Alura comprar",
+          "description": "Compartilha notas de Cedro, Âmbar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-sport-alura"
+        },
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Cedro, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-uomo-born-in-roma-yellow-dream",
+    "name": "Uomo Born in Roma Yellow Dream",
+    "brand": "Valentino",
+    "line": "Uomo",
+    "imageUrl": "/images/perfumes/valentino-uomo-born-in-roma-yellow-dream.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e baunilha.",
+    "summary": "Uomo Born in Roma Yellow Dream, de Valentino, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Abacaxi e Mandarina, evolui com Gengibre e Spices e firma base de Baunilha e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Abacaxi",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Gengibre",
+        "Spices"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Uomo Born in Roma Yellow Dream (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Uomo Born in Roma Yellow Dream comprar",
+        "note": "Versão EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "L'Homme Intense",
+          "brand": "Lacoste",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 320 a R$ 430 (ref. BR)",
+          "searchQuery": "Lacoste L'Homme Intense comprar",
+          "description": "Compartilha notas de Abacaxi, Mandarina, Gengibre na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lacoste-l-homme-intense"
+        },
+        {
+          "name": "The Most Wanted",
+          "brand": "Azzaro",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (79%)",
+          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
+          "searchQuery": "Azzaro The Most Wanted comprar",
+          "description": "Compartilha notas de Gengibre, Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "azzaro-the-most-wanted"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Gengibre, Baunilha, Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        },
+        {
+          "name": "Sport Alura",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Sport Alura comprar",
+          "description": "Compartilha notas de Mandarina, Baunilha, Cedro na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-sport-alura"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-uomo-green-stravaganza",
+    "name": "Uomo Green Stravaganza",
+    "brand": "Valentino",
+    "line": "Uomo",
+    "imageUrl": "/images/perfumes/valentino-uomo-green-stravaganza.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e âmbar.",
+    "summary": "Uomo Green Stravaganza, de Valentino, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Bergamota, evolui com Café e Dark e firma base de Vetiver e Earthy.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota"
+      ],
+      "coracao": [
+        "Café",
+        "Dark",
+        "And gently roasted)"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Earthy",
+        "And woody trail)"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Uomo Green Stravaganza (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 550 a R$ 690 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Valentino Uomo Green Stravaganza comprar",
+        "note": "Versão oficial EDT de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Green Stravaganza Uomo Born In Roma",
+          "brand": "Valentino",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (91%)",
+          "priceRange": "R$ 430 a R$ 560 (ref. BR)",
+          "searchQuery": "Valentino Green Stravaganza Uomo Born In Roma comprar",
+          "description": "Compartilha notas de Bergamota, Café, Vetiver na proposta familia olfativa: (EDT (5 a 15%)).",
+          "linkedPerfumeId": "valentino-green-stravaganza-uomo-born-in-roma"
+        },
+        {
+          "name": "Terre D'Hermes Pure Perfume",
+          "brand": "Hermès",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 580 a R$ 660 (ref. BR)",
+          "searchQuery": "Hermès Terre D'Hermes Pure Perfume comprar",
+          "description": "Compartilha notas de And woody trail) na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "hermes-terre-d-hermes-pure-perfume"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Bergamota na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "Greenly",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+          "searchQuery": "Par Fun Greenly comprar",
+          "description": "Compartilha notas de Bergamota na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-greenly"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-uomo-intense",
+    "name": "Uomo Intense",
+    "brand": "Valentino",
+    "line": "Uomo",
+    "imageUrl": "/images/perfumes/valentino-uomo-intense.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes baunilha e cítrico.",
+    "summary": "Uomo Intense, de Valentino, apresenta construção baunilha cítrico voltada ao público masculino. Abre com Mandarina e Sálvia Esclareia, evolui com Íris e Fava Tonka e firma base de Baunilha e Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Sálvia Esclareia"
+      ],
+      "coracao": [
+        "Íris",
+        "Fava Tonka"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Uomo Intense (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Uomo Intense comprar",
+        "note": "Versão EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Fucking Fabulous",
+          "brand": "Tom Ford",
+          "similarityLabel": "Proposta baunilha e aromático semelhante (85%)",
+          "priceRange": "R$ 3.420 a R$ 4.450 (ref. BR)",
+          "searchQuery": "Tom Ford Fucking Fabulous comprar",
+          "description": "Compartilha notas de Sálvia Esclareia, Íris, Fava Tonka na proposta baunilha aromático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tom-ford-fucking-fabulous"
+        },
+        {
+          "name": "Código 8",
+          "brand": "LAB 8",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (85%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Codigo 8 comprar",
+          "description": "Compartilha notas de Sálvia Esclareia, Íris, Fava Tonka na proposta amadeirado aromático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-codigo-8"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XCVI (Versace Pour Homme)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XCVI (Versace Pour Homme) comprar",
+          "description": "Compartilha notas de Sálvia Esclareia, Fava Tonka na proposta aromático fougère (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xcvi-versace-pour-homme"
+        },
+        {
+          "name": "Salvo Intense",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 169 a R$ 229 (ref. BR)",
+          "searchQuery": "Maison Alhambra Salvo Intense comprar",
+          "description": "Compartilha notas de Baunilha na proposta oriental fougère bergamota (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-salvo-intense"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-uomo-intense-born-in-roma",
+    "name": "Uomo Intense Born In Roma",
+    "brand": "Valentino",
+    "line": "Uomo",
+    "imageUrl": "/images/perfumes/valentino-uomo-intense-born-in-roma.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e baunilha.",
+    "summary": "Uomo Intense Born In Roma, de Valentino, apresenta construção familia olfativa: voltada ao público masculino. Abre com Baunilha, evolui com Lavanda e firma base de Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Baunilha"
+      ],
+      "coracao": [
+        "Lavanda"
+      ],
+      "fundo": [
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Uomo Intense Born In Roma (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 690 a R$ 880 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Uomo Intense Born In Roma comprar",
+        "note": "Versão oficial EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Lupin",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Thera Cosméticos Lupin comprar",
+          "description": "Compartilha notas de Baunilha, Lavanda, Vetiver na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cosmeticos-lupin"
+        },
+        {
+          "name": "GODDY inspirado em Goddess - BB",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala GODDY inspirado em Goddess - BB comprar",
+          "description": "Compartilha notas de Baunilha, Lavanda na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Baunilha, Lavanda, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        },
+        {
+          "name": "Maxximus IX - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Maxximus IX - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Lavanda, Vetiver na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-maxximus-ix-colecao-match-of-senses-parfum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-valentina",
+    "name": "Valentina",
+    "brand": "Valentino",
+    "line": "Valentina",
+    "imageUrl": "/images/perfumes/valentino-valentina.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes baunilha e cítrico.",
+    "summary": "Valentina, de Valentino, apresenta construção baunilha cítrico voltada ao público feminino. Abre com Bergamota e Truffle, evolui com Rosa e Jasmim e firma base de Baunilha e Femininity.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Truffle",
+        "Offering a unique",
+        "Intriguing introduction"
+      ],
+      "coracao": [
+        "Rosa",
+        "Jasmim",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Femininity"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Valentina (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Valentino Valentina comprar",
+        "note": "Versão oficial EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "1920 Gold",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (90%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro 1920 Gold comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta baunilha cítrico (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-1920-gold"
+        },
+        {
+          "name": "Shalimar Light",
+          "brand": "Guerlain",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (80%)",
+          "priceRange": "R$ 480 a R$ 540 (ref. BR)",
+          "searchQuery": "Guerlain Shalimar Light comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta baunilha cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "guerlain-shalimar-light"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Idol",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
+          "searchQuery": "Par Fun Idol comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Jasmim na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-idol"
+        },
+        {
+          "name": "XCIII - Inspiração Olfativa Idole | Lancôme -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XCIII - Inspiração Olfativa Idole | Lancôme - comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Jasmim na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xciii-inspiracao-olfativa-idole-lancome"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-valentina-blush",
+    "name": "Valentina Blush",
+    "brand": "Valentino",
+    "line": "Valentina",
+    "imageUrl": "/images/perfumes/valentino-valentina-blush.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "80ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Gourmand",
+    "perfumer": "Alexis Dadier",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "7h a 9h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco redondo coral fosco adornado com flor esculpida em relevo",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#E68273",
+    "bottleAccentHex": "#C95E4F",
+    "bottleMeaning": "Frasco original de Valentino alinhado à assinatura floral frutado gourmand.",
+    "summary": "Doçura sofisticada de cereja ácida morello e pimenta rosa contrastadas por flor de laranjeira e pralinê aveludado.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Primavera",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 80,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 92
+      },
+      {
+        "name": "frutado",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 80
+      },
+      {
+        "name": "baunilha",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cereja Ácida",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Praliné",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Valentina Blush (80ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Valentino Valentina Blush comprar",
+        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Niina Secrets Bloom Deo Colônia",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade doce e frutado (97%)",
+          "priceRange": "R$ 119 a R$ 145 (ref. BR)",
+          "searchQuery": "Eudora Niina Secrets Bloom Deo Colonia comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Flor de Laranjeira, Baunilha na proposta floral frutado pera jasmim (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-niina-secrets-bloom"
+        },
+        {
+          "name": "Nativa SPA Morango Ruby Body Splash",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade doce e frutado (97%)",
+          "priceRange": "R$ 65 a R$ 89 (ref. BR)",
+          "searchQuery": "O Boticario Nativa SPA Morango Ruby Body Splash comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Flor de Laranjeira, Baunilha na proposta floral frutado morango (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "boticario-nativa-spa-morango-ruby-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vida Bela",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Vida Bela comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Praliné, Baunilha na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-vida-bela"
+        },
+        {
+          "name": "Iraklia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Iraklia comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Praliné, Baunilha na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-iraklia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-valentino-uomo",
+    "name": "Valentino Uomo",
+    "brand": "Valentino",
+    "line": "Valentino",
+    "imageUrl": "/images/perfumes/valentino-valentino-uomo.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e cítrico.",
+    "summary": "Valentino Uomo, de Valentino, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Bergamota e Chocolate, evolui com Avelã e Couro e firma base de Chocolate e Avelã.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Chocolate",
+        "Avelã"
+      ],
+      "coracao": [
+        "Avelã",
+        "Couro"
+      ],
+      "fundo": [
+        "Chocolate",
+        "Avelã",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Valentino Uomo (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Valentino Valentino Uomo comprar",
+        "note": "Versão oficial EDT de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Divine Moon",
+          "brand": "TORY BURCH",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 340 a R$ 430 (ref. BR)",
+          "searchQuery": "TORY BURCH Divine Moon comprar",
+          "description": "Compartilha notas de Bergamota na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tory-burch-divine-moon"
+        },
+        {
+          "name": "Lannosea",
+          "brand": "Boadicea The Victorious",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
+          "priceRange": "R$ 4.630 a R$ 5.790 (ref. BR)",
+          "searchQuery": "Boadicea The Victorious Lannosea comprar",
+          "description": "Compartilha notas de Bergamota, Couro na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "boadicea-the-victorious-lannosea"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Brandie 1848",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 162 a R$ 207 (ref. BR)",
+          "searchQuery": "In The Box Brandie 1848 comprar",
+          "description": "Compartilha notas de Bergamota na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-brandie-1848"
+        },
+        {
+          "name": "Apolo",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Apolo comprar",
+          "description": "Compartilha notas de Bergamota na proposta aromático fougère maçã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-apolo"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-valentino-uomo-intense",
+    "name": "Valentino Uomo Intense",
+    "brand": "Valentino",
+    "line": "Valentino",
+    "imageUrl": "/images/perfumes/valentino-valentino-uomo-intense.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes baunilha e cítrico.",
+    "summary": "Valentino Uomo Intense, de Valentino, apresenta construção baunilha cítrico voltada ao público compartilhável. Abre com Laranja e Mandarina, evolui com Íris e Fava Tonka e firma base de Baunilha e Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Mandarina",
+        "Sálvia Esclareia"
+      ],
+      "coracao": [
+        "Íris",
+        "Fava Tonka",
+        "Offering an alluring contrast"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Couro",
+        "Giving it a lasting",
+        "Masculine finish"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Valentino Uomo Intense (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Valentino Valentino Uomo Intense comprar",
+        "note": "Versão oficial EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Habit Rouge",
+          "brand": "Guerlain",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (80%)",
+          "priceRange": "R$ 480 a R$ 540 (ref. BR)",
+          "searchQuery": "Guerlain Habit Rouge comprar",
+          "description": "Compartilha notas de Mandarina, Baunilha, Couro na proposta baunilha cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "guerlain-habit-rouge"
+        },
+        {
+          "name": "Uomo Intense",
+          "brand": "Valentino",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (92%)",
+          "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+          "searchQuery": "Valentino Uomo Intense comprar",
+          "description": "Compartilha notas de Mandarina, Sálvia Esclareia, Íris na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-uomo-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Crater",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Crater comprar",
+          "description": "Compartilha notas de Fava Tonka, Baunilha na proposta aromático fougère baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-crater"
+        },
+        {
+          "name": "Giovanna Baby Premium Blanc Vanilla",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Alternativa acessível (80% afim)",
+          "priceRange": "R$ 45 a R$ 70 (ref. BR)",
+          "searchQuery": "Giovanna Baby Giovanna Baby Premium Blanc Vanilla comprar",
+          "description": "Compartilha notas de Baunilha na proposta baunilha cítrico (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "giovanna-baby-giovanna-baby-premium-blanc-vanilla"
+        }
+      ]
+    }
+  },
+  {
     "id": "valentino-valentino-uomo-acqua",
     "name": "Uomo Acqua",
     "brand": "Valentino",
@@ -1986,6 +5319,134 @@
     }
   },
   {
+    "id": "valentino-voce-viva",
+    "name": "Voce Viva",
+    "brand": "Valentino",
+    "line": "Voce",
+    "imageUrl": "/images/perfumes/valentino-voce-viva.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Honorine Blanc",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e baunilha.",
+    "summary": "Voce Viva, de Valentino, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Mandarina e Bergamota, evolui com Flor de Laranjeira e Gardênia e firma base de Baunilha e Fava Tonka.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Bergamota",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Gardênia"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Fava Tonka",
+        "Almíscar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Voce Viva (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Valentino Voce Viva comprar",
+        "note": "Versão EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tendre Poison",
+          "brand": "Dior",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Dior Tendre Poison comprar",
+          "description": "Compartilha notas de Mandarina, Baunilha, Sândalo na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dior-tendre-poison"
+        },
+        {
+          "name": "Hugo Deep Red",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Hugo Boss Hugo Deep Red comprar",
+          "description": "Compartilha notas de Mandarina, Gengibre, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hugo-boss-hugo-deep-red"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXV (Chloe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Sândalo na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
+        },
+        {
+          "name": "La Folie",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
+          "searchQuery": "Par Fun La Folie comprar",
+          "description": "Compartilha notas de Baunilha, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-la-folie"
+        }
+      ]
+    }
+  },
+  {
     "id": "valentino-voce-viva-edp",
     "name": "Voce Viva Eau de Parfum",
     "brand": "Valentino",
@@ -2239,6 +5700,250 @@
           "searchQuery": "Azza Parfums Selline comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Jasmim Sambac na proposta oriental floral chipre (EDP (15 a 20%)).",
           "linkedPerfumeId": "azza-selline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-yellow-dream-born-in-roma-donna",
+    "name": "Yellow Dream Born In Roma Donna",
+    "brand": "Valentino",
+    "line": "Yellow",
+    "imageUrl": "/images/perfumes/valentino-yellow-dream-born-in-roma-donna.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes cítrico e doce.",
+    "summary": "Yellow Dream Born In Roma Donna, de Valentino, apresenta construção familia olfativa: voltada ao público feminino. Abre com Acorde de Peônia, evolui com Rosa Turca e firma base de Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde de Peônia"
+      ],
+      "coracao": [
+        "Rosa Turca"
+      ],
+      "fundo": [
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Yellow Dream Born In Roma Donna (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 590 a R$ 760 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Yellow Dream Born In Roma Donna comprar",
+        "note": "Versão oficial EDP de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Belle Exclusif",
+          "brand": "Mahogany",
+          "similarityLabel": "Proposta cítrico e doce semelhante (81%)",
+          "priceRange": "R$ 160 a R$ 195 (ref. BR)",
+          "searchQuery": "Mahogany Belle Exclusif comprar",
+          "description": "Compartilha notas de Acorde de Peônia, Rosa Turca, Almíscar na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "mahogany-belle-exclusif"
+        },
+        {
+          "name": "Fatal White",
+          "brand": "WePink",
+          "similarityLabel": "Proposta cítrico e doce semelhante (81%)",
+          "priceRange": "R$ 100 a R$ 125 (ref. BR)",
+          "searchQuery": "WePink Fatal White comprar",
+          "description": "Compartilha notas de Acorde de Peônia, Rosa Turca, Almíscar na proposta floral branco cítrico (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-fatal-white-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "SCARPOPPY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala SCARPOPPY comprar",
+          "description": "Compartilha notas de Acorde de Peônia, Rosa Turca, Almíscar na proposta floral branco baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-scarpoppy"
+        },
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Rosa Turca, Almíscar na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentino-yellow-dream-uomo-born-in-roma",
+    "name": "Yellow Dream Uomo Born In Roma",
+    "brand": "Valentino",
+    "line": "Yellow",
+    "imageUrl": "/images/perfumes/valentino-yellow-dream-uomo-born-in-roma.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Valentino",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Valentino alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Valentino centrada nos acordes baunilha e âmbar.",
+    "summary": "Yellow Dream Uomo Born In Roma, de Valentino, apresenta construção familia olfativa: voltada ao público masculino. Abre com Canela, evolui com Lavanda e firma base de Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Canela"
+      ],
+      "coracao": [
+        "Lavanda"
+      ],
+      "fundo": [
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Valentino Yellow Dream Uomo Born In Roma (100ml)",
+        "brand": "Valentino",
+        "priceRange": "R$ 430 a R$ 540 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Valentino Yellow Dream Uomo Born In Roma comprar",
+        "note": "Versão oficial EDT de Valentino comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Spicebomb Extreme Eau de Parfum",
+          "brand": "Viktor & Rolf",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+          "searchQuery": "Viktor & Rolf Spicebomb Extreme Eau de Parfum comprar",
+          "description": "Compartilha notas de Canela, Lavanda, Baunilha na proposta oriental especiado tabaco baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vr-spicebomb-extreme"
+        },
+        {
+          "name": "Stronger With You Intensely",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
+          "searchQuery": "Stronger With You Intensely 100ml comprar",
+          "description": "Compartilha notas de Canela, Lavanda, Baunilha na proposta âmbar fougère especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "stronger-with-you-intensely"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Intense Night",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Azza Parfums Intense Night comprar",
+          "description": "Compartilha notas de Canela, Lavanda, Baunilha na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-intense-night"
+        },
+        {
+          "name": "Bomb Êxtreme",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Bomb Extreme comprar",
+          "description": "Compartilha notas de Canela, Lavanda, Baunilha na proposta oriental especiado tabaco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-bomb-extreme"
         }
       ]
     }

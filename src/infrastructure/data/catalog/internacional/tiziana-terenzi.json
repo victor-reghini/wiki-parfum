@@ -1,0 +1,5722 @@
+[
+  {
+    "id": "tiziana-terenzi-afrodite",
+    "name": "Afrodite",
+    "brand": "Tiziana Terenzi",
+    "line": "Afrodite",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-afrodite.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Afrodite, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Lilac e White Currant, evolui com Lírio do Vale e Néroli e firma base de Almíscar Branco e Âmbar Cinzento.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lilac",
+        "White Currant",
+        "Pêssego",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Lírio do Vale",
+        "Néroli",
+        "Tuberosa",
+        "Íris"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Âmbar Cinzento",
+        "Ebony",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Afrodite (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.220 a R$ 1.580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Afrodite comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Absolue",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
+          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
+          "searchQuery": "Chloé Absolue comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Âmbar Cinzento, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-absolue"
+        },
+        {
+          "name": "Hour",
+          "brand": "Blend Oud",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.100 a R$ 1.160 (ref. BR)",
+          "searchQuery": "Blend Oud Hour comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Íris, Âmbar Cinzento na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "blend-oud-hour"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "One Dolce",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun One Dolce comprar",
+          "description": "Compartilha notas de Pêssego, Lírio do Vale, Almíscar Branco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-one-dolce"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-gumin-tiziana-terenzi",
+    "name": "Gumin Tiziana Terenzi",
+    "brand": "Tiziana Terenzi",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-gumin-tiziana-terenzi.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Extrait de Parfum",
+    "concentrationShort": "Extrait (20 a 35%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta (2h a 3h)",
+    "bottleColorType": "Frasco de alta perfumaria Tiziana Terenzi com acabamento artístico e tampa pesada",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#D4AF37",
+    "bottleMeaning": "Obra de nicho internacional Tiziana Terenzi assinada em torno de amadeirado e âmbar.",
+    "summary": "Gumin Tiziana Terenzi, da casa de nicho Tiziana Terenzi, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Mandarina e Laranja, desenvolve corpo complexo de Ozonic notes e Âmbar e assenta em base duradoura de Almíscar e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Inverno",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 92,
+      "primavera": 74,
+      "verao": 44,
+      "outono": 90,
+      "dia": 58,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "âmbar",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Laranja",
+        "Abacaxi",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Ozonic notes",
+        "Âmbar",
+        "Violeta",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Sândalo",
+        "Birch",
+        "Oud"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Gumin Tiziana Terenzi (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
+        "searchQuery": "Tiziana Terenzi Gumin Tiziana Terenzi comprar",
+        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Tuberoza X",
+          "brand": "Nishane",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (85%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Nishane Tuberoza X comprar",
+          "description": "Compartilha notas de Mandarina, Âmbar, Violeta na proposta amadeirado âmbar (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "nishane-tuberoza-x"
+        },
+        {
+          "name": "Coro Xerjoff",
+          "brand": "Xerjoff",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (80%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Xerjoff Coro Xerjoff comprar",
+          "description": "Compartilha notas de Abacaxi, Âmbar, Jasmim na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "xerjoff-coro-xerjoff"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Bergamota, Âmbar, Jasmim na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "The Lions Club Valer",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 270 a R$ 360 (ref. BR)",
+          "searchQuery": "Armaf The Lions Club Valer comprar",
+          "description": "Compartilha notas de Mandarina, Laranja, Bergamota na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-the-lions-club-valer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-sirrah-tiziana-terenzi",
+    "name": "Sirrah Tiziana Terenzi",
+    "brand": "Tiziana Terenzi",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-sirrah-tiziana-terenzi.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Extrait de Parfum",
+    "concentrationShort": "Extrait (20 a 35%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta (2h a 3h)",
+    "bottleColorType": "Frasco de alta perfumaria Tiziana Terenzi com acabamento artístico e tampa pesada",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#D4AF37",
+    "bottleMeaning": "Obra de nicho internacional Tiziana Terenzi assinada em torno de amadeirado e âmbar.",
+    "summary": "Sirrah Tiziana Terenzi, da casa de nicho Tiziana Terenzi, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Maracujá e Quince, desenvolve corpo complexo de Osmanthus e Mountain Air e assenta em base duradoura de Almíscar Branco e Couro.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Inverno",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 92,
+      "primavera": 74,
+      "verao": 44,
+      "outono": 90,
+      "dia": 58,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "âmbar",
+        "pct": 85
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Quince",
+        "Açafrão",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Osmanthus",
+        "Mountain Air",
+        "Âmbar",
+        "Rosa"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Couro",
+        "Sândalo",
+        "Birch"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Sirrah Tiziana Terenzi (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
+        "searchQuery": "Tiziana Terenzi Sirrah Tiziana Terenzi comprar",
+        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Aoud Purple Rose Montale",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Montale Aoud Purple Rose Montale comprar",
+          "description": "Compartilha notas de Açafrão, Âmbar, Rosa na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "montale-aoud-purple-rose-montale"
+        },
+        {
+          "name": "Ashore",
+          "brand": "Amouage",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (92%)",
+          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
+          "searchQuery": "Amouage Ashore comprar",
+          "description": "Compartilha notas de Âmbar, Rosa, Sândalo na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "amouage-ashore"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Âmbar, Rosa, Couro na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        },
+        {
+          "name": "Leather",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Leather comprar",
+          "description": "Compartilha notas de Âmbar, Couro na proposta couro floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-leather"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-telea-tiziana-terenzi",
+    "name": "Telea Tiziana Terenzi",
+    "brand": "Tiziana Terenzi",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-telea-tiziana-terenzi.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Extrait de Parfum",
+    "concentrationShort": "Extrait (20 a 35%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta (2h a 3h)",
+    "bottleColorType": "Frasco de alta perfumaria Tiziana Terenzi com acabamento artístico e tampa pesada",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#D4AF37",
+    "bottleMeaning": "Obra de nicho internacional Tiziana Terenzi assinada em torno de amadeirado e cítrico.",
+    "summary": "Telea Tiziana Terenzi, da casa de nicho Tiziana Terenzi, apresenta uma construção amadeirado cítrico de perfil compartilhável. Inicia com Pera e Citruses, desenvolve corpo complexo de Jasmim e Ylang-Ylang e assenta em base duradoura de Almíscar e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Inverno",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 92,
+      "primavera": 74,
+      "verao": 44,
+      "outono": 90,
+      "dia": 58,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "cítrico",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Citruses",
+        "Rosa Búlgara",
+        "Hawthorn"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Ylang-Ylang",
+        "Heliotrópio"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Vetiver",
+        "Mahogany",
+        "Oak"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Telea Tiziana Terenzi (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
+        "searchQuery": "Tiziana Terenzi Telea Tiziana Terenzi comprar",
+        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Miss Grey",
+          "brand": "Fiorucci",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 65 a R$ 85 (ref. BR)",
+          "searchQuery": "Fiorucci Miss Grey comprar",
+          "description": "Compartilha notas de Citruses, Rosa Búlgara, Almíscar na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-miss-grey"
+        },
+        {
+          "name": "Alfazema Provençal",
+          "brand": "Phebo",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Phebo Alfazema Provençal comprar",
+          "description": "Compartilha notas de Citruses, Rosa Búlgara, Jasmim na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "phebo-alfazema-provencal"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Jasmim, Ylang-Ylang, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "Heer",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
+          "searchQuery": "Paris Corner Heer comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Almíscar, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-heer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-vele-tiziana-terenzi",
+    "name": "Vele Tiziana Terenzi",
+    "brand": "Tiziana Terenzi",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-vele-tiziana-terenzi.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Âmbar Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Extrait de Parfum",
+    "concentrationShort": "Extrait (20 a 35%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta (2h a 3h)",
+    "bottleColorType": "Frasco de alta perfumaria Tiziana Terenzi com acabamento artístico e tampa pesada",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#D4AF37",
+    "bottleMeaning": "Obra de nicho internacional Tiziana Terenzi assinada em torno de âmbar e baunilha.",
+    "summary": "Vele Tiziana Terenzi, da casa de nicho Tiziana Terenzi, apresenta uma construção âmbar baunilha de perfil compartilhável. Inicia com Green Leaves e Manga, desenvolve corpo complexo de Heliotrópio e Hyacinth e assenta em base duradoura de Papaya e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Inverno",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 92,
+      "primavera": 74,
+      "verao": 44,
+      "outono": 90,
+      "dia": 58,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Green Leaves",
+        "Manga",
+        "Maracujá",
+        "Fir"
+      ],
+      "coracao": [
+        "Heliotrópio",
+        "Hyacinth",
+        "Ylang-Ylang",
+        "Ameixa"
+      ],
+      "fundo": [
+        "Papaya",
+        "Baunilha",
+        "Almíscar",
+        "Princess Tree or Paulownia"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Vele Tiziana Terenzi (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
+        "searchQuery": "Tiziana Terenzi Vele Tiziana Terenzi comprar",
+        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Jardin Flor de Cerejeira",
+          "brand": "Ciclo Cosméticos",
+          "similarityLabel": "Alta afinidade âmbar e baunilha (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos Jardin Flor de Cerejeira comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar na proposta floral branco baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-jardin-flor-de-cerejeira-splash"
+        },
+        {
+          "name": "Coro Xerjoff",
+          "brand": "Xerjoff",
+          "similarityLabel": "Proposta âmbar e baunilha semelhante (80%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Xerjoff Coro Xerjoff comprar",
+          "description": "Compartilha notas de Manga, Baunilha, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "xerjoff-coro-xerjoff"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Taskeen Caramel Corner Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Paris Corner Taskeen Caramel Corner Paris Corner comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-taskeen-caramel-corner-paris-corner"
+        },
+        {
+          "name": "L (Valaya)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 270 a R$ 330 (ref. BR)",
+          "searchQuery": "Brian Peterson L (Valaya) comprar",
+          "description": "Compartilha notas de Almíscar na proposta amadeirado âmbar (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-l-valaya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-white-fire-tiziana-terenzi",
+    "name": "White Fire Tiziana Terenzi",
+    "brand": "Tiziana Terenzi",
+    "line": "Alta Perfumaria",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-white-fire-tiziana-terenzi.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Extrait de Parfum",
+    "concentrationShort": "Extrait (20 a 35%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta (2h a 3h)",
+    "bottleColorType": "Frasco de alta perfumaria Tiziana Terenzi com acabamento artístico e tampa pesada",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#D4AF37",
+    "bottleMeaning": "Obra de nicho internacional Tiziana Terenzi assinada em torno de amadeirado e âmbar.",
+    "summary": "White Fire Tiziana Terenzi, da casa de nicho Tiziana Terenzi, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Watery Notes e Green Leaves, desenvolve corpo complexo de Jasmim e Fern e assenta em base duradoura de Almíscar e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Inverno",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 92,
+      "primavera": 74,
+      "verao": 44,
+      "outono": 90,
+      "dia": 58,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "âmbar",
+        "pct": 85
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "aquático",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Watery Notes",
+        "Green Leaves"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Fern",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Sândalo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi White Fire Tiziana Terenzi (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
+        "searchQuery": "Tiziana Terenzi White Fire Tiziana Terenzi comprar",
+        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Alien",
+          "brand": "Mugler",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (85%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Mugler Alien Eau de Parfum 90ml comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-alien-edp"
+        },
+        {
+          "name": "Myrrhe Mystere",
+          "brand": "Tom Ford",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (81%)",
+          "priceRange": "R$ 1.200 a R$ 1.550 (ref. BR)",
+          "searchQuery": "Tom Ford Myrrhe Mystere comprar",
+          "description": "Compartilha notas de Jasmim, Almíscar, Sândalo na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "tom-ford-myrrhe-mystere"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        },
+        {
+          "name": "L (Valaya)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 270 a R$ 330 (ref. BR)",
+          "searchQuery": "Brian Peterson L (Valaya) comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-l-valaya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-andromeda",
+    "name": "Andromeda",
+    "brand": "Tiziana Terenzi",
+    "line": "Andromeda",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-andromeda.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes baunilha e âmbar.",
+    "summary": "Andromeda, de Tiziana Terenzi, apresenta construção baunilha âmbar voltada ao público compartilhável. Abre com Bergamota e Green grass, evolui com Pêssego e Coco e firma base de A warm e Coco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Green grass",
+        "Exotic ylang ylang",
+        "Jasmim"
+      ],
+      "coracao": [
+        "Pêssego",
+        "Coco",
+        "Rosa"
+      ],
+      "fundo": [
+        "A warm",
+        "Coco",
+        "Âmbar",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Andromeda (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.240 a R$ 1.550 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Tiziana Terenzi Andromeda comprar",
+        "note": "Versão oficial Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Coconut Passion",
+          "brand": "Victoria's Secret",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (81%)",
+          "priceRange": "R$ 150 a R$ 200 (ref. BR)",
+          "searchQuery": "Victoria's Secret Coconut Passion comprar",
+          "description": "Compartilha notas de Coco, Âmbar, Baunilha na proposta baunilha âmbar (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "victoria-s-secret-coconut-passion"
+        },
+        {
+          "name": "The Coveted Duchess Rose",
+          "brand": "Penhaligon's",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (83%)",
+          "priceRange": "R$ 3.040 a R$ 3.940 (ref. BR)",
+          "searchQuery": "Penhaligon's The Coveted Duchess Rose comprar",
+          "description": "Compartilha notas de Rosa, Âmbar, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "penhaligon-s-the-coveted-duchess-rose"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "BORN INTENSE",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala BORN INTENSE comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar, Baunilha na proposta oriental floral baunilha bourbon (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-born-intense"
+        },
+        {
+          "name": "Rose’s",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
+          "searchQuery": "Par Fun Rose’s comprar",
+          "description": "Compartilha notas de Jasmim, Rosa na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-rose-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-arrakis",
+    "name": "Arrakis",
+    "brand": "Tiziana Terenzi",
+    "line": "Arrakis",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-arrakis.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Arrakis, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Osmanthus e Spicy Notes, evolui com Tabaco e Madeira Guaiaco e firma base de Fava Tonka e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Osmanthus",
+        "Spicy Notes",
+        "Açafrão",
+        "Citruses"
+      ],
+      "coracao": [
+        "Tabaco",
+        "Madeira Guaiaco",
+        "Patchouli",
+        "Vetiver"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Arrakis (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.220 a R$ 1.580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Arrakis comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Herrera Confidential Mystery Tobacco",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.190 a R$ 1.570 (ref. BR)",
+          "searchQuery": "Carolina Herrera Herrera Confidential Mystery Tobacco comprar",
+          "description": "Compartilha notas de Osmanthus, Citruses, Tabaco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "carolina-herrera-herrera-confidential-mystery-tobacco"
+        },
+        {
+          "name": "Edition",
+          "brand": "Dunhill",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 240 a R$ 320 (ref. BR)",
+          "searchQuery": "Dunhill Edition comprar",
+          "description": "Compartilha notas de Citruses, Vetiver, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dunhill-edition"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Vetiver, Almíscar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        },
+        {
+          "name": "Erba Ouro",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Erba Ouro comprar",
+          "description": "Compartilha notas de Citruses, Âmbar, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-erba-ouro"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-assoluto-tyl",
+    "name": "Assoluto Tyl",
+    "brand": "Tiziana Terenzi",
+    "line": "Assoluto",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-assoluto-tyl.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Assoluto Tyl, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Bergamota e Pimenta Rosa, evolui com Pimenta e Açafrão e firma base de Patchouli e Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Pimenta Rosa",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Açafrão",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Oud",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Assoluto Tyl (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 2.410 a R$ 3.010 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Tiziana Terenzi Assoluto Tyl comprar",
+        "note": "Versão oficial Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Midnight Oud",
+          "brand": "Juliette Has a Gun",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 720 a R$ 780 (ref. BR)",
+          "searchQuery": "Juliette Has a Gun Midnight Oud comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Rosa, Açafrão na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "juliette-has-a-gun-midnight-oud"
+        },
+        {
+          "name": "Club De Nuit Urban Man Elixir Extrait",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 390 a R$ 490 (ref. BR)",
+          "searchQuery": "Armaf Club De Nuit Urban Man Elixir Extrait comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Rosa, Açafrão na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-urban-man-elixir-extrait"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Checkmate",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Checkmate comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Rosa, Patchouli na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-checkmate"
+        },
+        {
+          "name": "Xxviii",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Xxviii comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Oud, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xxviii"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-assoluto-velorum",
+    "name": "Assoluto Velorum",
+    "brand": "Tiziana Terenzi",
+    "line": "Assoluto",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-assoluto-velorum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Assoluto Velorum, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Limão Siciliano e Pimenta Rosa, evolui com Pimenta e Gengibre e firma base de Âmbar e Incenso.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Pimenta Rosa",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Gengibre",
+        "Açafrão"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Incenso",
+        "Rum"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Assoluto Velorum (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 2.490 a R$ 3.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Tiziana Terenzi Assoluto Velorum comprar",
+        "note": "Versão oficial Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Oud Pashmina",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Montale Oud Pashmina comprar",
+          "description": "Compartilha notas de Limão Siciliano, Pimenta Rosa, Açafrão na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-oud-pashmina"
+        },
+        {
+          "name": "Un Amore Eterno",
+          "brand": "Roja Parfums",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 2.030 a R$ 2.630 (ref. BR)",
+          "searchQuery": "Roja Parfums Un Amore Eterno comprar",
+          "description": "Compartilha notas de Limão Siciliano, Pimenta Rosa, Gengibre na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "roja-parfums-un-amore-eterno"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Lumière Enchantée - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
+        },
+        {
+          "name": "Dubai Gold",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Dubai Gold comprar",
+          "description": "Compartilha notas de Limão Siciliano, Pimenta Rosa, Açafrão na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-dubai-gold"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-casanova",
+    "name": "Casanova",
+    "brand": "Tiziana Terenzi",
+    "line": "Casanova",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-casanova.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Casanova, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Powdery Notes e Figo, evolui com Âmbar Cinzento e Mirra e firma base de Ambroxan e Almíscar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Powdery Notes",
+        "Figo",
+        "Orquídea",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Âmbar Cinzento",
+        "Mirra",
+        "Couro",
+        "Madeira Guaiaco"
+      ],
+      "fundo": [
+        "Ambroxan",
+        "Almíscar Branco",
+        "Cedro",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Casanova (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.220 a R$ 1.580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Casanova comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Santal Carmin Atelier",
+          "brand": "Atelier Cologne",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 960 a R$ 1.260 (ref. BR)",
+          "searchQuery": "Atelier Cologne Santal Carmin Atelier comprar",
+          "description": "Compartilha notas de Bergamota, Madeira Guaiaco, Almíscar Branco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "atelier-cologne-santal-carmin-atelier"
+        },
+        {
+          "name": "Concept Perfume",
+          "brand": "Sacratu",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Sacratu Concept Perfume comprar",
+          "description": "Compartilha notas de Bergamota, Âmbar Cinzento, Almíscar Branco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-concept-perfume"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Noām",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Noām comprar",
+          "description": "Compartilha notas de Bergamota, Madeira Guaiaco, Ambroxan na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-noam"
+        },
+        {
+          "name": "Sport Alura",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Sport Alura comprar",
+          "description": "Compartilha notas de Âmbar Cinzento, Almíscar Branco, Cedro na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-sport-alura"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-cassiopea",
+    "name": "Cassiopea",
+    "brand": "Tiziana Terenzi",
+    "line": "Cassiopea",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-cassiopea.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Cassiopea, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Maracujá e Cassis, evolui com Carnation e Chá e firma base de Fava Tonka e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Cassis",
+        "Limão Siciliano",
+        "Fern"
+      ],
+      "coracao": [
+        "Carnation",
+        "Chá",
+        "Lírio do Vale"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Almíscar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Cassiopea (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.290 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Cassiopea comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Dolce Lily",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana Dolce Lily comprar",
+          "description": "Compartilha notas de Maracujá, Limão Siciliano, Lírio do Vale na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dolce-gabbana-dolce-lily"
+        },
+        {
+          "name": "Citrus Riviera",
+          "brand": "BDK Parfums",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.050 a R$ 1.110 (ref. BR)",
+          "searchQuery": "BDK Parfums Citrus Riviera comprar",
+          "description": "Compartilha notas de Limão Siciliano, Fava Tonka, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bdk-parfums-citrus-riviera"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Mad Coco",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Mad Coco comprar",
+          "description": "Compartilha notas de Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mad-coco"
+        },
+        {
+          "name": "LXV (Chloe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
+          "description": "Compartilha notas de Sândalo na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-chimaera",
+    "name": "Chimaera",
+    "brand": "Tiziana Terenzi",
+    "line": "Chimaera",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-chimaera.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Chimaera, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Couro e Tolu Balsam, evolui com Mel e Pimenta e firma base de Oud e Caramelo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Couro",
+        "Tolu Balsam",
+        "Açafrão",
+        "Pimenta Preta"
+      ],
+      "coracao": [
+        "Mel",
+        "Pimenta",
+        "Carnation",
+        "Íris"
+      ],
+      "fundo": [
+        "Oud",
+        "Caramelo",
+        "Tabaco",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Chimaera (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.380 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Chimaera comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Under the Stars",
+          "brand": "Maison Margiela",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (79%)",
+          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
+          "searchQuery": "Maison Margiela Under the Stars comprar",
+          "description": "Compartilha notas de Couro, Pimenta Preta, Pimenta na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "maison-margiela-under-the-stars"
+        },
+        {
+          "name": "Sensuous",
+          "brand": "Estée Lauder",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+          "searchQuery": "Estée Lauder Sensuous comprar",
+          "description": "Compartilha notas de Pimenta Preta, Mel, Pimenta na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "estee-lauder-sensuous"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Couro, Oud na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        },
+        {
+          "name": "Opera Hell",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Valentino Viegas Opera Hell comprar",
+          "description": "Compartilha notas de Couro, Mel na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-opera-hell"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-kirke",
+    "name": "Kirkè",
+    "brand": "Tiziana Terenzi",
+    "line": "Classic Collection",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Chipre Frutado Maracujá Pêssego",
+    "perfumer": "Perfumaria Tiziana Terenzi",
+    "year": 2015,
+    "concentration": "Extrait de Parfum",
+    "concentrationShort": "Extrait (20 a 30%)",
+    "longevityHours": "12h+",
+    "projection": "Extrema (3h+)",
+    "bottleColorType": "Frasco Classic Collection (Chipre Frutado Maracujá Pêssego)",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#D5B267",
+    "bottleAccentHex": "#C59A45",
+    "bottleMeaning": "Identidade visual de nicho da linha Classic Collection com foco em frutado e doce.",
+    "summary": "Fenômeno italiano de fixação eterna assinado por Paolo Terenzi com maracujá e pêssego sobre almíscar opulento.",
+    "occasions": [
+      "Noite",
+      "Festas",
+      "Verão",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 80,
+      "outono": 82,
+      "dia": 76,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 98
+      },
+      {
+        "name": "doce",
+        "pct": 92
+      },
+      {
+        "name": "almiscarado",
+        "pct": 90
+      },
+      {
+        "name": "baunilha",
+        "pct": 82
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Pêssego",
+        "Pera",
+        "Framboesa",
+        "Cassis",
+        "Areia"
+      ],
+      "coracao": [
+        "Lírio-do-Vale"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Sândalo",
+        "Baunilha",
+        "Patchouli",
+        "Heliotrópio"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Kirkè",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.190 a R$ 1.590 (ref. BR)",
+        "stores": "Boutiques de nicho, Pequi Perfumes e The King of Decants",
+        "searchQuery": "Tiziana Terenzi Kirkè comprar",
+        "note": "Alta perfumaria de nicho (Extrait (20 a 30%)) comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Amyi IV",
+          "brand": "Amyi",
+          "similarityLabel": "Proposta frutado e doce semelhante (77%)",
+          "priceRange": "R$ 329 a R$ 410 (ref. BR)",
+          "searchQuery": "Amyi IV perfume comprar",
+          "description": "Compartilha notas de Framboesa, Almíscar na proposta floral frutado almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amyi-4"
+        },
+        {
+          "name": "Bare Vanilla Noir",
+          "brand": "Victoria's Secret",
+          "similarityLabel": "Proposta frutado e doce semelhante (75%)",
+          "priceRange": "R$ 110 a R$ 260 (ref. BR)",
+          "searchQuery": "Victoria's Secret Bare Vanilla Noir comprar",
+          "description": "Compartilha notas de Pera, Baunilha na proposta oriental baunilha (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "victoria-s-secret-bare-vanilla-noir"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fruits and Flowers",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 149 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Fruits and Flowers comprar",
+          "description": "Compartilha notas de Pêssego, Pera, Almíscar na proposta floral frutado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-fruits-and-flowers"
+        },
+        {
+          "name": "Blue Celestia",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Blue Celestia comprar",
+          "description": "Compartilha notas de Almíscar, Baunilha na proposta oriental frutado almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-blue-celestia"
+        }
+      ]
+    },
+    "imageUrl": "/images/perfumes/tiziana-terenzi-kirke.png"
+  },
+  {
+    "id": "tiziana-terenzi-delox",
+    "name": "Delox",
+    "brand": "Tiziana Terenzi",
+    "line": "Delox",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-delox.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Delox, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Café e White Hyacinth, evolui com Rosa Turca e Baunilha e firma base de Mel e Almíscar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Café",
+        "White Hyacinth",
+        "Íris"
+      ],
+      "coracao": [
+        "Rosa Turca",
+        "Baunilha",
+        "Opoponax"
+      ],
+      "fundo": [
+        "Mel",
+        "Almíscar Branco",
+        "Âmbar",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Delox (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Delox comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Sensual Instinct",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+          "searchQuery": "Montale Sensual Instinct comprar",
+          "description": "Compartilha notas de Rosa Turca, Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-sensual-instinct"
+        },
+        {
+          "name": "Absolue",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
+          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
+          "searchQuery": "Chloé Absolue comprar",
+          "description": "Compartilha notas de Rosa Turca, Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-absolue"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Rosa Turca, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "Juicy Melange Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
+          "description": "Compartilha notas de Íris, Baunilha, Almíscar Branco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-draco",
+    "name": "Draco",
+    "brand": "Tiziana Terenzi",
+    "line": "Draco",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-draco.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Draco, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Bergamota e Limão Siciliano, evolui com Pêssego e Magnólia e firma base de Almíscar e Pera.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Limão Siciliano",
+        "Laranja",
+        "Notas Verdes"
+      ],
+      "coracao": [
+        "Pêssego",
+        "Magnólia",
+        "Jasmim",
+        "Cedro"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Pera",
+        "Baunilha",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Draco (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Draco comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Mandorlo di Sicilia",
+          "brand": "Acqua di Parma",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
+          "searchQuery": "Acqua di Parma Mandorlo di Sicilia comprar",
+          "description": "Compartilha notas de Bergamota, Laranja, Pêssego na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "acqua-di-parma-mandorlo-di-sicilia"
+        },
+        {
+          "name": "Armani Prive Musc Shamal",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
+          "searchQuery": "Giorgio Armani Armani Prive Musc Shamal comprar",
+          "description": "Compartilha notas de Limão Siciliano, Jasmim, Cedro na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-armani-prive-musc-shamal"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Pera na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "One Dolce",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun One Dolce comprar",
+          "description": "Compartilha notas de Bergamota, Pêssego, Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-one-dolce"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-draconis",
+    "name": "Draconis",
+    "brand": "Tiziana Terenzi",
+    "line": "Draconis",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-draconis.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Draconis, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Limão Siciliano e Toranja, evolui com Pimenta e Gerânio e firma base de Vetiver e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Toranja",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Patchouli",
+        "Olíbano",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Draconis (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Draconis comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Kuro",
+          "brand": "Ajmal",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Ajmal Kuro comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta, Gerânio na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ajmal-kuro"
+        },
+        {
+          "name": "Y Le",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 520 a R$ 660 (ref. BR)",
+          "searchQuery": "Yves Saint Laurent Y Le comprar",
+          "description": "Compartilha notas de Bergamota, Gerânio, Patchouli na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "yves-saint-laurent-y-le"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vetiver",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+          "searchQuery": "Par Fun Vetiver comprar",
+          "description": "Compartilha notas de Bergamota, Gerânio, Vetiver na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-vetiver"
+        },
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Toranja, Bergamota, Vetiver na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-arethusa",
+    "name": "Arethusa",
+    "brand": "Tiziana Terenzi",
+    "line": "Extrait Collection",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-arethusa.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Arethusa, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Figo e Ameixa, evolui com Romã e Heather e firma base de Sea water e Salt.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Figo",
+        "Ameixa",
+        "Sálvia",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Romã",
+        "Heather",
+        "Açafrão",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Sea water",
+        "Salt",
+        "Vetiver",
+        "Sand"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Arethusa (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil",
+        "searchQuery": "Tiziana Terenzi Arethusa comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Amber Oud Blue Edition",
+          "brand": "Al Haramain",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "searchQuery": "Al Haramain Amber Oud Blue Edition comprar",
+          "description": "Compartilha notas de Gengibre, Vetiver na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-haramain-amber-oud-blue-edition"
+        },
+        {
+          "name": "Tempest",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 2.110 a R$ 2.730 (ref. BR)",
+          "searchQuery": "Xerjoff Tempest comprar",
+          "description": "Compartilha notas de Gengibre, Vetiver na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-tempest"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Sálvia, Gengibre, Vetiver na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        },
+        {
+          "name": "Odyssey Nexus",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 280 a R$ 370 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Nexus comprar",
+          "description": "Compartilha notas de Sálvia, Gengibre na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-nexus"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-libra",
+    "name": "Libra",
+    "brand": "Tiziana Terenzi",
+    "line": "Extrait Collection",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-libra.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Libra, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Toranja e Limão Siciliano, evolui com Âmbar Cinzento e Íris e firma base de Almíscar e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Limão Siciliano",
+        "Rosa Búlgara",
+        "Bergamota da Calábria"
+      ],
+      "coracao": [
+        "Âmbar Cinzento",
+        "Íris",
+        "Jasmim Sambac",
+        "Cedro do Atlas"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Baunilha",
+        "Benjoim",
+        "Vetiver do Haiti"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Libra (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil",
+        "searchQuery": "Tiziana Terenzi Libra comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Amber Oud White Edition",
+          "brand": "Al Haramain",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 260 (ref. BR)",
+          "searchQuery": "Al Haramain Amber Oud White Edition comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Bergamota da Calábria, Jasmim Sambac na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-haramain-amber-oud-white-edition"
+        },
+        {
+          "name": "Femme",
+          "brand": "Vince Camuto",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Vince Camuto Femme comprar",
+          "description": "Compartilha notas de Limão Siciliano, Rosa Búlgara, Âmbar Cinzento na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vince-camuto-femme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Bergamota da Calábria, Âmbar Cinzento na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "Blu Fresh",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala Blu Fresh comprar",
+          "description": "Compartilha notas de Limão Siciliano, Cedro do Atlas, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-blu-fresh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-moro-di-venezia",
+    "name": "Moro di Venezia",
+    "brand": "Tiziana Terenzi",
+    "line": "Extrait Collection",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-moro-di-venezia.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes baunilha e âmbar.",
+    "summary": "Moro di Venezia, de Tiziana Terenzi, apresenta construção baunilha âmbar voltada ao público compartilhável. Abre com Abacaxi e Toranja, evolui com Violeta e Jasmim e firma base de Hinoki Wood e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Abacaxi",
+        "Toranja",
+        "Bergamota",
+        "Groselha Preta"
+      ],
+      "coracao": [
+        "Violeta",
+        "Jasmim",
+        "Lírio do Vale",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Hinoki Wood",
+        "Almíscar",
+        "Baunilha",
+        "Oak"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Moro di Venezia (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.360 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil",
+        "searchQuery": "Tiziana Terenzi Moro di Venezia comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Jardin Jaune",
+          "brand": "Condé Parfum",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
+          "priceRange": "R$ 360 a R$ 440 (ref. BR)",
+          "searchQuery": "Condé Parfum Jardin Jaune comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha na proposta baunilha âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "conde-parfum-jardin-jaune"
+        },
+        {
+          "name": "Move",
+          "brand": "Ciclo Cosméticos",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos Move comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Âmbar na proposta floral branco baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-move-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LAFAY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala LAFAY comprar",
+          "description": "Compartilha notas de Bergamota, Âmbar, Baunilha na proposta baunilha âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-lafay"
+        },
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Toranja, Bergamota, Groselha Preta na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-nero-oudh",
+    "name": "Nero Oudh",
+    "brand": "Tiziana Terenzi",
+    "line": "Extrait Collection",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-nero-oudh.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Nero Oudh, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Açafrão e Cypriol Oil or Nagarmotha, evolui com Rosa Búlgara e Gurjan balsam e firma base de Oud e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Açafrão",
+        "Cypriol Oil or Nagarmotha",
+        "Ylang-Ylang",
+        "Gerânio"
+      ],
+      "coracao": [
+        "Rosa Búlgara",
+        "Gurjan balsam",
+        "Madeira Guaiaco",
+        "Cedro"
+      ],
+      "fundo": [
+        "Oud",
+        "Patchouli",
+        "Âmbar Cinzento",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Nero Oudh (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.410 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil",
+        "searchQuery": "Tiziana Terenzi Nero Oudh comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Absolue",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
+          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
+          "searchQuery": "Chloé Absolue comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Patchouli, Âmbar Cinzento na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-absolue"
+        },
+        {
+          "name": "Sand Aoud",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
+          "searchQuery": "Mancera Sand Aoud comprar",
+          "description": "Compartilha notas de Açafrão, Rosa Búlgara, Oud na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-sand-aoud"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Patchouli, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Compartilha notas de Gerânio, Rosa Búlgara, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-porpora",
+    "name": "Porpora",
+    "brand": "Tiziana Terenzi",
+    "line": "Extrait Collection",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-porpora.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Porpora, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Rosa e Framboesa, evolui com Rosa Búlgara e Incenso e firma base de Mirra e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Framboesa",
+        "Cravo",
+        "Canela"
+      ],
+      "coracao": [
+        "Rosa Búlgara",
+        "Incenso",
+        "Patchouli",
+        "Poppy"
+      ],
+      "fundo": [
+        "Mirra",
+        "Almíscar",
+        "Âmbar",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Porpora (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.410 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil",
+        "searchQuery": "Tiziana Terenzi Porpora comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Aoud Purple Rose Montale",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Montale Aoud Purple Rose Montale comprar",
+          "description": "Compartilha notas de Rosa, Patchouli, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "montale-aoud-purple-rose-montale"
+        },
+        {
+          "name": "Rose of No Man's Land",
+          "brand": "Byredo",
+          "similarityLabel": "Proposta âmbar e especiado semelhante (87%)",
+          "priceRange": "R$ 1.470 a R$ 1.910 (ref. BR)",
+          "searchQuery": "Byredo Rose of No Man's Land comprar",
+          "description": "Compartilha notas de Rosa, Framboesa, Âmbar na proposta âmbar especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "byredo-rose-of-no-man-s-land"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "L (Valaya)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 270 a R$ 330 (ref. BR)",
+          "searchQuery": "Brian Peterson L (Valaya) comprar",
+          "description": "Compartilha notas de Almíscar, Âmbar na proposta amadeirado âmbar (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-l-valaya"
+        },
+        {
+          "name": "Leather",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Leather comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar na proposta couro floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-leather"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-rosso-pompei",
+    "name": "Rosso Pompei",
+    "brand": "Tiziana Terenzi",
+    "line": "Extrait Collection",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-rosso-pompei.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Rosso Pompei, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Limão de Amalfi e Toranja, evolui com Âmbar Cinzento e Jasmim e firma base de Patchouli e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão de Amalfi",
+        "Toranja",
+        "Grapes"
+      ],
+      "coracao": [
+        "Âmbar Cinzento",
+        "Jasmim",
+        "Magnólia",
+        "Tuberosa"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Cedro",
+        "Notas Amadeiradas",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Rosso Pompei (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.310 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil",
+        "searchQuery": "Tiziana Terenzi Rosso Pompei comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Effervescent",
+          "brand": "LAB 8",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (85%)",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
+          "searchQuery": "LAB 8 Effervescent comprar",
+          "description": "Compartilha notas de Toranja, Âmbar Cinzento, Jasmim na proposta cítrico amadeirado ambarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-effervescent"
+        },
+        {
+          "name": "Lady Million Eau My Gold!",
+          "brand": "Rabanne",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "searchQuery": "Rabanne Lady Million Eau My Gold! comprar",
+          "description": "Compartilha notas de Toranja, Âmbar Cinzento, Cedro na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "rabanne-lady-million-eau-my-gold"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Toranja, Âmbar Cinzento, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        },
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Âmbar Cinzento, Magnólia, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-spirito-fiorentino",
+    "name": "Spirito Fiorentino",
+    "brand": "Tiziana Terenzi",
+    "line": "Extrait Collection",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-spirito-fiorentino.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Spirito Fiorentino, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Açafrão e Laranja, evolui com Âmbar Cinzento e Ylang-Ylang e firma base de Couro e Birch.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Açafrão",
+        "Laranja",
+        "Jasmim",
+        "Lírio"
+      ],
+      "coracao": [
+        "Âmbar Cinzento",
+        "Ylang-Ylang",
+        "Magnólia",
+        "Lírio do Vale"
+      ],
+      "fundo": [
+        "Couro",
+        "Birch",
+        "Precious Woods",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Spirito Fiorentino (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.380 (ref. BR)",
+        "stores": "Perfumarias de nicho no Brasil",
+        "searchQuery": "Tiziana Terenzi Spirito Fiorentino comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Aristocrat",
+          "brand": "Ajmal",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "Ajmal Aristocrat comprar",
+          "description": "Compartilha notas de Açafrão, Laranja, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ajmal-aristocrat"
+        },
+        {
+          "name": "Artisan",
+          "brand": "John Varvatos",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
+          "searchQuery": "John Varvatos Artisan comprar",
+          "description": "Compartilha notas de Laranja, Jasmim, Âmbar Cinzento na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "john-varvatos-artisan"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar Cinzento, Ylang-Ylang na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "Leather",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Leather comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar Cinzento, Couro na proposta couro floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-leather"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-foconero",
+    "name": "Foconero",
+    "brand": "Tiziana Terenzi",
+    "line": "Foconero",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-foconero.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Aquático",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta cítrico aquático",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes cítrico e aquático.",
+    "summary": "Foconero, de Tiziana Terenzi, apresenta construção cítrico aquático voltada ao público compartilhável. Abre com Bergamota e Limão Siciliano, evolui com Lima e firma base de Bergamota e Limão Siciliano.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "aquático",
+        "pct": 81
+      },
+      {
+        "name": "amadeirado",
+        "pct": 72
+      },
+      {
+        "name": "fresco",
+        "pct": 65
+      },
+      {
+        "name": "especiado",
+        "pct": 58
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Limão Siciliano",
+        "Lima"
+      ],
+      "coracao": [
+        "Lima"
+      ],
+      "fundo": [
+        "Bergamota",
+        "Limão Siciliano",
+        "Lima"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Foconero (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Foconero comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Acqua di Giò Eau de Toilette",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Proposta cítrico e aquático semelhante (78%)",
+          "priceRange": "R$ 580 a R$ 720 (ref. BR)",
+          "searchQuery": "Acqua di Gio Eau de Toilette 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Limão Siciliano, Lima na proposta aromático aquático cítrico (EDT (10 a 14%)).",
+          "linkedPerfumeId": "acqua-di-gio-edt"
+        },
+        {
+          "name": "Capim-Limão Gengibre L’Occitane Au Brésil",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Proposta cítrico e aquático semelhante (81%)",
+          "priceRange": "R$ 115 a R$ 195 (ref. BR)",
+          "searchQuery": "L'Occitane au Bresil Capim-Limao Gengibre L’Occitane Au Bresil comprar",
+          "description": "Compartilha notas de Bergamota, Limão Siciliano na proposta cítrico (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "l-occitane-au-bresil-capim-limao-gengibre"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "N047",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N047 comprar",
+          "description": "Compartilha notas de Bergamota, Limão Siciliano, Lima na proposta aromático aquático cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n047"
+        },
+        {
+          "name": "Odyssey Limoni Fresh Edition",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Limoni Fresh Edition comprar",
+          "description": "Compartilha notas de Bergamota, Limão Siciliano na proposta cítrico chá verde gengibre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-limoni"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-gold-rose-oudh",
+    "name": "Gold Rose Oudh",
+    "brand": "Tiziana Terenzi",
+    "line": "Gold",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-gold-rose-oudh.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Gold Rose Oudh, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com An intriguing blend of top notes e The aromatic touch of fir, evolui com Pimenta e Rosa e firma base de Oud e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "An intriguing blend of top notes",
+        "The aromatic touch of fir",
+        "The smoky allure of ember",
+        "And the earthy essence of sand"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Rosa",
+        "Mel"
+      ],
+      "fundo": [
+        "Oud",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Gold Rose Oudh (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.100 a R$ 1.380 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Tiziana Terenzi Gold Rose Oudh comprar",
+        "note": "Versão oficial Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Angel Dust",
+          "brand": "Fugazzi",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+          "searchQuery": "Fugazzi Angel Dust comprar",
+          "description": "Compartilha notas de Pimenta, Oud, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "fugazzi-angel-dust"
+        },
+        {
+          "name": "Rose Narciz",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala Rose Narciz comprar",
+          "description": "Compartilha notas de Rosa, Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-rose-narciz"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Xxviii",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Xxviii comprar",
+          "description": "Compartilha notas de Rosa, Oud, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xxviii"
+        },
+        {
+          "name": "Opera Hell",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Valentino Viegas Opera Hell comprar",
+          "description": "Compartilha notas de Rosa, Mel, Âmbar na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-opera-hell"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-gumin",
+    "name": "Gumin",
+    "brand": "Tiziana Terenzi",
+    "line": "Gumin",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-gumin.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Gumin, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Mandarina e Laranja, evolui com Notas Ozônicas e Âmbar e firma base de Almíscar e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Laranja",
+        "Abacaxi",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Notas Ozônicas",
+        "Âmbar",
+        "Violeta",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Sândalo",
+        "Birch",
+        "Oud"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Gumin (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.390 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Gumin comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Gumin Tiziana Terenzi",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi Gumin Tiziana Terenzi comprar",
+          "description": "Compartilha notas de Mandarina, Laranja, Abacaxi na proposta amadeirado âmbar (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "tiziana-terenzi-gumin-tiziana-terenzi"
+        },
+        {
+          "name": "Terra di Gioia Armani",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "searchQuery": "Giorgio Armani Terra di Gioia Armani comprar",
+          "description": "Compartilha notas de Mandarina, Bergamota, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-terra-di-gioia-armani"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Bergamota, Âmbar, Jasmim na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Mandarina, Bergamota, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-halley",
+    "name": "Halley",
+    "brand": "Tiziana Terenzi",
+    "line": "Halley",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-halley.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Halley, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Maracujá e Cassis, evolui com Pêssego e Framboesa e firma base de Almíscar e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Cassis",
+        "Rosa",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Pêssego",
+        "Framboesa",
+        "Floral Notes",
+        "Notas Verdes"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Baunilha",
+        "Notas Amadeiradas",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Halley (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.330 a R$ 1.730 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Halley comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Concept Perfume",
+          "brand": "Sacratu",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Sacratu Concept Perfume comprar",
+          "description": "Compartilha notas de Limão Siciliano, Almíscar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-concept-perfume"
+        },
+        {
+          "name": "Juicy Flowers",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 620 a R$ 680 (ref. BR)",
+          "searchQuery": "Mancera Juicy Flowers comprar",
+          "description": "Compartilha notas de Rosa, Limão Siciliano, Pêssego na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-juicy-flowers"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Noām",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Noām comprar",
+          "description": "Compartilha notas de Rosa, Almíscar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-noam"
+        },
+        {
+          "name": "Erba Ouro",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Erba Ouro comprar",
+          "description": "Compartilha notas de Limão Siciliano, Almíscar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-erba-ouro"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-halley-comete",
+    "name": "Halley Comete",
+    "brand": "Tiziana Terenzi",
+    "line": "Halley",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-halley-comete.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Halley Comete, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Limão Siciliano e Groselha Preta, evolui com Íris e Hyacinth e firma base de Baunilha e Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Groselha Preta",
+        "Rosa Búlgara",
+        "Rich"
+      ],
+      "coracao": [
+        "Íris",
+        "Hyacinth",
+        "Tuberosa",
+        "Petitgrain"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Oud",
+        "Cedro",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Halley Comete (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.590 a R$ 1.990 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Tiziana Terenzi Halley Comete comprar",
+        "note": "Versão oficial Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Lahdath",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 340 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Lahdath comprar",
+          "description": "Compartilha notas de Limão Siciliano, Rosa Búlgara, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-lahdath"
+        },
+        {
+          "name": "LA LACE inspirado em Vanilla Lace - VS",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala LA LACE inspirado em Vanilla Lace - VS comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-la-lace-inspirado-em-vanilla-lace-vs"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Lumière Enchantée - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Baunilha, Cedro na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
+        },
+        {
+          "name": "Caffè Rosato",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Caffè Rosato comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Baunilha, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-caffe-rosato"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-laudano-nero",
+    "name": "Laudano Nero",
+    "brand": "Tiziana Terenzi",
+    "line": "Laudano",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-laudano-nero.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Laudano Nero, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Conhaque e Tabaco, evolui com Ash e Mel e firma base de Incenso e Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Conhaque",
+        "Tabaco",
+        "Âmbar",
+        "Wormwood"
+      ],
+      "coracao": [
+        "Ash",
+        "Mel",
+        "Cedro",
+        "Slate"
+      ],
+      "fundo": [
+        "Incenso",
+        "Oud",
+        "Ládano",
+        "Oak"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Laudano Nero (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Laudano Nero comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "New York Forever",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Bond No. 9 New York Forever comprar",
+          "description": "Compartilha notas de Âmbar, Mel, Ládano na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-new-york-forever"
+        },
+        {
+          "name": "Honey Aoud",
+          "brand": "Montale",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (80%)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+          "searchQuery": "Montale Honey Aoud comprar",
+          "description": "Compartilha notas de Mel, Oud na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-honey-aoud"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Âmbar, Oud na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        },
+        {
+          "name": "Tag Him Uomo Rosso",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Armaf Tag Him Uomo Rosso comprar",
+          "description": "Compartilha notas de Âmbar, Incenso na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-tag-him-uomo-rosso"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-leo",
+    "name": "Leo",
+    "brand": "Tiziana Terenzi",
+    "line": "Leo",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-leo.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Leo, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Kumquat e Laranja, evolui com Âmbar Cinzento e Magnólia e firma base de Almíscar e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Kumquat",
+        "Laranja",
+        "Mandarina",
+        "Bergamota da Calábria"
+      ],
+      "coracao": [
+        "Âmbar Cinzento",
+        "Magnólia",
+        "Violeta",
+        "Myrhh"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Cedro",
+        "Sândalo",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Leo (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Leo comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Golden Sand",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+          "searchQuery": "Montale Golden Sand comprar",
+          "description": "Compartilha notas de Laranja, Bergamota da Calábria, Âmbar Cinzento na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-golden-sand"
+        },
+        {
+          "name": "Blue Homme",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 200 a R$ 260 (ref. BR)",
+          "searchQuery": "Armaf Blue Homme comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Âmbar Cinzento na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-blue-homme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "One Dolce",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun One Dolce comprar",
+          "description": "Compartilha notas de Mandarina, Bergamota da Calábria, Âmbar Cinzento na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-one-dolce"
+        },
+        {
+          "name": "Perfume Nº LVIII",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Cedro, Sândalo na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-lillipur",
+    "name": "Lillipur",
+    "brand": "Tiziana Terenzi",
+    "line": "Lillipur",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-lillipur.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Lillipur, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Wormwood e Anis Estrelado, evolui com Canela e Pimenta e firma base de Madeira de Caxemira e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Wormwood",
+        "Anis Estrelado",
+        "Olíbano",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Canela",
+        "Pimenta",
+        "Thyme",
+        "Galbanum"
+      ],
+      "fundo": [
+        "Madeira de Caxemira",
+        "Âmbar",
+        "Cedro do Atlas",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Lillipur (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Lillipur comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Santal Pondicherry",
+          "brand": "Blend Oud",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.100 a R$ 1.160 (ref. BR)",
+          "searchQuery": "Blend Oud Santal Pondicherry comprar",
+          "description": "Compartilha notas de Limão Siciliano, Âmbar, Cedro do Atlas na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "blend-oud-santal-pondicherry"
+        },
+        {
+          "name": "Pharazon",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Pharazon comprar",
+          "description": "Compartilha notas de Olíbano, Limão Siciliano, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-pharazon"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Erba Ouro",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Erba Ouro comprar",
+          "description": "Compartilha notas de Limão Siciliano, Canela, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-erba-ouro"
+        },
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Limão Siciliano, Cedro do Atlas na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-lince",
+    "name": "Lince",
+    "brand": "Tiziana Terenzi",
+    "line": "Lince",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-lince.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Lince, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com são: Absinto e Anis Estrelado, evolui com são: Íris e Jasmim e firma base de são: Flor de Baunilha e Fava de Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "são: Absinto",
+        "Anis Estrelado",
+        "Chá Verde",
+        "Bergamota",
+        "Laranja",
+        "Toranja. As"
+      ],
+      "coracao": [
+        "são: Íris",
+        "Jasmim",
+        "Flor de Laranjeira",
+        "Figo",
+        "Rosa Búlgara. As"
+      ],
+      "fundo": [
+        "são: Flor de Baunilha",
+        "Fava de Baunilha",
+        "Heliotrópio",
+        "Âmbar Cinzento",
+        "Almíscar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Lince (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 2.600 a R$ 3.320 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Tiziana Terenzi Lince comprar",
+        "note": "Versão oficial Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Travel Size Amyi IX",
+          "brand": "Amyi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
+          "searchQuery": "Amyi Travel Size Amyi IX comprar",
+          "description": "Compartilha notas de são: Flor de Baunilha, Âmbar Cinzento, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amyi-travel-size-amyi-ix"
+        },
+        {
+          "name": "Al Oud Amethyst",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Al Oud Amethyst comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Rosa Búlgara. As na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de são: Flor de Baunilha, Âmbar Cinzento, Almíscar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        },
+        {
+          "name": "Dubai Gold",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Dubai Gold comprar",
+          "description": "Compartilha notas de Laranja, Jasmim, Rosa Búlgara. As na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-dubai-gold"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-orion",
+    "name": "Orion Extrait de Parfum",
+    "brand": "Tiziana Terenzi",
+    "line": "Luna Collection",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Amadeirado Abacaxi Incenso",
+    "perfumer": "Perfumaria Tiziana Terenzi",
+    "year": 2015,
+    "concentration": "Extrait de Parfum",
+    "concentrationShort": "Extrait (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Alta (2h)",
+    "bottleColorType": "Frasco Luna Collection (Floral Amadeirado Abacaxi Incenso)",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#252528",
+    "bottleAccentHex": "#D5B267",
+    "bottleMeaning": "Identidade visual de nicho da linha Luna Collection com foco em frutado e amadeirado.",
+    "summary": "Extrato sofisticado comparável ao Aventus com abacaxi suculento equilibrado por vidoeiro esfumaçado e incenso.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Noite",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 78,
+      "primavera": 86,
+      "verao": 74,
+      "outono": 86,
+      "dia": 84,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 94
+      },
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "especiado",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 82
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Abacaxi",
+        "Maçã",
+        "Bergamota",
+        "Groselha Vermelha"
+      ],
+      "coracao": [
+        "Vidoeiro",
+        "Tomilho",
+        "Patchouli",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Cedro",
+        "Incenso",
+        "Oud",
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Orion Extrait de Parfum",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.290 a R$ 1.750 (ref. BR)",
+        "stores": "Boutiques de nicho, Pequi Perfumes e The King of Decants",
+        "searchQuery": "Tiziana Terenzi Orion Extrait de Parfum comprar",
+        "note": "Alta perfumaria de nicho (Extrait (20 a 30%)) comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Malbec Desodorante Body Spray",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (84%)",
+          "priceRange": "R$ 44 a R$ 59 (ref. BR)",
+          "searchQuery": "O Boticario Malbec Desodorante Body Spray comprar",
+          "description": "Compartilha notas de Patchouli, Cedro, Almíscar na proposta amadeirado vínico leve (Body Spray (2 a 4%)).",
+          "linkedPerfumeId": "malbec-body-spray"
+        },
+        {
+          "name": "Light Blue Summer Vibes",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Proposta frutado e amadeirado semelhante (80%)",
+          "priceRange": "R$ 550 a R$ 710 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana Light Blue Summer Vibes comprar",
+          "description": "Compartilha notas de Bergamota, Cedro na proposta floral frutado pêssego (EDT (8 a 14%)).",
+          "linkedPerfumeId": "dg-light-blue-summer-vibes"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Supremacy Silver",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Afnan Supremacy Silver comprar",
+          "description": "Compartilha notas de Abacaxi, Maçã, Bergamota na proposta amadeirado floral almiscarado abacaxi (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-supremacy-silver"
+        },
+        {
+          "name": "Hannishe",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Azza Parfums Hannishe comprar",
+          "description": "Compartilha notas de Abacaxi, Bergamota, Patchouli na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-hannishe"
+        }
+      ]
+    },
+    "imageUrl": "/images/perfumes/tiziana-terenzi-orion.png"
+  },
+  {
+    "id": "tiziana-terenzi-maremma",
+    "name": "Maremma",
+    "brand": "Tiziana Terenzi",
+    "line": "Maremma",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-maremma.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Maremma, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Oak e Groselha Preta, evolui com Mel e Oud e firma base de Cacau e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Oak",
+        "Groselha Preta",
+        "Ylang-Ylang",
+        "Jasmim"
+      ],
+      "coracao": [
+        "Mel",
+        "Oud",
+        "Persimmon",
+        "Cominho"
+      ],
+      "fundo": [
+        "Cacau",
+        "Patchouli",
+        "Âmbar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Maremma (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Maremma comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tres Altin",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 200 a R$ 260 (ref. BR)",
+          "searchQuery": "Armaf Tres Altin comprar",
+          "description": "Compartilha notas de Jasmim, Patchouli, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-tres-altin"
+        },
+        {
+          "name": "Yara Moi Lattafa",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (82%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Yara Moi Lattafa comprar",
+          "description": "Compartilha notas de Jasmim, Patchouli, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-yara-moi-lattafa"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        },
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Oud, Âmbar na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-sirrah",
+    "name": "Sirrah",
+    "brand": "Tiziana Terenzi",
+    "line": "Sirrah",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-sirrah.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Sirrah, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Maracujá e Quince, evolui com Osmanthus e Mountain Air e firma base de Almíscar Branco e Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Quince",
+        "Açafrão",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Osmanthus",
+        "Mountain Air",
+        "Âmbar",
+        "Rosa"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Couro",
+        "Sândalo",
+        "Birch"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Sirrah (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.390 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Sirrah comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Sirrah Tiziana Terenzi",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi Sirrah Tiziana Terenzi comprar",
+          "description": "Compartilha notas de Maracujá, Quince, Açafrão na proposta amadeirado âmbar (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "tiziana-terenzi-sirrah-tiziana-terenzi"
+        },
+        {
+          "name": "Aoud Purple Rose",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+          "searchQuery": "Montale Aoud Purple Rose comprar",
+          "description": "Compartilha notas de Açafrão, Âmbar, Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-aoud-purple-rose"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Âmbar, Rosa, Couro na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        },
+        {
+          "name": "Leather",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Leather comprar",
+          "description": "Compartilha notas de Âmbar, Couro na proposta couro floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-leather"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-telea",
+    "name": "Telea",
+    "brand": "Tiziana Terenzi",
+    "line": "Telea",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-telea.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e cítrico.",
+    "summary": "Telea, de Tiziana Terenzi, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Pera e Citruses, evolui com Jasmim e Ylang-Ylang e firma base de Almíscar e Vetiver do Haiti.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Citruses",
+        "Rosa Búlgara",
+        "Hawthorn"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Ylang-Ylang",
+        "Heliotrópio"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Vetiver do Haiti",
+        "Mogno",
+        "Oak"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Telea (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.290 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Telea comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Telea Tiziana Terenzi",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi Telea Tiziana Terenzi comprar",
+          "description": "Compartilha notas de Pera, Citruses, Rosa Búlgara na proposta amadeirado cítrico (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "tiziana-terenzi-telea-tiziana-terenzi"
+        },
+        {
+          "name": "White Flowers",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.950 a R$ 2.520 (ref. BR)",
+          "searchQuery": "Creed White Flowers comprar",
+          "description": "Compartilha notas de Citruses, Rosa Búlgara, Jasmim na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-white-flowers"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Jasmim, Ylang-Ylang, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "Ble",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Ble comprar",
+          "description": "Compartilha notas de Rosa Búlgara na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-ble"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-tempel-comete-luna-collection",
+    "name": "Tempel Comete Luna Collection",
+    "brand": "Tiziana Terenzi",
+    "line": "Tempel",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-tempel-comete-luna-collection.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "Tempel Comete Luna Collection, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Cardamomo, evolui com Cravo e Groselha Vermelha e firma base de Âmbar e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Cravo",
+        "Groselha Vermelha",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Almíscar",
+        "Sândalo",
+        "Ensuring a lasting"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Tempel Comete Luna Collection (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Tiziana Terenzi Tempel Comete Luna Collection comprar",
+        "note": "Versão oficial Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "White Amber",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
+          "priceRange": "R$ 1.500 a R$ 1.560 (ref. BR)",
+          "searchQuery": "Creed White Amber comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar, Sândalo na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-white-amber"
+        },
+        {
+          "name": "Most Wanted",
+          "brand": "Azzaro",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (81%)",
+          "priceRange": "R$ 430 a R$ 570 (ref. BR)",
+          "searchQuery": "Azzaro Most Wanted comprar",
+          "description": "Compartilha notas de Cardamomo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azzaro-most-wanted"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXIX - Inspiração Olfativa Prada L´Homme | Prada - comprar",
+          "description": "Compartilha notas de Cardamomo, Âmbar, Sândalo na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-lxxix-inspiracao-olfativa-prada-l-homme-prada"
+        },
+        {
+          "name": "Unique Red",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 162 a R$ 207 (ref. BR)",
+          "searchQuery": "In The Box Unique Red comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-unique-red"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-ursa-major-eaxtrait-de",
+    "name": "Ursa Major Eaxtrait De",
+    "brand": "Tiziana Terenzi",
+    "line": "Ursa",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-ursa-major-eaxtrait-de.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Ursa Major Eaxtrait De, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Exotic Elemi e And Dried Fruits, evolui com Patchouli e Oud e firma base de Baunilha e Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aquático",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Exotic Elemi",
+        "And Dried Fruits"
+      ],
+      "coracao": [
+        "Patchouli",
+        "Oud",
+        "Tabaco"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Oud",
+        "Couro",
+        "Ensuring an enduring impression"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Ursa Major Eaxtrait De (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 930 a R$ 1.160 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Tiziana Terenzi Ursa Major Eaxtrait De comprar",
+        "note": "Versão oficial Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "CH Prive",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (73%)",
+          "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+          "searchQuery": "Carolina Herrera CH Prive comprar",
+          "description": "Compartilha notas de Patchouli, Baunilha, Couro na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "carolina-herrera-ch-prive"
+        },
+        {
+          "name": "Winners Trophy Gold",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 320 a R$ 390 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Winners Trophy Gold comprar",
+          "description": "Compartilha notas de Patchouli, Oud, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-winners-trophy-gold"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LIV - Inspiração Olfativa Herod | Parfums de Marly -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LIV - Inspiração Olfativa Herod | Parfums de Marly - comprar",
+          "description": "Compartilha notas de Tabaco, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-liv-inspiracao-olfativa-herod-parfums-de-marly"
+        },
+        {
+          "name": "Cherry B",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
+          "searchQuery": "Par Fun Cherry B comprar",
+          "description": "Compartilha notas de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-cherry-b"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-vele",
+    "name": "Vele",
+    "brand": "Tiziana Terenzi",
+    "line": "Vele",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-vele.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes baunilha e âmbar.",
+    "summary": "Vele, de Tiziana Terenzi, apresenta construção baunilha âmbar voltada ao público compartilhável. Abre com Green Leaves e Manga, evolui com Heliotrópio e Hyacinth e firma base de Papaya e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Green Leaves",
+        "Manga",
+        "Maracujá",
+        "Fir"
+      ],
+      "coracao": [
+        "Heliotrópio",
+        "Hyacinth",
+        "Ylang-Ylang",
+        "Ameixa"
+      ],
+      "fundo": [
+        "Papaya",
+        "Baunilha",
+        "Almíscar",
+        "Princess Tree or Paulownia"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Vele (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi Vele comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Vele Tiziana Terenzi",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi Vele Tiziana Terenzi comprar",
+          "description": "Compartilha notas de Green Leaves, Manga, Maracujá na proposta âmbar baunilha (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "tiziana-terenzi-vele-tiziana-terenzi"
+        },
+        {
+          "name": "Fantasy Midnight",
+          "brand": "Britney Spears",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Britney Spears Fantasy Midnight comprar",
+          "description": "Compartilha notas de Ameixa, Baunilha, Almíscar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "britney-spears-fantasy-midnight"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Taskeen Caramel Corner Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Paris Corner Taskeen Caramel Corner Paris Corner comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-taskeen-caramel-corner-paris-corner"
+        },
+        {
+          "name": "L (Valaya)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 270 a R$ 330 (ref. BR)",
+          "searchQuery": "Brian Peterson L (Valaya) comprar",
+          "description": "Compartilha notas de Almíscar na proposta amadeirado âmbar (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-l-valaya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-vele-eaxtrait-de",
+    "name": "Vele Eaxtrait De",
+    "brand": "Tiziana Terenzi",
+    "line": "Vele",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-vele-eaxtrait-de.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e baunilha.",
+    "summary": "Vele Eaxtrait De, de Tiziana Terenzi, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Bergamota e Açafrão, evolui com Rosa e Lírio e firma base de Patchouli e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Açafrão",
+        "Rosa"
+      ],
+      "coracao": [
+        "Rosa",
+        "Lírio",
+        "And refreshing White Wood",
+        "Lending a serene"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Sândalo",
+        "Baunilha",
+        "Providing a comforting finish"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi Vele Eaxtrait De (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Tiziana Terenzi Vele Eaxtrait De comprar",
+        "note": "Versão oficial Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Rebelle",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 157 a R$ 201 (ref. BR)",
+          "searchQuery": "Hinode Rebelle comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Lírio na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "hinode-rebelle"
+        },
+        {
+          "name": "Verde Pistacchio",
+          "brand": "Narcisse Taormina",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.200 a R$ 1.500 (ref. BR)",
+          "searchQuery": "Narcisse Taormina Verde Pistacchio comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "narcisse-taormina-verde-pistacchio"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ix",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Ix comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-ix"
+        },
+        {
+          "name": "Two Sexy",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Two Sexy comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-two-sexy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-white-fire",
+    "name": "White Fire",
+    "brand": "Tiziana Terenzi",
+    "line": "White",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-white-fire.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "White Fire, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Watery Notes e Green Leaves, evolui com Jasmim e Fern e firma base de Almíscar e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "aquático",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Watery Notes",
+        "Green Leaves"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Fern",
+        "Âmbar Branco"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Sândalo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi White Fire (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi White Fire comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "White Fire Tiziana Terenzi",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi White Fire Tiziana Terenzi comprar",
+          "description": "Compartilha notas de Watery Notes, Green Leaves, Jasmim na proposta amadeirado âmbar (Extrait (20 a 35%)).",
+          "linkedPerfumeId": "tiziana-terenzi-white-fire-tiziana-terenzi"
+        },
+        {
+          "name": "White Amber",
+          "brand": "Creed",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (73%)",
+          "priceRange": "R$ 1.500 a R$ 1.560 (ref. BR)",
+          "searchQuery": "Creed White Amber comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar Branco, Sândalo na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-white-amber"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar Branco na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        },
+        {
+          "name": "L (Valaya)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 270 a R$ 330 (ref. BR)",
+          "searchQuery": "Brian Peterson L (Valaya) comprar",
+          "description": "Compartilha notas de Âmbar Branco, Almíscar na proposta amadeirado âmbar (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-l-valaya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-white-fire-spary",
+    "name": "White Fire Spary",
+    "brand": "Tiziana Terenzi",
+    "line": "White",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-white-fire-spary.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Tiziana Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e âmbar.",
+    "summary": "White Fire Spary, de Tiziana Terenzi, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Jasmim e Sândalo, evolui com Âmbar e Âmbar Branco e firma base de Sândalo e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Jasmim",
+        "Sândalo",
+        "Âmbar"
+      ],
+      "coracao": [
+        "Âmbar",
+        "Âmbar Branco",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi White Fire Spary (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Tiziana Terenzi White Fire Spary comprar",
+        "note": "Versão oficial Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Mosaic Opal Malaky",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 320 a R$ 400 (ref. BR)",
+          "searchQuery": "Armaf Mosaic Opal Malaky comprar",
+          "description": "Compartilha notas de Jasmim, Sândalo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-mosaic-opal-malaky"
+        },
+        {
+          "name": "Nolita",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
+          "priceRange": "R$ 1.400 a R$ 1.460 (ref. BR)",
+          "searchQuery": "Bond No. 9 Nolita comprar",
+          "description": "Compartilha notas de Jasmim, Sândalo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-nolita"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXLVII - Inspiração Olfativa Vibrato / Sospiro - comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxlvii-inspiracao-olfativa-vibrato-sospiro"
+        },
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tiziana-terenzi-xix-march",
+    "name": "XIX MARCH",
+    "brand": "Tiziana Terenzi",
+    "line": "XIX",
+    "imageUrl": "/images/perfumes/tiziana-terenzi-xix-march.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Paolo Terenzi",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tiziana Terenzi alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tiziana Terenzi centrada nos acordes amadeirado e cítrico.",
+    "summary": "XIX MARCH, de Tiziana Terenzi, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Green Leaves e Nettle, evolui com Lavanda e Jasmim e firma base de Alecrim e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Green Leaves",
+        "Nettle",
+        "Hortelã",
+        "Laranja"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Jasmim",
+        "Cravo",
+        "Canela"
+      ],
+      "fundo": [
+        "Alecrim",
+        "Vetiver",
+        "Almíscar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tiziana Terenzi XIX MARCH (100ml)",
+        "brand": "Tiziana Terenzi",
+        "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Tiziana Terenzi XIX MARCH comprar",
+        "note": "Versão Parfum de Tiziana Terenzi comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Armani Pour Homme",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 460 a R$ 520 (ref. BR)",
+          "searchQuery": "Giorgio Armani Armani Pour Homme comprar",
+          "description": "Compartilha notas de Laranja, Lavanda, Cravo na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "giorgio-armani-armani-pour-homme"
+        },
+        {
+          "name": "Orange",
+          "brand": "Cuba",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 85 a R$ 145 (ref. BR)",
+          "searchQuery": "Cuba Orange comprar",
+          "description": "Compartilha notas de Laranja, Jasmim, Sândalo na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "cuba-orange"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "TORINI",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Ohana Kameala TORINI comprar",
+          "description": "Compartilha notas de Hortelã, Lavanda, Almíscar na proposta amadeirado cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-torini"
+        },
+        {
+          "name": "Two Men",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
+          "searchQuery": "Par Fun Two Men comprar",
+          "description": "Compartilha notas de Lavanda, Almíscar, Sândalo na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-two-men"
+        }
+      ]
+    }
+  }
+]

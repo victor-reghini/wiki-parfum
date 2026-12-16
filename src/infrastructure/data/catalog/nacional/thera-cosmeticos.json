@@ -1,5 +1,357 @@
 [
   {
+    "id": "thera-cosmeticos-floripa",
+    "name": "Floripa",
+    "brand": "Thera Cosméticos",
+    "line": "Body Splash",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-floripa.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Body Splash",
+    "concentrationShort": "Body Splash (3 a 5%)",
+    "longevityHours": "4h a 6h",
+    "projection": "Suave a moderada (1h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Floripa, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público compartilhável. Abre com Pistache e Amêndoa, evolui com Heliotrópio e Pétalas de Jasmim Notas e firma base de Baunilha e Caramelo Salgado.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pistache",
+        "Amêndoa"
+      ],
+      "coracao": [
+        "Heliotrópio",
+        "Pétalas de Jasmim Notas"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Caramelo Salgado",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Floripa (200ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 55 a R$ 85 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Floripa comprar",
+        "note": "Fragrância nacional Body Splash produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Al Oud Noble Blush",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Al Oud Noble Blush comprar",
+          "description": "Compartilha notas de Amêndoa, Baunilha, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-noble-blush"
+        },
+        {
+          "name": "Blossy",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 150 a R$ 185 (ref. BR)",
+          "searchQuery": "Hinode Blossy comprar",
+          "description": "Compartilha notas de Pétalas de Jasmim Notas, Baunilha, Sândalo na proposta amadeirado baunilha (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-blossy"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Power",
+          "brand": "Ciclo Cosméticos",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos Power comprar",
+          "description": "Compartilha notas de Pétalas de Jasmim Notas, Baunilha na proposta floral branco baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-power-splash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-ipanema",
+    "name": "Ipanema",
+    "brand": "Thera Cosméticos",
+    "line": "Body Splash",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-ipanema.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Body Splash",
+    "concentrationShort": "Body Splash (3 a 5%)",
+    "longevityHours": "4h a 6h",
+    "projection": "Suave a moderada (1h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes baunilha e âmbar.",
+    "summary": "Ipanema, da Thera Cosméticos, apresenta perfil baunilha âmbar voltado ao público compartilhável. Abre com Baunilha caramelizada e Sal Marinho, evolui com Castanha de Macadâmia Torrada e Chocolate branco e firma base de Fava Tonka e Flor de coco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Baunilha caramelizada",
+        "Sal Marinho"
+      ],
+      "coracao": [
+        "Castanha de Macadâmia Torrada",
+        "Chocolate branco"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Flor de coco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Ipanema (200ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 55 a R$ 85 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Ipanema comprar",
+        "note": "Fragrância nacional Body Splash produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Vanille Bourbon",
+          "brand": "Condé Parfum",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
+          "priceRange": "R$ 420 a R$ 515 (ref. BR)",
+          "searchQuery": "Condé Parfum Vanille Bourbon comprar",
+          "description": "Compartilha notas de Baunilha caramelizada na proposta baunilha doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "conde-parfum-vanille-bourbon"
+        },
+        {
+          "name": "Instant Crush",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
+          "priceRange": "R$ 890 a R$ 1.190 (ref. BR)",
+          "searchQuery": "Mancera Instant Crush comprar",
+          "description": "Compartilha notas de Baunilha caramelizada na proposta oriental floral açafrão baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-instant-crush"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Egeo Dolce Desodorante Body Spray",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (77% afim)",
+          "priceRange": "R$ 44 a R$ 65 (ref. BR)",
+          "searchQuery": "O Boticario Egeo Dolce Desodorante Body Spray comprar",
+          "description": "Compartilha notas de Baunilha caramelizada, Fava Tonka na proposta oriental gourmand marshmallow leve (Body Spray (2 a 4%)).",
+          "linkedPerfumeId": "egeo-dolce-body-splash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-sampa",
+    "name": "Sampa",
+    "brand": "Thera Cosméticos",
+    "line": "Body Splash",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-sampa.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Doce Floral branco",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Body Splash",
+    "concentrationShort": "Body Splash (3 a 5%)",
+    "longevityHours": "4h a 6h",
+    "projection": "Suave a moderada (1h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil doce floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes doce e floral branco.",
+    "summary": "Sampa, da Thera Cosméticos, apresenta perfil doce floral branco voltado ao público compartilhável. Abre com Ervilha de Cheiro e Pera, evolui com Framboesa e Frésia e firma base de Ameixeira e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Ervilha de Cheiro",
+        "Pera",
+        "Tayberry",
+        "Groselha Preta"
+      ],
+      "coracao": [
+        "Framboesa",
+        "Frésia",
+        "Peônia Rosa"
+      ],
+      "fundo": [
+        "Ameixeira",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Sampa (200ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 55 a R$ 85 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Sampa comprar",
+        "note": "Fragrância nacional Body Splash produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Miss Dior Absolutely Blooming",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade doce e floral branco (97%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Dior Miss Dior Absolutely Blooming comprar",
+          "description": "Compartilha notas de Groselha Preta, Framboesa, Peônia Rosa na proposta floral frutado vibrante (EDP (15 a 20%)).",
+          "linkedPerfumeId": "miss-dior-absolutely-blooming"
+        },
+        {
+          "name": "Eau de Rhubarbe Écarlate",
+          "brand": "Hermès",
+          "similarityLabel": "Proposta doce e frutado semelhante (87%)",
+          "priceRange": "R$ 660 a R$ 870 (ref. BR)",
+          "searchQuery": "Hermès Eau de Rhubarbe Écarlate comprar",
+          "description": "Compartilha notas de Framboesa, Almíscar na proposta frutado floral (EDC (3 a 6%)).",
+          "linkedPerfumeId": "hermes-eau-de-rhubarbe-ecarlate"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Encanto Irresistível & Poderosa Body Splash",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (82% afim)",
+          "priceRange": "R$ 49 a R$ 65 (ref. BR)",
+          "searchQuery": "Avon Encanto Irresistivel & Poderosa Body Splash comprar",
+          "description": "Compartilha notas de Framboesa, Peônia Rosa, Almíscar na proposta floral frutado pink magnolia (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-encanto-irresistivel-splash"
+        }
+      ]
+    }
+  },
+  {
     "id": "thera-garda",
     "name": "Garda",
     "brand": "Thera Cosméticos",
@@ -472,6 +824,4528 @@
           "searchQuery": "Thera Cosmeticos Lussac comprar",
           "description": "Troca o acorde aquático-melão por limão siciliano cremoso com fava tonka e baunilha.",
           "linkedPerfumeId": "thera-lussac"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-amorgos",
+    "name": "Amórgos",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-amorgos.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Amórgos, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Pimenta Rosa e Limão, evolui com Grapefruit Cedro e Labdanum e firma base de Incenso e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Limão",
+        "Toranja",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Grapefruit Cedro",
+        "Labdanum",
+        "Vetiver"
+      ],
+      "fundo": [
+        "Incenso",
+        "Sândalo",
+        "Almíscar",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Amórgos (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Amórgos comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Acqua Originale Vetiver Geranium",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.550 a R$ 1.920 (ref. BR)",
+          "searchQuery": "Creed Acqua Originale Vetiver Geranium comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Limão, Grapefruit Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-acqua-originale-vetiver-geranium"
+        },
+        {
+          "name": "Amber Oud Blue Edition",
+          "brand": "Al Haramain",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "searchQuery": "Al Haramain Amber Oud Blue Edition comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Limão, Toranja na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-haramain-amber-oud-blue-edition"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Toranja, Gengibre, Vetiver na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-amorgos-absolu",
+    "name": "Amórgos Absolu",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-amorgos-absolu.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Amórgos Absolu, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Lavanda e Limão siciliano, evolui com Cedro e Gerânio e firma base de Sândalo e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "lavanda",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Limão siciliano",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Cedro",
+        "Gerânio",
+        "Patchouli"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Vetiver",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Amórgos Absolu (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Amórgos Absolu comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Forever Sailing",
+          "brand": "Moschino",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Moschino Forever Sailing comprar",
+          "description": "Compartilha notas de Lavanda, Limão siciliano, Hortelã na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "moschino-forever-sailing"
+        },
+        {
+          "name": "Gentleman",
+          "brand": "Mahogany",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 130 a R$ 160 (ref. BR)",
+          "searchQuery": "Mahogany Gentleman comprar",
+          "description": "Compartilha notas de Lavanda, Limão siciliano, Gerânio na proposta cítrico amadeirado (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "mahogany-gentleman"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Lavanda, Sândalo, Vetiver na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-amorgos-exclusive",
+    "name": "Amórgos Exclusive",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-amorgos-exclusive.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e cítrico.",
+    "summary": "Amórgos Exclusive, da Thera Cosméticos, apresenta perfil amadeirado cítrico voltado ao público masculino. Abre com Lavanda e Mandarina, evolui com Cedro e Incenso e firma base de Patchouli e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Mandarina",
+        "Menta"
+      ],
+      "coracao": [
+        "Cedro",
+        "Incenso",
+        "Palo Santo"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Vetiver",
+        "Musgo de Carvalho"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Amórgos Exclusive (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Amórgos Exclusive comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Eau Sauvage",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 520 a R$ 600 (ref. BR)",
+          "searchQuery": "Dior Eau Sauvage comprar",
+          "description": "Compartilha notas de Lavanda, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dior-eau-sauvage"
+        },
+        {
+          "name": "Rehab",
+          "brand": "Initio Parfums Privés",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.520 a R$ 1.980 (ref. BR)",
+          "searchQuery": "Initio Parfums Privés Rehab comprar",
+          "description": "Compartilha notas de Lavanda, Cedro, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "initio-parfums-prives-rehab"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Touch",
+          "brand": "Fiorucci",
+          "similarityLabel": "Alternativa acessível (82% afim)",
+          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
+          "searchQuery": "Fiorucci Touch comprar",
+          "description": "Compartilha notas de Cedro, Vetiver na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-touch"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-apice",
+    "name": "Apice",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-apice.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Apice, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Bergamota e Toranja, evolui com Gerânio e Lavanda e firma base de Cedro e Musgo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Toranja",
+        "Limão",
+        "Manga"
+      ],
+      "coracao": [
+        "Gerânio",
+        "Lavanda",
+        "Cardamomo",
+        "Canela"
+      ],
+      "fundo": [
+        "Cedro",
+        "Musgo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Apice (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Apice comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Green Jeans",
+          "brand": "Versace",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
+          "searchQuery": "Versace Green Jeans comprar",
+          "description": "Compartilha notas de Toranja, Limão, Lavanda na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "versace-green-jeans"
+        },
+        {
+          "name": "Evolution",
+          "brand": "Jaguar",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
+          "searchQuery": "Jaguar Evolution comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Cardamomo na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "jaguar-evolution"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Bergamota, Toranja, Lavanda na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-atol",
+    "name": "Atol",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-atol.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Atol, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público masculino. Abre com Bergamota e Mandarina, evolui com Gardênia e Pimenta e firma base de Sândalo e Baunilha Bourbon.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Mandarina",
+        "Gengibre",
+        "Folhas Verdes"
+      ],
+      "coracao": [
+        "Gardênia",
+        "Pimenta",
+        "Cardamomo",
+        "Pétalas de Flores"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Baunilha Bourbon",
+        "Almíscar",
+        "Madeira de Guaiaco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Atol (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Atol comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "1 Million Gold Elixir",
+          "brand": "Rabanne",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (80%)",
+          "priceRange": "R$ 650 a R$ 850 (ref. BR)",
+          "searchQuery": "Rabanne 1 Million Gold Elixir comprar",
+          "description": "Compartilha notas de Mandarina, Sândalo, Baunilha Bourbon na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rabanne-1-million-gold-elixir"
+        },
+        {
+          "name": "Brit",
+          "brand": "Burberry",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Burberry Brit comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Gengibre na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "burberry-brit"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Baunilha Bourbon na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-auramar",
+    "name": "Auramar",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-auramar.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e cítrico.",
+    "summary": "Auramar, da Thera Cosméticos, apresenta perfil amadeirado cítrico voltado ao público masculino. Abre com Yuzu, evolui com Néroli e Alecrim e firma base de Cipreste e Acorde de Areia.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Yuzu"
+      ],
+      "coracao": [
+        "Néroli",
+        "Alecrim",
+        "Tomilho"
+      ],
+      "fundo": [
+        "Cipreste",
+        "Acorde de Areia"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Auramar (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Auramar comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Gentleman Cologne",
+          "brand": "Givenchy",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "searchQuery": "Givenchy Gentleman Cologne comprar",
+          "description": "Compartilha notas de Alecrim na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "givenchy-gentleman-cologne"
+        },
+        {
+          "name": "Shiyaka Sky",
+          "brand": "Khadlaj",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 260 a R$ 350 (ref. BR)",
+          "searchQuery": "Khadlaj Shiyaka Sky comprar",
+          "description": "Compartilha notas de Néroli na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "khadlaj-shiyaka-sky"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Néroli, Alecrim na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-bose",
+    "name": "Bose",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-bose.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Bose, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Bergamota e Gengibre, evolui com Elemi e Pimenta Preta e firma base de Coração de Patchouli e Musk.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Gengibre",
+        "Limão",
+        "Verbena"
+      ],
+      "coracao": [
+        "Elemi",
+        "Pimenta Preta",
+        "Cardamomo",
+        "Cedro"
+      ],
+      "fundo": [
+        "Coração de Patchouli",
+        "Musk",
+        "Acorde Ambarado"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Bose (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Bose comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "White",
+          "brand": "Lalique",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 190 a R$ 260 (ref. BR)",
+          "searchQuery": "Lalique White comprar",
+          "description": "Compartilha notas de Bergamota, Limão, Elemi na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lalique-white"
+        },
+        {
+          "name": "Hawas Ice Freeze",
+          "brand": "Rasasi",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 250 a R$ 330 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Ice Freeze comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Musk na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-ice-freeze"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Limão na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-brasili",
+    "name": "Brasili",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-brasili.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e cítrico.",
+    "summary": "Brasili, da Thera Cosméticos, apresenta perfil amadeirado cítrico voltado ao público masculino. Abre com Groselha Preta e Cedro, evolui com Manjericão e Sementes de Cenoura e firma base de Figo e Tâmaras.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aquático",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Preta",
+        "Cedro",
+        "Hortelã",
+        "Laranja"
+      ],
+      "coracao": [
+        "Manjericão",
+        "Sementes de Cenoura"
+      ],
+      "fundo": [
+        "Figo",
+        "Tâmaras",
+        "Ambreta"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Brasili (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Brasili comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Derby Club House Blanche",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 200 a R$ 260 (ref. BR)",
+          "searchQuery": "Armaf Derby Club House Blanche comprar",
+          "description": "Compartilha notas de Groselha Preta, Laranja na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-derby-club-house-blanche"
+        },
+        {
+          "name": "Colonia Pura",
+          "brand": "Acqua di Parma",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
+          "searchQuery": "Acqua di Parma Colonia Pura comprar",
+          "description": "Compartilha notas de Cedro, Laranja na proposta amadeirado cítrico (EDC (3 a 6%)).",
+          "linkedPerfumeId": "acqua-di-parma-colonia-pura"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Green",
+          "brand": "Cuba",
+          "similarityLabel": "Alternativa acessível (83% afim)",
+          "priceRange": "R$ 90 a R$ 150 (ref. BR)",
+          "searchQuery": "Cuba Green comprar",
+          "description": "Compartilha notas de Cedro, Hortelã na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "cuba-green"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-bravus",
+    "name": "Bravus",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-bravus.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Bravus, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público masculino. Abre com Bergamota e Blend de Pimenta Branca, evolui com Sálvia e Cedro Silvestre e firma base de Fava Tonka e Cacau.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Blend de Pimenta Branca",
+        "Pimenta Preta"
+      ],
+      "coracao": [
+        "Sálvia",
+        "Cedro Silvestre"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Cacau",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Bravus (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Bravus comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Hawas Gold Digger",
+          "brand": "Rasasi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 300 a R$ 390 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Gold Digger comprar",
+          "description": "Compartilha notas de Bergamota, Cedro Silvestre, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-gold-digger"
+        },
+        {
+          "name": "Can't Get Enough",
+          "brand": "Initio Parfums Privés",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.440 a R$ 1.880 (ref. BR)",
+          "searchQuery": "Initio Parfums Privés Can't Get Enough comprar",
+          "description": "Compartilha notas de Fava Tonka, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "initio-parfums-prives-can-t-get-enough"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Cedro Silvestre na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-cael",
+    "name": "Cael",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-cael.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Cael, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público masculino. Abre com Toranja e Bergamota, evolui com Magnólia e Rosa Damascena e firma base de Vetiver e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Bergamota",
+        "Mexerica",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Magnólia",
+        "Rosa Damascena",
+        "Madeira Clara"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Patchouli",
+        "Sândalo Indiano",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Cael (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Cael comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Ginger Club",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Ginger Club comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Magnólia na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-ginger-club"
+        },
+        {
+          "name": "Homme Sport Very Cool Fresh",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+          "searchQuery": "Dior Homme Sport Very Cool Fresh comprar",
+          "description": "Compartilha notas de Toranja, Bergamota, Gengibre na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dior-homme-sport-very-cool-fresh"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-dragon-fire",
+    "name": "Dragon Fire",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-dragon-fire.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Dragon Fire, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Manga e Limão, evolui com Cumarina e Jasmim e firma base de Almíscar e Agarwood (Oud).",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Manga",
+        "Limão",
+        "Gengibre",
+        "Bagas Vermelhas"
+      ],
+      "coracao": [
+        "Cumarina",
+        "Jasmim",
+        "Cedro"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Agarwood (Oud)",
+        "Âmbar",
+        "Nagarmota (Óleo de Cipriol)"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Dragon Fire (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Dragon Fire comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Artisan",
+          "brand": "John Varvatos",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
+          "searchQuery": "John Varvatos Artisan comprar",
+          "description": "Compartilha notas de Gengibre, Jasmim, Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "john-varvatos-artisan"
+        },
+        {
+          "name": "Silverlake",
+          "brand": "Bentley",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+          "searchQuery": "Bentley Silverlake comprar",
+          "description": "Compartilha notas de Limão, Almíscar, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bentley-silverlake"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Cedro, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-dublin",
+    "name": "Dublin",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-dublin.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Dublin, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público masculino. Abre com Tangerina sangüínea e Canela, evolui com Tabaco e Mirra e firma base de Patchouli ou Oriza e Fava Tonka.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Tangerina sangüínea",
+        "Canela"
+      ],
+      "coracao": [
+        "Tabaco",
+        "Mirra"
+      ],
+      "fundo": [
+        "Patchouli ou Oriza",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Dublin (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Dublin comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Duran Duran Black Moonlight",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.560 a R$ 2.020 (ref. BR)",
+          "searchQuery": "Xerjoff Duran Duran Black Moonlight comprar",
+          "description": "Compartilha notas de Tangerina sangüínea, Mirra, Patchouli ou Oriza na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-duran-duran-black-moonlight"
+        },
+        {
+          "name": "Gentleman",
+          "brand": "Givenchy",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "searchQuery": "Givenchy Gentleman comprar",
+          "description": "Compartilha notas de Canela, Patchouli ou Oriza, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "givenchy-gentleman"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Perfume Nº LVIII",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
+          "description": "Compartilha notas de Patchouli ou Oriza, Fava Tonka na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-fadin",
+    "name": "Fadin",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-fadin.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e especiado.",
+    "summary": "Fadin, da Thera Cosméticos, apresenta perfil amadeirado especiado voltado ao público masculino. Abre com Pêra e O famoso gengibre da Thera, evolui com Gerânio e Sálvia e firma base de Almíscar e Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pêra",
+        "O famoso gengibre da Thera"
+      ],
+      "coracao": [
+        "Gerânio",
+        "Sálvia"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Fadin (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Fadin comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Presence",
+          "brand": "Montblanc",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (82%)",
+          "priceRange": "R$ 310 a R$ 370 (ref. BR)",
+          "searchQuery": "Montblanc Presence comprar",
+          "description": "Compartilha notas de O famoso gengibre da Thera, Sálvia, Almíscar na proposta amadeirado especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "montblanc-presence"
+        },
+        {
+          "name": "Essencial Exclusivo Masculino",
+          "brand": "Natura",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (81%)",
+          "priceRange": "R$ 249 a R$ 289 (ref. BR)",
+          "searchQuery": "Natura Essencial Exclusivo Masculino 100ml comprar",
+          "description": "Compartilha notas de O famoso gengibre da Thera, Gerânio, Almíscar na proposta amadeirado especiado intenso (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "essencial-exclusivo-masculino"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Black Essential Dark",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (83% afim)",
+          "priceRange": "R$ 75 a R$ 105 (ref. BR)",
+          "searchQuery": "Avon Black Essential Dark 100ml comprar",
+          "description": "Compartilha notas de Couro na proposta amadeirado couro especiado (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "avon-black-essential-dark"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-hazor",
+    "name": "Hazor",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-hazor.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e cítrico.",
+    "summary": "Hazor, da Thera Cosméticos, apresenta perfil amadeirado cítrico voltado ao público masculino. Abre com Folhas de Menta e Limão Siciliano, evolui com Jasmim Hidropônico e firma base de Açúcar Mascavo e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Folhas de Menta",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Jasmim Hidropônico"
+      ],
+      "fundo": [
+        "Açúcar Mascavo",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Hazor (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Hazor comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Orange",
+          "brand": "Cuba",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 85 a R$ 145 (ref. BR)",
+          "searchQuery": "Cuba Orange comprar",
+          "description": "Compartilha notas de Jasmim Hidropônico, Cedro na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "cuba-orange"
+        },
+        {
+          "name": "Armani Prive Jasmin Kusamono",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 940 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Giorgio Armani Armani Prive Jasmin Kusamono comprar",
+          "description": "Compartilha notas de Jasmim Hidropônico, Cedro na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "giorgio-armani-armani-prive-jasmin-kusamono"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXV (Chloe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
+          "description": "Compartilha notas de Jasmim Hidropônico na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-hazor-gold",
+    "name": "Hazor Gold",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-hazor-gold.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Hazor Gold, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Folhas de Menta e Bergamota, evolui com Jasmim e Cedro e firma base de Vanila e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Folhas de Menta",
+        "Bergamota",
+        "Limão Siciliano",
+        "Grapefruit"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Cedro",
+        "Gerâncio"
+      ],
+      "fundo": [
+        "Vanila",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Hazor Gold (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Hazor Gold comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Vetiver Pour Homme",
+          "brand": "Roja Parfums",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.750 a R$ 1.810 (ref. BR)",
+          "searchQuery": "Roja Parfums Vetiver Pour Homme comprar",
+          "description": "Compartilha notas de Bergamota, Limão Siciliano, Jasmim na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "roja-parfums-vetiver-pour-homme"
+        },
+        {
+          "name": "Club de Nuit Iconic",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 270 a R$ 350 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Iconic comprar",
+          "description": "Compartilha notas de Limão Siciliano, Grapefruit, Jasmim na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-iconic"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Grapefruit, Cedro, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-herba",
+    "name": "Herba",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-herba.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes baunilha e âmbar.",
+    "summary": "Herba, da Thera Cosméticos, apresenta perfil baunilha âmbar voltado ao público masculino. Abre com Laranja Siciliana e Bergamota da Calábria, evolui com Frutas e firma base de Baunilha de Madagascar e Almíscar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja Siciliana",
+        "Bergamota da Calábria",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Frutas"
+      ],
+      "fundo": [
+        "Baunilha de Madagascar",
+        "Almíscar Branco",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Herba (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Herba comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Casamorati 1888 Tempio D'Acqua",
+          "brand": "Xerjoff",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (84%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Xerjoff Casamorati 1888 Tempio D'Acqua comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Baunilha de Madagascar, Almíscar Branco na proposta âmbar baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "xerjoff-casamorati-1888-tempio-d-acqua"
+        },
+        {
+          "name": "Hawas Chrome",
+          "brand": "Rasasi",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (82%)",
+          "priceRange": "R$ 270 a R$ 350 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Chrome comprar",
+          "description": "Compartilha notas de Laranja Siciliana, Baunilha de Madagascar, Almíscar Branco na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-chrome"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Limão Siciliano, Baunilha de Madagascar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-igar",
+    "name": "Igar",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-igar.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e cítrico.",
+    "summary": "Igar, da Thera Cosméticos, apresenta perfil amadeirado cítrico voltado ao público masculino. Abre com Toranja, evolui com Gengibre e Ambreta e firma base de Ambroxan e Almiscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja"
+      ],
+      "coracao": [
+        "Gengibre",
+        "Ambreta"
+      ],
+      "fundo": [
+        "Ambroxan",
+        "Almiscar",
+        "Vetiver",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Igar (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Igar comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Jeans Couture",
+          "brand": "Versace",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
+          "searchQuery": "Versace Jeans Couture comprar",
+          "description": "Compartilha notas de Almiscar, Vetiver, Patchouli na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "versace-jeans-couture"
+        },
+        {
+          "name": "Summer 2013",
+          "brand": "Burberry",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+          "searchQuery": "Burberry Summer 2013 comprar",
+          "description": "Compartilha notas de Almiscar na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "burberry-summer-2013"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Malbec Desodorante Body Spray",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (81% afim)",
+          "priceRange": "R$ 44 a R$ 59 (ref. BR)",
+          "searchQuery": "O Boticario Malbec Desodorante Body Spray comprar",
+          "description": "Compartilha notas de Almiscar, Patchouli na proposta amadeirado vínico leve (Body Spray (2 a 4%)).",
+          "linkedPerfumeId": "malbec-body-spray"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-liber",
+    "name": "Líber",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-liber.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Líber, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Bergamota e Aldeídos, evolui com Folha de violeta e Sálvia e firma base de Almíscar e Ambargris.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Aldeídos",
+        "Gengibre",
+        "Limão verdadeiro ou siciliano"
+      ],
+      "coracao": [
+        "Folha de violeta",
+        "Sálvia",
+        "Gerânio",
+        "Maçã"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Ambargris",
+        "Incenso",
+        "Bálsamo de abeto"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Líber (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Líber comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Hawas Ice Freeze",
+          "brand": "Rasasi",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 250 a R$ 330 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Ice Freeze comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-ice-freeze"
+        },
+        {
+          "name": "Y Le",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 520 a R$ 660 (ref. BR)",
+          "searchQuery": "Yves Saint Laurent Y Le comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Gerânio na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "yves-saint-laurent-y-le"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Folha de violeta na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-ludo",
+    "name": "Ludo",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-ludo.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Ludo, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Bergamota e Maçã, evolui com Gerânio e Cravo-da-Índia e firma base de Cedro e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Maçã",
+        "Canela"
+      ],
+      "coracao": [
+        "Gerânio",
+        "Cravo-da-Índia"
+      ],
+      "fundo": [
+        "Cedro",
+        "Sândalo",
+        "Vetiver",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Ludo (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Ludo comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "1981 Los Angeles",
+          "brand": "Guess",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Guess 1981 Los Angeles comprar",
+          "description": "Compartilha notas de Bergamota, Gerânio, Sândalo na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "guess-1981-los-angeles"
+        },
+        {
+          "name": "Memoire D' Homme",
+          "brand": "Nina Ricci",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 260 a R$ 320 (ref. BR)",
+          "searchQuery": "Nina Ricci Memoire D' Homme comprar",
+          "description": "Compartilha notas de Cedro, Vetiver, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "nina-ricci-memoire-d-homme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Bergamota, Sândalo, Vetiver na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-lupin",
+    "name": "Lupin",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-lupin.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Lupin, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público masculino. Abre com Lavanda e Limão Siciliano, evolui com Palo Santo e Especiarias e firma base de Âmbar Branco e Musgo de Carvalho.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Limão Siciliano",
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Palo Santo",
+        "Especiarias",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Âmbar Branco",
+        "Musgo de Carvalho",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Lupin (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Lupin comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Mankind Hero",
+          "brand": "Kenneth Cole",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+          "searchQuery": "Kenneth Cole Mankind Hero comprar",
+          "description": "Compartilha notas de Lavanda, Limão Siciliano, Baunilha na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "kenneth-cole-mankind-hero"
+        },
+        {
+          "name": "Hawas Boa",
+          "brand": "Rasasi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 450 a R$ 590 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Boa comprar",
+          "description": "Compartilha notas de Âmbar Branco, Vetiver na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-boa"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Lavanda, Limão Siciliano, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-paros",
+    "name": "Páros",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-paros.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Páros, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Bergamota e Yuzu (cidra japonesa), evolui com Sândalo e Noz-moscada e firma base de Almíscar e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Yuzu (cidra japonesa)"
+      ],
+      "coracao": [
+        "Sândalo",
+        "Noz-moscada"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Páros (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Páros comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "White",
+          "brand": "Lalique",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 190 a R$ 260 (ref. BR)",
+          "searchQuery": "Lalique White comprar",
+          "description": "Compartilha notas de Bergamota, Noz-moscada, Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lalique-white"
+        },
+        {
+          "name": "Starwalker",
+          "brand": "Montblanc",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 310 a R$ 370 (ref. BR)",
+          "searchQuery": "Montblanc Starwalker comprar",
+          "description": "Compartilha notas de Bergamota, Sândalo, Noz-moscada na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "montblanc-starwalker"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Bergamota, Sândalo, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-perfume-ame-nomad",
+    "name": "Perfume Âme Nomad",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-perfume-ame-nomad.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfume Âme Nomad, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público compartilhável. Abre com Açafrão e Lavanda, evolui com Couro e Camurça e firma base de Oud e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Açafrão",
+        "Lavanda",
+        "Bergamota",
+        "Pimenta Preta"
+      ],
+      "coracao": [
+        "Couro",
+        "Camurça",
+        "Tabaco",
+        "Cedro"
+      ],
+      "fundo": [
+        "Oud",
+        "Patchouli",
+        "Sândalo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Perfume Âme Nomad (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Perfume Âme Nomad comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Arabians Tonka",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 750 a R$ 810 (ref. BR)",
+          "searchQuery": "Montale Arabians Tonka comprar",
+          "description": "Compartilha notas de Açafrão, Bergamota, Oud na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-arabians-tonka"
+        },
+        {
+          "name": "Hawas Gold Digger",
+          "brand": "Rasasi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 300 a R$ 390 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Gold Digger comprar",
+          "description": "Compartilha notas de Lavanda, Bergamota, Cedro na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-gold-digger"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Lavanda, Bergamota, Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-perfume-aromatico",
+    "name": "Perfume Aromático",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-perfume-aromatico.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfume Aromático, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público compartilhável. Abre com Acorde Pau Rosa e Cardamomo, evolui com Lavanda e Cedro Virgínia e firma base de Vetiver e Musk.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde Pau Rosa",
+        "Cardamomo",
+        "Bergamota",
+        "Gerânio"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Cedro Virgínia",
+        "Madeira de Cashmere"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Musk",
+        "Baunilha",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Perfume Aromático (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Perfume Aromático comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Amber Sky",
+          "brand": "Ex Nihilo",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.720 a R$ 2.220 (ref. BR)",
+          "searchQuery": "Ex Nihilo Amber Sky comprar",
+          "description": "Compartilha notas de Bergamota, Gerânio, Cedro Virgínia na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ex-nihilo-amber-sky"
+        },
+        {
+          "name": "Victorie",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Victorie comprar",
+          "description": "Compartilha notas de Acorde Pau Rosa, Lavanda, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-victorie"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Acorde Pau Rosa, Bergamota, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-perfume-bright-energy",
+    "name": "Perfume Bright Energy",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-perfume-bright-energy.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfume Bright Energy, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público compartilhável. Abre com Acordes Marinhos e Limão, evolui com Açafrão e Cravo e firma base de Oud e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acordes Marinhos",
+        "Limão",
+        "Abacaxi",
+        "Folhas de Violeta"
+      ],
+      "coracao": [
+        "Açafrão",
+        "Cravo",
+        "Musgo de Carvalho",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Oud",
+        "Sândalo",
+        "Baunilha",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Perfume Bright Energy (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Perfume Bright Energy comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Al Oud Amethyst",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Al Oud Amethyst comprar",
+          "description": "Compartilha notas de Jasmim, Oud, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst"
+        },
+        {
+          "name": "Femme",
+          "brand": "Vince Camuto",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Vince Camuto Femme comprar",
+          "description": "Compartilha notas de Limão, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vince-camuto-femme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Limão, Folhas de Violeta, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-perfume-especiarias",
+    "name": "Perfume Especiarias",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-perfume-especiarias.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e cítrico.",
+    "summary": "Perfume Especiarias, da Thera Cosméticos, apresenta perfil amadeirado cítrico voltado ao público compartilhável. Abre com Grapefruit e Alecrim, evolui com Patchouli e Cashmere e firma base de Almíscar e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Grapefruit",
+        "Alecrim",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Patchouli",
+        "Cashmere",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Vetiver",
+        "Acorde Guaiaco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Perfume Especiarias (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Perfume Especiarias comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Boss Selection",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Hugo Boss Boss Selection comprar",
+          "description": "Compartilha notas de Grapefruit, Pimenta Rosa, Patchouli na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "hugo-boss-boss-selection"
+        },
+        {
+          "name": "Eau de Lacoste Eau Fraiche Pour Elle",
+          "brand": "Lacoste",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "searchQuery": "Lacoste Eau de Lacoste Eau Fraiche Pour Elle comprar",
+          "description": "Compartilha notas de Grapefruit, Pimenta Rosa, Patchouli na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lacoste-eau-de-lacoste-eau-fraiche-pour-elle"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "OMNI AMY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala OMNI AMY comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Jasmim na proposta cítrico especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-omni-amy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-perfume-happy",
+    "name": "Perfume Happy",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-perfume-happy.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Perfume Happy, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público compartilhável. Abre com Bergamota e Sálvia, evolui com Néroli e Jasmim Sambac e firma base de Madeira Guaiac e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Sálvia",
+        "Figo"
+      ],
+      "coracao": [
+        "Néroli",
+        "Jasmim Sambac",
+        "Violeta"
+      ],
+      "fundo": [
+        "Madeira Guaiac",
+        "Patchouli",
+        "Vetiver",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Perfume Happy (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Perfume Happy comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "CK One Gold",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (77%)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
+          "searchQuery": "Calvin Klein CK One Gold comprar",
+          "description": "Compartilha notas de Bergamota, Sálvia, Figo na proposta amadeirado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-gold"
+        },
+        {
+          "name": "Hespéridé Colognisé",
+          "brand": "Nishane",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+          "searchQuery": "Nishane Hespéridé Colognisé comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim Sambac, Madeira Guaiac na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "nishane-hesperide-colognise"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Néroli, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-perfume-harmony",
+    "name": "Perfume Harmony",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-perfume-harmony.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfume Harmony, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público compartilhável. Abre com Mandarina e Groselha Preta, evolui com Rosa Absoluta e Peônia e firma base de Cashmere e Musk.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Groselha Preta",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Rosa Absoluta",
+        "Peônia"
+      ],
+      "fundo": [
+        "Cashmere",
+        "Musk",
+        "Baunilha",
+        "Sal Rosa"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Perfume Harmony (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Perfume Harmony comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Creme de Cuir",
+          "brand": "BDK Parfums",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.050 a R$ 1.180 (ref. BR)",
+          "searchQuery": "BDK Parfums Creme de Cuir comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta Rosa, Musk na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bdk-parfums-creme-de-cuir"
+        },
+        {
+          "name": "Amabile",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.100 a R$ 1.160 (ref. BR)",
+          "searchQuery": "Xerjoff Amabile comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Musk, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-amabile"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Peônia, Musk na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-perfume-samia",
+    "name": "Perfume Samia",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-perfume-samia.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Perfume Samia, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público compartilhável. Abre com Cítrica, evolui com Floral frutal oceânica e firma base de Âmbar e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cítrica"
+      ],
+      "coracao": [
+        "Floral frutal oceânica"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Almíscar",
+        "Samambaia"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Perfume Samia (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Perfume Samia comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Italian Soul",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Italian Soul comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-italian-soul"
+        },
+        {
+          "name": "All",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Calvin Klein All comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "calvin-klein-all"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-perfume-samia-absolu",
+    "name": "Perfume Samia Absolu",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-perfume-samia-absolu.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Âmbar Cítrico",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil âmbar cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes âmbar e cítrico.",
+    "summary": "Perfume Samia Absolu, da Thera Cosméticos, apresenta perfil âmbar cítrico voltado ao público compartilhável. Abre com Cítricos e Hortelã-verde, evolui com Frutas e Ozônio e firma base de Almíscar e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cítricos",
+        "Hortelã-verde"
+      ],
+      "coracao": [
+        "Frutas",
+        "Ozônio",
+        "Floral",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Perfume Samia Absolu (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Perfume Samia Absolu comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Pure White Cologne",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade âmbar e cítrico (97%)",
+          "priceRange": "R$ 1.720 a R$ 2.220 (ref. BR)",
+          "searchQuery": "Creed Pure White Cologne comprar",
+          "description": "Compartilha notas de Almíscar, Âmbar na proposta âmbar cítrico (EDC (3 a 6%)).",
+          "linkedPerfumeId": "creed-pure-white-cologne"
+        },
+        {
+          "name": "Sunkissed Glow",
+          "brand": "Jennifer Lopez",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (85%)",
+          "priceRange": "R$ 470 a R$ 620 (ref. BR)",
+          "searchQuery": "Jennifer Lopez Sunkissed Glow comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Almíscar, Âmbar na proposta âmbar cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "jennifer-lopez-sunkissed-glow"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-perfume-samia-glam",
+    "name": "Perfume Samia Glam",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-perfume-samia-glam.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfume Samia Glam, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público compartilhável. Abre com Limão e Bergamota, evolui com Magnólia e Rosa e firma base de Patchouli e Musk.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão",
+        "Bergamota",
+        "Anis",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Magnólia",
+        "Rosa",
+        "Jasmim & Samia Dna"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Musk",
+        "Âmbar",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Perfume Samia Glam (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Perfume Samia Glam comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "L'Eau Ambree",
+          "brand": "Prada",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Prada L'Eau Ambree comprar",
+          "description": "Compartilha notas de Limão, Pimenta Rosa, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "prada-l-eau-ambree"
+        },
+        {
+          "name": "Club de Nuit Precieux 1",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 330 a R$ 440 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Precieux 1 comprar",
+          "description": "Compartilha notas de Limão, Bergamota, Jasmim & Samia Dna na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-precieux-1"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Rosa, Musk na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-profondo",
+    "name": "Profondo",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-profondo.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Profondo, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público masculino. Abre com Canela e Cardamomo, evolui com Baunilha de Bourbon e Elemi e firma base de Pralinê e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Canela",
+        "Cardamomo",
+        "Bergamota",
+        "Flor de Laranjeira"
+      ],
+      "coracao": [
+        "Baunilha de Bourbon",
+        "Elemi"
+      ],
+      "fundo": [
+        "Pralinê",
+        "Almíscar",
+        "Ambroxan",
+        "Madeira Guaiaco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Profondo (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Profondo comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Althair",
+          "brand": "Parfums de Marly",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.380 a R$ 1.800 (ref. BR)",
+          "searchQuery": "Parfums de Marly Althair comprar",
+          "description": "Compartilha notas de Canela, Cardamomo, Bergamota na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfums-de-marly-althair"
+        },
+        {
+          "name": "Dullce",
+          "brand": "Par Fun",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Dullce comprar",
+          "description": "Compartilha notas de Canela, Baunilha de Bourbon, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-dullce"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Baunilha de Bourbon na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-reserve",
+    "name": "Reserve",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-reserve.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Reserve, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Olíbano e Cardamomo, evolui com Patchouli e Vetiver e firma base de Ládano e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Olíbano",
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Patchouli",
+        "Vetiver"
+      ],
+      "fundo": [
+        "Ládano",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Reserve (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Reserve comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Jobs Elixir",
+          "brand": "LAB 8",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (80%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Jobs Elixir comprar",
+          "description": "Compartilha notas de Olíbano, Cardamomo, Patchouli na proposta amadeirado âmbar especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-jobs-elixir"
+        },
+        {
+          "name": "Acqua di Gio Elixir",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 670 a R$ 880 (ref. BR)",
+          "searchQuery": "Giorgio Armani Acqua di Gio Elixir comprar",
+          "description": "Compartilha notas de Patchouli, Vetiver, Ládano na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-acqua-di-gio-elixir"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Patchouli, Vetiver, Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-sikinos",
+    "name": "Sikinos",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-sikinos.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e âmbar.",
+    "summary": "Sikinos, da Thera Cosméticos, apresenta perfil amadeirado âmbar voltado ao público masculino. Abre com Alecrim e Lavanda, evolui com Gálbano e Sálvia Esclaréia e firma base de Âmbar e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "lavanda",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Alecrim",
+        "Lavanda",
+        "Néroli",
+        "Petitgrain"
+      ],
+      "coracao": [
+        "Gálbano",
+        "Sálvia Esclaréia",
+        "Jasmim",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Sândalo",
+        "Musgo de Carvalho",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Sikinos (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Sikinos comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Beau de Jour",
+          "brand": "Tom Ford",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.200 a R$ 1.290 (ref. BR)",
+          "searchQuery": "Tom Ford Beau de Jour comprar",
+          "description": "Compartilha notas de Alecrim, Lavanda, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tom-ford-beau-de-jour"
+        },
+        {
+          "name": "White Amber",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (91%)",
+          "priceRange": "R$ 1.500 a R$ 1.560 (ref. BR)",
+          "searchQuery": "Creed White Amber comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar, Sândalo na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-white-amber"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Sport",
+          "brand": "Fiorucci",
+          "similarityLabel": "Alternativa acessível (84% afim)",
+          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
+          "searchQuery": "Fiorucci Sport comprar",
+          "description": "Compartilha notas de Lavanda, Sândalo na proposta amadeirado lavanda (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-sport"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-thone",
+    "name": "Thone",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-thone.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e cítrico.",
+    "summary": "Thone, da Thera Cosméticos, apresenta perfil amadeirado cítrico voltado ao público masculino. Abre com Bergamota Italiana, evolui com Chá Verde Orgânico e Musk e firma base de Sândalo Australiano.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota Italiana"
+      ],
+      "coracao": [
+        "Chá Verde Orgânico",
+        "Musk"
+      ],
+      "fundo": [
+        "Sândalo Australiano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Thone (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Thone comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "CK One Essence Viva Love",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 420 a R$ 560 (ref. BR)",
+          "searchQuery": "Calvin Klein CK One Essence Viva Love comprar",
+          "description": "Compartilha notas de Bergamota Italiana, Musk, Sândalo Australiano na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-essence-viva-love"
+        },
+        {
+          "name": "Guilty Eau",
+          "brand": "Gucci",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 480 a R$ 570 (ref. BR)",
+          "searchQuery": "Gucci Guilty Eau comprar",
+          "description": "Compartilha notas de Bergamota Italiana, Musk na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "gucci-guilty-eau"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Extreme Power",
+          "brand": "Adidas",
+          "similarityLabel": "Alternativa acessível (81% afim)",
+          "priceRange": "R$ 75 a R$ 135 (ref. BR)",
+          "searchQuery": "Adidas Extreme Power comprar",
+          "description": "Compartilha notas de Bergamota Italiana, Sândalo Australiano na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "adidas-extreme-power"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-volcano-absolu",
+    "name": "Volcano Absolu",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-volcano-absolu.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e cítrico.",
+    "summary": "Volcano Absolu, da Thera Cosméticos, apresenta perfil amadeirado cítrico voltado ao público masculino. Abre com Melão e Mandarina, evolui com Sândalo e Sálvia e firma base de Patchouli e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aquático",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Melão",
+        "Mandarina",
+        "Limão"
+      ],
+      "coracao": [
+        "Sândalo",
+        "Sálvia",
+        "Gerânio",
+        "Nota Ozônica"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Cedro",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Volcano Absolu (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Volcano Absolu comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Pour Lui Eau Fraiche",
+          "brand": "Lacoste",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "Lacoste Pour Lui Eau Fraiche comprar",
+          "description": "Compartilha notas de Patchouli, Cedro, Musk na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lacoste-pour-lui-eau-fraiche"
+        },
+        {
+          "name": "Eau de Miyako",
+          "brand": "LAB 8",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Eau de Miyako comprar",
+          "description": "Compartilha notas de Mandarina, Limão, Sândalo na proposta aquático cítrico amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-eau-de-miyako"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Passione",
+          "brand": "Fiorucci",
+          "similarityLabel": "Alternativa acessível (83% afim)",
+          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
+          "searchQuery": "Fiorucci Passione comprar",
+          "description": "Compartilha notas de Sândalo, Cedro, Musk na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-passione"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-volcano-black-reserve",
+    "name": "Volcano Black Reserve",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-volcano-black-reserve.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Volcano Black Reserve, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público masculino. Abre com Bergamota e Maçã, evolui com Lavanda e Flor de Laranjeira e firma base de Fava Tonka e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Maçã",
+        "Folhas de Violeta"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Flor de Laranjeira",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Âmbar",
+        "Patchouli",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Volcano Black Reserve (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Volcano Black Reserve comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Hei",
+          "brand": "Alfred Sung",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 170 a R$ 230 (ref. BR)",
+          "searchQuery": "Alfred Sung Hei comprar",
+          "description": "Compartilha notas de Bergamota, Folhas de Violeta, Lavanda na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "alfred-sung-hei"
+        },
+        {
+          "name": "Derby Club House",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Armaf Derby Club House comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Fava Tonka na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "armaf-derby-club-house"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Folhas de Violeta, Lavanda na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-volcano-sport",
+    "name": "Volcano Sport",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-volcano-sport.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e cítrico.",
+    "summary": "Volcano Sport, da Thera Cosméticos, apresenta perfil amadeirado cítrico voltado ao público masculino. Abre com Limão e Bergamota, evolui com Madeira de Rosa e Gengibre e firma base de Musgo de Carvalho e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão",
+        "Bergamota",
+        "Ananás",
+        "Algas Marinhas"
+      ],
+      "coracao": [
+        "Madeira de Rosa",
+        "Gengibre"
+      ],
+      "fundo": [
+        "Musgo de Carvalho",
+        "Almíscar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Volcano Sport (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Volcano Sport comprar",
+        "note": "Fragrância nacional EDP produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Cologne",
+          "brand": "Mercedes-Benz",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+          "searchQuery": "Mercedes-Benz Cologne comprar",
+          "description": "Compartilha notas de Limão, Madeira de Rosa, Gengibre na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "mercedes-benz-cologne"
+        },
+        {
+          "name": "Oros",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+          "searchQuery": "Armaf Oros comprar",
+          "description": "Compartilha notas de Limão, Madeira de Rosa, Sândalo na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-oros"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXV (Chloe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
+          "description": "Compartilha notas de Bergamota, Sândalo na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thera-cosmeticos-zuzu",
+    "name": "Zuzu",
+    "brand": "Thera Cosméticos",
+    "line": "Thera",
+    "imageUrl": "/images/perfumes/thera-cosmeticos-zuzu.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Thera Cosméticos",
+    "concentration": "Deo Colônia",
+    "concentrationShort": "Deo Colônia (8 a 12%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Thera Cosméticos alinhado ao perfil amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação nacional Thera Cosméticos centrada nos acordes amadeirado e baunilha.",
+    "summary": "Zuzu, da Thera Cosméticos, apresenta perfil amadeirado baunilha voltado ao público compartilhável. Abre com Lichia e Bergamota, evolui com Almiscar e Baunilha e firma base de Cedro e Vetiver do Haiti.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lichia",
+        "Bergamota",
+        "Noz-Moscada"
+      ],
+      "coracao": [
+        "Almiscar",
+        "Baunilha",
+        "Rosa",
+        "Peônia"
+      ],
+      "fundo": [
+        "Cedro",
+        "Vetiver do Haiti",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Thera Cosméticos Zuzu (100ml)",
+        "brand": "Thera Cosméticos",
+        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+        "stores": "Loja oficial Thera Cosméticos no Brasil",
+        "searchQuery": "Thera Cosméticos Zuzu comprar",
+        "note": "Fragrância nacional Deo Colônia produzida pela casa Thera Cosméticos."
+      },
+      "similares": [
+        {
+          "name": "Thunder",
+          "brand": "French Avenue",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "French Avenue Thunder comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "french-avenue-thunder"
+        },
+        {
+          "name": "Amabile",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.100 a R$ 1.160 (ref. BR)",
+          "searchQuery": "Xerjoff Amabile comprar",
+          "description": "Compartilha notas de Bergamota, Almiscar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-amabile"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Lichia, Bergamota, Noz-Moscada na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
         }
       ]
     }

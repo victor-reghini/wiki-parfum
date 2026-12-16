@@ -3144,6 +3144,115 @@
     }
   },
   {
+    "id": "eudora-la-victorie",
+    "name": "La Victorie",
+    "brand": "Eudora",
+    "line": "La",
+    "imageUrl": "/images/perfumes/eudora-la-victorie.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Eudora",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Eudora alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Eudora centrada nos acordes baunilha e cítrico.",
+    "summary": "La Victorie, de Eudora, apresenta construção familia olfativa: voltada ao público feminino. Abre com Bergamota, evolui com Peônia e firma base de Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota"
+      ],
+      "coracao": [
+        "Peônia"
+      ],
+      "fundo": [
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Eudora La Victorie (100ml)",
+        "brand": "Eudora",
+        "priceRange": "R$ 240 a R$ 310 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Eudora La Victorie comprar",
+        "note": "Versão oficial EDP de Eudora comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Good Girl Blush Polka Paradise",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (91%)",
+          "priceRange": "R$ 760 a R$ 970 (ref. BR)",
+          "searchQuery": "Carolina Herrera Good Girl Blush Polka Paradise comprar",
+          "description": "Compartilha notas de Bergamota, Peônia, Baunilha na proposta familia olfativa: (EDP (15 a 20%)).",
+          "linkedPerfumeId": "carolina-herrera-good-girl-blush-polka-paradise"
+        },
+        {
+          "name": "Belle Exclusif",
+          "brand": "Mahogany",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (90%)",
+          "priceRange": "R$ 160 a R$ 195 (ref. BR)",
+          "searchQuery": "Mahogany Belle Exclusif comprar",
+          "description": "Compartilha notas de Bergamota, Peônia, Baunilha na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "mahogany-belle-exclusif"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "MIDNIGH",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala MIDNIGH comprar",
+          "description": "Compartilha notas de Bergamota, Peônia, Baunilha na proposta floral branco cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-midnigh"
+        }
+      ]
+    }
+  },
+  {
     "id": "la-victorie-eudora",
     "name": "La Victorie Eau de Parfum",
     "brand": "Eudora",
@@ -3748,6 +3857,130 @@
           "searchQuery": "Thera Cosmeticos Afrodite comprar",
           "description": "Compartilha notas de Bergamota, Jasmim Sambac, Rosa na proposta floral frutado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eudora-rose",
+    "name": "Rosé",
+    "brand": "Eudora",
+    "line": "Rosé",
+    "imageUrl": "/images/perfumes/eudora-rose.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Eudora",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Eudora alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Eudora centrada nos acordes amadeirado e baunilha.",
+    "summary": "Rosé, de Eudora, apresenta construção familia olfativa: voltada ao público feminino. Abre com Champanhe Rosé e Pera, evolui com Rosa Centifolia e Frutas Vermelhas e firma base de Patchouli e Acorde Gourmand.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Champanhe Rosé",
+        "Pera",
+        "Maçã"
+      ],
+      "coracao": [
+        "Rosa Centifolia",
+        "Frutas Vermelhas",
+        "Flor de Laranjeira",
+        "Lírio-do-Vale",
+        "Frésia"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Acorde Gourmand",
+        "Segredo Eudora®",
+        "Baunilha",
+        "Cashmeran",
+        "Musgo de Carvalho"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Eudora Rosé (100ml)",
+        "brand": "Eudora",
+        "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Eudora Rosé comprar",
+        "note": "Versão oficial EDP de Eudora comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Absolue",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
+          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
+          "searchQuery": "Chloé Absolue comprar",
+          "description": "Compartilha notas de Champanhe Rosé, Patchouli, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-absolue"
+        },
+        {
+          "name": "Desire",
+          "brand": "Dunhill",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "searchQuery": "Dunhill Desire comprar",
+          "description": "Compartilha notas de Champanhe Rosé, Frésia, Baunilha na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dunhill-desire"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Champanhe Rosé, Flor de Laranjeira, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
         }
       ]
     }

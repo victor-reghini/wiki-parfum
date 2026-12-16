@@ -1,5 +1,136 @@
 [
   {
+    "id": "chanel-allure-sensuelle",
+    "name": "Allure Sensuelle",
+    "brand": "Chanel",
+    "line": "Allure",
+    "imageUrl": "/images/perfumes/chanel-allure-sensuelle.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Jacques Polge",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Chanel alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Chanel centrada nos acordes amadeirado e baunilha.",
+    "summary": "Allure Sensuelle, de Chanel, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Patchouli e Pimenta Rosa, evolui com Rosa Turca e Rosa Búlgara e firma base de Patchouli e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Patchouli",
+        "Pimenta Rosa",
+        "Pêssego",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Rosa Turca",
+        "Rosa Búlgara",
+        "Íris",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Baunilha",
+        "Spices",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Chanel Allure Sensuelle (100ml)",
+        "brand": "Chanel",
+        "priceRange": "R$ 1.010 a R$ 1.330 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Chanel Allure Sensuelle comprar",
+        "note": "Versão EDP de Chanel comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Guilty Pour Femme",
+          "brand": "Gucci",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 430 a R$ 570 (ref. BR)",
+          "searchQuery": "Gucci Guilty Pour Femme comprar",
+          "description": "Compartilha notas de Patchouli, Pimenta Rosa, Pêssego na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "gucci-guilty-pour-femme"
+        },
+        {
+          "name": "Femme",
+          "brand": "Vince Camuto",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Vince Camuto Femme comprar",
+          "description": "Compartilha notas de Patchouli, Pimenta Rosa, Íris na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vince-camuto-femme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Patchouli, Pimenta Rosa, Jasmim na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
     "id": "chanel-allure-homme-edt",
     "name": "Allure Homme Eau de Toilette",
     "brand": "Chanel",
@@ -526,6 +657,137 @@
     }
   },
   {
+    "id": "chanel-bleu-de",
+    "name": "Bleu de",
+    "brand": "Chanel",
+    "line": "Bleu",
+    "imageUrl": "/images/perfumes/chanel-bleu-de.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Olivier Polge",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Chanel alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Chanel centrada nos acordes amadeirado e baunilha.",
+    "summary": "Bleu de, de Chanel, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Limão Siciliano e Bergamota, evolui com Lavanda e Abacaxi e firma base de Sândalo e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Bergamota",
+        "Hortelã",
+        "Artemisia"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Abacaxi",
+        "Gerânio",
+        "Notas Verdes"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Cedro",
+        "Madeira de Âmbar",
+        "Iso E Super"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Chanel Bleu de (100ml)",
+        "brand": "Chanel",
+        "priceRange": "R$ 1.080 a R$ 1.420 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Chanel Bleu de comprar",
+        "note": "Versão Parfum de Chanel comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Momentum Intense",
+          "brand": "Bentley",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+          "searchQuery": "Bentley Momentum Intense comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Gerânio na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bentley-momentum-intense"
+        },
+        {
+          "name": "1725",
+          "brand": "Histoires de Parfums",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 920 a R$ 980 (ref. BR)",
+          "searchQuery": "Histoires de Parfums 1725 comprar",
+          "description": "Compartilha notas de Limão Siciliano, Bergamota, Lavanda na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "histoires-de-parfums-1725"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Blu Fresh",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala Blu Fresh comprar",
+          "description": "Compartilha notas de Limão Siciliano, Lavanda, Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-blu-fresh"
+        },
+        {
+          "name": "Perfume Nº LVIII",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
+          "description": "Compartilha notas de Limão Siciliano, Bergamota, Lavanda na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
+        }
+      ]
+    }
+  },
+  {
     "id": "chanel-bleu-all-over-spray",
     "name": "Bleu de Chanel All-Over Spray",
     "brand": "Chanel",
@@ -782,7 +1044,8 @@
           "similarityLabel": "Inspirado direto",
           "priceRange": "R$ 149 a R$ 179 (100ml)",
           "searchQuery": "Nuancielo Like A Boss perfume",
-          "description": "Releitura com foco na saída de toranja limpa e fundo de sândalo confortável."
+          "description": "Releitura com foco na saída de toranja limpa e fundo de sândalo confortável.",
+          "linkedPerfumeId": "nuancielo-like-a-boss"
         },
         {
           "name": "Amórgos",
@@ -790,7 +1053,8 @@
           "similarityLabel": "Inspirado direto",
           "priceRange": "R$ 110 a R$ 159 (100ml)",
           "searchQuery": "Thera Cosmeticos Amorgos perfume",
-          "description": "Alternativa acessível da linha inspirada com boa definição das notas aromáticas."
+          "description": "Alternativa acessível da linha inspirada com boa definição das notas aromáticas.",
+          "linkedPerfumeId": "thera-cosmeticos-amorgos"
         }
       ]
     }
@@ -3343,6 +3607,136 @@
           "searchQuery": "Nuancielo Essences 03 comprar",
           "description": "Compartilha notas de Bergamota, Toranja, Laranja na proposta chipre floral (EDP (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-essences-03"
+        }
+      ]
+    }
+  },
+  {
+    "id": "chanel-gabrielle",
+    "name": "Gabrielle",
+    "brand": "Chanel",
+    "line": "Gabrielle",
+    "imageUrl": "/images/perfumes/chanel-gabrielle.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Olivier Polge",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Chanel alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Chanel centrada nos acordes amadeirado e cítrico.",
+    "summary": "Gabrielle, de Chanel, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Toranja e Mandarina, evolui com Flor de Laranjeira e Jasmim e firma base de Almíscar e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Mandarina",
+        "Groselha Preta"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Jasmim",
+        "Ylang-Ylang",
+        "Tuberosa"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Sândalo",
+        "Cashmeran",
+        "Íris"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Chanel Gabrielle (100ml)",
+        "brand": "Chanel",
+        "priceRange": "R$ 1.010 a R$ 1.330 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Chanel Gabrielle comprar",
+        "note": "Versão EDP de Chanel comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Absinto Elixir Feminino",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro Absinto Elixir Feminino comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Sândalo na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-absinto-elixir-feminino"
+        },
+        {
+          "name": "Charm |Inspiração Olfativa 212 nyc",
+          "brand": "Sacratu",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Sacratu Charm |Inspiração Olfativa 212 nyc comprar",
+          "description": "Compartilha notas de Mandarina, Flor de Laranjeira, Jasmim na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-charm-inspiracao-olfativa-212-nyc"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
+          "description": "Compartilha notas de Toranja, Mandarina, Groselha Preta na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+        },
+        {
+          "name": "Gabi",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Gabi comprar",
+          "description": "Compartilha notas de Toranja, Mandarina, Flor de Laranjeira na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-gabi"
         }
       ]
     }

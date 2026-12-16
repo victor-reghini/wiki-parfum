@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "test": "vitest run",
+    "test": "NODE_OPTIONS=--max-old-space-size=6144 vitest run",
     "typecheck": "tsc --noEmit",
     "catalog:sync-similares": "tsx scripts/sync-catalog-similares.ts",
     "firebase:migrate": "tsx scripts/migrate-to-firebase.ts",

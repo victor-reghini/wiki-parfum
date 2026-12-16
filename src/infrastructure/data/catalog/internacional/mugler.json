@@ -1,5 +1,260 @@
 [
   {
+    "id": "mugler-a-men",
+    "name": "A Men",
+    "brand": "Mugler",
+    "line": "A",
+    "imageUrl": "/images/perfumes/mugler-a-men.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "A Men, de Mugler, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Lavanda e Hortelã, evolui com Café e Cedro e firma base de Cedro do Atlas e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Hortelã",
+        "Café"
+      ],
+      "coracao": [
+        "Café",
+        "Cedro",
+        "Cedro do Atlas"
+      ],
+      "fundo": [
+        "Cedro do Atlas",
+        "Patchouli",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler A Men (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 460 a R$ 520 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler A Men comprar",
+        "note": "Versão EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Boss Bottled Night",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Proposta amadeirado e lavanda semelhante (78%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Hugo Boss Boss Bottled Night comprar",
+          "description": "Compartilha notas de Lavanda, Almíscar na proposta amadeirado lavanda (EDT (5 a 15%)).",
+          "linkedPerfumeId": "hugo-boss-boss-bottled-night"
+        },
+        {
+          "name": "B-612",
+          "brand": "Nishane",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 1.200 a R$ 1.260 (ref. BR)",
+          "searchQuery": "Nishane B-612 comprar",
+          "description": "Compartilha notas de Lavanda, Cedro, Patchouli na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "nishane-b-612"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXXII (Boss Bottled Night)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXXII (Boss Bottled Night) comprar",
+          "description": "Compartilha notas de Hortelã, Cedro, Almíscar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxxii-boss-bottled-night"
+        },
+        {
+          "name": "X (Sauvage EDT)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson X (Sauvage EDT) comprar",
+          "description": "Compartilha notas de Lavanda, Almíscar na proposta baunilha doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-x-sauvage-edt"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-a-men-stellar",
+    "name": "A Men Stellar",
+    "brand": "Mugler",
+    "line": "A",
+    "imageUrl": "/images/perfumes/mugler-a-men-stellar.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes baunilha e cítrico.",
+    "summary": "A Men Stellar, de Mugler, apresenta construção baunilha cítrico voltada ao público masculino. Abre com Pistache e Bergamota, evolui com Lavanda e Hortelã e firma base de Fava Tonka e Café.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pistache",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Hortelã"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Café",
+        "Styrax",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler A Men Stellar (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 450 a R$ 590 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler A Men Stellar comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Blue Jeans",
+          "brand": "Versace",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (92%)",
+          "priceRange": "R$ 185 a R$ 260 (ref. BR)",
+          "searchQuery": "Versace Blue Jeans comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Fava Tonka na proposta aromático fougère (EDT (5 a 15%)).",
+          "linkedPerfumeId": "versace-blue-jeans"
+        },
+        {
+          "name": "Capim-Limão Alfazema L’Occitane Au Brésil",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Proposta cítrico e lavanda semelhante (77%)",
+          "priceRange": "R$ 115 a R$ 195 (ref. BR)",
+          "searchQuery": "L'Occitane au Bresil Capim-Limao Alfazema L’Occitane Au Bresil comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Almíscar na proposta cítrico aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "l-occitane-au-bresil-capim-limao-alfazema"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "X (Sauvage EDT)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson X (Sauvage EDT) comprar",
+          "description": "Compartilha notas de Lavanda, Almíscar na proposta baunilha doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-x-sauvage-edt"
+        },
+        {
+          "name": "Herrera VIP Black",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Herrera VIP Black comprar",
+          "description": "Compartilha notas de Lavanda, Almíscar na proposta aromático fougère especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-herrera-vip-black"
+        }
+      ]
+    }
+  },
+  {
     "id": "mugler-amen-edt",
     "name": "A*Men Eau de Toilette",
     "brand": "Mugler",
@@ -136,6 +391,137 @@
           "searchQuery": "Azza Parfums Seduction Elixir comprar",
           "description": "Compartilha notas de Lavanda, Hortelã, Mel na proposta oriental fougère mel tabaco (EDP (15 a 20%)).",
           "linkedPerfumeId": "azza-seduction-elixir"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-a-men-refillable",
+    "name": "A*Men Refillable",
+    "brand": "Mugler",
+    "line": "A*Men",
+    "imageUrl": "/images/perfumes/mugler-a-men-refillable.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "A*Men Refillable, de Mugler, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Lavanda e Hortelã, evolui com Caramelo e Patchouli e firma base de Café e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Hortelã",
+        "Fruity",
+        "Spicy Notes"
+      ],
+      "coracao": [
+        "Caramelo",
+        "Patchouli",
+        "Mel",
+        "Leite"
+      ],
+      "fundo": [
+        "Café",
+        "Patchouli",
+        "Baunilha",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler A*Men Refillable (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 410 a R$ 510 (ref. BR)",
+        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
+        "searchQuery": "Mugler A*Men Refillable comprar",
+        "note": "Versão oficial EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "GODDY inspirado em Goddess - BB",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala GODDY inspirado em Goddess - BB comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
+        },
+        {
+          "name": "Lattafa Habik",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 210 a R$ 260 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Lattafa Habik comprar",
+          "description": "Compartilha notas de Lavanda, Hortelã, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-lattafa-habik"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Strong Absolut",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Strong Absolut comprar",
+          "description": "Compartilha notas de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-strong-absolut"
+        },
+        {
+          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Lumière Enchantée - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Patchouli, Baunilha, Fava Tonka na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
         }
       ]
     }
@@ -1908,6 +2294,132 @@
     }
   },
   {
+    "id": "mugler-alien-goddess-intense-thierry",
+    "name": "Alien Goddess Intense Thierry",
+    "brand": "Mugler",
+    "line": "Alien",
+    "imageUrl": "/images/perfumes/mugler-alien-goddess-intense-thierry.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Marie Salamagne",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "Alien Goddess Intense Thierry, de Mugler, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Coco e Bergamota, evolui com Jasmim e Chá e firma base de Baunilha e Benjoim.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Coco",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Chá"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Benjoim",
+        "Madeira de Caxemira"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Alien Goddess Intense Thierry (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 470 a R$ 620 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Alien Goddess Intense Thierry comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Flowerbomb Nectar",
+          "brand": "Viktor & Rolf",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 680 a R$ 900 (ref. BR)",
+          "searchQuery": "Viktor & Rolf Flowerbomb Nectar comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "viktor-rolf-flowerbomb-nectar"
+        },
+        {
+          "name": "Royal Princess Oud",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.500 a R$ 1.560 (ref. BR)",
+          "searchQuery": "Creed Royal Princess Oud comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-royal-princess-oud"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "Classe Co",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Classe Co comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Benjoim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-classe-co"
+        }
+      ]
+    }
+  },
+  {
     "id": "mugler-alien-goddess-supra-florale",
     "name": "Alien Goddess Supra Florale",
     "brand": "Mugler",
@@ -2031,6 +2543,131 @@
           "searchQuery": "Mugler Alien Edition Talisman comprar",
           "description": "Compartilha notas de Jasmim Sambac, Âmbar na proposta floral (EDP (15 a 20%)).",
           "linkedPerfumeId": "mugler-alien-edition-talisman"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-alien-goddess-thierry",
+    "name": "Alien Goddess Thierry",
+    "brand": "Mugler",
+    "line": "Alien",
+    "imageUrl": "/images/perfumes/mugler-alien-goddess-thierry.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Nathalie Lorson",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes baunilha e âmbar.",
+    "summary": "Alien Goddess Thierry, de Mugler, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Coco e Bergamota, evolui com Jasmim e Heliotrópio e firma base de Baunilha Bourbon e Cashmeran.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Coco",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Heliotrópio"
+      ],
+      "fundo": [
+        "Baunilha Bourbon",
+        "Cashmeran"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Alien Goddess Thierry (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 650 a R$ 850 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Alien Goddess Thierry comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Olympea Elixir",
+          "brand": "Rabanne",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (84%)",
+          "priceRange": "R$ 760 a R$ 1.000 (ref. BR)",
+          "searchQuery": "Rabanne Olympea Elixir comprar",
+          "description": "Compartilha notas de Coco, Bergamota, Jasmim na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rabanne-olympea-elixir"
+        },
+        {
+          "name": "Jardin Jaune",
+          "brand": "Condé Parfum",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
+          "priceRange": "R$ 360 a R$ 440 (ref. BR)",
+          "searchQuery": "Condé Parfum Jardin Jaune comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha Bourbon na proposta baunilha âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "conde-parfum-jardin-jaune"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha Bourbon na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "PARADOX",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala PARADOX comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha Bourbon na proposta âmbar floral branco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-paradox"
         }
       ]
     }
@@ -2290,6 +2927,123 @@
     }
   },
   {
+    "id": "mugler-alien-mirage",
+    "name": "Alien Mirage",
+    "brand": "Mugler",
+    "line": "Alien",
+    "imageUrl": "/images/perfumes/mugler-alien-mirage.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Âmbar Especiado",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta âmbar especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes âmbar e especiado.",
+    "summary": "Alien Mirage, de Mugler, apresenta construção âmbar especiado voltada ao público masculino. Abre com Mineral notes e Pimenta Rosa, evolui com Flor de Lótus e Syringa e firma base de Hinoki Wood e Âmbar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mineral notes",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Flor de Lótus",
+        "Syringa"
+      ],
+      "fundo": [
+        "Hinoki Wood",
+        "Âmbar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Alien Mirage (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 460 a R$ 520 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Alien Mirage comprar",
+        "note": "Versão EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Rose of No Man's Land",
+          "brand": "Byredo",
+          "similarityLabel": "Alta afinidade âmbar e especiado (88%)",
+          "priceRange": "R$ 1.470 a R$ 1.910 (ref. BR)",
+          "searchQuery": "Byredo Rose of No Man's Land comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Âmbar Branco na proposta âmbar especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "byredo-rose-of-no-man-s-land"
+        },
+        {
+          "name": "Homme Wild!",
+          "brand": "Joop!",
+          "similarityLabel": "Proposta âmbar e especiado semelhante (75%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "Joop! Homme Wild! comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Âmbar Branco na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "joop-homme-wild"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Sole Blanc",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Sole Blanc comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Âmbar Branco na proposta âmbar baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-sole-blanc"
+        },
+        {
+          "name": "Fakhar Gold Extrait",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 189 a R$ 249 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Fakhar Gold Extrait comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Âmbar Branco na proposta oriental especiado solar (Extrait (20 a 30%)).",
+          "linkedPerfumeId": "lattafa-fakhar-gold-extrait"
+        }
+      ]
+    }
+  },
+  {
     "id": "mugler-alien-pierre-magique",
     "name": "Alien Pierre Magique",
     "brand": "Mugler",
@@ -2409,6 +3163,617 @@
           "searchQuery": "Nuancielo Wood & Jasmin comprar",
           "description": "Compartilha notas de Jasmim Sambac, Cashmeran, Âmbar Branco na proposta oriental amadeirado jasmim (EDP (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-wood-jasmin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-alien-pulp",
+    "name": "Alien Pulp",
+    "brand": "Mugler",
+    "line": "Alien",
+    "imageUrl": "/images/perfumes/mugler-alien-pulp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Doce",
+    "perfumer": "Dominique Ropion",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta cítrico doce",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes cítrico e doce.",
+    "summary": "Alien Pulp, de Mugler, apresenta construção cítrico doce voltada ao público feminino. Abre com Limão Siciliano e Laranja, evolui com Mandarina e Framboesa e firma base de Jasmim e Cashmeran.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Laranja",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Mandarina",
+        "Framboesa",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Jasmim",
+        "Cashmeran",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Alien Pulp (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Alien Pulp comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Lady Million Absolutely Gold",
+          "brand": "Rabanne",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (88%)",
+          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "searchQuery": "Rabanne Lady Million Absolutely Gold comprar",
+          "description": "Compartilha notas de Laranja, Framboesa, Jasmim na proposta cítrico floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rabanne-lady-million-absolutely-gold"
+        },
+        {
+          "name": "Liberty Island",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade cítrico e doce (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Bond No. 9 Liberty Island comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Almíscar na proposta cítrico doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-liberty-island"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Antiókia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Antiokia comprar",
+          "description": "Compartilha notas de Mandarina, Framboesa, Jasmim na proposta floral frutado luminoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-antiokia"
+        },
+        {
+          "name": "ARCTIC",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Valentino Viegas ARCTIC comprar",
+          "description": "Compartilha notas de Laranja, Jasmim, Almíscar na proposta cítrico floral branco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-arctic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-amen-kryptomint",
+    "name": "Amen Kryptomint",
+    "brand": "Mugler",
+    "line": "Amen",
+    "imageUrl": "/images/perfumes/mugler-amen-kryptomint.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "Amen Kryptomint, de Mugler, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Pimenta e Hortelã, evolui com Hortelã-Pimenta e Gerânio e firma base de Hortelã-Pimenta e Gerânio.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta",
+        "Hortelã",
+        "Hortelã-Pimenta"
+      ],
+      "coracao": [
+        "Hortelã-Pimenta",
+        "Gerânio",
+        "Patchouli"
+      ],
+      "fundo": [
+        "Hortelã-Pimenta",
+        "Gerânio",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Amen Kryptomint (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 270 a R$ 360 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Amen Kryptomint comprar",
+        "note": "Versão EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Egeo Spicy Vibe Desodorante Colônia",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (92%)",
+          "priceRange": "R$ 134 a R$ 159 (ref. BR)",
+          "searchQuery": "O Boticario Egeo Spicy Vibe Desodorante Colonia comprar",
+          "description": "Compartilha notas de Gerânio, Patchouli na proposta fougère amadeirado baunilha pimenta (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "egeo-spicy-vibe"
+        },
+        {
+          "name": "Polo Green (Original) Eau de Toilette",
+          "brand": "Ralph Lauren",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (87%)",
+          "priceRange": "R$ 530 a R$ 710 (ref. BR)",
+          "searchQuery": "Ralph Lauren Polo Green (Original) Eau de Toilette comprar",
+          "description": "Compartilha notas de Pimenta, Gerânio, Patchouli na proposta chipre amadeirado pinho tabaco (EDT (8 a 14%)).",
+          "linkedPerfumeId": "rl-polo-green-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXXII (Boss Bottled Night)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXXII (Boss Bottled Night) comprar",
+          "description": "Compartilha notas de Hortelã na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxxii-boss-bottled-night"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-amen-pure-coffee",
+    "name": "Amen Pure Coffee",
+    "brand": "Mugler",
+    "line": "Amen",
+    "imageUrl": "/images/perfumes/mugler-amen-pure-coffee.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Almiscarado",
+    "perfumer": "Jacques Huclier",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado almiscarado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e almiscarado.",
+    "summary": "Amen Pure Coffee, de Mugler, apresenta construção amadeirado almiscarado voltada ao público masculino. Abre com Café e Cedro, evolui com Patchouli e Vetiver e firma base de Patchouli e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 97
+      },
+      {
+        "name": "almiscarado",
+        "pct": 77
+      },
+      {
+        "name": "fresco",
+        "pct": 68
+      },
+      {
+        "name": "especiado",
+        "pct": 61
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Café",
+        "Cedro",
+        "Patchouli"
+      ],
+      "coracao": [
+        "Patchouli",
+        "Vetiver",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Vetiver",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Amen Pure Coffee (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Amen Pure Coffee comprar",
+        "note": "Versão EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Loewe 001 Man",
+          "brand": "Loewe",
+          "similarityLabel": "Proposta amadeirado e almiscarado semelhante (79%)",
+          "priceRange": "R$ 749 a R$ 949 (ref. BR)",
+          "searchQuery": "Loewe Loewe 001 Man comprar",
+          "description": "Compartilha notas de Cedro, Patchouli, Vetiver na proposta amadeirado floral almiscarado (EDT (8 a 15%)).",
+          "linkedPerfumeId": "loewe-001-man-edt"
+        },
+        {
+          "name": "Dior Homme Eau de Toilette (2020)",
+          "brand": "Dior",
+          "similarityLabel": "Proposta amadeirado e almiscarado semelhante (73%)",
+          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
+          "searchQuery": "Dior Dior Homme Eau de Toilette (2020) comprar",
+          "description": "Compartilha notas de Cedro, Patchouli, Vetiver na proposta amadeirado almiscarado moderno (EDT (8 a 14%)).",
+          "linkedPerfumeId": "dior-homme-2020"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Giocattolo",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Giocattolo comprar",
+          "description": "Compartilha notas de Vetiver na proposta amadeirado especiado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-giocattolo"
+        },
+        {
+          "name": "Musk+ Metropolitano",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (84% afim)",
+          "priceRange": "R$ 42 a R$ 59 (ref. BR)",
+          "searchQuery": "Avon Musk Metropolitano 75ml comprar",
+          "description": "Compartilha notas de Cedro, Vetiver, Almíscar na proposta amadeirado verde aromático (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "avon-musk-metropolitano"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-amen-pure-havane",
+    "name": "Amen Pure Havane",
+    "brand": "Mugler",
+    "line": "Amen",
+    "imageUrl": "/images/perfumes/mugler-amen-pure-havane.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Jacques Huclier",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "Amen Pure Havane, de Mugler, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Mel e Tabaco, evolui com Vanille e Cacau e firma base de Âmbar e Ládano.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mel",
+        "Tabaco"
+      ],
+      "coracao": [
+        "Vanille",
+        "Cacau",
+        "Patchouli"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Ládano",
+        "Styrax"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Amen Pure Havane (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Amen Pure Havane comprar",
+        "note": "Versão EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hawas Venom",
+          "brand": "Rasasi",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (80%)",
+          "priceRange": "R$ 310 a R$ 410 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Venom comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar, Ládano na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-venom"
+        },
+        {
+          "name": "Love in Paris",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (92%)",
+          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Love in Paris comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-love-in-paris"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Tag Him Uomo Rosso",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Armaf Tag Him Uomo Rosso comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-tag-him-uomo-rosso"
+        },
+        {
+          "name": "Ameer Al Oudh Intense Oud",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 169 a R$ 229 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Ameer Al Oudh Intense Oud comprar",
+          "description": "Segue a mesma proposta oriental amadeirado baunilha defumado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-ameer-al-oudh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-amen-pure-malt",
+    "name": "Amen Pure Malt",
+    "brand": "Mugler",
+    "line": "Amen",
+    "imageUrl": "/images/perfumes/mugler-amen-pure-malt.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e especiado.",
+    "summary": "Amen Pure Malt, de Mugler, apresenta construção amadeirado especiado voltada ao público masculino. Abre com Fruity notes, evolui com Woddy notes e Malt e firma base de Oriental accords e Smoky accords.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Fruity notes"
+      ],
+      "coracao": [
+        "Woddy notes",
+        "Malt"
+      ],
+      "fundo": [
+        "Oriental accords",
+        "Smoky accords",
+        "Peat"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Amen Pure Malt (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Amen Pure Malt comprar",
+        "note": "Versão EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Only The Brave Tattoo",
+          "brand": "Diesel",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (88%)",
+          "priceRange": "R$ 369 a R$ 499 (ref. BR)",
+          "searchQuery": "Diesel Only The Brave Tattoo comprar",
+          "description": "Segue a mesma proposta amadeirado especiado tabaco maçã (EDT (8 a 15%)).",
+          "linkedPerfumeId": "diesel-only-the-brave-tattoo"
+        },
+        {
+          "name": "Natura Homem Potence Deo Parfum",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (88%)",
+          "priceRange": "R$ 189 a R$ 229 (ref. BR)",
+          "searchQuery": "Natura Natura Homem Potence Deo Parfum comprar",
+          "description": "Segue a mesma proposta amadeirado sândalo ameixa pimenta (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "natura-homem-potence"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Absolu Premium",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 139 a R$ 175 (ref. BR)",
+          "searchQuery": "Azza Parfums Absolu Premium comprar",
+          "description": "Segue a mesma proposta amadeirado frutado especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-absolu-premium"
+        },
+        {
+          "name": "Giocattolo",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Giocattolo comprar",
+          "description": "Segue a mesma proposta amadeirado especiado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-giocattolo"
         }
       ]
     }
@@ -2551,6 +3916,130 @@
     }
   },
   {
+    "id": "mugler-angel-blush",
+    "name": "Angel Blush",
+    "brand": "Mugler",
+    "line": "Angel",
+    "imageUrl": "/images/perfumes/mugler-angel-blush.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e âmbar.",
+    "summary": "Angel Blush, de Mugler, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Amêndoa e Leite, evolui com Sândalo e Âmbar e firma base de Sândalo e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Amêndoa",
+        "Leite",
+        "Sândalo"
+      ],
+      "coracao": [
+        "Sândalo",
+        "Âmbar",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Angel Blush (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Angel Blush comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "In the Stars Fine Fragrance Mist",
+          "brand": "Bath & Body Works",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 110 a R$ 159 (ref. BR)",
+          "searchQuery": "Bath & Body Works In the Stars Fine Fragrance Mist comprar",
+          "description": "Compartilha notas de Sândalo, Âmbar, Almíscar na proposta oriental amadeirado âmbar tangelo (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "bbw-in-the-stars"
+        },
+        {
+          "name": "Organza Indecence",
+          "brand": "Givenchy",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (76%)",
+          "priceRange": "R$ 440 a R$ 500 (ref. BR)",
+          "searchQuery": "Givenchy Organza Indecence comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "givenchy-organza-indecence"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Âmbar na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        },
+        {
+          "name": "Ana Abiyedh Rouge",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Ana Abiyedh Rouge comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado especiado ambarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-ana-abiyedh-rouge"
+        }
+      ]
+    }
+  },
+  {
     "id": "mugler-angel-elixir",
     "name": "Angel Elixir Eau de Parfum",
     "brand": "Mugler",
@@ -2678,6 +4167,261 @@
     }
   },
   {
+    "id": "mugler-angel-fantasm",
+    "name": "Angel Fantasm",
+    "brand": "Mugler",
+    "line": "Angel",
+    "imageUrl": "/images/perfumes/mugler-angel-fantasm.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "Angel Fantasm, de Mugler, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Abacaxi e Bergamota, evolui com Coco e Tiare Flower e firma base de Patchouli e Baunilha Bourbon.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Abacaxi",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Coco",
+        "Tiare Flower"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Baunilha Bourbon",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Angel Fantasm (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 460 a R$ 570 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Angel Fantasm comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Angeline",
+          "brand": "LAB 8",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Angeline comprar",
+          "description": "Compartilha notas de Abacaxi, Bergamota, Coco na proposta âmbar baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-angeline"
+        },
+        {
+          "name": "Instant Crush Intense",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 740 a R$ 970 (ref. BR)",
+          "searchQuery": "Mancera Instant Crush Intense comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli, Baunilha Bourbon na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-instant-crush-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli, Baunilha Bourbon na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "Moiselle",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Moiselle comprar",
+          "description": "Compartilha notas de Baunilha Bourbon, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-moiselle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-angel-le-lys",
+    "name": "Angel Le Lys",
+    "brand": "Mugler",
+    "line": "Angel",
+    "imageUrl": "/images/perfumes/mugler-angel-le-lys.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "Angel Le Lys, de Mugler, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Fruity notes e Hiacynth, evolui com Noz-moscada e Mel e firma base de Âmbar e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Fruity notes",
+        "Hiacynth",
+        "Lírio",
+        "Lírio do Vale"
+      ],
+      "coracao": [
+        "Noz-moscada",
+        "Mel",
+        "Caraway"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Patchouli",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Angel Le Lys (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 460 a R$ 520 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Angel Le Lys comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Bare Vanilla Cashmere",
+          "brand": "Victoria's Secret",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 110 a R$ 260 (ref. BR)",
+          "searchQuery": "Victoria's Secret Bare Vanilla Cashmere comprar",
+          "description": "Compartilha notas de Patchouli, Baunilha na proposta oriental baunilha (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "victoria-s-secret-bare-vanilla-cashmere"
+        },
+        {
+          "name": "New York Forever",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Bond No. 9 New York Forever comprar",
+          "description": "Compartilha notas de Mel, Âmbar, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-new-york-forever"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Brooch",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 280 a R$ 370 (ref. BR)",
+          "searchQuery": "Paris Corner Brooch comprar",
+          "description": "Compartilha notas de Âmbar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-brooch"
+        },
+        {
+          "name": "LIII (Layton)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LIII (Layton) comprar",
+          "description": "Compartilha notas de Âmbar, Baunilha na proposta âmbar floral especiado (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-liii-layton"
+        }
+      ]
+    }
+  },
+  {
     "id": "mugler-angel-nova",
     "name": "Angel Nova Eau de Parfum",
     "brand": "Mugler",
@@ -2798,6 +4542,1348 @@
           "searchQuery": "In The Box Perfumes Bad Girl comprar",
           "description": "Compartilha notas de Rosa Damascena na proposta oriental floral gourmand (EDP (15 a 20%)).",
           "linkedPerfumeId": "itb-bad-girl"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-angel-nova-thierry",
+    "name": "Angel Nova Thierry",
+    "brand": "Mugler",
+    "line": "Angel",
+    "imageUrl": "/images/perfumes/mugler-angel-nova-thierry.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Sonia Constant",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e cítrico.",
+    "summary": "Angel Nova Thierry, de Mugler, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Lichia e Bergamota, evolui com Rosa e Magnólia e firma base de Cedro da Virgínia e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lichia",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Rosa",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Cedro da Virgínia",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Angel Nova Thierry (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Angel Nova Thierry comprar",
+        "note": "Versão EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Lady Emblem L'eau",
+          "brand": "Montblanc",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 310 a R$ 370 (ref. BR)",
+          "searchQuery": "Montblanc Lady Emblem L'eau comprar",
+          "description": "Compartilha notas de Lichia, Bergamota, Rosa na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "montblanc-lady-emblem-l-eau"
+        },
+        {
+          "name": "Delina La Rosee",
+          "brand": "Parfums de Marly",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.410 a R$ 1.830 (ref. BR)",
+          "searchQuery": "Parfums de Marly Delina La Rosee comprar",
+          "description": "Compartilha notas de Lichia, Bergamota, Rosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfums-de-marly-delina-la-rosee"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Bergamota, Magnólia, Cedro da Virgínia na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        },
+        {
+          "name": "Fany",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Fany comprar",
+          "description": "Compartilha notas de Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-fany"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-angel-rising-star",
+    "name": "Angel Rising Star",
+    "brand": "Mugler",
+    "line": "Angel",
+    "imageUrl": "/images/perfumes/mugler-angel-rising-star.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "Angel Rising Star, de Mugler, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Bergamota e Baunilha, evolui com Caramelo e Patchouli e firma base de Baunilha e Caramelo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Baunilha",
+        "Caramelo"
+      ],
+      "coracao": [
+        "Caramelo",
+        "Patchouli"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Caramelo",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Angel Rising Star (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 530 a R$ 690 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Angel Rising Star comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Instant Crush Intense",
+          "brand": "Mancera",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
+          "priceRange": "R$ 740 a R$ 970 (ref. BR)",
+          "searchQuery": "Mancera Instant Crush Intense comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Caramelo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-instant-crush-intense"
+        },
+        {
+          "name": "La Rose Angel",
+          "brand": "Mugler",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 460 a R$ 520 (ref. BR)",
+          "searchQuery": "Mugler La Rose Angel comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Caramelo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-la-rose-angel"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ceres",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Ceres comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Caramelo na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-ceres"
+        },
+        {
+          "name": "III (Angel Share Paradis)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson III (Angel Share Paradis) comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Caramelo na proposta âmbar baunilha patchouli (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-iii-angel-share-paradis"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-angel-stellar",
+    "name": "Angel Stellar",
+    "brand": "Mugler",
+    "line": "Angel",
+    "imageUrl": "/images/perfumes/mugler-angel-stellar.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e cítrico.",
+    "summary": "Angel Stellar, de Mugler, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Bergamota e Pistache, evolui com Patchouli e firma base de Bergamota e Pistache.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 97
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "fresco",
+        "pct": 68
+      },
+      {
+        "name": "especiado",
+        "pct": 61
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Pistache",
+        "Patchouli"
+      ],
+      "coracao": [
+        "Patchouli"
+      ],
+      "fundo": [
+        "Bergamota",
+        "Pistache",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Angel Stellar (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Angel Stellar comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Goldea Roman Night",
+          "brand": "Bvlgari",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (72%)",
+          "priceRange": "R$ 340 a R$ 450 (ref. BR)",
+          "searchQuery": "Bvlgari Goldea Roman Night comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bvlgari-goldea-roman-night"
+        },
+        {
+          "name": "When the Rain Stops",
+          "brand": "Maison Margiela",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (72%)",
+          "priceRange": "R$ 720 a R$ 810 (ref. BR)",
+          "searchQuery": "Maison Margiela When the Rain Stops comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "maison-margiela-when-the-rain-stops"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Hannishe",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Azza Parfums Hannishe comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-hannishe"
+        },
+        {
+          "name": "Velvet Oud",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Velvet Oud comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli na proposta couro amadeirado incenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-velvet-oud"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-angel-stellar-lumineuse",
+    "name": "Angel Stellar Lumineuse",
+    "brand": "Mugler",
+    "line": "Angel",
+    "imageUrl": "/images/perfumes/mugler-angel-stellar-lumineuse.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e âmbar.",
+    "summary": "Angel Stellar Lumineuse, de Mugler, apresenta construção familia olfativa: voltada ao público feminino. Abre com Essência de Bergamota, evolui com Acorde de Pistache e firma base de Acorde Amadeirado.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Essência de Bergamota"
+      ],
+      "coracao": [
+        "Acorde de Pistache"
+      ],
+      "fundo": [
+        "Acorde Amadeirado"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Angel Stellar Lumineuse (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 630 a R$ 800 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Mugler Angel Stellar Lumineuse comprar",
+        "note": "Versão oficial EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "La Bomba Intensa",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 790 a R$ 1.040 (ref. BR)",
+          "searchQuery": "Carolina Herrera La Bomba Intensa comprar",
+          "description": "Compartilha notas de Essência de Bergamota na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "carolina-herrera-la-bomba-intensa"
+        },
+        {
+          "name": "Red Door Aura",
+          "brand": "Elizabeth Arden",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 270 a R$ 360 (ref. BR)",
+          "searchQuery": "Elizabeth Arden Red Door Aura comprar",
+          "description": "Compartilha notas de Essência de Bergamota na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "elizabeth-arden-red-door-aura"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Essência de Bergamota na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        },
+        {
+          "name": "Selline",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Selline comprar",
+          "description": "Compartilha notas de Essência de Bergamota na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-selline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-aura",
+    "name": "Aura",
+    "brand": "Mugler",
+    "line": "Aura",
+    "imageUrl": "/images/perfumes/mugler-aura.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Daphne Bugey",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "Aura, de Mugler, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Laranja e Flor de Laranjeira, evolui com Baunilha e Baunilha Bourbon e firma base de Flor de Laranjeira e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Flor de Laranjeira",
+        "Baunilha"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Baunilha Bourbon"
+      ],
+      "fundo": [
+        "Flor de Laranjeira",
+        "Baunilha",
+        "Baunilha Bourbon"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Aura (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 460 a R$ 520 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Aura comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Baby Touch for Kids",
+          "brand": "Burberry",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
+          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+          "searchQuery": "Burberry Baby Touch for Kids comprar",
+          "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "burberry-baby-touch-for-kids"
+        },
+        {
+          "name": "Love Story Eau Sensuelle",
+          "brand": "Chloé",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (78%)",
+          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
+          "searchQuery": "Chloé Love Story Eau Sensuelle comprar",
+          "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-love-story-eau-sensuelle"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Mad Coco",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Mad Coco comprar",
+          "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mad-coco"
+        },
+        {
+          "name": "MIDNIGH",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala MIDNIGH comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Baunilha na proposta floral branco cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-midnigh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-aura-mugler",
+    "name": "Aura Mugler",
+    "brand": "Mugler",
+    "line": "Aura",
+    "imageUrl": "/images/perfumes/mugler-aura-mugler.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Daphne Bugey",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "Aura Mugler, de Mugler, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Laranja e Flor de Laranjeira, evolui com Baunilha e Baunilha Bourbon e firma base de Flor de Laranjeira e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Flor de Laranjeira",
+        "Baunilha"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Baunilha Bourbon"
+      ],
+      "fundo": [
+        "Flor de Laranjeira",
+        "Baunilha",
+        "Baunilha Bourbon"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Aura Mugler (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 350 a R$ 460 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Aura Mugler comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Love Story Eau Sensuelle",
+          "brand": "Chloé",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (78%)",
+          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
+          "searchQuery": "Chloé Love Story Eau Sensuelle comprar",
+          "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-love-story-eau-sensuelle"
+        },
+        {
+          "name": "Eau de Lacoste Pour Femme",
+          "brand": "Lacoste",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Lacoste Eau de Lacoste Pour Femme comprar",
+          "description": "Compartilha notas de Laranja, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lacoste-eau-de-lacoste-pour-femme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Makathén",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Makathen comprar",
+          "description": "Segue a mesma proposta chipre frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-makathen"
+        },
+        {
+          "name": "Club de Nuit",
+          "brand": "Armaf",
+          "similarityLabel": "Alternativa acessível (84% afim)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit comprar",
+          "description": "Compartilha notas de Laranja, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-aura-sensuelle",
+    "name": "Aura Sensuelle",
+    "brand": "Mugler",
+    "line": "Aura",
+    "imageUrl": "/images/perfumes/mugler-aura-sensuelle.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral branco Almiscarado",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta floral branco almiscarado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#D496AB",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes floral branco e almiscarado.",
+    "summary": "Aura Sensuelle, de Mugler, apresenta construção floral branco almiscarado voltada ao público feminino. Abre com Gardênia e Almíscar, evolui com Almíscar Branco e firma base de Gardênia e Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 78,
+      "verao": 70,
+      "outono": 76,
+      "dia": 62,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "almiscarado",
+        "pct": 77
+      },
+      {
+        "name": "fresco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gardênia",
+        "Almíscar",
+        "Almíscar Branco"
+      ],
+      "coracao": [
+        "Almíscar Branco"
+      ],
+      "fundo": [
+        "Gardênia",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Aura Sensuelle (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Aura Sensuelle comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Floratta Blue",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e almiscarado semelhante (83%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Floratta Blue O Boticario 75ml comprar",
+          "description": "Compartilha notas de Gardênia, Almíscar na proposta floral musk (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "floratta-blue"
+        },
+        {
+          "name": "212 NYC Feminino",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Proposta floral branco e almiscarado semelhante (81%)",
+          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
+          "searchQuery": "Carolina Herrera 212 NYC Feminino 100ml comprar",
+          "description": "Compartilha notas de Gardênia, Almíscar na proposta floral amadeirado almiscarado (EDT (10 a 15%)).",
+          "linkedPerfumeId": "ch-212-nyc-feminino"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "V (Allure Homme Edition Blanc)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson V (Allure Homme Edition Blanc) comprar",
+          "description": "Compartilha notas de Almíscar na proposta floral aldeídico sabonete limpo (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-v-allure-homme-edition-blanc"
+        },
+        {
+          "name": "Elegance Eau de Parfum",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
+          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
+          "description": "Compartilha notas de Almíscar na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-elegance-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-cologne-come-together",
+    "name": "Cologne Come Together",
+    "brand": "Mugler",
+    "line": "Cologne",
+    "imageUrl": "/images/perfumes/mugler-cologne-come-together.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Frutado Aromático",
+    "perfumer": "Alberto Morillas",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta frutado aromático",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#D496AB",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes frutado e aromático.",
+    "summary": "Cologne Come Together, de Mugler, apresenta construção frutado aromático voltada ao público compartilhável. Abre com Petitgrain e Almíscar, evolui com Almíscar Branco e firma base de Petitgrain e Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 78,
+      "verao": 70,
+      "outono": 76,
+      "dia": 62,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 84
+      },
+      {
+        "name": "aromático",
+        "pct": 79
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Petitgrain",
+        "Almíscar",
+        "Almíscar Branco"
+      ],
+      "coracao": [
+        "Almíscar Branco"
+      ],
+      "fundo": [
+        "Petitgrain",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Cologne Come Together (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Cologne Come Together comprar",
+        "note": "Versão EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Silver Mountain Water",
+          "brand": "Creed",
+          "similarityLabel": "Proposta frutado e aromático semelhante (74%)",
+          "priceRange": "R$ 2.390 a R$ 2.990 (ref. BR)",
+          "searchQuery": "Creed Silver Mountain Water comprar",
+          "description": "Compartilha notas de Petitgrain, Almíscar na proposta aromático aquático chá verde (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-silver-mountain-water"
+        },
+        {
+          "name": "Encre Noire Lalique",
+          "brand": "Lalique",
+          "similarityLabel": "Proposta frutado e aromático semelhante (83%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Lalique Encre Noire Lalique comprar",
+          "description": "Compartilha notas de Almíscar na proposta amadeirado frutado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lalique-encre-noire-lalique"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aether Extrait",
+          "brand": "French Avenue",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 299 a R$ 389 (ref. BR)",
+          "searchQuery": "French Avenue Aether Extrait comprar",
+          "description": "Compartilha notas de Petitgrain, Almíscar na proposta aromático frutado verde (Extrait (20 a 30%)).",
+          "linkedPerfumeId": "french-avenue-aether-extrait"
+        },
+        {
+          "name": "Greenley",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Greenley comprar",
+          "description": "Compartilha notas de Petitgrain, Almíscar na proposta cítrico aromático maçã verde (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-greenley"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-eau-de-star",
+    "name": "Eau de Star",
+    "brand": "Mugler",
+    "line": "Eau",
+    "imageUrl": "/images/perfumes/mugler-eau-de-star.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "Eau de Star, de Mugler, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Melancia e Melão, evolui com Notas Aquáticas e Mimosa e firma base de Baunilha e Mel.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aquático",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Melancia",
+        "Melão",
+        "Notas Aquáticas"
+      ],
+      "coracao": [
+        "Notas Aquáticas",
+        "Mimosa",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Mel",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Eau de Star (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Eau de Star comprar",
+        "note": "Versão EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "King Blue Spicy",
+          "brand": "WePink",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 290 a R$ 355 (ref. BR)",
+          "searchQuery": "WePink King Blue Spicy comprar",
+          "description": "Compartilha notas de Baunilha, Mel na proposta baunilha amadeirado (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "wepink-king-blue-spicy"
+        },
+        {
+          "name": "Boss The Scent Absolute For Her",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
+          "priceRange": "R$ 549 a R$ 719 (ref. BR)",
+          "searchQuery": "Hugo Boss Boss The Scent Absolute For Her comprar",
+          "description": "Compartilha notas de Baunilha, Mel na proposta oriental baunilha café pêssego (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hugo-boss-the-scent-absolute-her"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ceres",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Ceres comprar",
+          "description": "Compartilha notas de Baunilha, Mel, Patchouli na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-ceres"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-ice-men",
+    "name": "Ice*Men",
+    "brand": "Mugler",
+    "line": "Ice*Men",
+    "imageUrl": "/images/perfumes/mugler-ice-men.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e especiado.",
+    "summary": "Ice*Men, de Mugler, apresenta construção amadeirado especiado voltada ao público masculino. Abre com Noz-moscada e Patchouli, evolui com Almíscar e firma base de Noz-moscada e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Noz-moscada",
+        "Patchouli",
+        "Almíscar"
+      ],
+      "coracao": [
+        "Almíscar"
+      ],
+      "fundo": [
+        "Noz-moscada",
+        "Patchouli",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler Ice*Men (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler Ice*Men comprar",
+        "note": "Versão EDT de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Essencial Intenso",
+          "brand": "Natura",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (86%)",
+          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
+          "searchQuery": "Natura Essencial Intenso comprar",
+          "description": "Compartilha notas de Noz-moscada, Patchouli, Almíscar na proposta amadeirado aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-essencial-intenso"
+        },
+        {
+          "name": "For Him Bleu Noir Eau de Parfum",
+          "brand": "Narciso Rodriguez",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (90%)",
+          "priceRange": "R$ 560 a R$ 750 (ref. BR)",
+          "searchQuery": "Narciso Rodriguez For Him Bleu Noir Eau de Parfum comprar",
+          "description": "Compartilha notas de Noz-moscada, Almíscar na proposta amadeirado especiado almíscar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "narciso-bleu-noir-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Giocattolo",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Giocattolo comprar",
+          "description": "Compartilha notas de Noz-moscada na proposta amadeirado especiado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-giocattolo"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mugler-la-rose-angel",
+    "name": "La Rose Angel",
+    "brand": "Mugler",
+    "line": "La",
+    "imageUrl": "/images/perfumes/mugler-la-rose-angel.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Mugler",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
+    "summary": "La Rose Angel, de Mugler, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Bergamota e Rosa, evolui com Baunilha e Caramelo e firma base de Chocolate e Mel.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Rosa",
+        "Baunilha"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Caramelo",
+        "Chocolate"
+      ],
+      "fundo": [
+        "Chocolate",
+        "Mel",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Mugler La Rose Angel (100ml)",
+        "brand": "Mugler",
+        "priceRange": "R$ 460 a R$ 520 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Mugler La Rose Angel comprar",
+        "note": "Versão EDP de Mugler comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Angel Rising Star",
+          "brand": "Mugler",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 530 a R$ 690 (ref. BR)",
+          "searchQuery": "Mugler Angel Rising Star comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Caramelo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-angel-rising-star"
+        },
+        {
+          "name": "Dreams Moonlight",
+          "brand": "Coach",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 310 a R$ 410 (ref. BR)",
+          "searchQuery": "Coach Dreams Moonlight comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "coach-dreams-moonlight"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "Mad Coco",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Mad Coco comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mad-coco"
         }
       ]
     }

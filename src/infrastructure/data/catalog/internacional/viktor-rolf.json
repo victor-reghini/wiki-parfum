@@ -652,6 +652,388 @@
     }
   },
   {
+    "id": "viktor-rolf-flowerbomb-dew-v-r",
+    "name": "Flowerbomb Dew V&R",
+    "brand": "Viktor & Rolf",
+    "line": "Flowerbomb",
+    "imageUrl": "/images/perfumes/viktor-rolf-flowerbomb-dew-v-r.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Holanda",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Floral branco",
+    "perfumer": "Equipe Viktor & Rolf",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta cítrico floral branco",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes cítrico e floral branco.",
+    "summary": "Flowerbomb Dew V&R, de Viktor & Rolf, apresenta construção cítrico floral branco voltada ao público feminino. Abre com Pera e Almíscar, evolui com Íris e Rosa e firma base de Almíscar Branco e Cashmeran.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Almíscar",
+        "Dew Drop",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Íris",
+        "Rosa"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Cashmeran",
+        "Heliotrópio"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Flowerbomb Dew V&R (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 480 a R$ 540 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Viktor & Rolf Flowerbomb Dew V&R comprar",
+        "note": "Versão EDP de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Jardin Íris",
+          "brand": "Ciclo Cosméticos",
+          "similarityLabel": "Proposta cítrico e floral branco semelhante (81%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos Jardin Íris comprar",
+          "description": "Compartilha notas de Almíscar, Bergamota, Íris na proposta floral branco cítrico (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-jardin-iris-splash"
+        },
+        {
+          "name": "Miss Dior Blooming Bouquet",
+          "brand": "Dior",
+          "similarityLabel": "Proposta cítrico e floral branco semelhante (79%)",
+          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
+          "searchQuery": "Dior Miss Dior Blooming Bouquet comprar",
+          "description": "Compartilha notas de Almíscar, Bergamota, Rosa na proposta floral delicado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "miss-dior-blooming-bouquet"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Antiókia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Antiokia comprar",
+          "description": "Compartilha notas de Pera, Almíscar, Bergamota na proposta floral frutado luminoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-antiokia"
+        },
+        {
+          "name": "Miss Vallerie",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Azza Parfums Miss Vallerie comprar",
+          "description": "Compartilha notas de Almíscar, Bergamota na proposta floral frutado almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-miss-vallerie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "viktor-rolf-flowerbomb-midnight",
+    "name": "Flowerbomb Midnight",
+    "brand": "Viktor & Rolf",
+    "line": "Flowerbomb",
+    "imageUrl": "/images/perfumes/viktor-rolf-flowerbomb-midnight.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Holanda",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Floral branco",
+    "perfumer": "Carlos Benaim",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta baunilha floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes baunilha e floral branco.",
+    "summary": "Flowerbomb Midnight, de Viktor & Rolf, apresenta construção baunilha floral branco voltada ao público feminino. Abre com Groselha Preta e Romã, evolui com Jasmim e Peônia e firma base de Almíscar Branco e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Groselha Preta",
+        "Romã"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Peônia"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Flowerbomb Midnight (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 650 a R$ 850 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Viktor & Rolf Flowerbomb Midnight comprar",
+        "note": "Versão EDP de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Flower Tag",
+          "brand": "Kenzo",
+          "similarityLabel": "Alta afinidade baunilha e floral branco (89%)",
+          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "searchQuery": "Kenzo Flower Tag comprar",
+          "description": "Compartilha notas de Jasmim, Peônia, Almíscar Branco na proposta baunilha floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "kenzo-flower-tag"
+        },
+        {
+          "name": "Collection Lavanda Em Paris",
+          "brand": "Jequiti",
+          "similarityLabel": "Proposta baunilha e floral branco semelhante (80%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "Jequiti Collection Lavanda Em Paris comprar",
+          "description": "Compartilha notas de Jasmim, Almíscar Branco, Baunilha na proposta floral (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-collection-lavanda-em-paris"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LV (Classique Intense)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LV (Classique Intense) comprar",
+          "description": "Compartilha notas de Peônia, Almíscar Branco na proposta floral branco baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lv-classique-intense"
+        },
+        {
+          "name": "Khair Felicity Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Paris Corner Khair Felicity Paris Corner comprar",
+          "description": "Compartilha notas de Jasmim, Almíscar Branco, Baunilha na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-khair-felicity-paris-corner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "viktor-rolf-flowerbomb-nectar",
+    "name": "Flowerbomb Nectar",
+    "brand": "Viktor & Rolf",
+    "line": "Flowerbomb",
+    "imageUrl": "/images/perfumes/viktor-rolf-flowerbomb-nectar.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Holanda",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Viktor & Rolf",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes amadeirado e baunilha.",
+    "summary": "Flowerbomb Nectar, de Viktor & Rolf, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Gunpowder e Cassis, evolui com Osmanthus e Flor de Laranjeira e firma base de Fava Tonka e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gunpowder",
+        "Cassis",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Osmanthus",
+        "Flor de Laranjeira",
+        "Jasmim Sambac"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Baunilha",
+        "Benjoim",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Flowerbomb Nectar (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 680 a R$ 900 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Viktor & Rolf Flowerbomb Nectar comprar",
+        "note": "Versão EDP de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Femme",
+          "brand": "Joop!",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Joop! Femme comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Jasmim Sambac na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "joop-femme"
+        },
+        {
+          "name": "Dreams Moonlight",
+          "brand": "Coach",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
+          "priceRange": "R$ 310 a R$ 410 (ref. BR)",
+          "searchQuery": "Coach Dreams Moonlight comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim Sambac, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "coach-dreams-moonlight"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Jasmim Sambac na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
     "id": "vr-flowerbomb-nectar",
     "name": "Flowerbomb Nectar Eau de Parfum Intense",
     "brand": "Viktor & Rolf",
@@ -898,6 +1280,131 @@
           "searchQuery": "Thera Cosmeticos Afrodite comprar",
           "description": "Compartilha notas de Vagem de Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "viktor-rolf-spicebomb",
+    "name": "Spicebomb",
+    "brand": "Viktor & Rolf",
+    "line": "Spicebomb",
+    "imageUrl": "/images/perfumes/viktor-rolf-spicebomb.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Viktor & Rolf",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes amadeirado e cítrico.",
+    "summary": "Spicebomb, de Viktor & Rolf, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com são Pimenta rosa e Elemi, evolui com são Canela e Açafrão e firma base de são Tabaco e Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "são Pimenta rosa",
+        "Elemi",
+        "Bergamota",
+        "Toranja as"
+      ],
+      "coracao": [
+        "são Canela",
+        "Açafrão",
+        "Páprica as"
+      ],
+      "fundo": [
+        "são Tabaco",
+        "Couro",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Spicebomb (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 790 a R$ 1.010 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Viktor & Rolf Spicebomb comprar",
+        "note": "Versão oficial EDT de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Icon Absolute",
+          "brand": "Dunhill",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 270 a R$ 350 (ref. BR)",
+          "searchQuery": "Dunhill Icon Absolute comprar",
+          "description": "Compartilha notas de são Pimenta rosa, Bergamota, Açafrão na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dunhill-icon-absolute"
+        },
+        {
+          "name": "Cuir 404",
+          "brand": "Indult",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.630 a R$ 2.040 (ref. BR)",
+          "searchQuery": "Indult Cuir 404 comprar",
+          "description": "Compartilha notas de são Pimenta rosa, Bergamota, Couro na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "indult-cuir-404"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ble",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Ble comprar",
+          "description": "Compartilha notas de são Pimenta rosa, Toranja as na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-ble"
+        },
+        {
+          "name": "Glorious - Inspirado Haltane Parfums de Marly",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Glorious - Inspirado Haltane Parfums de Marly comprar",
+          "description": "Compartilha notas de Bergamota, Açafrão, Couro na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-glorious-inspirado-haltane-parfums-de-marly"
         }
       ]
     }
@@ -1673,6 +2180,128 @@
     }
   },
   {
+    "id": "viktor-rolf-spicebomb-infrared",
+    "name": "Spicebomb Infrared",
+    "brand": "Viktor & Rolf",
+    "line": "Spicebomb",
+    "imageUrl": "/images/perfumes/viktor-rolf-spicebomb-infrared.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Holanda",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Especiado Floral branco",
+    "perfumer": "Carlos Bena",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta especiado floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes especiado e floral branco.",
+    "summary": "Spicebomb Infrared, de Viktor & Rolf, apresenta construção especiado floral branco voltada ao público masculino. Abre com Canela e Pimenta, evolui com Pimenta e Couro e firma base de Resins e Woodsy Notes.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 97
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "amadeirado",
+        "pct": 72
+      },
+      {
+        "name": "fresco",
+        "pct": 65
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Canela",
+        "Pimenta",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Couro"
+      ],
+      "fundo": [
+        "Resins",
+        "Woodsy Notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Spicebomb Infrared (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Viktor & Rolf Spicebomb Infrared comprar",
+        "note": "Versão EDP de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Loud for Him",
+          "brand": "Tommy Hilfiger",
+          "similarityLabel": "Alta afinidade especiado e floral branco (96%)",
+          "priceRange": "R$ 330 a R$ 440 (ref. BR)",
+          "searchQuery": "Tommy Hilfiger Loud for Him comprar",
+          "description": "Compartilha notas de Pimenta Rosa na proposta amadeirado floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "tommy-hilfiger-loud-for-him"
+        },
+        {
+          "name": "Etéreo",
+          "brand": "Gávea Perfumes",
+          "similarityLabel": "Proposta especiado e floral branco semelhante (87%)",
+          "priceRange": "R$ 350 a R$ 450 (ref. BR)",
+          "searchQuery": "Gavea Perfumes Etereo comprar",
+          "description": "Compartilha notas de Pimenta Rosa na proposta amadeirado floral especiado (Parfum (25%)).",
+          "linkedPerfumeId": "gavea-etereo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Itqan Noir",
+          "brand": "Zimaya",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
+          "searchQuery": "Zimaya Itqan Noir comprar",
+          "description": "Compartilha notas de Pimenta, Couro na proposta aromático especiado couro (EDP (15 a 20%)).",
+          "linkedPerfumeId": "zimaya-itqan-noir"
+        },
+        {
+          "name": "Leather",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Leather comprar",
+          "description": "Compartilha notas de Couro na proposta couro floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-leather"
+        }
+      ]
+    }
+  },
+  {
     "id": "vr-spicebomb-infrared",
     "name": "Spicebomb Infrared Eau de Parfum",
     "brand": "Viktor & Rolf",
@@ -2055,6 +2684,264 @@
     }
   },
   {
+    "id": "viktor-rolf-spicebomb-metallic-musk-v-r",
+    "name": "Spicebomb Metallic Musk V&R",
+    "brand": "Viktor & Rolf",
+    "line": "Spicebomb",
+    "imageUrl": "/images/perfumes/viktor-rolf-spicebomb-metallic-musk-v-r.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Holanda",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Âmbar Cítrico",
+    "perfumer": "Jean-Christophe Herault",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta âmbar cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes âmbar e cítrico.",
+    "summary": "Spicebomb Metallic Musk V&R, de Viktor & Rolf, apresenta construção âmbar cítrico voltada ao público masculino. Abre com Aldehydes e Pimenta Preta, evolui com Pimenta e Canela e firma base de Almíscar e Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "lavanda",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Aldehydes",
+        "Pimenta Preta",
+        "Elemi",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Canela",
+        "Lavanda"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Couro",
+        "Ambrette",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Spicebomb Metallic Musk V&R (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 480 a R$ 620 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Viktor & Rolf Spicebomb Metallic Musk V&R comprar",
+        "note": "Versão EDP de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Man Blue",
+          "brand": "Mercedes-Benz",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (80%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Mercedes-Benz Man Blue comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta, Lavanda na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "mercedes-benz-man-blue"
+        },
+        {
+          "name": "Pour Lui",
+          "brand": "Oscar de la Renta",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (80%)",
+          "priceRange": "R$ 250 a R$ 310 (ref. BR)",
+          "searchQuery": "Oscar de la Renta Pour Lui comprar",
+          "description": "Compartilha notas de Aldehydes, Canela, Lavanda na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "oscar-de-la-renta-pour-lui"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Wild",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Nuancielo Wild comprar",
+          "description": "Compartilha notas de Elemi, Bergamota, Pimenta na proposta aromático ambarado (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-wild"
+        },
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "viktor-rolf-spicebomb-night-vision",
+    "name": "Spicebomb Night Vision",
+    "brand": "Viktor & Rolf",
+    "line": "Spicebomb",
+    "imageUrl": "/images/perfumes/viktor-rolf-spicebomb-night-vision.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Equipe Viktor & Rolf",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta amadeirado especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes amadeirado e especiado.",
+    "summary": "Spicebomb Night Vision, de Viktor & Rolf, apresenta construção amadeirado especiado voltada ao público masculino. Abre com Pimenta Preta e Pimenta, evolui com Cardamomo e Noz-moscada e firma base de Pistache e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "lavanda",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Preta",
+        "Pimenta",
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Cardamomo",
+        "Noz-moscada",
+        "Maçã"
+      ],
+      "fundo": [
+        "Pistache",
+        "Cedro",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Spicebomb Night Vision (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Viktor & Rolf Spicebomb Night Vision comprar",
+        "note": "Versão oficial EDP de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hero",
+          "brand": "Burberry",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (79%)",
+          "priceRange": "R$ 650 a R$ 850 (ref. BR)",
+          "searchQuery": "Burberry Hero comprar",
+          "description": "Compartilha notas de Pimenta Preta, Pimenta, Cedro na proposta amadeirado especiado (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "burberry-hero"
+        },
+        {
+          "name": "Solar Lavender L'eau d'Issey",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (82%)",
+          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "searchQuery": "Issey Miyake Solar Lavender L'eau d'Issey comprar",
+          "description": "Compartilha notas de Pimenta, Cedro na proposta amadeirado especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "issey-miyake-solar-lavender-l-eau-d-issey"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Envoy",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Envoy comprar",
+          "description": "Compartilha notas de Pimenta Preta, Cardamomo, Maçã na proposta amadeirado aromático frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-envoy"
+        },
+        {
+          "name": "Powder",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+          "searchQuery": "Par Fun Powder comprar",
+          "description": "Segue a mesma proposta amadeirado especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-powder"
+        }
+      ]
+    }
+  },
+  {
     "id": "vr-spicebomb-night-vision",
     "name": "Spicebomb Night Vision Eau de Parfum",
     "brand": "Viktor & Rolf",
@@ -2190,6 +3077,772 @@
           "searchQuery": "Thera Cosmeticos Apolo comprar",
           "description": "Compartilha notas de Maçã Verde, Cardamomo na proposta aromático fougère maçã (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-apolo"
+        }
+      ]
+    }
+  },
+  {
+    "id": "viktor-rolf-spicebomb-viktor-rolf",
+    "name": "Spicebomb Viktor Rolf",
+    "brand": "Viktor & Rolf",
+    "line": "Spicebomb",
+    "imageUrl": "/images/perfumes/viktor-rolf-spicebomb-viktor-rolf.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Viktor & Rolf",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes amadeirado e cítrico.",
+    "summary": "Spicebomb Viktor Rolf, de Viktor & Rolf, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Pimenta rosa e Elemi, evolui com Canela e Açafrão e firma base de Tabaco e Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta rosa",
+        "Elemi",
+        "Bergamota",
+        "Toranja"
+      ],
+      "coracao": [
+        "Canela",
+        "Açafrão",
+        "Páprica"
+      ],
+      "fundo": [
+        "Tabaco",
+        "Couro",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Spicebomb Viktor Rolf (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 800 a R$ 1.020 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Viktor & Rolf Spicebomb Viktor Rolf comprar",
+        "note": "Versão oficial EDT de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Icon Absolute",
+          "brand": "Dunhill",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 270 a R$ 350 (ref. BR)",
+          "searchQuery": "Dunhill Icon Absolute comprar",
+          "description": "Compartilha notas de Pimenta rosa, Bergamota, Açafrão na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dunhill-icon-absolute"
+        },
+        {
+          "name": "Infinity Silver",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 360 a R$ 450 (ref. BR)",
+          "searchQuery": "Armaf Infinity Silver comprar",
+          "description": "Compartilha notas de Bergamota, Toranja, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-infinity-silver"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ble",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Ble comprar",
+          "description": "Compartilha notas de Pimenta rosa, Toranja na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-ble"
+        },
+        {
+          "name": "XLIII - Inspiração Creed Aventus Absolu | Creed-",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLIII - Inspiração Creed Aventus Absolu | Creed- comprar",
+          "description": "Compartilha notas de Pimenta rosa, Bergamota, Toranja na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xliii-inspiracao-creed-aventus-absolu-creed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "viktor-rolf-spicebomb-viktor-rolf-importado",
+    "name": "Spicebomb Viktor Rolf Importado",
+    "brand": "Viktor & Rolf",
+    "line": "Spicebomb",
+    "imageUrl": "/images/perfumes/viktor-rolf-spicebomb-viktor-rolf-importado.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Viktor & Rolf",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes amadeirado e cítrico.",
+    "summary": "Spicebomb Viktor Rolf Importado, de Viktor & Rolf, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Pimenta rosa e Elemi, evolui com Canela e Açafrão e firma base de Tabaco e Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta rosa",
+        "Elemi",
+        "Bergamota",
+        "Toranja"
+      ],
+      "coracao": [
+        "Canela",
+        "Açafrão",
+        "Páprica"
+      ],
+      "fundo": [
+        "Tabaco",
+        "Couro",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Spicebomb Viktor Rolf Importado (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 870 a R$ 1.110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Viktor & Rolf Spicebomb Viktor Rolf Importado comprar",
+        "note": "Versão oficial EDT de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Icon Absolute",
+          "brand": "Dunhill",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 270 a R$ 350 (ref. BR)",
+          "searchQuery": "Dunhill Icon Absolute comprar",
+          "description": "Compartilha notas de Pimenta rosa, Bergamota, Açafrão na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dunhill-icon-absolute"
+        },
+        {
+          "name": "Infinity Silver",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 360 a R$ 450 (ref. BR)",
+          "searchQuery": "Armaf Infinity Silver comprar",
+          "description": "Compartilha notas de Bergamota, Toranja, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-infinity-silver"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ble",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Ble comprar",
+          "description": "Compartilha notas de Pimenta rosa, Toranja na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-ble"
+        },
+        {
+          "name": "XLIII - Inspiração Creed Aventus Absolu | Creed-",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLIII - Inspiração Creed Aventus Absolu | Creed- comprar",
+          "description": "Compartilha notas de Pimenta rosa, Bergamota, Toranja na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xliii-inspiracao-creed-aventus-absolu-creed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "viktor-rolf-viktor-e-rolf-flowerbomb-dew",
+    "name": "Viktor E Rolf Flowerbomb Dew",
+    "brand": "Viktor & Rolf",
+    "line": "Viktor",
+    "imageUrl": "/images/perfumes/viktor-rolf-viktor-e-rolf-flowerbomb-dew.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Doce",
+    "perfumer": "Equipe Viktor & Rolf",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta cítrico doce",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes cítrico e doce.",
+    "summary": "Viktor E Rolf Flowerbomb Dew, de Viktor & Rolf, apresenta construção cítrico doce voltada ao público feminino. Abre com Pera e Bergamota, evolui com Íris e Rosa e firma base de Musk Cremoso e Cashmeran.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Bergamota",
+        "Rosa de Orvalho"
+      ],
+      "coracao": [
+        "Íris",
+        "Rosa"
+      ],
+      "fundo": [
+        "Musk Cremoso",
+        "Cashmeran",
+        "Ambrette"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Viktor E Rolf Flowerbomb Dew (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 900 a R$ 1.150 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Viktor & Rolf Viktor E Rolf Flowerbomb Dew comprar",
+        "note": "Versão oficial EDP de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "La Vie est Belle Intense",
+          "brand": "Lancôme",
+          "similarityLabel": "Alta afinidade cítrico e doce (97%)",
+          "priceRange": "R$ 540 a R$ 710 (ref. BR)",
+          "searchQuery": "Lancôme La Vie est Belle Intense comprar",
+          "description": "Compartilha notas de Pera, Rosa de Orvalho, Íris na proposta cítrico doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-la-vie-est-belle-intense"
+        },
+        {
+          "name": "Aguas Frutales N20 Victorio E Lucchino Edt",
+          "brand": "Victorio & Lucchino",
+          "similarityLabel": "Alta afinidade cítrico e especiado (89%)",
+          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "searchQuery": "Victorio & Lucchino Aguas Frutales N20 Victorio E Lucchino Edt comprar",
+          "description": "Compartilha notas de Bergamota, Rosa de Orvalho na proposta cítrico especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "victorio-lucchino-aguas-frutales-n20-victorio-e-lucchino-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Le Coton Blanc",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 171 a R$ 218 (ref. BR)",
+          "searchQuery": "In The Box Le Coton Blanc comprar",
+          "description": "Compartilha notas de Bergamota, Musk Cremoso na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-le-coton-blanc"
+        },
+        {
+          "name": "OMNI AMY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala OMNI AMY comprar",
+          "description": "Compartilha notas de Rosa de Orvalho na proposta cítrico especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-omni-amy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "viktor-rolf-viktor-rolf-flowerbomb",
+    "name": "Viktor&Rolf - Flowerbomb",
+    "brand": "Viktor & Rolf",
+    "line": "Viktor&Rolf",
+    "imageUrl": "/images/perfumes/viktor-rolf-viktor-rolf-flowerbomb.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Viktor & Rolf",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes amadeirado e baunilha.",
+    "summary": "Viktor&Rolf - Flowerbomb, de Viktor & Rolf, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com são Chá e Bergamota, evolui com são Orquídea e Jasmim e firma base de são Patchouli e Oriza.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "são Chá",
+        "Bergamota",
+        "Osmanthus as"
+      ],
+      "coracao": [
+        "são Orquídea",
+        "Jasmim",
+        "Rosa",
+        "Frésia",
+        "Flor de Laranjeira Africana as"
+      ],
+      "fundo": [
+        "são Patchouli",
+        "Oriza",
+        "Almíscar",
+        "Print 2006"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Viktor&Rolf - Flowerbomb (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 960 a R$ 1.230 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Viktor & Rolf Viktor&Rolf - Flowerbomb comprar",
+        "note": "Versão oficial EDP de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Dune",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Dior Dune comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dior-dune"
+        },
+        {
+          "name": "Cashmere Mist",
+          "brand": "DKNY",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "searchQuery": "DKNY Cashmere Mist comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, são Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dkny-cashmere-mist"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "Rose’s",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
+          "searchQuery": "Par Fun Rose’s comprar",
+          "description": "Compartilha notas de Jasmim, Rosa, Almíscar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-rose-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "viktor-rolf-viktor-rolf-flowerbomb-frozen-flower",
+    "name": "Viktor&Rolf Flowerbomb Frozen Flower",
+    "brand": "Viktor & Rolf",
+    "line": "Viktor&Rolf",
+    "imageUrl": "/images/perfumes/viktor-rolf-viktor-rolf-flowerbomb-frozen-flower.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Viktor & Rolf",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes amadeirado e baunilha.",
+    "summary": "Viktor&Rolf Flowerbomb Frozen Flower, de Viktor & Rolf, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Rosa e frésia, evolui com Jasmim e osmanthus e firma base de Baunilha e patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "frésia",
+        "orquídea"
+      ],
+      "coracao": [
+        "Jasmim",
+        "osmanthus"
+      ],
+      "fundo": [
+        "Baunilha",
+        "patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Viktor&Rolf Flowerbomb Frozen Flower (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 880 a R$ 1.130 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Viktor & Rolf Viktor&Rolf Flowerbomb Frozen Flower comprar",
+        "note": "Versão oficial EDP de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "069 - Inspiração La Nuit Trésor",
+          "brand": "Brand Collection",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 70 a R$ 120 (ref. BR)",
+          "searchQuery": "Brand Collection 069 - Inspiração La Nuit Trésor comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brand-collection-069-inspiracao-la-nuit-tresor"
+        },
+        {
+          "name": "Watani Intense Gold",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 270 a R$ 350 (ref. BR)",
+          "searchQuery": "Al Wataniah Watani Intense Gold comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-watani-intense-gold"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "La Folie",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
+          "searchQuery": "Par Fun La Folie comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-la-folie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "viktor-rolf-viktor-rolf-spicebomb-dark-leather",
+    "name": "Viktor&Rolf Spicebomb Dark Leather",
+    "brand": "Viktor & Rolf",
+    "line": "Viktor&Rolf",
+    "imageUrl": "/images/perfumes/viktor-rolf-viktor-rolf-spicebomb-dark-leather.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Especiado Âmbar",
+    "perfumer": "Equipe Viktor & Rolf",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Viktor & Rolf alinhado à proposta especiado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Viktor & Rolf centrada nos acordes especiado e âmbar.",
+    "summary": "Viktor&Rolf Spicebomb Dark Leather, de Viktor & Rolf, apresenta construção especiado âmbar voltada ao público compartilhável. Abre com Pimenta Preta e Pimenta, evolui com Canela e Noz-moscada e firma base de Incenso e Tabaco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 97
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "amadeirado",
+        "pct": 72
+      },
+      {
+        "name": "fresco",
+        "pct": 65
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Preta",
+        "Pimenta",
+        "Canela"
+      ],
+      "coracao": [
+        "Canela",
+        "Noz-moscada",
+        "Incenso"
+      ],
+      "fundo": [
+        "Incenso",
+        "Tabaco",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Viktor&Rolf Spicebomb Dark Leather (100ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Viktor & Rolf Viktor&Rolf Spicebomb Dark Leather comprar",
+        "note": "Versão oficial EDP de Viktor & Rolf comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Luxor Oud Stars",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade especiado e âmbar (90%)",
+          "priceRange": "R$ 1.290 a R$ 1.680 (ref. BR)",
+          "searchQuery": "Xerjoff Luxor Oud Stars comprar",
+          "description": "Compartilha notas de Canela, Incenso, Tabaco na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-luxor-oud-stars"
+        },
+        {
+          "name": "Oud",
+          "brand": "John Varvatos",
+          "similarityLabel": "Alta afinidade especiado e âmbar (90%)",
+          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "searchQuery": "John Varvatos Oud comprar",
+          "description": "Compartilha notas de Incenso, Tabaco na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "john-varvatos-oud"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Maahir Black Edition",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 199 a R$ 269 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Maahir Black Edition comprar",
+          "description": "Compartilha notas de Pimenta Preta, Noz-moscada, Couro na proposta oriental especiado esfumaçado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-maahir-black"
+        },
+        {
+          "name": "Delos",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Delos comprar",
+          "description": "Compartilha notas de Canela, Tabaco, Couro na proposta amadeirado especiado canela (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-delos"
         }
       ]
     }

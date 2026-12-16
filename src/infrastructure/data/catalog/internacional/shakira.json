@@ -1,0 +1,2844 @@
+[
+  {
+    "id": "shakira-amarillo",
+    "name": "Amarillo",
+    "brand": "Shakira",
+    "line": "Amarillo",
+    "imageUrl": "/images/perfumes/shakira-amarillo.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes baunilha e âmbar.",
+    "summary": "Amarillo, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Limão Siciliano e Bergamota, evolui com Flor de Laranjeira e Jasmim e firma base de Baunilha e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Bergamota",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Jasmim",
+        "Rosa"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Amarillo (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 130 a R$ 180 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Amarillo comprar",
+        "note": "Versão oficial EDP de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Caminho das Águas Baunilha",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 65 a R$ 80 (ref. BR)",
+          "searchQuery": "Jequiti Caminho das Águas Baunilha comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Flor de Laranjeira na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-caminho-das-aguas-baunilha"
+        },
+        {
+          "name": "Jardin Jaune",
+          "brand": "Condé Parfum",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
+          "priceRange": "R$ 360 a R$ 440 (ref. BR)",
+          "searchQuery": "Condé Parfum Jardin Jaune comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Baunilha na proposta baunilha âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "conde-parfum-jardin-jaune"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Jasmim na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-dance",
+    "name": "Dance",
+    "brand": "Shakira",
+    "line": "Dance",
+    "imageUrl": "/images/perfumes/shakira-dance.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e baunilha.",
+    "summary": "Dance, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Tangerinas italianas e Pêra d’água, evolui com Buquê floral de Lírio-do-vale e Peônia e firma base de Madeira de sândalo e baunilha aveludada.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Tangerinas italianas",
+        "Pêra d’água"
+      ],
+      "coracao": [
+        "Buquê floral de Lírio-do-vale",
+        "Peônia",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Madeira de sândalo",
+        "baunilha aveludada",
+        "musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Dance (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Dance comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "God is a Woman",
+          "brand": "Ariana Grande",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 320 a R$ 380 (ref. BR)",
+          "searchQuery": "Ariana Grande God is a Woman comprar",
+          "description": "Compartilha notas de Pêra d’água, Madeira de sândalo, baunilha aveludada na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ariana-grande-god-is-a-woman"
+        },
+        {
+          "name": "Sexy Sunset",
+          "brand": "Michael Kors",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 480 a R$ 640 (ref. BR)",
+          "searchQuery": "Michael Kors Sexy Sunset comprar",
+          "description": "Compartilha notas de Pêra d’água, Peônia, Madeira de sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "michael-kors-sexy-sunset"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "MIDNIGH",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala MIDNIGH comprar",
+          "description": "Compartilha notas de Pêra d’água, Peônia, Flor de Laranjeira na proposta floral branco cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-midnigh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-dance-midnight",
+    "name": "Dance Midnight",
+    "brand": "Shakira",
+    "line": "Dance",
+    "imageUrl": "/images/perfumes/shakira-dance-midnight.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes baunilha e doce.",
+    "summary": "Dance Midnight, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Jasmine, evolui com Jasmine e firma base de Vanilla e Tonka.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Jasmine"
+      ],
+      "coracao": [
+        "Jasmine"
+      ],
+      "fundo": [
+        "Vanilla",
+        "Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Dance Midnight (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Dance Midnight comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Good Girl Swarovski Collector",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade baunilha e doce (94%)",
+          "priceRange": "R$ 490 a R$ 820 (ref. BR)",
+          "searchQuery": "Carolina Herrera Good Girl Swarovski Collector comprar",
+          "description": "Compartilha notas de Jasmine, Vanilla, Tonka na proposta oriental floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "carolina-herrera-good-girl-swarovski-collector"
+        },
+        {
+          "name": "324 - Inspiração La Belle Le Parfum",
+          "brand": "Brand Collection",
+          "similarityLabel": "Alta afinidade baunilha e doce (91%)",
+          "priceRange": "R$ 70 a R$ 120 (ref. BR)",
+          "searchQuery": "Brand Collection 324 - Inspiração La Belle Le Parfum comprar",
+          "description": "Compartilha notas de Jasmine, Vanilla, Tonka na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brand-collection-324-inspiracao-la-belle-le-parfum"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Go Girl",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Par Fun Go Girl comprar",
+          "description": "Compartilha notas de Jasmine, Vanilla, Tonka na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-go-girl"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-dance-midnight-muse",
+    "name": "Dance Midnight Muse",
+    "brand": "Shakira",
+    "line": "Dance",
+    "imageUrl": "/images/perfumes/shakira-dance-midnight-muse.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e baunilha.",
+    "summary": "Dance Midnight Muse, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Bergamota e pêra, evolui com Flor de laranjeira e lírio e firma base de Baunilha e madeira de âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "pêra",
+        "pimenta rosa"
+      ],
+      "coracao": [
+        "Flor de laranjeira",
+        "lírio",
+        "jasmim"
+      ],
+      "fundo": [
+        "Baunilha",
+        "madeira de âmbar",
+        "acorde de chantilly",
+        "almísca"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Dance Midnight Muse (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Dance Midnight Muse comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Al Oud Amethyst Lattafa",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
+          "description": "Compartilha notas de Bergamota, pimenta rosa, jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+        },
+        {
+          "name": "Tubéreuse Indiana",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 2.610 a R$ 3.330 (ref. BR)",
+          "searchQuery": "Creed Tubéreuse Indiana comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, madeira de âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-tubereuse-indiana"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "FRAICHY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala FRAICHY comprar",
+          "description": "Compartilha notas de Flor de laranjeira, jasmim, Baunilha na proposta chipre amadeirado cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-fraichy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-dance-midnight-star",
+    "name": "Dance Midnight Star",
+    "brand": "Shakira",
+    "line": "Dance",
+    "imageUrl": "/images/perfumes/shakira-dance-midnight-star.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e âmbar.",
+    "summary": "Dance Midnight Star, de Shakira, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Bergamota e pera, evolui com Cardamomo e Gengibre e firma base de Acorde solar e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "pera",
+        "groselha preta",
+        "pimenta rosa",
+        "Primeira impressão de um perfume",
+        "dura entre 5"
+      ],
+      "coracao": [
+        "Cardamomo",
+        "Gengibre",
+        "Pimenta Rosa",
+        "Tuberoza",
+        "Ylang",
+        "durando aproximadamente entre 20"
+      ],
+      "fundo": [
+        "Acorde solar",
+        "Cedro",
+        "Âmbar cinza"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Dance Midnight Star (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Dance Midnight Star comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Caos",
+          "brand": "Sapientiae Niche",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 320 a R$ 480 (ref. BR)",
+          "searchQuery": "Sapientiae Niche Caos comprar",
+          "description": "Compartilha notas de Bergamota, pimenta rosa, Gengibre na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "sapientiae-niche-caos"
+        },
+        {
+          "name": "Citrus Blonde",
+          "brand": "Lake & Skye",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Lake & Skye Citrus Blonde comprar",
+          "description": "Compartilha notas de Bergamota, pimenta rosa, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lake-skye-citrus-blonde"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXXVII - Inspiração Olfativa - Limonata / Narcotica",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXXVII - Inspiração Olfativa - Limonata / Narcotica comprar",
+          "description": "Compartilha notas de pimenta rosa, Gengibre, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxxxvii-inspiracao-olfativa-limonata-narcotica"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-dance-red-midnight-edt",
+    "name": "Dance Red Midnight Edt",
+    "brand": "Shakira",
+    "line": "Dance",
+    "imageUrl": "/images/perfumes/shakira-dance-red-midnight-edt.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e baunilha.",
+    "summary": "Dance Red Midnight Edt, de Shakira, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com flor de laranjeira e tuberosa como, evolui com e um toque essencial de baunilha e Tonka como e firma base de provocante de Shakira.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "flor de laranjeira",
+        "tuberosa como"
+      ],
+      "coracao": [
+        "e um toque essencial de baunilha",
+        "Tonka como"
+      ],
+      "fundo": [
+        "provocante de Shakira"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Dance Red Midnight Edt (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 200 a R$ 250 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Dance Red Midnight Edt comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "THE ICON SUPREME",
+          "brand": "Antonio Banderas",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 300 a R$ 380 (ref. BR)",
+          "searchQuery": "Antonio Banderas THE ICON SUPREME comprar",
+          "description": "Compartilha notas de flor de laranjeira, e um toque essencial de baunilha, Tonka como na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "antonio-banderas-the-icon-supreme"
+        },
+        {
+          "name": "Jewel Avri",
+          "brand": "Paris Corner",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 330 a R$ 410 (ref. BR)",
+          "searchQuery": "Paris Corner Jewel Avri comprar",
+          "description": "Compartilha notas de flor de laranjeira, e um toque essencial de baunilha, Tonka como na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-jewel-avri"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de flor de laranjeira, tuberosa como, e um toque essencial de baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-dance-star-midnight",
+    "name": "Dance Star Midnight",
+    "brand": "Shakira",
+    "line": "Dance",
+    "imageUrl": "/images/perfumes/shakira-dance-star-midnight.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e âmbar.",
+    "summary": "Dance Star Midnight, de Shakira, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Bergamota e Tangerina, evolui com Peônia e Ylang Ylang e firma base de Sândalo e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Tangerina",
+        "Maracujá",
+        "Framboesa"
+      ],
+      "coracao": [
+        "Peônia",
+        "Ylang Ylang",
+        "Orquídea Vermelha"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Âmbar",
+        "Benjoim",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Dance Star Midnight (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 200 a R$ 250 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Dance Star Midnight comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Body Mist Good King Pure Iris Petals",
+          "brand": "passion comerci",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+          "searchQuery": "passion comerci Body Mist Good King Pure Iris Petals comprar",
+          "description": "Compartilha notas de Peônia, Sândalo na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "passion-comerci-body-mist-good-king-pure-iris-petals"
+        },
+        {
+          "name": "9am pour Femme",
+          "brand": "Afnan",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 190 a R$ 340 (ref. BR)",
+          "searchQuery": "Afnan 9am pour Femme comprar",
+          "description": "Compartilha notas de Bergamota, Tangerina, Framboesa na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-9am-pour-femme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Bergamota, Tangerina, Framboesa na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-dance-stellar",
+    "name": "Dance Stellar",
+    "brand": "Shakira",
+    "line": "Dance",
+    "imageUrl": "/images/perfumes/shakira-dance-stellar.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes baunilha e cítrico.",
+    "summary": "Dance Stellar, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Bergamota e Maçã, evolui com Peônia e Flor de Laranjeira e firma base de Almíscar e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Maçã"
+      ],
+      "coracao": [
+        "Peônia",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Dance Stellar (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 130 a R$ 180 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Dance Stellar comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Dylan Blush Pink",
+          "brand": "Versace",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (82%)",
+          "priceRange": "R$ 630 a R$ 800 (ref. BR)",
+          "searchQuery": "Versace Dylan Blush Pink comprar",
+          "description": "Compartilha notas de Bergamota, Maçã, Flor de Laranjeira na proposta familia olfativa: (EDP (15 a 20%)).",
+          "linkedPerfumeId": "versace-dylan-blush-pink"
+        },
+        {
+          "name": "Magnolia Bliss",
+          "brand": "Juliette Has a Gun",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (97%)",
+          "priceRange": "R$ 720 a R$ 780 (ref. BR)",
+          "searchQuery": "Juliette Has a Gun Magnolia Bliss comprar",
+          "description": "Compartilha notas de Bergamota, Peônia, Almíscar na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "juliette-has-a-gun-magnolia-bliss"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXV (Chloe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
+          "description": "Compartilha notas de Bergamota, Maçã, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-dance-tar-midnight",
+    "name": "Dance tar Midnight",
+    "brand": "Shakira",
+    "line": "Dance",
+    "imageUrl": "/images/perfumes/shakira-dance-tar-midnight.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Especiado",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta baunilha especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes baunilha e especiado.",
+    "summary": "Dance tar Midnight, de Shakira, apresenta construção baunilha especiado voltada ao público feminino. Abre com Champanhe e frutas vermelhas, evolui com Rosa e jasmim e firma base de Almíscar e baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Champanhe",
+        "frutas vermelhas"
+      ],
+      "coracao": [
+        "Rosa",
+        "jasmim"
+      ],
+      "fundo": [
+        "Almíscar",
+        "baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Dance tar Midnight (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 150 a R$ 200 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Dance tar Midnight comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "S by Kiss",
+          "brand": "Shakira",
+          "similarityLabel": "Alta afinidade baunilha e especiado (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Shakira S by Kiss comprar",
+          "description": "Compartilha notas de Champanhe, frutas vermelhas, Rosa na proposta baunilha especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "shakira-s-by-kiss"
+        },
+        {
+          "name": "No 10 Belle Grasse - Deo",
+          "brand": "Lescent",
+          "similarityLabel": "Alta afinidade baunilha e especiado (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "Lescent No 10 Belle Grasse - Deo comprar",
+          "description": "Compartilha notas de Rosa, Almíscar, baunilha na proposta baunilha especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lescent-no-10-belle-grasse-deo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXI - Inspiração Olfativa Lost Cherry | Tom Ford - comprar",
+          "description": "Compartilha notas de Rosa, jasmim, baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxxi-inspiracao-olfativa-lost-cherry-tom-ford"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-dream",
+    "name": "Dream",
+    "brand": "Shakira",
+    "line": "Dream",
+    "imageUrl": "/images/perfumes/shakira-dream.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e baunilha.",
+    "summary": "Dream, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Laranja sanguínea e Pimenta rosa, evolui com Rosa e Jasmim e firma base de Patchouli e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja sanguínea",
+        "Pimenta rosa"
+      ],
+      "coracao": [
+        "Rosa",
+        "Jasmim",
+        "Caramelo"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Baunilha",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Dream (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 130 a R$ 180 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Dream comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "LA LACE inspirado em Vanilla Lace - VS",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala LA LACE inspirado em Vanilla Lace - VS comprar",
+          "description": "Compartilha notas de Baunilha, Musk na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-la-lace-inspirado-em-vanilla-lace-vs"
+        },
+        {
+          "name": "Sexy Woman Love",
+          "brand": "Paris Elysees",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 80 a R$ 130 (ref. BR)",
+          "searchQuery": "Paris Elysees Sexy Woman Love comprar",
+          "description": "Compartilha notas de Laranja sanguínea, Pimenta rosa, Jasmim na proposta familia olfativa: (EDT (5 a 15%)).",
+          "linkedPerfumeId": "paris-elysees-sexy-woman-love"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dácia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dacia comprar",
+          "description": "Compartilha notas de Pimenta rosa, Jasmim, Patchouli na proposta chipre floral pimenta rosa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dacia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-dream-you-only-live-once",
+    "name": "Dream You Only Live Once",
+    "brand": "Shakira",
+    "line": "Dream",
+    "imageUrl": "/images/perfumes/shakira-dream-you-only-live-once.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Floral branco",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta cítrico floral branco",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes cítrico e floral branco.",
+    "summary": "Dream You Only Live Once, de Shakira, apresenta construção cítrico floral branco voltada ao público feminino. Abre com com marmelo suculento e toranja cítrica, evolui com com rosa e mel e firma base de com almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "com marmelo suculento",
+        "toranja cítrica"
+      ],
+      "coracao": [
+        "com rosa",
+        "mel",
+        "jasmim branco"
+      ],
+      "fundo": [
+        "com almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Dream You Only Live Once (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Dream You Only Live Once comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Incanto Bloom",
+          "brand": "Salvatore Ferragamo",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (97%)",
+          "priceRange": "R$ 320 a R$ 380 (ref. BR)",
+          "searchQuery": "Salvatore Ferragamo Incanto Bloom comprar",
+          "description": "Compartilha notas de toranja cítrica, com rosa, com almíscar na proposta cítrico floral branco (EDT (5 a 15%)).",
+          "linkedPerfumeId": "salvatore-ferragamo-incanto-bloom"
+        },
+        {
+          "name": "Divina",
+          "brand": "Vince Camuto",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (91%)",
+          "priceRange": "R$ 250 a R$ 330 (ref. BR)",
+          "searchQuery": "Vince Camuto Divina comprar",
+          "description": "Compartilha notas de toranja cítrica, com almíscar na proposta cítrico floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vince-camuto-divina"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ARCTIC",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Valentino Viegas ARCTIC comprar",
+          "description": "Compartilha notas de jasmim branco, com almíscar na proposta cítrico floral branco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-arctic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-fucsia",
+    "name": "Fucsia",
+    "brand": "Shakira",
+    "line": "Fucsia",
+    "imageUrl": "/images/perfumes/shakira-fucsia.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e baunilha.",
+    "summary": "Fucsia, de Shakira, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Pera e Gelado de Fruta, evolui com Tuberosa e Jasmim e firma base de Sândalo e Framboesa.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera",
+        "Gelado de Fruta",
+        "Mandarina",
+        "Cassis"
+      ],
+      "coracao": [
+        "Tuberosa",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Framboesa",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Fucsia (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 200 a R$ 250 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Fucsia comprar",
+        "note": "Versão oficial EDP de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Byzance Gold",
+          "brand": "Rochas",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 700 a R$ 900 (ref. BR)",
+          "searchQuery": "Rochas Byzance Gold comprar",
+          "description": "Compartilha notas de Pera, Mandarina, Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rochas-byzance-gold"
+        },
+        {
+          "name": "Afrodite|Inspiração Olfativa Tresor lá Nuit",
+          "brand": "Sacratu",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Sacratu Afrodite|Inspiração Olfativa Tresor lá Nuit comprar",
+          "description": "Compartilha notas de Pera, Mandarina, Framboesa na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-afrodite-inspiracao-olfativa-tresor-la-nuit"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Two Sexy",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Two Sexy comprar",
+          "description": "Compartilha notas de Mandarina, Sândalo, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-two-sexy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-fucsia-by",
+    "name": "Fucsia by",
+    "brand": "Shakira",
+    "line": "Fucsia",
+    "imageUrl": "/images/perfumes/shakira-fucsia-by.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e baunilha.",
+    "summary": "Fucsia by, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Mandarim e Cassis, evolui com Jasmin e Tuberosa e firma base de Madeira de Sândalo e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarim",
+        "Cassis",
+        "Sorbet de Pêra"
+      ],
+      "coracao": [
+        "Jasmin",
+        "Tuberosa",
+        "Ylang Ylang"
+      ],
+      "fundo": [
+        "Madeira de Sândalo",
+        "Baunilha",
+        "Macarón de Framboesa"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Fucsia by (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Fucsia by comprar",
+        "note": "Versão oficial EDP de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Oh Lola!",
+          "brand": "Marc Jacobs",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+          "searchQuery": "Marc Jacobs Oh Lola! comprar",
+          "description": "Compartilha notas de Sorbet de Pêra, Madeira de Sândalo, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "marc-jacobs-oh-lola"
+        },
+        {
+          "name": "Latina",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 100 a R$ 125 (ref. BR)",
+          "searchQuery": "WePink Latina comprar",
+          "description": "Compartilha notas de Sorbet de Pêra, Madeira de Sândalo, Baunilha na proposta floral branco baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-latina-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ceres",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Ceres comprar",
+          "description": "Compartilha notas de Cassis, Baunilha, Macarón de Framboesa na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-ceres"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-fucsia-elixir",
+    "name": "Fucsia Elixir",
+    "brand": "Shakira",
+    "line": "Fucsia",
+    "imageUrl": "/images/perfumes/shakira-fucsia-elixir.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e âmbar.",
+    "summary": "Fucsia Elixir, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Mandarina e Maçã Vermelha, evolui com Peônia e Íris e firma base de Cacau e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Maçã Vermelha",
+        "Framboesa"
+      ],
+      "coracao": [
+        "Peônia",
+        "Íris",
+        "Avelã"
+      ],
+      "fundo": [
+        "Cacau",
+        "Âmbar",
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Fucsia Elixir (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 150 a R$ 200 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Fucsia Elixir comprar",
+        "note": "Versão oficial EDP de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Odyssey Pink Pop",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (81%)",
+          "priceRange": "R$ 360 a R$ 450 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Pink Pop comprar",
+          "description": "Compartilha notas de Mandarina, Maçã Vermelha, Framboesa na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-pink-pop"
+        },
+        {
+          "name": "Blossom",
+          "brand": "Jimmy Choo",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (80%)",
+          "priceRange": "R$ 310 a R$ 410 (ref. BR)",
+          "searchQuery": "Jimmy Choo Blossom comprar",
+          "description": "Compartilha notas de Framboesa, Sândalo, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jimmy-choo-blossom"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Mandarina, Maçã Vermelha, Framboesa na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-red-dance-midnight",
+    "name": "Red Dance Midnight",
+    "brand": "Shakira",
+    "line": "Red",
+    "imageUrl": "/images/perfumes/shakira-red-dance-midnight.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e baunilha.",
+    "summary": "Red Dance Midnight, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Cranberry e Bergamota, evolui com Flor de laranjeira e Tuberosa e firma base de Baunilha e Tonka.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cranberry",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Flor de laranjeira",
+        "Tuberosa"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Red Dance Midnight (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 130 a R$ 180 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Red Dance Midnight comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Savage Waves",
+          "brand": "Mahogany",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 175 a R$ 215 (ref. BR)",
+          "searchQuery": "Mahogany Savage Waves comprar",
+          "description": "Compartilha notas de Bergamota, Flor de laranjeira, Tuberosa na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "mahogany-savage-waves"
+        },
+        {
+          "name": "My Way",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 840 a R$ 1.070 (ref. BR)",
+          "searchQuery": "Giorgio Armani My Way comprar",
+          "description": "Compartilha notas de Bergamota, Flor de laranjeira, Tuberosa na proposta familia olfativa: (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-my-way"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Bergamota, Flor de laranjeira, Baunilha na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-rock-by",
+    "name": "Rock by",
+    "brand": "Shakira",
+    "line": "Rock",
+    "imageUrl": "/images/perfumes/shakira-rock-by.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e âmbar.",
+    "summary": "Rock by, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Bergamota e mandarina, evolui com Flor de Laranjeira e pétalas de Jasmim e firma base de Madeira de cedro e patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "mandarina",
+        "limão",
+        "maracujá"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "pétalas de Jasmim",
+        "flor de Tiaré"
+      ],
+      "fundo": [
+        "Madeira de cedro",
+        "patchouli",
+        "acordes de âmbar",
+        "musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Rock by (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 120 a R$ 170 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Rock by comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "273 Indigo",
+          "brand": "Fred Hayman",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+          "searchQuery": "Fred Hayman 273 Indigo comprar",
+          "description": "Compartilha notas de limão, pétalas de Jasmim, Madeira de cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "fred-hayman-273-indigo"
+        },
+        {
+          "name": "Goldea",
+          "brand": "Bvlgari",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 450 a R$ 510 (ref. BR)",
+          "searchQuery": "Bvlgari Goldea comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, pétalas de Jasmim na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bvlgari-goldea"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, pétalas de Jasmim na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-rock",
+    "name": "Rock!",
+    "brand": "Shakira",
+    "line": "Rock!",
+    "imageUrl": "/images/perfumes/shakira-rock.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e âmbar.",
+    "summary": "Rock!, de Shakira, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Jasmim e Gardênia, evolui com Tuberosa e Flor de Laranjeira e firma base de Almíscar e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Jasmim",
+        "Gardênia",
+        "Lótus",
+        "Lírio-do-Vale",
+        "Peônia Rosa",
+        "Grapefruit"
+      ],
+      "coracao": [
+        "Tuberosa",
+        "Flor de Laranjeira",
+        "Manjericão",
+        "Verbena",
+        "Rosa"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Vetiver",
+        "Musgo de Carvalho",
+        "Camurça",
+        "Sândalo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Rock! (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Rock! comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Ameeri Perfume Árabe",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Al Wataniah Ameeri Perfume Árabe comprar",
+          "description": "Compartilha notas de Jasmim, Gardênia, Lótus na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-ameeri-perfume-arabe"
+        },
+        {
+          "name": "Coconut Passion Bliss",
+          "brand": "Victoria's Secret",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "Victoria's Secret Coconut Passion Bliss comprar",
+          "description": "Compartilha notas de Jasmim, Gardênia, Lótus na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "victoria-s-secret-coconut-passion-bliss"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXLVII - Inspiração Olfativa Vibrato / Sospiro - comprar",
+          "description": "Compartilha notas de Jasmim, Grapefruit, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxlvii-inspiracao-olfativa-vibrato-sospiro"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-rojo",
+    "name": "Rojo",
+    "brand": "Shakira",
+    "line": "Rojo",
+    "imageUrl": "/images/perfumes/shakira-rojo.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e âmbar.",
+    "summary": "Rojo, de Shakira, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Limão e Framboesa, evolui com Gengibre e Pimenta Rosa e firma base de Âmbar Cinzento e Notas Solares.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão",
+        "Framboesa",
+        "Groselha Preta"
+      ],
+      "coracao": [
+        "Gengibre",
+        "Pimenta Rosa",
+        "Cardamomo",
+        "Ylang Ylang",
+        "Narciso"
+      ],
+      "fundo": [
+        "Âmbar Cinzento",
+        "Notas Solares",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Rojo (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 200 a R$ 250 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Rojo comprar",
+        "note": "Versão oficial EDP de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Rare",
+          "brand": "Hope",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.910 a R$ 2.390 (ref. BR)",
+          "searchQuery": "Hope Rare comprar",
+          "description": "Compartilha notas de Limão, Gengibre, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hope-rare"
+        },
+        {
+          "name": "Caos",
+          "brand": "Sapientiae Niche",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 320 a R$ 480 (ref. BR)",
+          "searchQuery": "Sapientiae Niche Caos comprar",
+          "description": "Compartilha notas de Gengibre, Pimenta Rosa, Cedro na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "sapientiae-niche-caos"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXXVII - Inspiração Olfativa - Limonata / Narcotica",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXXVII - Inspiração Olfativa - Limonata / Narcotica comprar",
+          "description": "Compartilha notas de Gengibre, Pimenta Rosa, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxxxvii-inspiracao-olfativa-limonata-narcotica"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-rojo-by",
+    "name": "Rojo by",
+    "brand": "Shakira",
+    "line": "Rojo",
+    "imageUrl": "/images/perfumes/shakira-rojo-by.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e âmbar.",
+    "summary": "Rojo by, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Limão e Groselha, evolui com Cardamomo e Gengibre e firma base de Acorde Solar e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão",
+        "Groselha",
+        "Framboesa"
+      ],
+      "coracao": [
+        "Cardamomo",
+        "Gengibre",
+        "Pimenta Rosa",
+        "Tuberosa",
+        "Ylang"
+      ],
+      "fundo": [
+        "Acorde Solar",
+        "Cedro",
+        "Âmbar Cinza"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Rojo by (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 150 a R$ 200 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Rojo by comprar",
+        "note": "Versão oficial EDP de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Body Splash Flor de Cerejeira",
+          "brand": "Mahogany",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 116 a R$ 148 (ref. BR)",
+          "searchQuery": "Mahogany Body Splash Flor de Cerejeira comprar",
+          "description": "Compartilha notas de Limão, Framboesa, Pimenta Rosa na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "mahogany-body-splash-flor-de-cerejeira"
+        },
+        {
+          "name": "Eau Des Merveilles",
+          "brand": "Hermès",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+          "searchQuery": "Hermès Eau Des Merveilles comprar",
+          "description": "Compartilha notas de Limão, Pimenta Rosa, Cedro na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "hermes-eau-des-merveilles"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXXVII - Inspiração Olfativa - Limonata / Narcotica",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXXVII - Inspiração Olfativa - Limonata / Narcotica comprar",
+          "description": "Compartilha notas de Gengibre, Pimenta Rosa, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxxxvii-inspiracao-olfativa-limonata-narcotica"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-rojo-elixir",
+    "name": "Rojo Elixir",
+    "brand": "Shakira",
+    "line": "Rojo",
+    "imageUrl": "/images/perfumes/shakira-rojo-elixir.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes baunilha e âmbar.",
+    "summary": "Rojo Elixir, de Shakira, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Gengibre e Cardamomo, evolui com Baunilha e Cistus e firma base de Jasmim e Tuberosa.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gengibre",
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Cistus",
+        "Almíscar algodão-doce"
+      ],
+      "fundo": [
+        "Jasmim",
+        "Tuberosa",
+        "Ylang-ylang"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Rojo Elixir (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 200 a R$ 250 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Rojo Elixir comprar",
+        "note": "Versão oficial EDP de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "So Glam Rouge Intense",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Proposta baunilha e doce semelhante (81%)",
+          "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+          "searchQuery": "Maison Alhambra So Glam Rouge Intense comprar",
+          "description": "Compartilha notas de Cardamomo, Baunilha, Ylang-ylang na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-so-glam-rouge-intense"
+        },
+        {
+          "name": "Vanille Extreme",
+          "brand": "Comptoir",
+          "similarityLabel": "Proposta baunilha e doce semelhante (79%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Comptoir Vanille Extreme comprar",
+          "description": "Compartilha notas de Baunilha na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "comptoir-vanille-extreme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Rose’s",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
+          "searchQuery": "Par Fun Rose’s comprar",
+          "description": "Compartilha notas de Almíscar algodão-doce, Jasmim na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-rose-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-s-by",
+    "name": "S By",
+    "brand": "Shakira",
+    "line": "S",
+    "imageUrl": "/images/perfumes/shakira-s-by.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e baunilha.",
+    "summary": "S By, de Shakira, apresenta construção familia olfativa: voltada ao público feminino. Abre com Jasmim, evolui com Sândalo e firma base de Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Jasmim"
+      ],
+      "coracao": [
+        "Sândalo"
+      ],
+      "fundo": [
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira S By (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 70 a R$ 120 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira S By comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "No 6",
+          "brand": "Rosendo Mateu",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+          "searchQuery": "Rosendo Mateu No 6 comprar",
+          "description": "Compartilha notas de Jasmim, Sândalo, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rosendo-mateu-no-6"
+        },
+        {
+          "name": "Eternal Aura",
+          "brand": "Elizabeth Arden",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 350 a R$ 450 (ref. BR)",
+          "searchQuery": "Elizabeth Arden Eternal Aura comprar",
+          "description": "Compartilha notas de Jasmim, Sândalo, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "elizabeth-arden-eternal-aura"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Compartilha notas de Jasmim na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-s-by-kiss",
+    "name": "S by Kiss",
+    "brand": "Shakira",
+    "line": "S",
+    "imageUrl": "/images/perfumes/shakira-s-by-kiss.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Especiado",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta baunilha especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes baunilha e especiado.",
+    "summary": "S by Kiss, de Shakira, apresenta construção baunilha especiado voltada ao público feminino. Abre com Champanhe e frutas vermelhas, evolui com Rosa e jasmim e firma base de Almíscar e baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Champanhe",
+        "frutas vermelhas"
+      ],
+      "coracao": [
+        "Rosa",
+        "jasmim"
+      ],
+      "fundo": [
+        "Almíscar",
+        "baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira S by Kiss (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira S by Kiss comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Dance tar Midnight",
+          "brand": "Shakira",
+          "similarityLabel": "Alta afinidade baunilha e especiado (97%)",
+          "priceRange": "R$ 150 a R$ 200 (ref. BR)",
+          "searchQuery": "Shakira Dance tar Midnight comprar",
+          "description": "Compartilha notas de Champanhe, frutas vermelhas, Rosa na proposta baunilha especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "shakira-dance-tar-midnight"
+        },
+        {
+          "name": "No 10 Belle Grasse - Deo",
+          "brand": "Lescent",
+          "similarityLabel": "Alta afinidade baunilha e especiado (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "Lescent No 10 Belle Grasse - Deo comprar",
+          "description": "Compartilha notas de Rosa, Almíscar, baunilha na proposta baunilha especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lescent-no-10-belle-grasse-deo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXI - Inspiração Olfativa Lost Cherry | Tom Ford - comprar",
+          "description": "Compartilha notas de Rosa, jasmim, baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxxi-inspiracao-olfativa-lost-cherry-tom-ford"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-s-sugar-kiss-edicao-limitada",
+    "name": "S Sugar Kiss Edição Limitada",
+    "brand": "Shakira",
+    "line": "S",
+    "imageUrl": "/images/perfumes/shakira-s-sugar-kiss-edicao-limitada.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes amadeirado e baunilha.",
+    "summary": "S Sugar Kiss Edição Limitada, de Shakira, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Bergamota e toranja, evolui com Rosa e frésia e firma base de Baunilha e cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "toranja",
+        "framboesa"
+      ],
+      "coracao": [
+        "Rosa",
+        "frésia",
+        "acorde de pistache",
+        "coco"
+      ],
+      "fundo": [
+        "Baunilha",
+        "cedro",
+        "benjoim",
+        "almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira S Sugar Kiss Edição Limitada (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira S Sugar Kiss Edição Limitada comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Ck In2U",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Calvin Klein Ck In2U comprar",
+          "description": "Compartilha notas de Bergamota, toranja, Rosa na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "calvin-klein-ck-in2u"
+        },
+        {
+          "name": "Daisy Eau so Intense",
+          "brand": "Marc Jacobs",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
+          "searchQuery": "Marc Jacobs Daisy Eau so Intense comprar",
+          "description": "Compartilha notas de Bergamota, framboesa, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "marc-jacobs-daisy-eau-so-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Lumière Enchantée - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Bergamota, toranja, Rosa na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shakira-sweet-dream",
+    "name": "Sweet Dream",
+    "brand": "Shakira",
+    "line": "Sweet",
+    "imageUrl": "/images/perfumes/shakira-sweet-dream.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Doce",
+    "perfumer": "Equipe Shakira",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Shakira alinhado à proposta baunilha doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Shakira centrada nos acordes baunilha e doce.",
+    "summary": "Sweet Dream, de Shakira, apresenta construção baunilha doce voltada ao público feminino. Abre com Tangerina e Pêssego, evolui com Jasmim e Lírio-do-vale e firma base de Baunilha e Musk.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Tangerina",
+        "Pêssego"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Lírio-do-vale"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Shakira Sweet Dream (100ml)",
+        "brand": "Shakira",
+        "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Shakira Sweet Dream comprar",
+        "note": "Versão oficial EDT de Shakira comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Shouq",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Proposta baunilha e doce semelhante (84%)",
+          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "searchQuery": "Al Wataniah Shouq comprar",
+          "description": "Compartilha notas de Tangerina, Jasmim, Lírio-do-vale na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-shouq"
+        },
+        {
+          "name": "The One Eau de Parfum Feminino",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Proposta baunilha e doce semelhante (80%)",
+          "priceRange": "R$ 560 a R$ 740 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana The One Eau de Parfum Feminino comprar",
+          "description": "Compartilha notas de Tangerina, Pêssego, Jasmim na proposta oriental floral pêssego baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dg-the-one-fem-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Tangerina, Jasmim, Lírio-do-vale na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  }
+]

@@ -1,5 +1,1253 @@
 [
   {
+    "id": "prada-amber",
+    "name": "Amber",
+    "brand": "Prada",
+    "line": "Amber",
+    "imageUrl": "/images/perfumes/prada-amber.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e baunilha.",
+    "summary": "Amber, de Prada, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Decorated with citruses, evolui com Sândalo e Patchouli e firma base de Âmbar e Benjoim.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Decorated with citruses"
+      ],
+      "coracao": [
+        "Sândalo",
+        "Patchouli",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Benjoim",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Amber (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 680 a R$ 900 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Amber comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Flair",
+          "brand": "Royal Crown",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 1.650 a R$ 1.710 (ref. BR)",
+          "searchQuery": "Royal Crown Flair comprar",
+          "description": "Compartilha notas de Decorated with citruses, Sândalo, Patchouli na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "royal-crown-flair"
+        },
+        {
+          "name": "Oud Tropicale",
+          "brand": "Nuancielo",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Oud Tropicale comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar, Benjoim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-oud-tropicale"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Moiselle",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Moiselle comprar",
+          "description": "Compartilha notas de Decorated with citruses, Sândalo, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-moiselle"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-amber-pour-homme",
+    "name": "Amber Pour Homme",
+    "brand": "Prada",
+    "line": "Amber",
+    "imageUrl": "/images/perfumes/prada-amber-pour-homme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e baunilha.",
+    "summary": "Amber Pour Homme, de Prada, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Bergamota e Laranja, evolui com Mandarina e Néroli e firma base de Ládano e Mirra.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Laranja",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Mandarina",
+        "Néroli",
+        "Cardamomo"
+      ],
+      "fundo": [
+        "Ládano",
+        "Mirra",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Amber Pour Homme (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 620 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Amber Pour Homme comprar",
+        "note": "Versão EDT de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Journey",
+          "brand": "Amouage",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.450 a R$ 1.580 (ref. BR)",
+          "searchQuery": "Amouage Journey comprar",
+          "description": "Compartilha notas de Bergamota, Néroli, Cardamomo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amouage-journey"
+        },
+        {
+          "name": "Bel Ami",
+          "brand": "Hermès",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 650 a R$ 850 (ref. BR)",
+          "searchQuery": "Hermès Bel Ami comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Cardamomo na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "hermes-bel-ami"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Sport Alura",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Sport Alura comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Néroli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-sport-alura"
+        },
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-prada-amber-pour-homme-intense",
+    "name": "Prada Amber Pour Homme Intense",
+    "brand": "Prada",
+    "line": "Amber",
+    "imageUrl": "/images/perfumes/prada-prada-amber-pour-homme-intense.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Fougère",
+    "perfumer": "Daniela Andrier",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Alta (2h)",
+    "bottleColorType": "Frasco retangular preto sólido clássico com placa metálica lateral",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#1F2024",
+    "bottleAccentHex": "#9EA4AB",
+    "bottleMeaning": "Frasco original de Prada alinhado à assinatura oriental fougère.",
+    "summary": "Clássico atemporal ambarado e ensaboado de alta classe combinando mirra, bergamota, patchouli, açafrão e baunilha cremosa.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 80,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 94
+      },
+      {
+        "name": "especiado",
+        "pct": 88
+      },
+      {
+        "name": "amadeirado",
+        "pct": 84
+      },
+      {
+        "name": "baunilha",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Neroli"
+      ],
+      "coracao": [
+        "Patchouli",
+        "Mirra",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Baunilha",
+        "Açafrão",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Prada Amber Pour Homme Intense (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 640 a R$ 840 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Prada Prada Amber Pour Homme Intense comprar",
+        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Asad Elixir",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade âmbar e especiado (97%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Asad Elixir comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar, Baunilha na proposta oriental especiado ambarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-asad-elixir"
+        },
+        {
+          "name": "Le Male Love Actually",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta âmbar e especiado semelhante (86%)",
+          "priceRange": "R$ 480 a R$ 820 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Le Male Love Actually comprar",
+          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Âmbar na proposta oriental fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jean-paul-gaultier-le-male-love-actually"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli, Flor de Laranjeira na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        },
+        {
+          "name": "CIX (Side Effect)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CIX (Side Effect) comprar",
+          "description": "Compartilha notas de Baunilha, Açafrão na proposta oriental especiado rum tabaco baunilha (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-cix-side-effect"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-candy",
+    "name": "Candy",
+    "brand": "Prada",
+    "line": "Candy",
+    "imageUrl": "/images/perfumes/prada-candy.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Doce",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta âmbar doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes âmbar e doce.",
+    "summary": "Candy, de Prada, apresenta construção âmbar doce voltada ao público feminino. Abre com Caramelo e Almíscar, evolui com Benjoim e firma base de Caramelo e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Caramelo",
+        "Almíscar",
+        "Benjoim"
+      ],
+      "coracao": [
+        "Benjoim"
+      ],
+      "fundo": [
+        "Caramelo",
+        "Almíscar",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Candy (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Candy comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Amber Oud Gold 999.9 Dubai",
+          "brand": "Al Haramain",
+          "similarityLabel": "Proposta âmbar e doce semelhante (85%)",
+          "priceRange": "R$ 429 a R$ 559 (ref. BR)",
+          "searchQuery": "Al Haramain Amber Oud Gold 999.9 Dubai comprar",
+          "description": "Compartilha notas de Caramelo, Almíscar na proposta frutado âmbar doce (Extrait (20 a 30%)).",
+          "linkedPerfumeId": "al-haramain-amber-oud-gold-999"
+        },
+        {
+          "name": "In the Stars Fine Fragrance Mist",
+          "brand": "Bath & Body Works",
+          "similarityLabel": "Proposta âmbar e doce semelhante (86%)",
+          "priceRange": "R$ 110 a R$ 159 (ref. BR)",
+          "searchQuery": "Bath & Body Works In the Stars Fine Fragrance Mist comprar",
+          "description": "Compartilha notas de Almíscar na proposta oriental amadeirado âmbar tangelo (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "bbw-in-the-stars"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Supremacy Purple",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Afnan Supremacy Purple comprar",
+          "description": "Compartilha notas de Almíscar na proposta frutado âmbar almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-supremacy-purple"
+        },
+        {
+          "name": "Eclaire Eau de Parfum",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Eclaire Eau de Parfum comprar",
+          "description": "Compartilha notas de Caramelo, Almíscar na proposta oriental baunilha caramelo leite (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-eclaire"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-candy-florale",
+    "name": "Candy Florale",
+    "brand": "Prada",
+    "line": "Candy",
+    "imageUrl": "/images/perfumes/prada-candy-florale.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Doce",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta âmbar doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes âmbar e doce.",
+    "summary": "Candy Florale, de Prada, apresenta construção âmbar doce voltada ao público feminino. Abre com Caramelo e Almíscar, evolui com Almíscar Branco e Benjoim e firma base de Almíscar e Almíscar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Caramelo",
+        "Almíscar",
+        "Almíscar Branco"
+      ],
+      "coracao": [
+        "Almíscar Branco",
+        "Benjoim"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Almíscar Branco",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Candy Florale (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Candy Florale comprar",
+        "note": "Versão EDT de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Amber Oud Gold 999.9 Dubai",
+          "brand": "Al Haramain",
+          "similarityLabel": "Proposta âmbar e doce semelhante (85%)",
+          "priceRange": "R$ 429 a R$ 559 (ref. BR)",
+          "searchQuery": "Al Haramain Amber Oud Gold 999.9 Dubai comprar",
+          "description": "Compartilha notas de Caramelo, Almíscar na proposta frutado âmbar doce (Extrait (20 a 30%)).",
+          "linkedPerfumeId": "al-haramain-amber-oud-gold-999"
+        },
+        {
+          "name": "In the Stars Fine Fragrance Mist",
+          "brand": "Bath & Body Works",
+          "similarityLabel": "Proposta âmbar e doce semelhante (86%)",
+          "priceRange": "R$ 110 a R$ 159 (ref. BR)",
+          "searchQuery": "Bath & Body Works In the Stars Fine Fragrance Mist comprar",
+          "description": "Compartilha notas de Almíscar na proposta oriental amadeirado âmbar tangelo (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "bbw-in-the-stars"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Supremacy Purple",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Afnan Supremacy Purple comprar",
+          "description": "Compartilha notas de Almíscar na proposta frutado âmbar almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-supremacy-purple"
+        },
+        {
+          "name": "Eclaire Eau de Parfum",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 239 a R$ 319 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Eclaire Eau de Parfum comprar",
+          "description": "Compartilha notas de Caramelo, Almíscar na proposta oriental baunilha caramelo leite (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-eclaire"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-candy-gloss",
+    "name": "Candy Gloss",
+    "brand": "Prada",
+    "line": "Candy",
+    "imageUrl": "/images/perfumes/prada-candy-gloss.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes baunilha e cítrico.",
+    "summary": "Candy Gloss, de Prada, apresenta construção baunilha cítrico voltada ao público feminino. Abre com Laranja e Cereja, evolui com Flor de Laranjeira e Baunilha e firma base de Baunilha e Amêndoa.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Cereja",
+        "Flor de Laranjeira"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Baunilha",
+        "Amêndoa"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Amêndoa",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Candy Gloss (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Candy Gloss comprar",
+        "note": "Versão EDT de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Love Story Eau Sensuelle",
+          "brand": "Chloé",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (85%)",
+          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
+          "searchQuery": "Chloé Love Story Eau Sensuelle comprar",
+          "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-love-story-eau-sensuelle"
+        },
+        {
+          "name": "Dot",
+          "brand": "Marc Jacobs",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (84%)",
+          "priceRange": "R$ 300 a R$ 400 (ref. BR)",
+          "searchQuery": "Marc Jacobs Dot comprar",
+          "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "marc-jacobs-dot"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Devon",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Devon comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-devon"
+        },
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Laranja, Baunilha, Almíscar na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-candy-kiss",
+    "name": "Candy Kiss",
+    "brand": "Prada",
+    "line": "Candy",
+    "imageUrl": "/images/perfumes/prada-candy-kiss.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e baunilha.",
+    "summary": "Candy Kiss, de Prada, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Laranja e Flor de Laranjeira, evolui com Baunilha e Oud e firma base de Baunilha e Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Flor de Laranjeira",
+        "Baunilha"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Oud",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Oud",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Candy Kiss (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Candy Kiss comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Armani My Way Le",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
+          "priceRange": "R$ 680 a R$ 900 (ref. BR)",
+          "searchQuery": "Giorgio Armani Armani My Way Le comprar",
+          "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "giorgio-armani-armani-my-way-le"
+        },
+        {
+          "name": "Aura",
+          "brand": "Mugler",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (74%)",
+          "priceRange": "R$ 460 a R$ 520 (ref. BR)",
+          "searchQuery": "Mugler Aura comprar",
+          "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-aura"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Mad Coco",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Mad Coco comprar",
+          "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mad-coco"
+        },
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-candy-l-eau",
+    "name": "Candy L'Eau",
+    "brand": "Prada",
+    "line": "Candy",
+    "imageUrl": "/images/perfumes/prada-candy-l-eau.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Cítrico",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta âmbar cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes âmbar e cítrico.",
+    "summary": "Candy L'Eau, de Prada, apresenta construção âmbar cítrico voltada ao público feminino. Abre com Caramelo e Almíscar, evolui com Almíscar Branco e Benjoim e firma base de Almíscar e Almíscar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Caramelo",
+        "Almíscar",
+        "Almíscar Branco"
+      ],
+      "coracao": [
+        "Almíscar Branco",
+        "Benjoim"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Almíscar Branco",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Candy L'Eau (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 590 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Candy L'Eau comprar",
+        "note": "Versão EDT de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Venus de Milo French Avenue",
+          "brand": "French Avenue",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (80%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "French Avenue Venus de Milo French Avenue comprar",
+          "description": "Compartilha notas de Caramelo, Almíscar, Benjoim na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "french-avenue-venus-de-milo-french-avenue"
+        },
+        {
+          "name": "Poppy Citrine Blossom",
+          "brand": "Coach",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (85%)",
+          "priceRange": "R$ 350 a R$ 410 (ref. BR)",
+          "searchQuery": "Coach Poppy Citrine Blossom comprar",
+          "description": "Compartilha notas de Almíscar, Benjoim na proposta âmbar cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "coach-poppy-citrine-blossom"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Almíscar, Benjoim na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "Always On The Way",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Always On The Way comprar",
+          "description": "Compartilha notas de Almíscar na proposta floral branco doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-always-on-the-way"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-candy-night",
+    "name": "Candy Night",
+    "brand": "Prada",
+    "line": "Candy",
+    "imageUrl": "/images/perfumes/prada-candy-night.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes baunilha e cítrico.",
+    "summary": "Candy Night, de Prada, apresenta construção baunilha cítrico voltada ao público feminino. Abre com Laranja e Baunilha, evolui com Caramelo e Chocolate e firma base de Cacau e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Baunilha",
+        "Caramelo"
+      ],
+      "coracao": [
+        "Caramelo",
+        "Chocolate",
+        "Cacau"
+      ],
+      "fundo": [
+        "Cacau",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Candy Night (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Candy Night comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Casamorati Lira",
+          "brand": "Xerjoff",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (74%)",
+          "priceRange": "R$ 1.690 a R$ 2.290 (ref. BR)",
+          "searchQuery": "Xerjoff Casamorati Lira comprar",
+          "description": "Compartilha notas de Laranja, Baunilha, Caramelo na proposta oriental floral baunilha caramelo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-casamorati-lira"
+        },
+        {
+          "name": "Aqua Universalis Cologne Forte",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Proposta cítrico e doce semelhante (77%)",
+          "priceRange": "R$ 1.450 a R$ 1.620 (ref. BR)",
+          "searchQuery": "Maison Francis Kurkdjian Aqua Universalis Cologne Forte comprar",
+          "description": "Compartilha notas de Laranja, Almíscar na proposta cítrico doce (EDC (3 a 6%)).",
+          "linkedPerfumeId": "maison-francis-kurkdjian-aqua-universalis-cologne-forte"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Devon",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Devon comprar",
+          "description": "Compartilha notas de Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-devon"
+        },
+        {
+          "name": "XV (Erba Pura)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XV (Erba Pura) comprar",
+          "description": "Compartilha notas de Laranja, Baunilha, Almíscar na proposta oriental frutado almíscar baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xv-erba-pura"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-candy-sugar-pop",
+    "name": "Candy Sugar Pop",
+    "brand": "Prada",
+    "line": "Candy",
+    "imageUrl": "/images/perfumes/prada-candy-sugar-pop.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes baunilha e cítrico.",
+    "summary": "Candy Sugar Pop, de Prada, apresenta construção baunilha cítrico voltada ao público feminino. Abre com Maçã e Citruses, evolui com Pêssego e Floral Notes e firma base de Caramelo e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã",
+        "Citruses",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Pêssego",
+        "Floral Notes"
+      ],
+      "fundo": [
+        "Caramelo",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Candy Sugar Pop (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Candy Sugar Pop comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Spot Celebration For Her",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (97%)",
+          "priceRange": "R$ 150 a R$ 185 (ref. BR)",
+          "searchQuery": "Hinode Spot Celebration For Her comprar",
+          "description": "Compartilha notas de Maçã, Bergamota, Pêssego na proposta cítrico baunilha (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-spot-celebration-for-her"
+        },
+        {
+          "name": "Rebeca Abravanel Reale",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Rebeca Abravanel Reale comprar",
+          "description": "Compartilha notas de Maçã, Bergamota, Baunilha na proposta floral branco baunilha (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-rebeca-abravanel-reale"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Forbidden Sugar Emir Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
+          "description": "Compartilha notas de Pêssego, Caramelo, Baunilha na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
+        },
+        {
+          "name": "SCARPOPPY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala SCARPOPPY comprar",
+          "description": "Compartilha notas de Maçã, Bergamota, Baunilha na proposta floral branco baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-scarpoppy"
+        }
+      ]
+    }
+  },
+  {
     "id": "prada-kiss-collection-prada-candy-l-eau-kiss",
     "name": "Kiss Collection  Candy L'Eau Kiss",
     "brand": "Prada",
@@ -121,6 +1369,1006 @@
           "searchQuery": "Nuancielo Dolce Bianco comprar",
           "description": "Compartilha notas de Caramelo, Almíscar (Musk) na proposta oriental baunilha lactônico (EDP (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-dolce-bianco"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-prada-candy-sugar-pop",
+    "name": "Prada Candy Sugar Pop",
+    "brand": "Prada",
+    "line": "Candy",
+    "imageUrl": "/images/perfumes/prada-prada-candy-sugar-pop.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "80ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Gourmand",
+    "perfumer": "Daniela Andrier",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco tricolor pastel rosa, creme e azul com topo dourado",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#F5C2D1",
+    "bottleAccentHex": "#62C2D4",
+    "bottleMeaning": "Frasco original de Prada alinhado à assinatura floral frutado gourmand.",
+    "summary": "Releitura leve e frutada de Candy com pêssego branco, maçã vermelha, frutas cítricas verdes e baunilha caramelizada sutil.",
+    "occasions": [
+      "Dia a dia",
+      "Primavera",
+      "Verão",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 80,
+      "verao": 70,
+      "outono": 76,
+      "dia": 80,
+      "noite": 80
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 90
+      },
+      {
+        "name": "doce",
+        "pct": 86
+      },
+      {
+        "name": "baunilha",
+        "pct": 82
+      },
+      {
+        "name": "cítrico",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã Vermelha",
+        "Cítricos",
+        "Bergamota",
+        "Petitgrain"
+      ],
+      "coracao": [
+        "Pêssego Branco",
+        "Notas Florais"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Caramelo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Prada Candy Sugar Pop (80ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 560 a R$ 740 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Prada Prada Candy Sugar Pop comprar",
+        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Jardin Exclusif",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade frutado e doce (97%)",
+          "priceRange": "R$ 850 a R$ 1.150 (ref. BR)",
+          "searchQuery": "Mancera Jardin Exclusif comprar",
+          "description": "Compartilha notas de Maçã Vermelha, Pêssego Branco, Baunilha na proposta floral frutado caramelo pêssego (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-jardin-exclusif"
+        },
+        {
+          "name": "Rebeca Abravanel Reale",
+          "brand": "Jequiti",
+          "similarityLabel": "Proposta frutado e doce semelhante (87%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Rebeca Abravanel Reale comprar",
+          "description": "Compartilha notas de Maçã Vermelha, Bergamota, Baunilha na proposta floral branco baunilha (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-rebeca-abravanel-reale"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fruits and Flowers",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 149 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Fruits and Flowers comprar",
+          "description": "Compartilha notas de Maçã Vermelha, Pêssego Branco, Baunilha na proposta floral frutado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-fruits-and-flowers"
+        },
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-infusion-d-homme",
+    "name": "Infusion D'Homme",
+    "brand": "Prada",
+    "line": "Infusion",
+    "imageUrl": "/images/perfumes/prada-infusion-d-homme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e âmbar.",
+    "summary": "Infusion D'Homme, de Prada, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Néroli e Íris, evolui com Cedro e Vetiver e firma base de Notas Amadeiradas e Benjoim.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Néroli",
+        "Íris",
+        "Cedro"
+      ],
+      "coracao": [
+        "Cedro",
+        "Vetiver",
+        "Notas Amadeiradas"
+      ],
+      "fundo": [
+        "Notas Amadeiradas",
+        "Benjoim",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Infusion D'Homme (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 240 a R$ 320 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Infusion D'Homme comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "The Inimitable William",
+          "brand": "Penhaligon's",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (93%)",
+          "priceRange": "R$ 1.400 a R$ 1.820 (ref. BR)",
+          "searchQuery": "Penhaligon's The Inimitable William comprar",
+          "description": "Compartilha notas de Cedro, Vetiver, Incenso na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "penhaligon-s-the-inimitable-william"
+        },
+        {
+          "name": "Buongiorno Al Bacio",
+          "brand": "Acqua di Parma",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (85%)",
+          "priceRange": "R$ 1.170 a R$ 1.520 (ref. BR)",
+          "searchQuery": "Acqua di Parma Buongiorno Al Bacio comprar",
+          "description": "Compartilha notas de Néroli, Cedro, Incenso na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "acqua-di-parma-buongiorno-al-bacio"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Néroli, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-infusion-d-iris",
+    "name": "Infusion D'Iris",
+    "brand": "Prada",
+    "line": "Infusion",
+    "imageUrl": "/images/perfumes/prada-infusion-d-iris.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e âmbar.",
+    "summary": "Infusion D'Iris, de Prada, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Laranja e Mandarina, evolui com Flor de Laranjeira e Íris e firma base de Vetiver e Benjoim.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Mandarina",
+        "Flor de Laranjeira"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Íris",
+        "Cedro"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Benjoim",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Infusion D'Iris (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Infusion D'Iris comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Amyris Femme",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (91%)",
+          "priceRange": "R$ 1.520 a R$ 1.970 (ref. BR)",
+          "searchQuery": "Maison Francis Kurkdjian Amyris Femme comprar",
+          "description": "Compartilha notas de Laranja, Íris, Vetiver na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-francis-kurkdjian-amyris-femme"
+        },
+        {
+          "name": "Porto Bello",
+          "brand": "Le Couvent Maison de Parfum",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (80%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Le Couvent Maison de Parfum Porto Bello comprar",
+          "description": "Compartilha notas de Laranja, Benjoim, Incenso na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "le-couvent-maison-de-parfum-porto-bello"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Cedro, Benjoim na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "The Lions Club Valer",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 270 a R$ 360 (ref. BR)",
+          "searchQuery": "Armaf The Lions Club Valer comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Incenso na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-the-lions-club-valer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-infusion-de-fleur-d-oranger",
+    "name": "Infusion de Fleur D Oranger",
+    "brand": "Prada",
+    "line": "Infusion",
+    "imageUrl": "/images/perfumes/prada-infusion-de-fleur-d-oranger.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Floral branco",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta cítrico floral branco",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes cítrico e floral branco.",
+    "summary": "Infusion de Fleur D Oranger, de Prada, apresenta construção cítrico floral branco voltada ao público feminino. Abre com Laranja e Néroli, evolui com Rosa e Jasmim e firma base de Jasmim e Flor de Laranjeira.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "amadeirado",
+        "pct": 72
+      },
+      {
+        "name": "fresco",
+        "pct": 65
+      },
+      {
+        "name": "especiado",
+        "pct": 58
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Néroli",
+        "Rosa"
+      ],
+      "coracao": [
+        "Rosa",
+        "Jasmim",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Jasmim",
+        "Flor de Laranjeira",
+        "Tuberosa"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Infusion de Fleur D Oranger (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 460 a R$ 610 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Infusion de Fleur D Oranger comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Twilly d’",
+          "brand": "Hermès",
+          "similarityLabel": "Alta afinidade cítrico e floral branco (97%)",
+          "priceRange": "R$ 580 a R$ 940 (ref. BR)",
+          "searchQuery": "Hermes Twilly d’ comprar",
+          "description": "Compartilha notas de Laranja, Jasmim, Flor de Laranjeira na proposta floral (EDT (8 a 14%)).",
+          "linkedPerfumeId": "hermes-twilly-dhermes"
+        },
+        {
+          "name": "N°5 L'Eau Eau de Toilette",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta cítrico e floral branco semelhante (86%)",
+          "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
+          "searchQuery": "Chanel N°5 L'Eau Eau de Toilette comprar",
+          "description": "Compartilha notas de Laranja, Néroli, Rosa na proposta floral aldeídico cristalino (EDT (8 a 14%)).",
+          "linkedPerfumeId": "chanel-n5-leau-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Laranja, Rosa, Jasmim na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        },
+        {
+          "name": "Selline",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Selline comprar",
+          "description": "Compartilha notas de Laranja, Rosa, Jasmim na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-selline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-l-eau-ambree",
+    "name": "L'Eau Ambree",
+    "brand": "Prada",
+    "line": "L'Eau",
+    "imageUrl": "/images/perfumes/prada-l-eau-ambree.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e baunilha.",
+    "summary": "L'Eau Ambree, de Prada, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Limão Siciliano e Rosa, evolui com Rosa de Maio e Baunilha e firma base de Baunilha e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Rosa",
+        "Rosa de Maio"
+      ],
+      "coracao": [
+        "Rosa de Maio",
+        "Baunilha",
+        "Patchouli"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Patchouli",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada L'Eau Ambree (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada L'Eau Ambree comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Absolue",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (90%)",
+          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
+          "searchQuery": "Chloé Absolue comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-absolue"
+        },
+        {
+          "name": "Nina Le",
+          "brand": "Nina Ricci",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 420 a R$ 560 (ref. BR)",
+          "searchQuery": "Nina Ricci Nina Le comprar",
+          "description": "Compartilha notas de Limão Siciliano, Rosa, Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "nina-ricci-nina-le"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        },
+        {
+          "name": "Shanse",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
+          "searchQuery": "Par Fun Shanse comprar",
+          "description": "Compartilha notas de Limão Siciliano, Rosa, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-shanse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-l-homme",
+    "name": "L'Homme",
+    "brand": "Prada",
+    "line": "L'Homme",
+    "imageUrl": "/images/perfumes/prada-l-homme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e âmbar.",
+    "summary": "L'Homme, de Prada, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Néroli e Gerânio, evolui com Íris e Patchouli e firma base de Íris e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Néroli",
+        "Gerânio",
+        "Íris"
+      ],
+      "coracao": [
+        "Íris",
+        "Patchouli",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Íris",
+        "Patchouli",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada L'Homme (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada L'Homme comprar",
+        "note": "Versão EDT de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Ralph's Club Elixir",
+          "brand": "Ralph Lauren",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Ralph Lauren Ralph's Club Elixir comprar",
+          "description": "Compartilha notas de Gerânio, Íris, Patchouli na proposta amadeirado âmbar couro (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "ralph-lauren-ralph-s-club-elixir"
+        },
+        {
+          "name": "La Yuqawam Tobacco Blaze",
+          "brand": "Rasasi",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (81%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Rasasi La Yuqawam Tobacco Blaze comprar",
+          "description": "Compartilha notas de Néroli, Patchouli, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-la-yuqawam-tobacco-blaze"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Néroli, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        },
+        {
+          "name": "MOJAV",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala MOJAV comprar",
+          "description": "Compartilha notas de Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-mojav"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-l-homme-intense",
+    "name": "L'Homme Intense",
+    "brand": "Prada",
+    "line": "L'Homme",
+    "imageUrl": "/images/perfumes/prada-l-homme-intense.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e baunilha.",
+    "summary": "L'Homme Intense, de Prada, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Íris e Fava Tonka, evolui com Patchouli e Âmbar e firma base de Patchouli e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Íris",
+        "Fava Tonka",
+        "Patchouli"
+      ],
+      "coracao": [
+        "Patchouli",
+        "Âmbar",
+        "Couro"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Âmbar",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada L'Homme Intense (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 630 a R$ 830 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada L'Homme Intense comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Signature Night",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 260 (ref. BR)",
+          "searchQuery": "Armaf Signature Night comprar",
+          "description": "Compartilha notas de Íris, Fava Tonka, Couro na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-signature-night"
+        },
+        {
+          "name": "Deseo",
+          "brand": "Jennifer Lopez",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (90%)",
+          "priceRange": "R$ 170 a R$ 230 (ref. BR)",
+          "searchQuery": "Jennifer Lopez Deseo comprar",
+          "description": "Compartilha notas de Íris, Patchouli, Âmbar na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "jennifer-lopez-deseo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Perfume Nº LVIII",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
+          "description": "Compartilha notas de Fava Tonka, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
+        },
+        {
+          "name": "Sport Alura",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Sport Alura comprar",
+          "description": "Compartilha notas de Fava Tonka, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-sport-alura"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-l-homme-l-eau",
+    "name": "L'Homme L'Eau",
+    "brand": "Prada",
+    "line": "L'Homme",
+    "imageUrl": "/images/perfumes/prada-l-homme-l-eau.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e âmbar.",
+    "summary": "L'Homme L'Eau, de Prada, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Néroli e Gengibre, evolui com Íris e Âmbar e firma base de Powdery Notes e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Néroli",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Íris",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Powdery Notes",
+        "Sândalo",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada L'Homme L'Eau (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 570 a R$ 750 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada L'Homme L'Eau comprar",
+        "note": "Versão EDT de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "La Yuqawam Tobacco Blaze",
+          "brand": "Rasasi",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Rasasi La Yuqawam Tobacco Blaze comprar",
+          "description": "Compartilha notas de Néroli, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-la-yuqawam-tobacco-blaze"
+        },
+        {
+          "name": "D&G The One Baroque Collector's Edition",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana D&G The One Baroque Collector's Edition comprar",
+          "description": "Compartilha notas de Néroli, Gengibre, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dolce-gabbana-d-g-the-one-baroque-collector-s-edition"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XLVII (Baccarat Rouge)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLVII (Baccarat Rouge) comprar",
+          "description": "Compartilha notas de Âmbar, Cedro na proposta âmbar floral amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xlvii-baccarat-rouge"
+        },
+        {
+          "name": "MOJAV",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala MOJAV comprar",
+          "description": "Compartilha notas de Âmbar, Sândalo, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-mojav"
         }
       ]
     }
@@ -376,6 +2624,246 @@
           "searchQuery": "Al Wataniah Kayaan Classic comprar",
           "description": "Compartilha notas de Íris, Sândalo na proposta amadeirado floral íris (EDP (15 a 20%)).",
           "linkedPerfumeId": "al-wataniah-kayaan-classic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-prada-l-homme-l-eau",
+    "name": "Prada L'Homme L'Eau",
+    "brand": "Prada",
+    "line": "L'Homme",
+    "imageUrl": "/images/perfumes/prada-prada-l-homme-l-eau.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Chipre",
+    "perfumer": "Daniela Andrier",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco azul-gelo translúcido revestido com Saffiano azul claro",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#B8D2E3",
+    "bottleAccentHex": "#D4DCE0",
+    "bottleMeaning": "Frasco original de Prada alinhado à assinatura amadeirado chipre.",
+    "summary": "Versão mais arejada e fresca de Prada L'Homme com néroli, gengibre, íris atalcada limpa e cedro macio para dias quentes e escritório.",
+    "occasions": [
+      "Trabalho",
+      "Dia a dia",
+      "Verão",
+      "Primavera"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 80,
+      "verao": 70,
+      "outono": 76,
+      "dia": 80,
+      "noite": 80
+    },
+    "accords": [
+      {
+        "name": "atalcado",
+        "pct": 92
+      },
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Néroli",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Íris",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Notas Atalcadas",
+        "Cedro",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Prada L'Homme L'Eau (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Prada Prada L'Homme L'Eau comprar",
+        "note": "Versão oficial EDT comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Raghba For Men",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Proposta atalcado e cítrico semelhante (74%)",
+          "priceRange": "R$ 210 a R$ 360 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Raghba For Men comprar",
+          "description": "Compartilha notas de Íris, Âmbar, Cedro na proposta oriental fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-raghba-for-men"
+        },
+        {
+          "name": "Bergamota & Flor de Laranjeira",
+          "brand": "Granado",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (75%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Granado Bergamota & Flor de Laranjeira comprar",
+          "description": "Compartilha notas de Cedro, Sândalo na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "granado-bergamota-flor-de-laranjeira"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Azza Code",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Azza Code comprar",
+          "description": "Compartilha notas de Íris, Cedro na proposta aromático amadeirado íris (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-code"
+        },
+        {
+          "name": "Flor de Maio",
+          "brand": "Phebo",
+          "similarityLabel": "Alternativa acessível (92% afim)",
+          "priceRange": "R$ 110 a R$ 270 (ref. BR)",
+          "searchQuery": "Phebo Flor de Maio comprar",
+          "description": "Compartilha notas de Âmbar, Cedro na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "phebo-flor-de-maio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-la-femme-l-eau",
+    "name": "La Femme L'Eau",
+    "brand": "Prada",
+    "line": "La",
+    "imageUrl": "/images/perfumes/prada-la-femme-l-eau.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e cítrico.",
+    "summary": "La Femme L'Eau, de Prada, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Mandarina e Frangipani, evolui com Tuberosa e Ylang-Ylang e firma base de Ylang-Ylang e Tuberosa.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Frangipani"
+      ],
+      "coracao": [
+        "Tuberosa",
+        "Ylang-Ylang"
+      ],
+      "fundo": [
+        "Ylang-Ylang",
+        "Tuberosa",
+        "Notas Amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada La Femme L'Eau (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada La Femme L'Eau comprar",
+        "note": "Versão EDT de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Fleurissimo",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (90%)",
+          "priceRange": "R$ 1.550 a R$ 1.820 (ref. BR)",
+          "searchQuery": "Creed Fleurissimo comprar",
+          "description": "Compartilha notas de Mandarina, Tuberosa, Ylang-Ylang na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-fleurissimo"
+        },
+        {
+          "name": "Luxe Rush",
+          "brand": "Paris Hilton",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 190 a R$ 260 (ref. BR)",
+          "searchQuery": "Paris Hilton Luxe Rush comprar",
+          "description": "Compartilha notas de Frangipani, Tuberosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-hilton-luxe-rush"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Branco Pat",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Branco Pat comprar",
+          "description": "Compartilha notas de Notas Amadeiradas na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-branco-pat"
+        },
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Mandarina, Ylang-Ylang na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
         }
       ]
     }
@@ -1162,6 +3650,1007 @@
     }
   },
   {
+    "id": "prada-infusion-de-vanille",
+    "name": "Infusion de Vanille",
+    "brand": "Prada",
+    "line": "Les Infusions",
+    "imageUrl": "/images/perfumes/prada-infusion-de-vanille.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Oriental Amadeirado",
+    "perfumer": "Daniela Andrier",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "7h a 9h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco arquitetônico em vidro âmbar claro com tampa Saffiano marrom",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#D4B895",
+    "bottleAccentHex": "#7A5230",
+    "bottleMeaning": "Frasco original de Prada alinhado à assinatura oriental amadeirado.",
+    "summary": "Baunilha seca, defumada e minimalista combinada com bergamota fresca, néroli, sementes de angélica e sândalo elegante.",
+    "occasions": [
+      "Outono",
+      "Inverno",
+      "Trabalho",
+      "Dia a dia"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 80,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 94
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Baunilha Defumada"
+      ],
+      "coracao": [
+        "Néroli",
+        "Angélica"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Infusion de Vanille (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 890 a R$ 1180 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Prada Infusion de Vanille comprar",
+        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Enigmático",
+          "brand": "LAB 8",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (91%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Enigmatico comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha Defumada, Sândalo na proposta oriental amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-enigmatico"
+        },
+        {
+          "name": "Fava Tonka",
+          "brand": "Phebo",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (72%)",
+          "priceRange": "R$ 110 a R$ 270 (ref. BR)",
+          "searchQuery": "Phebo Fava Tonka comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha Defumada, Sândalo na proposta oriental (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "phebo-fava-tonka"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXV (Chloe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha Defumada, Sândalo na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
+        },
+        {
+          "name": "Lussac",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 105 a R$ 159",
+          "searchQuery": "Thera Cosmeticos Lussac comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha Defumada, Sândalo na proposta oriental amadeirado cítrico (EDP (15 a 18%)).",
+          "linkedPerfumeId": "thera-lussac"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-infusion-de-ylang",
+    "name": "Infusion de Ylang",
+    "brand": "Prada",
+    "line": "Les Infusions",
+    "imageUrl": "/images/perfumes/prada-infusion-de-ylang.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Solar",
+    "perfumer": "Daniela Andrier",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco geométrico amarelo translúcido com tampa amarela Saffiano",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E8CF6B",
+    "bottleAccentHex": "#D4B53D",
+    "bottleMeaning": "Frasco original de Prada alinhado à assinatura floral solar.",
+    "summary": "Floral solar translúcido centrado em ylang-ylang luminoso suavizado por cardamomo especiado, bergamota e sândalo.",
+    "occasions": [
+      "Primavera",
+      "Verão",
+      "Dia a dia",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 80,
+      "verao": 70,
+      "outono": 76,
+      "dia": 80,
+      "noite": 80
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 94
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "cítrico",
+        "pct": 76
+      },
+      {
+        "name": "amadeirado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Ylang-Ylang"
+      ],
+      "fundo": [
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Infusion de Ylang (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 890 a R$ 1180 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Prada Infusion de Ylang comprar",
+        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Alien Eau Extraordinaire",
+          "brand": "Mugler",
+          "similarityLabel": "Alta afinidade floral branco e especiado (91%)",
+          "priceRange": "R$ 520 a R$ 840 (ref. BR)",
+          "searchQuery": "Mugler Alien Eau Extraordinaire comprar",
+          "description": "Compartilha notas de Bergamota, Ylang-Ylang, Sândalo na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-alien-eau-extraordinaire"
+        },
+        {
+          "name": "Far Away Infinity Intense",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade floral branco e especiado (92%)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Infinity Intense comprar",
+          "description": "Compartilha notas de Bergamota, Sândalo na proposta floral amadeirado almiscarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-far-away-infinity-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CIV (Alien)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CIV (Alien) comprar",
+          "description": "Compartilha notas de Bergamota, Cardamomo, Sândalo na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-civ-alien"
+        },
+        {
+          "name": "N031",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N031 comprar",
+          "description": "Compartilha notas de Bergamota, Ylang-Ylang na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n031"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-love-glam-love",
+    "name": "Love Glam Love",
+    "brand": "Prada",
+    "line": "Love",
+    "imageUrl": "/images/perfumes/prada-love-glam-love.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e baunilha.",
+    "summary": "Love Glam Love, de Prada, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Laranja e Pimenta Rosa, evolui com Pimenta e Jasmim e firma base de Café e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Pimenta Rosa",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Jasmim",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Café",
+        "Cedro",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Love Glam Love (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Love Glam Love comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Musc Nude",
+          "brand": "Narciso Rodriguez",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "searchQuery": "Narciso Rodriguez Musc Nude comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Jasmim, Flor de Laranjeira na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "narciso-rodriguez-musc-nude"
+        },
+        {
+          "name": "Elegance |Inspiração Olfativa Idôle",
+          "brand": "Sacratu",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Sacratu Elegance |Inspiração Olfativa Idôle comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Jasmim, Cedro na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-elegance-inspiracao-olfativa-idole"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Jasmim, Flor de Laranjeira na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "La Folie",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
+          "searchQuery": "Par Fun La Folie comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Jasmim, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-la-folie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-luna-rossa-eau-sport",
+    "name": "Luna Rossa Eau Sport",
+    "brand": "Prada",
+    "line": "Luna",
+    "imageUrl": "/images/perfumes/prada-luna-rossa-eau-sport.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Cítrico Especiado",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta cítrico especiado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes cítrico e especiado.",
+    "summary": "Luna Rossa Eau Sport, de Prada, apresenta construção cítrico especiado voltada ao público masculino. Abre com Bergamota e Gengibre, evolui com Lavanda e firma base de Bergamota e Gengibre.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Gengibre",
+        "Lavanda"
+      ],
+      "coracao": [
+        "Lavanda"
+      ],
+      "fundo": [
+        "Bergamota",
+        "Gengibre",
+        "Lavanda"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Luna Rossa Eau Sport (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Luna Rossa Eau Sport comprar",
+        "note": "Versão EDT de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "La Nuit de L'Homme Bleu Électrique",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (82%)",
+          "priceRange": "R$ 720 a R$ 940 (ref. BR)",
+          "searchQuery": "Yves Saint Laurent La Nuit de L'Homme Bleu Electrique comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Lavanda na proposta aromático especiado elétrico (EDT (8 a 14%)).",
+          "linkedPerfumeId": "ysl-la-nuit-bleu-electrique"
+        },
+        {
+          "name": "Club de Nuit Urban Man Armaf",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (80%)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Urban Man Armaf comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Lavanda na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-urban-man-armaf"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Wild",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Nuancielo Wild comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda na proposta aromático ambarado (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-wild"
+        },
+        {
+          "name": "TORINI",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Ohana Kameala TORINI comprar",
+          "description": "Compartilha notas de Lavanda na proposta amadeirado cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-torini"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-luna-rossa-extreme",
+    "name": "Luna Rossa Extreme",
+    "brand": "Prada",
+    "line": "Luna",
+    "imageUrl": "/images/perfumes/prada-luna-rossa-extreme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes baunilha e âmbar.",
+    "summary": "Luna Rossa Extreme, de Prada, apresenta construção baunilha âmbar voltada ao público masculino. Abre com Bergamota e Pimenta Preta, evolui com Pimenta e Bagas de Zimbro e firma base de Baunilha e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Pimenta Preta",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Bagas de Zimbro",
+        "Zimbro"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Luna Rossa Extreme (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 620 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Luna Rossa Extreme comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Maison Alhambra Salvo",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 140 a R$ 200 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Maison Alhambra Salvo comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-maison-alhambra-salvo"
+        },
+        {
+          "name": "Musc Ravageur",
+          "brand": "Frederic Malle",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 1.520 a R$ 1.980 (ref. BR)",
+          "searchQuery": "Frederic Malle Musc Ravageur comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "frederic-malle-musc-ravageur"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Sole Blanc",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Sole Blanc comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta, Âmbar na proposta âmbar baunilha (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-sole-blanc"
+        },
+        {
+          "name": "Winsome L'Exclusif",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Maison Alhambra Winsome L'Exclusif comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Preta, Pimenta na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-winsome-l-exclusif"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-luna-rossa-ocean",
+    "name": "Luna Rossa Ocean",
+    "brand": "Prada",
+    "line": "Luna",
+    "imageUrl": "/images/perfumes/prada-luna-rossa-ocean.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e baunilha.",
+    "summary": "Luna Rossa Ocean, de Prada, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Toranja e Baunilha, evolui com Notas Amadeiradas e Incenso e firma base de Baunilha e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Baunilha",
+        "Notas Amadeiradas"
+      ],
+      "coracao": [
+        "Notas Amadeiradas",
+        "Incenso"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Luna Rossa Ocean (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Luna Rossa Ocean comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Pour Homme",
+          "brand": "Lalique",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "searchQuery": "Lalique Pour Homme comprar",
+          "description": "Compartilha notas de Toranja, Baunilha, Âmbar na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lalique-pour-homme"
+        },
+        {
+          "name": "Black",
+          "brand": "Aramis",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "searchQuery": "Aramis Black comprar",
+          "description": "Compartilha notas de Toranja, Notas Amadeiradas, Incenso na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "aramis-black"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        },
+        {
+          "name": "Winsome L'Exclusif",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Maison Alhambra Winsome L'Exclusif comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-winsome-l-exclusif"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-luna-rossa-ocean-le",
+    "name": "Luna Rossa Ocean Le",
+    "brand": "Prada",
+    "line": "Luna",
+    "imageUrl": "/images/perfumes/prada-luna-rossa-ocean-le.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Âmbar Cítrico",
+    "perfumer": "Equipe Prada",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta âmbar cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes âmbar e cítrico.",
+    "summary": "Luna Rossa Ocean Le, de Prada, apresenta construção âmbar cítrico voltada ao público masculino. Abre com Limão Siciliano e Açafrão, evolui com Âmbar e firma base de Âmbar e Oak.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aquático",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Açafrão",
+        "Âmbar"
+      ],
+      "coracao": [
+        "Âmbar"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Oak"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Luna Rossa Ocean Le (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 630 a R$ 840 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Luna Rossa Ocean Le comprar",
+        "note": "Versão Parfum de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "for Him",
+          "brand": "Kenneth Cole",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (83%)",
+          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "searchQuery": "Kenneth Cole for Him comprar",
+          "description": "Compartilha notas de Limão Siciliano, Âmbar na proposta âmbar cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "kenneth-cole-for-him"
+        },
+        {
+          "name": "Blue",
+          "brand": "Cuba",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (84%)",
+          "priceRange": "R$ 90 a R$ 150 (ref. BR)",
+          "searchQuery": "Cuba Blue comprar",
+          "description": "Compartilha notas de Âmbar na proposta âmbar cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "cuba-blue"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Citrus Éclat",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Valentino Viegas Citrus Eclat comprar",
+          "description": "Compartilha notas de Âmbar na proposta cítrico frutado mandarina laranja (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-citrus-eclat"
+        },
+        {
+          "name": "Seoul 532-8 Sinsa Dong Gangnam-Gu EDT",
+          "brand": "Zara",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
+          "searchQuery": "Zara Seoul 532-8 Sinsa Dong Gangnam-Gu EDT comprar",
+          "description": "Compartilha notas de Âmbar na proposta aromático especiado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "zara-seoul-edt"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-luna-rossa-sport",
+    "name": "Luna Rossa Sport",
+    "brand": "Prada",
+    "line": "Luna",
+    "imageUrl": "/images/perfumes/prada-luna-rossa-sport.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e âmbar.",
+    "summary": "Luna Rossa Sport, de Prada, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Bergamota e Gengibre, evolui com Lavanda e Cedro e firma base de Lavanda e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Gengibre",
+        "Lavanda"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Cedro",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Lavanda",
+        "Cedro",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Luna Rossa Sport (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 620 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Luna Rossa Sport comprar",
+        "note": "Versão EDT de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Polo Red Intense",
+          "brand": "Ralph Lauren",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 360 a R$ 430 (ref. BR)",
+          "searchQuery": "Ralph Lauren Polo Red Intense comprar",
+          "description": "Compartilha notas de Gengibre, Lavanda, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ralph-lauren-polo-red-intense"
+        },
+        {
+          "name": "Apice",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Thera Cosméticos Apice comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cosmeticos-apice"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Lavanda na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        },
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Lavanda na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        }
+      ]
+    }
+  },
+  {
     "id": "prada-luna-rossa",
     "name": "Luna Rossa",
     "brand": "Prada",
@@ -1803,6 +5292,378 @@
     }
   },
   {
+    "id": "prada-milano-amande",
+    "name": "Milano Amande",
+    "brand": "Prada",
+    "line": "Milano",
+    "imageUrl": "/images/perfumes/prada-milano-amande.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Almiscarado",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta baunilha almiscarado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes baunilha e almiscarado.",
+    "summary": "Milano Amande, de Prada, apresenta construção baunilha almiscarado voltada ao público feminino. Abre com Heliotrópio e Fava Tonka, evolui com Amêndoa e Almíscar e firma base de Fava Tonka e Amêndoa.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "almiscarado",
+        "pct": 77
+      },
+      {
+        "name": "atalcado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Heliotrópio",
+        "Fava Tonka",
+        "Amêndoa"
+      ],
+      "coracao": [
+        "Amêndoa",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Amêndoa",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Milano Amande (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Milano Amande comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Granada",
+          "brand": "Memo Paris",
+          "similarityLabel": "Proposta baunilha e almiscarado semelhante (75%)",
+          "priceRange": "R$ 1.350 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Memo Paris Granada comprar",
+          "description": "Compartilha notas de Heliotrópio, Fava Tonka, Almíscar na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "memo-paris-granada"
+        },
+        {
+          "name": "Lolita Lempicka Le",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Proposta baunilha e almiscarado semelhante (76%)",
+          "priceRange": "R$ 400 a R$ 520 (ref. BR)",
+          "searchQuery": "Calvin Klein Lolita Lempicka Le comprar",
+          "description": "Compartilha notas de Fava Tonka, Almíscar na proposta baunilha floral branco (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "calvin-klein-lolita-lempicka-le"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "D'Hiver",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
+          "searchQuery": "Nuancielo D'Hiver comprar",
+          "description": "Compartilha notas de Amêndoa, Almíscar na proposta oriental baunilha amendoado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-dhiver"
+        },
+        {
+          "name": "Crazy Poison",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Crazy Poison comprar",
+          "description": "Compartilha notas de Amêndoa, Almíscar na proposta oriental baunilha amendoado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-crazy-poison"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-milano-rose",
+    "name": "Milano Rose",
+    "brand": "Prada",
+    "line": "Milano",
+    "imageUrl": "/images/perfumes/prada-milano-rose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Cítrico Doce",
+    "perfumer": "Equipe Prada",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta cítrico doce",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes cítrico e doce.",
+    "summary": "Milano Rose, de Prada, apresenta construção cítrico doce voltada ao público feminino. Abre com Mandarina e Pimenta, evolui com Hortelã e Chá e firma base de Rosa e Rosa Búlgara.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Pimenta",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Hortelã",
+        "Chá",
+        "Rosa"
+      ],
+      "fundo": [
+        "Rosa",
+        "Rosa Búlgara",
+        "Mel"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Milano Rose (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 650 a R$ 850 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Milano Rose comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Omnia",
+          "brand": "Bvlgari",
+          "similarityLabel": "Alta afinidade cítrico e doce (90%)",
+          "priceRange": "R$ 450 a R$ 510 (ref. BR)",
+          "searchQuery": "Bvlgari Omnia comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta, Chá na proposta cítrico doce (EDT (5 a 15%)).",
+          "linkedPerfumeId": "bvlgari-omnia"
+        },
+        {
+          "name": "Candy Land Marshmellow",
+          "brand": "Jequiti",
+          "similarityLabel": "Proposta cítrico e doce semelhante (83%)",
+          "priceRange": "R$ 35 a R$ 45 (ref. BR)",
+          "searchQuery": "Jequiti Candy Land Marshmellow comprar",
+          "description": "Compartilha notas de Mandarina, Rosa, Mel na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-candy-land-marshmellow"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "N031",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N031 comprar",
+          "description": "Compartilha notas de Mandarina, Rosa na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n031"
+        },
+        {
+          "name": "Bear bubble",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Bear bubble comprar",
+          "description": "Compartilha notas de Mel na proposta floral frutado chiclete rosa (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-bear-bubble"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-paradigme",
+    "name": "Paradigme",
+    "brand": "Prada",
+    "line": "Paradigme",
+    "imageUrl": "/images/perfumes/prada-paradigme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Marie Salamagne",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e âmbar.",
+    "summary": "Paradigme, de Prada, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Bergamota da Calábria e Almíscar, evolui com Gerânio e firma base de Benjoim e Peru Balsam.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota da Calábria",
+        "Almíscar"
+      ],
+      "coracao": [
+        "Gerânio"
+      ],
+      "fundo": [
+        "Benjoim",
+        "Peru Balsam",
+        "Madeira Guaiaco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Paradigme (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 780 a R$ 1.030 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Prada Paradigme comprar",
+        "note": "Versão EDP de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Colonia Intensa",
+          "brand": "Acqua di Parma",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
+          "searchQuery": "Acqua di Parma Colonia Intensa comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Almíscar, Benjoim na proposta amadeirado âmbar (EDC (3 a 6%)).",
+          "linkedPerfumeId": "acqua-di-parma-colonia-intensa"
+        },
+        {
+          "name": "Man Wood Neroli",
+          "brand": "Bvlgari",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+          "searchQuery": "Bvlgari Man Wood Neroli comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bvlgari-man-wood-neroli"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Club De Nuit Elite",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
+          "searchQuery": "Armaf Club De Nuit Elite comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Almíscar, Gerânio na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-elite"
+        },
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        }
+      ]
+    }
+  },
+  {
     "id": "prada-paradoxe-edp",
     "name": "Paradoxe",
     "brand": "Prada",
@@ -2316,6 +6177,128 @@
           "searchQuery": "Thera Cosmeticos Effie comprar",
           "description": "Segue a mesma proposta oriental floral chipre (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-effie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prada-paradoxe-radical-essence-parfum",
+    "name": "Paradoxe Radical Essence Parfum",
+    "brand": "Prada",
+    "line": "Paradoxe",
+    "imageUrl": "/images/perfumes/prada-paradoxe-radical-essence-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Prada",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Prada alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Prada centrada nos acordes amadeirado e âmbar.",
+    "summary": "Paradoxe Radical Essence Parfum, de Prada, apresenta construção familia olfativa: voltada ao público feminino. Abre com Neroli doce, evolui com Acorde de pistache salgado e firma base de Sândalo cremoso.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Neroli doce"
+      ],
+      "coracao": [
+        "Acorde de pistache salgado"
+      ],
+      "fundo": [
+        "Sândalo cremoso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Prada Paradoxe Radical Essence Parfum (100ml)",
+        "brand": "Prada",
+        "priceRange": "R$ 620 a R$ 790 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Prada Paradoxe Radical Essence Parfum comprar",
+        "note": "Versão oficial Parfum de Prada comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Pure Petale de Nectar",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 240 a R$ 320 (ref. BR)",
+          "searchQuery": "Issey Miyake Pure Petale de Nectar comprar",
+          "description": "Compartilha notas de Sândalo cremoso na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "issey-miyake-pure-petale-de-nectar"
+        },
+        {
+          "name": "Yara Moi",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Yara Moi comprar",
+          "description": "Compartilha notas de Sândalo cremoso na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-yara-moi"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "III",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson III comprar",
+          "description": "Compartilha notas de Sândalo cremoso na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-iii"
+        },
+        {
+          "name": "Bad Girl",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Bad Girl comprar",
+          "description": "Compartilha notas de Sândalo cremoso na proposta oriental floral gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-bad-girl"
         }
       ]
     }

@@ -1,0 +1,3685 @@
+[
+  {
+    "id": "kenzo-amour",
+    "name": "Amour",
+    "brand": "Kenzo",
+    "line": "Amour",
+    "imageUrl": "/images/perfumes/kenzo-amour.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e baunilha.",
+    "summary": "Amour, de Kenzo, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Chá Branco e Chá, evolui com Baunilha e Leite e firma base de Âmbar e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Chá Branco",
+        "Chá",
+        "Baunilha"
+      ],
+      "coracao": [
+        "Baunilha",
+        "Leite",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Almíscar",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Amour (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 380 a R$ 450 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Amour comprar",
+        "note": "Versão EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Cloud Pink",
+          "brand": "Ariana Grande",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 320 a R$ 430 (ref. BR)",
+          "searchQuery": "Ariana Grande Cloud Pink comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ariana-grande-cloud-pink"
+        },
+        {
+          "name": "Cheirosa '40 Bom Dia Bright Mist",
+          "brand": "Sol de Janeiro",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 160 a R$ 290 (ref. BR)",
+          "searchQuery": "Sol de Janeiro Cheirosa '40 Bom Dia Bright Mist comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar, Almíscar na proposta floral âmbar ameixa negra baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "sdj-cheirosa-40"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Moiselle",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Moiselle comprar",
+          "description": "Compartilha notas de Baunilha, Sândalo, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-moiselle"
+        },
+        {
+          "name": "Juicy Melange Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
+          "description": "Compartilha notas de Baunilha, Sândalo, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-amour-indian-holi",
+    "name": "Amour Indian Holi",
+    "brand": "Kenzo",
+    "line": "Amour",
+    "imageUrl": "/images/perfumes/kenzo-amour-indian-holi.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Especiado",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta baunilha especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes baunilha e especiado.",
+    "summary": "Amour Indian Holi, de Kenzo, apresenta construção baunilha especiado voltada ao público feminino. Abre com Pimenta Rosa e Pimenta, evolui com Rosa e Peônia e firma base de Rosa e Peônia.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Pimenta",
+        "Rosa"
+      ],
+      "coracao": [
+        "Rosa",
+        "Peônia",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Rosa",
+        "Peônia",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Amour Indian Holi (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Amour Indian Holi comprar",
+        "note": "Versão EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Eladaria",
+          "brand": "Creed",
+          "similarityLabel": "Proposta baunilha e especiado semelhante (81%)",
+          "priceRange": "R$ 1.700 a R$ 2.200 (ref. BR)",
+          "searchQuery": "Creed Eladaria comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Peônia, Baunilha na proposta baunilha especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "creed-eladaria"
+        },
+        {
+          "name": "Amethyst Lalique",
+          "brand": "Lalique",
+          "similarityLabel": "Proposta baunilha e especiado semelhante (79%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Lalique Amethyst Lalique comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Pimenta, Baunilha na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lalique-amethyst-lalique"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-cherry-poppy-flower-by",
+    "name": "Cherry Poppy Flower By",
+    "brand": "Kenzo",
+    "line": "Cherry",
+    "imageUrl": "/images/perfumes/kenzo-cherry-poppy-flower-by.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e cítrico.",
+    "summary": "Cherry Poppy Flower By, de Kenzo, apresenta construção familia olfativa: voltada ao público feminino. Abre com Cereja Negra, evolui com Rosa Damascena e Flor de Lótus e firma base de Almíscar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cereja Negra"
+      ],
+      "coracao": [
+        "Rosa Damascena",
+        "Flor de Lótus"
+      ],
+      "fundo": [
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Cherry Poppy Flower By (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 260 a R$ 330 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Kenzo Cherry Poppy Flower By comprar",
+        "note": "Versão oficial EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Wind Flowers",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.550 a R$ 1.820 (ref. BR)",
+          "searchQuery": "Creed Wind Flowers comprar",
+          "description": "Compartilha notas de Rosa Damascena, Almíscar Branco na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-wind-flowers"
+        },
+        {
+          "name": "Idylle",
+          "brand": "Guerlain",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 480 a R$ 540 (ref. BR)",
+          "searchQuery": "Guerlain Idylle comprar",
+          "description": "Compartilha notas de Rosa Damascena, Almíscar Branco na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "guerlain-idylle"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Rosa Damascena, Almíscar Branco na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-flower",
+    "name": "Flower",
+    "brand": "Kenzo",
+    "line": "Flower",
+    "imageUrl": "/images/perfumes/kenzo-flower.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Alberto Morillas",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e baunilha.",
+    "summary": "Flower, de Kenzo, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Limão Siciliano e Lichia, evolui com Rosa Damascena e Rosa e firma base de Almíscar Branco e Baunilha de Madagascar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Lichia",
+        "Mandarina",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Rosa Damascena",
+        "Rosa",
+        "Mimosa",
+        "Chamomile"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Baunilha de Madagascar",
+        "Âmbar",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Flower (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Flower comprar",
+        "note": "Versão EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "L'Eau Ambree",
+          "brand": "Prada",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Prada L'Eau Ambree comprar",
+          "description": "Compartilha notas de Limão Siciliano, Rosa Damascena, Baunilha de Madagascar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "prada-l-eau-ambree"
+        },
+        {
+          "name": "Purple Flowers",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 620 a R$ 680 (ref. BR)",
+          "searchQuery": "Mancera Purple Flowers comprar",
+          "description": "Compartilha notas de Mandarina, Gengibre, Rosa Damascena na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-purple-flowers"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Lichia, Rosa Damascena, Almíscar Branco na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Rosa Damascena, Baunilha de Madagascar, Âmbar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-flower-by-le-rouge",
+    "name": "Flower By Le Rouge",
+    "brand": "Kenzo",
+    "line": "Flower",
+    "imageUrl": "/images/perfumes/kenzo-flower-by-le-rouge.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e baunilha.",
+    "summary": "Flower By Le Rouge, de Kenzo, apresenta construção familia olfativa: voltada ao público feminino. Abre com Acorde de Almíscar, evolui com Essência e Absoluto de Rosa Damascena e firma base de Acorde de Baunilha e Acorde de Madeira de Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde de Almíscar"
+      ],
+      "coracao": [
+        "Essência",
+        "Absoluto de Rosa Damascena"
+      ],
+      "fundo": [
+        "Acorde de Baunilha",
+        "Acorde de Madeira de Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Flower By Le Rouge (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 340 a R$ 440 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Kenzo Flower By Le Rouge comprar",
+        "note": "Versão oficial EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Boss Intense",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Hugo Boss Boss Intense comprar",
+          "description": "Compartilha notas de Acorde de Almíscar, Absoluto de Rosa Damascena, Acorde de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hugo-boss-boss-intense"
+        },
+        {
+          "name": "The Coveted Duchess Rose",
+          "brand": "Penhaligon's",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (81%)",
+          "priceRange": "R$ 3.040 a R$ 3.940 (ref. BR)",
+          "searchQuery": "Penhaligon's The Coveted Duchess Rose comprar",
+          "description": "Compartilha notas de Absoluto de Rosa Damascena, Acorde de Baunilha, Acorde de Madeira de Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "penhaligon-s-the-coveted-duchess-rose"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Moiselle",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Moiselle comprar",
+          "description": "Compartilha notas de Acorde de Almíscar, Absoluto de Rosa Damascena, Acorde de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-moiselle"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Absoluto de Rosa Damascena, Acorde de Baunilha, Acorde de Madeira de Âmbar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-flower-in-the-air",
+    "name": "Flower In The Air",
+    "brand": "Kenzo",
+    "line": "Flower",
+    "imageUrl": "/images/perfumes/kenzo-flower-in-the-air.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Especiado Floral branco",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta especiado floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes especiado e floral branco.",
+    "summary": "Flower In The Air, de Kenzo, apresenta construção especiado floral branco voltada ao público feminino. Abre com Pimenta Rosa e Pimenta, evolui com Framboesa e Rosa e firma base de Gardênia e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Pimenta",
+        "Framboesa"
+      ],
+      "coracao": [
+        "Framboesa",
+        "Rosa",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Gardênia",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Flower In The Air (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Flower In The Air comprar",
+        "note": "Versão EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Pour Femme",
+          "brand": "Salvatore Ferragamo",
+          "similarityLabel": "Proposta especiado e floral branco semelhante (81%)",
+          "priceRange": "R$ 320 a R$ 380 (ref. BR)",
+          "searchQuery": "Salvatore Ferragamo Pour Femme comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Pimenta, Framboesa na proposta doce especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "salvatore-ferragamo-pour-femme"
+        },
+        {
+          "name": "Aura Sensuelle",
+          "brand": "Mugler",
+          "similarityLabel": "Proposta floral branco e almiscarado semelhante (74%)",
+          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+          "searchQuery": "Mugler Aura Sensuelle comprar",
+          "description": "Compartilha notas de Gardênia, Almíscar na proposta floral branco almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-aura-sensuelle"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Glow",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Glow comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Almíscar na proposta chipre floral rosa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-glow"
+        },
+        {
+          "name": "Elegance Eau de Parfum",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
+          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Almíscar na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-elegance-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-flower-in-the-air-kenzo",
+    "name": "Flower In The Air Kenzo",
+    "brand": "Kenzo",
+    "line": "Flower",
+    "imageUrl": "/images/perfumes/kenzo-flower-in-the-air-kenzo.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Especiado Floral branco",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta especiado floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes especiado e floral branco.",
+    "summary": "Flower In The Air Kenzo, de Kenzo, apresenta construção especiado floral branco voltada ao público feminino. Abre com Pimenta Rosa e Pimenta, evolui com Framboesa e Rosa e firma base de Gardênia e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Pimenta",
+        "Framboesa"
+      ],
+      "coracao": [
+        "Framboesa",
+        "Rosa",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Gardênia",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Flower In The Air Kenzo (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Flower In The Air Kenzo comprar",
+        "note": "Versão EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Aura Sensuelle",
+          "brand": "Mugler",
+          "similarityLabel": "Proposta floral branco e almiscarado semelhante (74%)",
+          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+          "searchQuery": "Mugler Aura Sensuelle comprar",
+          "description": "Compartilha notas de Gardênia, Almíscar na proposta floral branco almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-aura-sensuelle"
+        },
+        {
+          "name": "Floratta Rose",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e frutado semelhante (81%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Floratta Rose O Boticario 75ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Gardênia, Almíscar na proposta floral fresco (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "floratta-rose"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Elegance Eau de Parfum",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
+          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Almíscar na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-elegance-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-flower-tag",
+    "name": "Flower Tag",
+    "brand": "Kenzo",
+    "line": "Flower",
+    "imageUrl": "/images/perfumes/kenzo-flower-tag.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Floral branco",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta baunilha floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes baunilha e floral branco.",
+    "summary": "Flower Tag, de Kenzo, apresenta construção baunilha floral branco voltada ao público feminino. Abre com Chá e Jasmim, evolui com Lírio e Peônia e firma base de Peônia e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Chá",
+        "Jasmim",
+        "Lírio"
+      ],
+      "coracao": [
+        "Lírio",
+        "Peônia",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Peônia",
+        "Baunilha",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Flower Tag (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Flower Tag comprar",
+        "note": "Versão EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Collection Lavanda Em Paris",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade baunilha e floral branco (89%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "Jequiti Collection Lavanda Em Paris comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Almíscar na proposta floral (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-collection-lavanda-em-paris"
+        },
+        {
+          "name": "Michelle Bolsonaro Floral Oriental",
+          "brand": "AF Beauty",
+          "similarityLabel": "Proposta baunilha e floral branco semelhante (73%)",
+          "priceRange": "R$ 179 a R$ 249 (ref. BR)",
+          "searchQuery": "AF Beauty Michelle Bolsonaro Floral Oriental EDP comprar",
+          "description": "Compartilha notas de Jasmim, Peônia, Baunilha na proposta floral oriental (EDP (15 a 20%)).",
+          "linkedPerfumeId": "af-beauty-michelle-bolsonaro"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Khair Felicity Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Paris Corner Khair Felicity Paris Corner comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Almíscar na proposta baunilha doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-khair-felicity-paris-corner"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-flower-by-kenzo-edp",
+    "name": "Flower by Kenzo Eau de Parfum",
+    "brand": "Kenzo",
+    "line": "Flower by Kenzo",
+    "imageUrl": "/images/perfumes/kenzo-flower-by-kenzo-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral Atalcado Violeta",
+    "perfumer": "Perfumaria Kenzo",
+    "year": 2000,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Flower by Kenzo (Oriental Floral Atalcado Violeta)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3EEEC",
+    "bottleAccentHex": "#C5303A",
+    "bottleMeaning": "Identidade visual da linha Flower by Kenzo com foco em atalcado e baunilha.",
+    "summary": "Flower by Kenzo Eau de Parfum de Kenzo traz perfil oriental floral atalcado violeta com notas de Rosa Búlgara, Espinheiro-Branco, Violeta de Parma, Baunilha.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Outono",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "atalcado",
+        "pct": 96
+      },
+      {
+        "name": "baunilha",
+        "pct": 84
+      },
+      {
+        "name": "almiscarado",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa Búlgara",
+        "Espinheiro-Branco",
+        "Groselha Preta",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Violeta de Parma",
+        "Rosa",
+        "Opoponax",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Almíscar Branco",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Flower by Kenzo Eau de Parfum (50ml, 100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 490 a R$ 680 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Kenzo Flower by Kenzo Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Flower by Kenzo de Kenzo."
+      },
+      "similares": [
+        {
+          "name": "Coco Mademoiselle L'Eau Privée",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta atalcado e almiscarado semelhante (75%)",
+          "priceRange": "R$ 790 a R$ 990 (ref. BR)",
+          "searchQuery": "Chanel Coco Mademoiselle L'Eau Privee comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Mandarina, Jasmim na proposta oriental floral suave (Bruma Noturna (4 a 7%)).",
+          "linkedPerfumeId": "chanel-coco-mademoiselle-leau-privee"
+        },
+        {
+          "name": "Idôle Now Eau de Parfum",
+          "brand": "Lancôme",
+          "similarityLabel": "Proposta atalcado e baunilha semelhante (77%)",
+          "priceRange": "R$ 620 a R$ 810 (ref. BR)",
+          "searchQuery": "Lancome Idole Now Eau de Parfum comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Baunilha na proposta floral oriental orquídea (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-idole-now"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Femme Eau de Toilette",
+          "brand": "Zara",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "searchQuery": "Zara Femme Eau de Toilette comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar Branco na proposta oriental baunilha (EDT (8 a 14%)).",
+          "linkedPerfumeId": "zara-femme-edt"
+        },
+        {
+          "name": "Giovanna Baby Lilac Body Splash",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Alternativa acessível (76% afim)",
+          "priceRange": "R$ 35 a R$ 55",
+          "searchQuery": "Giovanna Baby Giovanna Baby Lilac Body Splash comprar",
+          "description": "Compartilha notas de Rosa Búlgara, Jasmim, Baunilha na proposta floral atalcado (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "giovanna-baby-lilac-splash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-homme-boisee",
+    "name": "Homme Boisee",
+    "brand": "Kenzo",
+    "line": "Homme",
+    "imageUrl": "/images/perfumes/kenzo-homme-boisee.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta amadeirado especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e especiado.",
+    "summary": "Homme Boisee, de Kenzo, apresenta construção amadeirado especiado voltada ao público masculino. Abre com Pimenta Preta e Pimenta, evolui com Alecrim e Hortelã e firma base de Cedro e Cedro do Atlas.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Preta",
+        "Pimenta",
+        "Alecrim"
+      ],
+      "coracao": [
+        "Alecrim",
+        "Hortelã",
+        "Manjericão"
+      ],
+      "fundo": [
+        "Cedro",
+        "Cedro do Atlas",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Homme Boisee (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 250 a R$ 330 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Homme Boisee comprar",
+        "note": "Versão EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Solar Lavender L'eau d'Issey",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (80%)",
+          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "searchQuery": "Issey Miyake Solar Lavender L'eau d'Issey comprar",
+          "description": "Compartilha notas de Pimenta, Cedro na proposta amadeirado especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "issey-miyake-solar-lavender-l-eau-d-issey"
+        },
+        {
+          "name": "Black Essential Dark",
+          "brand": "Avon",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (83%)",
+          "priceRange": "R$ 75 a R$ 105 (ref. BR)",
+          "searchQuery": "Avon Black Essential Dark 100ml comprar",
+          "description": "Compartilha notas de Vetiver na proposta amadeirado couro especiado (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "avon-black-essential-dark"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Itqan Noir",
+          "brand": "Zimaya",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
+          "searchQuery": "Zimaya Itqan Noir comprar",
+          "description": "Compartilha notas de Pimenta, Cedro, Vetiver na proposta aromático especiado couro (EDP (15 a 20%)).",
+          "linkedPerfumeId": "zimaya-itqan-noir"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-homme-intense",
+    "name": "Homme Intense",
+    "brand": "Kenzo",
+    "line": "Homme",
+    "imageUrl": "/images/perfumes/kenzo-homme-intense.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e especiado.",
+    "summary": "Homme Intense, de Kenzo, apresenta construção familia olfativa: voltada ao público masculino. Abre com Pimenta Rosa e Calypsone, evolui com Lavanda e Madeira de Figo e firma base de Sândalo e Akigalawood.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "lavanda",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Calypsone"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Madeira de Figo",
+        "Vetiver"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Akigalawood",
+        "Ambroxan"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Homme Intense (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 300 a R$ 390 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Kenzo Homme Intense comprar",
+        "note": "Versão oficial EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Voyage Heritage",
+          "brand": "Nautica",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Nautica Voyage Heritage comprar",
+          "description": "Compartilha notas de Lavanda, Madeira de Figo, Sândalo na proposta amadeirado especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nautica-voyage-heritage"
+        },
+        {
+          "name": "Invictus",
+          "brand": "Rabanne",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
+          "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+          "searchQuery": "Rabanne Invictus comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Sândalo na proposta amadeirado especiado (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "rabanne-invictus"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Two Men",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
+          "searchQuery": "Par Fun Two Men comprar",
+          "description": "Compartilha notas de Lavanda, Madeira de Figo, Sândalo na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-two-men"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-homme-new-22",
+    "name": "Homme NEW 22",
+    "brand": "Kenzo",
+    "line": "Homme",
+    "imageUrl": "/images/perfumes/kenzo-homme-new-22.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e baunilha.",
+    "summary": "Homme NEW 22, de Kenzo, apresenta construção familia olfativa: voltada ao público masculino. Abre com Cardamomo e menta, evolui com Acorde marinho e sândalo e firma base de Vetiver e baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aquático",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo",
+        "menta"
+      ],
+      "coracao": [
+        "Acorde marinho",
+        "sândalo"
+      ],
+      "fundo": [
+        "Vetiver",
+        "baunilha",
+        "cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Homme NEW 22 (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 340 a R$ 440 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Kenzo Homme NEW 22 comprar",
+        "note": "Versão oficial EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Gris Charnel",
+          "brand": "BDK Parfums",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 1.500 a R$ 1.960 (ref. BR)",
+          "searchQuery": "BDK Parfums Gris Charnel comprar",
+          "description": "Compartilha notas de Cardamomo, sândalo, Vetiver na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "bdk-parfums-gris-charnel"
+        },
+        {
+          "name": "Gentleman Society",
+          "brand": "Givenchy",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "searchQuery": "Givenchy Gentleman Society comprar",
+          "description": "Compartilha notas de Cardamomo, Vetiver, baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "givenchy-gentleman-society"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Envoy",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Envoy comprar",
+          "description": "Compartilha notas de Cardamomo, Vetiver, baunilha na proposta amadeirado aromático frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-envoy"
+        },
+        {
+          "name": "Paradise",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 161 a R$ 209 (ref. BR)",
+          "searchQuery": "Par Fun Paradise comprar",
+          "description": "Compartilha notas de sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-paradise"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-ikebana-indigo",
+    "name": "Ikebana Indigo",
+    "brand": "Kenzo",
+    "line": "Ikebana",
+    "imageUrl": "/images/perfumes/kenzo-ikebana-indigo.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e baunilha.",
+    "summary": "Ikebana Indigo, de Kenzo, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Acorde Índigo, evolui com Íris e firma base de Baunilha Azul.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde Índigo"
+      ],
+      "coracao": [
+        "Íris"
+      ],
+      "fundo": [
+        "Baunilha Azul"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Ikebana Indigo (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 580 a R$ 740 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Kenzo Ikebana Indigo comprar",
+        "note": "Versão oficial EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Samsara",
+          "brand": "Guerlain",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 480 a R$ 540 (ref. BR)",
+          "searchQuery": "Guerlain Samsara comprar",
+          "description": "Compartilha notas de Íris, Baunilha Azul na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "guerlain-samsara"
+        },
+        {
+          "name": "Aurien Gold Deo Colônia",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (89%)",
+          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
+          "searchQuery": "Eudora Aurien Gold Deo Colonia comprar",
+          "description": "Compartilha notas de Íris, Baunilha Azul na proposta floral amadeirado íris baunilha (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-aurien-gold"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Juicy Melange Paris Corner",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
+          "description": "Compartilha notas de Íris, Baunilha Azul na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Baunilha Azul na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-jeu-d-amour-l-elixir",
+    "name": "Jeu d'Amour L'Elixir",
+    "brand": "Kenzo",
+    "line": "Jeu",
+    "imageUrl": "/images/perfumes/kenzo-jeu-d-amour-l-elixir.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e cítrico.",
+    "summary": "Jeu d'Amour L'Elixir, de Kenzo, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Mandarina e Romã, evolui com Rosa e Tuberosa e firma base de Sândalo e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Romã",
+        "Rosa"
+      ],
+      "coracao": [
+        "Rosa",
+        "Tuberosa",
+        "Leite"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Patchouli",
+        "Rum"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Jeu d'Amour L'Elixir (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Jeu d'Amour L'Elixir comprar",
+        "note": "Versão EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Blossom",
+          "brand": "Jimmy Choo",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 310 a R$ 410 (ref. BR)",
+          "searchQuery": "Jimmy Choo Blossom comprar",
+          "description": "Compartilha notas de Rosa, Sândalo na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jimmy-choo-blossom"
+        },
+        {
+          "name": "Ella Juicy",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 150 a R$ 185 (ref. BR)",
+          "searchQuery": "Hinode Ella Juicy comprar",
+          "description": "Compartilha notas de Mandarina, Patchouli na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-ella-juicy"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Mandarina, Rosa, Patchouli na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-jungle",
+    "name": "Jungle",
+    "brand": "Kenzo",
+    "line": "Jungle",
+    "imageUrl": "/images/perfumes/kenzo-jungle.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Olivier Cresp",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e âmbar.",
+    "summary": "Jungle, de Kenzo, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Canela e Lima, evolui com Noz-moscada e Cardamomo e firma base de Madeira Guaiaco e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Canela",
+        "Lima",
+        "Bergamota",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Noz-moscada",
+        "Cardamomo",
+        "Pimenta",
+        "Mate"
+      ],
+      "fundo": [
+        "Madeira Guaiaco",
+        "Sândalo",
+        "Cedro",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Jungle (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Jungle comprar",
+        "note": "Versão EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hawas Exotic",
+          "brand": "Rasasi",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (91%)",
+          "priceRange": "R$ 300 a R$ 400 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Exotic comprar",
+          "description": "Compartilha notas de Canela, Bergamota, Cardamomo na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-exotic"
+        },
+        {
+          "name": "Coffee Man",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
+          "priceRange": "R$ 189 a R$ 219 (ref. BR)",
+          "searchQuery": "Coffee Man O Boticario 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Noz-moscada, Cardamomo na proposta amadeirado ambarado couro (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "coffee-man"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Perfume Nº LVIII",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
+          "description": "Compartilha notas de Bergamota, Limão Siciliano, Noz-moscada na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-jungle-l-elephant",
+    "name": "Jungle L´elephant",
+    "brand": "Kenzo",
+    "line": "Jungle",
+    "imageUrl": "/images/perfumes/kenzo-jungle-l-elephant.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e baunilha.",
+    "summary": "Jungle L´elephant, de Kenzo, apresenta construção familia olfativa: voltada ao público feminino. Abre com Cardamomo e Cominho, evolui com Ylang Ylang e Alcaçuz e firma base de Acorde de Âmbar e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo",
+        "Cominho",
+        "Mandarim"
+      ],
+      "coracao": [
+        "Ylang Ylang",
+        "Alcaçuz",
+        "Gardenia"
+      ],
+      "fundo": [
+        "Acorde de Âmbar",
+        "Baunilha",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Jungle L´elephant (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 730 a R$ 930 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Kenzo Jungle L´elephant comprar",
+        "note": "Versão oficial EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Bare Vanilla Cashmere",
+          "brand": "Victoria's Secret",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 110 a R$ 260 (ref. BR)",
+          "searchQuery": "Victoria's Secret Bare Vanilla Cashmere comprar",
+          "description": "Compartilha notas de Baunilha, Patchouli na proposta oriental baunilha (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "victoria-s-secret-bare-vanilla-cashmere"
+        },
+        {
+          "name": "Absolue",
+          "brand": "Chloé",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
+          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
+          "searchQuery": "Chloé Absolue comprar",
+          "description": "Compartilha notas de Acorde de Âmbar, Baunilha, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "chloe-absolue"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Leather",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Leather comprar",
+          "description": "Compartilha notas de Cardamomo, Acorde de Âmbar, Patchouli na proposta couro floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-leather"
+        },
+        {
+          "name": "LIII (Layton)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LIII (Layton) comprar",
+          "description": "Compartilha notas de Acorde de Âmbar, Baunilha na proposta âmbar floral especiado (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-liii-layton"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-kashaya-de",
+    "name": "Kashaya de",
+    "brand": "Kenzo",
+    "line": "Kashaya",
+    "imageUrl": "/images/perfumes/kenzo-kashaya-de.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Doce",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta amadeirado doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e doce.",
+    "summary": "Kashaya de, de Kenzo, apresenta construção amadeirado doce voltada ao público feminino. Abre com Jasmim e Lírio, evolui com Orquídea e Frésia e firma base de Frésia e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Jasmim",
+        "Lírio",
+        "Orquídea"
+      ],
+      "coracao": [
+        "Orquídea",
+        "Frésia",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Frésia",
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Kashaya de (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Kashaya de comprar",
+        "note": "Versão EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Eternity Love",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (88%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Calvin Klein Eternity Love comprar",
+          "description": "Compartilha notas de Jasmim, Lírio, Sândalo na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "calvin-klein-eternity-love"
+        },
+        {
+          "name": "Thank U Next 2.0",
+          "brand": "Ariana Grande",
+          "similarityLabel": "Proposta amadeirado e doce semelhante (83%)",
+          "priceRange": "R$ 320 a R$ 400 (ref. BR)",
+          "searchQuery": "Ariana Grande Thank U Next 2.0 comprar",
+          "description": "Compartilha notas de Jasmim, Orquídea, Sândalo na proposta amadeirado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ariana-grande-thank-u-next-2-0"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fields at Nightfall",
+          "brand": "Zara",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 189 a R$ 249 (ref. BR)",
+          "searchQuery": "Zara Fields at Nightfall comprar",
+          "description": "Compartilha notas de Jasmim, Sândalo na proposta oriental amadeirado pralinê (EDP (15 a 20%)).",
+          "linkedPerfumeId": "zara-fields-at-nightfall"
+        },
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Jasmim na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-homme-edp",
+    "name": "Kenzo Homme Eau de Parfum",
+    "brand": "Kenzo",
+    "line": "Kenzo Homme",
+    "imageUrl": "/images/perfumes/kenzo-homme-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aquático Couro Marinho",
+    "perfumer": "Perfumaria Kenzo",
+    "year": 2022,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Kenzo Homme (Amadeirado Aquático Couro Marinho)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#23334D",
+    "bottleAccentHex": "#152032",
+    "bottleMeaning": "Identidade visual da linha Kenzo Homme com foco em aquático e amadeirado.",
+    "summary": "Kenzo Homme Eau de Parfum de Kenzo traz perfil amadeirado aquático couro marinho com notas de Notas Marinhas, Couro, Patchouli.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Verão",
+      "Primavera",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "aquático",
+        "pct": 92
+      },
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "fresco",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Notas Marinhas"
+      ],
+      "coracao": [
+        "Couro"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Kenzo Homme Eau de Parfum (50ml, 100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 480 a R$ 660 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Kenzo Kenzo Homme Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Kenzo Homme de Kenzo."
+      },
+      "similares": [
+        {
+          "name": "Alien Man Mirage",
+          "brand": "Mugler",
+          "similarityLabel": "Alta afinidade aquático e amadeirado (90%)",
+          "priceRange": "R$ 520 a R$ 840 (ref. BR)",
+          "searchQuery": "Mugler Alien Man Mirage comprar",
+          "description": "Compartilha notas de Couro, Patchouli na proposta amadeirado aquático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-alien-man-mirage"
+        },
+        {
+          "name": "Kaiak Sonar",
+          "brand": "Natura",
+          "similarityLabel": "Proposta aquático e amadeirado semelhante (80%)",
+          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
+          "searchQuery": "Natura Kaiak Sonar comprar",
+          "description": "Compartilha notas de Notas Marinhas, Patchouli, Sândalo na proposta aromático aquático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kaiak-sonar"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dark Water",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 155 a R$ 180",
+          "searchQuery": "In The Box Perfumes Dark Water comprar",
+          "description": "Compartilha notas de Notas Marinhas, Patchouli na proposta aromático aquático incensado (EDP (18%)).",
+          "linkedPerfumeId": "dark-water-itb"
+        },
+        {
+          "name": "9 AM Dive",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Afnan 9 AM Dive comprar",
+          "description": "Compartilha notas de Patchouli, Sândalo na proposta aromático aquático cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-9am-dive"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-homme-edt-intense",
+    "name": "Kenzo Homme Eau de Toilette Intense",
+    "brand": "Kenzo",
+    "line": "Kenzo Homme",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aquático Figo",
+    "perfumer": "Perfumaria Kenzo",
+    "year": 2021,
+    "concentration": "Eau de Toilette Intense",
+    "concentrationShort": "EDT (8 a 15%)",
+    "longevityHours": "9h a 11h",
+    "projection": "Alta (2h)",
+    "bottleColorType": "Frasco Kenzo Homme (Amadeirado Aquático Figo)",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#1D334A",
+    "bottleAccentHex": "#182A3D",
+    "bottleMeaning": "Identidade visual da linha Kenzo Homme com foco em aquático e amadeirado.",
+    "summary": "Obra de Quentin Bisch em frasco de bambu azul escuro unindo brisa oceânica salgada, folha de figo e Akigalawood.",
+    "occasions": [
+      "Dia a dia",
+      "Verão",
+      "Noite",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 68,
+      "primavera": 88,
+      "verao": 88,
+      "outono": 82,
+      "dia": 86,
+      "noite": 84
+    },
+    "accords": [
+      {
+        "name": "aquático",
+        "pct": 92
+      },
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "fresco",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 82
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Notas Marinhas",
+        "Calipso",
+        "Pimenta Rosa",
+        "Especiarias"
+      ],
+      "coracao": [
+        "Figo",
+        "Figueira",
+        "Vetiver"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Akigalawood",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Kenzo Homme Eau de Toilette Intense",
+        "brand": "Kenzo",
+        "priceRange": "R$ 499 a R$ 679 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Kenzo Kenzo Homme Eau de Toilette Intense comprar",
+        "note": "Versão oficial EDT (8 a 15%) disponível nas perfumarias no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Le Sel d'Issey",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Alta afinidade aquático e amadeirado (97%)",
+          "priceRange": "R$ 549 a R$ 729 (ref. BR)",
+          "searchQuery": "Issey Miyake Le Sel d'Issey comprar",
+          "description": "Compartilha notas de Notas Marinhas, Vetiver na proposta amadeirado marinho salgado (EDT (8 a 15%)).",
+          "linkedPerfumeId": "issey-miyake-le-sel-dissey"
+        },
+        {
+          "name": "Alien Man Mirage",
+          "brand": "Mugler",
+          "similarityLabel": "Alta afinidade aquático e amadeirado (89%)",
+          "priceRange": "R$ 520 a R$ 840 (ref. BR)",
+          "searchQuery": "Mugler Alien Man Mirage comprar",
+          "description": "Compartilha notas de Patchouli na proposta amadeirado aquático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mugler-alien-man-mirage"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "9 AM Dive",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Afnan 9 AM Dive comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Sândalo, Patchouli na proposta aromático aquático cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-9am-dive"
+        },
+        {
+          "name": "Dark Water",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 155 a R$ 180",
+          "searchQuery": "In The Box Perfumes Dark Water comprar",
+          "description": "Compartilha notas de Notas Marinhas, Patchouli na proposta aromático aquático incensado (EDP (18%)).",
+          "linkedPerfumeId": "dark-water-itb"
+        }
+      ]
+    },
+    "imageUrl": "/images/perfumes/kenzo-homme-edt-intense.png"
+  },
+  {
+    "id": "kenzo-world-edp",
+    "name": "Kenzo World Eau de Parfum",
+    "brand": "Kenzo",
+    "line": "Kenzo World",
+    "imageUrl": "/images/perfumes/kenzo-world-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Ambroxan Peônia Frutas Vermelhas",
+    "perfumer": "Perfumaria Kenzo",
+    "year": 2016,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Kenzo World (Floral Ambroxan Peônia Frutas Vermelhas)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#5CA4A9",
+    "bottleAccentHex": "#252627",
+    "bottleMeaning": "Identidade visual da linha Kenzo World com foco em floral branco e fresco.",
+    "summary": "Kenzo World Eau de Parfum de Kenzo traz perfil floral ambroxan peônia frutas vermelhas com notas de Frutas Vermelhas, Peônia, Ambroxan.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Trabalho",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 90
+      },
+      {
+        "name": "fresco",
+        "pct": 84
+      },
+      {
+        "name": "frutado",
+        "pct": 80
+      },
+      {
+        "name": "âmbar",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Frutas Vermelhas"
+      ],
+      "coracao": [
+        "Peônia",
+        "Notas Florais",
+        "Jasmim Egípcio"
+      ],
+      "fundo": [
+        "Ambroxan"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Kenzo World Eau de Parfum (50ml, 100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 460 a R$ 640 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Kenzo Kenzo World Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Kenzo World de Kenzo."
+      },
+      "similares": [
+        {
+          "name": "Blue Seduction for Women",
+          "brand": "Antonio Banderas",
+          "similarityLabel": "Proposta floral branco e fresco semelhante (76%)",
+          "priceRange": "R$ 135 a R$ 189 (ref. BR)",
+          "searchQuery": "Antonio Banderas Blue Seduction for Women comprar",
+          "description": "Compartilha notas de Frutas Vermelhas, Peônia, Jasmim Egípcio na proposta floral aquático melão pera (EDT (8 a 14%)).",
+          "linkedPerfumeId": "banderas-blue-seduction-women"
+        },
+        {
+          "name": "Floratta Cerejeira em Flor",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e fresco semelhante (79%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "O Boticario Floratta Cerejeira em Flor comprar",
+          "description": "Compartilha notas de Frutas Vermelhas, Jasmim Egípcio na proposta floral frutado flor de cerejeira (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-floratta-cerejeira"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Glow",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Glow comprar",
+          "description": "Compartilha notas de Jasmim Egípcio na proposta chipre floral rosa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-glow"
+        },
+        {
+          "name": "Elegance Eau de Parfum",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
+          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
+          "description": "Compartilha notas de Jasmim Egípcio na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-elegance-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-l-eau-kenzo-glacee",
+    "name": "L'Eau Kenzo Glacee",
+    "brand": "Kenzo",
+    "line": "L'Eau",
+    "imageUrl": "/images/perfumes/kenzo-l-eau-kenzo-glacee.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Frutado",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta amadeirado frutado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e frutado.",
+    "summary": "L'Eau Kenzo Glacee, de Kenzo, apresenta construção amadeirado frutado voltada ao público masculino. Abre com Figo e Violeta, evolui com Folha de Violeta e Musgo de Carvalho e firma base de Folha de Violeta e Musgo de Carvalho.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "aquático",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Figo",
+        "Violeta",
+        "Folha de Violeta"
+      ],
+      "coracao": [
+        "Folha de Violeta",
+        "Musgo de Carvalho",
+        "Musgo"
+      ],
+      "fundo": [
+        "Folha de Violeta",
+        "Musgo de Carvalho",
+        "Musgo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo L'Eau Kenzo Glacee (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 390 a R$ 510 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo L'Eau Kenzo Glacee comprar",
+        "note": "Versão EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Azzaro Chrome Legend",
+          "brand": "Azzaro",
+          "similarityLabel": "Alta afinidade amadeirado e frutado (92%)",
+          "priceRange": "R$ 280 a R$ 380 (ref. BR)",
+          "searchQuery": "Azzaro Azzaro Chrome Legend comprar",
+          "description": "Compartilha notas de Musgo na proposta aromático frutado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "azzaro-azzaro-chrome-legend"
+        },
+        {
+          "name": "Zaad Mondo",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta amadeirado e frutado semelhante (81%)",
+          "priceRange": "R$ 269 a R$ 319 (ref. BR)",
+          "searchQuery": "O Boticario Zaad Mondo Eau de Parfum 95ml comprar",
+          "description": "Compartilha notas de Violeta na proposta amadeirado aromático aquático (EDP (15 a 18%)).",
+          "linkedPerfumeId": "zaad-mondo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Hawas Black",
+          "brand": "Rasasi",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 259 a R$ 349 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Black comprar",
+          "description": "Compartilha notas de Musgo de Carvalho na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-black"
+        },
+        {
+          "name": "Envoy",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Envoy comprar",
+          "description": "Compartilha notas de Violeta, Musgo de Carvalho na proposta amadeirado aromático frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-envoy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-l-eau-l-eau-ambree",
+    "name": "L'Eau L'Eau Ambrée",
+    "brand": "Kenzo",
+    "line": "L'Eau",
+    "imageUrl": "/images/perfumes/kenzo-l-eau-l-eau-ambree.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e baunilha.",
+    "summary": "L'Eau L'Eau Ambrée, de Kenzo, apresenta construção familia olfativa: voltada ao público compartilhável. Abre com Leite de figo e trio de ylang-ylang, evolui com Ambrox e Aquozone e firma base de Baunilha do Taiti e benjoim do Sião.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Leite de figo",
+        "trio de ylang-ylang"
+      ],
+      "coracao": [
+        "Ambrox",
+        "Aquozone",
+        "absoluto de sempre-viva",
+        "sândalo spicatum"
+      ],
+      "fundo": [
+        "Baunilha do Taiti",
+        "benjoim do Sião"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo L'Eau L'Eau Ambrée (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 260 a R$ 330 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Kenzo L'Eau L'Eau Ambrée comprar",
+        "note": "Versão oficial EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Obsessed Deluxe",
+          "brand": "WePink",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
+          "searchQuery": "WePink Obsessed Deluxe comprar",
+          "description": "Compartilha notas de sândalo spicatum, Baunilha do Taiti na proposta amadeirado baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-obsessed-deluxe"
+        },
+        {
+          "name": "Flower",
+          "brand": "Ciclo Cosméticos",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (89%)",
+          "priceRange": "R$ 49 a R$ 74 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos Flower comprar",
+          "description": "Compartilha notas de sândalo spicatum, Baunilha do Taiti na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-flower"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Cxi",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Cxi comprar",
+          "description": "Compartilha notas de sândalo spicatum na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-l-eau-par",
+    "name": "L'Eau Par",
+    "brand": "Kenzo",
+    "line": "L'Eau",
+    "imageUrl": "/images/perfumes/kenzo-l-eau-par.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Especiado Floral branco",
+    "perfumer": "Olivier Cresp",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta especiado floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes especiado e floral branco.",
+    "summary": "L'Eau Par, de Kenzo, apresenta construção especiado floral branco voltada ao público masculino. Abre com Pimenta Rosa e Pimenta, evolui com Hortelã e Flor de Lótus e firma base de Pimenta e Hortelã.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "aquático",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Pimenta",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Hortelã",
+        "Flor de Lótus"
+      ],
+      "fundo": [
+        "Pimenta",
+        "Hortelã",
+        "Flor de Lótus"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo L'Eau Par (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 380 a R$ 440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo L'Eau Par comprar",
+        "note": "Versão EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Un Jardin Apres la Mousson",
+          "brand": "Hermès",
+          "similarityLabel": "Proposta especiado e aquático semelhante (82%)",
+          "priceRange": "R$ 580 a R$ 940 (ref. BR)",
+          "searchQuery": "Hermes Un Jardin Apres la Mousson comprar",
+          "description": "Compartilha notas de Pimenta na proposta amadeirado especiado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "hermes-un-jardin-apres-la-mousson"
+        },
+        {
+          "name": "Spicebomb Infrared",
+          "brand": "Viktor & Rolf",
+          "similarityLabel": "Proposta especiado e floral branco semelhante (70%)",
+          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "searchQuery": "Viktor & Rolf Spicebomb Infrared comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Pimenta na proposta especiado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "viktor-rolf-spicebomb-infrared"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eletric Dream",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Eletric Dream comprar",
+          "description": "Compartilha notas de Pimenta Rosa na proposta especiado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-eletric-dream"
+        },
+        {
+          "name": "Modest Pour Homme Une",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 199 a R$ 269 (ref. BR)",
+          "searchQuery": "Afnan Modest Pour Homme Une comprar",
+          "description": "Compartilha notas de Pimenta, Hortelã na proposta aromático especiado ambroxan (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-modest-une"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-l-eau-par-kenzo-wild-edition",
+    "name": "L'Eau Par Kenzo Wild Edition",
+    "brand": "Kenzo",
+    "line": "L'Eau",
+    "imageUrl": "/images/perfumes/kenzo-l-eau-par-kenzo-wild-edition.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e cítrico.",
+    "summary": "L'Eau Par Kenzo Wild Edition, de Kenzo, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Limão Siciliano e Cardamomo, evolui com Gengibre e Coentro e firma base de Cedro e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Cardamomo",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Gengibre",
+        "Coentro",
+        "Hortelã"
+      ],
+      "fundo": [
+        "Cedro",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo L'Eau Par Kenzo Wild Edition (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo L'Eau Par Kenzo Wild Edition comprar",
+        "note": "Versão EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Empire Gold Desodorante Colônia",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (90%)",
+          "priceRange": "R$ 159 a R$ 199 (ref. BR)",
+          "searchQuery": "Hinode Empire Gold Desodorante Colonia comprar",
+          "description": "Compartilha notas de Limão Siciliano, Hortelã, Cedro na proposta amadeirado cítrico couro (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "hinode-empire-gold"
+        },
+        {
+          "name": "Club de Nuit Urban Man Armaf",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Urban Man Armaf comprar",
+          "description": "Compartilha notas de Cardamomo, Gengibre, Hortelã na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-urban-man-armaf"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Limão Siciliano, Gengibre, Hortelã na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-l-eau-pure",
+    "name": "L'Eau Pure",
+    "brand": "Kenzo",
+    "line": "L'Eau",
+    "imageUrl": "/images/perfumes/kenzo-l-eau-pure.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e cítrico.",
+    "summary": "L'Eau Pure, de Kenzo, apresenta construção familia olfativa: voltada ao público compartilhável. Abre com Tangerina e Limão, evolui com Lavanda Branca e Acorde aquático e firma base de Essência de Sândalo e Acorde Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Tangerina",
+        "Limão"
+      ],
+      "coracao": [
+        "Lavanda Branca",
+        "Acorde aquático"
+      ],
+      "fundo": [
+        "Essência de Sândalo",
+        "Acorde Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo L'Eau Pure (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 260 a R$ 330 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Kenzo L'Eau Pure comprar",
+        "note": "Versão oficial EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Lavanda Serene",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
+          "searchQuery": "WePink Lavanda Serene comprar",
+          "description": "Compartilha notas de Tangerina, Lavanda Branca na proposta amadeirado cítrico (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-lavanda-serene"
+        },
+        {
+          "name": "Marro Sport",
+          "brand": "Chlorophylla",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 110 a R$ 165 (ref. BR)",
+          "searchQuery": "Chlorophylla Marro Sport comprar",
+          "description": "Compartilha notas de Limão, Lavanda Branca, Essência de Sândalo na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "chlorophylla-marro-sport"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Tangerina, Acorde Almíscar na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-leau-kenzo-pour-femme",
+    "name": "L'Eau Kenzo Pour Femme",
+    "brand": "Kenzo",
+    "line": "L'Eau Kenzo",
+    "imageUrl": "/images/perfumes/kenzo-leau-kenzo-pour-femme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Aquático Hortelã Lótus",
+    "perfumer": "Perfumaria Kenzo",
+    "year": 1996,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco L'Eau Kenzo (Floral Aquático Hortelã Lótus)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#DCEFF2",
+    "bottleAccentHex": "#84B8C4",
+    "bottleMeaning": "Identidade visual da linha L'Eau Kenzo com foco em aquático e fresco.",
+    "summary": "L'Eau Kenzo Pour Femme de Kenzo traz perfil floral aquático hortelã lótus com notas de Junco, Hortelã, Vitória-Régia, Cedro.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aquático",
+        "pct": 94
+      },
+      {
+        "name": "fresco",
+        "pct": 90
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Junco",
+        "Hortelã",
+        "Lilás Verde",
+        "Mandarina",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Vitória-Régia",
+        "Pimenta",
+        "Pêssego Branco",
+        "Amarílis",
+        "Violeta",
+        "Rosa"
+      ],
+      "fundo": [
+        "Cedro",
+        "Almíscar Branco",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo L'Eau Kenzo Pour Femme (50ml, 100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 390 a R$ 550 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Kenzo L'Eau Kenzo Pour Femme comprar",
+        "note": "Versão oficial EDT (8 a 14%) dentro da linha L'Eau Kenzo de Kenzo."
+      },
+      "similares": [
+        {
+          "name": "Ninfa das Águas",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Alta afinidade aquático e fresco (91%)",
+          "priceRange": "R$ 169 a R$ 219 (ref. BR)",
+          "searchQuery": "Loccitane au Bresil Ninfa das Aguas Colonia comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta Rosa, Almíscar Branco na proposta floral verde aquático (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "loccitane-ninfa-das-aguas"
+        },
+        {
+          "name": "Blue Seduction for Women",
+          "brand": "Antonio Banderas",
+          "similarityLabel": "Alta afinidade aquático e fresco (97%)",
+          "priceRange": "R$ 135 a R$ 189 (ref. BR)",
+          "searchQuery": "Antonio Banderas Blue Seduction for Women comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Violeta, Almíscar Branco na proposta floral aquático melão pera (EDT (8 a 14%)).",
+          "linkedPerfumeId": "banderas-blue-seduction-women"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Versencia Crystal",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 169 a R$ 229 (ref. BR)",
+          "searchQuery": "Maison Alhambra Versencia Crystal comprar",
+          "description": "Compartilha notas de Almíscar Branco na proposta floral frutado peônia romã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-versencia-crystal"
+        },
+        {
+          "name": "Queen of Seduction",
+          "brand": "Antonio Banderas",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 145 a R$ 199 (ref. BR)",
+          "searchQuery": "Antonio Banderas Queen of Seduction comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Cedro na proposta floral aquático framboesa peônia (EDT (8 a 14%)).",
+          "linkedPerfumeId": "banderas-queen-of-seduction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-madly",
+    "name": "Madly",
+    "brand": "Kenzo",
+    "line": "Madly",
+    "imageUrl": "/images/perfumes/kenzo-madly.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e âmbar.",
+    "summary": "Madly, de Kenzo, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Laranja e Pimenta Rosa, evolui com Incenso e Heliotrópio e firma base de Almíscar e Cedro da Virgínia.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Incenso",
+        "Heliotrópio",
+        "Rosa"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Cedro da Virgínia",
+        "Vanille"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Madly (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 380 a R$ 460 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Madly comprar",
+        "note": "Versão EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Paris Lumiere Noire",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
+          "priceRange": "R$ 1.400 a R$ 1.460 (ref. BR)",
+          "searchQuery": "Maison Francis Kurkdjian Paris Lumiere Noire comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Incenso na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-francis-kurkdjian-paris-lumiere-noire"
+        },
+        {
+          "name": "Women",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Calvin Klein Women comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Incenso, Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "calvin-klein-women"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Almíscar, Cedro da Virgínia na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "Ventus Ela",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Ventus Ela comprar",
+          "description": "Compartilha notas de Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-ventus-ela"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-santal-marin-homme",
+    "name": "Santal Marin Homme",
+    "brand": "Kenzo",
+    "line": "Santal",
+    "imageUrl": "/images/perfumes/kenzo-santal-marin-homme.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e lavanda.",
+    "summary": "Santal Marin Homme, de Kenzo, apresenta construção familia olfativa: voltada ao público masculino. Abre com Acorde Marinho, evolui com Lavanda e firma base de Sândalo e Madeira Guaiac.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "lavanda",
+        "pct": 81
+      },
+      {
+        "name": "aquático",
+        "pct": 78
+      },
+      {
+        "name": "coco",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde Marinho"
+      ],
+      "coracao": [
+        "Lavanda"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Madeira Guaiac"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Santal Marin Homme (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 510 a R$ 650 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Kenzo Santal Marin Homme comprar",
+        "note": "Versão oficial EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Empire Sport",
+          "brand": "Hinode",
+          "similarityLabel": "Proposta amadeirado e lavanda semelhante (81%)",
+          "priceRange": "R$ 120 a R$ 210 (ref. BR)",
+          "searchQuery": "Hinode Empire Sport comprar",
+          "description": "Compartilha notas de Acorde Marinho, Lavanda, Sândalo na proposta aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "hinode-empire-sport"
+        },
+        {
+          "name": "Malbec Bleu",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta amadeirado e lavanda semelhante (75%)",
+          "priceRange": "R$ 199 a R$ 229 (ref. BR)",
+          "searchQuery": "Malbec Bleu O Boticario 100ml comprar",
+          "description": "Compartilha notas de Acorde Marinho, Lavanda, Sândalo na proposta fougère amadeirado aquático (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "malbec-bleu"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Malbec Ultra Bleu",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (77% afim)",
+          "priceRange": "R$ 229 a R$ 249 (ref. BR)",
+          "searchQuery": "Malbec Ultra Bleu O Boticario 100ml comprar",
+          "description": "Compartilha notas de Lavanda, Sândalo na proposta fougère amadeirado aquático (Deo Colônia (10 a 12%)).",
+          "linkedPerfumeId": "malbec-ultra-bleu"
+        },
+        {
+          "name": "Tropical Drink",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 149 a R$ 179",
+          "searchQuery": "Nuancielo Tropical Drink comprar",
+          "description": "Compartilha notas de Acorde Marinho, Sândalo na proposta amadeirado aromático tropical (EDP (15 a 18%)).",
+          "linkedPerfumeId": "tropical-drink-nuancielo"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-tokyo",
+    "name": "Tokyo",
+    "brand": "Kenzo",
+    "line": "Tokyo",
+    "imageUrl": "/images/perfumes/kenzo-tokyo.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Cítrico Especiado",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta cítrico especiado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes cítrico e especiado.",
+    "summary": "Tokyo, de Kenzo, apresenta construção cítrico especiado voltada ao público masculino. Abre com Limão Siciliano e Toranja, evolui com Laranja e Laranja Amarga e firma base de Chá e Bambu.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Toranja",
+        "Laranja"
+      ],
+      "coracao": [
+        "Laranja",
+        "Laranja Amarga",
+        "Pimenta Rosa"
+      ],
+      "fundo": [
+        "Chá",
+        "Bambu",
+        "Notas Verdes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo Tokyo (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Kenzo Tokyo comprar",
+        "note": "Versão EDT de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Bulgari Au The rouge \"Eau Parfumee\"",
+          "brand": "Bvlgari",
+          "similarityLabel": "Alta afinidade cítrico e especiado (97%)",
+          "priceRange": "R$ 1.440 a R$ 1.900 (ref. BR)",
+          "searchQuery": "Bvlgari Bulgari Au The rouge \"Eau Parfumee\" comprar",
+          "description": "Compartilha notas de Laranja, Pimenta Rosa, Chá na proposta cítrico especiado (EDC (3 a 6%)).",
+          "linkedPerfumeId": "bvlgari-bulgari-au-the-rouge-eau-parfumee"
+        },
+        {
+          "name": "Extreme Polo Sport",
+          "brand": "Ralph Lauren",
+          "similarityLabel": "Alta afinidade cítrico e especiado (97%)",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
+          "searchQuery": "Ralph Lauren Extreme Polo Sport comprar",
+          "description": "Compartilha notas de Pimenta Rosa na proposta cítrico especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "ralph-lauren-extreme-polo-sport"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ble",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Ble comprar",
+          "description": "Compartilha notas de Toranja, Pimenta Rosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-ble"
+        },
+        {
+          "name": "ARCTIC",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Valentino Viegas ARCTIC comprar",
+          "description": "Compartilha notas de Laranja, Notas Verdes na proposta cítrico floral branco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-arctic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kenzo-world",
+    "name": "World",
+    "brand": "Kenzo",
+    "line": "World",
+    "imageUrl": "/images/perfumes/kenzo-world.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Kenzo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kenzo alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kenzo centrada nos acordes amadeirado e floral branco.",
+    "summary": "World, de Kenzo, apresenta construção familia olfativa: voltada ao público feminino. Abre com Frutas Vermelhas, evolui com Peônia e Notas Florais e firma base de Ambroxan.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Frutas Vermelhas"
+      ],
+      "coracao": [
+        "Peônia",
+        "Notas Florais",
+        "Jasmim Egípcio"
+      ],
+      "fundo": [
+        "Ambroxan"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kenzo World (100ml)",
+        "brand": "Kenzo",
+        "priceRange": "R$ 340 a R$ 430 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Kenzo World comprar",
+        "note": "Versão oficial EDP de Kenzo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Euphoria Forbidden",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (91%)",
+          "priceRange": "R$ 250 a R$ 330 (ref. BR)",
+          "searchQuery": "Calvin Klein Euphoria Forbidden comprar",
+          "description": "Compartilha notas de Frutas Vermelhas, Peônia, Jasmim Egípcio na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "calvin-klein-euphoria-forbidden"
+        },
+        {
+          "name": "Goldea The Roman Night",
+          "brand": "Bvlgari",
+          "similarityLabel": "Alta afinidade amadeirado e floral branco (90%)",
+          "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+          "searchQuery": "Bvlgari Goldea The Roman Night comprar",
+          "description": "Compartilha notas de Frutas Vermelhas, Peônia, Jasmim Egípcio na proposta chipre floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bvlgari-goldea-the-roman-night"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fairy",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 160 a R$ 210",
+          "searchQuery": "Nuancielo Fairy comprar",
+          "description": "Compartilha notas de Peônia na proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-fairy"
+        },
+        {
+          "name": "Lv",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Lv comprar",
+          "description": "Compartilha notas de Jasmim Egípcio na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-lv"
+        }
+      ]
+    }
+  }
+]

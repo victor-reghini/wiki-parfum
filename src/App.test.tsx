@@ -44,10 +44,11 @@ describe('Wiki Parfum interactive flows', () => {
 
     await user.click(screen.getByRole('button', { name: 'Nacionais' }));
     await selectAtelierFilter(user, /Filtrar por marca/i, 'Jequiti', 'Jeq');
-    expect(screen.getByText('Cebolinha Desodorante Colônia')).toBeTruthy();
-    expect(screen.getByText('Mônica Desodorante Colônia')).toBeTruthy();
-    expect(screen.getByText('Magali Desodorante Colônia')).toBeTruthy();
-    expect(screen.getByText('Cascão Desodorante Colônia')).toBeTruthy();
+    expect(screen.getByText('Aire Azure')).toBeTruthy();
+    expect(screen.getByText('Aire Altitude')).toBeTruthy();
+    expect(screen.getByText('Aire Connection')).toBeTruthy();
+    expect(screen.getByText('Aire Energy')).toBeTruthy();
+    expect(screen.getByText('Caminho das Águas Lavanda')).toBeTruthy();
     expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
 
     await user.click(screen.getByRole('button', { name: /Limpar filtro de marca/i }));
@@ -117,7 +118,7 @@ describe('Wiki Parfum interactive flows', () => {
     await selectAtelierFilter(user, /Filtrar por ocasião/i, 'Inverno');
     await user.click(screen.getByRole('button', { name: /Ver todas/i }));
     expect(screen.getByText('Sauvage Elixir')).toBeTruthy();
-  });
+  }, 50_000);
 
   it('supports comparison tray, detail view sibling line navigation, partial sheets, and search by accords', async () => {
     const user = userEvent.setup();
@@ -472,8 +473,8 @@ describe('Wiki Parfum interactive flows', () => {
 
     expect(screen.getByRole('button', { name: 'Remover nota Íris' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Remover nota Baunilha' })).toBeTruthy();
-    expect(screen.getByText('Chance Eau de Parfum')).toBeTruthy();
-    expect(screen.getByText('Essencial Supreme')).toBeTruthy();
+    expect(screen.getByText('5th Avenue Eau de Parfum')).toBeTruthy();
+    expect(screen.getByText('24 Faubourg')).toBeTruthy();
     expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
     const resultsRegion = screen.getByRole('region', { name: 'Resultados do catálogo' });
     expect(within(resultsRegion).getAllByText('Baunilha').length).toBeGreaterThan(0);

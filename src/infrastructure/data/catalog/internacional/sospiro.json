@@ -1,0 +1,3854 @@
+[
+  {
+    "id": "sospiro-andante",
+    "name": "Andante",
+    "brand": "Sospiro",
+    "line": "Andante",
+    "imageUrl": "/images/perfumes/sospiro-andante.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Andante, de Sospiro, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Bergamota e Limão Siciliano, evolui com Mandarina e Chá e firma base de Patchouli e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Limão Siciliano",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Mandarina",
+        "Chá",
+        "Rosa"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Andante (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 910 a R$ 1.140 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Andante comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Rams",
+          "brand": "Blend Oud",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.100 a R$ 1.160 (ref. BR)",
+          "searchQuery": "Blend Oud Rams comprar",
+          "description": "Compartilha notas de Bergamota, Chá, Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "blend-oud-rams"
+        },
+        {
+          "name": "Blue Matcha",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 750 a R$ 810 (ref. BR)",
+          "searchQuery": "Montale Blue Matcha comprar",
+          "description": "Compartilha notas de Bergamota, Limão Siciliano, Chá na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-blue-matcha"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-basso",
+    "name": "Basso",
+    "brand": "Sospiro",
+    "line": "Basso",
+    "imageUrl": "/images/perfumes/sospiro-basso.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e cítrico.",
+    "summary": "Basso, de Sospiro, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com é Toranja. As, evolui com são: Ládano e Cravo e firma base de são: Vetiver e Musgo de Carvalho.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "é Toranja. As"
+      ],
+      "coracao": [
+        "são: Ládano",
+        "Cravo",
+        "Flor de Maio. As"
+      ],
+      "fundo": [
+        "são: Vetiver",
+        "Musgo de Carvalho",
+        "Sândalo",
+        "Noz-moscada",
+        "Cedro",
+        "Madeira Guaiac"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Basso (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 1.700 a R$ 2.180 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Sospiro Basso comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Lançamento - Travel Size Amyi 7.26",
+          "brand": "Amyi",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
+          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
+          "searchQuery": "Amyi Lançamento - Travel Size Amyi 7.26 comprar",
+          "description": "Compartilha notas de são: Vetiver, Sândalo, Noz-moscada na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amyi-lancamento-travel-size-amyi-7-26"
+        },
+        {
+          "name": "Sentiment",
+          "brand": "Escada",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 280 a R$ 340 (ref. BR)",
+          "searchQuery": "Escada Sentiment comprar",
+          "description": "Compartilha notas de são: Vetiver, Sândalo, Noz-moscada na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "escada-sentiment"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CVIII - Inspiração Olfativa Terre d'Hermès | Hermès -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (72%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
+          "description": "Compartilha notas de é Toranja. As, são: Vetiver, Cedro na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+        },
+        {
+          "name": "Last Man",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 150 a R$ 195 (ref. BR)",
+          "searchQuery": "Par Fun Last Man comprar",
+          "description": "Compartilha notas de é Toranja. As, são: Vetiver, Cedro na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-last-man"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-cavatina",
+    "name": "Cavatina",
+    "brand": "Sospiro",
+    "line": "Cavatina",
+    "imageUrl": "/images/perfumes/sospiro-cavatina.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Especiado",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta cítrico especiado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes cítrico e especiado.",
+    "summary": "Cavatina, de Sospiro, apresenta construção cítrico especiado voltada ao público compartilhável. Abre com são: Romã e Gelado de Fruta, evolui com são: Maçã e Magnólia e firma base de são: Almíscar Branco e Granadine.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "são: Romã",
+        "Gelado de Fruta",
+        "Groselha Preta",
+        "Pimenta Rosa",
+        "Mandarina. As"
+      ],
+      "coracao": [
+        "são: Maçã",
+        "Magnólia",
+        "Jasmim",
+        "Rosa",
+        "Frésia. As"
+      ],
+      "fundo": [
+        "são: Almíscar Branco",
+        "Granadine",
+        "Ambroxan"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Cavatina (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.430 a R$ 3.100 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Sospiro Cavatina comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Little Italy",
+          "brand": "Bond No. 9",
+          "similarityLabel": "Proposta cítrico e floral branco semelhante (78%)",
+          "priceRange": "R$ 1.400 a R$ 1.460 (ref. BR)",
+          "searchQuery": "Bond No. 9 Little Italy comprar",
+          "description": "Compartilha notas de Mandarina. As, Jasmim, são: Almíscar Branco na proposta cítrico doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-little-italy"
+        },
+        {
+          "name": "Crave Lovely",
+          "brand": "WePink",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (73%)",
+          "priceRange": "R$ 76 a R$ 101 (ref. BR)",
+          "searchQuery": "WePink Crave Lovely comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Mandarina. As na proposta cítrico especiado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "wepink-crave-lovely"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "OMNI AMY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala OMNI AMY comprar",
+          "description": "Compartilha notas de Pimenta Rosa, são: Maçã, Jasmim na proposta cítrico especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-omni-amy"
+        },
+        {
+          "name": "Mandarine",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Mandarine comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Mandarina. As, são: Maçã na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-mandarine"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-contralto",
+    "name": "Contralto",
+    "brand": "Sospiro",
+    "line": "Contralto",
+    "imageUrl": "/images/perfumes/sospiro-contralto.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Contralto, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com são: Pimenta Rosa e Flor de Laranjeira, evolui com são: Bagas de Zimbro e Junípero e firma base de são: Cashmeran e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "são: Pimenta Rosa",
+        "Flor de Laranjeira",
+        "Cravo-da-Índia. As"
+      ],
+      "coracao": [
+        "são: Bagas de Zimbro",
+        "Junípero",
+        "Madeira Guaiac",
+        "Castanha. As"
+      ],
+      "fundo": [
+        "são: Cashmeran",
+        "Baunilha",
+        "Bálsamo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Contralto (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 1.710 a R$ 2.180 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Sospiro Contralto comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Jabir Xerjoff K Collection",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.350 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Xerjoff Jabir Xerjoff K Collection comprar",
+          "description": "Compartilha notas de são: Pimenta Rosa, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-jabir-xerjoff-k-collection"
+        },
+        {
+          "name": "Aoud Vanille",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (92%)",
+          "priceRange": "R$ 620 a R$ 680 (ref. BR)",
+          "searchQuery": "Mancera Aoud Vanille comprar",
+          "description": "Compartilha notas de Madeira Guaiac, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-aoud-vanille"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de são: Pimenta Rosa, Flor de Laranjeira, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Compartilha notas de são: Pimenta Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-erba-oud",
+    "name": "Erba Oud",
+    "brand": "Sospiro",
+    "line": "Erba",
+    "imageUrl": "/images/perfumes/sospiro-erba-oud.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Erba Oud, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com são: Laranja e Bergamota, evolui com são: Melão e Maçã e firma base de são: Agarwood e Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "são: Laranja",
+        "Bergamota",
+        "Limão. As"
+      ],
+      "coracao": [
+        "são: Melão",
+        "Maçã",
+        "Açafrão",
+        "Pêssego. As"
+      ],
+      "fundo": [
+        "são: Agarwood",
+        "Couro",
+        "Baunilha",
+        "Almíscar Branco",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Erba Oud (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 1.160 a R$ 1.480 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Sospiro Erba Oud comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Eau de Toilette Vivence",
+          "brand": "Mahogany",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 260 a R$ 332 (ref. BR)",
+          "searchQuery": "Mahogany Eau de Toilette Vivence comprar",
+          "description": "Compartilha notas de são: Laranja, Bergamota, Limão. As na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "mahogany-eau-de-toilette-vivence"
+        },
+        {
+          "name": "Concept Perfume",
+          "brand": "Sacratu",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Sacratu Concept Perfume comprar",
+          "description": "Compartilha notas de são: Laranja, Bergamota, Limão. As na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-concept-perfume"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar Branco, Âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        },
+        {
+          "name": "Dubai Gold",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Dubai Gold comprar",
+          "description": "Compartilha notas de são: Laranja, Limão. As, Açafrão na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-dubai-gold"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-erba-pura-magica",
+    "name": "Erba Pura Mágica",
+    "brand": "Sospiro",
+    "line": "Erba",
+    "imageUrl": "/images/perfumes/sospiro-erba-pura-magica.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Erba Pura Mágica, de Sospiro, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com são: Notas Frutadas e Bergamota, evolui com são: Notas Balsâmicas e Raíz de Orris. As e firma base de são: Cedro e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "são: Notas Frutadas",
+        "Bergamota",
+        "Limão",
+        "Jasmim. As"
+      ],
+      "coracao": [
+        "são: Notas Balsâmicas",
+        "Raíz de Orris. As"
+      ],
+      "fundo": [
+        "são: Cedro",
+        "Almíscar",
+        "Caramelo",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Erba Pura Mágica (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.520 a R$ 3.220 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Sospiro Erba Pura Mágica comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Selfie Live Green - Mini",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro Selfie Live Green - Mini comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim. As, Âmbar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-selfie-live-green-mini"
+        },
+        {
+          "name": "Luna Xerjoff K Collection",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.440 a R$ 1.880 (ref. BR)",
+          "searchQuery": "Xerjoff Luna Xerjoff K Collection comprar",
+          "description": "Compartilha notas de Bergamota, Limão, Jasmim. As na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "xerjoff-luna-xerjoff-k-collection"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vortex",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Vortex comprar",
+          "description": "Compartilha notas de Bergamota, Limão, Jasmim. As na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-vortex"
+        },
+        {
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXLVII - Inspiração Olfativa Vibrato / Sospiro - comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim. As, são: Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxlvii-inspiracao-olfativa-vibrato-sospiro"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-il-padrino",
+    "name": "IL Padrino",
+    "brand": "Sospiro",
+    "line": "IL",
+    "imageUrl": "/images/perfumes/sospiro-il-padrino.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "IL Padrino, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Rum e Amaretto, evolui com Sândalo e Patchouli e firma base de Ládano e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rum",
+        "Amaretto",
+        "Blackcurrant",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Sândalo",
+        "Patchouli",
+        "Âmbar"
+      ],
+      "fundo": [
+        "Ládano",
+        "Baunilha",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro IL Padrino (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.410 a R$ 3.010 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro IL Padrino comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Lattafa Bade'e Al Oud Amethyst Fusion",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 350 a R$ 450 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Lattafa Bade'e Al Oud Amethyst Fusion comprar",
+          "description": "Compartilha notas de Rum, Amaretto, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-lattafa-bade-e-al-oud-amethyst-fusion"
+        },
+        {
+          "name": "Travel Size Amyi IX",
+          "brand": "Amyi",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
+          "searchQuery": "Amyi Travel Size Amyi IX comprar",
+          "description": "Compartilha notas de Sândalo, Âmbar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amyi-travel-size-amyi-ix"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Strong Absolut",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Strong Absolut comprar",
+          "description": "Compartilha notas de Rum, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-strong-absolut"
+        },
+        {
+          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Lumière Enchantée - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Bergamota, Patchouli, Âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-mezzo",
+    "name": "Mezzo",
+    "brand": "Sospiro",
+    "line": "Mezzo",
+    "imageUrl": "/images/perfumes/sospiro-mezzo.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Mezzo, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Bergamota e Mandarina, evolui com Vetiver e Maçã e firma base de Musgo e Tonka.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Mandarina",
+        "Gengibre"
+      ],
+      "coracao": [
+        "Vetiver",
+        "Maçã",
+        "Gengibre",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Musgo",
+        "Tonka",
+        "Patchouli",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Mezzo (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.410 a R$ 3.010 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Mezzo comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Real King Cologne",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Real King Cologne comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Gengibre na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-real-king-cologne"
+        },
+        {
+          "name": "Fantasy Kids Green",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 79 a R$ 104 (ref. BR)",
+          "searchQuery": "WePink Fantasy Kids Green comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Tonka na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "wepink-fantasy-kids-green"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXV (Chloe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
+          "description": "Compartilha notas de Bergamota, Maçã, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
+        },
+        {
+          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Euphoria Sensuale - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Maçã, Tonka, Patchouli na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-euphoria-sensuale-colecao-match-of-senses-parfum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-accento-viola",
+    "name": "Perfumes Accento Viola",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-accento-viola.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfumes Accento Viola, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Pimenta Rosa e Pimenta, evolui com Maçã e Abacaxi e firma base de Almíscar e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Pimenta",
+        "Maçã"
+      ],
+      "coracao": [
+        "Maçã",
+        "Abacaxi",
+        "Pinho"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Âmbar",
+        "Vetiver",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Accento Viola (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.320 a R$ 2.900 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Accento Viola comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Pure Love",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+          "searchQuery": "Montale Pure Love comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Âmbar, Vetiver na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-pure-love"
+        },
+        {
+          "name": "Accento V",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.100 a R$ 1.160 (ref. BR)",
+          "searchQuery": "Xerjoff Accento V comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Abacaxi, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-accento-v"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Almíscar, Âmbar, Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        },
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Maçã, Âmbar na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-afgano-puro",
+    "name": "Perfumes Afgano Puro",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-afgano-puro.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfumes Afgano Puro, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Baunilha e Cedro, evolui com Patchouli e Cedro e firma base de Almíscar e Tabaco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Baunilha",
+        "Cedro",
+        "Patchouli"
+      ],
+      "coracao": [
+        "Patchouli",
+        "Cedro"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Tabaco",
+        "Baunilha",
+        "Creating a long-lasting"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Afgano Puro (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.680 a R$ 3.350 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Afgano Puro comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Laylati",
+          "brand": "Xerjoff",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
+          "priceRange": "R$ 1.100 a R$ 1.160 (ref. BR)",
+          "searchQuery": "Xerjoff Laylati comprar",
+          "description": "Compartilha notas de Baunilha, Cedro, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-laylati"
+        },
+        {
+          "name": "4Dreams",
+          "brand": "WePink",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 76 a R$ 101 (ref. BR)",
+          "searchQuery": "WePink 4Dreams comprar",
+          "description": "Compartilha notas de Baunilha, Cedro, Patchouli na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "wepink-4dreams"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LIX (Aventus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson LIX (Aventus) comprar",
+          "description": "Compartilha notas de Baunilha, Patchouli, Almíscar na proposta chipre frutado esfumaçado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lix-aventus"
+        },
+        {
+          "name": "Fairy",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 160 a R$ 210",
+          "searchQuery": "Nuancielo Fairy comprar",
+          "description": "Compartilha notas de Baunilha, Cedro, Almíscar na proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-fairy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-basso",
+    "name": "Perfumes Basso",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-basso.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Perfumes Basso, de Sospiro, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Toranja e Pimenta Rosa, evolui com Pimenta Preta e Pimenta e firma base de Musgo de Carvalho e Musgo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Pimenta Rosa",
+        "Pimenta Preta"
+      ],
+      "coracao": [
+        "Pimenta Preta",
+        "Pimenta",
+        "Noz-moscada"
+      ],
+      "fundo": [
+        "Musgo de Carvalho",
+        "Musgo",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Basso (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.410 a R$ 3.010 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Basso comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "I’MAN Atomic",
+          "brand": "Ciclo Cosméticos",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 99 a R$ 126 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos I’MAN Atomic comprar",
+          "description": "Compartilha notas de Toranja, Pimenta Rosa, Musgo de Carvalho na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-i-man-atomic"
+        },
+        {
+          "name": "Intense Pepper",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
+          "searchQuery": "Montale Intense Pepper comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Pimenta Preta, Pimenta na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-intense-pepper"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXXXVII - Inspiração Olfativa - Limonata / Narcotica",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXXVII - Inspiração Olfativa - Limonata / Narcotica comprar",
+          "description": "Compartilha notas de Toranja, Pimenta Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxxxvii-inspiracao-olfativa-limonata-narcotica"
+        },
+        {
+          "name": "Checkmate",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Checkmate comprar",
+          "description": "Compartilha notas de Pimenta Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-checkmate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-bel-canto",
+    "name": "Perfumes Bel Canto",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-bel-canto.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfumes Bel Canto, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com A luminous harmony of citruses e Jasmim, evolui com Jasmim e Violeta e firma base de Notas Amadeiradas e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "A luminous harmony of citruses",
+        "Jasmim"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Violeta",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Notas Amadeiradas",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Bel Canto (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.120 a R$ 2.650 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Bel Canto comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Club de Nuit Oud",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 300 a R$ 400 (ref. BR)",
+          "searchQuery": "Armaf Club de Nuit Oud comprar",
+          "description": "Compartilha notas de Jasmim, Violeta, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-oud"
+        },
+        {
+          "name": "Armani Prive Musc Shamal",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
+          "searchQuery": "Giorgio Armani Armani Prive Musc Shamal comprar",
+          "description": "Compartilha notas de A luminous harmony of citruses, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-armani-prive-musc-shamal"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar, Almíscar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        },
+        {
+          "name": "Dubai Gold",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Dubai Gold comprar",
+          "description": "Compartilha notas de A luminous harmony of citruses, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-dubai-gold"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-cadenza",
+    "name": "Perfumes Cadenza",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-cadenza.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Perfumes Cadenza, de Sospiro, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Bergamota e Jasmim, evolui com Notas Amadeiradas e Notas Verdes e firma base de Notas Amadeiradas e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Jasmim",
+        "Setting a vibrant tone"
+      ],
+      "coracao": [
+        "Notas Amadeiradas",
+        "Notas Verdes",
+        "Lírio do Vale",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Notas Amadeiradas",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Cadenza (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.120 a R$ 2.650 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Cadenza comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Masculina GB Men Fresh",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
+          "searchQuery": "Giovanna Baby Masculina GB Men Fresh comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar, Almíscar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "giovanna-baby-masculina-gb-men-fresh"
+        },
+        {
+          "name": "DK Cashmere Mist",
+          "brand": "DKNY",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+          "searchQuery": "DKNY DK Cashmere Mist comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Notas Amadeiradas na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dkny-dk-cashmere-mist"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-contralto",
+    "name": "Perfumes Contralto",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-contralto.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfumes Contralto, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Cravo, evolui com Pimenta e Cravo e firma base de Castanha e Madeira Guaiaco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cravo"
+      ],
+      "coracao": [
+        "Pimenta",
+        "Cravo",
+        "Bagas de Zimbro"
+      ],
+      "fundo": [
+        "Castanha",
+        "Madeira Guaiaco",
+        "Cashmeran"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Contralto (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.120 a R$ 2.650 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Contralto comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Replica By the Fireplace for by Maison Margiela",
+          "brand": "Maison Margiela",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 340 a R$ 430 (ref. BR)",
+          "searchQuery": "Maison Margiela Replica By the Fireplace for by Maison Margiela comprar",
+          "description": "Compartilha notas de Cravo, Pimenta, Castanha na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "maison-margiela-replica-by-the-fireplace-for-by-maison-margiela"
+        },
+        {
+          "name": "Racconti di Viaggio",
+          "brand": "Arte Profumi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (92%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Arte Profumi Racconti di Viaggio comprar",
+          "description": "Compartilha notas de Cravo, Pimenta na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "arte-profumi-racconti-di-viaggio"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Liii",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Liii comprar",
+          "description": "Compartilha notas de Pimenta na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-liii"
+        },
+        {
+          "name": "Noām",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Noām comprar",
+          "description": "Compartilha notas de Madeira Guaiaco na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-noam"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-deep-ocean-amber",
+    "name": "Perfumes Deep Ocean Amber",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-deep-ocean-amber.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Âmbar Doce",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta âmbar doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes âmbar e doce.",
+    "summary": "Perfumes Deep Ocean Amber, de Sospiro, apresenta construção âmbar doce voltada ao público compartilhável. Abre com Pimenta e Violeta, evolui com Âmbar e Âmbar Cinzento e firma base de Ambrette e Benjoim.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "aquático",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta",
+        "Violeta",
+        "Âmbar"
+      ],
+      "coracao": [
+        "Âmbar",
+        "Âmbar Cinzento",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Ambrette",
+        "Benjoim",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Deep Ocean Amber (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.680 a R$ 3.350 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Deep Ocean Amber comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Pinkling",
+          "brand": "Paris Corner",
+          "similarityLabel": "Proposta âmbar e doce semelhante (83%)",
+          "priceRange": "R$ 280 a R$ 350 (ref. BR)",
+          "searchQuery": "Paris Corner Pinkling comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar, Benjoim na proposta âmbar doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-pinkling"
+        },
+        {
+          "name": "Mônica",
+          "brand": "Jequiti",
+          "similarityLabel": "Proposta âmbar e doce semelhante (79%)",
+          "priceRange": "R$ 22 a R$ 47 (ref. BR)",
+          "searchQuery": "Jequiti Mônica comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta baunilha âmbar (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "jequiti-monica"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Xxviii",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Xxviii comprar",
+          "description": "Compartilha notas de Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xxviii"
+        },
+        {
+          "name": "The Lions Club Courageux",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 220 a R$ 300 (ref. BR)",
+          "searchQuery": "Armaf The Lions Club Courageux comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-the-lions-club-courageux"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-dolce-melodia",
+    "name": "Perfumes Dolce Melodia",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-dolce-melodia.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfumes Dolce Melodia, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Laranja e Açafrão, evolui com Açafrão e Pera e firma base de Sândalo e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Açafrão"
+      ],
+      "coracao": [
+        "Açafrão",
+        "Pera",
+        "Groselha Preta"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Dolce Melodia (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.320 a R$ 2.900 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Dolce Melodia comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Deep Red",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 290 a R$ 370 (ref. BR)",
+          "searchQuery": "Hugo Boss Deep Red comprar",
+          "description": "Compartilha notas de Laranja, Pera, Groselha Preta na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hugo-boss-deep-red"
+        },
+        {
+          "name": "Dolce Violet",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana Dolce Violet comprar",
+          "description": "Compartilha notas de Pera, Groselha Preta, Sândalo na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "dolce-gabbana-dolce-violet"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dubai Gold",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Dubai Gold comprar",
+          "description": "Compartilha notas de Laranja, Açafrão, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-dubai-gold"
+        },
+        {
+          "name": "LXV (Chloe)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
+          "description": "Compartilha notas de Sândalo na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-dolce-sonata",
+    "name": "Perfumes Dolce Sonata",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-dolce-sonata.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Perfumes Dolce Sonata, de Sospiro, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Vibrant apricot e Framboesa, evolui com Jasmim e Rosa e firma base de Patchouli e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Vibrant apricot",
+        "Framboesa",
+        "And citrus",
+        "Weaving into a delicate"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Rosa",
+        "Incenso"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Almíscar",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Dolce Sonata (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.410 a R$ 3.010 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Dolce Sonata comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Musky Garden",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 620 a R$ 680 (ref. BR)",
+          "searchQuery": "Mancera Musky Garden comprar",
+          "description": "Compartilha notas de Framboesa, Jasmim, Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-musky-garden"
+        },
+        {
+          "name": "VF",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
+          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
+          "searchQuery": "WePink VF comprar",
+          "description": "Compartilha notas de Jasmim, Patchouli na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-vf"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Framboesa, Jasmim, Patchouli na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Framboesa, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-erba-leather",
+    "name": "Perfumes Erba Leather",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-erba-leather.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Perfumes Erba Leather, de Sospiro, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Maracujá e Bergamota, evolui com Maracujá e Jasmim e firma base de Couro e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Bergamota",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Maracujá",
+        "Jasmim",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Couro",
+        "Âmbar",
+        "Vetiver",
+        "Elegant"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Erba Leather (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.410 a R$ 3.010 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Erba Leather comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Happy New Year",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
+          "searchQuery": "WePink Happy New Year comprar",
+          "description": "Compartilha notas de Bergamota, Sândalo, Âmbar na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-happy-new-year"
+        },
+        {
+          "name": "Selfie Live Green - Mini",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro Selfie Live Green - Mini comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Âmbar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-selfie-live-green-mini"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "Vortex",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Vortex comprar",
+          "description": "Compartilha notas de Bergamota, Limão Siciliano, Jasmim na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-vortex"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-erba-oud",
+    "name": "Perfumes Erba Oud",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-erba-oud.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfumes Erba Oud, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Laranja e Bergamota, evolui com Laranja e Açafrão e firma base de Almíscar e Almíscar Branco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Bergamota",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Laranja",
+        "Açafrão",
+        "Maçã"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Almíscar Branco",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Erba Oud (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.120 a R$ 2.650 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Erba Oud comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Erba Oud",
+          "brand": "Sospiro",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.160 a R$ 1.480 (ref. BR)",
+          "searchQuery": "Sospiro Erba Oud comprar",
+          "description": "Compartilha notas de Laranja, Bergamota, Limão Siciliano na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sospiro-erba-oud"
+        },
+        {
+          "name": "Clean Suede (Formerly Tom of Finland)",
+          "brand": "Europerfumes Etat Libre d'Orange",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Europerfumes Etat Libre d'Orange Clean Suede (Formerly Tom of Finland) comprar",
+          "description": "Compartilha notas de Laranja, Limão Siciliano, Açafrão na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "europerfumes-etat-libre-d-orange-clean-suede-formerly-tom-of-finland"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Erba Ouro",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Erba Ouro comprar",
+          "description": "Compartilha notas de Laranja, Bergamota, Limão Siciliano na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-erba-ouro"
+        },
+        {
+          "name": "Dubai Gold",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Dubai Gold comprar",
+          "description": "Compartilha notas de Laranja, Limão Siciliano, Açafrão na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-dubai-gold"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-erba-pura-magica",
+    "name": "Perfumes Erba Pura Magica",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-erba-pura-magica.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Perfumes Erba Pura Magica, de Sospiro, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com A vibrant burst of fruity notes e Limão Siciliano, evolui com Jasmim e Íris e firma base de Cedro e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "A vibrant burst of fruity notes",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Íris",
+        "Caramelo"
+      ],
+      "fundo": [
+        "Cedro",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Erba Pura Magica (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.000 a R$ 2.500 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Erba Pura Magica comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Luna Xerjoff K Collection",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.440 a R$ 1.880 (ref. BR)",
+          "searchQuery": "Xerjoff Luna Xerjoff K Collection comprar",
+          "description": "Compartilha notas de Limão Siciliano, Jasmim, Íris na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "xerjoff-luna-xerjoff-k-collection"
+        },
+        {
+          "name": "Selfie Live Green - Mini",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro Selfie Live Green - Mini comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-selfie-live-green-mini"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Li",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Li comprar",
+          "description": "Compartilha notas de Limão Siciliano, Jasmim, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-li"
+        },
+        {
+          "name": "Unique Red",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 162 a R$ 207 (ref. BR)",
+          "searchQuery": "In The Box Unique Red comprar",
+          "description": "Compartilha notas de Jasmim, Cedro, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-unique-red"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-liberto",
+    "name": "Perfumes Liberto",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-liberto.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfumes Liberto, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Bergamota e Pêssego, evolui com Ozonic elements e Enriched with subtle Spices e firma base de Baunilha e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Pêssego",
+        "Lavanda"
+      ],
+      "coracao": [
+        "Ozonic elements",
+        "Enriched with subtle Spices",
+        "Lírio do Vale",
+        "And Carnation"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Patchouli",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Liberto (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.320 a R$ 2.900 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Liberto comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "GODDY inspirado em Goddess - BB",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala GODDY inspirado em Goddess - BB comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
+        },
+        {
+          "name": "Intense Peach",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Intense Peach comprar",
+          "description": "Compartilha notas de Bergamota, Pêssego, Lírio do Vale na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-intense-peach"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lix",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Lix comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-lix"
+        },
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-maraschino",
+    "name": "Perfumes Maraschino",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-maraschino.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfumes Maraschino, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Cereja e Amêndoa, evolui com Heliotrópio e Íris e firma base de Baunilha e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cereja",
+        "Amêndoa",
+        "Morango",
+        "Pêssego"
+      ],
+      "coracao": [
+        "Heliotrópio",
+        "Íris",
+        "Jasmim Sambac",
+        "Mimosa"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Vetiver",
+        "Almíscar",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Maraschino (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.410 a R$ 3.010 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Maraschino comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Vanilla Hope",
+          "brand": "WePink",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
+          "searchQuery": "WePink Vanilla Hope comprar",
+          "description": "Compartilha notas de Amêndoa, Heliotrópio, Jasmim Sambac na proposta amadeirado baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-vanilla-hope"
+        },
+        {
+          "name": "Green Born In Roma Donna",
+          "brand": "Valentino",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 500 a R$ 640 (ref. BR)",
+          "searchQuery": "Valentino Green Born In Roma Donna comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-green-born-in-roma-donna"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Hyp",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Hyp comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Baunilha, Vetiver na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-hyp"
+        },
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Jasmim Sambac, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-opera-grande",
+    "name": "Perfumes Opera Grande",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-opera-grande.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Perfumes Opera Grande, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Noz-moscada e Rosa, evolui com Rosa Turca e Ylang-Ylang e firma base de Almíscar e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Noz-moscada",
+        "Rosa",
+        "Rosa Turca"
+      ],
+      "coracao": [
+        "Rosa Turca",
+        "Ylang-Ylang",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Baunilha",
+        "Cedro",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Opera Grande (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.680 a R$ 3.350 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Opera Grande comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Opera V",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.100 a R$ 1.190 (ref. BR)",
+          "searchQuery": "Xerjoff Opera V comprar",
+          "description": "Compartilha notas de Noz-moscada, Rosa, Ylang-Ylang na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-opera-v"
+        },
+        {
+          "name": "Nero Oudh",
+          "brand": "Tiziana Terenzi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.150 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Tiziana Terenzi Nero Oudh comprar",
+          "description": "Compartilha notas de Rosa, Ylang-Ylang, Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "tiziana-terenzi-nero-oudh"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Noz-moscada, Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        },
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Rosa, Baunilha, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-pasticcio",
+    "name": "Perfumes Pasticcio",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-pasticcio.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Perfumes Pasticcio, de Sospiro, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Bergamota e Laranja, evolui com Lima e Gerânio e firma base de Sândalo e Íris.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Laranja",
+        "Lima"
+      ],
+      "coracao": [
+        "Lima",
+        "Gerânio",
+        "Notas Verdes"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Íris",
+        "Heliotrópio",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Pasticcio (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.120 a R$ 2.650 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Pasticcio comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Psychedelic Love Initio",
+          "brand": "Initio Parfums Privés",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (92%)",
+          "priceRange": "R$ 1.400 a R$ 1.850 (ref. BR)",
+          "searchQuery": "Initio Parfums Privés Psychedelic Love Initio comprar",
+          "description": "Compartilha notas de Bergamota, Sândalo, Heliotrópio na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "initio-parfums-prives-psychedelic-love-initio"
+        },
+        {
+          "name": "Hespéridé Colognisé",
+          "brand": "Nishane",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
+          "searchQuery": "Nishane Hespéridé Colognisé comprar",
+          "description": "Compartilha notas de Bergamota, Laranja, Lima na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "nishane-hesperide-colognise"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        },
+        {
+          "name": "Erol",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Erol comprar",
+          "description": "Compartilha notas de Bergamota, Lima, Notas Verdes na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-erol"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-prima-donna",
+    "name": "Perfumes Prima Donna",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-prima-donna.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Âmbar Doce",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta âmbar doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes âmbar e doce.",
+    "summary": "Perfumes Prima Donna, de Sospiro, apresenta construção âmbar doce voltada ao público compartilhável. Abre com Fresh fruits e Jasmim, evolui com Rosa e Jasmim e firma base de Âmbar e Chocolate.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Fresh fruits",
+        "Jasmim"
+      ],
+      "coracao": [
+        "Rosa",
+        "Jasmim",
+        "Lírio do Vale"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Chocolate",
+        "Natural resin",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Prima Donna (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.120 a R$ 2.650 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Prima Donna comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Lili Fantasy",
+          "brand": "Juliette Has a Gun",
+          "similarityLabel": "Alta afinidade âmbar e doce (92%)",
+          "priceRange": "R$ 720 a R$ 780 (ref. BR)",
+          "searchQuery": "Juliette Has a Gun Lili Fantasy comprar",
+          "description": "Compartilha notas de Jasmim, Rosa, Âmbar na proposta âmbar doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "juliette-has-a-gun-lili-fantasy"
+        },
+        {
+          "name": "5 Floral Amber Sensual Musk",
+          "brand": "Rosendo Mateu",
+          "similarityLabel": "Proposta âmbar e floral branco semelhante (80%)",
+          "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+          "searchQuery": "Rosendo Mateu 5 Floral Amber Sensual Musk comprar",
+          "description": "Compartilha notas de Rosa, Âmbar, Almíscar na proposta âmbar floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rosendo-mateu-5-floral-amber-sensual-musk"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "ALIENO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala ALIENO comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-alieno"
+        },
+        {
+          "name": "L (Valaya)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 270 a R$ 330 (ref. BR)",
+          "searchQuery": "Brian Peterson L (Valaya) comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-l-valaya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-tenore",
+    "name": "Perfumes Tenore",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-tenore.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Perfumes Tenore, de Sospiro, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Limão Siciliano e Providing a bright, evolui com Lavanda e Lírio do Vale e firma base de Woodsy notes e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Providing a bright",
+        "Invigorating start"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Lírio do Vale",
+        "Lírio"
+      ],
+      "fundo": [
+        "Woodsy notes",
+        "Patchouli",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Tenore (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.410 a R$ 3.010 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Tenore comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Ejaazi",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Ejaazi comprar",
+          "description": "Compartilha notas de Limão Siciliano, Lavanda, Lírio do Vale na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-ejaazi"
+        },
+        {
+          "name": "Man Blue",
+          "brand": "Mercedes-Benz",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Mercedes-Benz Man Blue comprar",
+          "description": "Compartilha notas de Lavanda, Âmbar, Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "mercedes-benz-man-blue"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Lavanda, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        },
+        {
+          "name": "Omnia IV - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Omnia IV - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Lavanda, Patchouli, Almíscar na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-omnia-iv-colecao-match-of-senses-parfum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-perfumes-vibranna",
+    "name": "Perfumes Vibranna",
+    "brand": "Sospiro",
+    "line": "Perfumes",
+    "imageUrl": "/images/perfumes/sospiro-perfumes-vibranna.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Perfumes Vibranna, de Sospiro, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Íris e Patchouli, evolui com Musgo e Âmbar e firma base de The skin with a smooth.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "atalcado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Íris",
+        "Patchouli",
+        "Musgo"
+      ],
+      "coracao": [
+        "Musgo",
+        "Âmbar"
+      ],
+      "fundo": [
+        "The skin with a smooth"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Perfumes Vibranna (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.410 a R$ 3.010 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Sospiro Perfumes Vibranna comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Club De Nuit Man All Over",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (82%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Armaf Club De Nuit Man All Over comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-club-de-nuit-man-all-over"
+        },
+        {
+          "name": "Aoud Violet",
+          "brand": "Mancera",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
+          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
+          "searchQuery": "Mancera Aoud Violet comprar",
+          "description": "Compartilha notas de Patchouli, Musgo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mancera-aoud-violet"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "CXVII (Delphinus)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (74%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
+          "description": "Compartilha notas de Patchouli, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
+        },
+        {
+          "name": "Omnia IV - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Omnia IV - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Patchouli na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-omnia-iv-colecao-match-of-senses-parfum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-vibrato",
+    "name": "Vibrato Eau de Parfum",
+    "brand": "Sospiro",
+    "line": "Sospiro Classica",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico Floral Amadeirado Gengibre",
+    "perfumer": "Perfumaria Sospiro",
+    "year": 2022,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Alta (2h30)",
+    "bottleColorType": "Frasco Sospiro Classica (Cítrico Floral Amadeirado Gengibre)",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#2E665E",
+    "bottleAccentHex": "#D5B267",
+    "bottleMeaning": "Identidade visual de nicho da linha Sospiro Classica com foco em cítrico e especiado.",
+    "summary": "Obra de Christian Provenzano apontada como uma versão ainda mais duradoura e refinada do DNA Bvlgari Tygar.",
+    "occasions": [
+      "Dia a dia",
+      "Verão",
+      "Trabalho",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 66,
+      "primavera": 92,
+      "verao": 92,
+      "outono": 82,
+      "dia": 92,
+      "noite": 82
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 98
+      },
+      {
+        "name": "especiado",
+        "pct": 88
+      },
+      {
+        "name": "atalcado",
+        "pct": 82
+      },
+      {
+        "name": "almiscarado",
+        "pct": 82
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Toranja",
+        "Bergamota",
+        "Jasmim",
+        "Magnólia"
+      ],
+      "coracao": [
+        "Gengibre",
+        "Notas Herbais",
+        "Notas Atalcadas"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Cedro",
+        "Âmbar",
+        "Patchouli",
+        "Raiz de Íris"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Vibrato Eau de Parfum",
+        "brand": "Sospiro",
+        "priceRange": "R$ 1.890 a R$ 2.490 (ref. BR)",
+        "stores": "Boutiques de nicho, Pequi Perfumes e The King of Decants",
+        "searchQuery": "Sospiro Vibrato Eau de Parfum comprar",
+        "note": "Alta perfumaria de nicho (EDP (15 a 20%)) comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Rosa Damascena",
+          "brand": "Granado",
+          "similarityLabel": "Proposta cítrico e atalcado semelhante (78%)",
+          "priceRange": "R$ 115 a R$ 310 (ref. BR)",
+          "searchQuery": "Granado Rosa Damascena comprar",
+          "description": "Compartilha notas de Toranja, Bergamota, Jasmim na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "granado-rosa-damascena"
+        },
+        {
+          "name": "Her London Dream",
+          "brand": "Burberry",
+          "similarityLabel": "Proposta cítrico e especiado semelhante (85%)",
+          "priceRange": "R$ 490 a R$ 820 (ref. BR)",
+          "searchQuery": "Burberry Her London Dream comprar",
+          "description": "Compartilha notas de Gengibre, Almíscar, Âmbar na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "burberry-burberry-her-london-dream"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Essences 03",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alternativa acessível (75% afim)",
+          "priceRange": "R$ 140 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Essences 03 comprar",
+          "description": "Compartilha notas de Toranja, Bergamota, Jasmim na proposta chipre floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-essences-03"
+        },
+        {
+          "name": "Limão Taiti & Neroli",
+          "brand": "Granado",
+          "similarityLabel": "Alternativa acessível (73% afim)",
+          "priceRange": "R$ 115 a R$ 310 (ref. BR)",
+          "searchQuery": "Granado Limao Taiti & Neroli comprar",
+          "description": "Compartilha notas de Almíscar, Cedro, Âmbar na proposta cítrico (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "granado-limao-taiti-neroli"
+        }
+      ]
+    },
+    "imageUrl": "/images/perfumes/sospiro-vibrato.png"
+  },
+  {
+    "id": "sospiro-vibranna",
+    "name": "Vibranna",
+    "brand": "Sospiro",
+    "line": "Vibranna",
+    "imageUrl": "/images/perfumes/sospiro-vibranna.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e âmbar.",
+    "summary": "Vibranna, de Sospiro, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Íris e Bergamota, evolui com Musgo e Lírio e firma base de Almíscar e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Íris",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Musgo",
+        "Lírio",
+        "Noz-moscada"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Patchouli",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Vibranna (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 2.440 a R$ 3.050 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Sospiro Vibranna comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "La Vie est Belle Florale",
+          "brand": "Lancôme",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 540 a R$ 710 (ref. BR)",
+          "searchQuery": "Lancôme La Vie est Belle Florale comprar",
+          "description": "Compartilha notas de Íris, Bergamota, Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lancome-la-vie-est-belle-florale"
+        },
+        {
+          "name": "Marveine",
+          "brand": "Michael Cinco",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.840 a R$ 2.300 (ref. BR)",
+          "searchQuery": "Michael Cinco Marveine comprar",
+          "description": "Compartilha notas de Íris, Bergamota, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "michael-cinco-marveine"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ventus Ela",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Ventus Ela comprar",
+          "description": "Compartilha notas de Almíscar, Patchouli na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-ventus-ela"
+        },
+        {
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXLVII - Inspiração Olfativa Vibrato / Sospiro - comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxlvii-inspiracao-olfativa-vibrato-sospiro"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sospiro-vibrato-edp",
+    "name": "Vibrato - - Edp",
+    "brand": "Sospiro",
+    "line": "Vibrato",
+    "imageUrl": "/images/perfumes/sospiro-vibrato-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Sospiro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Sospiro alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Sospiro centrada nos acordes amadeirado e baunilha.",
+    "summary": "Vibrato - - Edp, de Sospiro, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Grapefruit e Bergamota, evolui com Magnólia e Rosa Damascena e firma base de Vetiver e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Grapefruit",
+        "Bergamota",
+        "Mandarina",
+        "Gengibre",
+        "Alecrim"
+      ],
+      "coracao": [
+        "Magnólia",
+        "Rosa Damascena",
+        "Madeira Clara"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Patchouli",
+        "Sândalo Indiano",
+        "Almíscar",
+        "Âmbar Cristalino",
+        "Fava Tonka"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sospiro Vibrato - - Edp (100ml)",
+        "brand": "Sospiro",
+        "priceRange": "R$ 1.980 a R$ 2.530 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Sospiro Vibrato - - Edp comprar",
+        "note": "Versão oficial EDP de Sospiro comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Cael",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Thera Cosméticos Cael comprar",
+          "description": "Compartilha notas de Grapefruit, Bergamota, Gengibre na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cosmeticos-cael"
+        },
+        {
+          "name": "Ginger Club",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Ginger Club comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Gengibre na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-ginger-club"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Almíscar, Âmbar Cristalino na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        },
+        {
+          "name": "Cxxvii",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Cxxvii comprar",
+          "description": "Compartilha notas de Gengibre, Vetiver, Âmbar Cristalino na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxxvii"
+        }
+      ]
+    }
+  }
+]

@@ -967,6 +967,121 @@
     }
   },
   {
+    "id": "avatim-camelia",
+    "name": "Camélia",
+    "brand": "Avatim",
+    "line": "Camélia",
+    "imageUrl": "/images/perfumes/avatim-camelia.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Aromático Floral branco",
+    "perfumer": "Equipe de Perfumaria Avatim",
+    "concentration": "Deo Colônia",
+    "concentrationShort": "Deo Colônia (5 a 12%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco contemporâneo da perfumaria nacional com linhas equilibradas",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E8468",
+    "bottleAccentHex": "#C7AF91",
+    "bottleMeaning": "Identidade visual da linha Avatim harmonizada aos acordes aromático e floral branco.",
+    "summary": "Camélia, de Avatim, é uma fragrância aromático floral branco de perfil feminino criada para o mercado brasileiro. Sua evolução abre com Bambu, revela um coração marcado por Íris e Camélia e assenta sobre uma base confortável de Incenso.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 52,
+      "primavera": 88,
+      "verao": 94,
+      "outono": 80,
+      "dia": 92,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 96
+      },
+      {
+        "name": "floral branco",
+        "pct": 85
+      },
+      {
+        "name": "doce",
+        "pct": 79
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "âmbar",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bambu"
+      ],
+      "coracao": [
+        "Íris",
+        "Camélia",
+        "Mel"
+      ],
+      "fundo": [
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avatim Camélia (100ml)",
+        "brand": "Avatim",
+        "priceRange": "R$ 140 a R$ 170 (ref. BR)",
+        "stores": "Loja oficial Avatim e consultores autorizados no Brasil",
+        "searchQuery": "Avatim Camélia comprar",
+        "note": "Versão oficial Deo Colônia (5 a 12%) da perfumaria nacional Avatim."
+      },
+      "similares": [
+        {
+          "name": "Rosa Brasilis",
+          "brand": "Avatim",
+          "similarityLabel": "Proposta aromático e floral branco semelhante (70%)",
+          "priceRange": "R$ 130 a R$ 160 (ref. BR)",
+          "searchQuery": "Avatim Rosa Brasilis comprar",
+          "description": "Compartilha notas de Bambu, Incenso na proposta aromático floral branco (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "avatim-rosa-brasilis"
+        },
+        {
+          "name": "Aqua Allegoria Flora Nymphea",
+          "brand": "Guerlain",
+          "similarityLabel": "Proposta aromático e floral branco semelhante (70%)",
+          "priceRange": "R$ 560 a R$ 980 (ref. BR)",
+          "searchQuery": "Guerlain Aqua Allegoria Flora Nymphea comprar",
+          "description": "Compartilha notas de Mel na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "guerlain-aqua-allegoria-flora-nymphea"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Alina",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Alina comprar",
+          "description": "Segue a mesma proposta floral frutado mel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-alina"
+        }
+      ]
+    }
+  },
+  {
     "id": "avatim-gigi-hair",
     "name": "Gigi Hair",
     "brand": "Avatim",
@@ -2042,6 +2157,125 @@
           "searchQuery": "Avatim Apoena Relicario comprar",
           "description": "Mais especiado-fresco com gengibre, tangerina e lichia.",
           "linkedPerfumeId": "avatim-apoena"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avatim-rosa-brasilis",
+    "name": "Rosa Brasilis",
+    "brand": "Avatim",
+    "line": "Rosa",
+    "imageUrl": "/images/perfumes/avatim-rosa-brasilis.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "50ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Aromático Floral branco",
+    "perfumer": "Equipe de Perfumaria Avatim",
+    "concentration": "Deo Colônia",
+    "concentrationShort": "Deo Colônia (5 a 12%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco contemporâneo da perfumaria nacional com linhas equilibradas",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9E8468",
+    "bottleAccentHex": "#C7AF91",
+    "bottleMeaning": "Identidade visual da linha Avatim harmonizada aos acordes aromático e floral branco.",
+    "summary": "Rosa Brasilis, de Avatim, é uma fragrância aromático floral branco de perfil feminino criada para o mercado brasileiro. Sua evolução abre com Limão e Lima, revela um coração marcado por Rosa e Gardênia e assenta sobre uma base confortável de Madeira e Musk.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 52,
+      "primavera": 88,
+      "verao": 94,
+      "outono": 80,
+      "dia": 92,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 96
+      },
+      {
+        "name": "floral branco",
+        "pct": 85
+      },
+      {
+        "name": "amadeirado",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 76
+      },
+      {
+        "name": "cítrico",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão",
+        "Lima",
+        "Bambu"
+      ],
+      "coracao": [
+        "Rosa",
+        "Gardênia",
+        "Lírio do Vale"
+      ],
+      "fundo": [
+        "Madeira",
+        "Musk",
+        "Incenso"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avatim Rosa Brasilis (50ml)",
+        "brand": "Avatim",
+        "priceRange": "R$ 130 a R$ 160 (ref. BR)",
+        "stores": "Loja oficial Avatim e consultores autorizados no Brasil",
+        "searchQuery": "Avatim Rosa Brasilis comprar",
+        "note": "Versão oficial Deo Colônia (5 a 12%) da perfumaria nacional Avatim."
+      },
+      "similares": [
+        {
+          "name": "J'adore Eau de Toilette",
+          "brand": "Dior",
+          "similarityLabel": "Proposta floral branco e amadeirado semelhante (74%)",
+          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
+          "searchQuery": "Dior J'adore Eau de Toilette comprar",
+          "description": "Compartilha notas de Limão, Rosa, Musk na proposta floral luminoso (EDT (8 a 14%)).",
+          "linkedPerfumeId": "dior-jadore-edt"
+        },
+        {
+          "name": "Sensi White Notes",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Proposta aromático e floral branco semelhante (76%)",
+          "priceRange": "R$ 520 a R$ 860 (ref. BR)",
+          "searchQuery": "Giorgio Armani Sensi White Notes comprar",
+          "description": "Compartilha notas de Limão, Lima, Rosa na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "giorgio-armani-sensi-white-notes"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (85%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Rosa, Musk na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
         }
       ]
     }

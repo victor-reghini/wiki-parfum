@@ -1,0 +1,2135 @@
+[
+  {
+    "id": "davidoff-champion",
+    "name": "Champion",
+    "brand": "Davidoff",
+    "line": "Champion",
+    "imageUrl": "/images/perfumes/davidoff-champion.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes amadeirado e cítrico.",
+    "summary": "Champion, de Davidoff, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Limão Siciliano e Sálvia Esclareia, evolui com Sálvia e Cedro e firma base de Sálvia e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      },
+      {
+        "name": "fresco",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Sálvia Esclareia",
+        "Sálvia"
+      ],
+      "coracao": [
+        "Sálvia",
+        "Cedro",
+        "Musgo"
+      ],
+      "fundo": [
+        "Sálvia",
+        "Cedro",
+        "Musgo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Champion (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 220 a R$ 290 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Davidoff Champion comprar",
+        "note": "Versão EDT de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Bvlgari Man Wood Essence",
+          "brand": "Bvlgari",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 560 a R$ 760 (ref. BR)",
+          "searchQuery": "Bvlgari Bvlgari Man Wood Essence comprar",
+          "description": "Compartilha notas de Limão Siciliano, Cedro na proposta amadeirado cipreste cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bvlgari-man-wood-essence"
+        },
+        {
+          "name": "L'Eau d'Issey Pour Homme",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (88%)",
+          "priceRange": "R$ 420 a R$ 590 (ref. BR)",
+          "searchQuery": "Issey Miyake L'Eau d'Issey Pour Homme comprar",
+          "description": "Compartilha notas de Limão Siciliano, Sálvia, Cedro na proposta amadeirado aquático cítrico (EDT (8 a 14%)).",
+          "linkedPerfumeId": "issey-miyake-leau-dissey-pour-homme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Áquila",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Aquila comprar",
+          "description": "Compartilha notas de Limão Siciliano, Sálvia, Cedro na proposta amadeirado aquático yuzu (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-aquila"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-elixir-man-parfum",
+    "name": "Cool Elixir Man Parfum",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-elixir-man-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes amadeirado e baunilha.",
+    "summary": "Cool Elixir Man Parfum, de Davidoff, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Pêssego e Baunilha, evolui com Lavanda e Flor de Gengibre e firma base de Laranja Valência e Elemi.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pêssego",
+        "Baunilha"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Flor de Gengibre"
+      ],
+      "fundo": [
+        "Laranja Valência",
+        "Elemi",
+        "Âmbar",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Elixir Man Parfum (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 260 a R$ 340 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Davidoff Cool Elixir Man Parfum comprar",
+        "note": "Versão oficial Parfum de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "The Most Wanted",
+          "brand": "Azzaro",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (79%)",
+          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
+          "searchQuery": "Azzaro The Most Wanted comprar",
+          "description": "Compartilha notas de Baunilha, Flor de Gengibre na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "azzaro-the-most-wanted"
+        },
+        {
+          "name": "Sama *",
+          "brand": "Mawwal",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 210 a R$ 260 (ref. BR)",
+          "searchQuery": "Mawwal Sama * comprar",
+          "description": "Compartilha notas de Pêssego, Baunilha, Flor de Gengibre na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mawwal-sama"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar, Musk na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-elixir-woman-parfum-intense",
+    "name": "Cool Elixir Woman Parfum Intense",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-elixir-woman-parfum-intense.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes amadeirado e baunilha.",
+    "summary": "Cool Elixir Woman Parfum Intense, de Davidoff, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Tangerina Verde e Maçã, evolui com Manga e Lavanda e firma base de Baunilha e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Tangerina Verde",
+        "Maçã",
+        "Cardamomo",
+        "Violeta"
+      ],
+      "coracao": [
+        "Manga",
+        "Lavanda",
+        "Pimenta Preta",
+        "Patchouli",
+        "Peônia"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar",
+        "Madeira de Teca",
+        "Vetiver",
+        "Musgo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Elixir Woman Parfum Intense (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Davidoff Cool Elixir Woman Parfum Intense comprar",
+        "note": "Versão oficial Parfum de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Burberry Goddess Eau de Parfum Intense",
+          "brand": "Burberry",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (80%)",
+          "priceRange": "R$ 740 a R$ 940 (ref. BR)",
+          "searchQuery": "Burberry Burberry Goddess Eau de Parfum Intense comprar",
+          "description": "Compartilha notas de Lavanda, Patchouli, Baunilha na proposta aromático amadeirado quádrupla baunilha (EDP Intense (18 a 22%)).",
+          "linkedPerfumeId": "burberry-goddess-intense"
+        },
+        {
+          "name": "Tag Uomo Rosso Anti-perspirant Roll On",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Armaf Tag Uomo Rosso Anti-perspirant Roll On comprar",
+          "description": "Compartilha notas de Cardamomo, Lavanda, Pimenta Preta na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-tag-uomo-rosso-anti-perspirant-roll-on"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water",
+    "name": "Cool Water",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-water.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes amadeirado e cítrico.",
+    "summary": "Cool Water, de Davidoff, apresenta construção familia olfativa: voltada ao público feminino. Abre com Melão e Lótus, evolui com Lótus e Vitória Régia e firma base de Almíscar e Vetiver.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Melão",
+        "Lótus",
+        "Limão",
+        "Abacaxi",
+        "Marmelo",
+        "Calone"
+      ],
+      "coracao": [
+        "Lótus",
+        "Vitória Régia",
+        "Lírio-do-Vale",
+        "Jasmim",
+        "Mel",
+        "Espinheiro branco"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Vetiver",
+        "Raiz de Violeta",
+        "Framboesa",
+        "Pêssego",
+        "Amora"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 400 a R$ 500 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Davidoff Cool Water comprar",
+        "note": "Versão oficial EDT de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Fun Sensation",
+          "brand": "Adidas",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 75 a R$ 135 (ref. BR)",
+          "searchQuery": "Adidas Fun Sensation comprar",
+          "description": "Compartilha notas de Limão, Almíscar, Raiz de Violeta na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "adidas-fun-sensation"
+        },
+        {
+          "name": "Loveme Silver Parfum",
+          "brand": "Tous",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 730 a R$ 930 (ref. BR)",
+          "searchQuery": "Tous Loveme Silver Parfum comprar",
+          "description": "Compartilha notas de Jasmim, Almíscar, Pêssego na proposta familia olfativa: (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "tous-loveme-silver-parfum"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dácia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Dacia comprar",
+          "description": "Compartilha notas de Limão, Abacaxi, Jasmim na proposta chipre floral pimenta rosa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-dacia"
+        },
+        {
+          "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
+          "description": "Compartilha notas de Lírio-do-Vale, Jasmim, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water-deep",
+    "name": "Cool Water Deep",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-water-deep.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes amadeirado e âmbar.",
+    "summary": "Cool Water Deep, de Davidoff, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Kiwi e Mandarina, evolui com Fir resin e Sálvia Esclareia e firma base de Ládano e Hinoki wood.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Kiwi",
+        "Mandarina",
+        "Cactus",
+        "Zimbro"
+      ],
+      "coracao": [
+        "Fir resin",
+        "Sálvia Esclareia",
+        "Cedro"
+      ],
+      "fundo": [
+        "Ládano",
+        "Hinoki wood",
+        "Madeira Guaiaco",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water Deep (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Davidoff Cool Water Deep comprar",
+        "note": "Versão EDT de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Hawas Nautilus",
+          "brand": "Rasasi",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (81%)",
+          "priceRange": "R$ 280 a R$ 370 (ref. BR)",
+          "searchQuery": "Rasasi Hawas Nautilus comprar",
+          "description": "Compartilha notas de Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rasasi-hawas-nautilus"
+        },
+        {
+          "name": "Interlude 53",
+          "brand": "Amouage",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (92%)",
+          "priceRange": "R$ 1.650 a R$ 2.150 (ref. BR)",
+          "searchQuery": "Amouage Interlude 53 comprar",
+          "description": "Compartilha notas de Ládano na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "amouage-interlude-53"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water-intense",
+    "name": "Cool Water Intense",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-water-intense.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Âmbar Cítrico",
+    "perfumer": "Annick Menardo",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta âmbar cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes âmbar e cítrico.",
+    "summary": "Cool Water Intense, de Davidoff, apresenta construção âmbar cítrico voltada ao público masculino. Abre com Mandarina e Coco, evolui com Âmbar e firma base de Mandarina e Coco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "coco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Coco",
+        "Âmbar"
+      ],
+      "coracao": [
+        "Âmbar"
+      ],
+      "fundo": [
+        "Mandarina",
+        "Coco",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water Intense (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Davidoff Cool Water Intense comprar",
+        "note": "Versão EDP de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Cocoventura",
+          "brand": "Sapientiae Niche",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (81%)",
+          "priceRange": "R$ 175 a R$ 215 (ref. BR)",
+          "searchQuery": "Sapientiae Niche Cocoventura comprar",
+          "description": "Compartilha notas de Coco na proposta cítrico coco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "sapientiae-niche-cocoventura"
+        },
+        {
+          "name": "Virgin Island Water",
+          "brand": "Creed",
+          "similarityLabel": "Proposta cítrico e coco semelhante (70%)",
+          "priceRange": "R$ 2.390 a R$ 2.990 (ref. BR)",
+          "searchQuery": "Creed Virgin Island Water comprar",
+          "description": "Compartilha notas de Mandarina, Coco na proposta cítrico coco rum tropical (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-virgin-island-water"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "My Island",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun My Island comprar",
+          "description": "Compartilha notas de Mandarina, Coco na proposta cítrico coco rum tropical (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-my-island"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water-into-the-ocean",
+    "name": "Cool Water Into The Ocean",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-water-into-the-ocean.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral branco Frutado",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta floral branco frutado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#D496AB",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes floral branco e frutado.",
+    "summary": "Cool Water Into The Ocean, de Davidoff, apresenta construção floral branco frutado voltada ao público feminino. Abre com Maçã e Abacaxi, evolui com Melão e Hortelã e firma base de Hortelã e Pinho.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 78,
+      "verao": 70,
+      "outono": 76,
+      "dia": 62,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "aquático",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã",
+        "Abacaxi",
+        "Melão"
+      ],
+      "coracao": [
+        "Melão",
+        "Hortelã",
+        "Pinho"
+      ],
+      "fundo": [
+        "Hortelã",
+        "Pinho",
+        "Íris"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water Into The Ocean (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Davidoff Cool Water Into The Ocean comprar",
+        "note": "Versão EDT de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "J'Adore In Joy",
+          "brand": "Dior",
+          "similarityLabel": "Proposta floral branco e frutado semelhante (83%)",
+          "priceRange": "R$ 620 a R$ 980 (ref. BR)",
+          "searchQuery": "Dior J'Adore In Joy comprar",
+          "description": "Segue a mesma proposta floral frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dior-j-adore-in-joy"
+        },
+        {
+          "name": "5th Avenue Eau de Parfum",
+          "brand": "Elizabeth Arden",
+          "similarityLabel": "Proposta floral branco e frutado semelhante (71%)",
+          "priceRange": "R$ 180 a R$ 260",
+          "searchQuery": "Elizabeth Arden 5th Avenue Eau de Parfum comprar",
+          "description": "Compartilha notas de Íris na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "elizabeth-arden-5th-avenue-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Mayar Natural Intense",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 189 a R$ 249 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Mayar Natural Intense comprar",
+          "description": "Compartilha notas de Melão na proposta floral aquático verde (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-mayar-natural-intense"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water-man",
+    "name": "Cool Water Man",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-water-man.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes amadeirado e âmbar.",
+    "summary": "Cool Water Man, de Davidoff, apresenta construção familia olfativa: voltada ao público masculino. Abre com Coentro e Hortelã, evolui com Lavanda e firma base de Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "lavanda",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Coentro",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Lavanda"
+      ],
+      "fundo": [
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water Man (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 200 a R$ 250 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Davidoff Cool Water Man comprar",
+        "note": "Versão oficial EDT de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Beau de Jour",
+          "brand": "Tom Ford",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.200 a R$ 1.290 (ref. BR)",
+          "searchQuery": "Tom Ford Beau de Jour comprar",
+          "description": "Compartilha notas de Hortelã, Lavanda, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tom-ford-beau-de-jour"
+        },
+        {
+          "name": "Woody Mambo Edt",
+          "brand": "Paris Elysees",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 120 a R$ 170 (ref. BR)",
+          "searchQuery": "Paris Elysees Woody Mambo Edt comprar",
+          "description": "Compartilha notas de Hortelã, Lavanda, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "paris-elysees-woody-mambo-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Xxii",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Xxii comprar",
+          "description": "Compartilha notas de Lavanda na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xxii"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water-man-elixir-parfum",
+    "name": "Cool Water Man Elixir Parfum",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-water-man-elixir-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes amadeirado e floral branco.",
+    "summary": "Cool Water Man Elixir Parfum, de Davidoff, apresenta construção familia olfativa: voltada ao público masculino. Abre com Óxido de rosa, evolui com Lavanda e firma base de Oud.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      },
+      {
+        "name": "aquático",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Óxido de rosa"
+      ],
+      "coracao": [
+        "Lavanda"
+      ],
+      "fundo": [
+        "Oud"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water Man Elixir Parfum (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 390 a R$ 500 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Davidoff Cool Water Man Elixir Parfum comprar",
+        "note": "Versão oficial Parfum de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Platinum Label",
+          "brand": "Perry Ellis",
+          "similarityLabel": "Proposta amadeirado e floral branco semelhante (81%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Perry Ellis Platinum Label comprar",
+          "description": "Compartilha notas de Óxido de rosa, Lavanda na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "perry-ellis-platinum-label"
+        },
+        {
+          "name": "Aromáticos Lavanda",
+          "brand": "Phebo",
+          "similarityLabel": "Proposta amadeirado e floral branco semelhante (83%)",
+          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "searchQuery": "Phebo Aromáticos Lavanda comprar",
+          "description": "Compartilha notas de Óxido de rosa, Lavanda na proposta familia olfativa: (EDT (5 a 15%)).",
+          "linkedPerfumeId": "phebo-aromaticos-lavanda"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Checkmate",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Checkmate comprar",
+          "description": "Compartilha notas de Óxido de rosa, Lavanda, Oud na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-checkmate"
+        },
+        {
+          "name": "XLIX (Green Irísh Tweed)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XLIX (Green Irish Tweed) comprar",
+          "description": "Compartilha notas de Óxido de rosa, Lavanda na proposta fougère amadeirado verde (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water-night-dive",
+    "name": "Cool Water Night Dive",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-water-night-dive.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Âmbar Especiado",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta âmbar especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes âmbar e especiado.",
+    "summary": "Cool Water Night Dive, de Davidoff, apresenta construção âmbar especiado voltada ao público masculino. Abre com Pimenta Preta e Pimenta, evolui com Sálvia e Âmbar e firma base de Almíscar e Tabaco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Preta",
+        "Pimenta",
+        "Sálvia"
+      ],
+      "coracao": [
+        "Sálvia",
+        "Âmbar",
+        "Almíscar"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Tabaco",
+        "Camurça"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water Night Dive (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Davidoff Cool Water Night Dive comprar",
+        "note": "Versão EDT de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Malbec Tradicional",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta âmbar e especiado semelhante (78%)",
+          "priceRange": "R$ 199 a R$ 229 (ref. BR)",
+          "searchQuery": "Malbec Tradicional O Boticario 100ml comprar",
+          "description": "Compartilha notas de Pimenta, Âmbar, Almíscar na proposta amadeirado especiado (Deo Colônia (10 a 12%)).",
+          "linkedPerfumeId": "malbec-tradicional"
+        },
+        {
+          "name": "Essencial Palo Santo Masculino Deo Parfum",
+          "brand": "Natura",
+          "similarityLabel": "Proposta âmbar e especiado semelhante (74%)",
+          "priceRange": "R$ 249 a R$ 289 (ref. BR)",
+          "searchQuery": "Natura Essencial Palo Santo Masculino Deo Parfum comprar",
+          "description": "Compartilha notas de Pimenta Preta, Sálvia, Âmbar na proposta amadeirado especiado palo santo (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "essencial-palo-santo-masc"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Absolut",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Absolut comprar",
+          "description": "Compartilha notas de Pimenta, Âmbar na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-absolut"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water-sea-rose",
+    "name": "Cool Water Sea Rose",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-water-sea-rose.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#D496AB",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes floral branco e frutado.",
+    "summary": "Cool Water Sea Rose, de Davidoff, apresenta construção familia olfativa: voltada ao público feminino. Abre com Pera, evolui com Peônia Rosa e firma base de Almíscar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 78,
+      "verao": 70,
+      "outono": 76,
+      "dia": 62,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "aquático",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pera"
+      ],
+      "coracao": [
+        "Peônia Rosa"
+      ],
+      "fundo": [
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water Sea Rose (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 340 a R$ 430 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Davidoff Cool Water Sea Rose comprar",
+        "note": "Versão oficial EDT de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Especially",
+          "brand": "Escada",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 290 a R$ 350 (ref. BR)",
+          "searchQuery": "Escada Especially comprar",
+          "description": "Compartilha notas de Pera, Peônia Rosa, Almíscar na proposta floral branco frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "escada-especially"
+        },
+        {
+          "name": "Flor de Mandacaru",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "LOccitane au Bresil Flor de Mandacaru comprar",
+          "description": "Compartilha notas de Pera, Peônia Rosa, Almíscar na proposta floral aveludado fresco (Bruma Corporal (3 a 5%)).",
+          "linkedPerfumeId": "loccitane-flor-de-mandacaru"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Glow",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Glow comprar",
+          "description": "Compartilha notas de Pera, Peônia Rosa, Almíscar na proposta chipre floral rosa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-glow"
+        },
+        {
+          "name": "Elegance Eau de Parfum",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
+          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
+          "description": "Compartilha notas de Pera, Peônia Rosa, Almíscar na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-elegance-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water-sea-rose-coral",
+    "name": "Cool Water Sea Rose Coral",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-water-sea-rose-coral.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes amadeirado e cítrico.",
+    "summary": "Cool Water Sea Rose Coral, de Davidoff, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Mandarina e Rosa, evolui com Cashmeran e firma base de Mandarina e Rosa.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Rosa",
+        "Cashmeran"
+      ],
+      "coracao": [
+        "Cashmeran"
+      ],
+      "fundo": [
+        "Mandarina",
+        "Rosa",
+        "Cashmeran"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water Sea Rose Coral (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Davidoff Cool Water Sea Rose Coral comprar",
+        "note": "Versão EDP de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Miss Grey",
+          "brand": "Fiorucci",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
+          "priceRange": "R$ 65 a R$ 85 (ref. BR)",
+          "searchQuery": "Fiorucci Miss Grey comprar",
+          "description": "Compartilha notas de Mandarina, Rosa na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "fiorucci-miss-grey"
+        },
+        {
+          "name": "Nostalgia",
+          "brand": "Granado",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
+          "priceRange": "R$ 255 a R$ 310 (ref. BR)",
+          "searchQuery": "Granado Nostalgia Eau de Parfum 75ml comprar",
+          "description": "Compartilha notas de Mandarina, Rosa, Cashmeran na proposta floral amadeirado musk (EDP (15 a 18%)).",
+          "linkedPerfumeId": "granado-nostalgia"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Mandarina, Rosa na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water-summer-dive",
+    "name": "Cool Water Summer Dive",
+    "brand": "Davidoff",
+    "line": "Cool",
+    "imageUrl": "/images/perfumes/davidoff-cool-water-summer-dive.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Cítrico Frutado",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta cítrico frutado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#589BB8",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes cítrico e frutado.",
+    "summary": "Cool Water Summer Dive, de Davidoff, apresenta construção cítrico frutado voltada ao público masculino. Abre com Limão Siciliano e Toranja, evolui com Mandarina e Bagas de Zimbro e firma base de Zimbro e Manjericão.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 70
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "frutado",
+        "pct": 81
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Toranja",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Mandarina",
+        "Bagas de Zimbro",
+        "Zimbro"
+      ],
+      "fundo": [
+        "Zimbro",
+        "Manjericão",
+        "Sálvia"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water Summer Dive (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Davidoff Cool Water Summer Dive comprar",
+        "note": "Versão EDT de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Empire Gold Desodorante Colônia",
+          "brand": "Hinode",
+          "similarityLabel": "Proposta cítrico e frutado semelhante (85%)",
+          "priceRange": "R$ 159 a R$ 199 (ref. BR)",
+          "searchQuery": "Hinode Empire Gold Desodorante Colonia comprar",
+          "description": "Compartilha notas de Limão Siciliano, Toranja, Sálvia na proposta amadeirado cítrico couro (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "hinode-empire-gold"
+        },
+        {
+          "name": "Bleu Noir Extreme",
+          "brand": "Narciso Rodriguez",
+          "similarityLabel": "Proposta cítrico e frutado semelhante (77%)",
+          "priceRange": "R$ 320 a R$ 430 (ref. BR)",
+          "searchQuery": "Narciso Rodriguez Bleu Noir Extreme comprar",
+          "description": "Compartilha notas de Limão Siciliano, Mandarina, Manjericão na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "narciso-rodriguez-bleu-noir-extreme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Makathén",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Makathen comprar",
+          "description": "Compartilha notas de Toranja na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-makathen"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-cool-water-ocean-extreme",
+    "name": "Cool Water Ocean Extreme",
+    "brand": "Davidoff",
+    "line": "Cool Water",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Aquático Oceânico",
+    "perfumer": "Perfumaria Davidoff",
+    "year": 2016,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Cool Water (Aromático Aquático Oceânico)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#256B9E",
+    "bottleAccentHex": "#B6C1C7",
+    "bottleMeaning": "Identidade visual da linha Cool Water com destaque para aquático e aromático.",
+    "summary": "Frescor oceânico revigorante da linha Cool Water com hortelã gelada, água do mar e madeiras limpas.",
+    "occasions": [
+      "Dia a dia",
+      "Verão",
+      "Calor",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 46,
+      "primavera": 88,
+      "verao": 96,
+      "outono": 70,
+      "dia": 94,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aquático",
+        "pct": 95
+      },
+      {
+        "name": "aromático",
+        "pct": 90
+      },
+      {
+        "name": "fresco",
+        "pct": 90
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Hortelã",
+        "Alecrim",
+        "Bagas de Zimbro"
+      ],
+      "coracao": [
+        "Água do Mar",
+        "Lavanda",
+        "Gerânio",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Algas Marinhas",
+        "Almíscar",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Cool Water Ocean Extreme",
+        "brand": "Davidoff",
+        "priceRange": "R$ 269 a R$ 359 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web, Renner",
+        "searchQuery": "Davidoff Cool Water Ocean Extreme comprar",
+        "note": "Versão oficial EDT (8 a 15%) comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Acqua Essenziale",
+          "brand": "Salvatore Ferragamo",
+          "similarityLabel": "Proposta aquático e aromático semelhante (79%)",
+          "priceRange": "R$ 329 a R$ 449 (ref. BR)",
+          "searchQuery": "Salvatore Ferragamo Acqua Essenziale comprar",
+          "description": "Compartilha notas de Hortelã, Alecrim, Lavanda na proposta aromático fougère aquático (EDT (8 a 15%)).",
+          "linkedPerfumeId": "ferragamo-acqua-essenziale"
+        },
+        {
+          "name": "Eudora H Acqua Desodorante Colônia",
+          "brand": "Eudora",
+          "similarityLabel": "Proposta aquático e aromático semelhante (78%)",
+          "priceRange": "R$ 134 a R$ 159 (ref. BR)",
+          "searchQuery": "Eudora Eudora H Acqua Desodorante Colonia comprar",
+          "description": "Compartilha notas de Alecrim, Lavanda, Gerânio na proposta aromático aquático alecrim (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-h-acqua"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Malta",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Malta comprar",
+          "description": "Compartilha notas de Alecrim, Gerânio, Algas Marinhas na proposta aromático aquático incensado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-malta"
+        }
+      ]
+    },
+    "imageUrl": "/images/perfumes/davidoff-cool-water-ocean-extreme.png"
+  },
+  {
+    "id": "davidoff-echo",
+    "name": "Echo",
+    "brand": "Davidoff",
+    "line": "Echo",
+    "imageUrl": "/images/perfumes/davidoff-echo.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Âmbar Especiado",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta âmbar especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes âmbar e especiado.",
+    "summary": "Echo, de Davidoff, apresenta construção âmbar especiado voltada ao público feminino. Abre com Canela e Íris, evolui com Violeta e Peônia e firma base de Osmanthus e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Canela",
+        "Íris",
+        "Violeta"
+      ],
+      "coracao": [
+        "Violeta",
+        "Peônia",
+        "Osmanthus"
+      ],
+      "fundo": [
+        "Osmanthus",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Echo (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Davidoff Echo comprar",
+        "note": "Versão EDP de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Miracle",
+          "brand": "Lancôme",
+          "similarityLabel": "Alta afinidade âmbar e especiado (97%)",
+          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "searchQuery": "Lancôme Miracle comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta âmbar especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-miracle"
+        },
+        {
+          "name": "Noa Fleur",
+          "brand": "Cacharel",
+          "similarityLabel": "Alta afinidade âmbar e especiado (90%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Cacharel Noa Fleur comprar",
+          "description": "Compartilha notas de Peônia, Almíscar na proposta âmbar especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "cacharel-noa-fleur"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "L (Valaya)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 270 a R$ 330 (ref. BR)",
+          "searchQuery": "Brian Peterson L (Valaya) comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (Parfum (25 a 35%)).",
+          "linkedPerfumeId": "brian-peterson-l-valaya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-good-life",
+    "name": "Good Life",
+    "brand": "Davidoff",
+    "line": "Good",
+    "imageUrl": "/images/perfumes/davidoff-good-life.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes amadeirado e âmbar.",
+    "summary": "Good Life, de Davidoff, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Figo e Jasmim, evolui com Magnólia e Figo e firma base de Sândalo e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Figo",
+        "Jasmim",
+        "Rosa"
+      ],
+      "coracao": [
+        "Magnólia",
+        "Figo",
+        "Íris",
+        "Ylang-Ylang"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Âmbar",
+        "Pimenta",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Good Life (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Davidoff Good Life comprar",
+        "note": "Versão EDP de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Decadence",
+          "brand": "Marc Jacobs",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 420 a R$ 510 (ref. BR)",
+          "searchQuery": "Marc Jacobs Decadence comprar",
+          "description": "Compartilha notas de Jasmim, Rosa, Íris na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "marc-jacobs-decadence"
+        },
+        {
+          "name": "Gold",
+          "brand": "Bebe",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (91%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Bebe Gold comprar",
+          "description": "Compartilha notas de Jasmim, Rosa, Sândalo na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bebe-gold"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Rosa, Âmbar na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-hot-water",
+    "name": "Hot Water",
+    "brand": "Davidoff",
+    "line": "Hot",
+    "imageUrl": "/images/perfumes/davidoff-hot-water.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Davidoff",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Davidoff alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Davidoff centrada nos acordes amadeirado e âmbar.",
+    "summary": "Hot Water, de Davidoff, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Manjericão e Patchouli, evolui com Benjoim e firma base de Manjericão e Patchouli.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Manjericão",
+        "Patchouli",
+        "Benjoim"
+      ],
+      "coracao": [
+        "Benjoim"
+      ],
+      "fundo": [
+        "Manjericão",
+        "Patchouli",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Hot Water (100ml)",
+        "brand": "Davidoff",
+        "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "Davidoff Hot Water comprar",
+        "note": "Versão EDT de Davidoff comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Polo Modern Reserve",
+          "brand": "Ralph Lauren",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (93%)",
+          "priceRange": "R$ 420 a R$ 720 (ref. BR)",
+          "searchQuery": "Ralph Lauren Polo Modern Reserve comprar",
+          "description": "Compartilha notas de Manjericão, Patchouli na proposta amadeirado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "ralph-lauren-polo-modern-reserve"
+        },
+        {
+          "name": "Explorer Extreme",
+          "brand": "Montblanc",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 520 a R$ 680 (ref. BR)",
+          "searchQuery": "Montblanc Explorer Extreme comprar",
+          "description": "Compartilha notas de Patchouli na proposta amadeirado couro âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "montblanc-explorer-extreme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Shiyaaka For Men (Blue)",
+          "brand": "Khadlaj",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 169 a R$ 229 (ref. BR)",
+          "searchQuery": "Khadlaj Shiyaaka For Men (Blue) comprar",
+          "description": "Compartilha notas de Manjericão, Patchouli na proposta aromático especiado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "khadlaj-shiyaaka-blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davidoff-zino",
+    "name": "Zino Davidoff",
+    "brand": "Davidoff",
+    "line": "Zino",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Suíça",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Oriental Patchouli",
+    "perfumer": "Perfumaria Davidoff",
+    "year": 1986,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 15%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Zino (Amadeirado Oriental Patchouli)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#A65F2E",
+    "bottleAccentHex": "#232323",
+    "bottleMeaning": "Identidade visual da linha Zino com destaque para amadeirado e lavanda.",
+    "summary": "Obra-prima masculina atemporal de Michel Almairac que inspirou nichos modernos com pau-rosa brasileiro, lavanda e patchouli.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 68,
+      "verao": 32,
+      "outono": 86,
+      "dia": 56,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 94
+      },
+      {
+        "name": "lavanda",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "baunilha",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pau-Rosa Brasileiro",
+        "Lavanda",
+        "Sálvia Esclaréia",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Rosa",
+        "Gerânio",
+        "Jasmim",
+        "Lírio-do-Vale"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Sândalo",
+        "Baunilha",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Davidoff Zino Davidoff",
+        "brand": "Davidoff",
+        "priceRange": "R$ 249 a R$ 339 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web, Renner",
+        "searchQuery": "Davidoff Zino Davidoff comprar",
+        "note": "Versão oficial EDT (8 a 15%) comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Uomo Born in Roma Intense",
+          "brand": "Valentino",
+          "similarityLabel": "Alta afinidade amadeirado e lavanda (97%)",
+          "priceRange": "R$ 660 a R$ 860 (ref. BR)",
+          "searchQuery": "Valentino Uomo Born in Roma Intense comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta oriental baunilha lavanda vetiver (EDP Intense (18 a 22%)).",
+          "linkedPerfumeId": "valentino-uomo-bir-intense"
+        },
+        {
+          "name": "Bois du Portugal",
+          "brand": "Creed",
+          "similarityLabel": "Proposta amadeirado e lavanda semelhante (76%)",
+          "priceRange": "R$ 2.100 a R$ 2.950 (ref. BR)",
+          "searchQuery": "Creed Bois du Portugal comprar",
+          "description": "Compartilha notas de Lavanda, Bergamota, Sândalo na proposta oriental amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-bois-du-portugal"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "The Kingdom For Men",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes The Kingdom For Men comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta aromático especiado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-the-kingdom-men"
+        }
+      ]
+    },
+    "imageUrl": "/images/perfumes/davidoff-zino.png"
+  }
+]
