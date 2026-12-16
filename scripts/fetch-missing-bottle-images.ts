@@ -6,6 +6,7 @@ import { pathToFileURL } from 'node:url';
 import sharp from 'sharp';
 import type { Perfume } from '../src/domain/entities/Perfume';
 import { PERFUMES_CATALOG } from '../src/infrastructure/data/perfumesCatalog';
+import { selectBestBottleWebp } from './cutoutQuality';
 import { syncCatalogPerfumes } from './sync-catalog-similares';
 
 const USER_AGENT =
@@ -734,12 +735,6 @@ async function findInIndexedCatalog(
   return null;
 }
 
-function isNeutralLight(r: number, g: number, b: number): boolean {
-  const max = Math.max(r, g, b);
-  const min = Math.min(r, g, b);
-  return min >= 230 && max - min <= 20;
-}
-
 export async function convertToStudioCutoutWebp(
   imageBuffer: Buffer,
   checkAspect = false,
@@ -755,140 +750,8 @@ export async function convertToStudioCutoutWebp(
     }
   }
 
-  const { data, info } = await sharp(imageBuffer)
-    .ensureAlpha()
-    .resize({ height: 520, withoutEnlargement: true })
-    .raw()
-    .toBuffer({ resolveWithObject: true });
-
-  const { width, height, channels } = info;
-  const idxAt = (x: number, y: number) => (y * width + x) * channels;
-
-  // Check if perimeter already has significant alpha transparency
-  let borderCount = 0;
-  let transparentBorderCount = 0;
-  for (let x = 0; x < width; x += 1) {
-    borderCount += 2;
-    if (data[idxAt(x, 0) + 3] < 32) transparentBorderCount += 1;
-    if (data[idxAt(x, height - 1) + 3] < 32) transparentBorderCount += 1;
-  }
-  for (let y = 0; y < height; y += 1) {
-    borderCount += 2;
-    if (data[idxAt(0, y) + 3] < 32) transparentBorderCount += 1;
-    if (data[idxAt(width - 1, y) + 3] < 32) transparentBorderCount += 1;
-  }
-
-  const alreadyTransparent = transparentBorderCount / Math.max(1, borderCount) >= 0.3;
-
-  const corners: [number, number][] = [
-    [0, 0],
-    [width - 1, 0],
-    [0, height - 1],
-    [width - 1, height - 1],
-  ];
-  let lightCorners = 0;
-  let sumR = 0;
-  let sumG = 0;
-  let sumB = 0;
-  for (const [cx, cy] of corners) {
-    const i = idxAt(cx, cy);
-    if (isNeutralLight(data[i], data[i + 1], data[i + 2])) {
-      lightCorners += 1;
-      sumR += data[i];
-      sumG += data[i + 1];
-      sumB += data[i + 2];
-    }
-  }
-
-  let processedBuffer: Buffer;
-  if (!alreadyTransparent && lightCorners >= 3) {
-    const bgR = sumR / lightCorners;
-    const bgG = sumG / lightCorners;
-    const bgB = sumB / lightCorners;
-
-    const visited = new Uint8Array(width * height);
-    const queue = new Int32Array(width * height);
-    let head = 0;
-    let tail = 0;
-
-    const pushIfSeed = (x: number, y: number) => {
-      const pos = y * width + x;
-      if (visited[pos]) return;
-      const i = pos * channels;
-      const dist = Math.hypot(data[i] - bgR, data[i + 1] - bgG, data[i + 2] - bgB);
-      if (dist <= 32) {
-        visited[pos] = 1;
-        queue[tail] = pos;
-        tail += 1;
-      }
-    };
-
-    for (let x = 0; x < width; x += 1) {
-      pushIfSeed(x, 0);
-      pushIfSeed(x, height - 1);
-    }
-    for (let y = 0; y < height; y += 1) {
-      pushIfSeed(0, y);
-      pushIfSeed(width - 1, y);
-    }
-
-    while (head < tail) {
-      const pos = queue[head];
-      head += 1;
-      const x = pos % width;
-      const y = (pos - x) / width;
-      const i = pos * channels;
-      const dist = Math.hypot(data[i] - bgR, data[i + 1] - bgG, data[i + 2] - bgB);
-
-      if (dist <= 28) {
-        data[i + 3] = 0;
-      } else {
-        const factor = Math.min(1, Math.max(0, (dist - 28) / 16));
-        data[i + 3] = Math.round(data[i + 3] * factor);
-      }
-
-      if (dist <= 36) {
-        const neighbors: [number, number][] = [
-          [x - 1, y],
-          [x + 1, y],
-          [x, y - 1],
-          [x, y + 1],
-        ];
-        for (const [nx, ny] of neighbors) {
-          if (nx < 0 || ny < 0 || nx >= width || ny >= height) continue;
-          const npos = ny * width + nx;
-          if (visited[npos]) continue;
-          const ni = npos * channels;
-          const ndist = Math.hypot(data[ni] - bgR, data[ni + 1] - bgG, data[ni + 2] - bgB);
-          if (ndist <= 44) {
-            visited[npos] = 1;
-            queue[tail] = npos;
-            tail += 1;
-          }
-        }
-      }
-    }
-
-    processedBuffer = await sharp(data, { raw: { width, height, channels } }).png().toBuffer();
-  } else {
-    processedBuffer = await sharp(data, { raw: { width, height, channels } }).png().toBuffer();
-  }
-
-  let trimmedBuffer = processedBuffer;
-  try {
-    const candidateTrim = await sharp(processedBuffer).trim({ threshold: 10 }).toBuffer();
-    const trimMeta = await sharp(candidateTrim).metadata();
-    if (trimMeta.width && trimMeta.height && trimMeta.width >= 60 && trimMeta.height >= 60) {
-      trimmedBuffer = candidateTrim;
-    }
-  } catch {
-    // Skip trim if uniform border trim fails
-  }
-
-  return sharp(trimmedBuffer)
-    .resize({ height: 480, withoutEnlargement: true })
-    .webp({ quality: 80, alphaQuality: 85, effort: 6 })
-    .toBuffer();
+  const selected = await selectBestBottleWebp(imageBuffer);
+  return selected.webp;
 }
 
 async function runWithConcurrency<T, R>(

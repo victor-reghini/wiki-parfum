@@ -58,7 +58,7 @@ export function PerfumeBottleMedia({
       fetchPriority={priority ? 'high' : 'auto'}
       decoding="async"
       onError={() => setHasError(true)}
-      className={`${SIZE_CLASSES[size]} object-contain select-none shrink-0 drop-shadow-[0_8px_16px_rgba(31,36,33,0.12)]`}
+      className={`${SIZE_CLASSES[size]} rounded-xl object-contain select-none shrink-0 drop-shadow-[0_8px_16px_rgba(31,36,33,0.12)]`}
     />
   );
 }

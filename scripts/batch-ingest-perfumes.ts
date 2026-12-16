@@ -15,6 +15,7 @@ import type {
   PerfumeOrigin,
 } from '../src/domain/entities/Perfume';
 import { PERFUMES_CATALOG } from '../src/infrastructure/data/perfumesCatalog';
+import { selectBestBottleWebp } from './cutoutQuality';
 import { syncCatalogPerfumes } from './sync-catalog-similares';
 
 EventEmitter.defaultMaxListeners = 32;
@@ -204,62 +205,6 @@ function findAutoSourceUrls(
   return out;
 }
 
-async function measureCutoutAlpha(buf: Buffer) {
-  const { data, info } = await sharp(buf).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
-  const { width, height, channels } = info;
-  let transPixels = 0;
-  for (let i = 3; i < data.length; i += channels) {
-    if (data[i] < 40) transPixels += 1;
-  }
-  let cornerOpaque = 0;
-  for (const [cx, cy] of [
-    [0, 0],
-    [width - 1, 0],
-    [0, height - 1],
-    [width - 1, height - 1],
-  ]) {
-    if (data[(cy * width + cx) * channels + 3] >= 40) cornerOpaque += 1;
-  }
-  return {
-    transparentPixelRatio: transPixels / Math.max(1, width * height),
-    cornerOpaque,
-    width,
-    height,
-  };
-}
-
-async function measureBorderTransparency(buf: Buffer) {
-  const { data, info } = await sharp(buf).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
-  const { width, height, channels } = info;
-  let borderTotal = 0;
-  let borderTrans = 0;
-  let cornerOpaque = 0;
-  for (let x = 0; x < width; x += 1) {
-    borderTotal += 2;
-    if (data[x * channels + 3] < 40) borderTrans += 1;
-    if (data[((height - 1) * width + x) * channels + 3] < 40) borderTrans += 1;
-  }
-  for (let y = 0; y < height; y += 1) {
-    borderTotal += 2;
-    if (data[y * width * channels + 3] < 40) borderTrans += 1;
-    if (data[(y * width + (width - 1)) * channels + 3] < 40) borderTrans += 1;
-  }
-  for (const [cx, cy] of [
-    [0, 0],
-    [width - 1, 0],
-    [0, height - 1],
-    [width - 1, height - 1],
-  ]) {
-    if (data[(cy * width + cx) * channels + 3] >= 40) cornerOpaque += 1;
-  }
-  return {
-    borderTransRatio: borderTrans / Math.max(1, borderTotal),
-    cornerOpaque,
-    width,
-    height,
-  };
-}
-
 async function runWithConcurrency<T, R>(
   items: readonly T[],
   limit: number,
@@ -403,58 +348,29 @@ async function main(): Promise<void> {
 
   await runWithConcurrency(validUnique, 8, async ({ candidate }) => {
     const res = visionResultById.get(candidate.id);
+    const inPngPath = path.join(inDir, `${candidate.id}.png`);
     const outPngPath = path.join(outDir, `${candidate.id}.png`);
     let hasCleanWebp = false;
 
-    if (res && res.ok && res.faceCount === 0 && res.humanCount === 0 && existsSync(outPngPath)) {
+    if (res && res.faceCount === 0 && res.humanCount === 0 && existsSync(inPngPath)) {
       try {
-        const rawVisionPng = readFileSync(outPngPath);
-        const rawCheck = await measureCutoutAlpha(rawVisionPng);
-        if (
-          rawCheck.width >= 60 &&
-          rawCheck.height >= 80 &&
-          (rawCheck.transparentPixelRatio >= 0.05 || rawCheck.cornerOpaque <= 2)
-        ) {
-          let trimmed = rawVisionPng;
-          try {
-            const c = await sharp(rawVisionPng).trim({ threshold: 10 }).toBuffer();
-            const tm = await sharp(c).metadata();
-            if (tm.width && tm.height && tm.width >= 60 && tm.height >= 80) trimmed = c;
-          } catch {}
-
-          const webpBuffer = await sharp(trimmed)
-            .resize({ height: 456, withoutEnlargement: true })
-            .extend({
-              top: 12,
-              bottom: 12,
-              left: 12,
-              right: 12,
-              background: { r: 0, g: 0, b: 0, alpha: 0 },
-            })
-            .webp({ quality: 82, alphaQuality: 90, effort: 6 })
-            .toBuffer();
-
-          const check = await measureBorderTransparency(webpBuffer);
-          if (
-            check.width >= 80 &&
-            check.height >= 120 &&
-            check.borderTransRatio >= 0.95 &&
-            check.cornerOpaque === 0
-          ) {
-            if (savePreviews) {
-              await writeFile(path.join(PREVIEW_DIR, `ingest-${candidate.id}.png`), trimmed);
-            }
-            await bucket.file(`perfumes/${candidate.id}.webp`).save(webpBuffer, {
-              resumable: false,
-              metadata: {
-                contentType: 'image/webp',
-                cacheControl: 'public, max-age=31536000, immutable',
-                metadata: { firebaseStorageDownloadTokens: randomUUID() },
-              },
-            });
-            uploadedWebp += 1;
-            hasCleanWebp = true;
+        const sourceBuf = readFileSync(inPngPath);
+        const rawVisionPng = res.ok && existsSync(outPngPath) ? readFileSync(outPngPath) : undefined;
+        const selected = await selectBestBottleWebp(sourceBuf, rawVisionPng);
+        if (selected.metrics.width >= 80 && selected.metrics.height >= 100) {
+          if (savePreviews) {
+            await writeFile(path.join(PREVIEW_DIR, `ingest-${candidate.id}.webp`), selected.webp);
           }
+          await bucket.file(`perfumes/${candidate.id}.webp`).save(selected.webp, {
+            resumable: false,
+            metadata: {
+              contentType: 'image/webp',
+              cacheControl: 'public, max-age=31536000, immutable',
+              metadata: { firebaseStorageDownloadTokens: randomUUID() },
+            },
+          });
+          uploadedWebp += 1;
+          hasCleanWebp = true;
         }
       } catch {
         hasCleanWebp = false;
