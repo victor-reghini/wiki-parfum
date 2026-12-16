@@ -113,7 +113,10 @@ export function NoteFilterSection({
 
   return (
     <div className="space-y-3">
-      <div className="flex flex-wrap items-center justify-between gap-2.5">
+      <div
+        ref={menuContainerRef}
+        className="relative flex flex-wrap items-center justify-between gap-2.5"
+      >
         <div className="flex items-center gap-2.5 min-w-0">
           <NoteLeafIcon className="w-4 h-4 text-sage shrink-0" />
           <h3 className="text-xs font-bold uppercase tracking-[0.12em] text-charcoal">
@@ -127,7 +130,7 @@ export function NoteFilterSection({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <div className="relative" ref={menuContainerRef}>
+          <div>
             <button
               type="button"
               onClick={() => {
@@ -149,7 +152,7 @@ export function NoteFilterSection({
               <div
                 role="dialog"
                 aria-label="Escolher notas olfativas para filtrar"
-                className="absolute right-0 mt-2 w-72 sm:w-80 bg-white rounded-2xl border border-hairline shadow-lg p-3.5 z-30 atelier-fade-in"
+                className="absolute left-0 right-0 sm:left-auto sm:right-0 top-full mt-2 w-full sm:w-80 max-w-[calc(100vw-2rem)] bg-white rounded-2xl border border-hairline shadow-lg p-3.5 z-30 atelier-fade-in"
               >
                 <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-hairline">
                   <span className="text-xs font-semibold text-charcoal">
@@ -174,7 +177,7 @@ export function NoteFilterSection({
                     onChange={(event) => setQuery(event.target.value)}
                     aria-label="Buscar nota olfativa"
                     placeholder="Buscar nota (ex: Bergamota, Baunilha, Oud)..."
-                    className="w-full min-h-[38px] pl-8 pr-3 py-1.5 rounded-xl bg-alabaster border border-hairline text-xs text-charcoal placeholder:text-slate focus:border-sage transition"
+                    className="w-full min-h-[38px] pl-8 pr-3 py-1.5 rounded-xl bg-alabaster border border-hairline text-base sm:text-xs text-charcoal placeholder:text-slate focus:border-sage transition"
                   />
                 </div>
 

@@ -6,6 +6,7 @@ import nacionalGranadoJson from './nacional/granado.json';
 import nacionalHinodeJson from './nacional/hinode.json';
 import nacionalInTheBoxPerfumesJson from './nacional/in-the-box-perfumes.json';
 import nacionalJequitiJson from './nacional/jequiti.json';
+import nacionalLab8Json from './nacional/lab-8.json';
 import nacionalMahoganyJson from './nacional/mahogany.json';
 import nacionalNaturaJson from './nacional/natura.json';
 import nacionalNuancieloJson from './nacional/nuancielo.json';
@@ -52,6 +53,7 @@ export const CATALOG_PERFUMES: readonly Perfume[] = [
   ...(nacionalHinodeJson as unknown as readonly Perfume[]),
   ...(nacionalInTheBoxPerfumesJson as unknown as readonly Perfume[]),
   ...(nacionalJequitiJson as unknown as readonly Perfume[]),
+  ...(nacionalLab8Json as unknown as readonly Perfume[]),
   ...(nacionalMahoganyJson as unknown as readonly Perfume[]),
   ...(nacionalNaturaJson as unknown as readonly Perfume[]),
   ...(nacionalNuancieloJson as unknown as readonly Perfume[]),

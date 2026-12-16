@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react';
 import type {
   AccordName,
   AccordWeight,
@@ -135,11 +135,12 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
   }, [perfumes, brandFilter]);
 
   const availableNotes = useMemo(() => extractCatalogNotes(perfumes), [perfumes]);
+  const deferredSearchQuery = useDeferredValue(searchQuery);
 
   const rankedPerfumes = useMemo(
     () =>
       dependencies.rankPerfumes.execute(perfumes, {
-        searchQuery,
+        searchQuery: deferredSearchQuery,
         category: categoryFilter,
         origin: originFilter,
         brand: brandFilter,
@@ -152,7 +153,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     [
       dependencies.rankPerfumes,
       perfumes,
-      searchQuery,
+      deferredSearchQuery,
       categoryFilter,
       originFilter,
       brandFilter,

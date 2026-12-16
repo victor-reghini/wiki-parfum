@@ -477,7 +477,7 @@ function RecommendationCard({
             <span className="text-[11px] uppercase tracking-wider text-slate font-semibold truncate">
               {rec.perfume.brand}
             </span>
-            <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-sage/15 text-sage tabular-nums">
+            <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-sage/15 text-sage-dark tabular-nums">
               {rec.matchPercent}% afim
             </span>
           </div>

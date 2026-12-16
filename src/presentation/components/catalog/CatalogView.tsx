@@ -204,7 +204,7 @@ export function CatalogView({
             </div>
 
             {hasActiveSliders && rankedPerfumes.length > 0 && (
-              <span className="text-xs font-semibold text-sage bg-sage/12 px-3 py-1 rounded-lg">
+              <span className="text-xs font-semibold text-sage-dark bg-sage/12 px-3 py-1 rounded-lg">
                 Maior afinidade no topo
               </span>
             )}

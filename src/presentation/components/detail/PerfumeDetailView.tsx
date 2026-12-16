@@ -218,7 +218,7 @@ export function PerfumeDetailView({
                   {perfume.category}
                 </span>
                 {perfume.line && (
-                  <span className="px-2.5 py-0.5 rounded-md bg-sage/12 text-sage font-semibold">
+                  <span className="px-2.5 py-0.5 rounded-md bg-sage/12 text-sage-dark font-semibold">
                     Linha {perfume.line}
                   </span>
                 )}
@@ -521,7 +521,7 @@ export function PerfumeDetailView({
 
           <div className="rounded-2xl bg-alabaster border border-hairline p-5 flex flex-col justify-between gap-4">
             <div className="space-y-3.5">
-              <span className="inline-block text-[11px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-sage/15 text-sage">
+              <span className="inline-block text-[11px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-sage/15 text-sage-dark">
                 Similares (Mesma Proposta)
               </span>
 

@@ -164,7 +164,6 @@ export function AtelierFilterSelect({
           ref={triggerRef}
           id={id}
           type="button"
-          aria-label={`${ariaLabel}: ${displayValue}`}
           aria-haspopup="listbox"
           aria-expanded={open}
           aria-controls={open ? listboxId : undefined}
@@ -180,6 +179,7 @@ export function AtelierFilterSelect({
             isActive ? 'pr-16' : 'pr-10'
           } ${triggerSurfaceClass}`}
         >
+          <span className="sr-only">{ariaLabel} — </span>
           <span className="min-w-0 flex-1 block">
             <span className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.12em] leading-none mb-1">
               <span className={isActive || open ? 'text-sage' : 'text-slate'}>{label}</span>
@@ -190,7 +190,7 @@ export function AtelierFilterSelect({
                   </span>
                   <span
                     className={`truncate ${
-                      isActive ? 'text-gold-ink' : 'text-slate/90 font-semibold'
+                      isActive ? 'text-gold-ink' : 'text-slate font-semibold'
                     }`}
                   >
                     {badgeText}
@@ -237,7 +237,7 @@ export function AtelierFilterSelect({
           role="listbox"
           aria-label={ariaLabel}
           onKeyDown={handleListKeyDown}
-          className="absolute left-0 right-0 mt-1.5 bg-white rounded-2xl border border-hairline shadow-lg p-2 z-30 atelier-fade-in"
+          className="absolute left-0 right-0 mt-1.5 max-w-[calc(100vw-2rem)] overflow-hidden bg-white rounded-2xl border border-hairline shadow-lg p-2 z-30 atelier-fade-in"
         >
           {showSearch && (
             <div className="relative mb-2">
@@ -262,7 +262,7 @@ export function AtelierFilterSelect({
                 }}
                 placeholder={searchPlaceholder}
                 aria-label={`Buscar em ${label}`}
-                className="w-full min-h-[38px] pl-8 pr-3 py-1.5 rounded-xl bg-alabaster border border-hairline text-xs text-charcoal placeholder:text-slate focus:border-sage transition"
+                className="w-full min-h-[38px] pl-8 pr-3 py-1.5 rounded-xl bg-alabaster border border-hairline text-base sm:text-xs text-charcoal placeholder:text-slate focus:border-sage transition"
               />
             </div>
           )}
@@ -287,7 +287,9 @@ export function AtelierFilterSelect({
                           : 'text-charcoal/90 font-medium hover:bg-sand/70 hover:text-charcoal'
                       }`}
                     >
-                      <span className="truncate">{item.label}</span>
+                      <span className="min-w-0 flex-1 break-words leading-snug text-left">
+                        {item.label}
+                      </span>
                       {selected && <CheckIcon className="w-3.5 h-3.5 text-sage shrink-0" />}
                     </button>
                     {item.isAll && filteredOptions.length > 0 && (

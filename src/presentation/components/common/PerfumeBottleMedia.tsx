@@ -17,6 +17,12 @@ const SIZE_CLASSES = {
   lg: 'w-40 h-52 sm:w-48 sm:h-60',
 } as const;
 
+const SIZE_DIMENSIONS = {
+  sm: { width: 48, height: 64 },
+  md: { width: 80, height: 104 },
+  lg: { width: 192, height: 240 },
+} as const;
+
 export function PerfumeBottleMedia({
   perfume,
   size = 'md',
@@ -40,10 +46,14 @@ export function PerfumeBottleMedia({
     );
   }
 
+  const dimensions = SIZE_DIMENSIONS[size];
+
   return (
     <img
       src={perfume.imageUrl}
       alt={`Frasco do perfume ${perfume.name} de ${perfume.brand}`}
+      width={dimensions.width}
+      height={dimensions.height}
       loading={priority ? 'eager' : 'lazy'}
       fetchPriority={priority ? 'high' : 'auto'}
       decoding="async"

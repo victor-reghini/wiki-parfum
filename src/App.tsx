@@ -16,12 +16,17 @@ import {
 } from './infrastructure/navigation/urlNavigation';
 import { CatalogView } from './presentation/components/catalog/CatalogView';
 import { LoadingState } from './presentation/components/common/StateFeedback';
-import { ComparisonModal } from './presentation/components/compare/ComparisonModal';
 import { AppShell, type AppPage } from './presentation/components/layout/AppShell';
 import { useComparison } from './presentation/hooks/useComparison';
 import { useEducationContent } from './presentation/hooks/useEducationContent';
 import { useOlfactoryQuiz } from './presentation/hooks/useOlfactoryQuiz';
 import { usePerfumeCatalog } from './presentation/hooks/usePerfumeCatalog';
+
+const ComparisonModal = lazy(() =>
+  import('./presentation/components/compare/ComparisonModal').then((module) => ({
+    default: module.ComparisonModal,
+  })),
+);
 
 const PerfumeDetailView = lazy(() =>
   import('./presentation/components/detail/PerfumeDetailView').then((module) => ({
@@ -390,17 +395,21 @@ export function App() {
         </Suspense>
       )}
 
-      <ComparisonModal
-        isOpen={isComparisonOpen}
-        perfumes={comparedPerfumes}
-        onClose={() => setIsComparisonOpen(false)}
-        onRemove={handleToggleCompare}
-        onClear={() => {
-          comparison.clearComparison();
-          showToast('Mesa comparadora esvaziada.');
-        }}
-        onOpenDetail={openPerfumeDetail}
-      />
+      {isComparisonOpen && (
+        <Suspense fallback={null}>
+          <ComparisonModal
+            isOpen={isComparisonOpen}
+            perfumes={comparedPerfumes}
+            onClose={() => setIsComparisonOpen(false)}
+            onRemove={handleToggleCompare}
+            onClear={() => {
+              comparison.clearComparison();
+              showToast('Mesa comparadora esvaziada.');
+            }}
+            onOpenDetail={openPerfumeDetail}
+          />
+        </Suspense>
+      )}
     </AppShell>
   );
 }

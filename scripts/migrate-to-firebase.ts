@@ -282,13 +282,22 @@ async function main(): Promise<void> {
   let firestoreDocsWritten = 0;
 
   if (!options.dryRun && bucket) {
+    await bucket.setCorsConfiguration([
+      {
+        origin: ['*'],
+        method: ['GET', 'HEAD'],
+        responseHeader: ['Content-Type', 'Content-Encoding', 'Cache-Control', 'ETag'],
+        maxAgeSeconds: 3600,
+      },
+    ]);
+
     const bundleToken = randomUUID();
     await bucket.file(catalogStoragePath).save(catalogJsonBuffer, {
       resumable: false,
       gzip: true,
       metadata: {
         contentType: 'application/json; charset=utf-8',
-        cacheControl: 'public, max-age=60, stale-while-revalidate=3600',
+        cacheControl: 'public, max-age=300, stale-while-revalidate=86400',
         metadata: {
           firebaseStorageDownloadTokens: bundleToken,
         },

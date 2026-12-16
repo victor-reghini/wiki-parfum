@@ -133,7 +133,7 @@ describe('Wiki Parfum interactive flows', () => {
       name: /Abrir comparador com 2 fragrâncias/i,
     });
     await user.click(openCompareBtn);
-    expect(screen.getByRole('dialog', { name: /Mesa Comparadora \(2\/3\)/i })).toBeTruthy();
+    expect(await screen.findByRole('dialog', { name: /Mesa Comparadora \(2\/3\)/i })).toBeTruthy();
 
     await user.keyboard('{Escape}');
     expect(screen.queryByRole('dialog', { name: /Mesa Comparadora/i })).toBeNull();
@@ -235,7 +235,7 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(
       screen.getByRole('button', { name: /Abrir comparador com 1 fragrâncias/i }),
     );
-    const comparisonDialog = screen.getByRole('dialog', { name: /Mesa Comparadora \(1\/3\)/i });
+    const comparisonDialog = await screen.findByRole('dialog', { name: /Mesa Comparadora \(1\/3\)/i });
     expect(within(comparisonDialog).getByRole('img')).toBeTruthy();
     expect(within(comparisonDialog).queryByText('Top 3 Acordes')).toBeNull();
     expect(within(comparisonDialog).getByText('Acordes')).toBeTruthy();

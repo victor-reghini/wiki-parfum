@@ -141,7 +141,10 @@ export function AccordSliderPanel({
       aria-label="Filtros de afinidade olfativa"
       className="bg-white rounded-3xl border border-hairline p-4 sm:p-6 lg:p-7 space-y-5"
     >
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div
+        ref={menuContainerRef}
+        className="relative flex flex-wrap items-center justify-between gap-3"
+      >
         <div className="flex items-center gap-2.5 min-w-0">
           <SlidersIcon className="w-4 h-4 text-sage shrink-0" />
           <h2 className="text-xs font-bold uppercase tracking-[0.12em] text-charcoal">
@@ -155,7 +158,7 @@ export function AccordSliderPanel({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <div className="relative" ref={menuContainerRef}>
+          <div>
             <button
               type="button"
               onClick={() => setShowAddMenu((prev) => !prev)}
@@ -171,7 +174,7 @@ export function AccordSliderPanel({
               <div
                 role="dialog"
                 aria-label="Escolher acorde para adicionar"
-                className="absolute right-0 mt-2 w-64 sm:w-72 bg-white rounded-2xl border border-hairline shadow-lg p-3.5 z-30"
+                className="absolute left-0 right-0 sm:left-auto sm:right-0 top-full mt-2 w-full sm:w-72 max-w-[calc(100vw-2rem)] bg-white rounded-2xl border border-hairline shadow-lg p-3.5 z-30"
               >
                 <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-hairline">
                   <span className="text-xs font-semibold text-charcoal">Escolha um acorde</span>
@@ -336,7 +339,7 @@ export function AccordSliderPanel({
                 value={searchQuery}
                 onChange={(event) => onSearchChange(event.target.value)}
                 placeholder="Buscar por perfume, linha (Malbec, Turma da Mônica...), marca, nota ou perfumista..."
-                className="w-full min-h-[44px] pl-10 pr-4 py-2 rounded-xl bg-alabaster border border-hairline text-sm text-charcoal placeholder:text-slate focus:border-sage transition"
+                className="w-full min-h-[44px] pl-10 pr-4 py-2 rounded-xl bg-alabaster border border-hairline text-base sm:text-sm text-charcoal placeholder:text-slate focus:border-sage transition"
               />
             </div>
 

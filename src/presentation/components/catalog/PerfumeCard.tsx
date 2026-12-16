@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import type { RankedPerfume } from '../../../application/useCases/RankPerfumesUseCase';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
 import {
@@ -21,7 +22,7 @@ interface PerfumeCardProps {
   readonly onToggleCompare: (perfumeId: string) => void;
 }
 
-export function PerfumeCard({
+export const PerfumeCard = memo(function PerfumeCard({
   item,
   rankIndex,
   hasActiveSliders,
@@ -48,7 +49,7 @@ export function PerfumeCard({
 
   const badgeStyle =
     compatibility.tier === 'high'
-      ? 'bg-sage/15 text-sage border-sage/35'
+      ? 'bg-sage/15 text-sage-dark border-sage/35'
       : compatibility.tier === 'medium'
         ? 'bg-sand text-gold-ink border-gold/60'
         : 'bg-sand text-slate border-hairline';
@@ -66,7 +67,7 @@ export function PerfumeCard({
         if ((event.target as HTMLElement).closest('button, a')) return;
         onOpenDetail(perfume.id);
       }}
-      className="relative group cursor-pointer bg-white rounded-3xl border border-hairline hover:border-gold/80 hover:shadow-[0_10px_28px_rgba(31,36,33,0.06)] p-5 sm:p-6 transition flex flex-col justify-between"
+      className="perfume-card relative group cursor-pointer bg-white rounded-3xl border border-hairline hover:border-gold/80 hover:shadow-[0_10px_28px_rgba(31,36,33,0.06)] p-5 sm:p-6 transition flex flex-col justify-between"
     >
       <div>
         {hasActiveSliders && (
@@ -95,7 +96,7 @@ export function PerfumeCard({
         <div className="flex items-start gap-4 sm:gap-5">
           <div className="w-24 sm:w-28 shrink-0 bg-alabaster rounded-2xl py-3.5 px-2 border border-hairline group-hover:border-gold/50 flex flex-col items-center justify-center transition">
             <div className="transition-transform duration-200 group-hover:scale-[1.03]">
-              <PerfumeBottleMedia perfume={perfume} size="md" priority={rankIndex < 6} />
+              <PerfumeBottleMedia perfume={perfume} size="md" priority={rankIndex < 2} />
             </div>
             <span className="mt-2.5 text-[10px] font-bold uppercase tracking-wider text-slate">
               {perfume.category}
@@ -126,7 +127,7 @@ export function PerfumeCard({
               <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-sand text-charcoal">
                 {perfume.origin}
               </span>
-              <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-sage/12 text-sage">
+              <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-sage/12 text-sage-dark">
                 {perfume.concentrationShort}
               </span>
               {perfume.isPartialSheet && (
@@ -230,4 +231,4 @@ export function PerfumeCard({
       </div>
     </article>
   );
-}
+});

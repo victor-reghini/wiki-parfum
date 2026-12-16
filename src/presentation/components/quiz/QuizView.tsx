@@ -282,7 +282,7 @@ export function QuizView({
                 id="quiz-wear-audience"
                 value={preferences.wearAudience}
                 onChange={(event) => onWearAudienceChange(event.target.value as AudiencePreference)}
-                className="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-alabaster border border-hairline text-xs sm:text-sm font-semibold text-charcoal focus:border-sage"
+                className="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-alabaster border border-hairline text-base sm:text-sm font-semibold text-charcoal max-w-full truncate focus:border-sage"
               >
                 {AUDIENCE_OPTIONS.map((opt) => (
                   <option key={opt.value} value={opt.value}>
@@ -302,7 +302,7 @@ export function QuizView({
                 onChange={(event) =>
                   onAttractAudienceChange(event.target.value as AudiencePreference)
                 }
-                className="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-alabaster border border-hairline text-xs sm:text-sm font-semibold text-charcoal focus:border-sage"
+                className="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-alabaster border border-hairline text-base sm:text-sm font-semibold text-charcoal max-w-full truncate focus:border-sage"
               >
                 {AUDIENCE_OPTIONS.map((opt) => (
                   <option key={opt.value} value={opt.value}>
