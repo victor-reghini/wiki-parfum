@@ -1,4 +1,4 @@
-import { useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import type {
   AccordName,
   AccordWeight,
@@ -7,20 +7,40 @@ import type {
   PerfumeCategory,
   PerfumeOrigin,
 } from '../../domain/entities/Perfume';
-import type { AccordFilter } from '../../domain/services/CompatibilityScorer';
-import { extractCatalogNotes, normalizeNoteText } from '../../domain/services/noteFilterUtils';
+import type { CatalogSnapshotMeta } from '../../domain/repositories/PerfumeRepository';
 import {
   DEFAULT_CATALOG_FILTER_SNAPSHOT,
   type CatalogFilterSnapshot,
 } from '../../domain/repositories/CatalogFilterStorage';
+import type { AccordFilter } from '../../domain/services/CompatibilityScorer';
+import { extractCatalogNotes, normalizeNoteText } from '../../domain/services/noteFilterUtils';
 import type { AppDependencies } from '../../infrastructure/di/container';
 
 export type AsyncStatus = 'loading' | 'ready' | 'error';
 
+const PT_BR_COLLATOR = new Intl.Collator('pt-BR');
+
+function snapshotHasActiveFilters(snapshot: CatalogFilterSnapshot): boolean {
+  return (
+    snapshot.searchQuery.trim().length > 0 ||
+    snapshot.categoryFilter !== 'todos' ||
+    snapshot.originFilter !== 'todas' ||
+    snapshot.brandFilter !== 'todas' ||
+    snapshot.lineFilter !== 'todas' ||
+    snapshot.concentrationFilter !== 'todas' ||
+    snapshot.occasionFilter !== 'todas' ||
+    snapshot.accordFilters.length > 0 ||
+    snapshot.noteFilters.length > 0
+  );
+}
+
 export function usePerfumeCatalog(dependencies: AppDependencies) {
   const [perfumes, setPerfumes] = useState<readonly Perfume[]>([]);
+  const [catalogMeta, setCatalogMeta] = useState<CatalogSnapshotMeta | null>(null);
   const [status, setStatus] = useState<AsyncStatus>('loading');
+  const [isLoadingFull, setIsLoadingFull] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const pendingFullRef = useRef<Promise<readonly Perfume[]> | null>(null);
 
   const [initialSnapshot] = useState<CatalogFilterSnapshot>(
     () => dependencies.catalogFilterStorage.load() ?? DEFAULT_CATALOG_FILTER_SNAPSHOT,
@@ -78,50 +98,138 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     basedOnPerfumeLabel,
   ]);
 
+  const ensureFullCatalog = useCallback(async (): Promise<readonly Perfume[]> => {
+    if (catalogMeta?.isComplete && perfumes.length > 0) {
+      return perfumes;
+    }
+    if (pendingFullRef.current) {
+      return pendingFullRef.current;
+    }
+
+    setIsLoadingFull(true);
+    const promise = dependencies.getCatalog
+      .loadFull()
+      .then((fullItems) => {
+        setPerfumes(fullItems);
+        const latestMeta = dependencies.getCatalog.getMetadata();
+        setCatalogMeta(
+          latestMeta ?? {
+            totalCount: fullItems.length,
+            brands: [],
+            lines: [],
+            popularNotes: [],
+            isComplete: true,
+          },
+        );
+        setStatus('ready');
+        return fullItems;
+      })
+      .catch((error: unknown) => {
+        if (perfumes.length === 0) {
+          setErrorMessage('Não foi possível carregar o catálogo de perfumes agora.');
+          setStatus('error');
+        }
+        throw error;
+      })
+      .finally(() => {
+        pendingFullRef.current = null;
+        setIsLoadingFull(false);
+      });
+
+    pendingFullRef.current = promise;
+    return promise;
+  }, [catalogMeta?.isComplete, dependencies.getCatalog, perfumes]);
+
   const loadCatalog = useCallback(async () => {
     setStatus('loading');
     setErrorMessage(null);
     try {
-      const items = await dependencies.getCatalog.execute();
-      setPerfumes(items);
+      const initial = await dependencies.getCatalog.loadInitial();
+      setPerfumes(initial.perfumes);
+      setCatalogMeta(initial.meta);
       setStatus('ready');
+      if (!initial.meta.isComplete && snapshotHasActiveFilters(initialSnapshot)) {
+        void ensureFullCatalog();
+      }
     } catch {
       setErrorMessage('Não foi possível carregar o catálogo de perfumes agora.');
       setStatus('error');
     }
-  }, [dependencies.getCatalog]);
+  }, [dependencies.getCatalog, ensureFullCatalog, initialSnapshot]);
 
   useEffect(() => {
     void loadCatalog();
     return dependencies.getCatalog.subscribe((freshItems) => {
       setPerfumes(freshItems);
+      const latestMeta = dependencies.getCatalog.getMetadata();
+      setCatalogMeta(
+        latestMeta ?? {
+          totalCount: freshItems.length,
+          brands: [],
+          lines: [],
+          popularNotes: [],
+          isComplete: true,
+        },
+      );
       setStatus('ready');
     });
-  }, [dependencies.getCatalog, loadCatalog]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dependencies.getCatalog]);
+
+  const hasAnyActiveFilter =
+    searchQuery.trim().length > 0 ||
+    categoryFilter !== 'todos' ||
+    originFilter !== 'todas' ||
+    brandFilter !== 'todas' ||
+    lineFilter !== 'todas' ||
+    concentrationFilter !== 'todas' ||
+    occasionFilter !== 'todas' ||
+    accordFilters.length > 0 ||
+    noteFilters.length > 0;
+
+  useEffect(() => {
+    if (status === 'ready' && catalogMeta && !catalogMeta.isComplete && hasAnyActiveFilter) {
+      void ensureFullCatalog();
+    }
+  }, [catalogMeta, ensureFullCatalog, hasAnyActiveFilter, status]);
 
   const setBrandFilter = useCallback((brand: 'todas' | string) => {
     setBrandFilterState(brand);
     setLineFilter('todas');
   }, []);
 
-  const applyBrandAndLineFilter = useCallback((brand: string, line?: string) => {
-    setBrandFilterState(brand || 'todas');
-    setLineFilter(line && line.trim().length > 0 ? line : 'todas');
-    setSearchQuery('');
-    setCategoryFilter('todos');
-    setOriginFilter('todas');
-    setConcentrationFilter('todas');
-    setOccasionFilter('todas');
-    setNoteFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.noteFilters);
-    setBasedOnPerfumeLabel(null);
-  }, []);
+  const applyBrandAndLineFilter = useCallback(
+    (brand: string, line?: string) => {
+      setBrandFilterState(brand || 'todas');
+      setLineFilter(line && line.trim().length > 0 ? line : 'todas');
+      setSearchQuery('');
+      setCategoryFilter('todos');
+      setOriginFilter('todas');
+      setConcentrationFilter('todas');
+      setOccasionFilter('todas');
+      setNoteFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.noteFilters);
+      setBasedOnPerfumeLabel(null);
+      if (catalogMeta && !catalogMeta.isComplete) {
+        void ensureFullCatalog();
+      }
+    },
+    [catalogMeta, ensureFullCatalog],
+  );
+
+  const isCatalogComplete = catalogMeta?.isComplete ?? true;
 
   const availableBrands = useMemo(() => {
+    if (!isCatalogComplete && catalogMeta && catalogMeta.brands.length > 0) {
+      return catalogMeta.brands;
+    }
     const unique = new Set(perfumes.map((perfume) => perfume.brand));
-    return Array.from(unique).sort((a, b) => a.localeCompare(b, 'pt-BR'));
-  }, [perfumes]);
+    return Array.from(unique).sort((a, b) => PT_BR_COLLATOR.compare(a, b));
+  }, [catalogMeta, isCatalogComplete, perfumes]);
 
   const availableLines = useMemo(() => {
+    if (!isCatalogComplete && brandFilter === 'todas' && catalogMeta && catalogMeta.lines.length > 0) {
+      return catalogMeta.lines;
+    }
     const scoped =
       brandFilter === 'todas'
         ? perfumes
@@ -131,11 +239,18 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
         .map((perfume) => perfume.line)
         .filter((line): line is string => Boolean(line && line.trim().length > 0)),
     );
-    return Array.from(unique).sort((a, b) => a.localeCompare(b, 'pt-BR'));
-  }, [perfumes, brandFilter]);
+    return Array.from(unique).sort((a, b) => PT_BR_COLLATOR.compare(a, b));
+  }, [brandFilter, catalogMeta, isCatalogComplete, perfumes]);
 
-  const availableNotes = useMemo(() => extractCatalogNotes(perfumes), [perfumes]);
+  const availableNotes = useMemo(() => {
+    if (!isCatalogComplete && catalogMeta && catalogMeta.popularNotes.length > 0) {
+      return catalogMeta.popularNotes;
+    }
+    return extractCatalogNotes(perfumes);
+  }, [catalogMeta, isCatalogComplete, perfumes]);
+
   const deferredSearchQuery = useDeferredValue(searchQuery);
+  const deferredAccordFilters = useDeferredValue(accordFilters);
 
   const rankedPerfumes = useMemo(
     () =>
@@ -147,7 +262,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
         line: lineFilter,
         concentrationType: concentrationFilter,
         occasion: occasionFilter,
-        accordFilters,
+        accordFilters: deferredAccordFilters,
         noteFilters,
       }),
     [
@@ -160,7 +275,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       lineFilter,
       concentrationFilter,
       occasionFilter,
-      accordFilters,
+      deferredAccordFilters,
       noteFilters,
     ],
   );
@@ -247,9 +362,17 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     [applyAccordWeights],
   );
 
+  const clearBasedOnLabel = useCallback(() => setBasedOnPerfumeLabel(null), []);
+
+  const totalCatalogCount = catalogMeta ? Math.max(catalogMeta.totalCount, perfumes.length) : perfumes.length;
+
   return {
     perfumes,
     rankedPerfumes,
+    totalCatalogCount,
+    isCatalogComplete,
+    isLoadingFull,
+    ensureFullCatalog,
     availableBrands,
     availableLines,
     availableNotes,
@@ -273,7 +396,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     accordFilters,
     noteFilters,
     basedOnPerfumeLabel,
-    clearBasedOnLabel: () => setBasedOnPerfumeLabel(null),
+    clearBasedOnLabel,
     updateAccordIntensity,
     addAccordFilter,
     removeAccordFilter,

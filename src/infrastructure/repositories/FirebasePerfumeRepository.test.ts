@@ -2,6 +2,11 @@ import { describe, expect, it, vi } from 'vitest';
 import type { Perfume } from '../../domain/entities/Perfume';
 import { PERFUMES_CATALOG } from '../data/perfumesCatalog';
 import {
+  encodeCatalogBootstrap,
+  encodeCompactCatalogIndex,
+  decodeCompactCatalogIndex,
+} from './catalogIndexCodec';
+import {
   FirebasePerfumeRepository,
   parseCatalogBundlePayload,
   type CatalogBundleCache,
@@ -174,5 +179,49 @@ describe('FirebasePerfumeRepository', () => {
     const coldRepo = new FirebasePerfumeRepository(coldDataSource, vi.fn(), coldCache);
     expect(await coldRepo.findAll()).toEqual([SECOND_PERFUME]);
     expect(coldCache.write).toHaveBeenCalledWith([SECOND_PERFUME]);
+  });
+
+  it('supports two-stage loadInitial bootstrap followed by on-demand loadFull compact index and raw caching', async () => {
+    const subset = PERFUMES_CATALOG.slice(0, 30);
+    const bootstrapPayload = encodeCatalogBootstrap(subset, {
+      version: 'boot-1',
+      updatedAt: '2026-12-16T00:00:00.000Z',
+    });
+    const compactEncoded = encodeCompactCatalogIndex(subset, {
+      version: 'idx-1',
+      updatedAt: '2026-12-16T00:00:00.000Z',
+      storageBucket: 'wiki-parfum-br.firebasestorage.app',
+    });
+    const compactRaw = JSON.stringify(compactEncoded);
+    const decoded = decodeCompactCatalogIndex(compactEncoded)!;
+
+    const dataSource: FirebaseCatalogDataSource = {
+      fetchBootstrap: vi.fn().mockResolvedValue(bootstrapPayload),
+      fetchCompactIndex: vi.fn().mockResolvedValue({ decoded, rawText: compactRaw }),
+      fetchCatalogBundle: vi.fn(),
+      fetchAllFromFirestore: vi.fn(),
+      fetchByIdFromFirestore: vi.fn(),
+    };
+    const cache: CatalogBundleCache = {
+      read: vi.fn().mockResolvedValue(null),
+      write: vi.fn().mockResolvedValue(undefined),
+      writeRaw: vi.fn().mockResolvedValue(undefined),
+    };
+
+    const repo = new FirebasePerfumeRepository(dataSource, vi.fn(), cache);
+
+    const initial = await repo.loadInitial();
+    expect(initial.perfumes).toHaveLength(24);
+    expect(initial.meta.totalCount).toBe(30);
+    expect(initial.meta.isComplete).toBe(false);
+    expect(dataSource.fetchBootstrap).toHaveBeenCalledTimes(1);
+    expect(dataSource.fetchCompactIndex).not.toHaveBeenCalled();
+
+    const full = await repo.loadFull();
+    expect(full).toHaveLength(30);
+    expect(repo.getMetadata()?.isComplete).toBe(true);
+    expect(dataSource.fetchCompactIndex).toHaveBeenCalledTimes(1);
+    expect(cache.writeRaw).toHaveBeenCalledWith(compactRaw);
+    expect(dataSource.fetchCatalogBundle).not.toHaveBeenCalled();
   });
 });

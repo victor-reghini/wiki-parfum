@@ -12,18 +12,56 @@ export interface MatchedPerfumeNote {
   readonly layers: readonly PyramidLayer[];
 }
 
+const NOTE_NORMALIZE_CACHE = new Map<string, string>();
+const PERFUME_NOTE_SET_CACHE = new WeakMap<Perfume, ReadonlySet<string>>();
+
 export function normalizeNoteText(input: string): string {
-  return input
+  const cached = NOTE_NORMALIZE_CACHE.get(input);
+  if (cached !== undefined) {
+    return cached;
+  }
+  const normalized = input
     .trim()
     .toLowerCase()
     .normalize('NFD')
     .replace(/\p{Diacritic}/gu, '');
+  if (NOTE_NORMALIZE_CACHE.size < 16000) {
+    NOTE_NORMALIZE_CACHE.set(input, normalized);
+  }
+  return normalized;
+}
+
+function getPerfumeNormalizedNoteSet(perfume: Perfume): ReadonlySet<string> {
+  const cached = PERFUME_NOTE_SET_CACHE.get(perfume);
+  if (cached) {
+    return cached;
+  }
+
+  const set = new Set<string>();
+  const { topo, coracao, fundo } = perfume.pyramid;
+  for (let i = 0; i < topo.length; i += 1) {
+    const n = normalizeNoteText(topo[i]);
+    if (n) set.add(n);
+  }
+  for (let i = 0; i < coracao.length; i += 1) {
+    const n = normalizeNoteText(coracao[i]);
+    if (n) set.add(n);
+  }
+  for (let i = 0; i < fundo.length; i += 1) {
+    const n = normalizeNoteText(fundo[i]);
+    if (n) set.add(n);
+  }
+
+  PERFUME_NOTE_SET_CACHE.set(perfume, set);
+  return set;
 }
 
 interface NoteAccumulator {
   count: number;
   variants: Map<string, number>;
 }
+
+const PT_BR_NOTE_COLLATOR = new Intl.Collator('pt-BR');
 
 function pickCanonicalLabel(variants: Map<string, number>): string {
   const entries = Array.from(variants.entries());
@@ -40,7 +78,7 @@ function pickCanonicalLabel(variants: Map<string, number>): string {
     const upperB = firstB === firstB.toUpperCase() && firstB !== firstB.toLowerCase() ? 1 : 0;
     if (upperB !== upperA) return upperB - upperA;
 
-    return labelA.localeCompare(labelB, 'pt-BR');
+    return PT_BR_NOTE_COLLATOR.compare(labelA, labelB);
   });
 
   return entries[0]?.[0] ?? '';
@@ -49,32 +87,32 @@ function pickCanonicalLabel(variants: Map<string, number>): string {
 export function extractCatalogNotes(perfumes: readonly Perfume[]): readonly NoteOption[] {
   const byNormalized = new Map<string, NoteAccumulator>();
 
-  for (const perfume of perfumes) {
+  for (let pIdx = 0; pIdx < perfumes.length; pIdx += 1) {
+    const perfume = perfumes[pIdx];
     const seenInPerfume = new Set<string>();
-    const rawNotes = [
-      ...perfume.pyramid.topo,
-      ...perfume.pyramid.coracao,
-      ...perfume.pyramid.fundo,
-    ];
+    const layers = [perfume.pyramid.topo, perfume.pyramid.coracao, perfume.pyramid.fundo];
 
-    for (const rawNote of rawNotes) {
-      const trimmed = rawNote.trim();
-      if (!trimmed) continue;
+    for (let lIdx = 0; lIdx < 3; lIdx += 1) {
+      const layer = layers[lIdx];
+      for (let nIdx = 0; nIdx < layer.length; nIdx += 1) {
+        const trimmed = layer[nIdx].trim();
+        if (!trimmed) continue;
 
-      const normalized = normalizeNoteText(trimmed);
-      if (!normalized) continue;
+        const normalized = normalizeNoteText(trimmed);
+        if (!normalized) continue;
 
-      let acc = byNormalized.get(normalized);
-      if (!acc) {
-        acc = { count: 0, variants: new Map() };
-        byNormalized.set(normalized, acc);
-      }
+        let acc = byNormalized.get(normalized);
+        if (!acc) {
+          acc = { count: 0, variants: new Map() };
+          byNormalized.set(normalized, acc);
+        }
 
-      acc.variants.set(trimmed, (acc.variants.get(trimmed) ?? 0) + 1);
+        acc.variants.set(trimmed, (acc.variants.get(trimmed) ?? 0) + 1);
 
-      if (!seenInPerfume.has(normalized)) {
-        seenInPerfume.add(normalized);
-        acc.count += 1;
+        if (!seenInPerfume.has(normalized)) {
+          seenInPerfume.add(normalized);
+          acc.count += 1;
+        }
       }
     }
   }
@@ -86,23 +124,22 @@ export function extractCatalogNotes(perfumes: readonly Perfume[]): readonly Note
     }))
     .sort((a, b) => {
       if (b.count !== a.count) return b.count - a.count;
-      return a.name.localeCompare(b.name, 'pt-BR');
+      return PT_BR_NOTE_COLLATOR.compare(a.name, b.name);
     });
 }
 
 export function perfumeHasAllNotes(perfume: Perfume, selectedNotes: readonly string[]): boolean {
   if (selectedNotes.length === 0) return true;
 
-  const perfumeNotes = new Set(
-    [...perfume.pyramid.topo, ...perfume.pyramid.coracao, ...perfume.pyramid.fundo]
-      .map(normalizeNoteText)
-      .filter(Boolean),
-  );
+  const perfumeNotes = getPerfumeNormalizedNoteSet(perfume);
 
-  return selectedNotes.every((note) => {
-    const normalized = normalizeNoteText(note);
-    return normalized.length > 0 && perfumeNotes.has(normalized);
-  });
+  for (let i = 0; i < selectedNotes.length; i += 1) {
+    const normalized = normalizeNoteText(selectedNotes[i]);
+    if (!normalized || !perfumeNotes.has(normalized)) {
+      return false;
+    }
+  }
+  return true;
 }
 
 export function getMatchedPerfumeNotes(

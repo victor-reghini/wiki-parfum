@@ -31,6 +31,7 @@ interface AccordSliderPanelProps {
   readonly concentrationFilter: 'todas' | ConcentrationType;
   readonly occasionFilter: 'todas' | string;
   readonly basedOnPerfumeLabel: string | null;
+  readonly onInteractFilters?: () => void;
   readonly onUpdateAccordIntensity: (name: AccordName, value: number) => void;
   readonly onAddAccord: (name: AccordName) => void;
   readonly onRemoveAccord: (name: AccordName) => void;
@@ -75,6 +76,7 @@ export function AccordSliderPanel({
   concentrationFilter,
   occasionFilter,
   basedOnPerfumeLabel,
+  onInteractFilters,
   onUpdateAccordIntensity,
   onAddAccord,
   onRemoveAccord,
@@ -92,23 +94,24 @@ export function AccordSliderPanel({
   onClearBasedOnLabel,
 }: AccordSliderPanelProps) {
   const [showAddMenu, setShowAddMenu] = useState(false);
-  const [mobileExpanded, setMobileExpanded] = useState(true);
+  const [mobileExpanded, setMobileExpanded] = useState(false);
   const menuContainerRef = useRef<HTMLDivElement>(null);
 
   const availableAccords = ALL_ACCORD_NAMES.filter(
     (name) => !accordFilters.some((filter) => filter.name === name),
   );
 
-  const hasAnyFilter =
-    accordFilters.length > 0 ||
-    noteFilters.length > 0 ||
-    searchQuery.trim().length > 0 ||
-    categoryFilter !== 'todos' ||
-    originFilter !== 'todas' ||
-    brandFilter !== 'todas' ||
-    lineFilter !== 'todas' ||
-    concentrationFilter !== 'todas' ||
-    occasionFilter !== 'todas';
+  const activeSecondaryFiltersCount =
+    accordFilters.length +
+    noteFilters.length +
+    (categoryFilter !== 'todos' ? 1 : 0) +
+    (originFilter !== 'todas' ? 1 : 0) +
+    (brandFilter !== 'todas' ? 1 : 0) +
+    (lineFilter !== 'todas' ? 1 : 0) +
+    (concentrationFilter !== 'todas' ? 1 : 0) +
+    (occasionFilter !== 'todas' ? 1 : 0);
+
+  const hasAnyFilter = searchQuery.trim().length > 0 || activeSecondaryFiltersCount > 0;
 
   useEffect(() => {
     if (!showAddMenu) return;
@@ -139,11 +142,11 @@ export function AccordSliderPanel({
   return (
     <section
       aria-label="Filtros de afinidade olfativa"
-      className="bg-white rounded-3xl border border-hairline p-4 sm:p-6 lg:p-7 space-y-5"
+      className="bg-white rounded-3xl border border-hairline p-4 sm:p-6 lg:p-7 space-y-4 sm:space-y-5"
     >
       <div
         ref={menuContainerRef}
-        className="relative flex flex-wrap items-center justify-between gap-3"
+        className="relative flex flex-wrap items-center justify-between gap-2.5 sm:gap-3"
       >
         <div className="flex items-center gap-2.5 min-w-0">
           <SlidersIcon className="w-4 h-4 text-sage shrink-0" />
@@ -161,7 +164,10 @@ export function AccordSliderPanel({
           <div>
             <button
               type="button"
-              onClick={() => setShowAddMenu((prev) => !prev)}
+              onClick={() => {
+                onInteractFilters?.();
+                setShowAddMenu((prev) => !prev);
+              }}
               aria-expanded={showAddMenu}
               aria-haspopup="true"
               className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
@@ -227,13 +233,38 @@ export function AccordSliderPanel({
 
           <button
             type="button"
-            onClick={() => setMobileExpanded((prev) => !prev)}
+            onClick={() => {
+              onInteractFilters?.();
+              setMobileExpanded((prev) => !prev);
+            }}
             aria-expanded={mobileExpanded}
-            className="sm:hidden min-h-[44px] px-3 py-2 rounded-xl bg-alabaster border border-hairline text-xs font-medium text-charcoal"
+            className="sm:hidden min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-alabaster border border-hairline text-xs font-semibold text-charcoal"
           >
-            {mobileExpanded ? 'Recolher' : 'Expandir'}
+            <span>{mobileExpanded ? 'Recolher filtros' : 'Mais filtros'}</span>
+            {activeSecondaryFiltersCount > 0 && !mobileExpanded && (
+              <span className="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-sage text-white text-[11px] font-bold">
+                {activeSecondaryFiltersCount}
+              </span>
+            )}
           </button>
         </div>
+      </div>
+
+      {/* Always-visible search bar on mobile and desktop */}
+      <div className="relative min-w-0">
+        <label htmlFor="busca-catalogo" className="sr-only">
+          Buscar por perfume, linha, marca, país, perfumista ou nota
+        </label>
+        <SearchIcon className="w-4 h-4 text-slate absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+        <input
+          id="busca-catalogo"
+          type="search"
+          value={searchQuery}
+          onFocus={() => onInteractFilters?.()}
+          onChange={(event) => onSearchChange(event.target.value)}
+          placeholder="Buscar por perfume, linha, marca, nota ou perfumista..."
+          className="w-full min-h-[44px] pl-10 pr-4 py-2 rounded-xl bg-alabaster border border-hairline text-base sm:text-sm text-charcoal placeholder:text-slate focus:border-sage transition"
+        />
       </div>
 
       {basedOnPerfumeLabel && (
@@ -316,7 +347,10 @@ export function AccordSliderPanel({
           </div>
         )}
 
-        <div className="pt-4 border-t border-hairline">
+        <div
+          className="pt-4 border-t border-hairline"
+          onClick={() => onInteractFilters?.()}
+        >
           <NoteFilterSection
             selectedNotes={noteFilters}
             availableNotes={availableNotes}
@@ -327,20 +361,26 @@ export function AccordSliderPanel({
         </div>
 
         <div className="pt-4 border-t border-hairline space-y-3">
-          <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">
-            <div className="relative flex-1 min-w-0">
-              <label htmlFor="busca-catalogo" className="sr-only">
-                Buscar por perfume, linha, marca, país, perfumista ou nota
-              </label>
-              <SearchIcon className="w-4 h-4 text-slate absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-              <input
-                id="busca-catalogo"
-                type="search"
-                value={searchQuery}
-                onChange={(event) => onSearchChange(event.target.value)}
-                placeholder="Buscar por perfume, linha (Malbec, Turma da Mônica...), marca, nota ou perfumista..."
-                className="w-full min-h-[44px] pl-10 pr-4 py-2 rounded-xl bg-alabaster border border-hairline text-base sm:text-sm text-charcoal placeholder:text-slate focus:border-sage transition"
-              />
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-1.5 flex-wrap" role="group" aria-label="Filtrar por categoria">
+              {CATEGORIES.map((category) => {
+                const active = categoryFilter === category.value;
+                return (
+                  <button
+                    key={category.value}
+                    type="button"
+                    onClick={() => onCategoryChange(category.value)}
+                    aria-pressed={active}
+                    className={`min-h-[44px] px-3.5 py-2 rounded-xl text-xs font-semibold transition border ${
+                      active
+                        ? 'bg-charcoal text-white border-charcoal'
+                        : 'bg-alabaster text-slate border-hairline hover:text-charcoal hover:bg-sand'
+                    }`}
+                  >
+                    {category.label}
+                  </button>
+                );
+              })}
             </div>
 
             <div className="flex items-center gap-1.5 flex-wrap" role="group" aria-label="Filtrar por origem">
@@ -365,75 +405,55 @@ export function AccordSliderPanel({
             </div>
           </div>
 
-          <div className="space-y-3">
-            <div className="flex items-center gap-1.5 flex-wrap" role="group" aria-label="Filtrar por categoria">
-              {CATEGORIES.map((category) => {
-                const active = categoryFilter === category.value;
-                return (
-                  <button
-                    key={category.value}
-                    type="button"
-                    onClick={() => onCategoryChange(category.value)}
-                    aria-pressed={active}
-                    className={`min-h-[44px] px-3.5 py-2 rounded-xl text-xs font-semibold transition border ${
-                      active
-                        ? 'bg-charcoal text-white border-charcoal'
-                        : 'bg-alabaster text-slate border-hairline hover:text-charcoal hover:bg-sand'
-                    }`}
-                  >
-                    {category.label}
-                  </button>
-                );
-              })}
-            </div>
+          <div
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 w-full"
+            onClick={() => onInteractFilters?.()}
+          >
+            <AtelierFilterSelect
+              id="filtro-marca"
+              label="Marca"
+              ariaLabel="Filtrar por marca"
+              badgeText={`${availableBrands.length}`}
+              value={brandFilter}
+              allLabel="Todas as marcas"
+              options={availableBrands}
+              searchable
+              searchPlaceholder="Buscar marca..."
+              onChange={onBrandChange}
+            />
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 w-full">
-              <AtelierFilterSelect
-                id="filtro-marca"
-                label="Marca"
-                ariaLabel="Filtrar por marca"
-                badgeText={`${availableBrands.length}`}
-                value={brandFilter}
-                allLabel="Todas as marcas"
-                options={availableBrands}
-                searchable
-                searchPlaceholder="Buscar marca..."
-                onChange={onBrandChange}
-              />
+            <AtelierFilterSelect
+              id="filtro-linha"
+              label="Linha / Pilar"
+              ariaLabel="Filtrar por linha ou pilar"
+              badgeText={brandFilter === 'todas' ? `${availableLines.length}` : brandFilter}
+              value={lineFilter}
+              allLabel={brandFilter === 'todas' ? 'Todas as linhas' : `Todas de ${brandFilter}`}
+              options={availableLines}
+              searchable
+              searchPlaceholder="Buscar linha..."
+              onChange={onLineChange}
+            />
 
-              <AtelierFilterSelect
-                id="filtro-linha"
-                label="Linha / Pilar"
-                ariaLabel="Filtrar por linha ou pilar"
-                badgeText={brandFilter === 'todas' ? `${availableLines.length}` : brandFilter}
-                value={lineFilter}
-                allLabel={brandFilter === 'todas' ? 'Todas as linhas' : `Todas de ${brandFilter}`}
-                options={availableLines}
-                searchable
-                searchPlaceholder="Buscar linha..."
-                onChange={onLineChange}
-              />
+            <AtelierFilterSelect
+              id="filtro-concentracao"
+              label="Concentração"
+              ariaLabel="Filtrar por concentração"
+              value={concentrationFilter}
+              allLabel="Todas"
+              options={CONCENTRATION_TYPE_OPTIONS}
+              onChange={(value) => onConcentrationChange(value as 'todas' | ConcentrationType)}
+            />
 
-              <AtelierFilterSelect
-                id="filtro-concentracao"
-                label="Concentração"
-                ariaLabel="Filtrar por concentração"
-                value={concentrationFilter}
-                allLabel="Todas"
-                options={CONCENTRATION_TYPE_OPTIONS}
-                onChange={(value) => onConcentrationChange(value as 'todas' | ConcentrationType)}
-              />
-
-              <AtelierFilterSelect
-                id="filtro-ocasiao"
-                label="Ocasião"
-                ariaLabel="Filtrar por ocasião ou estação"
-                value={occasionFilter}
-                allLabel="Todas"
-                options={OCCASION_OPTIONS}
-                onChange={onOccasionChange}
-              />
-            </div>
+            <AtelierFilterSelect
+              id="filtro-ocasiao"
+              label="Ocasião"
+              ariaLabel="Filtrar por ocasião ou estação"
+              value={occasionFilter}
+              allLabel="Todas"
+              options={OCCASION_OPTIONS}
+              onChange={onOccasionChange}
+            />
           </div>
         </div>
       </div>

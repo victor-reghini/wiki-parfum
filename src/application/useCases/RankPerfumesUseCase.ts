@@ -28,25 +28,94 @@ export interface RankedPerfume {
   readonly compatibility: CompatibilityResult;
 }
 
+const PT_BR_COLLATOR = new Intl.Collator('pt-BR');
+const SEARCH_TEXT_CACHE = new WeakMap<Perfume, string>();
+
+function normalizeText(input: string): string {
+  return input
+    .trim()
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '');
+}
+
+function getNormalizedSearchHaystack(perfume: Perfume): string {
+  const cached = SEARCH_TEXT_CACHE.get(perfume);
+  if (cached !== undefined) {
+    return cached;
+  }
+
+  const parts: string[] = [
+    perfume.name,
+    perfume.brand,
+    perfume.country,
+    perfume.origin,
+    perfume.perfumer,
+    perfume.olfactoryFamily,
+    perfume.concentration,
+    perfume.concentrationShort,
+    perfume.concentrationType,
+  ];
+  if (perfume.line) {
+    parts.push(perfume.line);
+  }
+  for (let i = 0; i < perfume.accords.length; i += 1) {
+    parts.push(perfume.accords[i].name);
+  }
+  for (let i = 0; i < perfume.pyramid.topo.length; i += 1) {
+    parts.push(perfume.pyramid.topo[i]);
+  }
+  for (let i = 0; i < perfume.pyramid.coracao.length; i += 1) {
+    parts.push(perfume.pyramid.coracao[i]);
+  }
+  for (let i = 0; i < perfume.pyramid.fundo.length; i += 1) {
+    parts.push(perfume.pyramid.fundo[i]);
+  }
+
+  const haystack = normalizeText(parts.join('\n'));
+  SEARCH_TEXT_CACHE.set(perfume, haystack);
+  return haystack;
+}
+
 export class RankPerfumesUseCase {
   constructor(private readonly scorer: ICompatibilityScorer) {}
 
   execute(perfumes: readonly Perfume[], criteria: CatalogFilterCriteria): readonly RankedPerfume[] {
-    const normalizedQuery = normalizeText(criteria.searchQuery);
+    const normalizedQuery = criteria.searchQuery ? normalizeText(criteria.searchQuery) : '';
+    const hasAccordFilters = criteria.accordFilters.length > 0;
+    const results: RankedPerfume[] = [];
 
-    return perfumes
-      .filter((perfume) => matchesCriteria(perfume, criteria, normalizedQuery))
-      .map((perfume) => ({
+    for (let i = 0; i < perfumes.length; i += 1) {
+      const perfume = perfumes[i];
+      if (!matchesCriteria(perfume, criteria, normalizedQuery)) {
+        continue;
+      }
+      results.push({
         perfume,
         compatibility: this.scorer.score(perfume, criteria.accordFilters),
-      }))
-      .sort((a, b) => {
-        if (b.compatibility.score !== a.compatibility.score) {
-          return b.compatibility.score - a.compatibility.score;
-        }
-        return a.perfume.name.localeCompare(b.perfume.name, 'pt-BR');
       });
+    }
+
+    if (!hasAccordFilters && isAlreadySortedByName(results)) {
+      return results;
+    }
+
+    return results.sort((a, b) => {
+      if (b.compatibility.score !== a.compatibility.score) {
+        return b.compatibility.score - a.compatibility.score;
+      }
+      return PT_BR_COLLATOR.compare(a.perfume.name, b.perfume.name);
+    });
   }
+}
+
+function isAlreadySortedByName(items: readonly RankedPerfume[]): boolean {
+  for (let i = 1; i < items.length; i += 1) {
+    if (PT_BR_COLLATOR.compare(items[i - 1].perfume.name, items[i].perfume.name) > 0) {
+      return false;
+    }
+  }
+  return true;
 }
 
 function matchesCriteria(
@@ -93,30 +162,5 @@ function matchesCriteria(
     return true;
   }
 
-  const searchableValues = [
-    perfume.name,
-    perfume.brand,
-    ...(perfume.line ? [perfume.line] : []),
-    perfume.country,
-    perfume.origin,
-    perfume.perfumer,
-    perfume.olfactoryFamily,
-    perfume.concentration,
-    perfume.concentrationShort,
-    perfume.concentrationType,
-    ...perfume.accords.map((accord) => accord.name),
-    ...perfume.pyramid.topo,
-    ...perfume.pyramid.coracao,
-    ...perfume.pyramid.fundo,
-  ];
-
-  return searchableValues.some((value) => normalizeText(value).includes(normalizedQuery));
-}
-
-function normalizeText(input: string): string {
-  return input
-    .trim()
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/\p{Diacritic}/gu, '');
+  return getNormalizedSearchHaystack(perfume).includes(normalizedQuery);
 }

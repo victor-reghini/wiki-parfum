@@ -1,5 +1,9 @@
 import type { Perfume } from '../../domain/entities/Perfume';
-import type { IPerfumeRepository } from '../../domain/repositories/PerfumeRepository';
+import type {
+  CatalogInitialLoadResult,
+  CatalogSnapshotMeta,
+  IPerfumeRepository,
+} from '../../domain/repositories/PerfumeRepository';
 import { mapPerfumeImagesToFirebaseStorage } from '../firebase/firebaseConfig';
 
 export class StaticPerfumeRepository implements IPerfumeRepository {
@@ -31,6 +35,35 @@ export class StaticPerfumeRepository implements IPerfumeRepository {
       });
 
     return this.pendingLoad;
+  }
+
+  async loadInitial(): Promise<CatalogInitialLoadResult> {
+    const perfumes = await this.findAll();
+    return {
+      perfumes,
+      meta: {
+        totalCount: perfumes.length,
+        brands: [],
+        lines: [],
+        popularNotes: [],
+        isComplete: true,
+      },
+    };
+  }
+
+  async loadFull(): Promise<readonly Perfume[]> {
+    return this.findAll();
+  }
+
+  getMetadata(): CatalogSnapshotMeta | null {
+    if (!this.cachedPerfumes) return null;
+    return {
+      totalCount: this.cachedPerfumes.length,
+      brands: [],
+      lines: [],
+      popularNotes: [],
+      isComplete: true,
+    };
   }
 
   async findById(id: string): Promise<Perfume | null> {

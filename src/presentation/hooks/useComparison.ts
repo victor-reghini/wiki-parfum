@@ -1,22 +1,27 @@
-import { useCallback, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import type { AppDependencies } from '../../infrastructure/di/container';
 
 export function useComparison(dependencies: AppDependencies) {
   const [comparisonIds, setComparisonIds] = useState<readonly string[]>(() =>
     dependencies.manageComparison.load(),
   );
+  const comparisonIdsRef = useRef(comparisonIds);
+  comparisonIdsRef.current = comparisonIds;
 
   const togglePerfume = useCallback(
     (perfumeId: string) => {
-      const result = dependencies.manageComparison.toggle(comparisonIds, perfumeId);
+      const result = dependencies.manageComparison.toggle(comparisonIdsRef.current, perfumeId);
+      comparisonIdsRef.current = result.ids;
       setComparisonIds(result.ids);
       return result.status;
     },
-    [comparisonIds, dependencies.manageComparison],
+    [dependencies.manageComparison],
   );
 
   const clearComparison = useCallback(() => {
-    setComparisonIds(dependencies.manageComparison.clear());
+    const cleared = dependencies.manageComparison.clear();
+    comparisonIdsRef.current = cleared;
+    setComparisonIds(cleared);
   }, [dependencies.manageComparison]);
 
   return {

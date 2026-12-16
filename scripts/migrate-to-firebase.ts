@@ -2,10 +2,21 @@ import { randomUUID } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import sharp from 'sharp';
 import type { Perfume } from '../src/domain/entities/Perfume';
 import { PERFUMES_CATALOG } from '../src/infrastructure/data/perfumesCatalog';
-import { DEFAULT_FIREBASE_CATALOG_PATH } from '../src/infrastructure/firebase/firebaseConfig';
+import {
+  DEFAULT_FIREBASE_BOOTSTRAP_PATH,
+  DEFAULT_FIREBASE_CATALOG_PATH,
+  DEFAULT_FIREBASE_INDEX_PATH,
+} from '../src/infrastructure/firebase/firebaseConfig';
+import {
+  CATALOG_BOOTSTRAP_SIZE,
+  encodeCatalogBootstrap,
+  encodeCompactCatalogIndex,
+  sortPerfumesByDefaultOrder,
+} from '../src/infrastructure/repositories/catalogIndexCodec';
 
 const PUBLIC_DIR = path.resolve(process.cwd(), 'public');
 const MAX_UPLOAD_CONCURRENCY = 16;
@@ -91,6 +102,16 @@ async function convertPngToWebp(localImagePath: string): Promise<{
   };
 }
 
+async function convertBufferToThumbWebp(sourceBuffer: Buffer): Promise<Buffer> {
+  return sharp(sourceBuffer)
+    .resize({ height: 200, withoutEnlargement: true })
+    .webp({ quality: 74, alphaQuality: 80, effort: 6 })
+    .toBuffer();
+}
+
+function buildThumbStoragePath(perfumeId: string): string {
+  return `perfumes/thumbs/${perfumeId}.webp`;
+}
 async function runWithConcurrency<T, R>(
   items: readonly T[],
   limit: number,
@@ -270,6 +291,90 @@ async function main(): Promise<void> {
 
   const version = new Date().toISOString().slice(0, 10).replace(/-/g, '') + '-' + Date.now();
   const updatedAt = new Date().toISOString();
+
+  const sortedBootstrapSlice = sortPerfumesByDefaultOrder(migratedPerfumes).slice(
+    0,
+    CATALOG_BOOTSTRAP_SIZE,
+  );
+  const thumbUrlsById = new Map<string, string>();
+  let uploadedThumbsCount = 0;
+
+  if (!options.dryRun && bucket) {
+    await runWithConcurrency(sortedBootstrapSlice, 8, async (perfume) => {
+      if (!perfume.imageUrl) return;
+      const thumbObjectPath = buildThumbStoragePath(perfume.id);
+      const thumbFile = bucket!.file(thumbObjectPath);
+      const [thumbExists] = await thumbFile.exists();
+
+      if (thumbExists) {
+        const [meta] = await thumbFile.getMetadata();
+        const existingToken = meta.metadata?.firebaseStorageDownloadTokens;
+        const tokenStr =
+          typeof existingToken === 'string' && existingToken.length > 0
+            ? existingToken.split(',')[0].trim()
+            : '';
+        thumbUrlsById.set(
+          perfume.id,
+          tokenStr
+            ? buildFirebaseStorageUrl(bucketName, thumbObjectPath, tokenStr)
+            : `https://firebasestorage.googleapis.com/v0/b/${bucketName}/o/${encodeURIComponent(
+                thumbObjectPath,
+              )}?alt=media`,
+        );
+        return;
+      }
+
+      let sourceBuffer: Buffer | null = null;
+      const localPngPath = path.join(PUBLIC_DIR, `images/perfumes/${perfume.id}.png`);
+      if (existsSync(localPngPath)) {
+        sourceBuffer = await readFile(localPngPath);
+      } else {
+        const fullWebpFile = bucket!.file(`perfumes/${perfume.id}.webp`);
+        const [fullExists] = await fullWebpFile.exists();
+        if (fullExists) {
+          const [downloaded] = await fullWebpFile.download();
+          sourceBuffer = downloaded;
+        }
+      }
+
+      if (!sourceBuffer) return;
+
+      const thumbBuffer = await convertBufferToThumbWebp(sourceBuffer);
+      const thumbToken = randomUUID();
+      await thumbFile.save(thumbBuffer, {
+        resumable: false,
+        metadata: {
+          contentType: 'image/webp',
+          cacheControl: 'public, max-age=31536000, immutable',
+          metadata: {
+            firebaseStorageDownloadTokens: thumbToken,
+          },
+        },
+      });
+      uploadedThumbsCount += 1;
+      thumbUrlsById.set(
+        perfume.id,
+        buildFirebaseStorageUrl(bucketName, thumbObjectPath, thumbToken),
+      );
+    });
+  }
+
+  const bootstrapPayload = encodeCatalogBootstrap(migratedPerfumes, {
+    version,
+    updatedAt,
+    resolveThumbUrl: (perfume) => thumbUrlsById.get(perfume.id),
+  });
+  const bootstrapJsonBuffer = Buffer.from(JSON.stringify(bootstrapPayload), 'utf-8');
+  const bootstrapGzipSize = zlib.gzipSync(bootstrapJsonBuffer).byteLength;
+
+  const compactIndexPayload = encodeCompactCatalogIndex(migratedPerfumes, {
+    version,
+    updatedAt,
+    storageBucket: bucketName || 'local-dry-run',
+  });
+  const compactIndexBuffer = Buffer.from(JSON.stringify(compactIndexPayload), 'utf-8');
+  const compactIndexGzipSize = zlib.gzipSync(compactIndexBuffer).byteLength;
+
   const catalogBundle = {
     version,
     updatedAt,
@@ -301,6 +406,30 @@ async function main(): Promise<void> {
         cacheControl: 'public, max-age=300, stale-while-revalidate=86400',
         metadata: {
           firebaseStorageDownloadTokens: bundleToken,
+        },
+      },
+    });
+
+    await bucket.file(DEFAULT_FIREBASE_BOOTSTRAP_PATH).save(bootstrapJsonBuffer, {
+      resumable: false,
+      gzip: true,
+      metadata: {
+        contentType: 'application/json; charset=utf-8',
+        cacheControl: 'public, max-age=300, stale-while-revalidate=86400',
+        metadata: {
+          firebaseStorageDownloadTokens: randomUUID(),
+        },
+      },
+    });
+
+    await bucket.file(DEFAULT_FIREBASE_INDEX_PATH).save(compactIndexBuffer, {
+      resumable: false,
+      gzip: true,
+      metadata: {
+        contentType: 'application/json; charset=utf-8',
+        cacheControl: 'public, max-age=300, stale-while-revalidate=86400',
+        metadata: {
+          firebaseStorageDownloadTokens: randomUUID(),
         },
       },
     });
@@ -356,8 +485,19 @@ async function main(): Promise<void> {
       )} (-${savingsPct}%)`,
     );
   }
+  console.log(
+    `Bootstrap JSON:         ${DEFAULT_FIREBASE_BOOTSTRAP_PATH} (${(
+      bootstrapJsonBuffer.byteLength / 1024
+    ).toFixed(1)} KB raw, ${(bootstrapGzipSize / 1024).toFixed(1)} KB gzip)`,
+  );
+  console.log(
+    `Compact Index JSON:     ${DEFAULT_FIREBASE_INDEX_PATH} (${formatMegabytes(
+      compactIndexBuffer.byteLength,
+    )} raw, ${(compactIndexGzipSize / 1024).toFixed(1)} KB gzip)`,
+  );
   console.log(`JSON consolidado:       ${catalogStoragePath} (${formatMegabytes(catalogJsonBuffer.byteLength)})`);
   if (!options.dryRun) {
+    console.log(`Thumbs bootstrap:       ${uploadedThumbsCount} novas enviadas para gs://${bucketName}/perfumes/thumbs/`);
     console.log(`Imagens enviadas:       ${uploadedImagesCount} para gs://${bucketName}/perfumes/`);
     console.log(`Documentos Firestore:   ${firestoreDocsWritten} na colecao perfumes`);
     console.log(`Documentos removidos:   ${firestoreDocsDeleted} obsoletos no Firestore`);

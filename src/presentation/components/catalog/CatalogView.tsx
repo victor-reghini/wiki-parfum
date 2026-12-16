@@ -1,15 +1,16 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { RankedPerfume } from '../../../application/useCases/RankPerfumesUseCase';
 import type {
   AccordName,
   ConcentrationType,
+  Perfume,
   PerfumeCategory,
   PerfumeOrigin,
 } from '../../../domain/entities/Perfume';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
 import type { NoteOption } from '../../../domain/services/noteFilterUtils';
 import type { AsyncStatus } from '../../hooks/usePerfumeCatalog';
-import { EmptyState, ErrorState, LoadingState } from '../common/StateFeedback';
+import { EmptyState, ErrorState } from '../common/StateFeedback';
 import { AccordSliderPanel } from './AccordSliderPanel';
 import { PerfumeCard } from './PerfumeCard';
 
@@ -21,6 +22,9 @@ interface CatalogViewProps {
   readonly onRetry: () => void;
   readonly rankedPerfumes: readonly RankedPerfume[];
   readonly totalCatalogCount: number;
+  readonly isCatalogComplete: boolean;
+  readonly isLoadingFull: boolean;
+  readonly onEnsureFullCatalog: () => Promise<readonly Perfume[]>;
   readonly accordFilters: readonly AccordFilter[];
   readonly noteFilters: readonly string[];
   readonly availableNotes: readonly NoteOption[];
@@ -56,12 +60,45 @@ interface CatalogViewProps {
   readonly onOpenQuiz: () => void;
 }
 
+function CatalogSkeleton() {
+  return (
+    <section aria-label="Carregando catálogo" className="space-y-4">
+      <div className="h-8 w-56 rounded-xl bg-sand animate-pulse" />
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        {[0, 1].map((idx) => (
+          <div
+            key={idx}
+            className="bg-white rounded-3xl border border-hairline p-5 sm:p-6 min-h-[260px] flex flex-col justify-between gap-4"
+          >
+            <div className="flex items-start gap-4">
+              <div className="w-24 sm:w-28 h-32 rounded-2xl bg-alabaster border border-hairline shrink-0 animate-pulse" />
+              <div className="flex-1 space-y-2.5">
+                <div className="h-3 w-24 rounded bg-sand animate-pulse" />
+                <div className="h-7 w-4/5 rounded-lg bg-sand animate-pulse" />
+                <div className="h-4 w-2/3 rounded bg-alabaster animate-pulse" />
+                <div className="h-10 w-full rounded bg-alabaster animate-pulse" />
+              </div>
+            </div>
+            <div className="pt-4 border-t border-hairline flex items-center justify-between">
+              <div className="h-9 w-28 rounded-xl bg-alabaster animate-pulse" />
+              <div className="h-9 w-28 rounded-xl bg-sand animate-pulse" />
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 export function CatalogView({
   status,
   errorMessage,
   onRetry,
   rankedPerfumes,
   totalCatalogCount,
+  isCatalogComplete,
+  isLoadingFull,
+  onEnsureFullCatalog,
   accordFilters,
   noteFilters,
   availableNotes,
@@ -97,9 +134,12 @@ export function CatalogView({
   onOpenQuiz,
 }: CatalogViewProps) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [showAllRequested, setShowAllRequested] = useState(false);
+  const sentinelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
+    setShowAllRequested(false);
   }, [
     searchQuery,
     categoryFilter,
@@ -112,12 +152,37 @@ export function CatalogView({
     noteFilters,
   ]);
 
+  useEffect(() => {
+    if (showAllRequested && isCatalogComplete) {
+      setVisibleCount(rankedPerfumes.length);
+    }
+  }, [isCatalogComplete, rankedPerfumes.length, showAllRequested]);
+
+  useEffect(() => {
+    if (status !== 'ready' || isCatalogComplete) return undefined;
+    const node = sentinelRef.current;
+    if (!node || typeof IntersectionObserver === 'undefined') return undefined;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          void onEnsureFullCatalog();
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '250px 0px' },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [isCatalogComplete, onEnsureFullCatalog, status]);
+
   const hasActiveSliders = accordFilters.length > 0;
   const visiblePerfumes = rankedPerfumes.slice(0, visibleCount);
-  const remainingCount = Math.max(0, rankedPerfumes.length - visiblePerfumes.length);
+  const effectiveTotalMatches = isCatalogComplete ? rankedPerfumes.length : totalCatalogCount;
+  const remainingCount = Math.max(0, effectiveTotalMatches - visiblePerfumes.length);
 
   return (
-    <div className="atelier-fade-in space-y-6 sm:space-y-8">
+    <div className="space-y-6 sm:space-y-8">
       <section className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div className="max-w-2xl space-y-2">
           <h1 className="font-serif text-[clamp(2rem,4.5vw,2.9rem)] font-semibold text-charcoal leading-[1.08] tracking-tight">
@@ -160,6 +225,11 @@ export function CatalogView({
         concentrationFilter={concentrationFilter}
         occasionFilter={occasionFilter}
         basedOnPerfumeLabel={basedOnPerfumeLabel}
+        onInteractFilters={() => {
+          if (!isCatalogComplete) {
+            void onEnsureFullCatalog();
+          }
+        }}
         onUpdateAccordIntensity={onUpdateAccordIntensity}
         onAddAccord={onAddAccord}
         onRemoveAccord={onRemoveAccord}
@@ -177,7 +247,7 @@ export function CatalogView({
         onClearBasedOnLabel={onClearBasedOnLabel}
       />
 
-      {status === 'loading' && <LoadingState message="Carregando catálogo de fragrâncias..." />}
+      {status === 'loading' && <CatalogSkeleton />}
 
       {status === 'error' && (
         <ErrorState
@@ -195,11 +265,13 @@ export function CatalogView({
                 {hasActiveSliders ? 'Ranking de Compatibilidade Olfativa' : 'Catálogo Curado'}
               </h2>
               <p className="text-xs sm:text-sm text-slate mt-0.5">
-                {remainingCount > 0
-                  ? `Exibindo ${visiblePerfumes.length} de ${rankedPerfumes.length} fragrâncias encontradas (catálogo total: ${totalCatalogCount})`
-                  : hasActiveSliders
-                    ? `Mostrando ${rankedPerfumes.length} de ${totalCatalogCount} fragrâncias ordenadas pelos ${accordFilters.length} acordes ativos`
-                    : `${rankedPerfumes.length} fragrâncias disponíveis para consulta`}
+                {isLoadingFull && !isCatalogComplete
+                  ? 'Carregando catálogo completo para aplicar sua busca...'
+                  : remainingCount > 0
+                    ? `Exibindo ${visiblePerfumes.length} de ${effectiveTotalMatches} fragrâncias encontradas (catálogo total: ${totalCatalogCount})`
+                    : hasActiveSliders
+                      ? `Mostrando ${rankedPerfumes.length} de ${totalCatalogCount} fragrâncias ordenadas pelos ${accordFilters.length} acordes ativos`
+                      : `${rankedPerfumes.length} fragrâncias disponíveis para consulta`}
               </p>
             </div>
 
@@ -235,21 +307,35 @@ export function CatalogView({
                 ))}
               </div>
 
+              {!isCatalogComplete && <div ref={sentinelRef} aria-hidden="true" className="h-1" />}
+
               {remainingCount > 0 && (
                 <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
                   <button
                     type="button"
-                    onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
+                    onClick={() => {
+                      if (!isCatalogComplete) {
+                        void onEnsureFullCatalog();
+                      }
+                      setVisibleCount((prev) => prev + PAGE_SIZE);
+                    }}
                     className="min-h-[44px] px-5 py-2.5 rounded-xl bg-charcoal hover:bg-charcoal/90 text-white text-xs font-semibold transition"
                   >
                     Mostrar mais fragrâncias (restam {remainingCount})
                   </button>
                   <button
                     type="button"
-                    onClick={() => setVisibleCount(rankedPerfumes.length)}
+                    onClick={() => {
+                      setShowAllRequested(true);
+                      if (!isCatalogComplete) {
+                        void onEnsureFullCatalog();
+                      } else {
+                        setVisibleCount(rankedPerfumes.length);
+                      }
+                    }}
                     className="min-h-[44px] px-4 py-2.5 rounded-xl bg-sand hover:bg-hairline border border-hairline text-charcoal text-xs font-semibold transition"
                   >
-                    Ver todas ({rankedPerfumes.length})
+                    Ver todas ({effectiveTotalMatches})
                   </button>
                 </div>
               )}

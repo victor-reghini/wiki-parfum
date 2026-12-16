@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { EvaluateQuizUseCase } from '../../application/useCases/EvaluateQuizUseCase';
 import type {
   AllergyRestrictionId,
   AudiencePreference,
@@ -7,7 +8,11 @@ import type {
   QuizPreferences,
   QuizReport,
 } from '../../domain/entities/Quiz';
+import { DefaultOlfactoryQuizEngine } from '../../domain/services/OlfactoryQuizEngine';
+import { NOTABLE_FIGURES } from '../../infrastructure/data/notableFigures';
+import { QUIZ_QUESTIONS } from '../../infrastructure/data/quizQuestions';
 import type { AppDependencies } from '../../infrastructure/di/container';
+import { LocalQuizStorage } from '../../infrastructure/storage/LocalQuizStorage';
 
 export type QuizStage = 'intro' | 'questions' | 'report';
 
@@ -18,6 +23,18 @@ const DEFAULT_PREFERENCES: QuizPreferences = {
 };
 
 export function useOlfactoryQuiz(dependencies: AppDependencies) {
+  const evaluateQuiz = useMemo(() => {
+    const quizEngine = new DefaultOlfactoryQuizEngine(dependencies.compatibilityScorer);
+    const quizStorage = new LocalQuizStorage();
+    return new EvaluateQuizUseCase(
+      quizEngine,
+      dependencies.perfumeRepository,
+      quizStorage,
+      QUIZ_QUESTIONS,
+      NOTABLE_FIGURES,
+    );
+  }, [dependencies.compatibilityScorer, dependencies.perfumeRepository]);
+
   const [stage, setStage] = useState<QuizStage>('intro');
   const [mode, setMode] = useState<QuizMode>('quick');
   const [preferences, setPreferences] = useState<QuizPreferences>(DEFAULT_PREFERENCES);
@@ -27,22 +44,22 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   useEffect(() => {
-    const saved = dependencies.evaluateQuiz.loadSavedState();
+    const saved = evaluateQuiz.loadSavedState();
     if (saved) {
       setMode(saved.mode);
       setPreferences(saved.preferences);
       setAnswers(saved.answers);
-      void dependencies.evaluateQuiz.loadSavedReport().then((loaded) => {
+      void evaluateQuiz.loadSavedReport().then((loaded) => {
         if (loaded) {
           setReport(loaded);
         }
       });
     }
-  }, [dependencies.evaluateQuiz]);
+  }, [evaluateQuiz]);
 
   const activeQuestions = useMemo(
-    () => dependencies.evaluateQuiz.getQuestions(mode),
-    [dependencies.evaluateQuiz, mode],
+    () => evaluateQuiz.getQuestions(mode),
+    [evaluateQuiz, mode],
   );
 
   const setWearAudience = useCallback((wearAudience: AudiencePreference) => {
@@ -76,11 +93,11 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
     (questionId: string, value: LikertValue) => {
       setAnswers((prev) => ({ ...prev, [questionId]: value }));
       setCurrentIndex((prevIdx) => {
-        const questionsCount = dependencies.evaluateQuiz.getQuestions(mode).length;
+        const questionsCount = evaluateQuiz.getQuestions(mode).length;
         return prevIdx < questionsCount - 1 ? prevIdx + 1 : prevIdx;
       });
     },
-    [dependencies.evaluateQuiz, mode],
+    [evaluateQuiz, mode],
   );
 
   const goPrevious = useCallback(() => {
@@ -94,7 +111,7 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
   const submitQuiz = useCallback(async () => {
     setIsSubmitting(true);
     try {
-      const evaluated = await dependencies.evaluateQuiz.evaluate({
+      const evaluated = await evaluateQuiz.evaluate({
         mode,
         answers,
         preferences,
@@ -104,19 +121,19 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
     } finally {
       setIsSubmitting(false);
     }
-  }, [answers, dependencies.evaluateQuiz, mode, preferences]);
+  }, [answers, evaluateQuiz, mode, preferences]);
 
   const openSavedReport = useCallback(async () => {
     if (report) {
       setStage('report');
       return;
     }
-    const loaded = await dependencies.evaluateQuiz.loadSavedReport();
+    const loaded = await evaluateQuiz.loadSavedReport();
     if (loaded) {
       setReport(loaded);
       setStage('report');
     }
-  }, [dependencies.evaluateQuiz, report]);
+  }, [evaluateQuiz, report]);
 
   const restartToIntro = useCallback(() => {
     setStage('intro');
@@ -124,13 +141,13 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
   }, []);
 
   const clearSavedAndRestart = useCallback(() => {
-    dependencies.evaluateQuiz.clearSaved();
+    evaluateQuiz.clearSaved();
     setAnswers({});
     setReport(null);
     setPreferences(DEFAULT_PREFERENCES);
     setCurrentIndex(0);
     setStage('intro');
-  }, [dependencies.evaluateQuiz]);
+  }, [evaluateQuiz]);
 
   const answeredCount = useMemo(
     () => activeQuestions.filter((q) => answers[q.id] !== undefined).length,

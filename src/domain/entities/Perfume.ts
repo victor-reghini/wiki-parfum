@@ -78,6 +78,8 @@ export interface Perfume {
   readonly line?: string;
   readonly isPartialSheet?: boolean;
   readonly imageUrl: string;
+  readonly thumbUrl?: string;
+  readonly isDetailHydrated?: boolean;
   readonly category: PerfumeCategory;
   readonly origin: PerfumeOrigin;
   readonly country: string;

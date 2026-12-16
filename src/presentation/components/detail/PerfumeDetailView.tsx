@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef } from 'react';
+import { useLayoutEffect, useMemo, useRef } from 'react';
 import type { Perfume } from '../../../domain/entities/Perfume';
 import {
   findCatalogPerfumeByNameAndBrand,
@@ -65,7 +65,10 @@ export function PerfumeDetailView({
     detailTopRef.current?.focus({ preventScroll: true });
   }, [perfume.id]);
 
-  const perfumeById = new Map(allPerfumes.map((item) => [item.id, item]));
+  const perfumeById = useMemo(
+    () => new Map(allPerfumes.map((item) => [item.id, item])),
+    [allPerfumes],
+  );
 
   const resolveSuggestedPerfume = (
     linkedId?: string,
@@ -114,15 +117,19 @@ export function PerfumeDetailView({
 
   const normalizedPerfumeBrand = normalizeLookupText(perfume.brand);
   const normalizedPerfumeLine = perfume.line ? normalizeLookupText(perfume.line) : '';
-  const lineSiblings = normalizedPerfumeLine
-    ? allPerfumes.filter(
-        (item) =>
-          item.id !== perfume.id &&
-          normalizeLookupText(item.brand) === normalizedPerfumeBrand &&
-          Boolean(item.line) &&
-          normalizeLookupText(item.line!) === normalizedPerfumeLine,
-      )
-    : [];
+  const lineSiblings = useMemo(
+    () =>
+      normalizedPerfumeLine
+        ? allPerfumes.filter(
+            (item) =>
+              item.id !== perfume.id &&
+              normalizeLookupText(item.brand) === normalizedPerfumeBrand &&
+              Boolean(item.line) &&
+              normalizeLookupText(item.line!) === normalizedPerfumeLine,
+          )
+        : [],
+    [allPerfumes, normalizedPerfumeBrand, normalizedPerfumeLine, perfume.id],
+  );
 
   const climateEntries: readonly {
     key: 'primavera' | 'verao' | 'outono' | 'inverno' | 'dia' | 'noite';
@@ -476,9 +483,15 @@ export function PerfumeDetailView({
             <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-charcoal mt-0.5">
               Original, Similares e Inspirados
             </h2>
-            <p className="text-xs sm:text-sm text-slate mt-1">
-              Compare a versão original com alternativas da mesma família olfativa e contratipos nacionais. Valores são faixas médias de referência no Brasil.
-            </p>
+            {perfume.isDetailHydrated === false ? (
+              <p className="text-xs sm:text-sm text-sage font-medium mt-1">
+                Carregando similares, contratipos e significado do frasco...
+              </p>
+            ) : (
+              <p className="text-xs sm:text-sm text-slate mt-1">
+                Compare a versão original com alternativas da mesma família olfativa e contratipos nacionais. Valores são faixas médias de referência no Brasil.
+              </p>
+            )}
           </div>
 
           <button

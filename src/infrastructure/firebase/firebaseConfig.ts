@@ -1,6 +1,8 @@
 import type { Perfume } from '../../domain/entities/Perfume';
 
 export const DEFAULT_FIREBASE_CATALOG_PATH = 'catalog/perfumes.v1.json';
+export const DEFAULT_FIREBASE_BOOTSTRAP_PATH = 'catalog/bootstrap.v1.json';
+export const DEFAULT_FIREBASE_INDEX_PATH = 'catalog/index.v1.json';
 const LOCAL_PERFUME_IMAGE_PREFIX = '/images/perfumes/';
 
 export interface FirebaseWebConfig {
