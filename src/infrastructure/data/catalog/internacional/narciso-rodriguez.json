@@ -118,124 +118,6 @@
     }
   },
   {
-    "id": "narciso-rodriguez-all-of-me-intense",
-    "name": "All of Me Intense",
-    "brand": "Narciso Rodriguez",
-    "line": "All",
-    "imageUrl": "/images/perfumes/narciso-rodriguez-all-of-me-intense.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Narciso Rodriguez",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Narciso Rodriguez alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Narciso Rodriguez centrada nos acordes amadeirado e baunilha.",
-    "summary": "All of Me Intense, de Narciso Rodriguez, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Íris e Jasmim Sambac, evolui com Rosa e Tuberosa e firma base de Almíscar e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      },
-      {
-        "name": "almiscarado",
-        "pct": 71
-      },
-      {
-        "name": "atalcado",
-        "pct": 66
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Íris",
-        "Jasmim Sambac"
-      ],
-      "coracao": [
-        "Rosa",
-        "Tuberosa",
-        "Gerânio"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Sândalo",
-        "Baunilha"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Narciso Rodriguez All of Me Intense (100ml)",
-        "brand": "Narciso Rodriguez",
-        "priceRange": "R$ 220 a R$ 280 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Narciso Rodriguez All of Me Intense comprar",
-        "note": "Versão EDP de Narciso Rodriguez comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Aurien Gold Deo Colônia",
-          "brand": "Eudora",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
-          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
-          "searchQuery": "Eudora Aurien Gold Deo Colonia comprar",
-          "description": "Compartilha notas de Íris, Jasmim Sambac, Sândalo na proposta floral amadeirado íris baunilha (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "eudora-aurien-gold"
-        },
-        {
-          "name": "My Way Ylang",
-          "brand": "Giorgio Armani",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 720 a R$ 950 (ref. BR)",
-          "searchQuery": "Giorgio Armani My Way Ylang comprar",
-          "description": "Compartilha notas de Jasmim Sambac, Tuberosa, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "giorgio-armani-my-way-ylang"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXVI (Eternity)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
-          "description": "Compartilha notas de Jasmim Sambac, Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
-        }
-      ]
-    }
-  },
-  {
     "id": "narciso-all-of-me-intense",
     "name": "All of Me Eau de Parfum Intense",
     "brand": "Narciso Rodriguez",
@@ -321,7 +203,7 @@
           "name": "5th Avenue Eau de Parfum",
           "brand": "Elizabeth Arden",
           "similarityLabel": "Proposta almiscarado e floral branco semelhante (77%)",
-          "priceRange": "R$ 180 a R$ 260",
+          "priceRange": "R$ 180 a R$ 260 (ref. BR)",
           "searchQuery": "Elizabeth Arden 5th Avenue Eau de Parfum comprar",
           "description": "Compartilha notas de Jasmim Sambac, Rosa Centifolia, Tuberosa na proposta floral (EDP (15 a 20%)).",
           "linkedPerfumeId": "elizabeth-arden-5th-avenue-edp"
@@ -478,10 +360,10 @@
           "name": "Juicy Melange Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
           "description": "Compartilha notas de Almíscar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+          "linkedPerfumeId": "paris-corner-juicy-melange"
         }
       ]
     }
@@ -991,131 +873,6 @@
     "imageUrl": "/images/perfumes/narciso-bleu-noir-edt.png"
   },
   {
-    "id": "narciso-rodriguez-for-her",
-    "name": "For Her",
-    "brand": "Narciso Rodriguez",
-    "line": "For",
-    "imageUrl": "/images/perfumes/narciso-rodriguez-for-her.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Narciso Rodriguez",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Narciso Rodriguez alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Narciso Rodriguez centrada nos acordes amadeirado e baunilha.",
-    "summary": "For Her, de Narciso Rodriguez, apresenta construção familia olfativa: voltada ao público feminino. Abre com Rosa e Pêssego, evolui com Almíscar e Âmbar e firma base de Sândalo e Patchouli.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Rosa",
-        "Pêssego"
-      ],
-      "coracao": [
-        "Almíscar",
-        "Âmbar"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Narciso Rodriguez For Her (100ml)",
-        "brand": "Narciso Rodriguez",
-        "priceRange": "R$ 1.010 a R$ 1.290 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Narciso Rodriguez For Her comprar",
-        "note": "Versão oficial EDP de Narciso Rodriguez comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Claudia Leitte Desodorante Colônia",
-          "brand": "Jequiti",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
-          "priceRange": "R$ 110 a R$ 149 (ref. BR)",
-          "searchQuery": "Jequiti Claudia Leitte 90ml comprar",
-          "description": "Compartilha notas de Rosa, Pêssego, Almíscar na proposta chipre sensual frutado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "claudia-leitte-jequiti"
-        },
-        {
-          "name": "Absolue",
-          "brand": "Chloé",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (92%)",
-          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
-          "searchQuery": "Chloé Absolue comprar",
-          "description": "Compartilha notas de Rosa, Âmbar, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-absolue"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "L (Valaya)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 270 a R$ 330 (ref. BR)",
-          "searchQuery": "Brian Peterson L (Valaya) comprar",
-          "description": "Compartilha notas de Pêssego, Almíscar, Âmbar na proposta amadeirado âmbar (Parfum (25 a 35%)).",
-          "linkedPerfumeId": "brian-peterson-l-valaya"
-        },
-        {
-          "name": "Forever's",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala Forever's comprar",
-          "description": "Compartilha notas de Pêssego, Almíscar, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-forever-s"
-        }
-      ]
-    }
-  },
-  {
     "id": "narciso-rodriguez-for-her-musc-nude",
     "name": "For Her Musc Nude",
     "brand": "Narciso Rodriguez",
@@ -1235,128 +992,6 @@
           "searchQuery": "Ohana Kameala FLORA comprar",
           "description": "Compartilha notas de pimenta rosa na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "ohana-kameala-flora"
-        }
-      ]
-    }
-  },
-  {
-    "id": "narciso-rodriguez-for-him-bleu-noir",
-    "name": "For Him Bleu Noir",
-    "brand": "Narciso Rodriguez",
-    "line": "For",
-    "imageUrl": "/images/perfumes/narciso-rodriguez-for-him-bleu-noir.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Narciso Rodriguez",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Narciso Rodriguez alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Narciso Rodriguez centrada nos acordes amadeirado e âmbar.",
-    "summary": "For Him Bleu Noir, de Narciso Rodriguez, apresenta construção familia olfativa: voltada ao público masculino. Abre com Noz-moscada e cardamomo, evolui com Almíscar e firma base de Madeira de ébano e cedro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "almiscarado",
-        "pct": 71
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Noz-moscada",
-        "cardamomo"
-      ],
-      "coracao": [
-        "Almíscar"
-      ],
-      "fundo": [
-        "Madeira de ébano",
-        "cedro",
-        "vetiver",
-        "âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Narciso Rodriguez For Him Bleu Noir (100ml)",
-        "brand": "Narciso Rodriguez",
-        "priceRange": "R$ 840 a R$ 1.080 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Narciso Rodriguez For Him Bleu Noir comprar",
-        "note": "Versão oficial EDP de Narciso Rodriguez comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Malbec Club Intenso",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 219 a R$ 249 (ref. BR)",
-          "searchQuery": "Malbec Club Intenso O Boticario 100ml comprar",
-          "description": "Compartilha notas de Almíscar, Madeira de ébano, âmbar na proposta amadeirado intenso (Deo Colônia (10 a 12%)).",
-          "linkedPerfumeId": "malbec-club-intenso"
-        },
-        {
-          "name": "Most Wanted",
-          "brand": "Azzaro",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
-          "priceRange": "R$ 430 a R$ 570 (ref. BR)",
-          "searchQuery": "Azzaro Most Wanted comprar",
-          "description": "Compartilha notas de cardamomo, âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azzaro-most-wanted"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XCVII (Imagination)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson XCVII (Imagination) comprar",
-          "description": "Compartilha notas de cardamomo, cedro, vetiver na proposta cítrico aromático chá preto ambroxan (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xcvii-imagination"
-        },
-        {
-          "name": "Rare Carbon",
-          "brand": "Afnan",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
-          "searchQuery": "Afnan Rare Carbon comprar",
-          "description": "Compartilha notas de Noz-moscada, cedro, vetiver na proposta couro violeta âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "afnan-rare-carbon"
         }
       ]
     }
@@ -2065,10 +1700,10 @@
           "name": "L' Aventure Gold Al Haramain",
           "brand": "Al Haramain",
           "similarityLabel": "Proposta baunilha e cítrico semelhante (78%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
           "searchQuery": "Al Haramain L' Aventure Gold Al Haramain comprar",
           "description": "Compartilha notas de Ameixa, Pimenta Rosa, Bergamota na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-l-aventure-gold-al-haramain"
+          "linkedPerfumeId": "al-haramain-l-aventure-gold"
         },
         {
           "name": "Fleur de Orientica",
@@ -2094,10 +1729,10 @@
           "name": "Forbidden Sugar Emir Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
           "description": "Compartilha notas de Almíscar, Baunilha na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
+          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir"
         }
       ]
     }
@@ -2350,122 +1985,6 @@
           "searchQuery": "Par Fun Mix comprar",
           "description": "Segue a mesma proposta amadeirado floral branco (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-mix"
-        }
-      ]
-    }
-  },
-  {
-    "id": "narciso-rodriguez-narciso-ambree",
-    "name": "Narciso Ambree",
-    "brand": "Narciso Rodriguez",
-    "line": "Narciso",
-    "imageUrl": "/images/perfumes/narciso-rodriguez-narciso-ambree.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Narciso Rodriguez",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Narciso Rodriguez alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Narciso Rodriguez centrada nos acordes amadeirado e âmbar.",
-    "summary": "Narciso Ambree, de Narciso Rodriguez, apresenta construção familia olfativa: voltada ao público feminino. Abre com Ylang Ylan e Flores Frangipani, evolui com Coração De Musc e Ambar e firma base de Madeira De Cedro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Ylang Ylan",
-        "Flores Frangipani"
-      ],
-      "coracao": [
-        "Coração De Musc",
-        "Ambar"
-      ],
-      "fundo": [
-        "Madeira De Cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Narciso Rodriguez Narciso Ambree (100ml)",
-        "brand": "Narciso Rodriguez",
-        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Narciso Rodriguez Narciso Ambree comprar",
-        "note": "Versão oficial EDP de Narciso Rodriguez comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Diamant",
-          "brand": "LAB 8",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
-          "searchQuery": "LAB 8 Diamant comprar",
-          "description": "Compartilha notas de Ambar, Madeira De Cedro na proposta floral sofisticado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lab8-diamant"
-        },
-        {
-          "name": "Rouge",
-          "brand": "Hermès",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
-          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
-          "searchQuery": "Hermès Rouge comprar",
-          "description": "Compartilha notas de Ambar, Madeira De Cedro na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "hermes-rouge"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXX (Paradoxe)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CXX (Paradoxe) comprar",
-          "description": "Compartilha notas de Ambar, Madeira De Cedro na proposta âmbar floral branco (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxx-paradoxe"
-        },
-        {
-          "name": "Wood & Jasmin",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (90%)",
-          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
-          "searchQuery": "Nuancielo Wood & Jasmin comprar",
-          "description": "Compartilha notas de Ambar na proposta oriental amadeirado jasmim (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-wood-jasmin"
         }
       ]
     }
@@ -2959,10 +2478,10 @@
           "name": "Lxv",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
           "searchQuery": "Brian Peterson Lxv comprar",
           "description": "Compartilha notas de Lichia na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxv"
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
         },
         {
           "name": "Cassili Fun",
@@ -2972,134 +2491,6 @@
           "searchQuery": "Par Fun Cassili Fun comprar",
           "description": "Compartilha notas de flor de ameixa na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-cassili-fun"
-        }
-      ]
-    }
-  },
-  {
-    "id": "narciso-rodriguez-poudree",
-    "name": "Poudree",
-    "brand": "Narciso Rodriguez",
-    "line": "Poudree",
-    "imageUrl": "/images/perfumes/narciso-rodriguez-poudree.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Narciso Rodriguez",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Narciso Rodriguez alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Narciso Rodriguez centrada nos acordes amadeirado e floral branco.",
-    "summary": "Poudree, de Narciso Rodriguez, apresenta construção familia olfativa: voltada ao público feminino. Abre com Rosa búlgara e Jasmim, evolui com Almíscar e firma base de Vetiver e Cedro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "floral branco",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "aromático",
-        "pct": 73
-      },
-      {
-        "name": "almiscarado",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Rosa búlgara",
-        "Jasmim",
-        "Flor de Laranjeira"
-      ],
-      "coracao": [
-        "Almíscar"
-      ],
-      "fundo": [
-        "Vetiver",
-        "Cedro",
-        "Cumarina",
-        "Patchouli",
-        "Oriza"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Narciso Rodriguez Poudree (100ml)",
-        "brand": "Narciso Rodriguez",
-        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Narciso Rodriguez Poudree comprar",
-        "note": "Versão oficial EDP de Narciso Rodriguez comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Roses Musk",
-          "brand": "Montale",
-          "similarityLabel": "Proposta amadeirado e floral branco semelhante (79%)",
-          "priceRange": "R$ 580 a R$ 670 (ref. BR)",
-          "searchQuery": "Montale Roses Musk comprar",
-          "description": "Compartilha notas de Rosa búlgara, Jasmim, Almíscar na proposta amadeirado floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "montale-roses-musk"
-        },
-        {
-          "name": "1989 Eau de Parfum",
-          "brand": "Tânia Bulhões",
-          "similarityLabel": "Proposta amadeirado e floral branco semelhante (79%)",
-          "priceRange": "R$ 495 a R$ 633 (ref. BR)",
-          "searchQuery": "Tânia Bulhões 1989 Eau de Parfum comprar",
-          "description": "Compartilha notas de Rosa búlgara, Almíscar, Vetiver na proposta amadeirado floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "tania-bulhoes-1989-eau-de-parfum"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Fany",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
-          "searchQuery": "Par Fun Fany comprar",
-          "description": "Compartilha notas de Almíscar, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-fany"
-        },
-        {
-          "name": "Lv",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson Lv comprar",
-          "description": "Compartilha notas de Rosa búlgara, Jasmim, Flor de Laranjeira na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lv"
         }
       ]
     }
@@ -3196,19 +2587,19 @@
           "name": "Platine Blanc French Avenue",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "priceRange": "R$ 270 a R$ 360 (ref. BR)",
           "searchQuery": "French Avenue Platine Blanc French Avenue comprar",
           "description": "Compartilha notas de Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-platine-blanc-french-avenue"
+          "linkedPerfumeId": "french-avenue-platine-blanc"
         },
         {
           "name": "Blue Matcha Montale",
           "brand": "Montale",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "priceRange": "R$ 750 a R$ 810 (ref. BR)",
           "searchQuery": "Montale Blue Matcha Montale comprar",
           "description": "Compartilha notas de Almíscar, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-blue-matcha-montale"
+          "linkedPerfumeId": "montale-blue-matcha"
         }
       ],
       "inspirados": [

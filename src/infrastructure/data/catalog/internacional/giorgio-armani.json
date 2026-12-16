@@ -1375,10 +1375,10 @@
           "name": "Love Story Chloé",
           "brand": "Chloé",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 280 a R$ 350 (ref. BR)",
+          "priceRange": "R$ 540 a R$ 740 (ref. BR)",
           "searchQuery": "Chloé Love Story Chloé comprar",
           "description": "Compartilha notas de Jasmim, Rosa Damascena, Almíscar na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-love-story-chloe"
+          "linkedPerfumeId": "chloe-love-story-edp"
         }
       ],
       "inspirados": [
@@ -1515,7 +1515,7 @@
           "name": "Kaiak Clássico Masculino",
           "brand": "Natura",
           "similarityLabel": "Ícone brasileiro da mesma geração fresca",
-          "priceRange": "R$ 155 a R$ 185",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
           "searchQuery": "Natura Kaiak Classico comprar",
           "description": "Clássico nacional diurno acessível de bergamota e madeiras transparentes.",
           "linkedPerfumeId": "kaiak-classico"
@@ -1535,7 +1535,7 @@
           "name": "Malbec Bleu",
           "brand": "O Boticário",
           "similarityLabel": "Assinado pelo mesmo perfumista (A. Morillas)",
-          "priceRange": "R$ 199 a R$ 229",
+          "priceRange": "R$ 199 a R$ 229 (ref. BR)",
           "searchQuery": "Malbec Bleu O Boticario comprar",
           "description": "Entrega modernidade aquática nacional com sândalo confortável.",
           "linkedPerfumeId": "malbec-bleu"
@@ -1647,7 +1647,7 @@
           "name": "Malbec Bleu",
           "brand": "O Boticário",
           "similarityLabel": "Mesmo perfumista (A. Morillas)",
-          "priceRange": "R$ 199 a R$ 229",
+          "priceRange": "R$ 199 a R$ 229 (ref. BR)",
           "searchQuery": "Malbec Bleu O Boticario comprar",
           "description": "Assinado pelo mesmo perfumista, traz acorde marinho Aquozone com lavanda, sálvia e base amadeirada.",
           "linkedPerfumeId": "malbec-bleu"
@@ -1656,7 +1656,7 @@
           "name": "Kaiak Oceano",
           "brand": "Natura",
           "similarityLabel": "Aquático salino nacional",
-          "priceRange": "R$ 155 a R$ 185",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
           "searchQuery": "Natura Kaiak Oceano 100ml comprar",
           "description": "Alternativa nacional com notas marinhas e algas para dias quentes sem o peso do incenso.",
           "linkedPerfumeId": "kaiak-oceano"
@@ -1667,7 +1667,7 @@
           "name": "Dark Water",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Inspirado direto",
-          "priceRange": "R$ 155 a R$ 180 (100ml)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "In The Box Dark Water perfume",
           "description": "Contratipo direcionado à vertente Profumo e Parfum, destacando notas marinhas, alecrim e incenso.",
           "linkedPerfumeId": "dark-water-itb"
@@ -1937,7 +1937,7 @@
           "name": "Dark Water",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 155 a R$ 180",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "In The Box Perfumes Dark Water comprar",
           "description": "Compartilha notas de Bergamota, Alecrim, Sálvia na proposta aromático aquático incensado (EDP (18%)).",
           "linkedPerfumeId": "dark-water-itb"
@@ -2063,131 +2063,6 @@
           "searchQuery": "Afnan 9 AM Dive comprar",
           "description": "Compartilha notas de Limão de Amalfi, Hortelã, Jasmim Aquático na proposta aromático aquático cítrico (EDP (15 a 20%)).",
           "linkedPerfumeId": "afnan-9am-dive"
-        }
-      ]
-    }
-  },
-  {
-    "id": "giorgio-armani-armani-code",
-    "name": "Armani Code",
-    "brand": "Giorgio Armani",
-    "line": "Armani",
-    "imageUrl": "/images/perfumes/giorgio-armani-armani-code.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Antoine Maisondieu",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Giorgio Armani alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Giorgio Armani centrada nos acordes amadeirado e baunilha.",
-    "summary": "Armani Code, de Giorgio Armani, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Bergamota, evolui com Íris e Sálvia Esclareia e firma base de Fava Tonka e Cedro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota"
-      ],
-      "coracao": [
-        "Íris",
-        "Sálvia Esclareia",
-        "Aldehydes"
-      ],
-      "fundo": [
-        "Fava Tonka",
-        "Cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Giorgio Armani Armani Code (100ml)",
-        "brand": "Giorgio Armani",
-        "priceRange": "R$ 620 a R$ 820 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Giorgio Armani Armani Code comprar",
-        "note": "Versão Parfum de Giorgio Armani comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Code",
-          "brand": "Giorgio Armani",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 620 a R$ 820 (ref. BR)",
-          "searchQuery": "Giorgio Armani Code comprar",
-          "description": "Compartilha notas de Bergamota, Íris, Sálvia Esclareia na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "giorgio-armani-code"
-        },
-        {
-          "name": "Extreme Power",
-          "brand": "Adidas",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 75 a R$ 135 (ref. BR)",
-          "searchQuery": "Adidas Extreme Power comprar",
-          "description": "Compartilha notas de Bergamota, Fava Tonka, Cedro na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "adidas-extreme-power"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Bacco",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Bacco comprar",
-          "description": "Compartilha notas de Fava Tonka, Cedro na proposta amadeirado especiado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-bacco"
-        },
-        {
-          "name": "Zest Inside",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
-          "searchQuery": "Par Fun Zest Inside comprar",
-          "description": "Compartilha notas de Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-zest-inside"
         }
       ]
     }
@@ -2948,10 +2823,10 @@
           "name": "Forbidden Sugar Emir Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
           "description": "Compartilha notas de Flor de Laranjeira, Pera, Almíscar na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
+          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir"
         }
       ]
     }
@@ -3175,10 +3050,10 @@
           "name": "Thunder French Avenue",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
           "searchQuery": "French Avenue Thunder French Avenue comprar",
           "description": "Compartilha notas de Pimenta Rosa, Bergamota, Gerânio na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-thunder-french-avenue"
+          "linkedPerfumeId": "french-avenue-thunder"
         },
         {
           "name": "Bleu Noir",
@@ -4447,10 +4322,10 @@
           "name": "Psychedelic Love",
           "brand": "Initio Parfums Privés",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
-          "priceRange": "R$ 1.440 a R$ 1.880 (ref. BR)",
+          "priceRange": "R$ 1.400 a R$ 1.850 (ref. BR)",
           "searchQuery": "Initio Parfums Privés Psychedelic Love comprar",
           "description": "Compartilha notas de Bergamota, Heliotrópio na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "initio-parfums-prives-psychedelic-love"
+          "linkedPerfumeId": "initio-parfums-prives-psychedelic-love-initio"
         },
         {
           "name": "Explorer",
@@ -6331,7 +6206,7 @@
           "name": "Dior Homme Intense",
           "brand": "Dior",
           "similarityLabel": "Mesmo protagonismo elegante da nota de íris",
-          "priceRange": "R$ 740 a R$ 960",
+          "priceRange": "R$ 740 a R$ 960 (ref. BR)",
           "searchQuery": "Dior Homme Intense comprar",
           "description": "Mais denso e noturno na íris toscana sem a abertura fresca de bergamota.",
           "linkedPerfumeId": "dior-homme-intense"
@@ -6340,7 +6215,7 @@
           "name": "Luna Rossa Carbon",
           "brand": "Prada",
           "similarityLabel": "Assinatura limpa italiana polida",
-          "priceRange": "R$ 560 a R$ 710",
+          "priceRange": "R$ 560 a R$ 710 (ref. BR)",
           "searchQuery": "Prada Luna Rossa Carbon comprar",
           "description": "Direciona a sofisticação italiana para lavanda mineral e ambroxan.",
           "linkedPerfumeId": "prada-luna-rossa-carbon"
@@ -6351,7 +6226,7 @@
           "name": "Essencial Único Masculino",
           "brand": "Natura",
           "similarityLabel": "Deo Parfum brasileiro criado também com Antoine Maisondieu",
-          "priceRange": "R$ 249 a R$ 310",
+          "priceRange": "R$ 249 a R$ 310 (ref. BR)",
           "searchQuery": "Natura Essencial Unico Masculino comprar",
           "description": "Compartilha a maestria do perfumista em madeiras e fava tonka em vertente resinosa.",
           "linkedPerfumeId": "essencial-unico-masculino"
@@ -8090,7 +7965,7 @@
           "name": "Gaultier Divine Eau de Parfum",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Proposta doce e floral branco semelhante (81%)",
-          "priceRange": "R$ 610 a R$ 790",
+          "priceRange": "R$ 610 a R$ 790 (ref. BR)",
           "searchQuery": "Jean Paul Gaultier Gaultier Divine Eau de Parfum comprar",
           "description": "Compartilha notas de Jasmim na proposta floral marinho gourmand (EDP (15 a 20%)).",
           "linkedPerfumeId": "jpg-gaultier-divine-edp"
@@ -8221,10 +8096,10 @@
           "name": "Al Oud Amethyst Lattafa",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
           "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
           "description": "Compartilha notas de Baunilha, Bergamota, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst"
         },
         {
           "name": "Concept Perfume",
@@ -8254,132 +8129,6 @@
           "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
           "description": "Compartilha notas de Flor de Laranjeira, Baunilha, Bergamota na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
-        }
-      ]
-    }
-  },
-  {
-    "id": "giorgio-armani-my-way",
-    "name": "My Way",
-    "brand": "Giorgio Armani",
-    "line": "My",
-    "imageUrl": "/images/perfumes/giorgio-armani-my-way.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Giorgio Armani",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Giorgio Armani alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Giorgio Armani centrada nos acordes amadeirado e baunilha.",
-    "summary": "My Way, de Giorgio Armani, apresenta construção familia olfativa: voltada ao público feminino. Abre com Flor de Laranjeira e Bergamota, evolui com Tuberosa e Jasmim indiano e firma base de Almíscar branco e Baunilha do Madagascar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Flor de Laranjeira",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Tuberosa",
-        "Jasmim indiano"
-      ],
-      "fundo": [
-        "Almíscar branco",
-        "Baunilha do Madagascar",
-        "Cedro da Virgínia"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Giorgio Armani My Way (100ml)",
-        "brand": "Giorgio Armani",
-        "priceRange": "R$ 840 a R$ 1.070 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Giorgio Armani My Way comprar",
-        "note": "Versão oficial EDP de Giorgio Armani comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Ruby Ametist",
-          "brand": "WePink",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 100 a R$ 125 (ref. BR)",
-          "searchQuery": "WePink Ruby Ametist comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Bergamota, Almíscar branco na proposta floral branco cítrico (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "wepink-ruby-ametist-splash"
-        },
-        {
-          "name": "Red Dance Midnight",
-          "brand": "Shakira",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 130 a R$ 180 (ref. BR)",
-          "searchQuery": "Shakira Red Dance Midnight comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Bergamota, Tuberosa na proposta familia olfativa: (EDT (5 a 15%)).",
-          "linkedPerfumeId": "shakira-red-dance-midnight"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Effie",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Effie comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Bergamota, Jasmim indiano na proposta oriental floral chipre (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-effie"
-        },
-        {
-          "name": "LVII - Inspiração Olfativa My Way | Giorgio Armani -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson LVII - Inspiração Olfativa My Way | Giorgio Armani - comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Bergamota, Tuberosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lvii-inspiracao-olfativa-my-way-giorgio-armani"
         }
       ]
     }
@@ -8513,131 +8262,6 @@
     }
   },
   {
-    "id": "giorgio-armani-my-way-intense",
-    "name": "My Way Intense",
-    "brand": "Giorgio Armani",
-    "line": "My",
-    "imageUrl": "/images/perfumes/giorgio-armani-my-way-intense.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Carlos Benaim",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Giorgio Armani alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Giorgio Armani centrada nos acordes amadeirado e baunilha.",
-    "summary": "My Way Intense, de Giorgio Armani, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Flor de Laranjeira e Laranja Amarga, evolui com Rosa e Tuberosa e firma base de Baunilha de Madagascar e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Flor de Laranjeira",
-        "Laranja Amarga"
-      ],
-      "coracao": [
-        "Rosa",
-        "Tuberosa"
-      ],
-      "fundo": [
-        "Baunilha de Madagascar",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Giorgio Armani My Way Intense (100ml)",
-        "brand": "Giorgio Armani",
-        "priceRange": "R$ 720 a R$ 950 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Giorgio Armani My Way Intense comprar",
-        "note": "Versão EDP de Giorgio Armani comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Nina Le",
-          "brand": "Nina Ricci",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 420 a R$ 560 (ref. BR)",
-          "searchQuery": "Nina Ricci Nina Le comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Laranja Amarga, Rosa na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "nina-ricci-nina-le"
-        },
-        {
-          "name": "Indian Dream",
-          "brand": "Mancera",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 620 a R$ 680 (ref. BR)",
-          "searchQuery": "Mancera Indian Dream comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Rosa, Baunilha de Madagascar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mancera-indian-dream"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXXV (Gabrielle)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Rosa, Tuberosa na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
-        },
-        {
-          "name": "Mad Coco",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
-          "searchQuery": "Par Fun Mad Coco comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Laranja Amarga, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-mad-coco"
-        }
-      ]
-    }
-  },
-  {
     "id": "giorgio-armani-my-way-le",
     "name": "My Way Le",
     "brand": "Giorgio Armani",
@@ -8761,134 +8385,6 @@
           "searchQuery": "Thera Cosmeticos Dacia comprar",
           "description": "Compartilha notas de Íris, Rosa, Almíscar na proposta chipre floral pimenta rosa (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-dacia"
-        }
-      ]
-    }
-  },
-  {
-    "id": "giorgio-armani-my-way-nectar",
-    "name": "My Way Nectar",
-    "brand": "Giorgio Armani",
-    "line": "My",
-    "imageUrl": "/images/perfumes/giorgio-armani-my-way-nectar.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Giorgio Armani",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Giorgio Armani alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Giorgio Armani centrada nos acordes amadeirado e baunilha.",
-    "summary": "My Way Nectar, de Giorgio Armani, apresenta construção familia olfativa: voltada ao público feminino. Abre com Pera e Flor de Laranjeira, evolui com Tuberosa e Folha de Violeta e firma base de Almíscar Branco e Cedro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pera",
-        "Flor de Laranjeira",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Tuberosa",
-        "Folha de Violeta",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Almíscar Branco",
-        "Cedro",
-        "Baunilha de Bourbon"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Giorgio Armani My Way Nectar (100ml)",
-        "brand": "Giorgio Armani",
-        "priceRange": "R$ 510 a R$ 650 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Giorgio Armani My Way Nectar comprar",
-        "note": "Versão oficial EDP de Giorgio Armani comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "VF 5th Anniversary",
-          "brand": "WePink",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 100 a R$ 125 (ref. BR)",
-          "searchQuery": "WePink VF 5th Anniversary comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Bergamota, Jasmim na proposta floral branco baunilha (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "wepink-vf-5th-anniversary-splash"
-        },
-        {
-          "name": "Body Mist Árabe I am Kaya",
-          "brand": "Armaf",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 80 a R$ 130 (ref. BR)",
-          "searchQuery": "Armaf Body Mist Árabe I am Kaya comprar",
-          "description": "Compartilha notas de Pera, Flor de Laranjeira, Bergamota na proposta amadeirado baunilha (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "armaf-body-mist-arabe-i-am-kaya"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LVII - Inspiração Olfativa My Way | Giorgio Armani -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson LVII - Inspiração Olfativa My Way | Giorgio Armani - comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Bergamota, Tuberosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lvii-inspiracao-olfativa-my-way-giorgio-armani"
-        },
-        {
-          "name": "MIDNIGH",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala MIDNIGH comprar",
-          "description": "Compartilha notas de Pera, Flor de Laranjeira, Bergamota na proposta floral branco cítrico (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-midnigh"
         }
       ]
     }
@@ -9117,10 +8613,10 @@
           "name": "L' Aventure Gold Al Haramain",
           "brand": "Al Haramain",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (85%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
           "searchQuery": "Al Haramain L' Aventure Gold Al Haramain comprar",
           "description": "Compartilha notas de Bergamota, Jasmim, Almíscar Branco na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-l-aventure-gold-al-haramain"
+          "linkedPerfumeId": "al-haramain-l-aventure-gold"
         }
       ],
       "inspirados": [
@@ -9619,10 +9115,10 @@
           "name": "Oscar Bella Blanca",
           "brand": "Oscar de la Renta",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
-          "priceRange": "R$ 270 a R$ 350 (ref. BR)",
+          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
           "searchQuery": "Oscar de la Renta Oscar Bella Blanca comprar",
           "description": "Compartilha notas de Pera, Jasmim, Lírio do Vale na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "oscar-de-la-renta-oscar-bella-blanca"
+          "linkedPerfumeId": "oscar-de-la-renta-bella-blanca"
         }
       ],
       "inspirados": [
@@ -9737,10 +9233,10 @@
           "name": "Venus de Milo French Avenue",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
           "searchQuery": "French Avenue Venus de Milo French Avenue comprar",
           "description": "Compartilha notas de Laranja Amarga, Baunilha de Madagascar, Benjoim na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-venus-de-milo-french-avenue"
+          "linkedPerfumeId": "french-avenue-venus-de-milo"
         },
         {
           "name": "Viva La Juicy Le Bubbly",
@@ -9991,10 +9487,10 @@
           "name": "Oscar Bella Blanca",
           "brand": "Oscar de la Renta",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
-          "priceRange": "R$ 270 a R$ 350 (ref. BR)",
+          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
           "searchQuery": "Oscar de la Renta Oscar Bella Blanca comprar",
           "description": "Compartilha notas de Pera, Pimenta Rosa, Lírio do Vale na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "oscar-de-la-renta-oscar-bella-blanca"
+          "linkedPerfumeId": "oscar-de-la-renta-bella-blanca"
         },
         {
           "name": "Hacivat X",
@@ -10390,10 +9886,10 @@
           "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
           "searchQuery": "Brian Peterson LXXIX - Inspiração Olfativa Prada L´Homme | Prada - comprar",
           "description": "Compartilha notas de Sândalo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxxix-inspiracao-olfativa-prada-l-homme-prada"
+          "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
         },
         {
           "name": "Unique Red",
@@ -10789,256 +10285,6 @@
     }
   },
   {
-    "id": "giorgio-armani-si",
-    "name": "Si",
-    "brand": "Giorgio Armani",
-    "line": "Si",
-    "imageUrl": "/images/perfumes/giorgio-armani-si.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Giorgio Armani",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Giorgio Armani alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Giorgio Armani centrada nos acordes amadeirado e baunilha.",
-    "summary": "Si, de Giorgio Armani, apresenta construção familia olfativa: voltada ao público feminino. Abre com Cassis, evolui com Frésia e Rosa de Maio e firma base de Baunilha e Patchouli.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Cassis"
-      ],
-      "coracao": [
-        "Frésia",
-        "Rosa de Maio"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Patchouli",
-        "Ambroxan",
-        "Notas amadeiradas"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Giorgio Armani Si (100ml)",
-        "brand": "Giorgio Armani",
-        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Giorgio Armani Si comprar",
-        "note": "Versão oficial EDP de Giorgio Armani comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Armani Si",
-          "brand": "Giorgio Armani",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (90%)",
-          "priceRange": "R$ 670 a R$ 880 (ref. BR)",
-          "searchQuery": "Giorgio Armani Armani Si comprar",
-          "description": "Compartilha notas de Cassis, Frésia, Rosa de Maio na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "giorgio-armani-armani-si"
-        },
-        {
-          "name": "Claudia Leitte Desodorante Colônia",
-          "brand": "Jequiti",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 110 a R$ 149 (ref. BR)",
-          "searchQuery": "Jequiti Claudia Leitte 90ml comprar",
-          "description": "Compartilha notas de Cassis, Rosa de Maio, Baunilha na proposta chipre sensual frutado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "claudia-leitte-jequiti"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Se",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
-          "searchQuery": "Par Fun Se comprar",
-          "description": "Compartilha notas de Frésia, Rosa de Maio, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-se"
-        },
-        {
-          "name": "LXXVI (Eternity)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
-          "description": "Compartilha notas de Rosa de Maio, Baunilha, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
-        }
-      ]
-    }
-  },
-  {
-    "id": "giorgio-armani-si-intense",
-    "name": "Sí Intense",
-    "brand": "Giorgio Armani",
-    "line": "Sí",
-    "imageUrl": "/images/perfumes/giorgio-armani-si-intense.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Giorgio Armani",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Giorgio Armani alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Giorgio Armani centrada nos acordes baunilha e âmbar.",
-    "summary": "Sí Intense, de Giorgio Armani, apresenta construção familia olfativa: voltada ao público feminino. Abre com Néctar de Cassis e Chá Preto, evolui com Rosa Damascena e firma base de Baunilha Bourbon.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Néctar de Cassis",
-        "Chá Preto",
-        "Ervas Esfumaçadas"
-      ],
-      "coracao": [
-        "Rosa Damascena"
-      ],
-      "fundo": [
-        "Baunilha Bourbon"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Giorgio Armani Sí Intense (100ml)",
-        "brand": "Giorgio Armani",
-        "priceRange": "R$ 870 a R$ 1.110 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Giorgio Armani Sí Intense comprar",
-        "note": "Versão oficial EDP de Giorgio Armani comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "The Coveted Duchess Rose",
-          "brand": "Penhaligon's",
-          "similarityLabel": "Proposta baunilha e âmbar semelhante (85%)",
-          "priceRange": "R$ 3.040 a R$ 3.940 (ref. BR)",
-          "searchQuery": "Penhaligon's The Coveted Duchess Rose comprar",
-          "description": "Compartilha notas de Rosa Damascena, Baunilha Bourbon na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "penhaligon-s-the-coveted-duchess-rose"
-        },
-        {
-          "name": "Red Delicious",
-          "brand": "DKNY",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 290 a R$ 360 (ref. BR)",
-          "searchQuery": "DKNY Red Delicious comprar",
-          "description": "Compartilha notas de Rosa Damascena, Baunilha Bourbon na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "dkny-red-delicious"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Go Girl",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (91%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Par Fun Go Girl comprar",
-          "description": "Compartilha notas de Baunilha Bourbon na proposta oriental floral gourmand (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-go-girl"
-        },
-        {
-          "name": "Afrodite",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Afrodite comprar",
-          "description": "Compartilha notas de Rosa Damascena, Baunilha Bourbon na proposta floral frutado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-afrodite"
-        }
-      ]
-    }
-  },
-  {
     "id": "giorgio-armani-sensi-jewel",
     "name": "Sensi Jewel",
     "brand": "Giorgio Armani",
@@ -11390,7 +10636,7 @@
           "name": "Donna Born in Roma",
           "brand": "Valentino",
           "similarityLabel": "Cassis frutado com baunilha moderna",
-          "priceRange": "R$ 680 a R$ 860",
+          "priceRange": "R$ 680 a R$ 860 (ref. BR)",
           "searchQuery": "Valentino Donna Born in Roma comprar",
           "description": "Mais centrado em jasmim e madeira guaiac, com menor presença de patchouli.",
           "linkedPerfumeId": "valentino-born-in-roma-donna"
@@ -11399,7 +10645,7 @@
           "name": "Eudora Eau de Parfum (Roxo)",
           "brand": "Eudora",
           "similarityLabel": "Elegância chipre amadeirada nacional",
-          "priceRange": "R$ 219 a R$ 259",
+          "priceRange": "R$ 219 a R$ 259 (ref. BR)",
           "searchQuery": "Eudora Eau de Parfum Roxo comprar",
           "description": "Substitui o cassis por damasco maduro mantendo a sofisticação chipre-patchouli.",
           "linkedPerfumeId": "eudora-roxo-edp"
@@ -11410,7 +10656,7 @@
           "name": "Luna Intenso",
           "brand": "Natura",
           "similarityLabel": "Cassis e patchouli brasileiro acessível",
-          "priceRange": "R$ 179 a R$ 225",
+          "priceRange": "R$ 179 a R$ 225 (ref. BR)",
           "searchQuery": "Natura Luna Intenso comprar",
           "description": "Abre com cassis e pêssego sobre patchouli puro de alta duração.",
           "linkedPerfumeId": "luna-intenso"
@@ -11546,10 +10792,10 @@
           "name": "Far Away Glamour Deo Parfum",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (74% afim)",
-          "priceRange": "R$ 89 a R$ 119 (ref. BR)",
+          "priceRange": "R$ 85 a R$ 120 (ref. BR)",
           "searchQuery": "Avon Far Away Glamour Deo Parfum comprar",
           "description": "Compartilha notas de Rosa de Maio, Baunilha Bourbon na proposta floral frutado groselha baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "avon-far-away-glamour"
+          "linkedPerfumeId": "far-away-glamour"
         }
       ]
     }
@@ -12589,137 +11835,6 @@
           "searchQuery": "In The Box Perfumes Cherry Lush comprar",
           "description": "Compartilha notas de Rosa, Baunilha na proposta oriental floral cereja (EDP (15 a 20%)).",
           "linkedPerfumeId": "itb-cherry-lush"
-        }
-      ]
-    }
-  },
-  {
-    "id": "giorgio-armani-si-passione",
-    "name": "Sì Passione",
-    "brand": "Giorgio Armani",
-    "line": "Sì",
-    "imageUrl": "/images/perfumes/giorgio-armani-si-passione.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Giorgio Armani",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Giorgio Armani alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Giorgio Armani centrada nos acordes amadeirado e baunilha.",
-    "summary": "Sì Passione, de Giorgio Armani, apresenta construção familia olfativa: voltada ao público feminino. Abre com Pimenta rosa e Pera, evolui com Rosa e Jasmim e firma base de Cedro e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pimenta rosa",
-        "Pera",
-        "Cassis",
-        "Toranja"
-      ],
-      "coracao": [
-        "Rosa",
-        "Jasmim",
-        "Heliotrópio",
-        "Abacaxi"
-      ],
-      "fundo": [
-        "Cedro",
-        "Baunilha",
-        "Madeira de âmbar",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Giorgio Armani Sì Passione (100ml)",
-        "brand": "Giorgio Armani",
-        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Giorgio Armani Sì Passione comprar",
-        "note": "Versão oficial EDP de Giorgio Armani comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Bare Vanilla Cashmere",
-          "brand": "Victoria's Secret",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 110 a R$ 260 (ref. BR)",
-          "searchQuery": "Victoria's Secret Bare Vanilla Cashmere comprar",
-          "description": "Compartilha notas de Baunilha, Patchouli na proposta oriental baunilha (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "victoria-s-secret-bare-vanilla-cashmere"
-        },
-        {
-          "name": "Al Oud Amethyst Lattafa",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
-          "description": "Compartilha notas de Pimenta rosa, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "FRAICHY",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala FRAICHY comprar",
-          "description": "Compartilha notas de Jasmim, Cedro, Baunilha na proposta chipre amadeirado cítrico (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-fraichy"
-        },
-        {
-          "name": "Vaniglia Magnific Extrait",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
-          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
-          "description": "Compartilha notas de Baunilha, Madeira de âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
         }
       ]
     }
@@ -14747,7 +13862,7 @@
           "name": "Azzaro The Most Wanted EDP Intense",
           "brand": "Azzaro",
           "similarityLabel": "Mesmo acorde central de caramelo toffee e madeiras",
-          "priceRange": "R$ 520 a R$ 680",
+          "priceRange": "R$ 520 a R$ 680 (ref. BR)",
           "searchQuery": "Azzaro The Most Wanted EDP Intense comprar",
           "description": "Mais minimalista e focado em cardamomo quente com madeira ambarada.",
           "linkedPerfumeId": "azzaro-the-most-wanted-edp"
@@ -14756,7 +13871,7 @@
           "name": "Khamrah Qahwa",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alternativa árabe especiada com pralinê e café",
-          "priceRange": "R$ 260 a R$ 345",
+          "priceRange": "R$ 260 a R$ 345 (ref. BR)",
           "searchQuery": "Lattafa Khamrah Qahwa comprar",
           "description": "Entrega potência semelhante de canela e baunilha por menor valor.",
           "linkedPerfumeId": "lattafa-khamrah-qahwa"
@@ -14767,7 +13882,7 @@
           "name": "Club 6 Intenso",
           "brand": "Eudora",
           "similarityLabel": "Alternativa nacional noturna de caramelo e couro",
-          "priceRange": "R$ 135 a R$ 169",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
           "searchQuery": "Eudora Club 6 Intenso comprar",
           "description": "Combina especiarias, caramelo, lavanda e madeiras por uma fração do preço.",
           "linkedPerfumeId": "eudora-club-6-intenso"

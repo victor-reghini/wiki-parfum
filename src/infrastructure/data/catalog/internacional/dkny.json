@@ -1,124 +1,5 @@
 [
   {
-    "id": "dkny-be-delicious",
-    "name": "Be Delicious",
-    "brand": "DKNY",
-    "line": "Be",
-    "imageUrl": "/images/perfumes/dkny-be-delicious.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe DKNY",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial DKNY alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação DKNY centrada nos acordes amadeirado e âmbar.",
-    "summary": "Be Delicious, de DKNY, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Toranja e Maçã, evolui com Notas Verdes e Rosa e firma base de Sândalo e Âmbar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Toranja",
-        "Maçã",
-        "Notas Verdes"
-      ],
-      "coracao": [
-        "Notas Verdes",
-        "Rosa",
-        "Tuberosa"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Âmbar",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "DKNY Be Delicious (100ml)",
-        "brand": "DKNY",
-        "priceRange": "R$ 290 a R$ 370 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "DKNY Be Delicious comprar",
-        "note": "Versão EDP de DKNY comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Lucky You",
-          "brand": "Liz Claiborne",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
-          "searchQuery": "Liz Claiborne Lucky You comprar",
-          "description": "Compartilha notas de Toranja, Notas Verdes, Sândalo na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "liz-claiborne-lucky-you"
-        },
-        {
-          "name": "Forever Elizabeth",
-          "brand": "Elizabeth Taylor",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 170 a R$ 230 (ref. BR)",
-          "searchQuery": "Elizabeth Taylor Forever Elizabeth comprar",
-          "description": "Compartilha notas de Maçã, Notas Verdes, Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "elizabeth-taylor-forever-elizabeth"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Forever's",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala Forever's comprar",
-          "description": "Compartilha notas de Maçã, Âmbar, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-forever-s"
-        }
-      ]
-    }
-  },
-  {
     "id": "dkny-be-delicious-golden",
     "name": "Be Delicious Golden",
     "brand": "DKNY",
@@ -451,7 +332,7 @@
           "name": "Wanted Girl Tonic",
           "brand": "Azzaro",
           "similarityLabel": "Frutado verde refrescante para o dia",
-          "priceRange": "R$ 360 a R$ 490 (ref. BR)",
+          "priceRange": "R$ 360 a R$ 650 (ref. BR)",
           "searchQuery": "Azzaro Wanted Girl Tonic comprar",
           "description": "Compartilha proposta energética e verde-frutada com kiwi, bambu e base amadeirada leve.",
           "linkedPerfumeId": "azzaro-wanted-girl-tonic"
@@ -460,7 +341,7 @@
           "name": "CK One Red Edition for Her",
           "brand": "Calvin Klein",
           "similarityLabel": "Frutado aquático com violeta e frescor jovem",
-          "priceRange": "R$ 290 a R$ 410 (ref. BR)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
           "searchQuery": "Calvin Klein CK One Red Edition for Her comprar",
           "description": "Une violeta e frutas aquosas com almíscar limpo na mesma faixa de uso casual diurno.",
           "linkedPerfumeId": "calvin-klein-ck-one-red-edition-for-her"
@@ -575,7 +456,7 @@
           "name": "Tommy Girl Eau de Toilette",
           "brand": "Tommy Hilfiger",
           "similarityLabel": "Alta afinidade fresco e cítrico (96%)",
-          "priceRange": "R$ 270 a R$ 370",
+          "priceRange": "R$ 270 a R$ 370 (ref. BR)",
           "searchQuery": "Tommy Hilfiger Tommy Girl Eau de Toilette comprar",
           "description": "Compartilha notas de Toranja, Cassis, Rosa na proposta floral frutado (EDT (8 a 14%)).",
           "linkedPerfumeId": "tommy-hilfiger-tommy-girl-edt"
@@ -701,7 +582,7 @@
           "name": "Accordes Desodorante Colônia",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 175 a R$ 205",
+          "priceRange": "R$ 175 a R$ 205 (ref. BR)",
           "searchQuery": "O Boticario Accordes Desodorante Colonia comprar",
           "description": "Compartilha notas de Maçã Vermelha, Lírio-do-Vale, Rosa Branca na proposta floral amadeirado (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "boticario-accordes-classico"
@@ -1059,7 +940,7 @@
           "name": "Accordes Desodorante Colônia",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e floral branco (89%)",
-          "priceRange": "R$ 175 a R$ 205",
+          "priceRange": "R$ 175 a R$ 205 (ref. BR)",
           "searchQuery": "O Boticario Accordes Desodorante Colonia comprar",
           "description": "Compartilha notas de Jasmim, Ylang-Ylang, Sândalo na proposta floral amadeirado (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "boticario-accordes-classico"
@@ -1088,7 +969,7 @@
           "name": "Fairy",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 160 a R$ 210",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Nuancielo Fairy comprar",
           "description": "Compartilha notas de Almíscar na proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-fairy"
@@ -1929,119 +1810,6 @@
           "searchQuery": "Ohana Kameala Afriq comprar",
           "description": "Compartilha notas de PÊSSEGO na proposta oriental amadeirado vetiver cravo-de-defunto (EDP (15 a 22%)).",
           "linkedPerfumeId": "ohana-kameala-afriq"
-        }
-      ]
-    }
-  },
-  {
-    "id": "dkny-ice-pop-citrus-splash-body-mist-body-mist",
-    "name": "Ice Pop Citrus Splash Body Mist Body Mist",
-    "brand": "DKNY",
-    "line": "Ice",
-    "imageUrl": "/images/perfumes/dkny-ice-pop-citrus-splash-body-mist-body-mist.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "Body Splash",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe DKNY",
-    "concentration": "Body Splash",
-    "concentrationShort": "Body Splash (3 a 5%)",
-    "longevityHours": "3h a 5h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial DKNY alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação DKNY centrada nos acordes amadeirado e cítrico.",
-    "summary": "Ice Pop Citrus Splash Body Mist Body Mist, de DKNY, apresenta construção familia olfativa: voltada ao público feminino. Abre com GRAPEFRUIT, evolui com PÊSSEGO e firma base de GROSELHA.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "GRAPEFRUIT"
-      ],
-      "coracao": [
-        "PÊSSEGO"
-      ],
-      "fundo": [
-        "GROSELHA"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "DKNY Ice Pop Citrus Splash Body Mist Body Mist (100ml)",
-        "brand": "DKNY",
-        "priceRange": "R$ 130 a R$ 180 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "DKNY Ice Pop Citrus Splash Body Mist Body Mist comprar",
-        "note": "Versão oficial Body Splash de DKNY comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "VF Bloom",
-          "brand": "WePink",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 100 a R$ 125 (ref. BR)",
-          "searchQuery": "WePink VF Bloom comprar",
-          "description": "Compartilha notas de GRAPEFRUIT, PÊSSEGO na proposta floral branco cítrico (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "wepink-vf-bloom-splash"
-        },
-        {
-          "name": "Love Story Chloé",
-          "brand": "Chloé",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
-          "priceRange": "R$ 280 a R$ 350 (ref. BR)",
-          "searchQuery": "Chloé Love Story Chloé comprar",
-          "description": "Compartilha notas de GRAPEFRUIT, PÊSSEGO na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-love-story-chloe"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Afrodite",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Afrodite comprar",
-          "description": "Compartilha notas de GRAPEFRUIT na proposta floral frutado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-afrodite"
         }
       ]
     }

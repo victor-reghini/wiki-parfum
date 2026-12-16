@@ -84,10 +84,10 @@
           "name": "Chloé Love Story",
           "brand": "Chloé",
           "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
-          "priceRange": "R$ 430 a R$ 550 (ref. BR)",
+          "priceRange": "R$ 540 a R$ 740 (ref. BR)",
           "searchQuery": "Chloé Chloé Love Story comprar",
           "description": "Compartilha notas de Madeira de Cedro, Jasmim na proposta amadeirado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-chloe-love-story"
+          "linkedPerfumeId": "chloe-love-story-edp"
         },
         {
           "name": "Unpredictable Lady Eau Fraiche",
@@ -586,7 +586,7 @@
           "name": "Baby Doll Magic",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Mesmo eixo melancia e frutado aquático",
-          "priceRange": "R$ 480 a R$ 650 (ref. BR)",
+          "priceRange": "R$ 580 a R$ 890 (ref. BR)",
           "searchQuery": "Yves Saint Laurent Baby Doll Magic comprar",
           "description": "Compartilha melancia fresca e toque frutado rosado leve para dias quentes e uso diurno.",
           "linkedPerfumeId": "yves-saint-laurent-baby-doll-magic"
@@ -595,7 +595,7 @@
           "name": "CK One Red Edition for Her",
           "brand": "Calvin Klein",
           "similarityLabel": "Frutado aquático com melancia e almíscar",
-          "priceRange": "R$ 290 a R$ 410 (ref. BR)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
           "searchQuery": "Calvin Klein CK One Red Edition for Her comprar",
           "description": "Une melancia e almíscar branco com violeta atalcada na mesma proposta casual de verão.",
           "linkedPerfumeId": "calvin-klein-ck-one-red-edition-for-her"
@@ -604,7 +604,7 @@
           "name": "Wanted Girl Tonic",
           "brand": "Azzaro",
           "similarityLabel": "Energia frutada com kiwi vibrante",
-          "priceRange": "R$ 360 a R$ 490 (ref. BR)",
+          "priceRange": "R$ 360 a R$ 650 (ref. BR)",
           "searchQuery": "Azzaro Wanted Girl Tonic comprar",
           "description": "Destaca o kiwi ácido e refrescante com gengibre e bambu para o dia a dia.",
           "linkedPerfumeId": "azzaro-wanted-girl-tonic"
@@ -628,124 +628,6 @@
           "searchQuery": "Nuancielo Aurora comprar",
           "description": "Compartilha notas de Pimenta Rosa, Almíscar na proposta floral frutado framboesa (EDP (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-aurora"
-        }
-      ]
-    }
-  },
-  {
-    "id": "dolce-gabbana-devotion",
-    "name": "Devotion",
-    "brand": "Dolce & Gabbana",
-    "line": "Devotion",
-    "imageUrl": "/images/perfumes/dolce-gabbana-devotion.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Dolce & Gabbana",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Dolce & Gabbana alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Dolce & Gabbana centrada nos acordes baunilha e amadeirado.",
-    "summary": "Devotion, de Dolce & Gabbana, apresenta construção familia olfativa: voltada ao público feminino. Abre com Limões cristalizados, evolui com Flor de laranjeira e firma base de Baunilha de Madagascar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "amadeirado",
-        "pct": 75
-      },
-      {
-        "name": "fresco",
-        "pct": 68
-      },
-      {
-        "name": "especiado",
-        "pct": 61
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Limões cristalizados"
-      ],
-      "coracao": [
-        "Flor de laranjeira"
-      ],
-      "fundo": [
-        "Baunilha de Madagascar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dolce & Gabbana Devotion (100ml)",
-        "brand": "Dolce & Gabbana",
-        "priceRange": "R$ 360 a R$ 460 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Dolce & Gabbana Devotion comprar",
-        "note": "Versão oficial EDP de Dolce & Gabbana comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Savanna Style Desodorante Colônia",
-          "brand": "Mahogany",
-          "similarityLabel": "Proposta baunilha e amadeirado semelhante (77%)",
-          "priceRange": "R$ 159 a R$ 189 (ref. BR)",
-          "searchQuery": "Mahogany Savanna Style Desodorante Colonia comprar",
-          "description": "Compartilha notas de Flor de laranjeira, Baunilha de Madagascar na proposta floral oriental especiado baunilha (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "mahogany-savanna-style"
-        },
-        {
-          "name": "Replica By the Fireplace",
-          "brand": "Maison Margiela",
-          "similarityLabel": "Proposta baunilha e amadeirado semelhante (77%)",
-          "priceRange": "R$ 890 a R$ 1.190 (ref. BR)",
-          "searchQuery": "Maison Margiela Replica By the Fireplace comprar",
-          "description": "Compartilha notas de Flor de laranjeira, Baunilha de Madagascar na proposta amadeirado especiado castanha baunilha (EDT (8 a 14%)).",
-          "linkedPerfumeId": "mm-by-the-fireplace"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Odyssey Spectra Rainbow Edition",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (75%)",
-          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
-          "searchQuery": "Armaf Odyssey Spectra Rainbow Edition comprar",
-          "description": "Compartilha notas de Flor de laranjeira, Baunilha de Madagascar na proposta oriental especiado canela tabaco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-odyssey-spectra"
-        },
-        {
-          "name": "FLORA",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (72%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala FLORA comprar",
-          "description": "Compartilha notas de Baunilha de Madagascar na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-flora"
         }
       ]
     }
@@ -992,130 +874,6 @@
     }
   },
   {
-    "id": "dolce-gabbana-devotion-intense",
-    "name": "Devotion Intense",
-    "brand": "Dolce & Gabbana",
-    "line": "Devotion",
-    "imageUrl": "/images/perfumes/dolce-gabbana-devotion-intense.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Baunilha Cítrico",
-    "perfumer": "Equipe Dolce & Gabbana",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Dolce & Gabbana alinhado à proposta baunilha cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Dolce & Gabbana centrada nos acordes baunilha e cítrico.",
-    "summary": "Devotion Intense, de Dolce & Gabbana, apresenta construção baunilha cítrico voltada ao público feminino. Abre com Limão Confitado, evolui com Panetone e Flor de Laranjeira e firma base de Baunilha Bourbon e Rum.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Limão Confitado"
-      ],
-      "coracao": [
-        "Panetone",
-        "Flor de Laranjeira"
-      ],
-      "fundo": [
-        "Baunilha Bourbon",
-        "Rum"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dolce & Gabbana Devotion Intense (100ml)",
-        "brand": "Dolce & Gabbana",
-        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Dolce & Gabbana Devotion Intense comprar",
-        "note": "Versão oficial EDP de Dolce & Gabbana comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Victoria",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Alta afinidade baunilha e cítrico (97%)",
-          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Victoria comprar",
-          "description": "Compartilha notas de Limão Confitado, Baunilha Bourbon na proposta baunilha cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-victoria"
-        },
-        {
-          "name": "Floral Dedication Volare",
-          "brand": "Mamlakat al Oud",
-          "similarityLabel": "Alta afinidade baunilha e cítrico (91%)",
-          "priceRange": "R$ 210 a R$ 270 (ref. BR)",
-          "searchQuery": "Mamlakat al Oud Floral Dedication Volare comprar",
-          "description": "Compartilha notas de Limão Confitado, Flor de Laranjeira, Baunilha Bourbon na proposta baunilha cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mamlakat-al-oud-floral-dedication-volare"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Devon",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
-          "searchQuery": "Par Fun Devon comprar",
-          "description": "Compartilha notas de Limão Confitado, Flor de Laranjeira, Baunilha Bourbon na proposta baunilha cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-devon"
-        },
-        {
-          "name": "Siella",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (90%)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Sacratu Siella comprar",
-          "description": "Compartilha notas de Limão Confitado, Flor de Laranjeira, Baunilha Bourbon na proposta oriental baunilha limão (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-siella"
-        }
-      ]
-    }
-  },
-  {
     "id": "dolce-gabbana-dg-k-by-parfum",
     "name": "Dg K By Parfum",
     "brand": "Dolce & Gabbana",
@@ -1333,10 +1091,10 @@
           "name": "Yara Elixir Lattafa",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
-          "priceRange": "R$ 240 a R$ 310 (ref. BR)",
+          "priceRange": "R$ 249 a R$ 339 (ref. BR)",
           "searchQuery": "Lattafa Perfumes Yara Elixir Lattafa comprar",
           "description": "Compartilha notas de Almíscar na proposta amadeirado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-yara-elixir-lattafa"
+          "linkedPerfumeId": "lattafa-yara-elixir"
         }
       ],
       "inspirados": [
@@ -1451,10 +1209,10 @@
           "name": "L' Aventure Gold Al Haramain",
           "brand": "Al Haramain",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
           "searchQuery": "Al Haramain L' Aventure Gold Al Haramain comprar",
           "description": "Compartilha notas de Bergamota, Lírio, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-l-aventure-gold-al-haramain"
+          "linkedPerfumeId": "al-haramain-l-aventure-gold"
         },
         {
           "name": "Cheap And Chic",
@@ -1601,10 +1359,10 @@
           "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
           "description": "Compartilha notas de Mandarina, Almíscar, Sândalo na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         },
         {
           "name": "Gabi",
@@ -1719,10 +1477,10 @@
           "name": "Club de Nuit Milestone",
           "brand": "Armaf",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "priceRange": "R$ 280 a R$ 360 (ref. BR)",
           "searchQuery": "Armaf Club de Nuit Milestone comprar",
           "description": "Compartilha notas de Almíscar Branco, White Woods, Sândalo na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-milestone"
+          "linkedPerfumeId": "armaf-cdn-milestone"
         }
       ],
       "inspirados": [
@@ -1743,134 +1501,6 @@
           "searchQuery": "Thera Cosmeticos Effie comprar",
           "description": "Compartilha notas de Jasmim, Flor de Laranjeira, Almíscar Branco na proposta oriental floral chipre (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-effie"
-        }
-      ]
-    }
-  },
-  {
-    "id": "dolce-gabbana-dolce-violet",
-    "name": "Dolce Violet",
-    "brand": "Dolce & Gabbana",
-    "line": "Dolce",
-    "imageUrl": "/images/perfumes/dolce-gabbana-dolce-violet.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Dolce & Gabbana",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Dolce & Gabbana alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Dolce & Gabbana centrada nos acordes amadeirado e baunilha.",
-    "summary": "Dolce Violet, de Dolce & Gabbana, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Groselha Preta e Mandarina Italiana, evolui com Violeta e Amora e firma base de Sândalo e Almíscar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Groselha Preta",
-        "Mandarina Italiana",
-        "Ciclâmen"
-      ],
-      "coracao": [
-        "Violeta",
-        "Amora",
-        "Pera"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Almíscar",
-        "Baunilha de Madagascar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dolce & Gabbana Dolce Violet (100ml)",
-        "brand": "Dolce & Gabbana",
-        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Dolce & Gabbana Dolce Violet comprar",
-        "note": "Versão oficial EDT de Dolce & Gabbana comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Tendre Poison",
-          "brand": "Dior",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
-          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
-          "searchQuery": "Dior Tendre Poison comprar",
-          "description": "Compartilha notas de Mandarina Italiana, Sândalo, Baunilha de Madagascar na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "dior-tendre-poison"
-        },
-        {
-          "name": "LA LACE inspirado em Vanilla Lace - VS",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
-          "searchQuery": "Ohana Kameala LA LACE inspirado em Vanilla Lace - VS comprar",
-          "description": "Compartilha notas de Almíscar, Baunilha de Madagascar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "ohana-kameala-la-lace-inspirado-em-vanilla-lace-vs"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXV (Chloe)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
-          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
-          "description": "Compartilha notas de Violeta, Sândalo, Baunilha de Madagascar na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxv-chloe"
-        },
-        {
-          "name": "La Folie",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
-          "searchQuery": "Par Fun La Folie comprar",
-          "description": "Compartilha notas de Violeta, Baunilha de Madagascar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-la-folie"
         }
       ]
     }
@@ -2112,7 +1742,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XIII - Inspiração Olfativa Olympéa | Paco Rabanne - comprar",
           "description": "Compartilha notas de Absoluto de Jasmim, Extrato de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xiii-inspiracao-olfativa-olympea-paco-rabanne"
+          "linkedPerfumeId": "brian-peterson-xiii-olympea"
         }
       ]
     }
@@ -2353,7 +1983,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
           "description": "Compartilha notas de Laranja Sanguínea na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         },
         {
           "name": "Ultramare",
@@ -2887,128 +2517,6 @@
     }
   },
   {
-    "id": "dolce-gabbana-light-blue-capri-in-love",
-    "name": "Light Blue Capri In Love",
-    "brand": "Dolce & Gabbana",
-    "line": "Light",
-    "imageUrl": "/images/perfumes/dolce-gabbana-light-blue-capri-in-love.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Especiado Floral branco",
-    "perfumer": "Equipe Dolce & Gabbana",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Dolce & Gabbana alinhado à proposta especiado floral branco",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Dolce & Gabbana centrada nos acordes especiado e floral branco.",
-    "summary": "Light Blue Capri In Love, de Dolce & Gabbana, apresenta construção especiado floral branco voltada ao público feminino. Abre com Chá de Jasmim, evolui com Maçã Verde e firma base de Longoza.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "especiado",
-        "pct": 84
-      },
-      {
-        "name": "floral branco",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "coco",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Chá de Jasmim"
-      ],
-      "coracao": [
-        "Maçã Verde"
-      ],
-      "fundo": [
-        "Longoza"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dolce & Gabbana Light Blue Capri In Love (100ml)",
-        "brand": "Dolce & Gabbana",
-        "priceRange": "R$ 530 a R$ 680 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Dolce & Gabbana Light Blue Capri In Love comprar",
-        "note": "Versão oficial EDP de Dolce & Gabbana comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Paradise Fun",
-          "brand": "Mahogany",
-          "similarityLabel": "Proposta especiado e floral branco semelhante (83%)",
-          "priceRange": "R$ 161 a R$ 206 (ref. BR)",
-          "searchQuery": "Mahogany Paradise Fun comprar",
-          "description": "Compartilha notas de Chá de Jasmim, Maçã Verde na proposta especiado floral branco (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "mahogany-paradise-fun"
-        },
-        {
-          "name": "Beauty Flower Luxe",
-          "brand": "Mont'anne",
-          "similarityLabel": "Proposta especiado e floral branco semelhante (79%)",
-          "priceRange": "R$ 150 a R$ 200 (ref. BR)",
-          "searchQuery": "Mont'anne Beauty Flower Luxe comprar",
-          "description": "Compartilha notas de Chá de Jasmim, Maçã Verde na proposta amadeirado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mont-anne-beauty-flower-luxe"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson XCVIII - Inspiração Tony Iommi deified | Xerjoff - comprar",
-          "description": "Compartilha notas de Maçã Verde na proposta amadeirado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xcviii-inspiracao-tony-iommi-deified-xerjoff"
-        },
-        {
-          "name": "Di Ador Joy",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
-          "searchQuery": "Par Fun Di Ador Joy comprar",
-          "description": "Compartilha notas de Chá de Jasmim na proposta floral branco frutado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-di-ador-joy"
-        }
-      ]
-    }
-  },
-  {
     "id": "dolce-gabbana-light-blue-capri-in-love-female",
     "name": "Light Blue Capri In Love Female",
     "brand": "Dolce & Gabbana",
@@ -3504,10 +3012,10 @@
           "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
           "description": "Compartilha notas de mandarina siciliana, grapefruit, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         }
       ]
     }
@@ -3610,7 +3118,7 @@
           "name": "CK One",
           "brand": "Calvin Klein",
           "similarityLabel": "Mesmo frescor cítrico diurno",
-          "priceRange": "R$ 260 a R$ 360",
+          "priceRange": "R$ 250 a R$ 390 (ref. BR)",
           "searchQuery": "Calvin Klein CK One 100ml comprar",
           "description": "Mais verde e aromático (chá verde e bergamota), compartilha a mesma limpeza luminosa para dias quentes.",
           "linkedPerfumeId": "ck-one"
@@ -3619,7 +3127,7 @@
           "name": "Pur Blanca",
           "brand": "Avon",
           "similarityLabel": "Frescor diurno nacional acessível",
-          "priceRange": "R$ 49 a R$ 69",
+          "priceRange": "R$ 49 a R$ 69 (ref. BR)",
           "searchQuery": "Avon Pur Blanca 75ml comprar",
           "description": "Foco mais floral limpo e atalcado de peônia e hortelã, excelente para clima quente e trabalho.",
           "linkedPerfumeId": "pur-blanca-avon"
@@ -4111,7 +3619,7 @@
           "name": "Light Blue",
           "brand": "Dolce & Gabbana",
           "similarityLabel": "Versão EDT original mais arejada",
-          "priceRange": "R$ 540 a R$ 690",
+          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
           "searchQuery": "Dolce Gabbana Light Blue EDT comprar",
           "description": "Mais leve no almíscar, com destaque de cedro branco e bambu na evolução.",
           "linkedPerfumeId": "light-blue-dg"
@@ -4120,7 +3628,7 @@
           "name": "Limão Siciliano",
           "brand": "Phebo",
           "similarityLabel": "Opção nacional econômica centrada em limão",
-          "priceRange": "R$ 105 a R$ 139",
+          "priceRange": "R$ 105 a R$ 139 (ref. BR)",
           "searchQuery": "Phebo Colonia Limao Siciliano 200ml",
           "description": "Foco mais herbal-cítrico natural em frasco de 200ml para dias muito quentes.",
           "linkedPerfumeId": "phebo-limao-siciliano"
@@ -4131,7 +3639,7 @@
           "name": "Kaiak Oceano",
           "brand": "Natura",
           "similarityLabel": "Frescor aquático-salino nacional",
-          "priceRange": "R$ 139 a R$ 169",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
           "searchQuery": "Natura Kaiak Oceano comprar",
           "description": "Alternativa cotidiana que mantém energia marinha limpa.",
           "linkedPerfumeId": "kaiak-oceano"
@@ -5668,7 +5176,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XCIII - Inspiração Olfativa Idole | Lancôme - comprar",
           "description": "Compartilha notas de elegante da Flor de Pera na proposta baunilha cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xciii-inspiracao-olfativa-idole-lancome"
+          "linkedPerfumeId": "brian-peterson-xciii-idole"
         },
         {
           "name": "Idol",
@@ -6665,7 +6173,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CIII - Inspiração Olfativa Polo Green | Ralph Lauren - comprar",
           "description": "Compartilha notas de Patchouli, Gerânio, Tabaco na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-ciii-inspiracao-olfativa-polo-green-ralph-lauren"
+          "linkedPerfumeId": "brian-peterson-ciii-polo-green"
         },
         {
           "name": "Unique Red",
@@ -6784,10 +6292,10 @@
           "name": "Al Oud Amethyst Lattafa",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
           "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
           "description": "Compartilha notas de Bergamota, Jasmim, são: Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst"
         }
       ],
       "inspirados": [
@@ -7062,10 +6570,10 @@
           "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
           "searchQuery": "Brian Peterson LXXIX - Inspiração Olfativa Prada L´Homme | Prada - comprar",
           "description": "Compartilha notas de Cardamomo, Néroli na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxxix-inspiracao-olfativa-prada-l-homme-prada"
+          "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
         }
       ]
     }
@@ -7583,140 +7091,6 @@
     }
   },
   {
-    "id": "dolce-gabbana-the-only-one",
-    "name": "The Only One",
-    "brand": "Dolce & Gabbana",
-    "line": "The",
-    "imageUrl": "/images/perfumes/dolce-gabbana-the-only-one.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Dolce & Gabbana",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Dolce & Gabbana alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Dolce & Gabbana centrada nos acordes amadeirado e âmbar.",
-    "summary": "The Only One, de Dolce & Gabbana, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Bergamota e Pêra, evolui com Violeta e Café e firma base de Heliotrópio e Patchouli.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Pêra",
-        "Frésia – uma abertura fresca",
-        "vivaz",
-        "criando um buquê frutado",
-        "floral que desperta os sentidos"
-      ],
-      "coracao": [
-        "Violeta",
-        "Café",
-        "Íris Marroquina – um coração rico"
-      ],
-      "fundo": [
-        "Heliotrópio",
-        "Patchouli",
-        "Madeira de Âmbar – uma base amadeirada",
-        "floral que confere profundidade",
-        "calor",
-        "um rastro duradouro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dolce & Gabbana The Only One (100ml)",
-        "brand": "Dolce & Gabbana",
-        "priceRange": "R$ 950 a R$ 1.210 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Dolce & Gabbana The Only One comprar",
-        "note": "Versão oficial EDP de Dolce & Gabbana comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Pink Roses",
-          "brand": "Mancera",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 620 a R$ 680 (ref. BR)",
-          "searchQuery": "Mancera Pink Roses comprar",
-          "description": "Compartilha notas de Bergamota, Pêra, Violeta na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mancera-pink-roses"
-        },
-        {
-          "name": "Midnight Heat",
-          "brand": "Beyoncé",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
-          "searchQuery": "Beyoncé Midnight Heat comprar",
-          "description": "Compartilha notas de Bergamota, Pêra, Heliotrópio na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "beyonce-midnight-heat"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXVII (Delphinus)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
-          "description": "Compartilha notas de Bergamota, Patchouli, Madeira de Âmbar – uma base amadeirada na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
-        },
-        {
-          "name": "Forever's",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala Forever's comprar",
-          "description": "Compartilha notas de Bergamota, Madeira de Âmbar – uma base amadeirada na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-forever-s"
-        }
-      ]
-    }
-  },
-  {
     "id": "dolce-gabbana-the-only-one-2",
     "name": "The Only One 2",
     "brand": "Dolce & Gabbana",
@@ -7838,10 +7212,10 @@
           "name": "Juicy Melange Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
           "description": "Compartilha notas de Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+          "linkedPerfumeId": "paris-corner-juicy-melange"
         }
       ]
     }
@@ -8200,7 +7574,7 @@
           "name": "The Blend Bourbon",
           "brand": "O Boticário",
           "similarityLabel": "Especiado ambarado nacional com calor de gengibre e baunilha",
-          "priceRange": "R$ 299 a R$ 359",
+          "priceRange": "R$ 299 a R$ 359 (ref. BR)",
           "searchQuery": "The Blend Bourbon O Boticario comprar",
           "description": "Entrega maior projeção e duração no clima brasileiro mantendo elegância especiada.",
           "linkedPerfumeId": "the-blend-bourbon"
@@ -8209,7 +7583,7 @@
           "name": "L'Homme Idéal Eau de Parfum",
           "brand": "Guerlain",
           "similarityLabel": "Mesma vocação elegante para encontros noturnos",
-          "priceRange": "R$ 590 a R$ 740",
+          "priceRange": "R$ 590 a R$ 740 (ref. BR)",
           "searchQuery": "Guerlain L Homme Ideal EDP comprar",
           "description": "Substitui o tabaco-cardamomo por cereja licorosa e amêndoa sobre couro.",
           "linkedPerfumeId": "lhomme-ideal-edp"
@@ -8220,7 +7594,7 @@
           "name": "Boemia",
           "brand": "Granado",
           "similarityLabel": "Alternativa nacional de tabaco especiado",
-          "priceRange": "R$ 260 a R$ 310",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
           "searchQuery": "Granado Boemia EDP comprar",
           "description": "Traz tabaco, olíbano e couro com ótimo acabamento artesanal no Brasil.",
           "linkedPerfumeId": "boemia-granado"
@@ -8595,10 +7969,10 @@
           "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
           "searchQuery": "Brian Peterson LXXIX - Inspiração Olfativa Prada L´Homme | Prada - comprar",
           "description": "Compartilha notas de pimenta preta, ambar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxxix-inspiracao-olfativa-prada-l-homme-prada"
+          "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
         },
         {
           "name": "Leather",

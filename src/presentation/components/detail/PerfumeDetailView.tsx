@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef } from 'react';
 import type { Perfume } from '../../../domain/entities/Perfume';
+import { resolvePerfumeOwnPriceRange } from '../../../domain/services/perfumePriceUtils';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { BottleIllustration } from '../common/BottleIllustration';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
@@ -90,8 +91,16 @@ export function PerfumeDetailView({
       perfume.buyingGuide.original.brand,
     ) ?? (perfume.category === 'Original' ? perfume : undefined);
 
-  const lineSiblings = perfume.line
-    ? allPerfumes.filter((item) => item.line === perfume.line && item.id !== perfume.id)
+  const normalizedPerfumeBrand = normalizeLookupText(perfume.brand);
+  const normalizedPerfumeLine = perfume.line ? normalizeLookupText(perfume.line) : '';
+  const lineSiblings = normalizedPerfumeLine
+    ? allPerfumes.filter(
+        (item) =>
+          item.id !== perfume.id &&
+          normalizeLookupText(item.brand) === normalizedPerfumeBrand &&
+          Boolean(item.line) &&
+          normalizeLookupText(item.line!) === normalizedPerfumeLine,
+      )
     : [];
 
   const climateEntries: readonly {
@@ -469,7 +478,9 @@ export function PerfumeDetailView({
                   Versão Original
                 </span>
                 <span className="text-xs font-semibold text-charcoal">
-                  {perfume.buyingGuide.original.priceRange}
+                  {originalPerfume
+                    ? resolvePerfumeOwnPriceRange(originalPerfume)
+                    : perfume.buyingGuide.original.priceRange}
                 </span>
               </div>
 
@@ -572,7 +583,7 @@ export function PerfumeDetailView({
                             <span className="text-xs text-slate block mt-0.5">{similar.brand}</span>
                           </div>
                           <p className="text-xs font-semibold text-charcoal">
-                            {similar.priceRange}
+                            {linked ? resolvePerfumeOwnPriceRange(linked) : similar.priceRange}
                           </p>
                           <span className="inline-block text-[11px] font-semibold text-sage">
                             {similar.similarityLabel}
@@ -661,7 +672,7 @@ export function PerfumeDetailView({
                             <span className="text-xs text-slate block mt-0.5">{inspired.brand}</span>
                           </div>
                           <p className="text-xs font-semibold text-charcoal">
-                            {inspired.priceRange}
+                            {linked ? resolvePerfumeOwnPriceRange(linked) : inspired.priceRange}
                           </p>
                           <span className="inline-block text-[11px] font-semibold text-gold-ink">
                             {inspired.similarityLabel}

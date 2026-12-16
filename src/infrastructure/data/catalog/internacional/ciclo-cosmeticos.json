@@ -2,7 +2,7 @@
   {
     "id": "ciclo-agua-de-colonia-rino",
     "name": "Água de Colônia Rino",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Água",
     "imageUrl": "/images/perfumes/ciclo-agua-de-colonia-rino.png",
     "category": "Original",
@@ -78,7 +78,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Água de Colônia Rino (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 70 a R$ 120 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Água de Colônia Rino comprar",
@@ -120,7 +120,7 @@
   {
     "id": "ciclo-agua-de-colonia-ursolina",
     "name": "Água de Colônia Ursolina",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Água",
     "imageUrl": "/images/perfumes/ciclo-agua-de-colonia-ursolina.png",
     "category": "Original",
@@ -199,7 +199,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Água de Colônia Ursolina (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 70 a R$ 120 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Água de Colônia Ursolina comprar",
@@ -241,7 +241,7 @@
   {
     "id": "ciclo-athina",
     "name": "Athina",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Athina",
     "imageUrl": "/images/perfumes/ciclo-athina.png",
     "category": "Original",
@@ -321,7 +321,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Athina (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 60 a R$ 110 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Athina comprar",
@@ -363,7 +363,7 @@
   {
     "id": "ciclo-cici-bela",
     "name": "Cici Bela",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Cici",
     "imageUrl": "/images/perfumes/ciclo-cici-bela.png",
     "category": "Original",
@@ -442,7 +442,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Cici Bela (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 60 a R$ 110 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Cici Bela comprar",
@@ -484,7 +484,7 @@
   {
     "id": "ciclo-cici-mel",
     "name": "Cici Mel",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Cici",
     "imageUrl": "/images/perfumes/ciclo-cici-mel.png",
     "category": "Original",
@@ -562,7 +562,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Cici Mel (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 60 a R$ 110 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Cici Mel comprar",
@@ -579,24 +579,24 @@
           "linkedPerfumeId": "chlorophylla-marro-sport"
         },
         {
-          "name": "Cici Mel",
-          "brand": "Ciclo Cosméticos",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
-          "priceRange": "R$ 49 a R$ 74 (ref. BR)",
-          "searchQuery": "Ciclo Cosméticos Cici Mel comprar",
-          "description": "Compartilha notas de Maçã, bergamota, framboesa na proposta amadeirado cítrico (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-cici-mel"
-        }
-      ],
-      "inspirados": [
-        {
           "name": "Cici Mel 12+",
           "brand": "Ciclo Cosméticos",
-          "similarityLabel": "Alternativa acessível (83% afim)",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
           "priceRange": "R$ 60 a R$ 110 (ref. BR)",
           "searchQuery": "Ciclo Cosméticos Cici Mel 12+ comprar",
           "description": "Compartilha notas de Maçã, bergamota, framboesa na proposta amadeirado cítrico (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "ciclo-cosmeticos-cici-mel-12"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VF 2.7",
+          "brand": "WePink",
+          "similarityLabel": "Alternativa acessível (82% afim)",
+          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
+          "searchQuery": "WePink VF 2.7 comprar",
+          "description": "Compartilha notas de bergamota, sândalo, almíscar na proposta amadeirado cítrico (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-vf-2-7"
         }
       ]
     }
@@ -604,7 +604,7 @@
   {
     "id": "ciclo-hello-hello-muse",
     "name": "Hello Hello Muse",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Hello",
     "imageUrl": "/images/perfumes/ciclo-hello-hello-muse.png",
     "category": "Original",
@@ -684,7 +684,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Hello Hello Muse (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 60 a R$ 110 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Hello Hello Muse comprar",
@@ -726,7 +726,7 @@
   {
     "id": "ciclo-i-man-gold",
     "name": "I’MAN Gold",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "I’MAN",
     "imageUrl": "/images/perfumes/ciclo-i-man-gold.png",
     "category": "Original",
@@ -803,7 +803,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo I’MAN Gold (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 110 a R$ 160 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo I’MAN Gold comprar",
@@ -845,7 +845,7 @@
   {
     "id": "ciclo-jardin-jasmim-sambac",
     "name": "Jardin Jasmim Sambac",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Jardin",
     "imageUrl": "/images/perfumes/ciclo-jardin-jasmim-sambac.png",
     "category": "Original",
@@ -924,7 +924,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Jardin Jasmim Sambac (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 70 a R$ 120 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Jardin Jasmim Sambac comprar",
@@ -942,7 +942,7 @@
         },
         {
           "name": "Vanille Extreme",
-          "brand": "Comptoir",
+          "brand": "Comptoir Sud Pacifique",
           "similarityLabel": "Proposta baunilha e doce semelhante (79%)",
           "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
           "searchQuery": "Comptoir Vanille Extreme comprar",
@@ -966,7 +966,7 @@
   {
     "id": "ciclo-jardin-nectarina",
     "name": "Jardin Nectarina",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Jardin",
     "imageUrl": "/images/perfumes/ciclo-jardin-nectarina.png",
     "category": "Original",
@@ -1043,7 +1043,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Jardin Nectarina (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 60 a R$ 110 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Jardin Nectarina comprar",
@@ -1085,7 +1085,7 @@
   {
     "id": "ciclo-jet-cosmesticos-deo-col",
     "name": "Jet Cosmesticos DEO COL",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Jet",
     "imageUrl": "/images/perfumes/ciclo-jet-cosmesticos-deo-col.png",
     "category": "Original",
@@ -1164,7 +1164,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Jet Cosmesticos DEO COL (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 90 a R$ 140 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Jet Cosmesticos DEO COL comprar",
@@ -1206,7 +1206,7 @@
   {
     "id": "ciclo-kiss-you-more",
     "name": "Kiss You More",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Kiss",
     "imageUrl": "/images/perfumes/ciclo-kiss-you-more.png",
     "category": "Original",
@@ -1285,7 +1285,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Kiss You More (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 320 a R$ 400 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Kiss You More comprar",
@@ -1302,13 +1302,13 @@
           "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
         },
         {
-          "name": "Kiss You More",
-          "brand": "Ciclo Cosméticos",
+          "name": "Free",
+          "brand": "Ohana Kameala",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 63 a R$ 88 (ref. BR)",
-          "searchQuery": "Ciclo Cosméticos Kiss You More comprar",
-          "description": "Compartilha notas de Mandarina, flor de laranjeira, Jasmim na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-kiss-you-more"
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala Free comprar",
+          "description": "Compartilha notas de Mandarina, flor de laranjeira, Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-free"
         }
       ],
       "inspirados": [
@@ -1336,7 +1336,7 @@
   {
     "id": "ciclo-move-youly-by-kefera",
     "name": "Move Youly By Kefera",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Move",
     "imageUrl": "/images/perfumes/ciclo-move-youly-by-kefera.png",
     "category": "Original",
@@ -1412,7 +1412,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Move Youly By Kefera (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 60 a R$ 110 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Move Youly By Kefera comprar",
@@ -1454,7 +1454,7 @@
   {
     "id": "ciclo-seduction",
     "name": "Seduction",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Seduction",
     "imageUrl": "/images/perfumes/ciclo-seduction.png",
     "category": "Original",
@@ -1532,7 +1532,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Seduction (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 60 a R$ 110 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Seduction comprar",
@@ -1543,10 +1543,10 @@
           "name": "In namorata |Inspiração Olfativa Good Girl",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
           "searchQuery": "Sacratu In namorata |Inspiração Olfativa Good Girl comprar",
           "description": "Compartilha notas de Amêndoa, Bergamota, Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-in-namorata-inspiracao-olfativa-good-girl"
+          "linkedPerfumeId": "sacratu-in-namorata"
         },
         {
           "name": "BODY SPRAY GOOD GIRL NEW YORK",
@@ -1574,7 +1574,7 @@
   {
     "id": "ciclo-sunset",
     "name": "Sunset",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Sunset",
     "imageUrl": "/images/perfumes/ciclo-sunset.png",
     "category": "Original",
@@ -1651,7 +1651,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Sunset (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 90 a R$ 140 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Sunset comprar",
@@ -1693,7 +1693,7 @@
   {
     "id": "ciclo-velvety",
     "name": "Velvety",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Velvety",
     "imageUrl": "/images/perfumes/ciclo-velvety.png",
     "category": "Original",
@@ -1770,7 +1770,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Velvety (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 60 a R$ 110 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Velvety comprar",
@@ -1787,13 +1787,13 @@
           "linkedPerfumeId": "dior-tendre-poison"
         },
         {
-          "name": "Velvety",
-          "brand": "Ciclo Cosméticos",
+          "name": "Her",
+          "brand": "Jequiti",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 45 a R$ 65 (ref. BR)",
-          "searchQuery": "Ciclo Cosméticos Velvety comprar",
-          "description": "Compartilha notas de Frutas vermelhas, Mandarina Verde, Peônia na proposta floral branco baunilha (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-velvety-splash"
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Her comprar",
+          "description": "Compartilha notas de Frutas vermelhas, Mandarina Verde, Sândalo Cremoso na proposta floral branco baunilha (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-her"
         }
       ],
       "inspirados": [
@@ -1812,7 +1812,7 @@
   {
     "id": "ciclo-velvety-cosmeticos",
     "name": "Velvety Cosmeticos",
-    "brand": "Ciclo",
+    "brand": "Ciclo Cosméticos",
     "line": "Velvety",
     "imageUrl": "/images/perfumes/ciclo-velvety-cosmeticos.png",
     "category": "Original",
@@ -1887,7 +1887,7 @@
     "buyingGuide": {
       "original": {
         "name": "Ciclo Velvety Cosmeticos (100ml)",
-        "brand": "Ciclo",
+        "brand": "Ciclo Cosméticos",
         "priceRange": "R$ 60 a R$ 110 (ref. BR)",
         "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
         "searchQuery": "Ciclo Velvety Cosmeticos comprar",

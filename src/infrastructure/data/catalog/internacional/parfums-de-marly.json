@@ -126,906 +126,6 @@
     }
   },
   {
-    "id": "parfums-de-marly-athenais-parfums-de-marly",
-    "name": "Athénaïs Parfums de Marly",
-    "brand": "Parfums de Marly",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/parfums-de-marly-athenais-parfums-de-marly.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Âmbar Baunilha",
-    "perfumer": "Alta Perfumaria Parfums de Marly",
-    "concentration": "Extrait de Parfum",
-    "concentrationShort": "Extrait (20 a 35%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Parfums de Marly com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Parfums de Marly assinada em torno de âmbar e baunilha.",
-    "summary": "Athénaïs Parfums de Marly, da casa de nicho Parfums de Marly, apresenta uma construção âmbar baunilha de perfil feminino. Inicia com Néroli e Bergamota, desenvolve corpo complexo de Flor de Laranjeira e Jasmim Sambac e assenta em base duradoura de Fava Tonka e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "âmbar",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Néroli",
-        "Bergamota",
-        "Yuzu"
-      ],
-      "coracao": [
-        "Flor de Laranjeira",
-        "Jasmim Sambac",
-        "Mahonial"
-      ],
-      "fundo": [
-        "Fava Tonka",
-        "Baunilha",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Athénaïs Parfums de Marly (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.750 a R$ 2.300 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Parfums de Marly Athénaïs Parfums de Marly comprar",
-        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Jardin Jaune",
-          "brand": "Condé Parfum",
-          "similarityLabel": "Alta afinidade âmbar e baunilha (97%)",
-          "priceRange": "R$ 360 a R$ 440 (ref. BR)",
-          "searchQuery": "Condé Parfum Jardin Jaune comprar",
-          "description": "Compartilha notas de Jasmim Sambac, Baunilha na proposta baunilha âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "conde-parfum-jardin-jaune"
-        },
-        {
-          "name": "Étienne",
-          "brand": "LAB 8",
-          "similarityLabel": "Alta afinidade âmbar e baunilha (97%)",
-          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
-          "searchQuery": "LAB 8 Etienne comprar",
-          "description": "Compartilha notas de Néroli, Bergamota, Yuzu na proposta oriental floral (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lab8-etienne"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXXV (Gabrielle)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
-          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Jasmim Sambac na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
-        },
-        {
-          "name": "BORN INTENSE",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala BORN INTENSE comprar",
-          "description": "Compartilha notas de Jasmim Sambac, Baunilha, Âmbar na proposta oriental floral baunilha bourbon (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-born-intense"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-castley-parfums-de-marly",
-    "name": "Castley Parfums de Marly",
-    "brand": "Parfums de Marly",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/parfums-de-marly-castley-parfums-de-marly.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Âmbar Especiado",
-    "perfumer": "Alta Perfumaria Parfums de Marly",
-    "concentration": "Extrait de Parfum",
-    "concentrationShort": "Extrait (20 a 35%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Parfums de Marly com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Parfums de Marly assinada em torno de âmbar e especiado.",
-    "summary": "Castley Parfums de Marly, da casa de nicho Parfums de Marly, apresenta uma construção âmbar especiado de perfil masculino. Inicia com Bergamota e Gengibre, desenvolve corpo complexo de Pimenta e Néroli e assenta em base duradoura de Akigalawood e Ládano.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "âmbar",
-        "pct": 88
-      },
-      {
-        "name": "especiado",
-        "pct": 81
-      },
-      {
-        "name": "cítrico",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Gengibre",
-        "Pimenta Preta"
-      ],
-      "coracao": [
-        "Pimenta",
-        "Néroli",
-        "Petitgrain",
-        "Timur"
-      ],
-      "fundo": [
-        "Akigalawood",
-        "Ládano",
-        "Benjoim"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Castley Parfums de Marly (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.500 a R$ 1.950 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Parfums de Marly Castley Parfums de Marly comprar",
-        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Club de Nuit Urban Man Elixir",
-          "brand": "Armaf",
-          "similarityLabel": "Proposta âmbar e especiado semelhante (82%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
-          "searchQuery": "Armaf Club de Nuit Urban Man Elixir comprar",
-          "description": "Compartilha notas de Bergamota, Ládano na proposta fougère ambarado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-cdn-urban-man-elixir"
-        },
-        {
-          "name": "YSL Y Live",
-          "brand": "Yves Saint Laurent",
-          "similarityLabel": "Proposta especiado e cítrico semelhante (81%)",
-          "priceRange": "R$ 580 a R$ 890 (ref. BR)",
-          "searchQuery": "Yves Saint Laurent YSL Y Live comprar",
-          "description": "Compartilha notas de Bergamota, Gengibre na proposta aromático especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "yves-saint-laurent-y-live"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Wild",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Nuancielo Wild comprar",
-          "description": "Compartilha notas de Bergamota, Pimenta, Ládano na proposta aromático ambarado (Deo Parfum (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-wild"
-        },
-        {
-          "name": "Green Bet",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 200 a R$ 260 (ref. BR)",
-          "searchQuery": "Paris Corner Green Bet comprar",
-          "description": "Compartilha notas de Bergamota, Néroli na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-green-bet"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-nisean-parfums-de-marly",
-    "name": "Nisean Parfums de Marly",
-    "brand": "Parfums de Marly",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/parfums-de-marly-nisean-parfums-de-marly.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Alta Perfumaria Parfums de Marly",
-    "concentration": "Extrait de Parfum",
-    "concentrationShort": "Extrait (20 a 35%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Parfums de Marly com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Parfums de Marly assinada em torno de amadeirado e âmbar.",
-    "summary": "Nisean Parfums de Marly, da casa de nicho Parfums de Marly, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Pimenta Rosa e Toranja, desenvolve corpo complexo de Açafrão e Ládano e assenta em base duradoura de Precious Woods e Patchouli.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "cítrico",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pimenta Rosa",
-        "Toranja",
-        "Lima"
-      ],
-      "coracao": [
-        "Açafrão",
-        "Ládano",
-        "Flowers",
-        "Olíbano"
-      ],
-      "fundo": [
-        "Precious Woods",
-        "Patchouli",
-        "Âmbar",
-        "Cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Nisean Parfums de Marly (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Parfums de Marly Nisean Parfums de Marly comprar",
-        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Wild Vetiver",
-          "brand": "Creed",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 2.600 a R$ 3.450 (ref. BR)",
-          "searchQuery": "Creed Wild Vetiver comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Âmbar, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "creed-wild-vetiver"
-        },
-        {
-          "name": "Effervescent",
-          "brand": "LAB 8",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
-          "searchQuery": "LAB 8 Effervescent comprar",
-          "description": "Compartilha notas de Toranja, Patchouli, Âmbar na proposta cítrico amadeirado ambarado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lab8-effervescent"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XXX (Acqua di Gio)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
-          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
-          "description": "Compartilha notas de Toranja, Âmbar, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
-        },
-        {
-          "name": "Green Bet",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 200 a R$ 260 (ref. BR)",
-          "searchQuery": "Paris Corner Green Bet comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Lima, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-green-bet"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-oajan-parfums-de-marly",
-    "name": "Oajan Parfums de Marly",
-    "brand": "Parfums de Marly",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/parfums-de-marly-oajan-parfums-de-marly.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Alta Perfumaria Parfums de Marly",
-    "concentration": "Extrait de Parfum",
-    "concentrationShort": "Extrait (20 a 35%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Parfums de Marly com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Parfums de Marly assinada em torno de amadeirado e âmbar.",
-    "summary": "Oajan Parfums de Marly, da casa de nicho Parfums de Marly, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Canela e Mel, desenvolve corpo complexo de Benjoim e Âmbar Cinzento e assenta em base duradoura de Fava Tonka e Vanila.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "baunilha",
-        "pct": 82
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Canela",
-        "Mel",
-        "Osmanthus"
-      ],
-      "coracao": [
-        "Benjoim",
-        "Âmbar Cinzento",
-        "Ládano",
-        "Artemisia"
-      ],
-      "fundo": [
-        "Fava Tonka",
-        "Vanila",
-        "Patchouli",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Oajan Parfums de Marly (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.700 a R$ 2.200 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Parfums de Marly Oajan Parfums de Marly comprar",
-        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Duran Duran NeoRio Xerjoff",
-          "brand": "Xerjoff",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
-          "searchQuery": "Xerjoff Duran Duran NeoRio Xerjoff comprar",
-          "description": "Compartilha notas de Ládano, Fava Tonka, Patchouli na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "xerjoff-duran-duran-neorio-xerjoff"
-        },
-        {
-          "name": "Mystery Tobacco",
-          "brand": "Carolina Herrera",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
-          "priceRange": "R$ 1450 a R$ 1950 (ref. BR)",
-          "searchQuery": "Carolina Herrera Mystery Tobacco comprar",
-          "description": "Compartilha notas de Osmanthus, Artemisia, Fava Tonka na proposta amadeirado tabaco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "carolina-herrera-mystery-tobacco"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Opera Hell",
-          "brand": "Valentino Viegas",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Valentino Viegas Opera Hell comprar",
-          "description": "Compartilha notas de Canela, Mel, Âmbar Cinzento na proposta amadeirado doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "valentino-viegas-opera-hell"
-        },
-        {
-          "name": "LIII (Layton)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson LIII (Layton) comprar",
-          "description": "Compartilha notas de Âmbar Cinzento na proposta âmbar floral especiado (Parfum (25 a 35%)).",
-          "linkedPerfumeId": "brian-peterson-liii-layton"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-palatine-parfums-de-marly",
-    "name": "Palatine Parfums de Marly",
-    "brand": "Parfums de Marly",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/parfums-de-marly-palatine-parfums-de-marly.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Alta Perfumaria Parfums de Marly",
-    "concentration": "Extrait de Parfum",
-    "concentrationShort": "Extrait (20 a 35%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Parfums de Marly com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Parfums de Marly assinada em torno de amadeirado e baunilha.",
-    "summary": "Palatine Parfums de Marly, da casa de nicho Parfums de Marly, apresenta uma construção amadeirado baunilha de perfil feminino. Inicia com Pera e Bergamota, desenvolve corpo complexo de Violeta e Floral bouquet e assenta em base duradoura de Almíscar e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pera",
-        "Bergamota",
-        "Mandarin"
-      ],
-      "coracao": [
-        "Violeta",
-        "Floral bouquet",
-        "Lavanda"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Sândalo",
-        "Baunilha",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Palatine Parfums de Marly (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.500 a R$ 1.950 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Parfums de Marly Palatine Parfums de Marly comprar",
-        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Wild Rush Initio",
-          "brand": "Initio Parfums Privés",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
-          "priceRange": "R$ 1.800 a R$ 2.350 (ref. BR)",
-          "searchQuery": "Initio Parfums Privés Wild Rush Initio comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Sândalo na proposta amadeirado baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "initio-parfums-prives-wild-rush-initio"
-        },
-        {
-          "name": "Voce Viva Eau de Parfum",
-          "brand": "Valentino",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
-          "priceRange": "R$ 620 a R$ 810 (ref. BR)",
-          "searchQuery": "Valentino Voce Viva Eau de Parfum comprar",
-          "description": "Compartilha notas de Bergamota, Mandarin, Almíscar na proposta floral amadeirado baunilha cristalina (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-voce-viva-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXV (Chloe)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
-          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
-          "description": "Compartilha notas de Bergamota, Violeta, Lavanda na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxv-chloe"
-        },
-        {
-          "name": "Golden Decade",
-          "brand": "Zara",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 199 a R$ 269 (ref. BR)",
-          "searchQuery": "Zara Golden Decade comprar",
-          "description": "Compartilha notas de Mandarin, Lavanda, Almíscar na proposta floral branco lavanda baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "zara-golden-decade"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-perseus-parfums-de-marly",
-    "name": "Perseus Parfums de Marly",
-    "brand": "Parfums de Marly",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/parfums-de-marly-perseus-parfums-de-marly.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Nathalie Templer",
-    "concentration": "Extrait de Parfum",
-    "concentrationShort": "Extrait (20 a 35%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Parfums de Marly com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Parfums de Marly assinada em torno de amadeirado e âmbar.",
-    "summary": "Perseus Parfums de Marly, da casa de nicho Parfums de Marly, apresenta uma construção amadeirado âmbar de perfil masculino. Inicia com Toranja e Bergamota, desenvolve corpo complexo de Vetiver e Green Mandarin e assenta em base duradoura de Dry Wood e Cashmere Wood.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "baunilha",
-        "pct": 82
-      },
-      {
-        "name": "cítrico",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Toranja",
-        "Bergamota",
-        "Groselha Preta"
-      ],
-      "coracao": [
-        "Vetiver",
-        "Green Mandarin",
-        "Gerânio"
-      ],
-      "fundo": [
-        "Dry Wood",
-        "Cashmere Wood",
-        "Âmbar Cinzento",
-        "Balsam Fir"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Perseus Parfums de Marly (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.350 a R$ 1.750 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Parfums de Marly Perseus Parfums de Marly comprar",
-        "note": "Fragrância de nicho Parfum importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Golden Moka Coffee Break Xerjoff",
-          "brand": "Xerjoff",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Xerjoff Golden Moka Coffee Break Xerjoff comprar",
-          "description": "Compartilha notas de Green Mandarin, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "xerjoff-golden-moka-coffee-break-xerjoff"
-        },
-        {
-          "name": "Ombre Tonka Mancera",
-          "brand": "Mancera",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Mancera Ombre Tonka Mancera comprar",
-          "description": "Compartilha notas de Bergamota, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "mancera-ombre-tonka-mancera"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XXX (Acqua di Gio)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
-          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
-          "description": "Compartilha notas de Toranja, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
-        },
-        {
-          "name": "Green Bet",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 200 a R$ 260 (ref. BR)",
-          "searchQuery": "Paris Corner Green Bet comprar",
-          "description": "Compartilha notas de Bergamota, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-green-bet"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-althair",
-    "name": "Althair",
-    "brand": "Parfums de Marly",
-    "line": "Althair",
-    "imageUrl": "/images/perfumes/parfums-de-marly-althair.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Hamid Merati-Kashani",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Parfums de Marly alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Parfums de Marly centrada nos acordes amadeirado e baunilha.",
-    "summary": "Althair, de Parfums de Marly, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Bergamota e Cardamomo, evolui com Baunilha Bourbon e Elemi e firma base de Praliné e Almíscar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "doce",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Cardamomo",
-        "Flor de Laranjeira",
-        "Canela"
-      ],
-      "coracao": [
-        "Baunilha Bourbon",
-        "Elemi"
-      ],
-      "fundo": [
-        "Praliné",
-        "Almíscar",
-        "Ambroxan",
-        "Madeira Guaiaco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Althair (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.380 a R$ 1.800 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Parfums de Marly Althair comprar",
-        "note": "Versão EDP de Parfums de Marly comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Amber Oud Gold Extreme Al Haramain",
-          "brand": "Al Haramain",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 280 a R$ 370 (ref. BR)",
-          "searchQuery": "Al Haramain Amber Oud Gold Extreme Al Haramain comprar",
-          "description": "Compartilha notas de Bergamota, Baunilha Bourbon, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-amber-oud-gold-extreme-al-haramain"
-        },
-        {
-          "name": "Profondo",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-          "searchQuery": "Thera Cosméticos Profondo comprar",
-          "description": "Compartilha notas de Bergamota, Cardamomo, Flor de Laranjeira na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-cosmeticos-profondo"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Domus",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Domus comprar",
-          "description": "Compartilha notas de Bergamota, Cardamomo, Flor de Laranjeira na proposta oriental baunilha especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-domus"
-        },
-        {
-          "name": "Spartacus",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 240 a R$ 320 (ref. BR)",
-          "searchQuery": "Armaf Spartacus comprar",
-          "description": "Compartilha notas de Bergamota, Cardamomo, Canela na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-spartacus"
-        }
-      ]
-    }
-  },
-  {
     "id": "parfums-de-marly-althair-exclusif",
     "name": "Althaïr Exclusif",
     "brand": "Parfums de Marly",
@@ -1294,7 +394,7 @@
     "volumeOptions": "100ml",
     "audience": "Feminino",
     "olfactoryFamily": "Baunilha Âmbar",
-    "perfumer": "Equipe Parfums de Marly",
+    "perfumer": "Alta Perfumaria Parfums de Marly",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -1365,15 +465,6 @@
       },
       "similares": [
         {
-          "name": "Athénaïs Parfums de Marly",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 1.750 a R$ 2.300 (ref. BR)",
-          "searchQuery": "Parfums de Marly Athénaïs Parfums de Marly comprar",
-          "description": "Compartilha notas de Néroli, Bergamota, Yuzu na proposta âmbar baunilha (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "parfums-de-marly-athenais-parfums-de-marly"
-        },
-        {
           "name": "Bloom",
           "brand": "Gucci",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
@@ -1381,6 +472,15 @@
           "searchQuery": "Gucci Bloom comprar",
           "description": "Compartilha notas de Flor de Laranjeira, Jasmim Sambac, Baunilha na proposta baunilha âmbar (Parfum (20 a 30%)).",
           "linkedPerfumeId": "gucci-bloom"
+        },
+        {
+          "name": "Terra Mea",
+          "brand": "Ora e Labora",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Ora e Labora Terra Mea comprar",
+          "description": "Compartilha notas de Néroli, Bergamota, Flor de Laranjeira na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ora-e-labora-terra-mea"
         }
       ],
       "inspirados": [
@@ -1514,7 +614,7 @@
           "name": "Lussac",
           "brand": "Thera Cosméticos",
           "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 105 a R$ 159",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Thera Cosmeticos Lussac comprar",
           "description": "Compartilha notas de Cardamomo, Bergamota, Vetiver na proposta oriental amadeirado cítrico (EDP (15 a 18%)).",
           "linkedPerfumeId": "thera-lussac"
@@ -1664,7 +764,7 @@
     "volumeOptions": "100ml",
     "audience": "Masculino",
     "olfactoryFamily": "Âmbar Cítrico",
-    "perfumer": "Equipe Parfums de Marly",
+    "perfumer": "Alta Perfumaria Parfums de Marly",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -1740,15 +840,6 @@
       },
       "similares": [
         {
-          "name": "Castley Parfums de Marly",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Proposta âmbar e cítrico semelhante (84%)",
-          "priceRange": "R$ 1.500 a R$ 1.950 (ref. BR)",
-          "searchQuery": "Parfums de Marly Castley Parfums de Marly comprar",
-          "description": "Compartilha notas de Bergamota, Gengibre, Pimenta Preta na proposta âmbar especiado (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "parfums-de-marly-castley-parfums-de-marly"
-        },
-        {
           "name": "Man",
           "brand": "Versace",
           "similarityLabel": "Alta afinidade âmbar e cítrico (91%)",
@@ -1756,6 +847,15 @@
           "searchQuery": "Versace Man comprar",
           "description": "Compartilha notas de Bergamota, Néroli, Ládano na proposta âmbar cítrico (EDT (5 a 15%)).",
           "linkedPerfumeId": "versace-man"
+        },
+        {
+          "name": "Eau de Lacoste L.12.12 Rouge",
+          "brand": "Lacoste",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (83%)",
+          "priceRange": "R$ 250 a R$ 330 (ref. BR)",
+          "searchQuery": "Lacoste Eau de Lacoste L.12.12 Rouge comprar",
+          "description": "Compartilha notas de Gengibre, Pimenta Preta, Pimenta na proposta âmbar cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lacoste-eau-de-lacoste-l-12-12-rouge"
         }
       ],
       "inspirados": [
@@ -2796,7 +1896,7 @@
           "name": "Very Good Girl",
           "brand": "Carolina Herrera",
           "similarityLabel": "Mesmo duo de lichia e rosa na perfumaria designer",
-          "priceRange": "R$ 590 a R$ 740",
+          "priceRange": "R$ 640 a R$ 810 (ref. BR)",
           "searchQuery": "Very Good Girl Carolina Herrera comprar",
           "description": "Assinatura assinada também por Quentin Bisch com lichia, groselha e rosa sensual.",
           "linkedPerfumeId": "very-good-girl"
@@ -2805,7 +1905,7 @@
           "name": "Make Me Fever Gold",
           "brand": "Mahogany",
           "similarityLabel": "Rosa e lichia nacional acessível",
-          "priceRange": "R$ 169 a R$ 209",
+          "priceRange": "R$ 169 a R$ 209 (ref. BR)",
           "searchQuery": "Mahogany Make Me Fever Gold comprar",
           "description": "Embora mais próxima do perfil clássico de Chloé, traz o frescor de lichia e rosa com ótimo custo-benefício.",
           "linkedPerfumeId": "make-me-fever-gold"
@@ -2816,7 +1916,7 @@
           "name": "Liberté",
           "brand": "WePink",
           "similarityLabel": "Opção nacional de rosa frutada adocicada",
-          "priceRange": "R$ 119 a R$ 199",
+          "priceRange": "R$ 119 a R$ 199 (ref. BR)",
           "searchQuery": "WePink Liberte Colonia 100ml comprar",
           "description": "Alternativa acessível focada em rosas exuberantes com fundo de açafrão e cashmere.",
           "linkedPerfumeId": "liberte-wepink"
@@ -2825,7 +1925,7 @@
           "name": "Fairy",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo direto (91% afim)",
-          "priceRange": "R$ 160 a R$ 210",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Nuancielo Fairy comprar",
           "description": "Compartilha notas de Lichia, Ruibarbo, Bergamota na proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-fairy"
@@ -3180,7 +2280,7 @@
           "name": "Delina",
           "brand": "Parfums de Marly",
           "similarityLabel": "Original mais cítrico-azedinho com ruibarbo vibrante",
-          "priceRange": "R$ 2.090 a R$ 2.590",
+          "priceRange": "R$ 2.150 a R$ 2.650 (ref. BR)",
           "searchQuery": "Parfums de Marly Delina comprar",
           "description": "Melhor escolha para dias amenos de primavera.",
           "linkedPerfumeId": "pdm-delina"
@@ -3328,10 +2428,10 @@
           "name": "Lxv",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
           "searchQuery": "Brian Peterson Lxv comprar",
           "description": "Compartilha notas de Lichia, Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxv"
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
         }
       ]
     }
@@ -3437,10 +2537,10 @@
           "name": "Lxv",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
           "searchQuery": "Brian Peterson Lxv comprar",
           "description": "Compartilha notas de Lichia, Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxv"
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
         },
         {
           "name": "Mayar Natural Intense",
@@ -3450,135 +2550,6 @@
           "searchQuery": "Lattafa Perfumes Mayar Natural Intense comprar",
           "description": "Compartilha notas de Coco na proposta floral aquático verde (EDP (15 a 20%)).",
           "linkedPerfumeId": "lattafa-mayar-natural-intense"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-delina-la-rosee",
-    "name": "Delina La Rosee",
-    "brand": "Parfums de Marly",
-    "line": "Delina",
-    "imageUrl": "/images/perfumes/parfums-de-marly-delina-la-rosee.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Quentin Bisch",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Parfums de Marly alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Parfums de Marly centrada nos acordes amadeirado e cítrico.",
-    "summary": "Delina La Rosee, de Parfums de Marly, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Lichia e Pera, evolui com Rosa Turca e Peônia e firma base de Almíscar Branco e Notas Amadeiradas.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "almiscarado",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lichia",
-        "Pera",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Rosa Turca",
-        "Peônia",
-        "Watery Notes",
-        "Floral Notes"
-      ],
-      "fundo": [
-        "Almíscar Branco",
-        "Notas Amadeiradas",
-        "Vetiver do Haiti"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Delina La Rosee (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.410 a R$ 1.830 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Parfums de Marly Delina La Rosee comprar",
-        "note": "Versão EDP de Parfums de Marly comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Miss Grey",
-          "brand": "Fiorucci",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 65 a R$ 85 (ref. BR)",
-          "searchQuery": "Fiorucci Miss Grey comprar",
-          "description": "Compartilha notas de Bergamota, Rosa Turca, Almíscar Branco na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "fiorucci-miss-grey"
-        },
-        {
-          "name": "L'Eau d'Issey Pure Nectar de",
-          "brand": "Issey Miyake",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
-          "searchQuery": "Issey Miyake L'Eau d'Issey Pure Nectar de comprar",
-          "description": "Compartilha notas de Pera, Bergamota, Rosa Turca na proposta amadeirado cítrico (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "issey-miyake-l-eau-d-issey-pure-nectar-de"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Perfume Nº XII",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson Perfume Nº XII comprar",
-          "description": "Compartilha notas de Rosa Turca, Almíscar Branco, Notas Amadeiradas na proposta floral frutado amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-perfume-n-xii"
-        },
-        {
-          "name": "Heer",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
-          "searchQuery": "Paris Corner Heer comprar",
-          "description": "Compartilha notas de Rosa Turca, Almíscar Branco, Vetiver do Haiti na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-heer"
         }
       ]
     }
@@ -3697,7 +2668,7 @@
           "name": "Fairy",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 160 a R$ 210",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Nuancielo Fairy comprar",
           "description": "Compartilha notas de Lichia, Bergamota, Pimenta Rosa na proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-fairy"
@@ -4354,7 +3325,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XIII - Inspiração Olfativa Olympéa | Paco Rabanne - comprar",
           "description": "Compartilha notas de Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xiii-inspiracao-olfativa-olympea-paco-rabanne"
+          "linkedPerfumeId": "brian-peterson-xiii-olympea"
         }
       ]
     }
@@ -4482,259 +3453,6 @@
           "searchQuery": "Par Fun Moiselle comprar",
           "description": "Compartilha notas de Maçã, Rosa, Âmbar Cinzento na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-moiselle"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-haltane",
-    "name": "Haltane",
-    "brand": "Parfums de Marly",
-    "line": "Haltane",
-    "imageUrl": "/images/perfumes/parfums-de-marly-haltane.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Parfums de Marly",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Parfums de Marly alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Parfums de Marly centrada nos acordes amadeirado e cítrico.",
-    "summary": "Haltane, de Parfums de Marly, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Sálvia Esclareia e Lavanda, evolui com Praliné e Açafrão e firma base de Oud e Cedro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Sálvia Esclareia",
-        "Lavanda",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Praliné",
-        "Açafrão"
-      ],
-      "fundo": [
-        "Oud",
-        "Cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Haltane (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.410 a R$ 1.830 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Parfums de Marly Haltane comprar",
-        "note": "Versão EDP de Parfums de Marly comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "En Prise",
-          "brand": "Mind Games",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
-          "priceRange": "R$ 1.720 a R$ 2.220 (ref. BR)",
-          "searchQuery": "Mind Games En Prise comprar",
-          "description": "Compartilha notas de Bergamota, Açafrão, Cedro na proposta amadeirado cítrico (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "mind-games-en-prise"
-        },
-        {
-          "name": "Knight",
-          "brand": "Nuancielo",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Knight comprar",
-          "description": "Compartilha notas de Sálvia Esclareia, Lavanda, Cedro na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-knight"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Ark of Gold",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Ark of Gold comprar",
-          "description": "Compartilha notas de Sálvia Esclareia, Lavanda, Bergamota na proposta amadeirado aromático pralinê (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-ark-of-gold"
-        },
-        {
-          "name": "TORINI",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Ohana Kameala TORINI comprar",
-          "description": "Compartilha notas de Lavanda, Cedro na proposta amadeirado cítrico (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-torini"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-herod",
-    "name": "Herod",
-    "brand": "Parfums de Marly",
-    "line": "Herod",
-    "imageUrl": "/images/perfumes/parfums-de-marly-herod.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Olivier Pescheux",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Parfums de Marly alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Parfums de Marly centrada nos acordes amadeirado e baunilha.",
-    "summary": "Herod, de Parfums de Marly, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Canela e Pimenta, evolui com Osmanthus e Baunilha e firma base de Incenso e Ládano.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "almiscarado",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Canela",
-        "Pimenta"
-      ],
-      "coracao": [
-        "Osmanthus",
-        "Baunilha",
-        "Cedro"
-      ],
-      "fundo": [
-        "Incenso",
-        "Ládano",
-        "Tabaco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Herod (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.350 a R$ 1.530 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Parfums de Marly Herod comprar",
-        "note": "Versão EDP de Parfums de Marly comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Opium Cologne",
-          "brand": "Yves Saint Laurent",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
-          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
-          "searchQuery": "Yves Saint Laurent Opium Cologne comprar",
-          "description": "Compartilha notas de Pimenta, Baunilha, Cedro na proposta amadeirado baunilha (EDC (3 a 6%)).",
-          "linkedPerfumeId": "yves-saint-laurent-opium-cologne"
-        },
-        {
-          "name": "The Lion's Club Majestueux",
-          "brand": "Armaf",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 420 a R$ 530 (ref. BR)",
-          "searchQuery": "Armaf The Lion's Club Majestueux comprar",
-          "description": "Compartilha notas de Canela, Pimenta, Osmanthus na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-the-lion-s-club-majestueux"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "WESAL",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
-          "searchQuery": "Ohana Kameala WESAL comprar",
-          "description": "Compartilha notas de Baunilha, Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-wesal"
-        },
-        {
-          "name": "CIX (Side Effect)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CIX (Side Effect) comprar",
-          "description": "Compartilha notas de Canela, Baunilha, Tabaco na proposta oriental especiado rum tabaco baunilha (Parfum (25 a 35%)).",
-          "linkedPerfumeId": "brian-peterson-cix-side-effect"
         }
       ]
     }
@@ -4966,7 +3684,7 @@
           "name": "Stronger With You Intensely",
           "brand": "Giorgio Armani",
           "similarityLabel": "Mesmo conforto especiado-abaunilhado noturno",
-          "priceRange": "R$ 620 a R$ 790",
+          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
           "searchQuery": "Stronger With You Intensely 100ml comprar",
           "description": "Alternativa designer que entrega projeção quente com canela, toffee e baunilha.",
           "linkedPerfumeId": "stronger-with-you-intensely"
@@ -4986,7 +3704,7 @@
           "name": "The Blend Amber Saffron",
           "brand": "O Boticário",
           "similarityLabel": "Opção nacional especiada e densa",
-          "priceRange": "R$ 329 a R$ 379",
+          "priceRange": "R$ 329 a R$ 379 (ref. BR)",
           "searchQuery": "O Boticario The Blend Amber Saffron comprar",
           "description": "Explora especiarias quentes e madeiras ambaradas com assinatura brasileira de longa duração.",
           "linkedPerfumeId": "the-blend-amber-saffron"
@@ -5233,7 +3951,7 @@
           "name": "Layton",
           "brand": "Parfums de Marly",
           "similarityLabel": "Base especiada-cardamomo com abertura mais adocicada de maçã",
-          "priceRange": "R$ 1.950 a R$ 2.490",
+          "priceRange": "R$ 2.150 a R$ 2.650 (ref. BR)",
           "searchQuery": "Parfums de Marly Layton comprar",
           "description": "Mais fácil e elogiado no dia a dia do que o Exclusif.",
           "linkedPerfumeId": "pdm-layton"
@@ -5399,137 +4117,6 @@
           "searchQuery": "Nuancielo Domus comprar",
           "description": "Compartilha notas de Canela, Cardamomo, Flor de Laranjeira na proposta oriental baunilha especiado (EDP (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-domus"
-        }
-      ]
-    }
-  },
-  {
-    "id": "pdm-greenley-edp",
-    "name": "Greenley Eau de Parfum",
-    "brand": "Parfums de Marly",
-    "line": "Nicho Masculino",
-    "imageUrl": "/images/perfumes/pdm-greenley-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "75ml, 125ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Cítrico Aromático Maçã Verde Musgo",
-    "perfumer": "Olivier Cresp",
-    "year": 2020,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Nicho Masculino (Cítrico Aromático Maçã Verde Musgo)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#357D4C",
-    "bottleAccentHex": "#205230",
-    "bottleMeaning": "Identidade visual da linha Nicho Masculino com foco em acordes de frutado e fresco.",
-    "summary": "Explosão nítida de maçã verde crocante, petitgrain e mandarina sobre cashmeran, madeira de cedro e musgo de carvalho.",
-    "occasions": [
-      "Dia",
-      "Verão",
-      "Primavera",
-      "Trabalho"
-    ],
-    "climateStats": {
-      "inverno": 40,
-      "primavera": 94,
-      "verao": 94,
-      "outono": 66,
-      "dia": 94,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "frutado",
-        "pct": 92
-      },
-      {
-        "name": "fresco",
-        "pct": 88
-      },
-      {
-        "name": "amadeirado",
-        "pct": 84
-      },
-      {
-        "name": "cítrico",
-        "pct": 82
-      },
-      {
-        "name": "aromático",
-        "pct": 76
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Maçã Verde",
-        "Bergamota da Calábria",
-        "Mandarina"
-      ],
-      "coracao": [
-        "Petitgrain",
-        "Cashmeran",
-        "Cedro",
-        "Pomarose",
-        "Violeta"
-      ],
-      "fundo": [
-        "Musgo de Carvalho",
-        "Almíscar",
-        "Amberwood"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Greenley Eau de Parfum (75ml, 125ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
-        "stores": "Lojas de nicho e importadoras oficiais",
-        "searchQuery": "Parfums de Marly Greenley Eau de Parfum comprar",
-        "note": "Variação oficial EDP (15 a 20%) dentro da linha Nicho Masculino de Parfums de Marly."
-      },
-      "similares": [
-        {
-          "name": "CK One",
-          "brand": "Calvin Klein",
-          "similarityLabel": "Proposta fresco e amadeirado semelhante (73%)",
-          "priceRange": "R$ 250 a R$ 390 (ref. BR)",
-          "searchQuery": "Calvin Klein CK One 100ml comprar",
-          "description": "Compartilha notas de Bergamota da Calábria, Mandarina, Cedro na proposta cítrico aromático (EDT (5 a 10%)).",
-          "linkedPerfumeId": "ck-one"
-        },
-        {
-          "name": "Mandarina Asiática Colônia",
-          "brand": "Phebo",
-          "similarityLabel": "Proposta fresco e cítrico semelhante (75%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Phebo Mandarina Asiatica Colonia comprar",
-          "description": "Compartilha notas de Bergamota da Calábria, Mandarina, Petitgrain na proposta cítrico aromático verde (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "phebo-mandarina-asiatica"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Greenley",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (92%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Par Fun Greenley comprar",
-          "description": "Compartilha notas de Maçã Verde, Bergamota da Calábria, Mandarina na proposta cítrico aromático maçã verde (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-greenley"
-        },
-        {
-          "name": "Makathén",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Makathen comprar",
-          "description": "Compartilha notas de Bergamota da Calábria, Cedro, Musgo de Carvalho na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-makathen"
         }
       ]
     }
@@ -5941,7 +4528,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Parfums de Marly",
+    "perfumer": "Alta Perfumaria Parfums de Marly",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -6018,15 +4605,6 @@
       },
       "similares": [
         {
-          "name": "Nisean Parfums de Marly",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Parfums de Marly Nisean Parfums de Marly comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Toranja, Lima na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "parfums-de-marly-nisean-parfums-de-marly"
-        },
-        {
           "name": "Baby Blue Jeans",
           "brand": "Versace",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
@@ -6034,6 +4612,15 @@
           "searchQuery": "Versace Baby Blue Jeans comprar",
           "description": "Compartilha notas de Pimenta Rosa, Lima, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "versace-baby-blue-jeans"
+        },
+        {
+          "name": "Wild Vetiver",
+          "brand": "Creed",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 2.600 a R$ 3.450 (ref. BR)",
+          "searchQuery": "Creed Wild Vetiver comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Âmbar, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "creed-wild-vetiver"
         }
       ],
       "inspirados": [
@@ -6071,7 +4658,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Parfums de Marly",
+    "perfumer": "Alta Perfumaria Parfums de Marly",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -6157,13 +4744,13 @@
           "linkedPerfumeId": "bond-no-9-new-york-forever"
         },
         {
-          "name": "Oajan Parfums de Marly",
-          "brand": "Parfums de Marly",
+          "name": "New York Forever Limited Edition",
+          "brand": "Bond No. 9",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.700 a R$ 2.200 (ref. BR)",
-          "searchQuery": "Parfums de Marly Oajan Parfums de Marly comprar",
-          "description": "Compartilha notas de Canela, Mel, Osmanthus na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "parfums-de-marly-oajan-parfums-de-marly"
+          "priceRange": "R$ 1.350 a R$ 1.620 (ref. BR)",
+          "searchQuery": "Bond No. 9 New York Forever Limited Edition comprar",
+          "description": "Compartilha notas de Canela, Mel, Âmbar Cinzento na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bond-no-9-new-york-forever-limited-edition"
         }
       ],
       "inspirados": [
@@ -6329,7 +4916,7 @@
     "volumeOptions": "100ml",
     "audience": "Feminino",
     "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Parfums de Marly",
+    "perfumer": "Alta Perfumaria Parfums de Marly",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -6405,15 +4992,6 @@
       },
       "similares": [
         {
-          "name": "Palatine Parfums de Marly",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.500 a R$ 1.950 (ref. BR)",
-          "searchQuery": "Parfums de Marly Palatine Parfums de Marly comprar",
-          "description": "Compartilha notas de Pera, Bergamota, Mandarina na proposta amadeirado baunilha (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "parfums-de-marly-palatine-parfums-de-marly"
-        },
-        {
           "name": "Tendre Poison",
           "brand": "Dior",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (85%)",
@@ -6421,6 +4999,15 @@
           "searchQuery": "Dior Tendre Poison comprar",
           "description": "Compartilha notas de Mandarina, Sândalo, Baunilha na proposta amadeirado baunilha (EDT (5 a 15%)).",
           "linkedPerfumeId": "dior-tendre-poison"
+        },
+        {
+          "name": "Delilah Viola by Maison Alhambra",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 280 a R$ 350 (ref. BR)",
+          "searchQuery": "Maison Alhambra Delilah Viola by Maison Alhambra comprar",
+          "description": "Compartilha notas de Pera, Bergamota, Mandarina na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-delilah-viola-by-maison-alhambra"
         }
       ],
       "inspirados": [
@@ -6536,7 +5123,7 @@
           "name": "Tommy Eau de Toilette",
           "brand": "Tommy Hilfiger",
           "similarityLabel": "Alta afinidade frutado e fresco (97%)",
-          "priceRange": "R$ 260 a R$ 360",
+          "priceRange": "R$ 260 a R$ 360 (ref. BR)",
           "searchQuery": "Tommy Hilfiger Tommy Eau de Toilette comprar",
           "description": "Compartilha notas de Maçã Verde, Bergamota da Calábria, Amberwood na proposta cítrico aromático (EDT (8 a 14%)).",
           "linkedPerfumeId": "tommy-hilfiger-tommy-edt"
@@ -6819,134 +5406,6 @@
           "searchQuery": "Par Fun Lina comprar",
           "description": "Compartilha notas de Rosa, Almíscar, Baunilha na proposta floral frutado rosa lichia (EDP (15 a 20%)).",
           "linkedPerfumeId": "parfun-lina"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-pegasus",
-    "name": "Pegasus",
-    "brand": "Parfums de Marly",
-    "line": "Pegasus",
-    "imageUrl": "/images/perfumes/parfums-de-marly-pegasus.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Parfums de Marly",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Parfums de Marly alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Parfums de Marly centrada nos acordes amadeirado e baunilha.",
-    "summary": "Pegasus, de Parfums de Marly, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Bergamota e Heliotrópio, evolui com Lavanda e Jasmim e firma base de Amêndoa e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Heliotrópio",
-        "Cominho"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Jasmim",
-        "Heliotrópio"
-      ],
-      "fundo": [
-        "Amêndoa",
-        "Sândalo",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Pegasus (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.380 a R$ 1.800 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Parfums de Marly Pegasus comprar",
-        "note": "Versão EDP de Parfums de Marly comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Blue Fresh",
-          "brand": "Nuancielo",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Blue Fresh comprar",
-          "description": "Compartilha notas de Lavanda, Jasmim, Amêndoa na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-blue-fresh"
-        },
-        {
-          "name": "Golden Sand",
-          "brand": "Montale",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
-          "searchQuery": "Montale Golden Sand comprar",
-          "description": "Compartilha notas de Bergamota, Jasmim, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "montale-golden-sand"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXV (Chloe)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
-          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Jasmim na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxv-chloe"
-        },
-        {
-          "name": "One Dolce",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
-          "searchQuery": "Par Fun One Dolce comprar",
-          "description": "Compartilha notas de Bergamota, Jasmim, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-one-dolce"
         }
       ]
     }
@@ -7301,15 +5760,6 @@
       },
       "similares": [
         {
-          "name": "Perseus Parfums de Marly",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.350 a R$ 1.750 (ref. BR)",
-          "searchQuery": "Parfums de Marly Perseus Parfums de Marly comprar",
-          "description": "Compartilha notas de Toranja, Bergamota, Groselha Preta na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "parfums-de-marly-perseus-parfums-de-marly"
-        },
-        {
           "name": "Prestige Spirit",
           "brand": "Jaguar",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
@@ -7317,6 +5767,15 @@
           "searchQuery": "Jaguar Prestige Spirit comprar",
           "description": "Compartilha notas de Toranja, Groselha Preta, Âmbar Cinzento na proposta amadeirado baunilha (EDT (5 a 15%)).",
           "linkedPerfumeId": "jaguar-prestige-spirit"
+        },
+        {
+          "name": "Hollywood",
+          "brand": "Playboy",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 130 a R$ 190 (ref. BR)",
+          "searchQuery": "Playboy Hollywood comprar",
+          "description": "Compartilha notas de Bergamota, Vetiver, Mandarina na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "playboy-hollywood"
         }
       ],
       "inspirados": [
@@ -7440,10 +5899,10 @@
           "name": "My Way Intense",
           "brand": "Giorgio Armani",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
           "searchQuery": "Giorgio Armani My Way Intense comprar",
           "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "giorgio-armani-my-way-intense"
+          "linkedPerfumeId": "armani-my-way-intense"
         }
       ],
       "inspirados": [
@@ -7570,10 +6029,10 @@
           "name": "Libre Intense",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 830 a R$ 1.090 (ref. BR)",
+          "priceRange": "R$ 740 a R$ 890 (ref. BR)",
           "searchQuery": "Yves Saint Laurent Libre Intense comprar",
           "description": "Compartilha notas de Lavanda, Tangerina, Bergamota na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "yves-saint-laurent-libre-intense"
+          "linkedPerfumeId": "libre-intense"
         }
       ],
       "inspirados": [
@@ -7594,137 +6053,6 @@
           "searchQuery": "Par Fun One Dolce comprar",
           "description": "Compartilha notas de Tangerina, Bergamota, Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-one-dolce"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-sedley",
-    "name": "Sedley",
-    "brand": "Parfums de Marly",
-    "line": "Sedley",
-    "imageUrl": "/images/perfumes/parfums-de-marly-sedley.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Olivier Cresp",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Parfums de Marly alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Parfums de Marly centrada nos acordes amadeirado e âmbar.",
-    "summary": "Sedley, de Parfums de Marly, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Hortelã e Limão Siciliano, evolui com Lavanda e Alecrim e firma base de Ambroxan e Vetiver.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Hortelã",
-        "Limão Siciliano",
-        "Bergamota",
-        "Toranja"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Alecrim",
-        "Olíbano",
-        "Gerânio"
-      ],
-      "fundo": [
-        "Ambroxan",
-        "Vetiver",
-        "Cashmeran",
-        "Cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Sedley (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.480 a R$ 1.930 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Parfums de Marly Sedley comprar",
-        "note": "Versão EDP de Parfums de Marly comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Acqua Essenziale Blu",
-          "brand": "Salvatore Ferragamo",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 320 a R$ 380 (ref. BR)",
-          "searchQuery": "Salvatore Ferragamo Acqua Essenziale Blu comprar",
-          "description": "Compartilha notas de Hortelã, Limão Siciliano, Lavanda na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "salvatore-ferragamo-acqua-essenziale-blu"
-        },
-        {
-          "name": "Amber Oud Carbon Al Haramain",
-          "brand": "Al Haramain",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 250 a R$ 330 (ref. BR)",
-          "searchQuery": "Al Haramain Amber Oud Carbon Al Haramain comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Alecrim na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-amber-oud-carbon-al-haramain"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XXX (Acqua di Gio)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
-          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
-          "description": "Compartilha notas de Toranja, Alecrim, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
-        },
-        {
-          "name": "Italian Blue",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
-          "searchQuery": "Par Fun Italian Blue comprar",
-          "description": "Compartilha notas de Limão Siciliano, Bergamota, Toranja na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-italian-blue"
         }
       ]
     }
@@ -7854,137 +6182,6 @@
           "searchQuery": "Paris Corner Green Bet comprar",
           "description": "Compartilha notas de Lima, Bergamota, Pimenta Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "paris-corner-green-bet"
-        }
-      ]
-    }
-  },
-  {
-    "id": "parfums-de-marly-valaya",
-    "name": "Valaya",
-    "brand": "Parfums de Marly",
-    "line": "Valaya",
-    "imageUrl": "/images/perfumes/parfums-de-marly-valaya.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Quentin Bisch",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Parfums de Marly alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Parfums de Marly centrada nos acordes amadeirado e baunilha.",
-    "summary": "Valaya, de Parfums de Marly, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Aldehydes e Pêssego, evolui com Flor de Laranjeira e Petalia e firma base de Almíscar e Ambroxan.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Aldehydes",
-        "Pêssego",
-        "Bergamota",
-        "Mandarina"
-      ],
-      "coracao": [
-        "Flor de Laranjeira",
-        "Petalia",
-        "Lírio do Vale",
-        "Vetiver"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Ambroxan",
-        "Akigalawood",
-        "Baunilha"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Parfums de Marly Valaya (100ml)",
-        "brand": "Parfums de Marly",
-        "priceRange": "R$ 1.630 a R$ 2.130 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Parfums de Marly Valaya comprar",
-        "note": "Versão EDP de Parfums de Marly comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Dolce Lily",
-          "brand": "Dolce & Gabbana",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
-          "searchQuery": "Dolce & Gabbana Dolce Lily comprar",
-          "description": "Compartilha notas de Bergamota, Lírio do Vale, Almíscar na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "dolce-gabbana-dolce-lily"
-        },
-        {
-          "name": "Eau de Lacoste Pour Femme",
-          "brand": "Lacoste",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
-          "searchQuery": "Lacoste Eau de Lacoste Pour Femme comprar",
-          "description": "Compartilha notas de Bergamota, Mandarina, Vetiver na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lacoste-eau-de-lacoste-pour-femme"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXXV (Gabrielle)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
-          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
-        },
-        {
-          "name": "Forbidden Sugar Emir Paris Corner",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
-          "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
-          "description": "Compartilha notas de Pêssego, Flor de Laranjeira, Almíscar na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
         }
       ]
     }

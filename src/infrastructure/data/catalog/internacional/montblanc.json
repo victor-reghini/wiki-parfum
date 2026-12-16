@@ -122,128 +122,6 @@
     }
   },
   {
-    "id": "montblanc-montblanc-vetiver-glacier",
-    "name": "Montblanc Vetiver Glacier",
-    "brand": "Montblanc",
-    "line": "Collection",
-    "imageUrl": "/images/perfumes/montblanc-montblanc-vetiver-glacier.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Cítrico Especiado",
-    "perfumer": "Nathalie Lorson",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco clássico da coleção com tampa preta texturizada estilo resina",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#C5D4DB",
-    "bottleAccentHex": "#1E1F24",
-    "bottleMeaning": "Frasco original de Montblanc alinhado à assinatura amadeirado cítrico especiado.",
-    "summary": "Alta perfumaria Montblanc unindo bergamota gelada, gengibre e noz-moscada a um vetiver limpo de montanha sobre sândalo branco.",
-    "occasions": [
-      "Trabalho",
-      "Dia a dia",
-      "Primavera",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 86,
-      "primavera": 80,
-      "verao": 50,
-      "outono": 88,
-      "dia": 64,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 94
-      },
-      {
-        "name": "aromático",
-        "pct": 86
-      },
-      {
-        "name": "especiado",
-        "pct": 84
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Gengibre",
-        "Noz-moscada"
-      ],
-      "coracao": [
-        "Sândalo Branco",
-        "Cedro"
-      ],
-      "fundo": [
-        "Vetiver",
-        "Almíscar Branco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montblanc Montblanc Vetiver Glacier (100ml)",
-        "brand": "Montblanc",
-        "priceRange": "R$ 720 a R$ 940 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
-        "searchQuery": "Montblanc Montblanc Vetiver Glacier comprar",
-        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Natura Homem Clássico Desodorante Colônia",
-          "brand": "Natura",
-          "similarityLabel": "Alta afinidade amadeirado e aromático (97%)",
-          "priceRange": "R$ 169 a R$ 199 (ref. BR)",
-          "searchQuery": "Natura Natura Homem Classico Desodorante Colonia comprar",
-          "description": "Compartilha notas de Bergamota, Gengibre, Noz-moscada na proposta amadeirado aromático especiado (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "natura-homem-classico"
-        },
-        {
-          "name": "Zaad Santal Eau de Parfum",
-          "brand": "O Boticário",
-          "similarityLabel": "Proposta amadeirado e aromático semelhante (78%)",
-          "priceRange": "R$ 299 a R$ 349 (ref. BR)",
-          "searchQuery": "O Boticario Zaad Santal Eau de Parfum comprar",
-          "description": "Compartilha notas de Bergamota, Gengibre, Noz-moscada na proposta amadeirado especiado sândalo uísque (EDP (15 a 20%)).",
-          "linkedPerfumeId": "zaad-santal-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Tag Him Pour Homme",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
-          "searchQuery": "Armaf Tag Him Pour Homme comprar",
-          "description": "Compartilha notas de Bergamota, Gengibre, Noz-moscada na proposta amadeirado especiado azul (EDT (8 a 15%)).",
-          "linkedPerfumeId": "armaf-tag-him"
-        },
-        {
-          "name": "Verticce",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
-          "searchQuery": "Azza Parfums Verticce comprar",
-          "description": "Compartilha notas de Gengibre, Noz-moscada, Sândalo Branco na proposta amadeirado aromático azul (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-verticce"
-        }
-      ]
-    }
-  },
-  {
     "id": "montblanc-emblem",
     "name": "Emblem",
     "brand": "Montblanc",
@@ -964,127 +842,6 @@
     }
   },
   {
-    "id": "montblanc-explorer",
-    "name": "Explorer",
-    "brand": "Montblanc",
-    "line": "Explorer",
-    "imageUrl": "/images/perfumes/montblanc-explorer.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Alemanha",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Montblanc",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Montblanc alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Montblanc centrada nos acordes amadeirado e cítrico.",
-    "summary": "Explorer, de Montblanc, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Bergamota, evolui com Vetiver e Couro e firma base de Patchouli e Vetiver.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "aromático",
-        "pct": 73
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota"
-      ],
-      "coracao": [
-        "Vetiver",
-        "Couro"
-      ],
-      "fundo": [
-        "Patchouli",
-        "Vetiver",
-        "Couro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montblanc Explorer (100ml)",
-        "brand": "Montblanc",
-        "priceRange": "R$ 370 a R$ 490 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Montblanc Explorer comprar",
-        "note": "Versão EDP de Montblanc comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Ferragamo",
-          "brand": "Salvatore Ferragamo",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (92%)",
-          "priceRange": "R$ 320 a R$ 380 (ref. BR)",
-          "searchQuery": "Salvatore Ferragamo Ferragamo comprar",
-          "description": "Compartilha notas de Bergamota, Vetiver, Couro na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "salvatore-ferragamo-ferragamo"
-        },
-        {
-          "name": "Polo 67 Extreme",
-          "brand": "Ralph Lauren",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (90%)",
-          "priceRange": "R$ 610 a R$ 800 (ref. BR)",
-          "searchQuery": "Ralph Lauren Polo 67 Extreme comprar",
-          "description": "Compartilha notas de Bergamota, Vetiver, Couro na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "ralph-lauren-polo-67-extreme"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Jimmi Man",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (92%)",
-          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
-          "searchQuery": "Par Fun Jimmi Man comprar",
-          "description": "Compartilha notas de Vetiver, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-jimmi-man"
-        },
-        {
-          "name": "Hawas Black",
-          "brand": "Rasasi",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 259 a R$ 349 (ref. BR)",
-          "searchQuery": "Rasasi Hawas Black comprar",
-          "description": "Compartilha notas de Bergamota, Patchouli na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "rasasi-hawas-black"
-        }
-      ]
-    }
-  },
-  {
     "id": "montblanc-explorer-edp",
     "name": "Explorer Eau de Parfum",
     "brand": "Montblanc",
@@ -1799,7 +1556,7 @@
           "name": "Burberry Touch for Men Eau de Toilette",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade almiscarado e atalcado (91%)",
-          "priceRange": "R$ 340 a R$ 450",
+          "priceRange": "R$ 340 a R$ 450 (ref. BR)",
           "searchQuery": "Burberry Burberry Touch for Men Eau de Toilette comprar",
           "description": "Compartilha notas de Almíscar na proposta amadeirado floral almiscarado (EDT (8 a 14%)).",
           "linkedPerfumeId": "burberry-touch-for-men-edt"
@@ -2172,10 +1929,10 @@
           "name": "Spicebomb Extreme Eau de Parfum",
           "brand": "Viktor & Rolf",
           "similarityLabel": "Proposta doce e lavanda semelhante (80%)",
-          "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+          "priceRange": "R$ 740 a R$ 950 (ref. BR)",
           "searchQuery": "Viktor & Rolf Spicebomb Extreme Eau de Parfum comprar",
           "description": "Compartilha notas de Lavanda, Canela, Baunilha na proposta oriental especiado tabaco baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "vr-spicebomb-extreme"
+          "linkedPerfumeId": "spicebomb-extreme"
         }
       ],
       "inspirados": [
@@ -3160,10 +2917,10 @@
           "name": "Thunder French Avenue",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
           "searchQuery": "French Avenue Thunder French Avenue comprar",
           "description": "Compartilha notas de Bergamota, Lavanda, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-thunder-french-avenue"
+          "linkedPerfumeId": "french-avenue-thunder"
         }
       ],
       "inspirados": [
@@ -3519,10 +3276,10 @@
           "name": "Rehab",
           "brand": "Initio Parfums Privés",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
-          "priceRange": "R$ 1.520 a R$ 1.980 (ref. BR)",
+          "priceRange": "R$ 1.500 a R$ 1.950 (ref. BR)",
           "searchQuery": "Initio Parfums Privés Rehab comprar",
           "description": "Compartilha notas de Bergamota, Patchouli, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "initio-parfums-prives-rehab"
+          "linkedPerfumeId": "initio-parfums-prives-rehab-initio"
         }
       ],
       "inspirados": [
@@ -3542,7 +3299,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
           "description": "Compartilha notas de Patchouli, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         }
       ]
     }
@@ -3649,10 +3406,10 @@
           "name": "Le Beau",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
-          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "priceRange": "R$ 530 a R$ 690 (ref. BR)",
           "searchQuery": "Jean Paul Gaultier Le Beau comprar",
           "description": "Compartilha notas de Bergamota, Fava Tonka na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "jean-paul-gaultier-le-beau"
+          "linkedPerfumeId": "jpg-le-beau-edt"
         }
       ],
       "inspirados": [
@@ -3920,130 +3677,6 @@
           "searchQuery": "Brian Peterson XXXII (Boss Bottled Night) comprar",
           "description": "Compartilha notas de Sálvia, Sândalo, Almíscar na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-xxxii-boss-bottled-night"
-        }
-      ]
-    }
-  },
-  {
-    "id": "montblanc-signature",
-    "name": "Signature",
-    "brand": "Montblanc",
-    "line": "Signature",
-    "imageUrl": "/images/perfumes/montblanc-signature.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Alemanha",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Baunilha Âmbar",
-    "perfumer": "Guillaume Flavigny",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Montblanc alinhado à proposta baunilha âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Montblanc centrada nos acordes baunilha e âmbar.",
-    "summary": "Signature, de Montblanc, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Ylang-Ylang e Peônia, evolui com Magnólia e Ylang-Ylang e firma base de Baunilha e Almíscar Branco.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      },
-      {
-        "name": "almiscarado",
-        "pct": 71
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Ylang-Ylang",
-        "Peônia",
-        "Magnólia"
-      ],
-      "coracao": [
-        "Magnólia",
-        "Ylang-Ylang",
-        "Peônia"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Almíscar Branco",
-        "Benjoim"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montblanc Signature (100ml)",
-        "brand": "Montblanc",
-        "priceRange": "R$ 310 a R$ 410 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Montblanc Signature comprar",
-        "note": "Versão EDP de Montblanc comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Flora Bella",
-          "brand": "Lalique",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
-          "searchQuery": "Lalique Flora Bella comprar",
-          "description": "Compartilha notas de Baunilha, Almíscar Branco na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lalique-flora-bella"
-        },
-        {
-          "name": "Pleasures Intense",
-          "brand": "Estée Lauder",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (90%)",
-          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
-          "searchQuery": "Estée Lauder Pleasures Intense comprar",
-          "description": "Compartilha notas de Ylang-Ylang, Peônia, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "estee-lauder-pleasures-intense"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "BORN INTENSE",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala BORN INTENSE comprar",
-          "description": "Compartilha notas de Baunilha, Benjoim na proposta oriental floral baunilha bourbon (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-born-intense"
-        },
-        {
-          "name": "Go Girl",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (75%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Par Fun Go Girl comprar",
-          "description": "Compartilha notas de Baunilha na proposta oriental floral gourmand (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-go-girl"
         }
       ]
     }
@@ -4404,10 +4037,10 @@
           "name": "Juicy Melange Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
           "description": "Compartilha notas de Orquídea Vermelha, Absoluto de baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+          "linkedPerfumeId": "paris-corner-juicy-melange"
         },
         {
           "name": "Cher",
@@ -4670,7 +4303,7 @@
     "volumeOptions": "50ml, 100ml",
     "audience": "Masculino",
     "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Montblanc",
+    "perfumer": "Nathalie Lorson",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -4752,10 +4385,10 @@
           "name": "L'Homme Idéal Parfum",
           "brand": "Guerlain",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
-          "priceRange": "R$ 960 a R$ 1.220 (ref. BR)",
+          "priceRange": "R$ 590 a R$ 740 (ref. BR)",
           "searchQuery": "Guerlain L'Homme Idéal Parfum comprar",
           "description": "Compartilha notas de Vetiver, Sândalo na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "guerlain-l-homme-ideal-parfum"
+          "linkedPerfumeId": "lhomme-ideal-edp"
         }
       ],
       "inspirados": [

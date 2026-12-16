@@ -504,128 +504,6 @@
     "imageUrl": "/images/perfumes/coach-platinum.png"
   },
   {
-    "id": "coach-dreams-edp",
-    "name": "Coach Dreams Eau de Parfum",
-    "brand": "Coach",
-    "line": "Dreams",
-    "imageUrl": "/images/perfumes/coach-dreams-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDP",
-    "volumeOptions": "60ml, 90ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado",
-    "perfumer": "Antoine Maisondieu, Natalie Gracia-Cetto, Olivier Pescheux",
-    "year": 2020,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Dreams (Floral Frutado)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F3BFD3",
-    "bottleAccentHex": "#B66384",
-    "bottleMeaning": "Identidade visual da linha Dreams com foco em frutado e floral branco.",
-    "summary": "Coach Dreams Eau de Parfum de Coach traz perfil floral frutado com notas de Laranja Amarga, Pera, Gardênia, Ambroxan.",
-    "occasions": [
-      "Primavera",
-      "Dia a dia",
-      "Passeios"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 64,
-      "verao": 70,
-      "outono": 68,
-      "dia": 54,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "frutado",
-        "pct": 32
-      },
-      {
-        "name": "floral branco",
-        "pct": 30
-      },
-      {
-        "name": "fresco",
-        "pct": 20
-      },
-      {
-        "name": "almiscarado",
-        "pct": 18
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Laranja Amarga",
-        "Pera",
-        "Frutas"
-      ],
-      "coracao": [
-        "Gardênia",
-        "Flor de Cacto"
-      ],
-      "fundo": [
-        "Ambroxan",
-        "Árvore de Josué"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Coach Coach Dreams Eau de Parfum (60ml, 90ml)",
-        "brand": "Coach",
-        "priceRange": "R$ 420 a R$ 550",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Coach Coach Dreams Eau de Parfum comprar",
-        "note": "Versão oficial EDP (15 a 20%) dentro da linha Dreams de Coach."
-      },
-      "similares": [
-        {
-          "name": "Flor de Mandacaru",
-          "brand": "L'Occitane au Brésil",
-          "similarityLabel": "Alta afinidade frutado e floral branco (90%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "LOccitane au Bresil Flor de Mandacaru comprar",
-          "description": "Compartilha notas de Laranja Amarga, Pera, Gardênia na proposta floral aveludado fresco (Bruma Corporal (3 a 5%)).",
-          "linkedPerfumeId": "loccitane-flor-de-mandacaru"
-        },
-        {
-          "name": "Floratta Rose",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade frutado e floral branco (91%)",
-          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
-          "searchQuery": "Floratta Rose O Boticario 75ml comprar",
-          "description": "Compartilha notas de Gardênia na proposta floral fresco (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "floratta-rose"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Elegance Eau de Parfum",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
-          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
-          "description": "Compartilha notas de Pera na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-elegance-edp"
-        },
-        {
-          "name": "Antiókia",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (74%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Antiokia comprar",
-          "description": "Compartilha notas de Pera na proposta floral frutado luminoso (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-antiokia"
-        }
-      ]
-    }
-  },
-  {
     "id": "coach-dreams-sunset",
     "name": "Coach Dreams Sunset",
     "brand": "Coach",
@@ -760,7 +638,7 @@
     "volumeOptions": "100ml",
     "audience": "Feminino",
     "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Coach",
+    "perfumer": "Antoine Maisondieu, Natalie Gracia-Cetto, Olivier Pescheux",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -873,7 +751,8 @@
           "linkedPerfumeId": "ohana-kameala-midnigh"
         }
       ]
-    }
+    },
+    "year": 2020
   },
   {
     "id": "coach-dreams-moonlight",
@@ -1459,19 +1338,19 @@
           "name": "Firestorm French Avenue",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
           "searchQuery": "French Avenue Firestorm French Avenue comprar",
           "description": "Compartilha notas de Pimenta Rosa, Baunilha, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-firestorm-french-avenue"
+          "linkedPerfumeId": "french-avenue-firestorm"
         },
         {
           "name": "Crazy In Love Montale",
           "brand": "Montale",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (82%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
           "searchQuery": "Montale Crazy In Love Montale comprar",
           "description": "Compartilha notas de Pimenta Rosa, Baunilha, Âmbar na proposta âmbar baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-crazy-in-love-montale"
+          "linkedPerfumeId": "montale-crazy-in-love"
         }
       ],
       "inspirados": [
@@ -1977,7 +1856,7 @@
           "name": "Lussac",
           "brand": "Thera Cosméticos",
           "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 105 a R$ 159",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Thera Cosmeticos Lussac comprar",
           "description": "Compartilha notas de Cardamomo, Bergamota, Vetiver na proposta oriental amadeirado cítrico (EDP (15 a 18%)).",
           "linkedPerfumeId": "thera-lussac"
@@ -2085,10 +1964,10 @@
           "name": "Crazy Love |Inspiração Olfativa La Vie Est Belle",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
           "searchQuery": "Sacratu Crazy Love |Inspiração Olfativa La Vie Est Belle comprar",
           "description": "Compartilha notas de Jasmim Sambac, Patchouli, Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-crazy-love-inspiracao-olfativa-la-vie-est-belle"
+          "linkedPerfumeId": "sacratu-crazy-love"
         }
       ],
       "inspirados": [
@@ -2206,10 +2085,10 @@
           "name": "Elegance |Inspiração Olfativa Idôle",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
           "searchQuery": "Sacratu Elegance |Inspiração Olfativa Idôle comprar",
           "description": "Compartilha notas de Bergamota, Jasmim Sambac, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-elegance-inspiracao-olfativa-idole"
+          "linkedPerfumeId": "sacratu-elegance-edp"
         },
         {
           "name": "Nº 17 Flor Sensual",
@@ -2471,7 +2350,7 @@
           "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Armaf Club de Nuit Urban Man Armaf comprar",
           "description": "Compartilha notas de Lavanda, Vetiver, Cedro na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-urban-man-armaf"
+          "linkedPerfumeId": "armaf-club-de-nuit-urban-man"
         }
       ],
       "inspirados": [
@@ -3339,10 +3218,10 @@
           "name": "L' Aventure Gold Al Haramain",
           "brand": "Al Haramain",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
           "searchQuery": "Al Haramain L' Aventure Gold Al Haramain comprar",
           "description": "Compartilha notas de Bergamota, Rosa, Jasmim Sambac na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-l-aventure-gold-al-haramain"
+          "linkedPerfumeId": "al-haramain-l-aventure-gold"
         },
         {
           "name": "Club de Nuit",
@@ -3591,10 +3470,10 @@
           "name": "Firestorm French Avenue",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
           "searchQuery": "French Avenue Firestorm French Avenue comprar",
           "description": "Compartilha notas de Pimenta Rosa, Baunilha, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-firestorm-french-avenue"
+          "linkedPerfumeId": "french-avenue-firestorm"
         },
         {
           "name": "Gold New York",
@@ -3723,7 +3602,7 @@
         },
         {
           "name": "Alhayah Helwa by Al Rehab",
-          "brand": "AL REHAB",
+          "brand": "Al Rehab",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 310 a R$ 390 (ref. BR)",
           "searchQuery": "AL REHAB Alhayah Helwa by Al Rehab comprar",

@@ -362,131 +362,6 @@
     }
   },
   {
-    "id": "cartier-declaration",
-    "name": "Declaration",
-    "brand": "Cartier",
-    "line": "Declaration",
-    "imageUrl": "/images/perfumes/cartier-declaration.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Mathilde Laurent",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Cartier alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Cartier centrada nos acordes amadeirado e âmbar.",
-    "summary": "Declaration, de Cartier, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Laranja e Laranja Amarga, evolui com Spices e Cardamomo e firma base de Couro e Cedro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Laranja",
-        "Laranja Amarga",
-        "Cardamomo"
-      ],
-      "coracao": [
-        "Spices",
-        "Cardamomo",
-        "Cominho"
-      ],
-      "fundo": [
-        "Couro",
-        "Cedro",
-        "Benjoim",
-        "Vetiver"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Cartier Declaration (100ml)",
-        "brand": "Cartier",
-        "priceRange": "R$ 660 a R$ 870 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Cartier Declaration comprar",
-        "note": "Versão Parfum de Cartier comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Jungle",
-          "brand": "Kenzo",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
-          "searchQuery": "Kenzo Jungle comprar",
-          "description": "Compartilha notas de Cardamomo, Cedro, Benjoim na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "kenzo-jungle"
-        },
-        {
-          "name": "Reserve",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (91%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-          "searchQuery": "Thera Cosméticos Reserve comprar",
-          "description": "Compartilha notas de Cardamomo, Cedro, Vetiver na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-cosmeticos-reserve"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XCVII (Imagination)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (86%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson XCVII (Imagination) comprar",
-          "description": "Compartilha notas de Cardamomo, Cedro, Vetiver na proposta cítrico aromático chá preto ambroxan (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xcvii-imagination"
-        },
-        {
-          "name": "Opera Hell",
-          "brand": "Valentino Viegas",
-          "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Valentino Viegas Opera Hell comprar",
-          "description": "Compartilha notas de Couro na proposta amadeirado doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "valentino-viegas-opera-hell"
-        }
-      ]
-    }
-  },
-  {
     "id": "cartier-declaration-cartier",
     "name": "Declaration Cartier",
     "brand": "Cartier",
@@ -1187,10 +1062,10 @@
           "name": "Al Oud Amethyst Lattafa",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
           "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
           "description": "Compartilha notas de Bergamota, Pimenta Rosa, Jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst"
         },
         {
           "name": "Daarej Femme Magnetic",
@@ -1553,10 +1428,10 @@
           "name": "A la Rose",
           "brand": "Maison Francis Kurkdjian",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (79%)",
-          "priceRange": "R$ 1.560 a R$ 2.020 (ref. BR)",
+          "priceRange": "R$ 1.450 a R$ 1.850 (ref. BR)",
           "searchQuery": "Maison Francis Kurkdjian A la Rose comprar",
           "description": "Compartilha notas de Bergamota, Laranja, Violeta na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-francis-kurkdjian-a-la-rose"
+          "linkedPerfumeId": "mfk-a-la-rose-edp"
         },
         {
           "name": "Fleurissimo",
@@ -2346,134 +2221,6 @@
           "searchQuery": "Par Fun La Folie comprar",
           "description": "Compartilha notas de Rosa, Jasmim, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-la-folie"
-        }
-      ]
-    }
-  },
-  {
-    "id": "cartier-panthere-de-cartier",
-    "name": "Panthere de Cartier",
-    "brand": "Cartier",
-    "line": "Panthere",
-    "imageUrl": "/images/perfumes/cartier-panthere-de-cartier.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Cartier",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Cartier alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Cartier centrada nos acordes amadeirado e baunilha.",
-    "summary": "Panthere de Cartier, de Cartier, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Mandarina e Néroli, evolui com Notas Verdes e Rosa e firma base de Fava Tonka e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "fresco",
-        "pct": 66
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina",
-        "Néroli",
-        "Notas Verdes"
-      ],
-      "coracao": [
-        "Notas Verdes",
-        "Rosa",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Fava Tonka",
-        "Sândalo",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Cartier Panthere de Cartier (100ml)",
-        "brand": "Cartier",
-        "priceRange": "R$ 320 a R$ 420 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Cartier Panthere de Cartier comprar",
-        "note": "Versão EDT de Cartier comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Dreams Moonlight",
-          "brand": "Coach",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
-          "priceRange": "R$ 310 a R$ 410 (ref. BR)",
-          "searchQuery": "Coach Dreams Moonlight comprar",
-          "description": "Compartilha notas de Rosa, Jasmim, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "coach-dreams-moonlight"
-        },
-        {
-          "name": "Woman in Gold",
-          "brand": "By Kilian",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (86%)",
-          "priceRange": "R$ 2.050 a R$ 2.700 (ref. BR)",
-          "searchQuery": "By Kilian Woman in Gold comprar",
-          "description": "Compartilha notas de Mandarina, Rosa, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "by-kilian-woman-in-gold"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXVI (Eternity)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
-          "description": "Compartilha notas de Rosa, Jasmim, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
-        },
-        {
-          "name": "Dácia",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Dacia comprar",
-          "description": "Compartilha notas de Rosa, Jasmim, Patchouli na proposta chipre floral pimenta rosa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-dacia"
         }
       ]
     }

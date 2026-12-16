@@ -122,6 +122,134 @@
     }
   },
   {
+    "id": "europerfumes-hermetica-appear",
+    "name": "Appear",
+    "brand": "Hermetica",
+    "line": "Appear",
+    "imageUrl": "/images/perfumes/europerfumes-hermetica-appear.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Europerfumes Hermetica",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Europerfumes Hermetica alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Europerfumes Hermetica centrada nos acordes amadeirado e baunilha.",
+    "summary": "Appear, de Europerfumes Hermetica, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Laranja e Mandarina, evolui com Pimenta Preta e Pimenta e firma base de Musgo e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Mandarina",
+        "Pimenta Preta"
+      ],
+      "coracao": [
+        "Pimenta Preta",
+        "Pimenta",
+        "Maçã"
+      ],
+      "fundo": [
+        "Musgo",
+        "Âmbar",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Europerfumes Hermetica Appear (100ml)",
+        "brand": "Hermetica",
+        "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Europerfumes Hermetica Appear comprar",
+        "note": "Versão oficial EDP de Europerfumes Hermetica comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Intense French Riviera",
+          "brand": "Mancera",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 1.040 a R$ 1.300 (ref. BR)",
+          "searchQuery": "Mancera Intense French Riviera comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Pimenta Preta na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "mancera-intense-french-riviera"
+        },
+        {
+          "name": "Dark Indulgence",
+          "brand": "Vivamor Parfums",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Vivamor Parfums Dark Indulgence comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vivamor-parfums-dark-indulgence"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "C - Inspiração Olfativa Angel | Mugler -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson C - Inspiração Olfativa Angel | Mugler - comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-c-inspiracao-olfativa-angel-mugler"
+        },
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        }
+      ]
+    }
+  },
+  {
     "id": "hermetica-cedarise",
     "name": "Cedarise",
     "brand": "Hermetica",
@@ -235,7 +363,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
           "description": "Compartilha notas de Toranja, Cedro, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         },
         {
           "name": "Odyssey Ring My Bell",
@@ -339,10 +467,10 @@
           "name": "Gentleman Boisee",
           "brand": "Givenchy",
           "similarityLabel": "Proposta amadeirado e doce semelhante (87%)",
-          "priceRange": "R$ 430 a R$ 570 (ref. BR)",
+          "priceRange": "R$ 560 a R$ 760 (ref. BR)",
           "searchQuery": "Givenchy Gentleman Boisee comprar",
           "description": "Compartilha notas de Íris na proposta amadeirado doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "givenchy-gentleman-boisee"
+          "linkedPerfumeId": "givenchy-gentleman-edp-boisee"
         }
       ],
       "inspirados": [
@@ -966,7 +1094,7 @@
       "similares": [
         {
           "name": "Ricordami",
-          "brand": "Giardini Di Toscana",
+          "brand": "Giardini di Toscana",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
           "searchQuery": "Giardini Di Toscana Ricordami comprar",
@@ -1367,7 +1495,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson Lxvi comprar",
           "description": "Compartilha notas de Rosa na proposta floral branco frutado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxvi"
+          "linkedPerfumeId": "brian-peterson-lxvi-miss-dior-blooming-bouquet"
         },
         {
           "name": "Elena",

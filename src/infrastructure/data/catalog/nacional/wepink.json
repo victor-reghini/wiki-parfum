@@ -89,10 +89,10 @@
           "name": "My Burberry Black",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (92%)",
-          "priceRange": "R$ 450 a R$ 590 (ref. BR)",
+          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
           "searchQuery": "Burberry My Burberry Black comprar",
           "description": "Compartilha notas de Rosa, Patchouli, Âmbar na proposta amadeirado âmbar (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "burberry-my-burberry-black"
+          "linkedPerfumeId": "burberry-my-burberry-black-parfum"
         },
         {
           "name": "Portrait of a Lady",
@@ -798,10 +798,10 @@
           "name": "Água de Colônia Rino",
           "brand": "Ciclo Cosméticos",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 72 a R$ 97 (ref. BR)",
+          "priceRange": "R$ 70 a R$ 120 (ref. BR)",
           "searchQuery": "Ciclo Cosméticos Água de Colônia Rino comprar",
           "description": "Compartilha notas de Lavanda, Cedro, Musk na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-agua-de-colonia-rino"
+          "linkedPerfumeId": "ciclo-agua-de-colonia-rino"
         },
         {
           "name": "Alfazema Provençal",
@@ -924,7 +924,7 @@
         },
         {
           "name": "Almafolia",
-          "brand": "Giardini Di Toscana",
+          "brand": "Giardini di Toscana",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
           "priceRange": "R$ 980 a R$ 1.040 (ref. BR)",
           "searchQuery": "Giardini Di Toscana Almafolia comprar",
@@ -2212,10 +2212,10 @@
           "name": "Sweet |Inspiração Olfativa Scandal By Night",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
           "searchQuery": "Sacratu Sweet |Inspiração Olfativa Scandal By Night comprar",
           "description": "Compartilha notas de Pera, Sândalo, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-sweet-inspiracao-olfativa-scandal-by-night"
+          "linkedPerfumeId": "sacratu-sweet"
         }
       ],
       "inspirados": [
@@ -3031,10 +3031,10 @@
           "name": "My Burberry Black",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 450 a R$ 590 (ref. BR)",
+          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
           "searchQuery": "Burberry My Burberry Black comprar",
           "description": "Compartilha notas de Jasmim, Âmbar, Patchouli na proposta amadeirado âmbar (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "burberry-my-burberry-black"
+          "linkedPerfumeId": "burberry-my-burberry-black-parfum"
         }
       ],
       "inspirados": [
@@ -3864,10 +3864,10 @@
           "name": "Velvety",
           "brand": "Ciclo Cosméticos",
           "similarityLabel": "Alta afinidade floral branco e baunilha (97%)",
-          "priceRange": "R$ 45 a R$ 65 (ref. BR)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
           "searchQuery": "Ciclo Cosméticos Velvety comprar",
           "description": "Compartilha notas de Framboesa, Baunilha, Sândalo na proposta floral branco baunilha (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-velvety-splash"
+          "linkedPerfumeId": "ciclo-velvety"
         }
       ],
       "inspirados": [
@@ -4343,7 +4343,7 @@
           "name": "Sweet & Sexy",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (76%)",
-          "priceRange": "R$ 135 a R$ 175",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Nuancielo Sweet & Sexy comprar",
           "description": "Compartilha notas de Pimenta Rosa, Baunilha na proposta oriental gourmand (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-sweet-and-sexy"
@@ -4558,7 +4558,7 @@
           "name": "Savanna Style Body Splash",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade floral branco e doce (97%)",
-          "priceRange": "R$ 79 a R$ 99",
+          "priceRange": "R$ 79 a R$ 99 (ref. BR)",
           "searchQuery": "Mahogany Savanna Style Body Splash comprar",
           "description": "Compartilha notas de Maçã, Rosa, Musk na proposta floral frutado (Body Splash (2 a 5%)).",
           "linkedPerfumeId": "mahogany-savanna-style-splash"
@@ -5297,7 +5297,7 @@
     "volumeOptions": "200ml",
     "audience": "Feminino",
     "olfactoryFamily": "Floral branco Cítrico",
-    "perfumer": "Equipe de Perfumaria WePink",
+    "perfumer": "WePink Studio",
     "concentration": "Body Splash",
     "concentrationShort": "Body Splash (3 a 5%)",
     "longevityHours": "3h a 5h",
@@ -5618,10 +5618,10 @@
           "name": "Velvety",
           "brand": "Ciclo Cosméticos",
           "similarityLabel": "Proposta floral branco e baunilha semelhante (83%)",
-          "priceRange": "R$ 45 a R$ 65 (ref. BR)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
           "searchQuery": "Ciclo Cosméticos Velvety comprar",
           "description": "Compartilha notas de Mandarina, Amora, Baunilha na proposta floral branco baunilha (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-velvety-splash"
+          "linkedPerfumeId": "ciclo-velvety"
         }
       ],
       "inspirados": [
@@ -6104,10 +6104,10 @@
           "name": "Velvety",
           "brand": "Ciclo Cosméticos",
           "similarityLabel": "Alternativa acessível (80% afim)",
-          "priceRange": "R$ 45 a R$ 65 (ref. BR)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
           "searchQuery": "Ciclo Cosméticos Velvety comprar",
           "description": "Compartilha notas de Baunilha, Sândalo na proposta floral branco baunilha (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-velvety-splash"
+          "linkedPerfumeId": "ciclo-velvety"
         }
       ]
     }
@@ -6785,10 +6785,10 @@
           "name": "Body Splash Pink Riviera 250ml",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 79 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 85 a R$ 100 (ref. BR)",
           "searchQuery": "Mahogany Body Splash Pink Riviera 250ml comprar",
           "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "mahogany-pink-riviera"
+          "linkedPerfumeId": "mahogany-pink-riviera-splash"
         }
       ],
       "inspirados": [
@@ -6902,7 +6902,7 @@
           "name": "Delina",
           "brand": "Parfums de Marly",
           "similarityLabel": "Afinidade com rosa frutada luminosa",
-          "priceRange": "R$ 2.150 a R$ 2.650",
+          "priceRange": "R$ 2.150 a R$ 2.650 (ref. BR)",
           "searchQuery": "Parfums de Marly Delina EDP comprar",
           "description": "Nicho francês de rosas turcas com ruibarbo e lichia para quem busca maior sofisticação natural.",
           "linkedPerfumeId": "pdm-delina"
@@ -6911,7 +6911,7 @@
           "name": "La Victorie",
           "brand": "Eudora",
           "similarityLabel": "Alternativa nacional floral adocicada",
-          "priceRange": "R$ 219 a R$ 259",
+          "priceRange": "R$ 219 a R$ 255 (ref. BR)",
           "searchQuery": "Eudora La Victorie EDP comprar",
           "description": "Perfumaria nacional de concentração EDP focada em íris e baunilha cremosa.",
           "linkedPerfumeId": "la-victorie-eudora"
@@ -6922,7 +6922,7 @@
           "name": "Good Girl Blush",
           "brand": "Carolina Herrera",
           "similarityLabel": "Peônia e baunilha em leitura moderna",
-          "priceRange": "R$ 590 a R$ 740",
+          "priceRange": "R$ 650 a R$ 830 (ref. BR)",
           "searchQuery": "Good Girl Blush Carolina Herrera comprar",
           "description": "Explora o diálogo de flores rosadas suaves com baunilha confortável.",
           "linkedPerfumeId": "good-girl-blush"
@@ -7153,7 +7153,7 @@
           "name": "Giovanna Baby Peach Body Splash",
           "brand": "Giovanna Baby",
           "similarityLabel": "Alternativa acessível (91% afim)",
-          "priceRange": "R$ 35 a R$ 55",
+          "priceRange": "R$ 35 a R$ 55 (ref. BR)",
           "searchQuery": "Giovanna Baby Giovanna Baby Peach Body Splash comprar",
           "description": "Compartilha notas de Rosa Francesa, Jasmim, Baunilha na proposta frutal floral (Body Splash (2 a 5%)).",
           "linkedPerfumeId": "giovanna-baby-peach-splash"
@@ -7373,7 +7373,7 @@
           "name": "Liberté",
           "brand": "WePink",
           "similarityLabel": "Pilar original mais fresco com romã e pimenta rosa",
-          "priceRange": "R$ 135 a R$ 189",
+          "priceRange": "R$ 119 a R$ 199 (ref. BR)",
           "searchQuery": "WePink Liberte comprar",
           "description": "Mais cintilante e floral sem a camada incensada de noz-moscada.",
           "linkedPerfumeId": "liberte-wepink"
@@ -7382,7 +7382,7 @@
           "name": "Delina Exclusif",
           "brand": "Parfums de Marly",
           "similarityLabel": "Rosa turca, lichia, pera e incenso baunilhado",
-          "priceRange": "R$ 1.890 a R$ 2.450",
+          "priceRange": "R$ 2.150 a R$ 2.650 (ref. BR)",
           "searchQuery": "Parfums de Marly Delina comprar",
           "description": "Proposta nicho paralela com foco em rosa intensa, pera e incenso cremoso.",
           "linkedPerfumeId": "pdm-delina"
@@ -7393,7 +7393,7 @@
           "name": "Liberté Nuit",
           "brand": "WePink",
           "similarityLabel": "Flanker noturno com amêndoa e amora",
-          "priceRange": "R$ 135 a R$ 189",
+          "priceRange": "R$ 135 a R$ 189 (ref. BR)",
           "searchQuery": "WePink Liberte Nuit comprar",
           "description": "Troca o incenso por amêndoa, amora e ameixa doce.",
           "linkedPerfumeId": "wepink-liberte-nuit"
@@ -7496,7 +7496,7 @@
           "name": "Liberté Exclusif",
           "brand": "WePink",
           "similarityLabel": "Parceiro com lichia, incenso e noz-moscada",
-          "priceRange": "R$ 135 a R$ 189",
+          "priceRange": "R$ 135 a R$ 189 (ref. BR)",
           "searchQuery": "WePink Liberte Exclusif comprar",
           "description": "Mais exótico e incensado enquanto Nuit destaca amora e ameixa.",
           "linkedPerfumeId": "wepink-liberte-exclusif"
@@ -7505,7 +7505,7 @@
           "name": "Ilía Secreto",
           "brand": "Natura",
           "similarityLabel": "Frutas roxas e flores cremosas noturnas",
-          "priceRange": "R$ 185 a R$ 219",
+          "priceRange": "R$ 185 a R$ 219 (ref. BR)",
           "searchQuery": "Natura Ilia Secreto comprar",
           "description": "Acrescenta café e fava tonka com alta fixação.",
           "linkedPerfumeId": "ilia-secreto"
@@ -7516,7 +7516,7 @@
           "name": "Obsessed Gold",
           "brand": "WePink",
           "similarityLabel": "Oriental floral noturno da mesma marca",
-          "priceRange": "R$ 129 a R$ 179",
+          "priceRange": "R$ 129 a R$ 179 (ref. BR)",
           "searchQuery": "WePink Obsessed Gold comprar",
           "description": "Mais voltado a jasmim, gardênia e patchouli.",
           "linkedPerfumeId": "wepink-obsessed-gold"
@@ -7895,7 +7895,7 @@
     "volumeOptions": "200ml",
     "audience": "Feminino",
     "olfactoryFamily": "Floral branco Cítrico",
-    "perfumer": "Equipe de Perfumaria WePink",
+    "perfumer": "WePink Studio",
     "concentration": "Body Splash",
     "concentrationShort": "Body Splash (3 a 5%)",
     "longevityHours": "3h a 5h",
@@ -8090,438 +8090,10 @@
           "name": "Body Splash Pink Riviera 250ml",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 79 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 85 a R$ 100 (ref. BR)",
           "searchQuery": "Mahogany Body Splash Pink Riviera 250ml comprar",
           "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "mahogany-pink-riviera"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Glow",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Glow comprar",
-          "description": "Compartilha notas de Almíscar (Musk) na proposta chipre floral rosa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-glow"
-        }
-      ]
-    }
-  },
-  {
-    "id": "wepink-body-splash-heaven-bride",
-    "name": "Body Splash Heaven Bride Desodorante Colônia 200ml",
-    "brand": "WePink",
-    "line": "Obsessed",
-    "isPartialSheet": true,
-    "imageUrl": "/images/perfumes/wepink-body-splash-heaven-bride.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Body Splash",
-    "volumeOptions": "200ml, 250ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado Leve",
-    "perfumer": "WePink Studio",
-    "concentration": "Body Splash / Fragrance Mist",
-    "concentrationShort": "Body Splash (2 a 5%)",
-    "longevityHours": "2h a 4h",
-    "projection": "Suave e refrescante (45min)",
-    "bottleColorType": "Frasco Obsessed (Floral Frutado Leve)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F2E6E1",
-    "bottleAccentHex": "#C69F8E",
-    "bottleMeaning": "Identidade visual da linha Obsessed com foco em acordes de floral branco e frutado.",
-    "summary": "Body Splash Heaven Bride Desodorante Colônia 200ml (WePink) em concentração Body Splash (2 a 5%), com assinatura floral frutado leve para o catálogo oficial da casa.",
-    "occasions": [
-      "Dia",
-      "Primavera",
-      "Verão",
-      "Trabalho",
-      "Lazer"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 88,
-      "verao": 90,
-      "outono": 62,
-      "dia": 92,
-      "noite": 54
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 88
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "fresco",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Acorde Floral branco"
-      ],
-      "coracao": [
-        "Floral"
-      ],
-      "fundo": [
-        "Almíscar (Musk)"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "WePink Body Splash Heaven Bride Desodorante Colônia 200ml (200ml, 250ml)",
-        "brand": "WePink",
-        "priceRange": "R$ 69 a R$ 189 (ref. BR)",
-        "stores": "Loja oficial WePink e perfumarias nacionais",
-        "searchQuery": "WePink Body Splash Heaven Bride Desodorante Colonia 200ml comprar",
-        "note": "Variação oficial Body Splash (2 a 5%) dentro da linha Obsessed de WePink."
-      },
-      "similares": [
-        {
-          "name": "Floratta Red Body Spray Desodorante",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 75 a R$ 285 (ref. BR)",
-          "searchQuery": "O Boticario Floratta Red Body Spray Desodorante comprar",
-          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Spray (2 a 4%)).",
-          "linkedPerfumeId": "boti-floratta-red-body-spray"
-        },
-        {
-          "name": "Body Splash Pink Riviera 250ml",
-          "brand": "Mahogany",
-          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 79 a R$ 185 (ref. BR)",
-          "searchQuery": "Mahogany Body Splash Pink Riviera 250ml comprar",
-          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "mahogany-pink-riviera"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Glow",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Glow comprar",
-          "description": "Compartilha notas de Almíscar (Musk) na proposta chipre floral rosa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-glow"
-        }
-      ]
-    }
-  },
-  {
-    "id": "wepink-body-splash-my-we-belle",
-    "name": "Body Splash My We Belle Desodorante Colônia 200ml",
-    "brand": "WePink",
-    "line": "Obsessed",
-    "isPartialSheet": true,
-    "imageUrl": "/images/perfumes/wepink-body-splash-my-we-belle.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Body Splash",
-    "volumeOptions": "200ml, 250ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado Leve",
-    "perfumer": "WePink Studio",
-    "concentration": "Body Splash / Fragrance Mist",
-    "concentrationShort": "Body Splash (2 a 5%)",
-    "longevityHours": "2h a 4h",
-    "projection": "Suave e refrescante (45min)",
-    "bottleColorType": "Frasco Obsessed (Floral Frutado Leve)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F2E6E1",
-    "bottleAccentHex": "#C69F8E",
-    "bottleMeaning": "Identidade visual da linha Obsessed com foco em acordes de floral branco e frutado.",
-    "summary": "Body Splash My We Belle Desodorante Colônia 200ml (WePink) em concentração Body Splash (2 a 5%), com assinatura floral frutado leve para o catálogo oficial da casa.",
-    "occasions": [
-      "Dia",
-      "Primavera",
-      "Verão",
-      "Trabalho",
-      "Lazer"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 88,
-      "verao": 90,
-      "outono": 62,
-      "dia": 92,
-      "noite": 54
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 88
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "fresco",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Acorde Floral branco"
-      ],
-      "coracao": [
-        "Floral"
-      ],
-      "fundo": [
-        "Almíscar (Musk)"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "WePink Body Splash My We Belle Desodorante Colônia 200ml (200ml, 250ml)",
-        "brand": "WePink",
-        "priceRange": "R$ 69 a R$ 189 (ref. BR)",
-        "stores": "Loja oficial WePink e perfumarias nacionais",
-        "searchQuery": "WePink Body Splash My We Belle Desodorante Colonia 200ml comprar",
-        "note": "Variação oficial Body Splash (2 a 5%) dentro da linha Obsessed de WePink."
-      },
-      "similares": [
-        {
-          "name": "Floratta Red Body Spray Desodorante",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 75 a R$ 285 (ref. BR)",
-          "searchQuery": "O Boticario Floratta Red Body Spray Desodorante comprar",
-          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Spray (2 a 4%)).",
-          "linkedPerfumeId": "boti-floratta-red-body-spray"
-        },
-        {
-          "name": "Body Splash Pink Riviera 250ml",
-          "brand": "Mahogany",
-          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 79 a R$ 185 (ref. BR)",
-          "searchQuery": "Mahogany Body Splash Pink Riviera 250ml comprar",
-          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "mahogany-pink-riviera"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Glow",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Glow comprar",
-          "description": "Compartilha notas de Almíscar (Musk) na proposta chipre floral rosa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-glow"
-        }
-      ]
-    }
-  },
-  {
-    "id": "wepink-body-splash-obsessed-lovely",
-    "name": "Body Splash Obsessed Lovely Desodorante Colônia 200ml",
-    "brand": "WePink",
-    "line": "Obsessed",
-    "isPartialSheet": true,
-    "imageUrl": "/images/perfumes/wepink-body-splash-obsessed-lovely.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Body Splash",
-    "volumeOptions": "200ml, 250ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado Leve",
-    "perfumer": "WePink Studio",
-    "concentration": "Body Splash / Fragrance Mist",
-    "concentrationShort": "Body Splash (2 a 5%)",
-    "longevityHours": "2h a 4h",
-    "projection": "Suave e refrescante (45min)",
-    "bottleColorType": "Frasco Obsessed (Floral Frutado Leve)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F2E6E1",
-    "bottleAccentHex": "#C69F8E",
-    "bottleMeaning": "Identidade visual da linha Obsessed com foco em acordes de floral branco e frutado.",
-    "summary": "Body Splash Obsessed Lovely Desodorante Colônia 200ml (WePink) em concentração Body Splash (2 a 5%), com assinatura floral frutado leve para o catálogo oficial da casa.",
-    "occasions": [
-      "Dia",
-      "Primavera",
-      "Verão",
-      "Trabalho",
-      "Lazer"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 88,
-      "verao": 90,
-      "outono": 62,
-      "dia": 92,
-      "noite": 54
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 88
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "fresco",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Acorde Floral branco"
-      ],
-      "coracao": [
-        "Floral"
-      ],
-      "fundo": [
-        "Almíscar (Musk)"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "WePink Body Splash Obsessed Lovely Desodorante Colônia 200ml (200ml, 250ml)",
-        "brand": "WePink",
-        "priceRange": "R$ 69 a R$ 189 (ref. BR)",
-        "stores": "Loja oficial WePink e perfumarias nacionais",
-        "searchQuery": "WePink Body Splash Obsessed Lovely Desodorante Colonia 200ml comprar",
-        "note": "Variação oficial Body Splash (2 a 5%) dentro da linha Obsessed de WePink."
-      },
-      "similares": [
-        {
-          "name": "Floratta Red Body Spray Desodorante",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 75 a R$ 285 (ref. BR)",
-          "searchQuery": "O Boticario Floratta Red Body Spray Desodorante comprar",
-          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Spray (2 a 4%)).",
-          "linkedPerfumeId": "boti-floratta-red-body-spray"
-        },
-        {
-          "name": "Body Splash Pink Riviera 250ml",
-          "brand": "Mahogany",
-          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 79 a R$ 185 (ref. BR)",
-          "searchQuery": "Mahogany Body Splash Pink Riviera 250ml comprar",
-          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "mahogany-pink-riviera"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Glow",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Glow comprar",
-          "description": "Compartilha notas de Almíscar (Musk) na proposta chipre floral rosa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-glow"
-        }
-      ]
-    }
-  },
-  {
-    "id": "wepink-body-splash-one-touch-warm",
-    "name": "Body Splash One Touch Warm Desodorante Colônia 200ml",
-    "brand": "WePink",
-    "line": "Obsessed",
-    "isPartialSheet": true,
-    "imageUrl": "/images/perfumes/wepink-body-splash-one-touch-warm.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Body Splash",
-    "volumeOptions": "200ml, 250ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado Leve",
-    "perfumer": "WePink Studio",
-    "concentration": "Body Splash / Fragrance Mist",
-    "concentrationShort": "Body Splash (2 a 5%)",
-    "longevityHours": "2h a 4h",
-    "projection": "Suave e refrescante (45min)",
-    "bottleColorType": "Frasco Obsessed (Floral Frutado Leve)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F2E6E1",
-    "bottleAccentHex": "#C69F8E",
-    "bottleMeaning": "Identidade visual da linha Obsessed com foco em acordes de floral branco e frutado.",
-    "summary": "Body Splash One Touch Warm Desodorante Colônia 200ml (WePink) em concentração Body Splash (2 a 5%), com assinatura floral frutado leve para o catálogo oficial da casa.",
-    "occasions": [
-      "Dia",
-      "Primavera",
-      "Verão",
-      "Trabalho",
-      "Lazer"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 88,
-      "verao": 90,
-      "outono": 62,
-      "dia": 92,
-      "noite": 54
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 88
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "fresco",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Acorde Floral branco"
-      ],
-      "coracao": [
-        "Floral"
-      ],
-      "fundo": [
-        "Almíscar (Musk)"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "WePink Body Splash One Touch Warm Desodorante Colônia 200ml (200ml, 250ml)",
-        "brand": "WePink",
-        "priceRange": "R$ 69 a R$ 189 (ref. BR)",
-        "stores": "Loja oficial WePink e perfumarias nacionais",
-        "searchQuery": "WePink Body Splash One Touch Warm Desodorante Colonia 200ml comprar",
-        "note": "Variação oficial Body Splash (2 a 5%) dentro da linha Obsessed de WePink."
-      },
-      "similares": [
-        {
-          "name": "Floratta Red Body Spray Desodorante",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 75 a R$ 285 (ref. BR)",
-          "searchQuery": "O Boticario Floratta Red Body Spray Desodorante comprar",
-          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Spray (2 a 4%)).",
-          "linkedPerfumeId": "boti-floratta-red-body-spray"
-        },
-        {
-          "name": "Body Splash Pink Riviera 250ml",
-          "brand": "Mahogany",
-          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 79 a R$ 185 (ref. BR)",
-          "searchQuery": "Mahogany Body Splash Pink Riviera 250ml comprar",
-          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "mahogany-pink-riviera"
+          "linkedPerfumeId": "mahogany-pink-riviera-splash"
         }
       ],
       "inspirados": [
@@ -8625,10 +8197,10 @@
           "name": "Body Splash Pink Riviera 250ml",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 79 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 85 a R$ 100 (ref. BR)",
           "searchQuery": "Mahogany Body Splash Pink Riviera 250ml comprar",
           "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "mahogany-pink-riviera"
+          "linkedPerfumeId": "mahogany-pink-riviera-splash"
         }
       ],
       "inspirados": [
@@ -8739,7 +8311,7 @@
           "name": "Scandal Le Parfum",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Referência francesa da família mel-caramelo-jasmim",
-          "priceRange": "R$ 690 a R$ 860",
+          "priceRange": "R$ 690 a R$ 860 (ref. BR)",
           "searchQuery": "Scandal Le Parfum JPG comprar",
           "description": "Versão francesa mais densa em caramelo salgado e baunilha negra.",
           "linkedPerfumeId": "scandal-le-parfum"
@@ -8748,7 +8320,7 @@
           "name": "Liberté",
           "brand": "WePink",
           "similarityLabel": "Alternativa rosada frutada da mesma marca",
-          "priceRange": "R$ 119 a R$ 199",
+          "priceRange": "R$ 119 a R$ 199 (ref. BR)",
           "searchQuery": "WePink Liberte 100ml comprar",
           "description": "Mais floral rosado e suave para eventos variados.",
           "linkedPerfumeId": "liberte-wepink"
@@ -8759,7 +8331,7 @@
           "name": "La Victorie Intense",
           "brand": "Eudora",
           "similarityLabel": "Floral doce nacional em concentração EDP",
-          "priceRange": "R$ 229 a R$ 269",
+          "priceRange": "R$ 229 a R$ 269 (ref. BR)",
           "searchQuery": "Eudora La Victorie Intense comprar",
           "description": "Troca o mel por tuberosa cremosa e marshmallow elegante.",
           "linkedPerfumeId": "la-victorie-intense"
@@ -9081,7 +8653,7 @@
           "name": "Obsessed",
           "brand": "WePink",
           "similarityLabel": "Versão original com ylang-ylang e caramelo",
-          "priceRange": "R$ 129 a R$ 179",
+          "priceRange": "R$ 119 a R$ 199 (ref. BR)",
           "searchQuery": "WePink Obsessed comprar",
           "description": "Mais melado-caramelo na base enquanto Gold realça néroli e gardênia.",
           "linkedPerfumeId": "wepink-obsessed"
@@ -9090,7 +8662,7 @@
           "name": "Libre Eau de Parfum Intense",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Flor de laranjeira/néroli e fundo ambarado opulento",
-          "priceRange": "R$ 740 a R$ 890",
+          "priceRange": "R$ 740 a R$ 890 (ref. BR)",
           "searchQuery": "YSL Libre Intense comprar",
           "description": "Traz lavanda francesa e fava tonka em leitura ainda mais refinada.",
           "linkedPerfumeId": "libre-intense"
@@ -9101,7 +8673,7 @@
           "name": "Glamour Secrets Black",
           "brand": "O Boticário",
           "similarityLabel": "Frutas vermelhas noturnas em colônia brasileira",
-          "priceRange": "R$ 175 a R$ 205",
+          "priceRange": "R$ 175 a R$ 205 (ref. BR)",
           "searchQuery": "Glamour Secrets Black O Boticario comprar",
           "description": "Substitui o néroli por pralinê e flor de tiaré.",
           "linkedPerfumeId": "glamour-secrets-black"
@@ -9122,7 +8694,7 @@
     "volumeOptions": "200ml",
     "audience": "Feminino",
     "olfactoryFamily": "Floral branco Cítrico",
-    "perfumer": "Equipe de Perfumaria WePink",
+    "perfumer": "WePink Studio",
     "concentration": "Body Splash",
     "concentrationShort": "Body Splash (3 a 5%)",
     "longevityHours": "3h a 5h",
@@ -9475,7 +9047,7 @@
     "volumeOptions": "200ml",
     "audience": "Feminino",
     "olfactoryFamily": "Floral branco Cítrico",
-    "perfumer": "Equipe de Perfumaria WePink",
+    "perfumer": "WePink Studio",
     "concentration": "Body Splash",
     "concentrationShort": "Body Splash (3 a 5%)",
     "longevityHours": "3h a 5h",
@@ -11079,10 +10651,10 @@
           "name": "Body Splash Pink Riviera 250ml",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 79 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 85 a R$ 100 (ref. BR)",
           "searchQuery": "Mahogany Body Splash Pink Riviera 250ml comprar",
           "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "mahogany-pink-riviera"
+          "linkedPerfumeId": "mahogany-pink-riviera-splash"
         }
       ],
       "inspirados": [
@@ -12004,7 +11576,7 @@
           "name": "Eudora Eau de Parfum (Roxo)",
           "brand": "Eudora",
           "similarityLabel": "Mesmo impacto floral noturno nacional",
-          "priceRange": "R$ 219 a R$ 249",
+          "priceRange": "R$ 219 a R$ 259 (ref. BR)",
           "searchQuery": "Eudora Eau de Parfum Roxo comprar",
           "description": "Entrega assinatura adocicada ambarada com forte presença de patchouli.",
           "linkedPerfumeId": "eudora-roxo-edp"
@@ -12013,7 +11585,7 @@
           "name": "Good Girl",
           "brand": "Carolina Herrera",
           "similarityLabel": "Referência internacional de tuberosa e jasmim",
-          "priceRange": "R$ 580 a R$ 740",
+          "priceRange": "R$ 620 a R$ 780 (ref. BR)",
           "searchQuery": "Good Girl Carolina Herrera EDP comprar",
           "description": "Compartilha a potência de flores brancas sensuais para festas e encontros.",
           "linkedPerfumeId": "good-girl"
@@ -12024,7 +11596,7 @@
           "name": "Liberté",
           "brand": "WePink",
           "similarityLabel": "Irmã floral rosada da mesma marca",
-          "priceRange": "R$ 119 a R$ 199",
+          "priceRange": "R$ 119 a R$ 199 (ref. BR)",
           "searchQuery": "WePink Liberte Colonia 100ml comprar",
           "description": "Troca a tuberosa pesada por rosas frescas com açafrão e baunilha.",
           "linkedPerfumeId": "liberte-wepink"
@@ -12485,10 +12057,10 @@
           "name": "Phantom",
           "brand": "Rabanne",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 400 a R$ 460 (ref. BR)",
+          "priceRange": "R$ 680 a R$ 860 (ref. BR)",
           "searchQuery": "Rabanne Phantom comprar",
           "description": "Compartilha notas de Maçã, Lavanda, Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "rabanne-phantom"
+          "linkedPerfumeId": "rabanne-phantom-parfum"
         }
       ],
       "inspirados": [
@@ -13320,10 +12892,10 @@
           "name": "Athina",
           "brand": "Ciclo Cosméticos",
           "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 49 a R$ 74 (ref. BR)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
           "searchQuery": "Ciclo Cosméticos Athina comprar",
           "description": "Compartilha notas de Âmbar na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-athina"
+          "linkedPerfumeId": "ciclo-athina"
         }
       ]
     }
@@ -14972,10 +14544,10 @@
           "name": "Athina",
           "brand": "Ciclo Cosméticos",
           "similarityLabel": "Alternativa acessível (85% afim)",
-          "priceRange": "R$ 49 a R$ 74 (ref. BR)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
           "searchQuery": "Ciclo Cosméticos Athina comprar",
           "description": "Compartilha notas de Rosa, Âmbar na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-athina"
+          "linkedPerfumeId": "ciclo-athina"
         }
       ]
     }

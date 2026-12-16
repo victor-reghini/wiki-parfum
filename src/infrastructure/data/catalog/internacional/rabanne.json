@@ -251,133 +251,6 @@
     }
   },
   {
-    "id": "rabanne-1-million-elixir-parfum-intense",
-    "name": "1 Million Elixir Parfum Intense",
-    "brand": "Rabanne",
-    "line": "1",
-    "imageUrl": "/images/perfumes/rabanne-1-million-elixir-parfum-intense.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
-    "summary": "1 Million Elixir Parfum Intense, de Rabanne, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Maçã e Davana, evolui com Rosa Damascena e Cedro e firma base de Absoluto de Baunilha e Fava Tonka.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Maçã",
-        "Davana"
-      ],
-      "coracao": [
-        "Rosa Damascena",
-        "Cedro",
-        "Osmanthus"
-      ],
-      "fundo": [
-        "Absoluto de Baunilha",
-        "Fava Tonka",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne 1 Million Elixir Parfum Intense (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 770 a R$ 980 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne 1 Million Elixir Parfum Intense comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Cassius",
-          "brand": "Maison Alhambra",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
-          "priceRange": "R$ 190 a R$ 340 (ref. BR)",
-          "searchQuery": "Maison Alhambra Cassius comprar",
-          "description": "Compartilha notas de Maçã, Davana, Rosa Damascena na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-alhambra-cassius"
-        },
-        {
-          "name": "Special Oud - - Árabe Parfum",
-          "brand": "Al Wataniah",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 260 a R$ 330 (ref. BR)",
-          "searchQuery": "Al Wataniah Special Oud - - Árabe Parfum comprar",
-          "description": "Compartilha notas de Rosa Damascena, Absoluto de Baunilha, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-wataniah-special-oud-arabe-parfum"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
-          "searchQuery": "In The Box Euphoria Sensuale - Coleção Match Of Senses - Parfum comprar",
-          "description": "Compartilha notas de Maçã, Rosa Damascena, Cedro na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "in-the-box-perfumes-euphoria-sensuale-colecao-match-of-senses-parfum"
-        },
-        {
-          "name": "LXXVI (Eternity)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
-          "description": "Compartilha notas de Rosa Damascena, Absoluto de Baunilha, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-1-million-gold-elixir",
     "name": "1 Million Gold Elixir",
     "brand": "Rabanne",
@@ -753,135 +626,6 @@
     }
   },
   {
-    "id": "rabanne-1-million-golden-oud-parfum-intense",
-    "name": "1 Million Golden Oud Parfum Intense",
-    "brand": "Rabanne",
-    "line": "1",
-    "imageUrl": "/images/perfumes/rabanne-1-million-golden-oud-parfum-intense.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e âmbar.",
-    "summary": "1 Million Golden Oud Parfum Intense, de Rabanne, apresenta construção familia olfativa: voltada ao público masculino. Abre com BERGAMOTA e SAFRÃO, evolui com GURJUN e PATCHOULI e firma base de OUD e SÂNDALO.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "BERGAMOTA",
-        "SAFRÃO",
-        "NOZ-MOSCADA",
-        "PIMENTA PRETA"
-      ],
-      "coracao": [
-        "GURJUN",
-        "PATCHOULI",
-        "SÂNDALO"
-      ],
-      "fundo": [
-        "OUD",
-        "SÂNDALO",
-        "COURO"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne 1 Million Golden Oud Parfum Intense (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 590 a R$ 750 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne 1 Million Golden Oud Parfum Intense comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Indonesian Oud Essenze",
-          "brand": "Ermenegildo Zegna",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (91%)",
-          "priceRange": "R$ 650 a R$ 830 (ref. BR)",
-          "searchQuery": "Ermenegildo Zegna Indonesian Oud Essenze comprar",
-          "description": "Compartilha notas de BERGAMOTA, PATCHOULI, OUD na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "ermenegildo-zegna-indonesian-oud-essenze"
-        },
-        {
-          "name": "Oud Noir",
-          "brand": "Versace",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
-          "searchQuery": "Versace Oud Noir comprar",
-          "description": "Compartilha notas de PIMENTA PRETA, PATCHOULI, OUD na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "versace-oud-noir"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Perfume Nº LVIII",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
-          "description": "Compartilha notas de BERGAMOTA, NOZ-MOSCADA, PATCHOULI na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
-        },
-        {
-          "name": "Checkmate",
-          "brand": "Valentino Viegas",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
-          "searchQuery": "Valentino Viegas Checkmate comprar",
-          "description": "Compartilha notas de BERGAMOTA, PATCHOULI, OUD na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-viegas-checkmate"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-1-million-intense",
     "name": "1 Million Intense",
     "brand": "Rabanne",
@@ -1140,261 +884,6 @@
     }
   },
   {
-    "id": "rabanne-1-million-night-elixir-elixir",
-    "name": "1 Million Night Elixir Elixir",
-    "brand": "Rabanne",
-    "line": "1",
-    "imageUrl": "/images/perfumes/rabanne-1-million-night-elixir-elixir.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "10h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e âmbar.",
-    "summary": "1 Million Night Elixir Elixir, de Rabanne, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Mandarina e Laranja Amarga, evolui com Maple syrup e Canela e firma base de Âmbar e Patchouli.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina",
-        "Laranja Amarga",
-        "Cardamomo"
-      ],
-      "coracao": [
-        "Maple syrup",
-        "Canela",
-        "And lavandin",
-        "Patchouli"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Patchouli",
-        "Rum"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne 1 Million Night Elixir Elixir (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
-        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
-        "searchQuery": "Rabanne 1 Million Night Elixir Elixir comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Most Wanted",
-          "brand": "Azzaro",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (79%)",
-          "priceRange": "R$ 430 a R$ 570 (ref. BR)",
-          "searchQuery": "Azzaro Most Wanted comprar",
-          "description": "Compartilha notas de Cardamomo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azzaro-most-wanted"
-        },
-        {
-          "name": "L'eau D'Issey Intense",
-          "brand": "Issey Miyake",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
-          "searchQuery": "Issey Miyake L'eau D'Issey Intense comprar",
-          "description": "Compartilha notas de Mandarina, Laranja Amarga, Cardamomo na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "issey-miyake-l-eau-d-issey-intense"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Opera Hell",
-          "brand": "Valentino Viegas",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Valentino Viegas Opera Hell comprar",
-          "description": "Compartilha notas de Mandarina, Canela, Patchouli na proposta amadeirado doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "valentino-viegas-opera-hell"
-        },
-        {
-          "name": "Octano",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
-          "searchQuery": "Nuancielo Octano comprar",
-          "description": "Compartilha notas de Mandarina, Canela, Patchouli na proposta amadeirado especiado doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-octano"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-1-million-night-elixir-parfum-elixir",
-    "name": "1 Million Night Elixir Parfum Elixir",
-    "brand": "Rabanne",
-    "line": "1",
-    "imageUrl": "/images/perfumes/rabanne-1-million-night-elixir-parfum-elixir.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
-    "summary": "1 Million Night Elixir Parfum Elixir, de Rabanne, apresenta construção familia olfativa: voltada ao público masculino. Abre com Maçã Davana combinada ao toque cremoso e envolvente do Licor de Ameixa, evolui com o Osmanthus e entrelaçados à elegância do Cedro e firma base de Baunilha de Madagascar e Fava Tonka.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Maçã Davana combinada ao toque cremoso",
-        "envolvente do Licor de Ameixa"
-      ],
-      "coracao": [
-        "o Osmanthus",
-        "entrelaçados à elegância do Cedro"
-      ],
-      "fundo": [
-        "Baunilha de Madagascar",
-        "Fava Tonka",
-        "às Favas de Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne 1 Million Night Elixir Parfum Elixir (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 560 a R$ 710 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne 1 Million Night Elixir Parfum Elixir comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Masculina GB Men Urban",
-          "brand": "Giovanna Baby",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
-          "searchQuery": "Giovanna Baby Masculina GB Men Urban comprar",
-          "description": "Compartilha notas de entrelaçados à elegância do Cedro, Baunilha de Madagascar, Fava Tonka na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "giovanna-baby-masculina-gb-men-urban"
-        },
-        {
-          "name": "Enigma |",
-          "brand": "Sacratu",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-          "searchQuery": "Sacratu Enigma | comprar",
-          "description": "Compartilha notas de Maçã Davana combinada ao toque cremoso, envolvente do Licor de Ameixa, entrelaçados à elegância do Cedro na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-enigma"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "WESAL",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
-          "searchQuery": "Ohana Kameala WESAL comprar",
-          "description": "Compartilha notas de entrelaçados à elegância do Cedro, Baunilha de Madagascar, às Favas de Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-wesal"
-        },
-        {
-          "name": "Perfume Nº LVIII",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
-          "description": "Compartilha notas de entrelaçados à elegância do Cedro, Fava Tonka, às Favas de Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-1-million-paco",
     "name": "1 Million Paco",
     "brand": "Rabanne",
@@ -1520,133 +1009,6 @@
           "searchQuery": "Valentino Viegas Opera Hell comprar",
           "description": "Compartilha notas de Tangerina sangüínea, Rosa, Canela na proposta amadeirado doce (EDP (15 a 22%)).",
           "linkedPerfumeId": "valentino-viegas-opera-hell"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-1-million-parfum-edp",
-    "name": "1 Million Parfum Edp",
-    "brand": "Rabanne",
-    "line": "1",
-    "imageUrl": "/images/perfumes/rabanne-1-million-parfum-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e âmbar.",
-    "summary": "1 Million Parfum Edp, de Rabanne, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com tuberosa e notas salgadas, evolui com couro e notas florais e firma base de âmbar e resinas.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "tuberosa",
-        "notas salgadas",
-        "nuances solares"
-      ],
-      "coracao": [
-        "couro",
-        "notas florais"
-      ],
-      "fundo": [
-        "âmbar",
-        "resinas",
-        "madeiras"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne 1 Million Parfum Edp (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 910 a R$ 1.160 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne 1 Million Parfum Edp comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Guilty Oud",
-          "brand": "Gucci",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 480 a R$ 540 (ref. BR)",
-          "searchQuery": "Gucci Guilty Oud comprar",
-          "description": "Compartilha notas de couro, âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "gucci-guilty-oud"
-        },
-        {
-          "name": "Árabe Jub Dalal",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 520 a R$ 670 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Árabe Jub Dalal comprar",
-          "description": "Compartilha notas de âmbar, madeiras na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-arabe-jub-dalal"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXXIV (Scandal Absolu)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
-          "description": "Compartilha notas de couro, âmbar na proposta amadeirado doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
-        },
-        {
-          "name": "Ag47",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 144 a R$ 186 (ref. BR)",
-          "searchQuery": "Par Fun Ag47 comprar",
-          "description": "Compartilha notas de âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-ag47"
         }
       ]
     }
@@ -1987,7 +1349,7 @@
           "name": "Asad",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alternativa noturna especiada-quente",
-          "priceRange": "R$ 210 a R$ 280",
+          "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
           "searchQuery": "Lattafa Asad comprar",
           "description": "Menos doce-chiclete e mais seco com pimenta preta, tabaco e café para o mesmo clima frio.",
           "linkedPerfumeId": "lattafa-asad"
@@ -3171,134 +2533,6 @@
     }
   },
   {
-    "id": "rabanne-black-xs-paco-rabanne",
-    "name": "Black XS Paco Rabanne",
-    "brand": "Rabanne",
-    "line": "Black",
-    "imageUrl": "/images/perfumes/rabanne-black-xs-paco-rabanne.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Espanha",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Emilie Coppermann",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
-    "summary": "Black XS Paco Rabanne, de Rabanne, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Pimenta Rosa e Pimenta, evolui com Rosa e Violeta e firma base de Patchouli e Massoia wood.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pimenta Rosa",
-        "Pimenta",
-        "Rosa"
-      ],
-      "coracao": [
-        "Rosa",
-        "Violeta",
-        "Baunilha"
-      ],
-      "fundo": [
-        "Patchouli",
-        "Massoia wood",
-        "Baunilha"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Black XS Paco Rabanne (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 320 a R$ 420 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Rabanne Black XS Paco Rabanne comprar",
-        "note": "Versão EDP de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Intense",
-          "brand": "Chloé",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (92%)",
-          "priceRange": "R$ 390 a R$ 510 (ref. BR)",
-          "searchQuery": "Chloé Intense comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Pimenta na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-intense"
-        },
-        {
-          "name": "5th Avenue Uptown",
-          "brand": "Elizabeth Arden",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
-          "searchQuery": "Elizabeth Arden 5th Avenue Uptown comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "elizabeth-arden-5th-avenue-uptown"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "FLORA",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala FLORA comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-flora"
-        },
-        {
-          "name": "LXXVI (Eternity)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Baunilha, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-calandre",
     "name": "Calandre",
     "brand": "Rabanne",
@@ -3547,134 +2781,6 @@
           "searchQuery": "Brian Peterson XCVIII - Inspiração Tony Iommi deified | Xerjoff - comprar",
           "description": "Compartilha notas de Rosa damascena, Almíscar na proposta amadeirado especiado (EDP (15 a 20%)).",
           "linkedPerfumeId": "brian-peterson-xcviii-inspiracao-tony-iommi-deified-xerjoff"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-fame",
-    "name": "Fame",
-    "brand": "Rabanne",
-    "line": "Fame",
-    "imageUrl": "/images/perfumes/rabanne-fame.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Espanha",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Alberto Morillas",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e âmbar.",
-    "summary": "Fame, de Rabanne, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Manga e Pimenta Rosa, evolui com Jasmim e Patchouli e firma base de Sândalo e Benjoim.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Manga",
-        "Pimenta Rosa",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Jasmim",
-        "Patchouli",
-        "Incenso"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Benjoim",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Fame (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Rabanne Fame comprar",
-        "note": "Versão Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Lovely Garden Mancera",
-          "brand": "Mancera",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Mancera Lovely Garden Mancera comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Patchouli, Incenso na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "mancera-lovely-garden-mancera"
-        },
-        {
-          "name": "Untold",
-          "brand": "Elizabeth Arden",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
-          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
-          "searchQuery": "Elizabeth Arden Untold comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Bergamota, Jasmim na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "elizabeth-arden-untold"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Odyssey Nexus",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 280 a R$ 370 (ref. BR)",
-          "searchQuery": "Armaf Odyssey Nexus comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Bergamota, Patchouli na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-odyssey-nexus"
-        },
-        {
-          "name": "VIII (Fahrenheit)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
-          "description": "Compartilha notas de Bergamota, Incenso, Sândalo na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
         }
       ]
     }
@@ -4562,7 +3668,7 @@
           "name": "Fairy",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 160 a R$ 210",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Nuancielo Fairy comprar",
           "description": "Compartilha notas de Pimenta Rosa, Bergamota, Almíscar na proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-fairy"
@@ -4575,134 +3681,6 @@
           "searchQuery": "Thera Cosmeticos Cher comprar",
           "description": "Segue a mesma proposta oriental floral romã (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-cher"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-invictus",
-    "name": "Invictus",
-    "brand": "Rabanne",
-    "line": "Invictus",
-    "imageUrl": "/images/perfumes/rabanne-invictus.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Especiado",
-    "perfumer": "Anne Flipo",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado especiado",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e especiado.",
-    "summary": "Invictus, de Rabanne, apresenta construção amadeirado especiado voltada ao público masculino. Abre com Notas Marinhas e Lavanda, evolui com Soap e Folha de Violeta e firma base de Almíscar e Cashmeran.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "especiado",
-        "pct": 81
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      },
-      {
-        "name": "lavanda",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Notas Marinhas",
-        "Lavanda",
-        "Pimenta Rosa"
-      ],
-      "coracao": [
-        "Soap",
-        "Folha de Violeta",
-        "Myrtle"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Cashmeran",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Invictus (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 590 a R$ 780 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Rabanne Invictus comprar",
-        "note": "Versão Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Sport",
-          "brand": "Fiorucci",
-          "similarityLabel": "Proposta amadeirado e especiado semelhante (83%)",
-          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
-          "searchQuery": "Fiorucci Sport comprar",
-          "description": "Compartilha notas de Lavanda, Pimenta Rosa, Almíscar na proposta amadeirado lavanda (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "fiorucci-sport"
-        },
-        {
-          "name": "Tommy Girl Eau de Prep",
-          "brand": "Tommy Hilfiger",
-          "similarityLabel": "Proposta amadeirado e especiado semelhante (83%)",
-          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
-          "searchQuery": "Tommy Hilfiger Tommy Girl Eau de Prep comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Folha de Violeta, Almíscar na proposta amadeirado especiado (EDT (5 a 15%)).",
-          "linkedPerfumeId": "tommy-hilfiger-tommy-girl-eau-de-prep"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XLIX (Green Irísh Tweed)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson XLIX (Green Irish Tweed) comprar",
-          "description": "Compartilha notas de Lavanda, Pimenta Rosa na proposta fougère amadeirado verde (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
-        },
-        {
-          "name": "Envoy",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Envoy comprar",
-          "description": "Compartilha notas de Lavanda, Folha de Violeta, Almíscar na proposta amadeirado aromático frutado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-envoy"
         }
       ]
     }
@@ -5313,7 +4291,7 @@
           "name": "Kaiak Aero Masculino",
           "brand": "Natura",
           "similarityLabel": "Aquático aromático brasileiro de destaque",
-          "priceRange": "R$ 155 a R$ 185",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
           "searchQuery": "Natura Kaiak Aero comprar",
           "description": "Mais verde e tônico pelo ruibarbo e zimbro, ótimo substituto no calor.",
           "linkedPerfumeId": "kaiak-aero"
@@ -5322,7 +4300,7 @@
           "name": "Y Eau de Parfum",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Fresco adocicado mais polido",
-          "priceRange": "R$ 690 a R$ 830",
+          "priceRange": "R$ 650 a R$ 820 (ref. BR)",
           "searchQuery": "YSL Y Eau de Parfum comprar",
           "description": "Substitui o acorde salino-marinho por maçã verde e sálvia.",
           "linkedPerfumeId": "y-edp-ysl"
@@ -5333,7 +4311,7 @@
           "name": "Malbec Bleu",
           "brand": "O Boticário",
           "similarityLabel": "Aquático amadeirado nacional versátil",
-          "priceRange": "R$ 199 a R$ 229",
+          "priceRange": "R$ 199 a R$ 229 (ref. BR)",
           "searchQuery": "Malbec Bleu O Boticario comprar",
           "description": "Menos doce que o Invictus, com foco mineral em sândalo e lavanda.",
           "linkedPerfumeId": "malbec-bleu"
@@ -5475,246 +4453,6 @@
           "searchQuery": "Al Wataniah Kayaan Classic comprar",
           "description": "Compartilha notas de Baunilha na proposta amadeirado floral íris (EDP (15 a 20%)).",
           "linkedPerfumeId": "al-wataniah-kayaan-classic"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-invictus-elixir-elixir",
-    "name": "Invictus Elixir Elixir",
-    "brand": "Rabanne",
-    "line": "Invictus",
-    "imageUrl": "/images/perfumes/rabanne-invictus-elixir-elixir.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "10h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
-    "summary": "Invictus Elixir Elixir, de Rabanne, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Mineral notes e Salt, evolui com Cedro e Lavanda e firma base de Âmbar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mineral notes",
-        "Salt",
-        "Toranja",
-        "Energizing start"
-      ],
-      "coracao": [
-        "Cedro",
-        "Lavanda"
-      ],
-      "fundo": [
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Invictus Elixir Elixir (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 860 a R$ 1.080 (ref. BR)",
-        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
-        "searchQuery": "Rabanne Invictus Elixir Elixir comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Compass",
-          "brand": "Tommy Bahama",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 210 a R$ 270 (ref. BR)",
-          "searchQuery": "Tommy Bahama Compass comprar",
-          "description": "Compartilha notas de Toranja, Cedro, Lavanda na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "tommy-bahama-compass"
-        },
-        {
-          "name": "Bleu de",
-          "brand": "Chanel",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.080 a R$ 1.420 (ref. BR)",
-          "searchQuery": "Chanel Bleu de comprar",
-          "description": "Compartilha notas de Cedro, Lavanda, Âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "chanel-bleu-de"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Blu Fresh",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala Blu Fresh comprar",
-          "description": "Compartilha notas de Cedro, Lavanda na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-blu-fresh"
-        },
-        {
-          "name": "Perfume Nº LVIII",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
-          "description": "Compartilha notas de Cedro, Lavanda na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-invictus-elixir-parfum-elixir",
-    "name": "Invictus Elixir Parfum Elixir",
-    "brand": "Rabanne",
-    "line": "Invictus",
-    "imageUrl": "/images/perfumes/rabanne-invictus-elixir-parfum-elixir.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes baunilha e frutado.",
-    "summary": "Invictus Elixir Parfum Elixir, de Rabanne, apresenta construção familia olfativa: voltada ao público masculino. Abre com Acorde Mineral Salgado, evolui com Cipreste Aromático e firma base de Caviar de Baunilha.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "frutado",
-        "pct": 81
-      },
-      {
-        "name": "aromático",
-        "pct": 76
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Acorde Mineral Salgado"
-      ],
-      "coracao": [
-        "Cipreste Aromático"
-      ],
-      "fundo": [
-        "Caviar de Baunilha"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Invictus Elixir Parfum Elixir (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne Invictus Elixir Parfum Elixir comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Coach Platinum Eau de Parfum",
-          "brand": "Coach",
-          "similarityLabel": "Alta afinidade baunilha e frutado (88%)",
-          "priceRange": "R$ 449 a R$ 599 (ref. BR)",
-          "searchQuery": "Coach Coach Platinum Eau de Parfum comprar",
-          "description": "Compartilha notas de Caviar de Baunilha na proposta oriental amadeirado abacaxi baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "coach-platinum"
-        },
-        {
-          "name": "Smoking Hot",
-          "brand": "By Kilian",
-          "similarityLabel": "Proposta baunilha e frutado semelhante (86%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "By Kilian Smoking Hot comprar",
-          "description": "Compartilha notas de Caviar de Baunilha na proposta baunilha especiado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "by-kilian-smoking-hot"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CD - Inspiração Olfativa Candy | Prada -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CD - Inspiração Olfativa Candy | Prada - comprar",
-          "description": "Compartilha notas de Caviar de Baunilha na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cd-inspiracao-olfativa-candy-prada"
-        },
-        {
-          "name": "King of the Party",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
-          "searchQuery": "Nuancielo King of the Party comprar",
-          "description": "Compartilha notas de Caviar de Baunilha na proposta oriental fougère doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-king-of-the-party"
         }
       ]
     }
@@ -6209,10 +4947,10 @@
           "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
-          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
+          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
           "searchQuery": "Azzaro The Most Wanted comprar",
           "description": "Compartilha notas de baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "azzaro-the-most-wanted"
+          "linkedPerfumeId": "azzaro-the-most-wanted-parfum"
         }
       ],
       "inspirados": [
@@ -6360,133 +5098,6 @@
           "searchQuery": "Thera Cosmeticos Artemis comprar",
           "description": "Compartilha notas de Toranja, Lavanda na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-artemis"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-invictus-victory",
-    "name": "Invictus Victory",
-    "brand": "Rabanne",
-    "line": "Invictus",
-    "imageUrl": "/images/perfumes/rabanne-invictus-victory.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Baunilha Âmbar",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta baunilha âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes baunilha e âmbar.",
-    "summary": "Invictus Victory, de Rabanne, apresenta construção baunilha âmbar voltada ao público masculino. Abre com Lavanda e Limão, evolui com Lavanda e Olibanum e firma base de Fava Tonka e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda",
-        "Limão",
-        "Pimenta"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Olibanum"
-      ],
-      "fundo": [
-        "Fava Tonka",
-        "Baunilha",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Invictus Victory (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 680 a R$ 870 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne Invictus Victory comprar",
-        "note": "Versão oficial EDP de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "239",
-          "brand": "Brand Collection",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 70 a R$ 120 (ref. BR)",
-          "searchQuery": "Brand Collection 239 comprar",
-          "description": "Compartilha notas de Lavanda, Fava Tonka, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brand-collection-239"
-        },
-        {
-          "name": "Man X",
-          "brand": "Halloween",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
-          "searchQuery": "Halloween Man X comprar",
-          "description": "Compartilha notas de Lavanda, Limão, Fava Tonka na proposta baunilha âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "halloween-man-x"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXIX (Prada L´Homme)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXIX (Prada L´Homme) comprar",
-          "description": "Compartilha notas de Lavanda, Fava Tonka, Baunilha na proposta baunilha doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
-        },
-        {
-          "name": "Sole Blanc",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala Sole Blanc comprar",
-          "description": "Compartilha notas de Pimenta, Âmbar na proposta âmbar baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-sole-blanc"
         }
       ]
     }
@@ -6857,132 +5468,6 @@
           "searchQuery": "Brian Peterson XLVII (Baccarat Rouge) comprar",
           "description": "Compartilha notas de Âmbar na proposta âmbar floral amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-xlvii-baccarat-rouge"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-invictus-victory-absolu-parfum-intense",
-    "name": "Invictus Victory Absolu Parfum Intense",
-    "brand": "Rabanne",
-    "line": "Invictus",
-    "imageUrl": "/images/perfumes/rabanne-invictus-victory-absolu-parfum-intense.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e âmbar.",
-    "summary": "Invictus Victory Absolu Parfum Intense, de Rabanne, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Pimenta Preta, evolui com Âmbar e Âmbar Cinzento e firma base de Sândalo e Olíbano.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "coco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pimenta Preta"
-      ],
-      "coracao": [
-        "Âmbar",
-        "Âmbar Cinzento",
-        "Notas Amadeiradas"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Olíbano",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Invictus Victory Absolu Parfum Intense (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne Invictus Victory Absolu Parfum Intense comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Malbec Magnetic",
-          "brand": "O Boticário",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (79%)",
-          "priceRange": "R$ 219 a R$ 249 (ref. BR)",
-          "searchQuery": "Malbec Magnetic O Boticario 100ml comprar",
-          "description": "Compartilha notas de Âmbar, Sândalo, Olíbano na proposta amadeirado frutal (Deo Colônia (10 a 12%)).",
-          "linkedPerfumeId": "malbec-magnetic"
-        },
-        {
-          "name": "Ornament Pour Homme",
-          "brand": "Afnan",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
-          "priceRange": "R$ 190 a R$ 340 (ref. BR)",
-          "searchQuery": "Afnan Ornament Pour Homme comprar",
-          "description": "Compartilha notas de Âmbar, Sândalo, Patchouli na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "afnan-ornament-pour-homme"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Ag47",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 144 a R$ 186 (ref. BR)",
-          "searchQuery": "Par Fun Ag47 comprar",
-          "description": "Compartilha notas de Âmbar, Notas Amadeiradas na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-ag47"
-        },
-        {
-          "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXIX - Inspiração Olfativa Prada L´Homme | Prada - comprar",
-          "description": "Compartilha notas de Pimenta Preta, Âmbar, Sândalo na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxxix-inspiracao-olfativa-prada-l-homme-prada"
         }
       ]
     }
@@ -7493,134 +5978,6 @@
     }
   },
   {
-    "id": "rabanne-lady-million-edp",
-    "name": "Lady Million Edp",
-    "brand": "Rabanne",
-    "line": "Lady",
-    "imageUrl": "/images/perfumes/rabanne-lady-million-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e âmbar.",
-    "summary": "Lady Million Edp, de Rabanne, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Neroli e limão, evolui com Jasmim árabe e flor de laranjeira e firma base de Patchouli e mel branco.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Neroli",
-        "limão",
-        "framboesa"
-      ],
-      "coracao": [
-        "Jasmim árabe",
-        "flor de laranjeira",
-        "gardênia"
-      ],
-      "fundo": [
-        "Patchouli",
-        "mel branco",
-        "âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Lady Million Edp (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 500 a R$ 630 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne Lady Million Edp comprar",
-        "note": "Versão oficial EDP de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Tabu",
-          "brand": "Dana",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
-          "searchQuery": "Dana Tabu comprar",
-          "description": "Compartilha notas de Jasmim árabe, Patchouli, âmbar na proposta amadeirado âmbar (EDC (3 a 6%)).",
-          "linkedPerfumeId": "dana-tabu"
-        },
-        {
-          "name": "Imperatriz",
-          "brand": "Nuancielo",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (82%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Imperatriz comprar",
-          "description": "Compartilha notas de Neroli, limão, framboesa na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-imperatriz"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Ventus Ela",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
-          "searchQuery": "Par Fun Ventus Ela comprar",
-          "description": "Compartilha notas de Patchouli na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-ventus-ela"
-        },
-        {
-          "name": "Unique Red",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 162 a R$ 207 (ref. BR)",
-          "searchQuery": "In The Box Unique Red comprar",
-          "description": "Compartilha notas de Jasmim árabe, âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "in-the-box-perfumes-unique-red"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-lady-million-fabulous",
     "name": "Lady Million Fabulous",
     "brand": "Rabanne",
@@ -7711,10 +6068,10 @@
           "name": "Al Oud Amethyst Lattafa",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
           "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
           "description": "Compartilha notas de Pimenta Rosa, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst"
         },
         {
           "name": "Daarej Femme Magnetic",
@@ -7837,7 +6194,7 @@
       "similares": [
         {
           "name": "Sienna Glow Barbour's",
-          "brand": "Barbours Beauty",
+          "brand": "Barbour's Beauty",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 60 a R$ 110 (ref. BR)",
           "searchQuery": "Barbours Beauty Sienna Glow Barbour's comprar",
@@ -7975,10 +6332,10 @@
           "name": "Palatine Parfums de Marly",
           "brand": "Parfums de Marly",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
-          "priceRange": "R$ 1.500 a R$ 1.950 (ref. BR)",
+          "priceRange": "R$ 1.520 a R$ 1.980 (ref. BR)",
           "searchQuery": "Parfums de Marly Palatine Parfums de Marly comprar",
           "description": "Compartilha notas de Pera, Lavanda, Baunilha na proposta amadeirado baunilha (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "parfums-de-marly-palatine-parfums-de-marly"
+          "linkedPerfumeId": "parfums-de-marly-palatine"
         }
       ],
       "inspirados": [
@@ -8120,10 +6477,10 @@
           "name": "Forbidden Sugar Emir Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
           "description": "Compartilha notas de Pêssego, Baunilha, Almíscar na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
+          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir"
         }
       ]
     }
@@ -8498,10 +6855,10 @@
           "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
           "description": "Compartilha notas de Mandarina, Jasmim, Flor de Laranjeira na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         }
       ]
     }
@@ -8729,10 +7086,10 @@
           "name": "Adventure |Sauvage parfum",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
           "searchQuery": "Sacratu Adventure |Sauvage parfum comprar",
           "description": "Compartilha notas de mandarina, baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-adventure-sauvage-parfum"
+          "linkedPerfumeId": "sacratu-adventure"
         }
       ],
       "inspirados": [
@@ -8883,128 +7240,6 @@
           "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
           "description": "Compartilha notas de Bergamota, Cedro, Sândalo na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-million-gold-elixir-parfum-intense",
-    "name": "Million Gold Elixir Parfum Intense",
-    "brand": "Rabanne",
-    "line": "Million",
-    "imageUrl": "/images/perfumes/rabanne-million-gold-elixir-parfum-intense.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
-    "summary": "Million Gold Elixir Parfum Intense, de Rabanne, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Mandarina Amarela, evolui com Sândalo e firma base de Baunilha\".",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina Amarela"
-      ],
-      "coracao": [
-        "Sândalo"
-      ],
-      "fundo": [
-        "Baunilha\""
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Million Gold Elixir Parfum Intense (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 450 a R$ 570 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne Million Gold Elixir Parfum Intense comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Adventure |Sauvage parfum",
-          "brand": "Sacratu",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-          "searchQuery": "Sacratu Adventure |Sauvage parfum comprar",
-          "description": "Compartilha notas de Mandarina Amarela, Sândalo, Baunilha\" na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-adventure-sauvage-parfum"
-        },
-        {
-          "name": "Atol",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-          "searchQuery": "Thera Cosméticos Atol comprar",
-          "description": "Compartilha notas de Mandarina Amarela, Sândalo, Baunilha\" na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-cosmeticos-atol"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Sucré Juteux - Coleção Match Of Senses - Parfum",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
-          "searchQuery": "In The Box Sucré Juteux - Coleção Match Of Senses - Parfum comprar",
-          "description": "Compartilha notas de Mandarina Amarela, Sândalo, Baunilha\" na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "in-the-box-perfumes-sucre-juteux-colecao-match-of-senses-parfum"
-        },
-        {
-          "name": "Liii",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson Liii comprar",
-          "description": "Compartilha notas de Mandarina Amarela, Sândalo, Baunilha\" na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-liii"
         }
       ]
     }
@@ -9500,10 +7735,10 @@
           "name": "Forbidden Sugar Emir Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
           "description": "Compartilha notas de Coco, Baunilha na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
+          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir"
         },
         {
           "name": "Golden Decade",
@@ -9602,10 +7837,10 @@
           "name": "Mango Kiss",
           "brand": "Stephane Humbert Lucas 777",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 1.550 a R$ 1.670 (ref. BR)",
+          "priceRange": "R$ 1.480 a R$ 1.850 (ref. BR)",
           "searchQuery": "Stephane Humbert Lucas 777 Mango Kiss comprar",
           "description": "Compartilha notas de Coco, Ylang Ylang, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "stephane-humbert-lucas-777-mango-kiss"
+          "linkedPerfumeId": "stephane-humbert-lucas-mango-kiss"
         },
         {
           "name": "Friction",
@@ -9724,10 +7959,10 @@
           "name": "Mango Kiss",
           "brand": "Stephane Humbert Lucas 777",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 1.550 a R$ 1.670 (ref. BR)",
+          "priceRange": "R$ 1.480 a R$ 1.850 (ref. BR)",
           "searchQuery": "Stephane Humbert Lucas 777 Mango Kiss comprar",
           "description": "Compartilha notas de Coco, Ylang Ylang, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "stephane-humbert-lucas-777-mango-kiss"
+          "linkedPerfumeId": "stephane-humbert-lucas-mango-kiss"
         },
         {
           "name": "Friction",
@@ -9982,7 +8217,7 @@
           "name": "Scandal Le Parfum",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Acorde doce-salgado mais intenso para frio",
-          "priceRange": "R$ 690 a R$ 860",
+          "priceRange": "R$ 690 a R$ 860 (ref. BR)",
           "searchQuery": "Scandal Le Parfum JPG comprar",
           "description": "Substitui o lado aquático-solar por caramelo salgado denso e baunilha negra.",
           "linkedPerfumeId": "scandal-le-parfum"
@@ -10002,7 +8237,7 @@
           "name": "Brazilian Crush Cheirosa '62",
           "brand": "Sol de Janeiro",
           "similarityLabel": "Leitura solar de caramelo salgado em body splash",
-          "priceRange": "R$ 169 a R$ 289",
+          "priceRange": "R$ 169 a R$ 289 (ref. BR)",
           "searchQuery": "Sol de Janeiro Cheirosa 62 Mist comprar",
           "description": "Explora caramelo salgado e baunilha cremosa com pistache em proposta descontraída.",
           "linkedPerfumeId": "cheirosa-62-sdj"
@@ -10517,7 +8752,7 @@
           "name": "CK IN2U Her Eau de Toilette",
           "brand": "Calvin Klein",
           "similarityLabel": "Alternativa acessível (74% afim)",
-          "priceRange": "R$ 240 a R$ 330",
+          "priceRange": "R$ 240 a R$ 330 (ref. BR)",
           "searchQuery": "Calvin Klein CK IN2U Her Eau de Toilette comprar",
           "description": "Compartilha notas de Bergamota da Calábria, Rosa, Âmbar Cinza na proposta oriental floral (EDT (8 a 14%)).",
           "linkedPerfumeId": "ck-in2u-her-edt"
@@ -10862,7 +9097,7 @@
           "name": "Biografia Clássico Feminino Desodorante Colônia",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade floral branco e frutado (92%)",
-          "priceRange": "R$ 155 a R$ 180",
+          "priceRange": "R$ 155 a R$ 180 (ref. BR)",
           "searchQuery": "Natura Biografia Classico Feminino Desodorante Colonia comprar",
           "description": "Compartilha notas de Jasmim Solar na proposta floral verde (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "natura-biografia-classico-feminino"
@@ -11540,136 +9775,6 @@
     }
   },
   {
-    "id": "rabanne-olympea-parfum",
-    "name": "Olympéa Parfum",
-    "brand": "Rabanne",
-    "line": "Olympéa",
-    "imageUrl": "/images/perfumes/rabanne-olympea-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França / Espanha",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral",
-    "perfumer": "Paul Guerlain, Anne Flipo",
-    "year": 2024,
-    "concentration": "Parfum / Le Parfum",
-    "concentrationShort": "Parfum (20 a 28%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Olympéa (Floral)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F2E6E1",
-    "bottleAccentHex": "#C69F8E",
-    "bottleMeaning": "Identidade visual da linha Olympéa com foco em acordes de floral branco e baunilha.",
-    "summary": "Olympéa Parfum de Rabanne (2024) combina perfil floral com destaques de sálvia esclareia, green accord, jasmim, flor de laranjeira.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Eventos",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 58,
-      "verao": 26,
-      "outono": 88,
-      "dia": 46,
-      "noite": 92
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 96
-      },
-      {
-        "name": "baunilha",
-        "pct": 96
-      },
-      {
-        "name": "âmbar",
-        "pct": 72
-      },
-      {
-        "name": "especiado",
-        "pct": 70
-      },
-      {
-        "name": "doce",
-        "pct": 58
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Sálvia Esclareia",
-        "Green Accord",
-        "Pimenta Rosa"
-      ],
-      "coracao": [
-        "Jasmim",
-        "Flor de Laranjeira",
-        "Rose Oil"
-      ],
-      "fundo": [
-        "Benjoim",
-        "Almíscar (Musk)",
-        "Baunilha"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Olympéa Parfum (50ml, 100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 460 a R$ 790 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Rabanne Olympea Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 28%) dentro da linha Olympéa de Rabanne."
-      },
-      "similares": [
-        {
-          "name": "Donna Born in Roma Intense",
-          "brand": "Valentino",
-          "similarityLabel": "Alta afinidade floral branco e baunilha (91%)",
-          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
-          "searchQuery": "Valentino Donna Born in Roma Intense comprar",
-          "description": "Compartilha notas de Jasmim, Benjoim, Baunilha na proposta oriental floral baunilha bourbon (EDP Intense (18 a 22%)).",
-          "linkedPerfumeId": "valentino-donna-bir-intense"
-        },
-        {
-          "name": "Good Girl Fantastic Pink",
-          "brand": "Carolina Herrera",
-          "similarityLabel": "Alta afinidade floral branco e baunilha (97%)",
-          "priceRange": "R$ 490 a R$ 820 (ref. BR)",
-          "searchQuery": "Carolina Herrera Good Girl Fantastic Pink comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Jasmim, Flor de Laranjeira na proposta oriental floral (EDP (15 a 20%)).",
-          "linkedPerfumeId": "carolina-herrera-good-girl-fantastic-pink"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Dhébora",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (90%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Dhebora comprar",
-          "description": "Compartilha notas de Jasmim, Flor de Laranjeira, Baunilha na proposta oriental floral gourmand (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-dhebora"
-        },
-        {
-          "name": "Go Girl",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (90%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Par Fun Go Girl comprar",
-          "description": "Compartilha notas de Jasmim, Flor de Laranjeira, Baunilha na proposta oriental floral gourmand (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-go-girl"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-olympea-solar",
     "name": "Olympéa Solar Eau de Parfum Intense",
     "brand": "Rabanne",
@@ -11926,131 +10031,6 @@
     }
   },
   {
-    "id": "rabanne-parfum-invictus-elixir",
-    "name": "Parfum Invictus Elixir",
-    "brand": "Rabanne",
-    "line": "Parfum",
-    "imageUrl": "/images/perfumes/rabanne-parfum-invictus-elixir.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
-    "summary": "Parfum Invictus Elixir, de Rabanne, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com realçada pelo toque picante e revigorante do Cardamomo, evolui com Um coração profundo e criando uma aura de mistério e firma base de o toque carnal da Baunilha de Madagascar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "realçada pelo toque picante",
-        "revigorante do Cardamomo"
-      ],
-      "coracao": [
-        "Um coração profundo",
-        "criando uma aura de mistério",
-        "força"
-      ],
-      "fundo": [
-        "o toque carnal da Baunilha de Madagascar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Parfum Invictus Elixir (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 790 a R$ 1.000 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne Parfum Invictus Elixir comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "The Most Wanted",
-          "brand": "Azzaro",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (80%)",
-          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
-          "searchQuery": "Azzaro The Most Wanted comprar",
-          "description": "Compartilha notas de o toque carnal da Baunilha de Madagascar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "azzaro-the-most-wanted"
-        },
-        {
-          "name": "Tag Uomo Rosso Anti-perspirant Roll On",
-          "brand": "Armaf",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
-          "searchQuery": "Armaf Tag Uomo Rosso Anti-perspirant Roll On comprar",
-          "description": "Compartilha notas de o toque carnal da Baunilha de Madagascar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-tag-uomo-rosso-anti-perspirant-roll-on"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "WESAL",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
-          "searchQuery": "Ohana Kameala WESAL comprar",
-          "description": "Compartilha notas de o toque carnal da Baunilha de Madagascar na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-wesal"
-        },
-        {
-          "name": "Sport Alura",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
-          "searchQuery": "Par Fun Sport Alura comprar",
-          "description": "Compartilha notas de o toque carnal da Baunilha de Madagascar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-sport-alura"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-parfum-invictus-victory-absolu",
     "name": "Parfum Invictus Victory Absolu",
     "brand": "Rabanne",
@@ -12168,260 +10148,6 @@
           "searchQuery": "Par Fun Ag47 comprar",
           "description": "Compartilha notas de Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-ag47"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-parfum-phantom-in-red-elixir",
-    "name": "Parfum Phantom In Red Elixir",
-    "brand": "Rabanne",
-    "line": "Parfum",
-    "imageUrl": "/images/perfumes/rabanne-parfum-phantom-in-red-elixir.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
-    "summary": "Parfum Phantom In Red Elixir, de Rabanne, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Manjericão, evolui com fundida com o mistério do Incenso e firma base de Um rastro viciante e carnal de Baunilha de Madagascar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Manjericão"
-      ],
-      "coracao": [
-        "fundida com o mistério do Incenso"
-      ],
-      "fundo": [
-        "Um rastro viciante",
-        "carnal de Baunilha de Madagascar",
-        "Patchouli",
-        "duradoura"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Parfum Phantom In Red Elixir (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 1.130 a R$ 1.440 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne Parfum Phantom In Red Elixir comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Club de Nuit Private Key To My Dreams",
-          "brand": "Armaf",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
-          "searchQuery": "Armaf Club de Nuit Private Key To My Dreams comprar",
-          "description": "Compartilha notas de carnal de Baunilha de Madagascar, Patchouli na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-private-key-to-my-dreams"
-        },
-        {
-          "name": "296",
-          "brand": "Brand Collection",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 70 a R$ 120 (ref. BR)",
-          "searchQuery": "Brand Collection 296 comprar",
-          "description": "Compartilha notas de carnal de Baunilha de Madagascar, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brand-collection-296"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXV (Chloe)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
-          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
-          "description": "Compartilha notas de carnal de Baunilha de Madagascar, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxv-chloe"
-        },
-        {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
-          "searchQuery": "In The Box Euphoria Sensuale - Coleção Match Of Senses - Parfum comprar",
-          "description": "Compartilha notas de carnal de Baunilha de Madagascar, Patchouli na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "in-the-box-perfumes-euphoria-sensuale-colecao-match-of-senses-parfum"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-phantom",
-    "name": "Phantom",
-    "brand": "Rabanne",
-    "line": "Phantom",
-    "imageUrl": "/images/perfumes/rabanne-phantom.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Anne Flipo",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
-    "summary": "Phantom, de Rabanne, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Lavanda e Limão Siciliano, evolui com Lavanda e Maçã e firma base de Baunilha e Lavanda.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "lavanda",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda",
-        "Limão Siciliano",
-        "Limão de Amalfi"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Maçã",
-        "Smoke",
-        "Earthy Notes"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Lavanda",
-        "Vetiver"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Phantom (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 400 a R$ 460 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Rabanne Phantom comprar",
-        "note": "Versão Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Touch",
-          "brand": "Fiorucci",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
-          "searchQuery": "Fiorucci Touch comprar",
-          "description": "Compartilha notas de Limão Siciliano, Maçã, Vetiver na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "fiorucci-touch"
-        },
-        {
-          "name": "Urban Hero Gold Edition",
-          "brand": "Jimmy Choo",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 360 a R$ 430 (ref. BR)",
-          "searchQuery": "Jimmy Choo Urban Hero Gold Edition comprar",
-          "description": "Compartilha notas de Lavanda na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "jimmy-choo-urban-hero-gold-edition"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Blu Fresh",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala Blu Fresh comprar",
-          "description": "Compartilha notas de Lavanda, Limão Siciliano, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-blu-fresh"
-        },
-        {
-          "name": "Alpha Blanche Eau de Parfum",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Nuancielo Alpha Blanche Eau de Parfum comprar",
-          "description": "Compartilha notas de Limão Siciliano, Baunilha, Vetiver na proposta cítrico cremoso baunilha limão (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-alpha-blanche"
         }
       ]
     }
@@ -12787,7 +10513,7 @@
           "name": "Lemon Vanilla & Wood",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (72%)",
-          "priceRange": "R$ 135 a R$ 175",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "In The Box Perfumes Lemon Vanilla & Wood comprar",
           "description": "Compartilha notas de Baunilha na proposta cítrico amadeirado cremoso (EDP (15 a 20%)).",
           "linkedPerfumeId": "itb-lemon-vanilla-wood"
@@ -13053,135 +10779,6 @@
     }
   },
   {
-    "id": "rabanne-phantom-in-red-elixir-paco-rabanne",
-    "name": "Phantom in Red Elixir Paco Rabanne",
-    "brand": "Rabanne",
-    "line": "Phantom",
-    "imageUrl": "/images/perfumes/rabanne-phantom-in-red-elixir-paco-rabanne.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Espanha",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Anne Flipo",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e âmbar.",
-    "summary": "Phantom in Red Elixir Paco Rabanne, de Rabanne, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Açafrão e Ameixa, evolui com Lavanda e Sálvia e firma base de Madeira de Âmbar e Benjoim.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Açafrão",
-        "Ameixa",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Sálvia",
-        "Flor de Laranjeira"
-      ],
-      "fundo": [
-        "Madeira de Âmbar",
-        "Benjoim",
-        "Oud",
-        "Tabaco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Phantom in Red Elixir Paco Rabanne (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 630 a R$ 830 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Rabanne Phantom in Red Elixir Paco Rabanne comprar",
-        "note": "Versão EDP de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Kuro",
-          "brand": "Ajmal",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
-          "searchQuery": "Ajmal Kuro comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Madeira de Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "ajmal-kuro"
-        },
-        {
-          "name": "Amber Oud Black Edition",
-          "brand": "Al Haramain",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
-          "searchQuery": "Al Haramain Amber Oud Black Edition comprar",
-          "description": "Compartilha notas de Lavanda, Flor de Laranjeira, Madeira de Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-amber-oud-black-edition"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "VIII (Fahrenheit)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Sálvia na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
-        },
-        {
-          "name": "Hills",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (91%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Nuancielo Hills comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Madeira de Âmbar, Tabaco na proposta amadeirado especiado (Deo Parfum (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-hills"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-phantom-in-red-elixir-parfum",
     "name": "Phantom In Red Elixir Parfum",
     "brand": "Rabanne",
@@ -13282,10 +10879,10 @@
           "name": "Myslf LAbsolu Parfum",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.450 a R$ 1.860 (ref. BR)",
+          "priceRange": "R$ 1.140 a R$ 1.450 (ref. BR)",
           "searchQuery": "Yves Saint Laurent Myslf LAbsolu Parfum comprar",
           "description": "Compartilha notas de Lavanda, Bergamota, Flor de Laranjeira na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "yves-saint-laurent-myslf-labsolu-parfum"
+          "linkedPerfumeId": "yves-saint-laurent-myslf-l-absolu-parfum"
         }
       ],
       "inspirados": [
@@ -13832,135 +11429,6 @@
     }
   },
   {
-    "id": "rabanne-phantom-paco-rabanne",
-    "name": "Phantom Paco Rabanne",
-    "brand": "Rabanne",
-    "line": "Phantom",
-    "imageUrl": "/images/perfumes/rabanne-phantom-paco-rabanne.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Espanha",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Anne Flipo",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
-    "summary": "Phantom Paco Rabanne, de Rabanne, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Lavanda e Limão Siciliano, evolui com Lavanda e Maçã e firma base de Baunilha e Lavanda.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "lavanda",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda",
-        "Limão Siciliano",
-        "Limão de Amalfi"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Maçã",
-        "Smoke",
-        "Earthy Notes"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Lavanda",
-        "Vetiver"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Phantom Paco Rabanne (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 500 a R$ 660 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Rabanne Phantom Paco Rabanne comprar",
-        "note": "Versão EDT de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Touch",
-          "brand": "Fiorucci",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
-          "searchQuery": "Fiorucci Touch comprar",
-          "description": "Compartilha notas de Limão Siciliano, Maçã, Vetiver na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "fiorucci-touch"
-        },
-        {
-          "name": "Eau de Lacoste Blanc Eau Fraiche",
-          "brand": "Lacoste",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (79%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
-          "searchQuery": "Lacoste Eau de Lacoste Blanc Eau Fraiche comprar",
-          "description": "Compartilha notas de Lavanda, Limão Siciliano, Maçã na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "lacoste-eau-de-lacoste-blanc-eau-fraiche"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Blu Fresh",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala Blu Fresh comprar",
-          "description": "Compartilha notas de Lavanda, Limão Siciliano, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-blu-fresh"
-        },
-        {
-          "name": "Alpha Blanche Eau de Parfum",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Nuancielo Alpha Blanche Eau de Parfum comprar",
-          "description": "Compartilha notas de Limão Siciliano, Baunilha, Vetiver na proposta cítrico cremoso baunilha limão (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-alpha-blanche"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-phantom-parfum",
     "name": "Phantom Parfum",
     "brand": "Rabanne",
@@ -14063,7 +11531,7 @@
           "name": "Jobs Intense",
           "brand": "LAB 8",
           "similarityLabel": "Proposta baunilha e aromático semelhante (77%)",
-          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
           "searchQuery": "LAB 8 Jobs Intense Eau de Parfum comprar",
           "description": "Compartilha notas de Cardamomo, Bergamota, Lavanda na proposta amadeirado especiado (EDP (15 a 20%)).",
           "linkedPerfumeId": "lab8-jobs-intense"
@@ -14328,10 +11796,10 @@
           "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (79%)",
-          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
+          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
           "searchQuery": "Azzaro The Most Wanted comprar",
           "description": "Compartilha notas de são: Gengibre, são: Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "azzaro-the-most-wanted"
+          "linkedPerfumeId": "azzaro-the-most-wanted-parfum"
         }
       ],
       "inspirados": [
@@ -14481,130 +11949,6 @@
     }
   },
   {
-    "id": "rabanne-pure-xs-night-paco-rabanne",
-    "name": "Pure XS Night Paco Rabanne",
-    "brand": "Rabanne",
-    "line": "Pure",
-    "imageUrl": "/images/perfumes/rabanne-pure-xs-night-paco-rabanne.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Espanha",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Baunilha Âmbar",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta baunilha âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes baunilha e âmbar.",
-    "summary": "Pure XS Night Paco Rabanne, de Rabanne, apresenta construção baunilha âmbar voltada ao público masculino. Abre com Gengibre e Canela, evolui com Baunilha e Caramelo e firma base de Caramelo e Cacau.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Gengibre",
-        "Canela",
-        "Baunilha"
-      ],
-      "coracao": [
-        "Baunilha",
-        "Caramelo",
-        "Cacau"
-      ],
-      "fundo": [
-        "Caramelo",
-        "Cacau",
-        "Mirra"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Pure XS Night Paco Rabanne (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 720 a R$ 950 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Rabanne Pure XS Night Paco Rabanne comprar",
-        "note": "Versão EDP de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Instant Crush",
-          "brand": "Mancera",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 890 a R$ 1.190 (ref. BR)",
-          "searchQuery": "Mancera Instant Crush comprar",
-          "description": "Compartilha notas de Gengibre, Baunilha na proposta oriental floral açafrão baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mancera-instant-crush"
-        },
-        {
-          "name": "VIVA LA JUICY GOLD COUTURE",
-          "brand": "Juicy Couture",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (89%)",
-          "priceRange": "R$ 370 a R$ 490 (ref. BR)",
-          "searchQuery": "Juicy Couture VIVA LA JUICY GOLD COUTURE comprar",
-          "description": "Compartilha notas de Baunilha, Caramelo na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "juicy-couture-viva-la-juicy-gold-couture"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Intense Night",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (96%)",
-          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
-          "searchQuery": "Azza Parfums Intense Night comprar",
-          "description": "Compartilha notas de Canela, Baunilha na proposta oriental baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-intense-night"
-        },
-        {
-          "name": "Coliseu",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 139 a R$ 175 (ref. BR)",
-          "searchQuery": "Sacratu Coliseu comprar",
-          "description": "Compartilha notas de Canela, Baunilha na proposta oriental baunilha especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-coliseu"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-rose",
     "name": "Rosé",
     "brand": "Rabanne",
@@ -14688,7 +12032,7 @@
       "similares": [
         {
           "name": "& Co Rose Gold",
-          "brand": "Tiffany",
+          "brand": "Tiffany & Co.",
           "similarityLabel": "Proposta cítrico e especiado semelhante (84%)",
           "priceRange": "R$ 700 a R$ 890 (ref. BR)",
           "searchQuery": "Tiffany & Co Rose Gold comprar",
@@ -15462,10 +12806,10 @@
           "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
           "description": "Compartilha notas de Sândalo, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         },
         {
           "name": "Erol",

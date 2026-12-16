@@ -86,7 +86,7 @@
           "name": "VF Virginia Fonseca",
           "brand": "WePink",
           "similarityLabel": "Tuberosa intensa noturna na perfumaria nacional",
-          "priceRange": "R$ 119 a R$ 199",
+          "priceRange": "R$ 119 a R$ 199 (ref. BR)",
           "searchQuery": "WePink VF Virginia Fonseca comprar",
           "description": "Substitui o anis especiado por pera e patchouli mantendo o protagonismo da tuberosa.",
           "linkedPerfumeId": "vf-virginia-fonseca"
@@ -106,132 +106,10 @@
           "name": "Far Away",
           "brand": "Avon",
           "similarityLabel": "Outro clássico nacional de baunilha e flores marcantes",
-          "priceRange": "R$ 69 a R$ 99",
+          "priceRange": "R$ 75 a R$ 110 (ref. BR)",
           "searchQuery": "Avon Far Away 50ml comprar",
           "description": "Igualmente nostálgico e duradouro, com coco, jasmim e baunilha cremosa.",
           "linkedPerfumeId": "far-away-avon"
-        }
-      ]
-    }
-  },
-  {
-    "id": "agua-de-cheiro-agua-de-cheiro-tenerife",
-    "name": "Água de Cheiro Tenerife",
-    "brand": "Água de Cheiro",
-    "line": "Água",
-    "imageUrl": "/images/perfumes/agua-de-cheiro-agua-de-cheiro-tenerife.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Aromático Floral branco",
-    "perfumer": "Equipe de Perfumaria Água de Cheiro",
-    "concentration": "Deo Colônia",
-    "concentrationShort": "Deo Colônia (5 a 12%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco contemporâneo da perfumaria nacional com linhas equilibradas",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#9E8468",
-    "bottleAccentHex": "#C7AF91",
-    "bottleMeaning": "Identidade visual da linha Água de Cheiro harmonizada aos acordes aromático e floral branco.",
-    "summary": "Água de Cheiro Tenerife, de Água de Cheiro, é uma fragrância aromático floral branco de perfil masculino criada para o mercado brasileiro. Sua evolução abre com Limão e Bergamota, revela um coração marcado por Lavanda e Jasmim e assenta sobre uma base confortável de Âmbar e Cedro.",
-    "occasions": [
-      "Dia a dia",
-      "Trabalho",
-      "Primavera",
-      "Verão"
-    ],
-    "climateStats": {
-      "inverno": 52,
-      "primavera": 88,
-      "verao": 94,
-      "outono": 80,
-      "dia": 92,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "aromático",
-        "pct": 96
-      },
-      {
-        "name": "floral branco",
-        "pct": 85
-      },
-      {
-        "name": "amadeirado",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Limão",
-        "Bergamota",
-        "Laranja",
-        "Alecrim"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Jasmim",
-        "Neroli",
-        "Coentro"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Cedro",
-        "Sândalo",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Água de Cheiro Água de Cheiro Tenerife (100ml)",
-        "brand": "Água de Cheiro",
-        "priceRange": "R$ 110 a R$ 135 (ref. BR)",
-        "stores": "Loja oficial Água de Cheiro e consultores autorizados no Brasil",
-        "searchQuery": "Água de Cheiro Água de Cheiro Tenerife comprar",
-        "note": "Versão oficial Deo Colônia (5 a 12%) da perfumaria nacional Água de Cheiro."
-      },
-      "similares": [
-        {
-          "name": "Mogno Salt Breeze",
-          "brand": "Mahogany",
-          "similarityLabel": "Proposta aromático e floral branco semelhante (85%)",
-          "priceRange": "R$ 200 a R$ 245 (ref. BR)",
-          "searchQuery": "Mahogany Mogno Salt Breeze comprar",
-          "description": "Compartilha notas de Limão, Bergamota, Jasmim na proposta aromático floral branco (EDT (8 a 15%)).",
-          "linkedPerfumeId": "mahogany-mogno-salt-breeze"
-        },
-        {
-          "name": "Água de Colônia Lavanda Granado",
-          "brand": "Granado",
-          "similarityLabel": "Proposta aromático e amadeirado semelhante (80%)",
-          "priceRange": "R$ 135 a R$ 165",
-          "searchQuery": "Granado Agua de Colonia Lavanda Granado comprar",
-          "description": "Compartilha notas de Bergamota, Alecrim, Lavanda na proposta aromático lavanda (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "granado-eau-cologne-lavanda"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "300 Km/h Pulse",
-          "brand": "Avon",
-          "similarityLabel": "Alternativa acessível (80% afim)",
-          "priceRange": "R$ 59 a R$ 89 (ref. BR)",
-          "searchQuery": "Avon 300 Km h Pulse 100ml comprar",
-          "description": "Compartilha notas de Limão, Lavanda, Sândalo na proposta aromático herbal (Deo Colônia (6 a 10%)).",
-          "linkedPerfumeId": "avon-300-kmh-pulse"
         }
       ]
     }
@@ -667,10 +545,10 @@
           "name": "Neroli Portofino",
           "brand": "Tom Ford",
           "similarityLabel": "Proposta âmbar e cítrico semelhante (83%)",
-          "priceRange": "R$ 1.370 a R$ 1.780 (ref. BR)",
+          "priceRange": "R$ 1.990 a R$ 2.650 (ref. BR)",
           "searchQuery": "Tom Ford Neroli Portofino comprar",
           "description": "Compartilha notas de Laranja, Jasmim, Âmbar na proposta âmbar cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "tom-ford-neroli-portofino"
+          "linkedPerfumeId": "tf-neroli-portofino-edp"
         },
         {
           "name": "Lira Casamorati",
@@ -1728,10 +1606,10 @@
           "name": "724",
           "brand": "Maison Francis Kurkdjian",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (85%)",
-          "priceRange": "R$ 1.450 a R$ 1.510 (ref. BR)",
+          "priceRange": "R$ 1.450 a R$ 1.850 (ref. BR)",
           "searchQuery": "Maison Francis Kurkdjian 724 comprar",
           "description": "Compartilha notas de Sândalo, Bergamota na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-francis-kurkdjian-724"
+          "linkedPerfumeId": "mfk-724-edp"
         }
       ],
       "inspirados": [
@@ -1943,7 +1821,7 @@
       "similares": [
         {
           "name": "Rosso Rubino",
-          "brand": "Giardini Di Toscana",
+          "brand": "Giardini di Toscana",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
           "priceRange": "R$ 980 a R$ 1.270 (ref. BR)",
           "searchQuery": "Giardini Di Toscana Rosso Rubino comprar",
@@ -2188,7 +2066,7 @@
           "name": "Raiz Eau de Parfum",
           "brand": "Phebo",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (74%)",
-          "priceRange": "R$ 260 a R$ 310",
+          "priceRange": "R$ 260 a R$ 310 (ref. BR)",
           "searchQuery": "Phebo Raiz Eau de Parfum comprar",
           "description": "Compartilha notas de Pimenta Preta, Cedro na proposta amadeirado terroso (EDP (15 a 20%)).",
           "linkedPerfumeId": "phebo-raiz-edp"
@@ -2203,128 +2081,6 @@
           "searchQuery": "Avon Musk Metropolitano 75ml comprar",
           "description": "Compartilha notas de Cedro na proposta amadeirado verde aromático (Deo Colônia (6 a 10%)).",
           "linkedPerfumeId": "avon-musk-metropolitano"
-        }
-      ]
-    }
-  },
-  {
-    "id": "agua-de-cheiro-saver-royal-reserve-deo-colonia",
-    "name": "Saver Royal Reserve Deo Colônia",
-    "brand": "Água de Cheiro",
-    "line": "Água de Cheiro",
-    "imageUrl": "/images/perfumes/agua-de-cheiro-saver-royal-reserve-deo-colonia.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Água de Cheiro",
-    "concentration": "Deo Colônia",
-    "concentrationShort": "Deo Colônia (8 a 12%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Água de Cheiro alinhado ao perfil amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação nacional Água de Cheiro centrada nos acordes amadeirado e âmbar.",
-    "summary": "Saver Royal Reserve Deo Colônia, da Água de Cheiro, apresenta perfil amadeirado âmbar voltado ao público compartilhável. Abre com Limão e Bergamota, evolui com Lavanda e Jasmim e firma base de Âmbar e Cedro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Limão",
-        "Bergamota",
-        "Laranja",
-        "Alecrim Corpo: Lavanda"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Jasmim",
-        "Neroli",
-        "Coentro Fundo: Âmbar"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Cedro",
-        "Sândalo",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Água de Cheiro Saver Royal Reserve Deo Colônia (100ml)",
-        "brand": "Água de Cheiro",
-        "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-        "stores": "Lojas e e-commerce oficial Água de Cheiro no Brasil",
-        "searchQuery": "Água de Cheiro Saver Royal Reserve Deo Colônia comprar",
-        "note": "Fragrância nacional Deo Colônia produzida pela casa Água de Cheiro."
-      },
-      "similares": [
-        {
-          "name": "Caos",
-          "brand": "Sapientiae Niche",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 320 a R$ 480 (ref. BR)",
-          "searchQuery": "Sapientiae Niche Caos comprar",
-          "description": "Compartilha notas de Bergamota, Laranja, Cedro na proposta amadeirado âmbar (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "sapientiae-niche-caos"
-        },
-        {
-          "name": "Homme II",
-          "brand": "Kajal",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
-          "searchQuery": "Kajal Homme II comprar",
-          "description": "Compartilha notas de Limão, Bergamota, Alecrim Corpo: Lavanda na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "kajal-homme-ii"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Perfume Nº LVIII",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
-          "description": "Compartilha notas de Limão, Bergamota, Alecrim Corpo: Lavanda na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
         }
       ]
     }
@@ -3467,7 +3223,7 @@
           "name": "Terrapeutics Menta e Alecrim",
           "brand": "Granado",
           "similarityLabel": "Mesmo conceito de banho tomado e conforto diário",
-          "priceRange": "R$ 95 a R$ 118",
+          "priceRange": "R$ 95 a R$ 118 (ref. BR)",
           "searchQuery": "Granado Terrapeutics Menta e Alecrim",
           "description": "Mais verde de menta e alecrim, igualmente refrescante em temperaturas altas.",
           "linkedPerfumeId": "granado-menta-alecrim"
@@ -3476,7 +3232,7 @@
           "name": "Giovanna Baby Classic",
           "brand": "Giovanna Baby",
           "similarityLabel": "Lavanda clássica reconfortante brasileira",
-          "priceRange": "R$ 49 a R$ 79",
+          "priceRange": "R$ 55 a R$ 89 (ref. BR)",
           "searchQuery": "Giovanna Baby Classic Colonia 100ml",
           "description": "Direciona a lavanda para um fundo floral atalcado rosado super suave.",
           "linkedPerfumeId": "giovanna-baby-classic"
@@ -3487,7 +3243,7 @@
           "name": "CK One",
           "brand": "Calvin Klein",
           "similarityLabel": "Alternativa cítrica compartilhável limpa",
-          "priceRange": "R$ 250 a R$ 390",
+          "priceRange": "R$ 250 a R$ 390 (ref. BR)",
           "searchQuery": "Calvin Klein CK One 100ml",
           "description": "Troca o protagonismo da lavanda por chá verde e frutas cítricas modernas.",
           "linkedPerfumeId": "ck-one"

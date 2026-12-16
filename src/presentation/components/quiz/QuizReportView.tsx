@@ -6,6 +6,7 @@ import type {
   ScoredPerfumeRecommendation,
 } from '../../../domain/entities/Quiz';
 import { PRICE_TIER_LABELS } from '../../../domain/services/OlfactoryQuizEngine';
+import { resolvePerfumeOwnPriceRange } from '../../../domain/services/perfumePriceUtils';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
 import {
@@ -322,7 +323,7 @@ export function QuizReportView({
                               {item.matchPercent}% compatível
                             </p>
                             <p className="text-[11px] text-slate">
-                              {item.perfume.buyingGuide.original.priceRange}
+                              {resolvePerfumeOwnPriceRange(item.perfume)}
                             </p>
                           </div>
                         </div>
@@ -491,7 +492,7 @@ function RecommendationCard({
               {rec.perfume.concentrationShort}
             </span>
             <span className="px-2 py-0.5 rounded-md bg-sand font-semibold text-gold-ink">
-              {tierMeta.label}: {rec.perfume.buyingGuide.original.priceRange}
+              {tierMeta.label}: {resolvePerfumeOwnPriceRange(rec.perfume)}
             </span>
           </div>
 

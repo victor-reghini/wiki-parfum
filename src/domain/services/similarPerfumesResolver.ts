@@ -4,6 +4,12 @@ import type {
   Perfume,
 } from '../entities/Perfume';
 import { normalizeNoteText } from './noteFilterUtils';
+import {
+  isSameBrandName,
+  resolvePerfumeOwnPriceRange,
+} from './perfumePriceUtils';
+
+export { resolvePerfumeOwnPriceRange };
 
 const NOTE_CANONICAL_RULES: readonly [RegExp, string][] = [
   [/\bbergamot/, 'bergamota'],
@@ -263,7 +269,7 @@ function formatRecommendation(match: CandidateMatch): AlternativeRecommendation 
     name: candidate.name,
     brand: candidate.brand,
     similarityLabel,
-    priceRange: candidate.buyingGuide.original.priceRange,
+    priceRange: resolvePerfumeOwnPriceRange(candidate),
     searchQuery: candidate.buyingGuide.original.searchQuery,
     description,
     linkedPerfumeId: candidate.id,
@@ -305,45 +311,19 @@ function buildSearchQuery(brand: string, name: string): string {
 
 function resolveOwnPriceInfo(
   perfume: Perfume,
-  knownInspiredPriceById: ReadonlyMap<string, string>,
 ): { readonly priceRange: string; readonly midpoint: number; readonly searchQuery: string } {
   const original = perfume.buyingGuide.original;
+  const priceRange = resolvePerfumeOwnPriceRange(perfume);
   const originalPointsToExternalRef =
     perfume.category === 'Inspirado' &&
     !isSameBrandName(original.brand, perfume.brand);
 
-  if (!originalPointsToExternalRef) {
-    return {
-      priceRange: original.priceRange,
-      midpoint: parseMidpointPriceBrl(original.priceRange),
-      searchQuery: original.searchQuery,
-    };
-  }
-
-  const knownRange = knownInspiredPriceById.get(perfume.id);
-  if (knownRange) {
-    return {
-      priceRange: knownRange,
-      midpoint: parseMidpointPriceBrl(knownRange),
-      searchQuery: buildSearchQuery(perfume.brand, perfume.name),
-    };
-  }
-
-  const notePriceMatch = original.note.match(/R\$\s*\d+(?:\.\d{3})*(?:\s*a\s*R\$\s*\d+(?:\.\d{3})*)?/i);
-  if (notePriceMatch) {
-    return {
-      priceRange: `${notePriceMatch[0]} (ref. BR)`,
-      midpoint: parseMidpointPriceBrl(notePriceMatch[0]),
-      searchQuery: buildSearchQuery(perfume.brand, perfume.name),
-    };
-  }
-
-  const fallbackRange =
-    perfume.origin === 'Nacional' ? 'R$ 135 a R$ 185 (ref. BR)' : 'R$ 190 a R$ 280 (ref. BR)';
   return {
-    priceRange: fallbackRange,
-    midpoint: parseMidpointPriceBrl(fallbackRange),
-    searchQuery: buildSearchQuery(perfume.brand, perfume.name),
+    priceRange,
+    midpoint: parseMidpointPriceBrl(priceRange),
+    searchQuery: originalPointsToExternalRef
+      ? buildSearchQuery(perfume.brand, perfume.name)
+      : original.searchQuery,
   };
 }
 
@@ -378,12 +358,6 @@ function formatInspiredRecommendation(
     description,
     linkedPerfumeId: candidate.id,
   };
-}
-
-function isSameBrandName(brandA: string, brandB: string): boolean {
-  const a = normalizeNoteText(brandA);
-  const b = normalizeNoteText(brandB);
-  return Boolean(a && b && (a === b || a.includes(b) || b.includes(a)));
 }
 
 function stripBottleDescriptors(brand: string, name: string): string {
@@ -472,9 +446,19 @@ export function enrichCatalogWithSimilares(
       if (isSelfReferencingSimilar(source, sim)) continue;
 
       const resolved = resolveLinkedPerfume(source, sim, perfumes, byId);
-      const nextSim: AlternativeRecommendation = resolved
-        ? { ...sim, linkedPerfumeId: resolved.id }
-        : sim;
+      const syncedPrice = resolved ? resolvePerfumeOwnPriceRange(resolved) : sim.priceRange;
+      const nextSim: AlternativeRecommendation =
+        resolved &&
+        (sim.linkedPerfumeId !== resolved.id ||
+          sim.brand !== resolved.brand ||
+          sim.priceRange !== syncedPrice)
+          ? {
+              ...sim,
+              linkedPerfumeId: resolved.id,
+              brand: resolved.brand,
+              priceRange: syncedPrice,
+            }
+          : sim;
 
       const dedupeKey = nextSim.linkedPerfumeId
         ? `id:${nextSim.linkedPerfumeId}`
@@ -639,9 +623,19 @@ function cleanRecommendationsList(
     if (isSelfReferencingSimilar(source, item)) continue;
 
     const resolved = resolveLinkedPerfume(source, item, perfumes, byId);
-    const nextItem: AlternativeRecommendation = resolved
-      ? { ...item, linkedPerfumeId: resolved.id }
-      : item;
+    const syncedPrice = resolved ? resolvePerfumeOwnPriceRange(resolved) : item.priceRange;
+    const nextItem: AlternativeRecommendation =
+      resolved &&
+      (item.linkedPerfumeId !== resolved.id ||
+        item.brand !== resolved.brand ||
+        item.priceRange !== syncedPrice)
+        ? {
+            ...item,
+            linkedPerfumeId: resolved.id,
+            brand: resolved.brand,
+            priceRange: syncedPrice,
+          }
+        : item;
 
     if (nextItem.linkedPerfumeId && excludedIds?.has(nextItem.linkedPerfumeId)) {
       continue;
@@ -667,14 +661,6 @@ export function enrichCatalogRecommendations(
   const minInspirados = options.minInspirados ?? 1;
 
   const withSimilares = enrichCatalogWithSimilares(perfumes, minSimilares);
-  const knownInspiredPriceById = new Map<string, string>();
-  for (const source of withSimilares) {
-    for (const insp of source.buyingGuide.inspirados) {
-      if (insp.linkedPerfumeId && insp.priceRange && !knownInspiredPriceById.has(insp.linkedPerfumeId)) {
-        knownInspiredPriceById.set(insp.linkedPerfumeId, insp.priceRange);
-      }
-    }
-  }
 
   const byId = new Map<string, Perfume>();
   const featuresById = new Map<string, PerfumeFeatures>();
@@ -686,7 +672,7 @@ export function enrichCatalogRecommendations(
   for (const perfume of withSimilares) {
     byId.set(perfume.id, perfume);
     featuresById.set(perfume.id, extractFeatures(perfume));
-    ownPriceById.set(perfume.id, resolveOwnPriceInfo(perfume, knownInspiredPriceById));
+    ownPriceById.set(perfume.id, resolveOwnPriceInfo(perfume));
   }
 
   const directInspiredByOriginalId = new Map<string, Perfume[]>();
@@ -893,6 +879,12 @@ export function ensureCatalogRecommendations(
 ): readonly Perfume[] {
   const minSimilares = options.minSimilares ?? 2;
   const minInspirados = options.minInspirados ?? 1;
+  const byId = new Map<string, Perfume>();
+  const expectedPriceById = new Map<string, string>();
+  for (const perfume of perfumes) {
+    byId.set(perfume.id, perfume);
+    expectedPriceById.set(perfume.id, resolvePerfumeOwnPriceRange(perfume));
+  }
 
   const alreadyComplete = perfumes.every((perfume) => {
     if (
@@ -905,12 +897,30 @@ export function ensureCatalogRecommendations(
     const similarIds = new Set<string>();
     for (const sim of perfume.buyingGuide.similares) {
       if (sim.linkedPerfumeId === perfume.id) return false;
-      if (sim.linkedPerfumeId) similarIds.add(sim.linkedPerfumeId);
+      if (sim.linkedPerfumeId) {
+        const linked = byId.get(sim.linkedPerfumeId);
+        if (
+          linked &&
+          (sim.priceRange !== expectedPriceById.get(linked.id) || sim.brand !== linked.brand)
+        ) {
+          return false;
+        }
+        similarIds.add(sim.linkedPerfumeId);
+      }
     }
 
     for (const insp of perfume.buyingGuide.inspirados) {
       if (insp.linkedPerfumeId === perfume.id) return false;
-      if (insp.linkedPerfumeId && similarIds.has(insp.linkedPerfumeId)) return false;
+      if (insp.linkedPerfumeId) {
+        if (similarIds.has(insp.linkedPerfumeId)) return false;
+        const linked = byId.get(insp.linkedPerfumeId);
+        if (
+          linked &&
+          (insp.priceRange !== expectedPriceById.get(linked.id) || insp.brand !== linked.brand)
+        ) {
+          return false;
+        }
+      }
     }
 
     return true;

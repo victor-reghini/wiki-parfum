@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import type { Perfume } from '../../../domain/entities/Perfume';
+import { resolvePerfumeOwnPriceRange } from '../../../domain/services/perfumePriceUtils';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
 import { CloseIcon } from '../icons/AtelierIcons';
@@ -163,7 +164,7 @@ export function ComparisonModal({
                       <div className="flex justify-between gap-2">
                         <dt className="text-slate">Referência</dt>
                         <dd className="font-semibold text-charcoal text-right">
-                          {perfume.buyingGuide.original.priceRange}
+                          {resolvePerfumeOwnPriceRange(perfume)}
                         </dd>
                       </div>
                     </dl>

@@ -18,6 +18,7 @@ import type {
   ScoredPerfumeRecommendation,
 } from '../entities/Quiz';
 import type { AccordFilter, ICompatibilityScorer } from './CompatibilityScorer';
+import { resolvePerfumeOwnPriceRange } from './perfumePriceUtils';
 
 export interface RestrictionMeta {
   readonly id: AllergyRestrictionId;
@@ -665,8 +666,9 @@ export class DefaultOlfactoryQuizEngine implements IOlfactoryQuizEngine {
       .map((perfume) => {
         const base = this.scorer.score(perfume, params.accordFilters).score;
         const total = clamp(Math.round(base * 0.86 + params.contextBonus(perfume)), 35, 99);
-        const minPriceBrl = extractMinPriceBrl(perfume.buyingGuide.original.priceRange);
-        const priceTier = classifyPriceTier(perfume.buyingGuide.original.priceRange);
+        const ownPriceRange = resolvePerfumeOwnPriceRange(perfume);
+        const minPriceBrl = extractMinPriceBrl(ownPriceRange);
+        const priceTier = classifyPriceTier(ownPriceRange);
 
         return {
           perfume,
@@ -703,7 +705,7 @@ export class DefaultOlfactoryQuizEngine implements IOlfactoryQuizEngine {
       const tierKeys: readonly PriceTierKey[] = ['acessivel', 'intermediario', 'importado'];
       for (const tier of tierKeys) {
         const tierCandidates = usablePool.filter(
-          (p) => classifyPriceTier(p.buyingGuide.original.priceRange) === tier,
+          (p) => classifyPriceTier(resolvePerfumeOwnPriceRange(p)) === tier,
         );
         const strictOccasionCandidates = tierCandidates.filter((p) => spec.matchPerfume(p) >= 20);
         const finalCandidates =
@@ -720,7 +722,7 @@ export class DefaultOlfactoryQuizEngine implements IOlfactoryQuizEngine {
               perfume,
               matchPercent: score,
               priceTier: tier,
-              minPriceBrl: extractMinPriceBrl(perfume.buyingGuide.original.priceRange),
+              minPriceBrl: extractMinPriceBrl(resolvePerfumeOwnPriceRange(perfume)),
               reason: `Destaque da faixa ${PRICE_TIER_LABELS[tier].label.toLowerCase()} para ${spec.label.toLowerCase()}.`,
             };
           })

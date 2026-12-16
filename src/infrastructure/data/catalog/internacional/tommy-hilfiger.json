@@ -241,130 +241,6 @@
     }
   },
   {
-    "id": "tommy-hilfiger-girl",
-    "name": "Girl",
-    "brand": "Tommy Hilfiger",
-    "line": "Girl",
-    "imageUrl": "/images/perfumes/tommy-hilfiger-girl.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Tommy Hilfiger",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Tommy Hilfiger alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Tommy Hilfiger centrada nos acordes amadeirado e cítrico.",
-    "summary": "Girl, de Tommy Hilfiger, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Camélia e Groselha Preta, evolui com Lírio e Hortelã e firma base de Magnólia e Jasmim.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Camélia",
-        "Groselha Preta",
-        "Tangerina",
-        "Maçã"
-      ],
-      "coracao": [
-        "Lírio",
-        "Hortelã",
-        "Toranja",
-        "Limão",
-        "Rosa",
-        "Violeta"
-      ],
-      "fundo": [
-        "Magnólia",
-        "Jasmim",
-        "Cedro",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Tommy Hilfiger Girl (100ml)",
-        "brand": "Tommy Hilfiger",
-        "priceRange": "R$ 180 a R$ 230 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Tommy Hilfiger Girl comprar",
-        "note": "Versão oficial EDT de Tommy Hilfiger comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Absinto Elixir Feminino",
-          "brand": "Água de Cheiro",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-          "searchQuery": "Água de Cheiro Absinto Elixir Feminino comprar",
-          "description": "Compartilha notas de Tangerina, Jasmim, Sândalo na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "agua-de-cheiro-absinto-elixir-feminino"
-        },
-        {
-          "name": "Delicious",
-          "brand": "Gale Hayman",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
-          "priceRange": "R$ 210 a R$ 270 (ref. BR)",
-          "searchQuery": "Gale Hayman Delicious comprar",
-          "description": "Compartilha notas de Tangerina, Rosa, Jasmim na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "gale-hayman-delicious"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
-          "description": "Compartilha notas de Groselha Preta, Tangerina, Lírio na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
-        }
-      ]
-    }
-  },
-  {
     "id": "tommy-hilfiger-hilfiger-est-1985",
     "name": "Hilfiger Est. 1985",
     "brand": "Tommy Hilfiger",
@@ -834,10 +710,10 @@
           "name": "UDV Flash",
           "brand": "Ulric de Varens",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 110 a R$ 160 (ref. BR)",
+          "priceRange": "R$ 80 a R$ 130 (ref. BR)",
           "searchQuery": "Ulric de Varens UDV Flash comprar",
           "description": "Compartilha notas de Jasmim, Gardênia, Lótus na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "ulric-de-varens-udv-flash"
+          "linkedPerfumeId": "ulric-de-varens-udv-flash-edt"
         },
         {
           "name": "Al Daiem",
@@ -1344,10 +1220,10 @@
           "name": "Adventure |Sauvage parfum",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
           "searchQuery": "Sacratu Adventure |Sauvage parfum comprar",
           "description": "Compartilha notas de Elemi, Bergamota, Camurça de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-adventure-sauvage-parfum"
+          "linkedPerfumeId": "sacratu-adventure"
         },
         {
           "name": "Symphony Saz",
@@ -1506,7 +1382,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
           "description": "Compartilha notas de Laranja Amarga, Cedro na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         }
       ]
     }
@@ -1724,10 +1600,10 @@
           "name": "Versace Pour Femme Oud Oriental",
           "brand": "Versace",
           "similarityLabel": "Proposta amadeirado e floral branco semelhante (78%)",
-          "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
           "searchQuery": "Versace Versace Pour Femme Oud Oriental comprar",
           "description": "Compartilha notas de Rosa, Patchouli, Oud na proposta oriental amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "versace-versace-pour-femme-oud-oriental"
+          "linkedPerfumeId": "versace-pour-femme-oud-oriental"
         }
       ],
       "inspirados": [
@@ -2833,10 +2709,10 @@
           "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
           "description": "Compartilha notas de Mandarina, Groselha Preta, Toranja na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         },
         {
           "name": "Branco Pat",
@@ -3423,10 +3299,10 @@
           "name": "MYSLF",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
-          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
+          "priceRange": "R$ 690 a R$ 870 (ref. BR)",
           "searchQuery": "Yves Saint Laurent MYSLF comprar",
           "description": "Compartilha notas de Bergamota, Patchouli, Ambrofix™ na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "yves-saint-laurent-myslf"
+          "linkedPerfumeId": "ysl-myslf-edp"
         },
         {
           "name": "Tharwah Silver",
@@ -3548,7 +3424,7 @@
         },
         {
           "name": "Rich Barbour's",
-          "brand": "Barbours Beauty",
+          "brand": "Barbour's Beauty",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
           "priceRange": "R$ 60 a R$ 110 (ref. BR)",
           "searchQuery": "Barbours Beauty Rich Barbour's comprar",
@@ -3561,10 +3437,10 @@
           "name": "Lxv",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
           "searchQuery": "Brian Peterson Lxv comprar",
           "description": "Compartilha notas de Peônia, Lichia, Frésia na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxv"
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
         }
       ]
     }

@@ -23,7 +23,7 @@ export interface CatalogBundleCache {
   write(perfumes: readonly Perfume[]): Promise<void>;
 }
 
-const CATALOG_CACHE_NAME = 'wiki-parfum-catalog-v51';
+const CATALOG_CACHE_NAME = 'wiki-parfum-catalog-v52';
 const LEGACY_CACHE_NAMES = [
   'wiki-parfum-catalog-v1',
   'wiki-parfum-catalog-v2',
@@ -75,6 +75,7 @@ const LEGACY_CACHE_NAMES = [
   'wiki-parfum-catalog-v48',
   'wiki-parfum-catalog-v49',
   'wiki-parfum-catalog-v50',
+  'wiki-parfum-catalog-v51',
 ] as const;
 const CATALOG_FRESH_TTL_MS = 5 * 60 * 1000;
 const CATALOG_MAX_STALE_MS = 7 * 24 * 60 * 60 * 1000;

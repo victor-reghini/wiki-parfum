@@ -114,7 +114,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XIX - Inspiração Olfativa La Vie Est Belle | Lancôme - comprar",
           "description": "Compartilha notas de Pera, Flor De Laranjeira, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xix-inspiracao-olfativa-la-vie-est-belle-lancome"
+          "linkedPerfumeId": "brian-peterson-xix-la-vie-est-belle"
         },
         {
           "name": "Kismet Magic",
@@ -470,10 +470,10 @@
           "name": "Azzaro Pour Homme Eau de Toilette",
           "brand": "Azzaro",
           "similarityLabel": "Proposta lavanda e aromático semelhante (77%)",
-          "priceRange": "R$ 320 a R$ 450",
+          "priceRange": "R$ 310 a R$ 370 (ref. BR)",
           "searchQuery": "Azzaro Azzaro Pour Homme Eau de Toilette comprar",
           "description": "Compartilha notas de Cardamomo, Bergamota, Lavanda na proposta fougère aromático (EDT (8 a 14%)).",
-          "linkedPerfumeId": "azzaro-pour-homme-edt"
+          "linkedPerfumeId": "azzaro-pour-homme"
         }
       ],
       "inspirados": [
@@ -588,10 +588,10 @@
           "name": "Flower In The Air Kenzo",
           "brand": "Kenzo",
           "similarityLabel": "Proposta especiado e floral branco semelhante (82%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
           "searchQuery": "Kenzo Flower In The Air Kenzo comprar",
           "description": "Compartilha notas de Pimenta Rosa, Pimenta na proposta especiado floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "kenzo-flower-in-the-air-kenzo"
+          "linkedPerfumeId": "kenzo-flower-in-the-air"
         }
       ],
       "inspirados": [
@@ -698,7 +698,7 @@
           "name": "Accordes Desodorante Colônia",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e floral branco (90%)",
-          "priceRange": "R$ 175 a R$ 205",
+          "priceRange": "R$ 175 a R$ 205 (ref. BR)",
           "searchQuery": "O Boticario Accordes Desodorante Colonia comprar",
           "description": "Compartilha notas de Maçã, Rosa, Sândalo na proposta floral amadeirado (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "boticario-accordes-classico"
@@ -829,7 +829,7 @@
           "name": "Make Me Fever Gold",
           "brand": "Mahogany",
           "similarityLabel": "Rosa limpa nacional altamente acessível",
-          "priceRange": "R$ 169 a R$ 209",
+          "priceRange": "R$ 169 a R$ 209 (ref. BR)",
           "searchQuery": "Mahogany Make Me Fever Gold comprar",
           "description": "Mais focado em lichia e gerânio, compartilha a aura limpa rosada para o escritório.",
           "linkedPerfumeId": "make-me-fever-gold"
@@ -838,7 +838,7 @@
           "name": "Chance Eau Tendre Eau de Parfum",
           "brand": "Chanel",
           "similarityLabel": "Mesmo conceito limpo de assinatura feminina",
-          "priceRange": "R$ 940 a R$ 1.240",
+          "priceRange": "R$ 940 a R$ 1.240 (ref. BR)",
           "searchQuery": "Chanel Chance Eau Tendre EDP comprar",
           "description": "Troca a pera por marmelo e toranja sobre almíscar branco macio.",
           "linkedPerfumeId": "chanel-chance-eau-tendre-edp"
@@ -849,7 +849,7 @@
           "name": "Liberté",
           "brand": "WePink",
           "similarityLabel": "Alternativa brasileira rosada frutada",
-          "priceRange": "R$ 119 a R$ 199",
+          "priceRange": "R$ 119 a R$ 199 (ref. BR)",
           "searchQuery": "WePink Liberte 100ml comprar",
           "description": "Entrega buquê de rosas mais adocicado-ambarado para eventos.",
           "linkedPerfumeId": "liberte-wepink"
@@ -1242,125 +1242,6 @@
     }
   },
   {
-    "id": "lancome-idole-peach-n-roses-lancome",
-    "name": "Idôle Peach N Roses Lâncome",
-    "brand": "Lancôme",
-    "line": "Idôle",
-    "imageUrl": "/images/perfumes/lancome-idole-peach-n-roses-lancome.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Lancôme",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Lancôme alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#589BB8",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Lancôme centrada nos acordes cítrico e floral branco.",
-    "summary": "Idôle Peach N Roses Lâncome, de Lancôme, apresenta construção familia olfativa: voltada ao público feminino. Abre com Frutas vermelhas vibrantes, evolui com Pêssego suculento e picante e firma base de Rosa Damascena aveludada.",
-    "occasions": [
-      "Dia a dia",
-      "Trabalho",
-      "Primavera",
-      "Verão"
-    ],
-    "climateStats": {
-      "inverno": 54,
-      "primavera": 88,
-      "verao": 92,
-      "outono": 76,
-      "dia": 92,
-      "noite": 70
-    },
-    "accords": [
-      {
-        "name": "cítrico",
-        "pct": 86
-      },
-      {
-        "name": "floral branco",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "fresco",
-        "pct": 69
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Frutas vermelhas vibrantes"
-      ],
-      "coracao": [
-        "Pêssego suculento",
-        "picante"
-      ],
-      "fundo": [
-        "Rosa Damascena aveludada"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Lancôme Idôle Peach N Roses Lâncome (100ml)",
-        "brand": "Lancôme",
-        "priceRange": "R$ 390 a R$ 500 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Lancôme Idôle Peach N Roses Lâncome comprar",
-        "note": "Versão oficial EDP de Lancôme comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Beautiful",
-          "brand": "Estée Lauder",
-          "similarityLabel": "Alta afinidade cítrico e floral branco (97%)",
-          "priceRange": "R$ 420 a R$ 480 (ref. BR)",
-          "searchQuery": "Estée Lauder Beautiful comprar",
-          "description": "Compartilha notas de Pêssego suculento, Rosa Damascena aveludada na proposta cítrico floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "estee-lauder-beautiful"
-        },
-        {
-          "name": "Love Story Eau de Parfum",
-          "brand": "Chloé",
-          "similarityLabel": "Alta afinidade cítrico e floral branco (97%)",
-          "priceRange": "R$ 540 a R$ 740 (ref. BR)",
-          "searchQuery": "Chloe Love Story Eau de Parfum comprar",
-          "description": "Compartilha notas de Pêssego suculento, Rosa Damascena aveludada na proposta floral branco néroli jasmim (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-love-story-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Antiókia",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Antiokia comprar",
-          "description": "Compartilha notas de Frutas vermelhas vibrantes, Pêssego suculento, Rosa Damascena aveludada na proposta floral frutado luminoso (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-antiokia"
-        },
-        {
-          "name": "OMNI AMY",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala OMNI AMY comprar",
-          "description": "Compartilha notas de Rosa Damascena aveludada na proposta cítrico especiado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-omni-amy"
-        }
-      ]
-    }
-  },
-  {
     "id": "lancome-la-vie-est-belle-by-lancome-eau-parfum",
     "name": "La Vie Est Belle By Lancome Eau Parfum",
     "brand": "Lancôme",
@@ -1450,7 +1331,7 @@
       "similares": [
         {
           "name": "Living Grace Barbour's",
-          "brand": "Barbours Beauty",
+          "brand": "Barbour's Beauty",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 60 a R$ 110 (ref. BR)",
           "searchQuery": "Barbours Beauty Living Grace Barbour's comprar",
@@ -1475,7 +1356,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XIX - Inspiração Olfativa La Vie Est Belle | Lancôme - comprar",
           "description": "Compartilha notas de Pêra, Flor de Laranjeira, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xix-inspiracao-olfativa-la-vie-est-belle-lancome"
+          "linkedPerfumeId": "brian-peterson-xix-la-vie-est-belle"
         },
         {
           "name": "Black Coutore",
@@ -1579,7 +1460,7 @@
       "similares": [
         {
           "name": "Living Grace Barbour's",
-          "brand": "Barbours Beauty",
+          "brand": "Barbour's Beauty",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 60 a R$ 110 (ref. BR)",
           "searchQuery": "Barbours Beauty Living Grace Barbour's comprar",
@@ -1604,7 +1485,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XIX - Inspiração Olfativa La Vie Est Belle | Lancôme - comprar",
           "description": "Compartilha notas de pêra, íris, flor de laranjeira na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xix-inspiracao-olfativa-la-vie-est-belle-lancome"
+          "linkedPerfumeId": "brian-peterson-xix-la-vie-est-belle"
         },
         {
           "name": "Black Coutore",
@@ -1712,10 +1593,10 @@
           "name": "Oscar Bella Rosa",
           "brand": "Oscar de la Renta",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 250 a R$ 330 (ref. BR)",
+          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
           "searchQuery": "Oscar de la Renta Oscar Bella Rosa comprar",
           "description": "Compartilha notas de Frésia, Pimenta Rosa, Jasmim na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "oscar-de-la-renta-oscar-bella-rosa"
+          "linkedPerfumeId": "oscar-de-la-renta-bella-rosa"
         },
         {
           "name": "Untold",
@@ -2246,7 +2127,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XIX - Inspiração Olfativa La Vie Est Belle | Lancôme - comprar",
           "description": "Compartilha notas de Pera, Íris, Flor de Laranjeira na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xix-inspiracao-olfativa-la-vie-est-belle-lancome"
+          "linkedPerfumeId": "brian-peterson-xix-la-vie-est-belle"
         },
         {
           "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
@@ -2599,10 +2480,10 @@
           "name": "All of Me Intense",
           "brand": "Narciso Rodriguez",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (93%)",
-          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "priceRange": "R$ 649 a R$ 869 (ref. BR)",
           "searchQuery": "Narciso Rodriguez All of Me Intense comprar",
           "description": "Compartilha notas de Jasmim, Baunilha Bourbon, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "narciso-rodriguez-all-of-me-intense"
+          "linkedPerfumeId": "narciso-all-of-me-intense"
         },
         {
           "name": "Splendida Magnolia Sensuel",
@@ -2888,135 +2769,6 @@
     }
   },
   {
-    "id": "lancome-la-nuit-tresor-edp",
-    "name": "La Nuit Trésor Eau de Parfum",
-    "brand": "Lancôme",
-    "line": "La Nuit Trésor",
-    "imageUrl": "/images/perfumes/lancome-la-nuit-tresor-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Oriental Baunilha Pralinê Morango",
-    "perfumer": "Perfumaria Lancôme",
-    "year": 2015,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco La Nuit Trésor (Oriental Baunilha Pralinê Morango)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#7A273B",
-    "bottleAccentHex": "#252627",
-    "bottleMeaning": "Identidade visual da linha La Nuit Trésor com foco em doce e frutado.",
-    "summary": "La Nuit Trésor Eau de Parfum de Lancôme traz perfil oriental baunilha pralinê morango com notas de Pera, Tangerina, Morango, Pralinê.",
-    "occasions": [
-      "Noite",
-      "Encontros",
-      "Inverno",
-      "Eventos"
-    ],
-    "climateStats": {
-      "inverno": 86,
-      "primavera": 64,
-      "verao": 32,
-      "outono": 84,
-      "dia": 54,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "doce",
-        "pct": 96
-      },
-      {
-        "name": "frutado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 84
-      },
-      {
-        "name": "âmbar",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pera",
-        "Tangerina",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Morango",
-        "Orquídea Baunilha",
-        "Rosa Negra",
-        "Maracujá"
-      ],
-      "fundo": [
-        "Pralinê",
-        "Caramelo",
-        "Lichia",
-        "Baunilha",
-        "Patchouli",
-        "Café"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Lancôme La Nuit Trésor Eau de Parfum (50ml, 100ml)",
-        "brand": "Lancôme",
-        "priceRange": "R$ 620 a R$ 840 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Lancome La Nuit Tresor Eau de Parfum comprar",
-        "note": "Versão oficial EDP (15 a 20%) dentro da linha La Nuit Trésor de Lancôme."
-      },
-      "similares": [
-        {
-          "name": "Bare Vanilla Noir",
-          "brand": "Victoria's Secret",
-          "similarityLabel": "Proposta doce e frutado semelhante (78%)",
-          "priceRange": "R$ 110 a R$ 260 (ref. BR)",
-          "searchQuery": "Victoria's Secret Bare Vanilla Noir comprar",
-          "description": "Compartilha notas de Pera, Orquídea Baunilha na proposta oriental baunilha (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "victoria-s-secret-bare-vanilla-noir"
-        },
-        {
-          "name": "La Nuit Trésor",
-          "brand": "Lancôme",
-          "similarityLabel": "Alta afinidade doce e frutado (93%)",
-          "priceRange": "R$ 640 a R$ 840 (ref. BR)",
-          "searchQuery": "Lancome La Nuit Tresor Eau de Parfum 100ml comprar",
-          "description": "Compartilha notas de Pera, Tangerina, Bergamota na proposta âmbar baunilha gourmand (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lancome-la-nuit-tresor"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Doux",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo direto (92% afim)",
-          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
-          "searchQuery": "Nuancielo Doux comprar",
-          "description": "Compartilha notas de Pera, Tangerina, Bergamota na proposta oriental baunilha pralinê (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-doux"
-        },
-        {
-          "name": "Afrodite",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (93%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Sacratu Afrodite comprar",
-          "description": "Compartilha notas de Pera, Tangerina, Bergamota na proposta oriental baunilha gourmand (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-afrodite"
-        }
-      ]
-    }
-  },
-  {
     "id": "la-vie-est-belle",
     "name": "La Vie Est Belle",
     "brand": "Lancôme",
@@ -3113,7 +2865,7 @@
           "name": "Eudora Rouge",
           "brand": "Eudora",
           "similarityLabel": "Mesma presença frutada-adocicada nacional",
-          "priceRange": "R$ 210 a R$ 245",
+          "priceRange": "R$ 210 a R$ 245 (ref. BR)",
           "searchQuery": "Eudora Rouge Eau de Parfum comprar",
           "description": "Diferente na pirâmide (maçã vermelha e jasmim), mas entrega rastro feminino igualmente marcante para noites.",
           "linkedPerfumeId": "eudora-rouge"
@@ -3122,7 +2874,7 @@
           "name": "Eliana Cristal",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa nacional frutada-baunilha",
-          "priceRange": "R$ 110 a R$ 149",
+          "priceRange": "R$ 110 a R$ 149 (ref. BR)",
           "searchQuery": "Jequiti Eliana Cristal comprar",
           "description": "Opção nacional acessível com pera, cassis, baunilha e patchouli na mesma proposta adocicada.",
           "linkedPerfumeId": "eliana-cristal-jequiti"
@@ -3133,7 +2885,7 @@
           "name": "Eternal Dance",
           "brand": "Nuancielo",
           "similarityLabel": "Inspirado direto",
-          "priceRange": "R$ 149 a R$ 175 (100ml)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
           "searchQuery": "Nuancielo Eternal Dance perfume",
           "description": "Contratipo fiel à tríade pera, íris atalcada e fundo de pralinê com patchouli.",
           "linkedPerfumeId": "nuancielo-eternal-dance"
@@ -3142,7 +2894,7 @@
           "name": "Iraklia",
           "brand": "Thera Cosméticos",
           "similarityLabel": "Inspirado direto",
-          "priceRange": "R$ 110 a R$ 155 (100ml)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
           "searchQuery": "Thera Cosmeticos Iraklia perfume",
           "description": "Alternativa nacional com dulçor envolvente e boa duração em pele e tecidos.",
           "linkedPerfumeId": "thera-iraklia"
@@ -6630,126 +6382,6 @@
     }
   },
   {
-    "id": "lancome-magnifique",
-    "name": "Magnifique",
-    "brand": "Lancôme",
-    "line": "Magnifique",
-    "imageUrl": "/images/perfumes/lancome-magnifique.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Especiado",
-    "perfumer": "Equipe Lancôme",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Lancôme alinhado à proposta amadeirado especiado",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Lancôme centrada nos acordes amadeirado e especiado.",
-    "summary": "Magnifique, de Lancôme, apresenta construção amadeirado especiado voltada ao público feminino. Abre com Açafrão e Rosa, evolui com Jasmim e Sândalo e firma base de Jasmim e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "especiado",
-        "pct": 81
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Açafrão",
-        "Rosa",
-        "Jasmim"
-      ],
-      "coracao": [
-        "Jasmim",
-        "Sândalo",
-        "Vetiver"
-      ],
-      "fundo": [
-        "Jasmim",
-        "Sândalo",
-        "Vetiver"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Lancôme Magnifique (100ml)",
-        "brand": "Lancôme",
-        "priceRange": "R$ 450 a R$ 510 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Lancôme Magnifique comprar",
-        "note": "Versão EDP de Lancôme comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Bond N9 Dubai Black Sapphire For",
-          "brand": "Bond No. 9",
-          "similarityLabel": "Proposta amadeirado e especiado semelhante (86%)",
-          "priceRange": "R$ 1.560 a R$ 2.020 (ref. BR)",
-          "searchQuery": "Bond No. 9 Bond N9 Dubai Black Sapphire For comprar",
-          "description": "Compartilha notas de Açafrão, Rosa, Sândalo na proposta amadeirado doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "bond-no-9-bond-n9-dubai-black-sapphire-for"
-        },
-        {
-          "name": "Black Xs L'Exces",
-          "brand": "Rabanne",
-          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
-          "priceRange": "R$ 400 a R$ 460 (ref. BR)",
-          "searchQuery": "Rabanne Black Xs L'Exces comprar",
-          "description": "Compartilha notas de Rosa, Jasmim na proposta amadeirado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "rabanne-black-xs-l-exces"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "FLORA",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala FLORA comprar",
-          "description": "Compartilha notas de Rosa, Jasmim, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-flora"
-        },
-        {
-          "name": "Shanse",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (76%)",
-          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
-          "searchQuery": "Par Fun Shanse comprar",
-          "description": "Compartilha notas de Rosa, Jasmim, Vetiver na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-shanse"
-        }
-      ]
-    }
-  },
-  {
     "id": "lancome-magnifique-eau-de-parfum",
     "name": "Magnifique Eau de Parfum",
     "brand": "Lancôme",
@@ -6844,7 +6476,7 @@
           "name": "Paradis Rouge 128 Eau de Parfum",
           "brand": "O.U.i Paris",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (80%)",
-          "priceRange": "R$ 290 a R$ 350",
+          "priceRange": "R$ 290 a R$ 350 (ref. BR)",
           "searchQuery": "O.U.i Paris Paradis Rouge 128 Eau de Parfum comprar",
           "description": "Compartilha notas de Rosa de Maio, Jasmim, Sândalo na proposta floral especiado (EDP (15 a 20%)).",
           "linkedPerfumeId": "oui-paradis-rouge-128"
@@ -6964,10 +6596,10 @@
           "name": "Versace Pour Femme Oud Oriental",
           "brand": "Versace",
           "similarityLabel": "Proposta amadeirado e floral branco semelhante (73%)",
-          "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
           "searchQuery": "Versace Versace Pour Femme Oud Oriental comprar",
           "description": "Compartilha notas de Açafrão, Rosa, Oud na proposta oriental amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "versace-versace-pour-femme-oud-oriental"
+          "linkedPerfumeId": "versace-pour-femme-oud-oriental"
         }
       ],
       "inspirados": [
@@ -7242,10 +6874,10 @@
           "name": "Juicy Melange Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
           "description": "Compartilha notas de Lírio do Vale, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+          "linkedPerfumeId": "paris-corner-juicy-melange"
         }
       ]
     }
@@ -7371,10 +7003,10 @@
           "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
           "description": "Compartilha notas de Mandarina, Jasmim as, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         }
       ]
     }
@@ -7967,10 +7599,10 @@
           "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
           "description": "Compartilha notas de Sândalo na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         },
         {
           "name": "Gabi",
@@ -8204,7 +7836,7 @@
           "priceRange": "R$ 650 a R$ 850 (ref. BR)",
           "searchQuery": "Marc Jacobs Daisy Wild Marc Jacobs comprar",
           "description": "Compartilha notas de Jasmim na proposta amadeirado floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "marc-jacobs-daisy-wild-marc-jacobs"
+          "linkedPerfumeId": "marc-jacobs-daisy-wild"
         }
       ],
       "inspirados": [
@@ -8703,10 +8335,10 @@
           "name": "Elegance |Inspiração Olfativa Idôle",
           "brand": "Sacratu",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
           "searchQuery": "Sacratu Elegance |Inspiração Olfativa Idôle comprar",
           "description": "Compartilha notas de Rosa, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-elegance-inspiracao-olfativa-idole"
+          "linkedPerfumeId": "sacratu-elegance-edp"
         }
       ],
       "inspirados": [
@@ -8830,7 +8462,7 @@
           "name": "Black Opium",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Mesmo apelo noturno de café e baunilha",
-          "priceRange": "R$ 680 a R$ 860",
+          "priceRange": "R$ 680 a R$ 860 (ref. BR)",
           "searchQuery": "YSL Black Opium EDP comprar",
           "description": "Acentua mais o acorde de café com flor de laranjeira, sem a nota de morango e rosa negra.",
           "linkedPerfumeId": "black-opium-edp"
@@ -8839,7 +8471,7 @@
           "name": "Ilía Secreto",
           "brand": "Natura",
           "similarityLabel": "Opção nacional misteriosa com café e frutas roxas",
-          "priceRange": "R$ 169 a R$ 199",
+          "priceRange": "R$ 185 a R$ 219 (ref. BR)",
           "searchQuery": "Natura Ilia Secreto comprar",
           "description": "Substitui o pralinê por fava tonka e uvas roxas com ótima duração brasileira.",
           "linkedPerfumeId": "ilia-secreto"
@@ -8850,7 +8482,7 @@
           "name": "Kriska Drama",
           "brand": "Natura",
           "similarityLabel": "Alternativa nacional acessível com pralinê e frutas vermelhas",
-          "priceRange": "R$ 135 a R$ 169",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
           "searchQuery": "Natura Kriska Drama comprar",
           "description": "Traz impacto adocicado noturno igualmente marcante em faixa econômica.",
           "linkedPerfumeId": "kriska-drama"

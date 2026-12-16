@@ -97,7 +97,7 @@
           "name": "Jardin de Grasse Eau de Cologne",
           "brand": "O.U.i Paris",
           "similarityLabel": "Proposta cítrico e floral branco semelhante (75%)",
-          "priceRange": "R$ 220 a R$ 265",
+          "priceRange": "R$ 220 a R$ 265 (ref. BR)",
           "searchQuery": "O.U.i Paris Jardin de Grasse Eau de Cologne comprar",
           "description": "Compartilha notas de Bergamota, Limão Siciliano, Mandarina na proposta floral cítrico (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "oui-jardin-de-grasse-cologne"
@@ -108,7 +108,7 @@
           "name": "Águas Laranjeira em Flor Desodorante Colônia",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (76% afim)",
-          "priceRange": "R$ 85 a R$ 105",
+          "priceRange": "R$ 85 a R$ 105 (ref. BR)",
           "searchQuery": "Natura Aguas Laranjeira em Flor Desodorante Colonia comprar",
           "description": "Compartilha notas de Bergamota, Limão Siciliano, Jasmim na proposta cítrico floral (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "natura-aguas-laranjeira-flor"
@@ -230,6 +230,125 @@
           "searchQuery": "Thera Cosmeticos Afrodite comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Jasmim na proposta floral frutado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "loccitane-cafe-expresso-l-occitane-au-bresil",
+    "name": "Café Expresso L'Occitane Au Brésil *",
+    "brand": "L'Occitane au Brésil",
+    "line": "Café",
+    "imageUrl": "/images/perfumes/loccitane-cafe-expresso-l-occitane-au-bresil.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Loccitane",
+    "concentration": "Deo Colônia",
+    "concentrationShort": "Deo Colônia (5 a 10%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Loccitane alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Loccitane centrada nos acordes amadeirado e âmbar.",
+    "summary": "Café Expresso L'Occitane Au Brésil *, de Loccitane, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Sálvia e Limão Siciliano, evolui com Artemísia e Cardamomo e firma base de Café e Cappuccino.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Sálvia",
+        "Limão Siciliano",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Artemísia",
+        "Cardamomo",
+        "Café colombiano"
+      ],
+      "fundo": [
+        "Café",
+        "Cappuccino",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Loccitane Café Expresso L'Occitane Au Brésil * (100ml)",
+        "brand": "L'Occitane au Brésil",
+        "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Loccitane Café Expresso L'Occitane Au Brésil * comprar",
+        "note": "Versão oficial Deo Colônia de Loccitane comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Most Wanted",
+          "brand": "Azzaro",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (80%)",
+          "priceRange": "R$ 430 a R$ 570 (ref. BR)",
+          "searchQuery": "Azzaro Most Wanted comprar",
+          "description": "Compartilha notas de Cardamomo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azzaro-most-wanted"
+        },
+        {
+          "name": "Bose",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Thera Cosméticos Bose comprar",
+          "description": "Compartilha notas de Limão Siciliano, Bergamota, Cardamomo na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cosmeticos-bose"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ag47",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 144 a R$ 186 (ref. BR)",
+          "searchQuery": "Par Fun Ag47 comprar",
+          "description": "Compartilha notas de Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-ag47"
         }
       ]
     }
@@ -555,7 +674,7 @@
           "name": "Terrapeutics Menta e Alecrim",
           "brand": "Granado",
           "similarityLabel": "Mesmo conforto herbáceo pós-banho",
-          "priceRange": "R$ 95 a R$ 118",
+          "priceRange": "R$ 95 a R$ 118 (ref. BR)",
           "searchQuery": "Granado Terrapeutics Menta e Alecrim",
           "description": "Troca a verbena-capim por menta gelada e alecrim aromático.",
           "linkedPerfumeId": "granado-menta-alecrim"
@@ -564,7 +683,7 @@
           "name": "Caipi D'Argent",
           "brand": "Condé Parfum",
           "similarityLabel": "Versão EDP verde-cítrica de maior fixação",
-          "priceRange": "R$ 320 a R$ 490",
+          "priceRange": "R$ 320 a R$ 490 (ref. BR)",
           "searchQuery": "Conde Parfum Caipi D Argent",
           "description": "Explora limão, verbena e hortelã com performance de Eau de Parfum.",
           "linkedPerfumeId": "conde-caipi-dargent"
@@ -575,7 +694,7 @@
           "name": "Limão Siciliano",
           "brand": "Phebo",
           "similarityLabel": "Alternativa cítrica macerada nacional",
-          "priceRange": "R$ 105 a R$ 139",
+          "priceRange": "R$ 105 a R$ 139 (ref. BR)",
           "searchQuery": "Phebo Colonia Limao Siciliano 200ml",
           "description": "Mais focado em casca de limão e cedro limpo para uso abundante.",
           "linkedPerfumeId": "phebo-limao-siciliano"
@@ -1036,10 +1155,10 @@
           "name": "Greenley Eau de Parfum",
           "brand": "Parfums de Marly",
           "similarityLabel": "Proposta cítrico e aromático semelhante (79%)",
-          "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
+          "priceRange": "R$ 1.890 a R$ 2.450 (ref. BR)",
           "searchQuery": "Parfums de Marly Greenley Eau de Parfum comprar",
           "description": "Compartilha notas de Bergamota, Green Tangerine, Âmbar na proposta cítrico aromático maçã verde musgo (EDP (15 a 20%)).",
-          "linkedPerfumeId": "pdm-greenley-edp"
+          "linkedPerfumeId": "pdm-greenley"
         }
       ],
       "inspirados": [
@@ -1252,7 +1371,7 @@
           "name": "Giovanna Baby Peach Body Splash",
           "brand": "Giovanna Baby",
           "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
-          "priceRange": "R$ 35 a R$ 55",
+          "priceRange": "R$ 35 a R$ 55 (ref. BR)",
           "searchQuery": "Giovanna Baby Giovanna Baby Peach Body Splash comprar",
           "description": "Compartilha notas de Mandarina, Pêssego, Frésia na proposta frutal floral (Body Splash (2 a 5%)).",
           "linkedPerfumeId": "giovanna-baby-peach-splash"
@@ -1272,7 +1391,7 @@
           "name": "Savanna Style Body Splash",
           "brand": "Mahogany",
           "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 79 a R$ 99",
+          "priceRange": "R$ 79 a R$ 99 (ref. BR)",
           "searchQuery": "Mahogany Savanna Style Body Splash comprar",
           "description": "Compartilha notas de Mandarina, Pêssego, Musk na proposta floral frutado (Body Splash (2 a 5%)).",
           "linkedPerfumeId": "mahogany-savanna-style-splash"
@@ -1374,7 +1493,7 @@
           "name": "Alien Eau de Parfum",
           "brand": "Mugler",
           "similarityLabel": "Floral branco noturno solar-especiado",
-          "priceRange": "R$ 690 a R$ 840",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
           "searchQuery": "Mugler Alien EDP comprar",
           "description": "Jasmim sambac muito mais potente e ambarado-amadeirado.",
           "linkedPerfumeId": "mugler-alien-edp"
@@ -1383,7 +1502,7 @@
           "name": "Surreal Sky",
           "brand": "Avon",
           "similarityLabel": "Dama-da-noite em leitura mais frutada acessível",
-          "priceRange": "R$ 59 a R$ 85",
+          "priceRange": "R$ 59 a R$ 85 (ref. BR)",
           "searchQuery": "Avon Surreal Sky comprar",
           "description": "Combina a flor noturna com frutas vermelhas e rosa damascena.",
           "linkedPerfumeId": "avon-surreal-sky"
@@ -1394,7 +1513,7 @@
           "name": "Ninfa das Águas",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Versão diurna aquática da marca",
-          "priceRange": "R$ 155 a R$ 189",
+          "priceRange": "R$ 169 a R$ 219 (ref. BR)",
           "searchQuery": "LOccitane au Bresil Ninfa das Aguas comprar",
           "description": "Para quem prefere vitórias-régias frescas sob o sol.",
           "linkedPerfumeId": "loccitane-ninfa-das-aguas"
@@ -1500,7 +1619,7 @@
           "name": "Ninfa das Águas",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Aquático floral delicado da marca",
-          "priceRange": "R$ 155 a R$ 189",
+          "priceRange": "R$ 169 a R$ 219 (ref. BR)",
           "searchQuery": "LOccitane au Bresil Ninfa das Aguas comprar",
           "description": "Mais aquoso de flor de lótus e vitória-régia.",
           "linkedPerfumeId": "loccitane-ninfa-das-aguas"
@@ -1509,7 +1628,7 @@
           "name": "Pur Blanca Hope",
           "brand": "Avon",
           "similarityLabel": "Mimosa com almíscar confortável diário",
-          "priceRange": "R$ 49 a R$ 69",
+          "priceRange": "R$ 49 a R$ 69 (ref. BR)",
           "searchQuery": "Avon Pur Blanca Hope comprar",
           "description": "Alternativa econômica ainda mais enxuta e pós-banho.",
           "linkedPerfumeId": "avon-pur-blanca-hope"
@@ -1520,7 +1639,7 @@
           "name": "Capim-Limão",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Frescor cítrico botânico brasileiro",
-          "priceRange": "R$ 145 a R$ 179",
+          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
           "searchQuery": "LOccitane au Bresil Capim Limao comprar",
           "description": "Muito mais herbal-cítrico verde para dias escaldantes.",
           "linkedPerfumeId": "loccitane-capim-limao"
@@ -1734,10 +1853,10 @@
           "name": "Euforia |Inspiração Olfativa Olympéa",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
           "searchQuery": "Sacratu Euforia |Inspiração Olfativa Olympéa comprar",
           "description": "Compartilha notas de ambarado, enriquecido com madeiras, a sensualidade da Baunilha de Madagascar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-euforia-inspiracao-olfativa-olympea"
+          "linkedPerfumeId": "sacratu-euforia"
         },
         {
           "name": "Fantasy Hidden",
@@ -1855,7 +1974,7 @@
           "name": "Chance Eau Tendre Eau de Parfum",
           "brand": "Chanel",
           "similarityLabel": "Mesmo conforto floral frutado com toranja e rosa",
-          "priceRange": "R$ 940 a R$ 1.240",
+          "priceRange": "R$ 940 a R$ 1.240 (ref. BR)",
           "searchQuery": "Chanel Chance Eau Tendre EDP comprar",
           "description": "Versão internacional de luxo centrada em toranja, marmelo e almíscar branco.",
           "linkedPerfumeId": "chanel-chance-eau-tendre-edp"
@@ -1864,7 +1983,7 @@
           "name": "Make Me Fever Rose",
           "brand": "Mahogany",
           "similarityLabel": "Floral rosado nacional leve para o dia",
-          "priceRange": "R$ 169 a R$ 209",
+          "priceRange": "R$ 169 a R$ 209 (ref. BR)",
           "searchQuery": "Mahogany Make Me Fever Rose comprar",
           "description": "Alternativa com maracujá e folhas de violeta na mesma faixa de conforto.",
           "linkedPerfumeId": "make-me-fever-rose"
@@ -1875,7 +1994,7 @@
           "name": "Floratta Blue",
           "brand": "O Boticário",
           "similarityLabel": "Floral limpo e confortável para uso cotidiano",
-          "priceRange": "R$ 139 a R$ 169",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
           "searchQuery": "Floratta Blue O Boticario comprar",
           "description": "Entrega sensação familiar de limpeza rosada e almíscar confortável.",
           "linkedPerfumeId": "floratta-blue"
@@ -2212,7 +2331,7 @@
           "name": "5th Avenue Eau de Parfum",
           "brand": "Elizabeth Arden",
           "similarityLabel": "Proposta floral branco e atalcado semelhante (83%)",
-          "priceRange": "R$ 180 a R$ 260",
+          "priceRange": "R$ 180 a R$ 260 (ref. BR)",
           "searchQuery": "Elizabeth Arden 5th Avenue Eau de Parfum comprar",
           "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta floral (EDP (15 a 20%)).",
           "linkedPerfumeId": "elizabeth-arden-5th-avenue-edp"

@@ -491,4 +491,45 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.queryByRole('button', { name: 'Remover nota Baunilha' })).toBeNull();
     expect(screen.getByText('Populares:')).toBeTruthy();
   });
+
+  it('scopes Coleção e Variações strictly to the same brand and matches own prices between recommendations and comparator', async () => {
+    const user = userEvent.setup();
+    window.history.replaceState(null, '', '/?perfume=tania-bulhoes-1989');
+    const firstRender = render(<App />);
+
+    expect(
+      await screen.findByRole('heading', { name: '1989 (Antigo Tania Nº 30)' }),
+    ).toBeTruthy();
+
+    const altaLineSection = screen.getByRole('region', {
+      name: 'Outros perfumes da linha Alta Perfumaria',
+    });
+    expect(within(altaLineSection).getByText('4 variações catalogadas')).toBeTruthy();
+    expect(within(altaLineSection).getByText('À Flor da Pele')).toBeTruthy();
+    expect(within(altaLineSection).queryByText('Ashore')).toBeNull();
+    expect(within(altaLineSection).queryByText('Blossom Love')).toBeNull();
+    expect(within(altaLineSection).queryByText('Dia')).toBeNull();
+
+    firstRender.unmount();
+
+    // Open perfume referencing Sacratu Euforia in buying recommendations, then open Sacratu Euforia in comparator
+    window.history.replaceState(null, '', '/?perfume=amouage-guidance-46');
+    render(<App />);
+
+    expect(await screen.findByRole('heading', { name: 'Guidance 46 Exceptional Extrait' })).toBeTruthy();
+    const recCardButton = screen.getByRole('button', { name: 'Euforia' });
+    const recCardContainer = recCardButton.closest('div.bg-white') as HTMLElement;
+    expect(within(recCardContainer).getByText('R$ 135 a R$ 169 (ref. BR)')).toBeTruthy();
+
+    await user.click(recCardButton);
+    expect(await screen.findByRole('heading', { name: 'Euforia' })).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: 'Comparar' }));
+    await user.click(screen.getByRole('button', { name: /Abrir mesa comparadora/i }));
+
+    const comparisonDialog = await screen.findByRole('dialog', {
+      name: /Mesa Comparadora/i,
+    });
+    expect(within(comparisonDialog).getByText('R$ 135 a R$ 169 (ref. BR)')).toBeTruthy();
+    expect(within(comparisonDialog).queryByText('R$ 490 a R$ 650 (ref. BR)')).toBeNull();
+  });
 });

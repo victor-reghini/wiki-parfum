@@ -1094,7 +1094,7 @@
           "name": "Olympéa Aqua",
           "brand": "Rabanne",
           "similarityLabel": "Mesmo contraste sal marinho e baunilha",
-          "priceRange": "R$ 520 a R$ 690 (ref. BR)",
+          "priceRange": "R$ 460 a R$ 790 (ref. BR)",
           "searchQuery": "Rabanne Olympea Aqua comprar",
           "description": "Combina sal marinho, notas aquáticas, benjoim e baunilha em uma proposta solar mais cítrica.",
           "linkedPerfumeId": "rabanne-olympea-aqua"
@@ -1103,7 +1103,7 @@
           "name": "Olympéa Extrait de Parfum",
           "brand": "Rabanne",
           "similarityLabel": "Baunilha salgada e intensa",
-          "priceRange": "R$ 640 a R$ 820 (ref. BR)",
+          "priceRange": "R$ 460 a R$ 790 (ref. BR)",
           "searchQuery": "Rabanne Olympea Extrait de Parfum comprar",
           "description": "Traz baunilha bourbon e sal marinho com jasmim sambac em concentração mais densa.",
           "linkedPerfumeId": "rabanne-olympea-extrait-de-parfum"
@@ -1488,15 +1488,6 @@
       ],
       "inspirados": [
         {
-          "name": "Forbidden Sugar Emir Paris Corner",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
-          "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
-          "description": "Compartilha notas de Morango Silvestre, Flor de Laranjeira na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
-        },
-        {
           "name": "Devon",
           "brand": "Par Fun",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
@@ -1504,6 +1495,15 @@
           "searchQuery": "Par Fun Devon comprar",
           "description": "Compartilha notas de Flor de Laranjeira na proposta baunilha cítrico (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-devon"
+        },
+        {
+          "name": "MIDNIGH",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala MIDNIGH comprar",
+          "description": "Compartilha notas de Morango Silvestre, Flor de Laranjeira na proposta floral branco cítrico (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-midnigh"
         }
       ]
     }
@@ -1988,10 +1988,10 @@
           "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
           "description": "Compartilha notas de Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         }
       ]
     }
@@ -2210,10 +2210,10 @@
           "name": "Torino24 Xerjoff",
           "brand": "Xerjoff",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 1.400 a R$ 1.850 (ref. BR)",
+          "priceRange": "R$ 1.440 a R$ 1.880 (ref. BR)",
           "searchQuery": "Xerjoff Torino24 Xerjoff comprar",
           "description": "Compartilha notas de Bergamota, Almíscar na proposta amadeirado cítrico (EDP (15 a 22%)).",
-          "linkedPerfumeId": "xerjoff-torino24-xerjoff"
+          "linkedPerfumeId": "xerjoff-torino24"
         },
         {
           "name": "Mandarino di Sicilia",
@@ -2339,10 +2339,10 @@
           "name": "Club de Nuit Milestone",
           "brand": "Armaf",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "priceRange": "R$ 280 a R$ 360 (ref. BR)",
           "searchQuery": "Armaf Club de Nuit Milestone comprar",
           "description": "Compartilha notas de Bergamota, Notas Marinhas, Ambroxan na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-milestone"
+          "linkedPerfumeId": "armaf-cdn-milestone"
         },
         {
           "name": "Flying",
@@ -3490,10 +3490,10 @@
           "name": "Oscar Bella Essence",
           "brand": "Oscar de la Renta",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
           "searchQuery": "Oscar de la Renta Oscar Bella Essence comprar",
           "description": "Compartilha notas de Patchouli, Rosa Búlgara, Almíscar Branco na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "oscar-de-la-renta-oscar-bella-essence"
+          "linkedPerfumeId": "oscar-de-la-renta-bella-essence"
         },
         {
           "name": "L'Eau Ambree",

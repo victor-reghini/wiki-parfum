@@ -209,15 +209,6 @@
       },
       "similares": [
         {
-          "name": "Addictive Vibration Initio",
-          "brand": "Initio Parfums Privés",
-          "similarityLabel": "Alta afinidade baunilha e cítrico (97%)",
-          "priceRange": "R$ 1.250 a R$ 1.650 (ref. BR)",
-          "searchQuery": "Initio Parfums Privés Addictive Vibration Initio comprar",
-          "description": "Compartilha notas de Laranja, Maçã, Flor de Laranjeira na proposta baunilha doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "initio-parfums-prives-addictive-vibration-initio"
-        },
-        {
           "name": "Love Story Eau Sensuelle",
           "brand": "Chloé",
           "similarityLabel": "Proposta baunilha e cítrico semelhante (83%)",
@@ -225,6 +216,15 @@
           "searchQuery": "Chloé Love Story Eau Sensuelle comprar",
           "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
           "linkedPerfumeId": "chloe-love-story-eau-sensuelle"
+        },
+        {
+          "name": "Fakhama",
+          "brand": "Gulf Orchid",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (84%)",
+          "priceRange": "R$ 230 a R$ 290 (ref. BR)",
+          "searchQuery": "Gulf Orchid Fakhama comprar",
+          "description": "Compartilha notas de Laranja, Baunilha, Almíscar na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "gulf-orchid-fakhama"
         }
       ],
       "inspirados": [
@@ -232,10 +232,10 @@
           "name": "Forbidden Sugar Emir Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
           "description": "Compartilha notas de Flor de Laranjeira, Baunilha, Mel na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
+          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir"
         },
         {
           "name": "SCARPOPPY",
@@ -245,134 +245,6 @@
           "searchQuery": "Ohana Kameala SCARPOPPY comprar",
           "description": "Compartilha notas de Laranja, Maçã, Baunilha na proposta floral branco baunilha (EDP (15 a 22%)).",
           "linkedPerfumeId": "ohana-kameala-scarpoppy"
-        }
-      ]
-    }
-  },
-  {
-    "id": "initio-parfums-prives-addictive-vibration-initio",
-    "name": "Addictive Vibration Initio",
-    "brand": "Initio Parfums Privés",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/initio-parfums-prives-addictive-vibration-initio.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Baunilha Doce",
-    "perfumer": "Pierre-Constantin Guéros",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Initio Parfums Privés com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Initio Parfums Privés assinada em torno de baunilha e doce.",
-    "summary": "Addictive Vibration Initio, da casa de nicho Initio Parfums Privés, apresenta uma construção baunilha doce de perfil compartilhável. Inicia com Laranja e Maçã, desenvolve corpo complexo de Flor de Laranjeira e Baunilha e assenta em base duradoura de Baunilha e Mel.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "doce",
-        "pct": 81
-      },
-      {
-        "name": "cítrico",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Laranja",
-        "Maçã",
-        "Flor de Laranjeira"
-      ],
-      "coracao": [
-        "Flor de Laranjeira",
-        "Baunilha",
-        "Mel"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Mel",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Initio Parfums Privés Addictive Vibration Initio (100ml)",
-        "brand": "Initio Parfums Privés",
-        "priceRange": "R$ 1.250 a R$ 1.650 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Initio Parfums Privés Addictive Vibration Initio comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Intense",
-          "brand": "Ciclo Cosméticos",
-          "similarityLabel": "Alta afinidade baunilha e doce (97%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ciclo Cosméticos Intense comprar",
-          "description": "Compartilha notas de Laranja, Maçã, Baunilha na proposta floral branco baunilha (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-intense-splash"
-        },
-        {
-          "name": "Empire Woman Presence",
-          "brand": "Hinode",
-          "similarityLabel": "Alta afinidade baunilha e doce (97%)",
-          "priceRange": "R$ 245 a R$ 300 (ref. BR)",
-          "searchQuery": "Hinode Empire Woman Presence comprar",
-          "description": "Compartilha notas de Maçã, Flor de Laranjeira, Baunilha na proposta cítrico baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "hinode-empire-woman-presence"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Forbidden Sugar Emir Paris Corner",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
-          "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Baunilha, Mel na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
-        },
-        {
-          "name": "Afrodite",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Afrodite comprar",
-          "description": "Compartilha notas de Laranja, Baunilha, Almíscar na proposta floral frutado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-afrodite"
         }
       ]
     }
@@ -476,10 +348,10 @@
           "name": "Al Oud Amethyst Lattafa",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
           "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
           "description": "Compartilha notas de Bergamota, Oud, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst"
         }
       ],
       "inspirados": [
@@ -589,10 +461,10 @@
           "name": "Aoud Blue Notes Mancera",
           "brand": "Mancera",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
           "searchQuery": "Mancera Aoud Blue Notes Mancera comprar",
           "description": "Compartilha notas de Ylang-Ylang, Bergamota, Rosa Búlgara na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "mancera-aoud-blue-notes-mancera"
+          "linkedPerfumeId": "mancera-aoud-blue-notes"
         },
         {
           "name": "Tuberoza X",
@@ -877,6 +749,126 @@
           "searchQuery": "Thera Cosmeticos Ceres comprar",
           "description": "Compartilha notas de Bergamota, Baunilha, Caramelo na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-ceres"
+        }
+      ]
+    }
+  },
+  {
+    "id": "initio-parfums-atomic-rose-hair-perfume",
+    "name": "Atomic Rose Hair Perfume",
+    "brand": "Initio Parfums Privés",
+    "line": "Atomic",
+    "imageUrl": "/images/perfumes/initio-parfums-atomic-rose-hair-perfume.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe Initio Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Initio Parfums alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Initio Parfums centrada nos acordes baunilha e cítrico.",
+    "summary": "Atomic Rose Hair Perfume, de Initio Parfums, apresenta construção baunilha cítrico voltada ao público compartilhável. Abre com Bergamota e Rosa, evolui com Rosa Turca e Rosa Búlgara e firma base de Rosa Turca e Rosa Búlgara.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Rosa",
+        "Rosa Turca"
+      ],
+      "coracao": [
+        "Rosa Turca",
+        "Rosa Búlgara",
+        "Baunilha"
+      ],
+      "fundo": [
+        "Rosa Turca",
+        "Rosa Búlgara",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Initio Parfums Atomic Rose Hair Perfume (100ml)",
+        "brand": "Initio Parfums Privés",
+        "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Initio Parfums Atomic Rose Hair Perfume comprar",
+        "note": "Versão oficial EDP de Initio Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Floral Dream",
+          "brand": "Adidas",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (97%)",
+          "priceRange": "R$ 75 a R$ 135 (ref. BR)",
+          "searchQuery": "Adidas Floral Dream comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Baunilha na proposta baunilha cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "adidas-floral-dream"
+        },
+        {
+          "name": "GOOD GIRL BLUSH EDIÇÃO CRYSTAL CLASS",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade baunilha e cítrico (97%)",
+          "priceRange": "R$ 880 a R$ 1.130 (ref. BR)",
+          "searchQuery": "Carolina Herrera GOOD GIRL BLUSH EDIÇÃO CRYSTAL CLASS comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "carolina-herrera-good-girl-blush-edicao-crystal-class"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XCIII - Inspiração Olfativa Idole | Lancôme -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XCIII - Inspiração Olfativa Idole | Lancôme - comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-xciii-idole"
+        },
+        {
+          "name": "Idol",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
+          "searchQuery": "Par Fun Idol comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-idol"
         }
       ]
     }
@@ -1220,10 +1212,10 @@
           "name": "Khamrah Lattafa",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 190 a R$ 260 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 330 (ref. BR)",
           "searchQuery": "Lattafa Perfumes Khamrah Lattafa comprar",
           "description": "Compartilha notas de Canela, Fava Tonka, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-khamrah-lattafa"
+          "linkedPerfumeId": "lattafa-khamrah"
         },
         {
           "name": "S*x On The Rocks",
@@ -1590,10 +1582,10 @@
           "name": "Spicebomb Extreme Eau de Parfum",
           "brand": "Viktor & Rolf",
           "similarityLabel": "Alta afinidade doce e baunilha (92%)",
-          "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+          "priceRange": "R$ 740 a R$ 950 (ref. BR)",
           "searchQuery": "Viktor & Rolf Spicebomb Extreme Eau de Parfum comprar",
           "description": "Compartilha notas de Canela, Tabaco, Açafrão na proposta oriental especiado tabaco baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "vr-spicebomb-extreme"
+          "linkedPerfumeId": "spicebomb-extreme"
         },
         {
           "name": "Instant Crush",
@@ -1623,6 +1615,126 @@
           "searchQuery": "Par Fun Bomb Extreme comprar",
           "description": "Compartilha notas de Canela, Tabaco, Açafrão na proposta oriental especiado tabaco (EDP (15 a 20%)).",
           "linkedPerfumeId": "parfun-bomb-extreme"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fine-fragrances-distribution-initio-divine-attraction",
+    "name": "Divine Attraction",
+    "brand": "Initio Parfums Privés",
+    "line": "Divine",
+    "imageUrl": "/images/perfumes/fine-fragrances-distribution-initio-divine-attraction.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Fine Fragrances Distribution Initio",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Fine Fragrances Distribution Initio alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Fine Fragrances Distribution Initio centrada nos acordes amadeirado e âmbar.",
+    "summary": "Divine Attraction, de Fine Fragrances Distribution Initio, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Gengibre e Cedro, evolui com Vetiver e Iso E Super e firma base de Iso E Super e Incenso.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Gengibre",
+        "Cedro",
+        "Vetiver"
+      ],
+      "coracao": [
+        "Vetiver",
+        "Iso E Super",
+        "Incenso"
+      ],
+      "fundo": [
+        "Iso E Super",
+        "Incenso",
+        "Couro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Fine Fragrances Distribution Initio Divine Attraction (100ml)",
+        "brand": "Initio Parfums Privés",
+        "priceRange": "R$ 1.540 a R$ 1.930 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Fine Fragrances Distribution Initio Divine Attraction comprar",
+        "note": "Versão oficial EDP de Fine Fragrances Distribution Initio comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Luxor Oud Stars",
+          "brand": "Xerjoff",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.290 a R$ 1.680 (ref. BR)",
+          "searchQuery": "Xerjoff Luxor Oud Stars comprar",
+          "description": "Compartilha notas de Cedro, Incenso, Couro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-luxor-oud-stars"
+        },
+        {
+          "name": "Wood & Spices",
+          "brand": "Montale",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Montale Wood & Spices comprar",
+          "description": "Compartilha notas de Vetiver, Incenso na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-wood-spices"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "VIII (Fahrenheit)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson VIII (Fahrenheit) comprar",
+          "description": "Compartilha notas de Gengibre, Vetiver, Incenso na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
+        },
+        {
+          "name": "Omnia IV - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Omnia IV - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Cedro, Vetiver na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-omnia-iv-colecao-match-of-senses-parfum"
         }
       ]
     }
@@ -1837,7 +1949,7 @@
           "name": "Scandal Pour Homme Absolu Parfum Concentré",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Proposta amadeirado e frutado semelhante (79%)",
-          "priceRange": "R$ 650 a R$ 850",
+          "priceRange": "R$ 650 a R$ 850 (ref. BR)",
           "searchQuery": "Jean Paul Gaultier Scandal Pour Homme Absolu Parfum Concentre comprar",
           "description": "Compartilha notas de Ameixa, Sândalo na proposta amadeirado gourmand (Parfum (20 a 30%)).",
           "linkedPerfumeId": "jpg-scandal-pour-homme-absolu"
@@ -1870,6 +1982,134 @@
           "searchQuery": "Thera Cosmeticos Ceres comprar",
           "description": "Compartilha notas de Bergamota na proposta oriental baunilha patchouli (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-ceres"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fine-fragrances-distribution-initio-high-frequency",
+    "name": "High Frequency",
+    "brand": "Initio Parfums Privés",
+    "line": "High",
+    "imageUrl": "/images/perfumes/fine-fragrances-distribution-initio-high-frequency.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Fine Fragrances Distribution Initio",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Fine Fragrances Distribution Initio alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Fine Fragrances Distribution Initio centrada nos acordes amadeirado e baunilha.",
+    "summary": "High Frequency, de Fine Fragrances Distribution Initio, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Jasmim e Magnólia, evolui com Heliotrópio e Baunilha e firma base de Amêndoa e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      },
+      {
+        "name": "atalcado",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Jasmim",
+        "Magnólia",
+        "Heliotrópio"
+      ],
+      "coracao": [
+        "Heliotrópio",
+        "Baunilha",
+        "Amêndoa"
+      ],
+      "fundo": [
+        "Amêndoa",
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Fine Fragrances Distribution Initio High Frequency (100ml)",
+        "brand": "Initio Parfums Privés",
+        "priceRange": "R$ 1.580 a R$ 1.980 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Fine Fragrances Distribution Initio High Frequency comprar",
+        "note": "Versão oficial EDP de Fine Fragrances Distribution Initio comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Vanilla Hope",
+          "brand": "WePink",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
+          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
+          "searchQuery": "WePink Vanilla Hope comprar",
+          "description": "Compartilha notas de Jasmim, Heliotrópio, Amêndoa na proposta amadeirado baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-vanilla-hope"
+        },
+        {
+          "name": "La Vie est Belle Vanille Nude",
+          "brand": "Lancôme",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (93%)",
+          "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+          "searchQuery": "Lancôme La Vie est Belle Vanille Nude comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lancome-la-vie-est-belle-vanille-nude"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXVI (Eternity)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "D'Hiver",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
+          "searchQuery": "Nuancielo D'Hiver comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Amêndoa na proposta oriental baunilha amendoado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-dhiver"
         }
       ]
     }
@@ -1988,7 +2228,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson Lv comprar",
           "description": "Compartilha notas de Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lv"
+          "linkedPerfumeId": "brian-peterson-lv-classique-intense"
         },
         {
           "name": "Hyp Poison",
@@ -2251,6 +2491,130 @@
     }
   },
   {
+    "id": "initio-parfums-musk-therapy-hair-perfume",
+    "name": "Musk Therapy Hair Perfume",
+    "brand": "Initio Parfums Privés",
+    "line": "Musk",
+    "imageUrl": "/images/perfumes/initio-parfums-musk-therapy-hair-perfume.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Equipe Initio Parfums",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Initio Parfums alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Initio Parfums centrada nos acordes amadeirado e cítrico.",
+    "summary": "Musk Therapy Hair Perfume, de Initio Parfums, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Bergamota e Mandarina, evolui com Cassis e Rosa e firma base de Sândalo e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 71
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Mandarina",
+        "Cassis"
+      ],
+      "coracao": [
+        "Cassis",
+        "Rosa",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Almíscar",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Initio Parfums Musk Therapy Hair Perfume (100ml)",
+        "brand": "Initio Parfums Privés",
+        "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Initio Parfums Musk Therapy Hair Perfume comprar",
+        "note": "Versão oficial EDP de Initio Parfums comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Aqua Vitae Cologne Forte MFK",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.450 a R$ 1.870 (ref. BR)",
+          "searchQuery": "Maison Francis Kurkdjian Aqua Vitae Cologne Forte MFK comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Sândalo na proposta amadeirado cítrico (EDC (3 a 6%)).",
+          "linkedPerfumeId": "maison-francis-kurkdjian-aqua-vitae-cologne-forte-mfk"
+        },
+        {
+          "name": "Kim Sense Giovanna Baby",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (90%)",
+          "priceRange": "R$ 54 a R$ 79 (ref. BR)",
+          "searchQuery": "Giovanna Baby Kim Sense Giovanna Baby comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Rosa na proposta amadeirado cítrico (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "giovanna-baby-kim-sense-giovanna-baby"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Velvet Cedar",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Velvet Cedar comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-velvet-cedar"
+        },
+        {
+          "name": "Eleven Roses",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Eleven Roses comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-eleven-roses"
+        }
+      ]
+    }
+  },
+  {
     "id": "initio-parfums-prives-mystic-experience",
     "name": "Mystic Experience",
     "brand": "Initio Parfums Privés",
@@ -2379,29 +2743,29 @@
     }
   },
   {
-    "id": "initio-parfums-prives-oud-for-happiness",
-    "name": "Oud for Happiness",
+    "id": "initio-parfums-oud-for-greatness-hair-perfume",
+    "name": "Oud for Greatness Hair Perfume",
     "brand": "Initio Parfums Privés",
     "line": "Oud",
-    "imageUrl": "/images/perfumes/initio-parfums-prives-oud-for-happiness.png",
+    "imageUrl": "/images/perfumes/initio-parfums-oud-for-greatness-hair-perfume.png",
     "category": "Original",
     "origin": "Internacional",
     "country": "França",
     "concentrationType": "EDP",
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Initio Parfums Privés",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Equipe Initio Parfums",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
     "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Initio Parfums Privés alinhado à proposta amadeirado baunilha",
+    "bottleColorType": "Frasco oficial Initio Parfums alinhado à proposta amadeirado especiado",
     "bottleGlassStyle": "tinted",
     "bottleLiquidHex": "#B67C3D",
     "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Initio Parfums Privés centrada nos acordes amadeirado e baunilha.",
-    "summary": "Oud for Happiness, de Initio Parfums Privés, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Bergamota e Gengibre, evolui com Licorice e Oud e firma base de Almíscar e Baunilha.",
+    "bottleMeaning": "Criação Initio Parfums centrada nos acordes amadeirado e especiado.",
+    "summary": "Oud for Greatness Hair Perfume, de Initio Parfums, apresenta construção amadeirado especiado voltada ao público compartilhável. Abre com Açafrão e Lavanda, evolui com Patchouli e Oud e firma base de Patchouli e Oud.",
     "occasions": [
       "Noite",
       "Outono",
@@ -2422,85 +2786,82 @@
         "pct": 88
       },
       {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
         "name": "especiado",
-        "pct": 75
+        "pct": 81
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
       },
       {
         "name": "almiscarado",
-        "pct": 68
+        "pct": 71
       }
     ],
     "pyramid": {
       "topo": [
-        "Bergamota",
-        "Gengibre"
+        "Açafrão",
+        "Lavanda",
+        "Patchouli"
       ],
       "coracao": [
-        "Licorice",
+        "Patchouli",
         "Oud",
-        "Cedro"
+        "Almíscar"
       ],
       "fundo": [
-        "Almíscar",
-        "Baunilha",
-        "Herbal Notes"
+        "Patchouli",
+        "Oud",
+        "Almíscar"
       ]
     },
     "buyingGuide": {
       "original": {
-        "name": "Initio Parfums Privés Oud for Happiness (100ml)",
+        "name": "Initio Parfums Oud for Greatness Hair Perfume (100ml)",
         "brand": "Initio Parfums Privés",
-        "priceRange": "R$ 1.350 a R$ 1.680 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Initio Parfums Privés Oud for Happiness comprar",
-        "note": "Versão EDP de Initio Parfums Privés comercializada no Brasil."
+        "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Initio Parfums Oud for Greatness Hair Perfume comprar",
+        "note": "Versão oficial EDP de Initio Parfums comercializada no Brasil."
       },
       "similares": [
         {
-          "name": "Oud for Happiness Initio",
-          "brand": "Initio Parfums Privés",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.250 a R$ 1.650 (ref. BR)",
-          "searchQuery": "Initio Parfums Privés Oud for Happiness Initio comprar",
-          "description": "Compartilha notas de Bergamota, Gengibre, Licorice na proposta amadeirado baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "initio-parfums-prives-oud-for-happiness-initio"
+          "name": "Odyssey Aoud 34765",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
+          "priceRange": "R$ 290 a R$ 360 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Aoud 34765 comprar",
+          "description": "Compartilha notas de Açafrão, Lavanda, Patchouli na proposta amadeirado especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-aoud-34765"
         },
         {
-          "name": "Amabile",
-          "brand": "Xerjoff",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (85%)",
-          "priceRange": "R$ 1.100 a R$ 1.160 (ref. BR)",
-          "searchQuery": "Xerjoff Amabile comprar",
-          "description": "Compartilha notas de Bergamota, Cedro, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "xerjoff-amabile"
+          "name": "Oud for Greatness",
+          "brand": "Initio Parfums Privés",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (80%)",
+          "priceRange": "R$ 2.100 a R$ 2.750 (ref. BR)",
+          "searchQuery": "Initio Parfums Prives Oud for Greatness comprar",
+          "description": "Compartilha notas de Açafrão, Lavanda, Patchouli na proposta amadeirado especiado oud açafrão (EDP (15 a 20%)).",
+          "linkedPerfumeId": "initio-oud-for-greatness"
         }
       ],
       "inspirados": [
         {
-          "name": "Spectre Ghost",
-          "brand": "French Avenue",
-          "similarityLabel": "Contratipo de perfil próximo (92%)",
-          "priceRange": "R$ 259 a R$ 349 (ref. BR)",
-          "searchQuery": "French Avenue Spectre Ghost comprar",
-          "description": "Compartilha notas de Bergamota, Gengibre, Cedro na proposta especiado baunilha amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-spectre-ghost"
+          "name": "Shekinah",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Shekinah comprar",
+          "description": "Compartilha notas de Açafrão, Lavanda, Patchouli na proposta amadeirado especiado oud (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-shekinah"
         },
         {
-          "name": "PROHIBIDO",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
-          "description": "Compartilha notas de Bergamota, Almíscar, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-prohibido"
+          "name": "Supremacy in Oud",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 249 a R$ 329 (ref. BR)",
+          "searchQuery": "Afnan Supremacy in Oud comprar",
+          "description": "Compartilha notas de Açafrão, Lavanda, Patchouli na proposta aromático especiado oud (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-supremacy-in-oud"
         }
       ]
     }
@@ -2631,282 +2992,29 @@
     }
   },
   {
-    "id": "initio-parfums-prives-psychedelic-love",
-    "name": "Psychedelic Love",
-    "brand": "Initio Parfums Privés",
-    "line": "Psychedelic",
-    "imageUrl": "/images/perfumes/initio-parfums-prives-psychedelic-love.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Initio Parfums Privés",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Initio Parfums Privés alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Initio Parfums Privés centrada nos acordes amadeirado e âmbar.",
-    "summary": "Psychedelic Love, de Initio Parfums Privés, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Ylang-Ylang e Bergamota, evolui com Heliotrópio e Hedione e firma base de Mirra e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "atalcado",
-        "pct": 66
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Ylang-Ylang",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Heliotrópio",
-        "Hedione",
-        "Rosa Búlgara"
-      ],
-      "fundo": [
-        "Mirra",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Initio Parfums Privés Psychedelic Love (100ml)",
-        "brand": "Initio Parfums Privés",
-        "priceRange": "R$ 1.440 a R$ 1.880 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Initio Parfums Privés Psychedelic Love comprar",
-        "note": "Versão EDP de Initio Parfums Privés comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Psychedelic Love Initio",
-          "brand": "Initio Parfums Privés",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (93%)",
-          "priceRange": "R$ 1.400 a R$ 1.850 (ref. BR)",
-          "searchQuery": "Initio Parfums Privés Psychedelic Love Initio comprar",
-          "description": "Compartilha notas de Ylang-Ylang, Bergamota, Heliotrópio na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "initio-parfums-prives-psychedelic-love-initio"
-        },
-        {
-          "name": "Aoud Blue Notes Mancera",
-          "brand": "Mancera",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Mancera Aoud Blue Notes Mancera comprar",
-          "description": "Compartilha notas de Ylang-Ylang, Bergamota, Rosa Búlgara na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "mancera-aoud-blue-notes-mancera"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXVII (Delphinus)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (85%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
-          "description": "Compartilha notas de Ylang-Ylang, Bergamota na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
-        },
-        {
-          "name": "Forever's",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (85%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala Forever's comprar",
-          "description": "Compartilha notas de Bergamota na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-forever-s"
-        }
-      ]
-    }
-  },
-  {
-    "id": "initio-parfums-prives-rehab",
-    "name": "Rehab",
-    "brand": "Initio Parfums Privés",
-    "line": "Rehab",
-    "imageUrl": "/images/perfumes/initio-parfums-prives-rehab.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Initio Parfums Privés",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Initio Parfums Privés alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Initio Parfums Privés centrada nos acordes amadeirado e cítrico.",
-    "summary": "Rehab, de Initio Parfums Privés, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Lavanda e Bergamota, evolui com Vetiver e Cedro e firma base de Sândalo e Almíscar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "lavanda",
-        "pct": 78
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Vetiver",
-        "Cedro",
-        "Patchouli"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Almíscar",
-        "Madeira Guaiaco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Initio Parfums Privés Rehab (100ml)",
-        "brand": "Initio Parfums Privés",
-        "priceRange": "R$ 1.520 a R$ 1.980 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Initio Parfums Privés Rehab comprar",
-        "note": "Versão EDP de Initio Parfums Privés comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Rehab Initio",
-          "brand": "Initio Parfums Privés",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
-          "priceRange": "R$ 1.500 a R$ 1.950 (ref. BR)",
-          "searchQuery": "Initio Parfums Privés Rehab Initio comprar",
-          "description": "Compartilha notas de Lavanda, Bergamota, Vetiver na proposta amadeirado cítrico (EDP (15 a 22%)).",
-          "linkedPerfumeId": "initio-parfums-prives-rehab-initio"
-        },
-        {
-          "name": "Eau Sauvage",
-          "brand": "Dior",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 520 a R$ 600 (ref. BR)",
-          "searchQuery": "Dior Eau Sauvage comprar",
-          "description": "Compartilha notas de Lavanda, Bergamota, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "dior-eau-sauvage"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "TORINI",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Ohana Kameala TORINI comprar",
-          "description": "Compartilha notas de Lavanda, Cedro, Sândalo na proposta amadeirado cítrico (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-torini"
-        },
-        {
-          "name": "Dubai Nights Midnight",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
-          "searchQuery": "Armaf Dubai Nights Midnight comprar",
-          "description": "Compartilha notas de Lavanda, Bergamota, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-dubai-nights-midnight"
-        }
-      ]
-    }
-  },
-  {
-    "id": "initio-parfums-prives-sugar-blast",
+    "id": "initio-parfums-sugar-blast",
     "name": "Sugar Blast",
     "brand": "Initio Parfums Privés",
     "line": "Sugar",
-    "imageUrl": "/images/perfumes/initio-parfums-prives-sugar-blast.png",
+    "imageUrl": "/images/perfumes/initio-parfums-sugar-blast.png",
     "category": "Original",
     "origin": "Internacional",
     "country": "França",
     "concentrationType": "EDP",
     "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Baunilha Doce",
-    "perfumer": "Equipe Initio Parfums Privés",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Initio Parfums",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
     "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Initio Parfums Privés alinhado à proposta baunilha doce",
+    "bottleColorType": "Frasco oficial Initio Parfums alinhado à proposta baunilha âmbar",
     "bottleGlassStyle": "tinted",
     "bottleLiquidHex": "#B67C3D",
     "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Initio Parfums Privés centrada nos acordes baunilha e doce.",
-    "summary": "Sugar Blast, de Initio Parfums Privés, apresenta construção baunilha doce voltada ao público compartilhável. Abre com Coco e Lavanda, evolui com Baunilha e Praliné e firma base de Cashmeran e Ambroxan.",
+    "bottleMeaning": "Criação Initio Parfums centrada nos acordes baunilha e âmbar.",
+    "summary": "Sugar Blast, de Initio Parfums, apresenta construção baunilha âmbar voltada ao público feminino. Abre com Coco e Lavanda, evolui com Baunilha e Praliné e firma base de Âmbar e Ambroxan.",
     "occasions": [
       "Noite",
       "Outono",
@@ -2927,20 +3035,20 @@
         "pct": 88
       },
       {
-        "name": "doce",
-        "pct": 81
+        "name": "âmbar",
+        "pct": 83
       },
       {
-        "name": "lavanda",
+        "name": "doce",
         "pct": 78
       },
       {
-        "name": "coco",
+        "name": "lavanda",
         "pct": 75
       },
       {
-        "name": "almiscarado",
-        "pct": 68
+        "name": "coco",
+        "pct": 72
       }
     ],
     "pyramid": {
@@ -2955,186 +3063,58 @@
         "Açúcar"
       ],
       "fundo": [
-        "Cashmeran",
+        "Âmbar",
         "Ambroxan",
         "Rum"
       ]
     },
     "buyingGuide": {
       "original": {
-        "name": "Initio Parfums Privés Sugar Blast (100ml)",
+        "name": "Initio Parfums Sugar Blast (100ml)",
         "brand": "Initio Parfums Privés",
-        "priceRange": "R$ 1.690 a R$ 2.200 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Initio Parfums Privés Sugar Blast comprar",
-        "note": "Versão EDP de Initio Parfums Privés comercializada no Brasil."
+        "priceRange": "R$ 3.150 a R$ 3.940 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Initio Parfums Sugar Blast comprar",
+        "note": "Versão oficial EDP de Initio Parfums comercializada no Brasil."
       },
       "similares": [
         {
-          "name": "Coconut Passion Fragrance Mist",
-          "brand": "Victoria's Secret",
-          "similarityLabel": "Proposta baunilha e doce semelhante (80%)",
-          "priceRange": "R$ 125 a R$ 175 (ref. BR)",
-          "searchQuery": "Victoria's Secret Coconut Passion Fragrance Mist comprar",
-          "description": "Compartilha notas de Coco, Baunilha na proposta floral frutado gourmand coco baunilha (Body Splash (2 a 4%)).",
-          "linkedPerfumeId": "vs-coconut-passion-mist"
-        },
-        {
-          "name": "Qaed Al Fursan Unlimited",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Proposta baunilha e doce semelhante (73%)",
-          "priceRange": "R$ 149 a R$ 209 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Qaed Al Fursan Unlimited comprar",
-          "description": "Compartilha notas de Coco, Baunilha na proposta oriental baunilha coco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-qaed-al-fursan-unlimited"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "X (Sauvage EDT)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Brian Peterson X (Sauvage EDT) comprar",
-          "description": "Compartilha notas de Lavanda, Baunilha na proposta baunilha doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-x-sauvage-edt"
-        },
-        {
-          "name": "SOLEIL CARAMEL 71",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (75%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala SOLEIL CARAMEL 71 comprar",
-          "description": "Compartilha notas de Coco, Baunilha, Praliné na proposta floral frutado leve (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-soleil-caramel-71"
-        }
-      ]
-    }
-  },
-  {
-    "id": "initio-parfums-prives-wild-rush",
-    "name": "Wild Rush",
-    "brand": "Initio Parfums Privés",
-    "line": "Wild",
-    "imageUrl": "/images/perfumes/initio-parfums-prives-wild-rush.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Initio Parfums Privés",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Initio Parfums Privés alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Initio Parfums Privés centrada nos acordes amadeirado e baunilha.",
-    "summary": "Wild Rush, de Initio Parfums Privés, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Bergamota e Lavanda, evolui com Baunilha e Caramelo e firma base de Caramelo e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Lavanda",
-        "Baunilha"
-      ],
-      "coracao": [
-        "Baunilha",
-        "Caramelo",
-        "Sândalo"
-      ],
-      "fundo": [
-        "Caramelo",
-        "Sândalo",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Initio Parfums Privés Wild Rush (100ml)",
-        "brand": "Initio Parfums Privés",
-        "priceRange": "R$ 1.820 a R$ 2.380 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Initio Parfums Privés Wild Rush comprar",
-        "note": "Versão EDP de Initio Parfums Privés comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Wild Rush Initio",
-          "brand": "Initio Parfums Privés",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.800 a R$ 2.350 (ref. BR)",
-          "searchQuery": "Initio Parfums Privés Wild Rush Initio comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Baunilha na proposta amadeirado baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "initio-parfums-prives-wild-rush-initio"
-        },
-        {
-          "name": "Burberry Goddess Eau de Parfum Intense",
+          "name": "Goddess Amber Vanilla",
           "brand": "Burberry",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 740 a R$ 940 (ref. BR)",
-          "searchQuery": "Burberry Burberry Goddess Eau de Parfum Intense comprar",
-          "description": "Compartilha notas de Lavanda, Baunilha, Patchouli na proposta aromático amadeirado quádrupla baunilha (EDP Intense (18 a 22%)).",
-          "linkedPerfumeId": "burberry-goddess-intense"
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (84%)",
+          "priceRange": "R$ 730 a R$ 970 (ref. BR)",
+          "searchQuery": "Burberry Goddess Amber Vanilla comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha, Âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "burberry-goddess-amber-vanilla"
+        },
+        {
+          "name": "PERFUME COLONIA CLASSIC BLACK POCKET",
+          "brand": "Essenciart",
+          "similarityLabel": "Proposta baunilha e doce semelhante (70%)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+          "searchQuery": "Essenciart PERFUME COLONIA CLASSIC BLACK POCKET comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta baunilha doce (Deo Colônia (5 a 10%)).",
+          "linkedPerfumeId": "essenciart-perfume-colonia-classic-black-pocket"
         }
       ],
       "inspirados": [
         {
-          "name": "Blu Fresh",
-          "brand": "Ohana Kameala",
+          "name": "LXXIX (Prada L´Homme)",
+          "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala Blu Fresh comprar",
-          "description": "Compartilha notas de Lavanda, Baunilha, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-blu-fresh"
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXIX (Prada L´Homme) comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta baunilha doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
         },
         {
-          "name": "Club de Nuit Intenso Fuego",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 390 a R$ 510 (ref. BR)",
-          "searchQuery": "Armaf Club de Nuit Intenso Fuego comprar",
-          "description": "Compartilha notas de Bergamota, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-intenso-fuego"
+          "name": "Lune d'Or",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 149 a R$ 185 (ref. BR)",
+          "searchQuery": "Nuancielo Lune d'Or comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta aromático baunilha lavanda (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-lune-dor"
         }
       ]
     }

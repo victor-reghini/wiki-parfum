@@ -1,261 +1,5 @@
 [
   {
-    "id": "montale-aoud-purple-rose-montale",
-    "name": "Aoud Purple Rose Montale",
-    "brand": "Montale",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/montale-aoud-purple-rose-montale.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Pierre Montale",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Montale com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Montale assinada em torno de amadeirado e âmbar.",
-    "summary": "Aoud Purple Rose Montale, da casa de nicho Montale, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Rosa e Açafrão, desenvolve corpo complexo de Oud e Sândalo e assenta em base duradoura de Couro e Almíscar Branco.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Rosa",
-        "Açafrão",
-        "Blackberry"
-      ],
-      "coracao": [
-        "Oud",
-        "Sândalo",
-        "Patchouli"
-      ],
-      "fundo": [
-        "Couro",
-        "Almíscar Branco",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montale Aoud Purple Rose Montale (100ml)",
-        "brand": "Montale",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Montale Aoud Purple Rose Montale comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Sirrah Tiziana Terenzi",
-          "brand": "Tiziana Terenzi",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
-          "searchQuery": "Tiziana Terenzi Sirrah Tiziana Terenzi comprar",
-          "description": "Compartilha notas de Rosa, Açafrão, Sândalo na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "tiziana-terenzi-sirrah-tiziana-terenzi"
-        },
-        {
-          "name": "Mana Nishane",
-          "brand": "Nishane",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (85%)",
-          "priceRange": "R$ 1.500 a R$ 1.950 (ref. BR)",
-          "searchQuery": "Nishane Mana Nishane comprar",
-          "description": "Compartilha notas de Rosa, Açafrão, Oud na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "nishane-mana-nishane"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXXIV (Scandal Absolu)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
-          "description": "Compartilha notas de Rosa, Oud, Couro na proposta amadeirado doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
-        },
-        {
-          "name": "Leather",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (92%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Par Fun Leather comprar",
-          "description": "Compartilha notas de Patchouli, Couro, Âmbar na proposta couro floral âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-leather"
-        }
-      ]
-    }
-  },
-  {
-    "id": "montale-aoud-velvet-montale",
-    "name": "Aoud Velvet Montale",
-    "brand": "Montale",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/montale-aoud-velvet-montale.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Pierre Montale",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Montale com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Montale assinada em torno de amadeirado e baunilha.",
-    "summary": "Aoud Velvet Montale, da casa de nicho Montale, apresenta uma construção amadeirado baunilha de perfil compartilhável. Inicia com Tiare Flower e Ylang-Ylang, desenvolve corpo complexo de Fava Tonka e Sândalo e assenta em base duradoura de Vanille e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "almiscarado",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Tiare Flower",
-        "Ylang-Ylang",
-        "Laranja"
-      ],
-      "coracao": [
-        "Fava Tonka",
-        "Sândalo",
-        "Oud"
-      ],
-      "fundo": [
-        "Vanille",
-        "Sândalo",
-        "Fava Tonka"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montale Aoud Velvet Montale (100ml)",
-        "brand": "Montale",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Montale Aoud Velvet Montale comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Voce Viva Eau de Parfum",
-          "brand": "Valentino",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 620 a R$ 810 (ref. BR)",
-          "searchQuery": "Valentino Voce Viva Eau de Parfum comprar",
-          "description": "Compartilha notas de Fava Tonka, Sândalo na proposta floral amadeirado baunilha cristalina (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-voce-viva-edp"
-        },
-        {
-          "name": "Woman in Gold",
-          "brand": "By Kilian",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 2.050 a R$ 2.700 (ref. BR)",
-          "searchQuery": "By Kilian Woman in Gold comprar",
-          "description": "Compartilha notas de Fava Tonka na proposta amadeirado baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "by-kilian-woman-in-gold"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXV (Chloe)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
-          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
-          "description": "Compartilha notas de Sândalo na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxv-chloe"
-        },
-        {
-          "name": "Blu Fresh",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (85%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala Blu Fresh comprar",
-          "description": "Segue a mesma proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-blu-fresh"
-        }
-      ]
-    }
-  },
-  {
     "id": "montale-arabians",
     "name": "Arabians",
     "brand": "Montale",
@@ -512,135 +256,6 @@
     }
   },
   {
-    "id": "montale-be-my-plum-montale",
-    "name": "Be My Plum Montale",
-    "brand": "Montale",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/montale-be-my-plum-montale.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Alta Perfumaria Montale",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Montale com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Montale assinada em torno de amadeirado e baunilha.",
-    "summary": "Be My Plum Montale, da casa de nicho Montale, apresenta uma construção amadeirado baunilha de perfil compartilhável. Inicia com Ameixa e Pimenta Rosa, desenvolve corpo complexo de Rosa e Ameixa e assenta em base duradoura de Almíscar e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Ameixa",
-        "Pimenta Rosa",
-        "Oud"
-      ],
-      "coracao": [
-        "Rosa",
-        "Ameixa",
-        "Tiare",
-        "Ylang Ylang"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Baunilha",
-        "Coco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montale Be My Plum Montale (100ml)",
-        "brand": "Montale",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Montale Be My Plum Montale comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Hawas Private Dulce",
-          "brand": "Rasasi",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 410 a R$ 530 (ref. BR)",
-          "searchQuery": "Rasasi Hawas Private Dulce comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Almíscar, Coco na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "rasasi-hawas-private-dulce"
-        },
-        {
-          "name": "Oud Bouquet",
-          "brand": "Lancôme",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (90%)",
-          "priceRange": "R$ 1150 a R$ 1550 (ref. BR)",
-          "searchQuery": "Lancôme Oud Bouquet comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Oud, Baunilha na proposta oriental amadeirado gourmand (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lancome-oud-bouquet"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXVI (Eternity)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
-        },
-        {
-          "name": "FLORA",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala FLORA comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-flora"
-        }
-      ]
-    }
-  },
-  {
     "id": "montale-blue-matcha",
     "name": "Blue Matcha",
     "brand": "Montale",
@@ -743,141 +358,10 @@
           "name": "Platine Blanc French Avenue",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "priceRange": "R$ 270 a R$ 360 (ref. BR)",
           "searchQuery": "French Avenue Platine Blanc French Avenue comprar",
           "description": "Compartilha notas de Groselha Preta, Limão Siciliano, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-platine-blanc-french-avenue"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XXX (Acqua di Gio)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
-          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
-          "description": "Compartilha notas de Cedro, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
-        },
-        {
-          "name": "Me And I",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Me And I comprar",
-          "description": "Compartilha notas de Bergamota, Patchouli na proposta floral amadeirado aromático (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-me-and-i"
-        }
-      ]
-    }
-  },
-  {
-    "id": "montale-blue-matcha-montale",
-    "name": "Blue Matcha Montale",
-    "brand": "Montale",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/montale-blue-matcha-montale.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Pierre Montale",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Montale com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Montale assinada em torno de amadeirado e âmbar.",
-    "summary": "Blue Matcha Montale, da casa de nicho Montale, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Chá e Groselha Preta, desenvolve corpo complexo de Couro e Cedro e assenta em base duradoura de Mate e Powdery Notes.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Chá",
-        "Groselha Preta",
-        "Limão Siciliano",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Couro",
-        "Cedro",
-        "Tabaco",
-        "Patchouli"
-      ],
-      "fundo": [
-        "Mate",
-        "Powdery Notes",
-        "Almíscar",
-        "Âmbar Cinzento"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montale Blue Matcha Montale (100ml)",
-        "brand": "Montale",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Montale Blue Matcha Montale comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Platine Blanc French Avenue",
-          "brand": "French Avenue",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
-          "searchQuery": "French Avenue Platine Blanc French Avenue comprar",
-          "description": "Compartilha notas de Groselha Preta, Limão Siciliano, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-platine-blanc-french-avenue"
-        },
-        {
-          "name": "Maahir Honor",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
-          "priceRange": "R$ 220 a R$ 300 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Maahir Honor comprar",
-          "description": "Compartilha notas de Limão Siciliano, Bergamota, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-maahir-honor"
+          "linkedPerfumeId": "french-avenue-platine-blanc"
         }
       ],
       "inspirados": [
@@ -1034,262 +518,6 @@
     }
   },
   {
-    "id": "montale-bubble-forever-montale",
-    "name": "Bubble Forever Montale",
-    "brand": "Montale",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/montale-bubble-forever-montale.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Âmbar Baunilha",
-    "perfumer": "Pierre Montale",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Montale com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Montale assinada em torno de âmbar e baunilha.",
-    "summary": "Bubble Forever Montale, da casa de nicho Montale, apresenta uma construção âmbar baunilha de perfil compartilhável. Inicia com Limão Siciliano e Néroli, desenvolve corpo complexo de Flor de Laranjeira e Rosa Búlgara e assenta em base duradoura de Toffee e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "âmbar",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "cítrico",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Limão Siciliano",
-        "Néroli",
-        "Toranja",
-        "Pera"
-      ],
-      "coracao": [
-        "Flor de Laranjeira",
-        "Rosa Búlgara",
-        "Jasmim",
-        "Canela"
-      ],
-      "fundo": [
-        "Toffee",
-        "Baunilha",
-        "Almíscar",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montale Bubble Forever Montale (100ml)",
-        "brand": "Montale",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Montale Bubble Forever Montale comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Instant Crush",
-          "brand": "Mancera",
-          "similarityLabel": "Alta afinidade âmbar e baunilha (91%)",
-          "priceRange": "R$ 890 a R$ 1.190 (ref. BR)",
-          "searchQuery": "Mancera Instant Crush comprar",
-          "description": "Compartilha notas de Rosa Búlgara, Jasmim, Baunilha na proposta oriental floral açafrão baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mancera-instant-crush"
-        },
-        {
-          "name": "Intense Cafe",
-          "brand": "Montale",
-          "similarityLabel": "Alta afinidade âmbar e baunilha (91%)",
-          "priceRange": "R$ 890 a R$ 1.190 (ref. BR)",
-          "searchQuery": "Montale Intense Cafe comprar",
-          "description": "Compartilha notas de Rosa Búlgara, Baunilha, Almíscar na proposta oriental baunilha rosa café (EDP (15 a 20%)).",
-          "linkedPerfumeId": "montale-intense-cafe"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Club de Nuit Bling Gold",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 350 a R$ 470 (ref. BR)",
-          "searchQuery": "Armaf Club de Nuit Bling Gold comprar",
-          "description": "Compartilha notas de Néroli, Rosa Búlgara, Almíscar na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-bling-gold"
-        },
-        {
-          "name": "LIII (Layton)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson LIII (Layton) comprar",
-          "description": "Compartilha notas de Baunilha, Âmbar na proposta âmbar floral especiado (Parfum (25 a 35%)).",
-          "linkedPerfumeId": "brian-peterson-liii-layton"
-        }
-      ]
-    }
-  },
-  {
-    "id": "montale-crazy-in-love-montale",
-    "name": "Crazy In Love Montale",
-    "brand": "Montale",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/montale-crazy-in-love-montale.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Âmbar Baunilha",
-    "perfumer": "Alta Perfumaria Montale",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Montale com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Montale assinada em torno de âmbar e baunilha.",
-    "summary": "Crazy In Love Montale, da casa de nicho Montale, apresenta uma construção âmbar baunilha de perfil feminino. Inicia com Rosa e Violeta, desenvolve corpo complexo de Açafrão e Brown sugar e assenta em base duradoura de Âmbar e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "âmbar",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Rosa",
-        "Violeta"
-      ],
-      "coracao": [
-        "Açafrão",
-        "Brown sugar"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Baunilha"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montale Crazy In Love Montale (100ml)",
-        "brand": "Montale",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Montale Crazy In Love Montale comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Instant Crush",
-          "brand": "Mancera",
-          "similarityLabel": "Alta afinidade âmbar e baunilha (91%)",
-          "priceRange": "R$ 890 a R$ 1.190 (ref. BR)",
-          "searchQuery": "Mancera Instant Crush comprar",
-          "description": "Compartilha notas de Rosa, Açafrão, Âmbar na proposta oriental floral açafrão baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mancera-instant-crush"
-        },
-        {
-          "name": "Eilish Eau de Parfum",
-          "brand": "Billie Eilish",
-          "similarityLabel": "Alta afinidade âmbar e baunilha (91%)",
-          "priceRange": "R$ 490 a R$ 650 (ref. BR)",
-          "searchQuery": "Billie Eilish Eilish Eau de Parfum comprar",
-          "description": "Compartilha notas de Rosa, Brown sugar, Âmbar na proposta oriental baunilha cacau frutas vermelhas (EDP (15 a 20%)).",
-          "linkedPerfumeId": "eilish-billie-eilish"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "BORN INTENSE",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (91%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala BORN INTENSE comprar",
-          "description": "Compartilha notas de Âmbar, Baunilha na proposta oriental floral baunilha bourbon (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-born-intense"
-        },
-        {
-          "name": "Nebras Elixir",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (91%)",
-          "priceRange": "R$ 249 a R$ 329 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Nebras Elixir comprar",
-          "description": "Compartilha notas de Rosa, Brown sugar, Âmbar na proposta oriental baunilha cacau (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-nebras-elixir"
-        }
-      ]
-    }
-  },
-  {
     "id": "montale-intense-cherry",
     "name": "Intense Cherry",
     "brand": "Montale",
@@ -1378,10 +606,10 @@
           "name": "L' Aventure Gold Al Haramain",
           "brand": "Al Haramain",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
           "searchQuery": "Al Haramain L' Aventure Gold Al Haramain comprar",
           "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-l-aventure-gold-al-haramain"
+          "linkedPerfumeId": "al-haramain-l-aventure-gold"
         },
         {
           "name": "Club de Nuit",
@@ -1411,135 +639,6 @@
           "searchQuery": "Thera Cosmeticos Afrodite comprar",
           "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta floral frutado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-afrodite"
-        }
-      ]
-    }
-  },
-  {
-    "id": "montale-intense-pepper-montale",
-    "name": "Intense Pepper Montale",
-    "brand": "Montale",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/montale-intense-pepper-montale.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Pierre Montale",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Montale com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Montale assinada em torno de amadeirado e âmbar.",
-    "summary": "Intense Pepper Montale, da casa de nicho Montale, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Pimenta Preta e Limão Siciliano, desenvolve corpo complexo de Pimenta Preta e Pimenta e assenta em base duradoura de Cedro e Oud.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "cítrico",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pimenta Preta",
-        "Limão Siciliano",
-        "Pimenta Rosa"
-      ],
-      "coracao": [
-        "Pimenta Preta",
-        "Pimenta",
-        "Cedro"
-      ],
-      "fundo": [
-        "Cedro",
-        "Oud",
-        "Almíscar Branco",
-        "Musgo de Carvalho"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montale Intense Pepper Montale (100ml)",
-        "brand": "Montale",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Montale Intense Pepper Montale comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Wild Vetiver",
-          "brand": "Creed",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 2.600 a R$ 3.450 (ref. BR)",
-          "searchQuery": "Creed Wild Vetiver comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "creed-wild-vetiver"
-        },
-        {
-          "name": "Nisean Parfums de Marly",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Parfums de Marly Nisean Parfums de Marly comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Cedro na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "parfums-de-marly-nisean-parfums-de-marly"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Club De Nuit Elite",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
-          "searchQuery": "Armaf Club De Nuit Elite comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Pimenta, Almíscar Branco na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-elite"
-        },
-        {
-          "name": "LXXXIV (Scandal Absolu)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Oud na proposta amadeirado doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
         }
       ]
     }
@@ -2018,10 +1117,10 @@
           "name": "Roses de Chloe",
           "brand": "Chloé",
           "similarityLabel": "Proposta âmbar e cítrico semelhante (83%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "priceRange": "R$ 460 a R$ 520 (ref. BR)",
           "searchQuery": "Chloé Roses de Chloe comprar",
           "description": "Compartilha notas de Rosa, Almíscar Branco, Âmbar na proposta âmbar cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "chloe-roses-de-chloe"
+          "linkedPerfumeId": "chloe-roses-de"
         }
       ],
       "inspirados": [
@@ -2155,10 +1254,10 @@
           "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
           "searchQuery": "Brian Peterson LXXIX - Inspiração Olfativa Prada L´Homme | Prada - comprar",
           "description": "Compartilha notas de Sândalo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxxix-inspiracao-olfativa-prada-l-homme-prada"
+          "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
         },
         {
           "name": "Vetiver",
@@ -2411,10 +1510,10 @@
           "name": "X - Inspiração Olfativa Sauvage EDT | Christian Dior -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson X - Inspiração Olfativa Sauvage EDT | Christian Dior - comprar",
           "description": "Compartilha notas de Bergamota, Rosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-x-inspiracao-olfativa-sauvage-edt-christian-dior"
+          "linkedPerfumeId": "brian-peterson-x-sauvage-edt"
         }
       ]
     }
@@ -2530,16 +1629,16 @@
           "name": "X - Inspiração Olfativa Sauvage EDT | Christian Dior -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (85%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson X - Inspiração Olfativa Sauvage EDT | Christian Dior - comprar",
           "description": "Compartilha notas de Bergamota, Pimenta, Rosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-x-inspiracao-olfativa-sauvage-edt-christian-dior"
+          "linkedPerfumeId": "brian-peterson-x-sauvage-edt"
         },
         {
           "name": "Lussac",
           "brand": "Thera Cosméticos",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 105 a R$ 159",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Thera Cosmeticos Lussac comprar",
           "description": "Compartilha notas de Bergamota, Limão Siciliano, Rosa na proposta oriental amadeirado cítrico (EDP (15 a 18%)).",
           "linkedPerfumeId": "thera-lussac"
@@ -3147,10 +2246,10 @@
           "name": "Aoud Purple Rose Montale",
           "brand": "Montale",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (92%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
           "searchQuery": "Montale Aoud Purple Rose Montale comprar",
           "description": "Compartilha notas de Couro, Oud, Açafrão na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-aoud-purple-rose-montale"
+          "linkedPerfumeId": "montale-aoud-purple-rose"
         }
       ],
       "inspirados": [
@@ -3424,10 +2523,10 @@
           "name": "X - Inspiração Olfativa Sauvage EDT | Christian Dior -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson X - Inspiração Olfativa Sauvage EDT | Christian Dior - comprar",
           "description": "Compartilha notas de Bergamota, Rosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-x-inspiracao-olfativa-sauvage-edt-christian-dior"
+          "linkedPerfumeId": "brian-peterson-x-sauvage-edt"
         }
       ]
     }
@@ -3556,7 +2655,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson Lix comprar",
           "description": "Compartilha notas de Bergamota, Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lix"
+          "linkedPerfumeId": "brian-peterson-lix-aventus"
         }
       ]
     }
@@ -3649,22 +2748,22 @@
       },
       "similares": [
         {
-          "name": "Aoud Purple Rose Montale",
-          "brand": "Montale",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Montale Aoud Purple Rose Montale comprar",
-          "description": "Compartilha notas de Rosa, Açafrão, Blackberry na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-aoud-purple-rose-montale"
-        },
-        {
           "name": "Sirrah Tiziana Terenzi",
           "brand": "Tiziana Terenzi",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
+          "priceRange": "R$ 1.150 a R$ 1.390 (ref. BR)",
           "searchQuery": "Tiziana Terenzi Sirrah Tiziana Terenzi comprar",
           "description": "Compartilha notas de Rosa, Açafrão, Sândalo na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "tiziana-terenzi-sirrah-tiziana-terenzi"
+          "linkedPerfumeId": "tiziana-terenzi-sirrah"
+        },
+        {
+          "name": "Octavian",
+          "brand": "Electimuss",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 3.980 a R$ 4.980 (ref. BR)",
+          "searchQuery": "Electimuss Octavian comprar",
+          "description": "Compartilha notas de Rosa, Açafrão, Oud na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "electimuss-octavian"
         }
       ],
       "inspirados": [
@@ -4024,22 +3123,22 @@
       },
       "similares": [
         {
-          "name": "Aoud Velvet Montale",
-          "brand": "Montale",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Montale Aoud Velvet Montale comprar",
-          "description": "Compartilha notas de Tiare Flower, Ylang-Ylang, Laranja na proposta amadeirado baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-aoud-velvet-montale"
-        },
-        {
           "name": "Marfa",
           "brand": "Memo Paris",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.350 a R$ 1.410 (ref. BR)",
+          "priceRange": "R$ 1.590 a R$ 2.190 (ref. BR)",
           "searchQuery": "Memo Paris Marfa comprar",
           "description": "Compartilha notas de Ylang-Ylang, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "memo-paris-marfa"
+          "linkedPerfumeId": "memo-marfa"
+        },
+        {
+          "name": "The Forward",
+          "brand": "Mind Games",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.720 a R$ 2.220 (ref. BR)",
+          "searchQuery": "Mind Games The Forward comprar",
+          "description": "Compartilha notas de Fava Tonka, Sândalo na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "mind-games-the-forward"
         }
       ],
       "inspirados": [
@@ -4151,7 +3250,7 @@
       "similares": [
         {
           "name": "Água de Colônia Rino",
-          "brand": "Ciclo",
+          "brand": "Ciclo Cosméticos",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
           "priceRange": "R$ 70 a R$ 120 (ref. BR)",
           "searchQuery": "Ciclo Água de Colônia Rino comprar",
@@ -4159,13 +3258,13 @@
           "linkedPerfumeId": "ciclo-agua-de-colonia-rino"
         },
         {
-          "name": "Água de Colônia Rino",
-          "brand": "Ciclo Cosméticos",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 72 a R$ 97 (ref. BR)",
-          "searchQuery": "Ciclo Cosméticos Água de Colônia Rino comprar",
-          "description": "Compartilha notas de Lavanda, Jasmim, Cedro na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-agua-de-colonia-rino"
+          "name": "Philos Pura",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
+          "priceRange": "R$ 210 a R$ 260 (ref. BR)",
+          "searchQuery": "Maison Alhambra Philos Pura comprar",
+          "description": "Compartilha notas de Lavanda, Citruses, Jasmim na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-philos-pura"
         }
       ],
       "inspirados": [
@@ -4454,7 +3553,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Montale",
+    "perfumer": "Alta Perfumaria Montale",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -4530,15 +3629,6 @@
       },
       "similares": [
         {
-          "name": "Be My Plum Montale",
-          "brand": "Montale",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Montale Be My Plum Montale comprar",
-          "description": "Compartilha notas de Ameixa, Pimenta Rosa, Oud na proposta amadeirado baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-be-my-plum-montale"
-        },
-        {
           "name": "Gold Street",
           "brand": "Bond No. 9",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
@@ -4546,6 +3636,15 @@
           "searchQuery": "Bond No. 9 Gold Street comprar",
           "description": "Compartilha notas de Pimenta Rosa, Almíscar, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "bond-no-9-gold-street"
+        },
+        {
+          "name": "Bia",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 99 a R$ 126 (ref. BR)",
+          "searchQuery": "Giovanna Baby Bia comprar",
+          "description": "Compartilha notas de Ameixa, Baunilha na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "giovanna-baby-bia"
         }
       ],
       "inspirados": [
@@ -5220,7 +4319,7 @@
     "volumeOptions": "100ml",
     "audience": "Feminino",
     "olfactoryFamily": "Baunilha Âmbar",
-    "perfumer": "Equipe Montale",
+    "perfumer": "Alta Perfumaria Montale",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -5292,15 +4391,6 @@
       },
       "similares": [
         {
-          "name": "Crazy In Love Montale",
-          "brand": "Montale",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Montale Crazy In Love Montale comprar",
-          "description": "Compartilha notas de Rosa, Violeta, Açafrão na proposta âmbar baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-crazy-in-love-montale"
-        },
-        {
           "name": "The Coveted Duchess Rose",
           "brand": "Penhaligon's",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (84%)",
@@ -5308,6 +4398,15 @@
           "searchQuery": "Penhaligon's The Coveted Duchess Rose comprar",
           "description": "Compartilha notas de Rosa, Âmbar, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "penhaligon-s-the-coveted-duchess-rose"
+        },
+        {
+          "name": "Constellation Diamond",
+          "brand": "Thameen",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (80%)",
+          "priceRange": "R$ 1.800 a R$ 2.250 (ref. BR)",
+          "searchQuery": "Thameen Constellation Diamond comprar",
+          "description": "Compartilha notas de Rosa, Violeta, Açafrão na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thameen-constellation-diamond"
         }
       ],
       "inspirados": [
@@ -6213,6 +5312,136 @@
     }
   },
   {
+    "id": "europerfumes-montale-herbal-aquatica",
+    "name": "Herbal Aquatica",
+    "brand": "Montale",
+    "line": "Herbal",
+    "imageUrl": "/images/perfumes/europerfumes-montale-herbal-aquatica.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Europerfumes Montale",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Europerfumes Montale alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Europerfumes Montale centrada nos acordes amadeirado e baunilha.",
+    "summary": "Herbal Aquatica, de Europerfumes Montale, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Hortelã e Bergamota da Calábria, evolui com Flor de Lótus e Notas Marinhas e firma base de Sândalo e Baunilha.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Hortelã",
+        "Bergamota da Calábria",
+        "Herbal Notes",
+        "Sálvia"
+      ],
+      "coracao": [
+        "Flor de Lótus",
+        "Notas Marinhas",
+        "Chá Verde",
+        "Papyrus"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Baunilha",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Europerfumes Montale Herbal Aquatica (100ml)",
+        "brand": "Montale",
+        "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Europerfumes Montale Herbal Aquatica comprar",
+        "note": "Versão oficial EDP de Europerfumes Montale comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Travel Size Amyi IX",
+          "brand": "Amyi",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
+          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
+          "searchQuery": "Amyi Travel Size Amyi IX comprar",
+          "description": "Compartilha notas de Sândalo, Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amyi-travel-size-amyi-ix"
+        },
+        {
+          "name": "FEME inspirado em Fame - PR",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala FEME inspirado em Fame - PR comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Sândalo, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-feme-inspirado-em-fame-pr"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "C - Inspiração Olfativa Angel | Mugler -",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson C - Inspiração Olfativa Angel | Mugler - comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Sândalo, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-c-inspiracao-olfativa-angel-mugler"
+        },
+        {
+          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Lumière Enchantée - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Baunilha, Âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
+        }
+      ]
+    }
+  },
+  {
     "id": "montale-honey-aoud",
     "name": "Honey Aoud",
     "brand": "Montale",
@@ -6331,6 +5560,137 @@
     }
   },
   {
+    "id": "europerfumes-montale-infinity",
+    "name": "Infinity",
+    "brand": "Montale",
+    "line": "Infinity",
+    "imageUrl": "/images/perfumes/europerfumes-montale-infinity.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Europerfumes Montale",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Europerfumes Montale alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Europerfumes Montale centrada nos acordes amadeirado e baunilha.",
+    "summary": "Infinity, de Europerfumes Montale, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Cereja e Ameixa, evolui com Oud e Couro e firma base de Baunilha e Açúcar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cereja",
+        "Ameixa",
+        "Pimenta Rosa",
+        "Cardamomo"
+      ],
+      "coracao": [
+        "Oud",
+        "Couro",
+        "Rosa",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Açúcar",
+        "Âmbar",
+        "Tabaco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Europerfumes Montale Infinity (100ml)",
+        "brand": "Montale",
+        "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Europerfumes Montale Infinity comprar",
+        "note": "Versão oficial EDP de Europerfumes Montale comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Travel Size Amyi IX",
+          "brand": "Amyi",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
+          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
+          "searchQuery": "Amyi Travel Size Amyi IX comprar",
+          "description": "Compartilha notas de Sândalo, Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amyi-travel-size-amyi-ix"
+        },
+        {
+          "name": "Holy Berry",
+          "brand": "D'Orsay",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+          "searchQuery": "D'Orsay Holy Berry comprar",
+          "description": "Compartilha notas de Cardamomo, Oud, Sândalo na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "d-orsay-holy-berry"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Oud, Couro na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        },
+        {
+          "name": "Ameer Al Oudh Intense Oud",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 169 a R$ 229 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Ameer Al Oudh Intense Oud comprar",
+          "description": "Compartilha notas de Oud, Sândalo, Baunilha na proposta oriental amadeirado baunilha defumado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-ameer-al-oudh"
+        }
+      ]
+    }
+  },
+  {
     "id": "montale-intense-pepper",
     "name": "Intense Pepper",
     "brand": "Montale",
@@ -6419,15 +5779,6 @@
       },
       "similares": [
         {
-          "name": "Intense Pepper Montale",
-          "brand": "Montale",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Montale Intense Pepper Montale comprar",
-          "description": "Compartilha notas de Pimenta Preta, Limão Siciliano, Pimenta Rosa na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-intense-pepper-montale"
-        },
-        {
           "name": "au The Vert",
           "brand": "Bvlgari",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
@@ -6435,6 +5786,15 @@
           "searchQuery": "Bvlgari au The Vert comprar",
           "description": "Compartilha notas de Limão Siciliano, Pimenta Rosa, Cedro na proposta amadeirado âmbar (EDC (3 a 6%)).",
           "linkedPerfumeId": "bvlgari-au-the-vert"
+        },
+        {
+          "name": "Women",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Calvin Klein Women comprar",
+          "description": "Compartilha notas de Limão Siciliano, Pimenta Rosa, Pimenta na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "calvin-klein-women"
         }
       ],
       "inspirados": [
@@ -7050,7 +6410,7 @@
           "name": "The Only One Eau de Parfum",
           "brand": "Dolce & Gabbana",
           "similarityLabel": "Proposta doce e baunilha semelhante (84%)",
-          "priceRange": "R$ 540 a R$ 710",
+          "priceRange": "R$ 540 a R$ 710 (ref. BR)",
           "searchQuery": "Dolce & Gabbana The Only One Eau de Parfum comprar",
           "description": "Compartilha notas de Laranja Amarga, Café, Baunilha na proposta oriental baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "dg-the-only-one-edp"
@@ -7558,7 +6918,7 @@
         },
         {
           "name": "Intense Red Tobacco",
-          "brand": "Europerfumes Mancera",
+          "brand": "Mancera",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 1.760 a R$ 2.200 (ref. BR)",
           "searchQuery": "Europerfumes Mancera Intense Red Tobacco comprar",
@@ -9250,7 +8610,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
           "description": "Compartilha notas de Toranja, Cedro, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         }
       ]
     }
@@ -10211,10 +9571,10 @@
           "name": "Marshmallow Blush Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Proposta cítrico e frutado semelhante (86%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
           "searchQuery": "Paris Corner Marshmallow Blush Paris Corner comprar",
           "description": "Compartilha notas de Citruses, Almíscar Branco na proposta cítrico doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-marshmallow-blush-paris-corner"
+          "linkedPerfumeId": "paris-corner-marshmallow-blush"
         }
       ],
       "inspirados": [
@@ -10575,7 +9935,7 @@
       "similares": [
         {
           "name": "Oro e Miele",
-          "brand": "Giardini Di Toscana",
+          "brand": "Giardini di Toscana",
           "similarityLabel": "Proposta baunilha e doce semelhante (75%)",
           "priceRange": "R$ 1.110 a R$ 1.390 (ref. BR)",
           "searchQuery": "Giardini Di Toscana Oro e Miele comprar",
@@ -10606,10 +9966,10 @@
           "name": "Khair Felicity Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
           "searchQuery": "Paris Corner Khair Felicity Paris Corner comprar",
           "description": "Compartilha notas de Rosa, Baunilha na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-khair-felicity-paris-corner"
+          "linkedPerfumeId": "paris-corner-khair-felicity"
         }
       ]
     }
@@ -10703,10 +10063,10 @@
           "name": "Mônica",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 22 a R$ 47 (ref. BR)",
+          "priceRange": "R$ 24 a R$ 35 (ref. BR)",
           "searchQuery": "Jequiti Mônica comprar",
           "description": "Compartilha notas de Framboesa, Baunilha, Âmbar na proposta baunilha âmbar (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "jequiti-monica"
+          "linkedPerfumeId": "monica-jequiti"
         },
         {
           "name": "Coconut Passion",
@@ -11210,7 +10570,7 @@
         },
         {
           "name": "Coco Extreme",
-          "brand": "Comptoir",
+          "brand": "Comptoir Sud Pacifique",
           "similarityLabel": "Proposta baunilha e doce semelhante (78%)",
           "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
           "searchQuery": "Comptoir Coco Extreme comprar",

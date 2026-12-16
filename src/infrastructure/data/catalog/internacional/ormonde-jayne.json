@@ -217,15 +217,6 @@
       },
       "similares": [
         {
-          "name": "Arabesque",
-          "brand": "Europerfumes Ormonde Jayne",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
-          "searchQuery": "Europerfumes Ormonde Jayne Arabesque comprar",
-          "description": "Compartilha notas de Bergamota, Pimenta Preta, Rosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "europerfumes-ormonde-jayne-arabesque"
-        },
-        {
           "name": "Borderline",
           "brand": "Cépages",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
@@ -233,6 +224,15 @@
           "searchQuery": "Cépages Borderline comprar",
           "description": "Compartilha notas de Rosa, Patchouli, Musgo na proposta amadeirado cítrico (EDP (15 a 20%)).",
           "linkedPerfumeId": "cepages-borderline"
+        },
+        {
+          "name": "Jasmine Freak",
+          "brand": "Room 1015",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 1.370 a R$ 1.710 (ref. BR)",
+          "searchQuery": "Room 1015 Jasmine Freak comprar",
+          "description": "Compartilha notas de Pimenta Preta, Rosa, Oud na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "room-1015-jasmine-freak"
         }
       ],
       "inspirados": [
@@ -252,7 +252,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XLIII - Inspiração Creed Aventus Absolu | Creed- comprar",
           "description": "Compartilha notas de Groselha Preta, Bergamota, Rosa na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xliii-inspiracao-creed-aventus-absolu-creed"
+          "linkedPerfumeId": "brian-peterson-xliii-creed-aventus-absolu"
         }
       ]
     }
@@ -617,10 +617,10 @@
           "name": "My Way Intense",
           "brand": "Giorgio Armani",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
           "searchQuery": "Giorgio Armani My Way Intense comprar",
           "description": "Compartilha notas de Tuberosa, Flor de Laranjeira, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "giorgio-armani-my-way-intense"
+          "linkedPerfumeId": "armani-my-way-intense"
         }
       ],
       "inspirados": [
@@ -731,10 +731,10 @@
           "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (90%)",
-          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
+          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
           "searchQuery": "Azzaro The Most Wanted comprar",
           "description": "Compartilha notas de Baunilha de Madagascar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "azzaro-the-most-wanted"
+          "linkedPerfumeId": "azzaro-the-most-wanted-parfum"
         },
         {
           "name": "Santal Calling",
@@ -888,10 +888,10 @@
           "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
           "description": "Compartilha notas de Groselha Preta, Cashmeran, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         }
       ]
     }
@@ -1112,10 +1112,10 @@
           "name": "Blue Matcha Montale",
           "brand": "Montale",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (92%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "priceRange": "R$ 750 a R$ 810 (ref. BR)",
           "searchQuery": "Montale Blue Matcha Montale comprar",
           "description": "Compartilha notas de Bergamota, Âmbar, Tabaco na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-blue-matcha-montale"
+          "linkedPerfumeId": "montale-blue-matcha"
         },
         {
           "name": "Selfie Live Green - Mini",
@@ -1386,10 +1386,10 @@
           "name": "X - Inspiração Olfativa Sauvage EDT | Christian Dior -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (91%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson X - Inspiração Olfativa Sauvage EDT | Christian Dior - comprar",
           "description": "Compartilha notas de Bergamota, Pimenta Rosa, Pimenta na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-x-inspiracao-olfativa-sauvage-edt-christian-dior"
+          "linkedPerfumeId": "brian-peterson-x-sauvage-edt"
         },
         {
           "name": "Last Man",
@@ -1793,6 +1793,264 @@
     }
   },
   {
+    "id": "europerfumes-ormonde-jayne-qi",
+    "name": "Qi",
+    "brand": "Ormonde Jayne",
+    "line": "Qi",
+    "imageUrl": "/images/perfumes/europerfumes-ormonde-jayne-qi.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Âmbar Cítrico",
+    "perfumer": "Equipe Europerfumes Ormonde Jayne",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Europerfumes Ormonde Jayne alinhado à proposta âmbar cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Europerfumes Ormonde Jayne centrada nos acordes âmbar e cítrico.",
+    "summary": "Qi, de Europerfumes Ormonde Jayne, apresenta construção âmbar cítrico voltada ao público compartilhável. Abre com Limão Siciliano e Néroli, evolui com Chá e Osmanthus e firma base de Almíscar e Benjoim.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "aromático",
+        "pct": 73
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Néroli",
+        "Chá"
+      ],
+      "coracao": [
+        "Chá",
+        "Osmanthus",
+        "Violeta",
+        "Hedione"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Benjoim",
+        "Mirra"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Europerfumes Ormonde Jayne Qi (100ml)",
+        "brand": "Ormonde Jayne",
+        "priceRange": "R$ 1.440 a R$ 1.800 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Europerfumes Ormonde Jayne Qi comprar",
+        "note": "Versão oficial Parfum de Europerfumes Ormonde Jayne comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Neroli Portofino Parfum",
+          "brand": "Tom Ford",
+          "similarityLabel": "Alta afinidade âmbar e cítrico (97%)",
+          "priceRange": "R$ 1.450 a R$ 2.450 (ref. BR)",
+          "searchQuery": "Tom Ford Neroli Portofino Parfum comprar",
+          "description": "Compartilha notas de Limão Siciliano, Néroli, Almíscar na proposta cítrico (Parfum (20 a 28%)).",
+          "linkedPerfumeId": "tom-ford-neroli-portofino-parfum"
+        },
+        {
+          "name": "Candy L'Eau",
+          "brand": "Prada",
+          "similarityLabel": "Proposta âmbar e cítrico semelhante (81%)",
+          "priceRange": "R$ 520 a R$ 590 (ref. BR)",
+          "searchQuery": "Prada Candy L'Eau comprar",
+          "description": "Compartilha notas de Almíscar, Benjoim na proposta âmbar cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "prada-candy-l-eau"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXX (Acqua di Gio)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
+          "description": "Compartilha notas de Néroli na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
+        },
+        {
+          "name": "ARCTIC",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Valentino Viegas ARCTIC comprar",
+          "description": "Compartilha notas de Almíscar na proposta cítrico floral branco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "valentino-viegas-arctic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "europerfumes-ormonde-jayne-tsarina",
+    "name": "Tsarina",
+    "brand": "Ormonde Jayne",
+    "line": "Tsarina",
+    "imageUrl": "/images/perfumes/europerfumes-ormonde-jayne-tsarina.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Baunilha Âmbar",
+    "perfumer": "Equipe Europerfumes Ormonde Jayne",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Europerfumes Ormonde Jayne alinhado à proposta baunilha âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Europerfumes Ormonde Jayne centrada nos acordes baunilha e âmbar.",
+    "summary": "Tsarina, de Europerfumes Ormonde Jayne, apresenta construção baunilha âmbar voltada ao público compartilhável. Abre com Bergamota e Laranja, evolui com Hedione e Frésia e firma base de Ládano e Couro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "almiscarado",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Laranja",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Hedione",
+        "Frésia",
+        "Jasmim Sambac",
+        "Íris"
+      ],
+      "fundo": [
+        "Ládano",
+        "Couro",
+        "Camurça"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Europerfumes Ormonde Jayne Tsarina (100ml)",
+        "brand": "Ormonde Jayne",
+        "priceRange": "R$ 1.440 a R$ 1.800 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Europerfumes Ormonde Jayne Tsarina comprar",
+        "note": "Versão oficial Parfum de Europerfumes Ormonde Jayne comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Jardin Jaune",
+          "brand": "Condé Parfum",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (92%)",
+          "priceRange": "R$ 360 a R$ 440 (ref. BR)",
+          "searchQuery": "Condé Parfum Jardin Jaune comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim Sambac na proposta baunilha âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "conde-parfum-jardin-jaune"
+        },
+        {
+          "name": "Future Memories",
+          "brand": "Byredo",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 1.680 a R$ 2.170 (ref. BR)",
+          "searchQuery": "Byredo Future Memories comprar",
+          "description": "Compartilha notas de Laranja, Íris, Ládano na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "byredo-future-memories"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Rose’s",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
+          "searchQuery": "Par Fun Rose’s comprar",
+          "description": "Compartilha notas de Jasmim Sambac na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-rose-s"
+        },
+        {
+          "name": "Lxxxiii",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson Lxxxiii comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim Sambac na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiii"
+        }
+      ]
+    }
+  },
+  {
     "id": "ormonde-jayne-vanilla-aube",
     "name": "Vanilla Aube",
     "brand": "Ormonde Jayne",
@@ -2144,10 +2402,10 @@
           "name": "Al Oud Amethyst Lattafa",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
           "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
           "description": "Compartilha notas de Jasmim, Pimenta Rosa, Bergamota na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst"
         },
         {
           "name": "Tubéreuse Indiana",
@@ -2308,6 +2566,125 @@
           "searchQuery": "Nuancielo Real King Absolu comprar",
           "description": "Compartilha notas de Toranja, Cardamomo, Bergamota na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-real-king-absolu"
+        }
+      ]
+    }
+  },
+  {
+    "id": "europerfumes-ormonde-jayne-xi-an",
+    "name": "Xi'an",
+    "brand": "Ormonde Jayne",
+    "line": "Xi'an",
+    "imageUrl": "/images/perfumes/europerfumes-ormonde-jayne-xi-an.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Especiado",
+    "perfumer": "Equipe Europerfumes Ormonde Jayne",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Europerfumes Ormonde Jayne alinhado à proposta amadeirado especiado",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Europerfumes Ormonde Jayne centrada nos acordes amadeirado e especiado.",
+    "summary": "Xi'an, de Europerfumes Ormonde Jayne, apresenta construção amadeirado especiado voltada ao público compartilhável. Abre com Pimenta Preta e Pimenta, evolui com Cedro e Rhubarb e firma base de Sândalo e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 81
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Preta",
+        "Pimenta",
+        "Noz-moscada"
+      ],
+      "coracao": [
+        "Cedro",
+        "Rhubarb"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Cedro",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Europerfumes Ormonde Jayne Xi'an (100ml)",
+        "brand": "Ormonde Jayne",
+        "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Europerfumes Ormonde Jayne Xi'an comprar",
+        "note": "Versão oficial EDP de Europerfumes Ormonde Jayne comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Ice*Men",
+          "brand": "Mugler",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Mugler Ice*Men comprar",
+          "description": "Compartilha notas de Noz-moscada, Almíscar na proposta amadeirado especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "mugler-ice-men"
+        },
+        {
+          "name": "Declaration D Un Soir Intense",
+          "brand": "Cartier",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (87%)",
+          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
+          "searchQuery": "Cartier Declaration D Un Soir Intense comprar",
+          "description": "Compartilha notas de Pimenta, Noz-moscada, Sândalo na proposta amadeirado especiado (EDT (5 a 15%)).",
+          "linkedPerfumeId": "cartier-declaration-d-un-soir-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XXXII (Boss Bottled Night)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
+          "searchQuery": "Brian Peterson XXXII (Boss Bottled Night) comprar",
+          "description": "Compartilha notas de Cedro, Sândalo, Almíscar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xxxii-boss-bottled-night"
+        },
+        {
+          "name": "Giocattolo",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Giocattolo comprar",
+          "description": "Compartilha notas de Noz-moscada, Sândalo na proposta amadeirado especiado floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-giocattolo"
         }
       ]
     }

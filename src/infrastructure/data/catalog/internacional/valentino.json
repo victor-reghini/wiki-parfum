@@ -953,7 +953,7 @@
           "name": "Paradoxe",
           "brand": "Prada",
           "similarityLabel": "Mesmo estilo floral moderno com baunilha Bourbon",
-          "priceRange": "R$ 720 a R$ 890",
+          "priceRange": "R$ 720 a R$ 890 (ref. BR)",
           "searchQuery": "Prada Paradoxe 90ml comprar",
           "description": "Mais voltado a néroli e pera do que a cassis e madeira guaiac.",
           "linkedPerfumeId": "prada-paradoxe-edp"
@@ -962,7 +962,7 @@
           "name": "La Vie Est Belle",
           "brand": "Lancôme",
           "similarityLabel": "Mesmo protagonismo doce de groselha e baunilha",
-          "priceRange": "R$ 620 a R$ 790",
+          "priceRange": "R$ 690 a R$ 840 (ref. BR)",
           "searchQuery": "La Vie Est Belle 100ml comprar",
           "description": "Mais doce e atalcado pelo pralinê e pela íris, com projeção ainda maior.",
           "linkedPerfumeId": "la-vie-est-belle"
@@ -973,7 +973,7 @@
           "name": "Eudora Rouge",
           "brand": "Eudora",
           "similarityLabel": "Alternativa nacional frutada-amadeirada noturna",
-          "priceRange": "R$ 210 a R$ 245",
+          "priceRange": "R$ 210 a R$ 245 (ref. BR)",
           "searchQuery": "Eudora Rouge Eau de Parfum comprar",
           "description": "Entrega assinatura marcante de frutas vermelhas com flores e fundo amadeirado.",
           "linkedPerfumeId": "eudora-rouge"
@@ -1329,7 +1329,7 @@
           "priceRange": "R$ 460 a R$ 790 (ref. BR)",
           "searchQuery": "Rabanne Olympea Parfum comprar",
           "description": "Compartilha notas de Baunilha Bourbon, Jasmim, Benjoim na proposta floral (Parfum (20 a 28%)).",
-          "linkedPerfumeId": "rabanne-olympea-parfum"
+          "linkedPerfumeId": "rabanne-olympea-extrait-de-parfum"
         }
       ],
       "inspirados": [
@@ -1689,7 +1689,7 @@
           "name": "Y Eau de Parfum",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Mesmo estilo jovem de sálvia, gengibre e madeiras",
-          "priceRange": "R$ 650 a R$ 820",
+          "priceRange": "R$ 650 a R$ 820 (ref. BR)",
           "searchQuery": "YSL Y Eau de Parfum comprar",
           "description": "Substitui a folha de violeta salgada por maçã verde crocante com projeção maior.",
           "linkedPerfumeId": "y-edp-ysl"
@@ -1698,7 +1698,7 @@
           "name": "Invictus",
           "brand": "Rabanne",
           "similarityLabel": "Frescor marinho doce de referência",
-          "priceRange": "R$ 490 a R$ 630",
+          "priceRange": "R$ 540 a R$ 680 (ref. BR)",
           "searchQuery": "Invictus Rabanne EDT comprar",
           "description": "Mais aquático-doce e esportivo, compartilha o apelo moderno elogiado em festas.",
           "linkedPerfumeId": "invictus-rabanne"
@@ -1709,7 +1709,7 @@
           "name": "Essencial Exclusivo Masculino",
           "brand": "Natura",
           "similarityLabel": "Especiado amadeirado nacional de porte elegante",
-          "priceRange": "R$ 229 a R$ 269",
+          "priceRange": "R$ 249 a R$ 289 (ref. BR)",
           "searchQuery": "Natura Essencial Exclusivo Masculino comprar",
           "description": "Traz gengibre e especiarias frescas sobre madeira nobre para trabalho e eventos.",
           "linkedPerfumeId": "essencial-exclusivo-masculino"
@@ -1958,7 +1958,7 @@
           "name": "Jobs Intense",
           "brand": "LAB 8",
           "similarityLabel": "Alternativa acessível (85% afim)",
-          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
           "searchQuery": "LAB 8 Jobs Intense Eau de Parfum comprar",
           "description": "Compartilha notas de Baunilha, Lavanda, Vetiver na proposta amadeirado especiado (EDP (15 a 20%)).",
           "linkedPerfumeId": "lab8-jobs-intense"
@@ -2202,10 +2202,10 @@
           "name": "Lxv",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
           "searchQuery": "Brian Peterson Lxv comprar",
           "description": "Segue a mesma proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxv"
+          "linkedPerfumeId": "brian-peterson-lxv-chloe"
         },
         {
           "name": "Andrô",
@@ -3086,127 +3086,6 @@
     }
   },
   {
-    "id": "valentino-valentino-donna-eau-de-parfum",
-    "name": "Valentino Donna Eau de Parfum",
-    "brand": "Valentino",
-    "line": "Donna",
-    "imageUrl": "/images/perfumes/valentino-valentino-donna-eau-de-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Chipre Floral",
-    "perfumer": "Sonia Constant",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco icônico inteiro cravejado em Rockstuds rosados com placa dourada",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#E8A6B4",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Frasco original de Valentino alinhado à assinatura chipre floral.",
-    "summary": "Elegância romana clássica construída ao redor de rosa búlgara e íris atalcada equilibradas por bergamota, couro macio e baunilha.",
-    "occasions": [
-      "Outono",
-      "Inverno",
-      "Noite",
-      "Trabalho"
-    ],
-    "climateStats": {
-      "inverno": 70,
-      "primavera": 80,
-      "verao": 70,
-      "outono": 76,
-      "dia": 80,
-      "noite": 80
-    },
-    "accords": [
-      {
-        "name": "atalcado",
-        "pct": 90
-      },
-      {
-        "name": "floral branco",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 80
-      },
-      {
-        "name": "amadeirado",
-        "pct": 76
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota"
-      ],
-      "coracao": [
-        "Íris",
-        "Rosa Búlgara"
-      ],
-      "fundo": [
-        "Couro",
-        "Baunilha",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Valentino Valentino Donna Eau de Parfum (100ml)",
-        "brand": "Valentino",
-        "priceRange": "R$ 690 a R$ 890 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
-        "searchQuery": "Valentino Valentino Donna Eau de Parfum comprar",
-        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Lily Eau de Parfum",
-          "brand": "O Boticário",
-          "similarityLabel": "Proposta atalcado e floral branco semelhante (87%)",
-          "priceRange": "R$ 299 a R$ 339 (ref. BR)",
-          "searchQuery": "Lily Eau de Parfum O Boticario 75ml comprar",
-          "description": "Compartilha notas de Íris, Rosa Búlgara, Baunilha na proposta floral bouquet (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lily-edp"
-        },
-        {
-          "name": "N°5 Eau de Parfum",
-          "brand": "Chanel",
-          "similarityLabel": "Proposta atalcado e floral branco semelhante (87%)",
-          "priceRange": "R$ 990 a R$ 1.290 (ref. BR)",
-          "searchQuery": "Chanel N 5 Eau de Parfum 100ml comprar",
-          "description": "Compartilha notas de Bergamota, Íris, Rosa Búlgara na proposta floral aldeídico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chanel-n5-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Elena",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Elena comprar",
-          "description": "Compartilha notas de Bergamota, Rosa Búlgara, Baunilha na proposta floral (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-elena"
-        },
-        {
-          "name": "LXXVI (Eternity)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
-          "description": "Compartilha notas de Rosa Búlgara, Baunilha, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
-        }
-      ]
-    }
-  },
-  {
     "id": "valentino-gold",
     "name": "Gold",
     "brand": "Valentino",
@@ -3439,10 +3318,10 @@
           "name": "Juicy Melange Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
           "description": "Compartilha notas de Absoluto de Jasmim, Extrato de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+          "linkedPerfumeId": "paris-corner-juicy-melange"
         },
         {
           "name": "CXXV (Gabrielle)",
@@ -4049,10 +3928,10 @@
           "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (79%)",
-          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
+          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
           "searchQuery": "Azzaro The Most Wanted comprar",
           "description": "Compartilha notas de Gengibre, Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "azzaro-the-most-wanted"
+          "linkedPerfumeId": "azzaro-the-most-wanted-parfum"
         }
       ],
       "inspirados": [
@@ -4212,7 +4091,7 @@
     "volumeOptions": "100ml",
     "audience": "Masculino",
     "olfactoryFamily": "Baunilha Cítrico",
-    "perfumer": "Equipe Valentino",
+    "perfumer": "Perfumaria Valentino",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -4318,7 +4197,8 @@
           "linkedPerfumeId": "maison-alhambra-salvo-intense"
         }
       ]
-    }
+    },
+    "year": 2016
   },
   {
     "id": "valentino-uomo-intense-born-in-roma",
@@ -4561,7 +4441,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XCIII - Inspiração Olfativa Idole | Lancôme - comprar",
           "description": "Compartilha notas de Bergamota, Rosa, Jasmim na proposta baunilha cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xciii-inspiracao-olfativa-idole-lancome"
+          "linkedPerfumeId": "brian-peterson-xciii-idole"
         }
       ]
     }
@@ -4809,135 +4689,6 @@
           "searchQuery": "Thera Cosmeticos Apolo comprar",
           "description": "Compartilha notas de Bergamota na proposta aromático fougère maçã (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-apolo"
-        }
-      ]
-    }
-  },
-  {
-    "id": "valentino-valentino-uomo-intense",
-    "name": "Valentino Uomo Intense",
-    "brand": "Valentino",
-    "line": "Valentino",
-    "imageUrl": "/images/perfumes/valentino-valentino-uomo-intense.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Baunilha Cítrico",
-    "perfumer": "Equipe Valentino",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Valentino alinhado à proposta baunilha cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Valentino centrada nos acordes baunilha e cítrico.",
-    "summary": "Valentino Uomo Intense, de Valentino, apresenta construção baunilha cítrico voltada ao público compartilhável. Abre com Laranja e Mandarina, evolui com Íris e Fava Tonka e firma base de Baunilha e Couro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "aromático",
-        "pct": 76
-      },
-      {
-        "name": "atalcado",
-        "pct": 69
-      },
-      {
-        "name": "fresco",
-        "pct": 66
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Laranja",
-        "Mandarina",
-        "Sálvia Esclareia"
-      ],
-      "coracao": [
-        "Íris",
-        "Fava Tonka",
-        "Offering an alluring contrast"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Couro",
-        "Giving it a lasting",
-        "Masculine finish"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Valentino Valentino Uomo Intense (100ml)",
-        "brand": "Valentino",
-        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
-        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
-        "searchQuery": "Valentino Valentino Uomo Intense comprar",
-        "note": "Versão oficial EDP de Valentino comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Habit Rouge",
-          "brand": "Guerlain",
-          "similarityLabel": "Proposta baunilha e cítrico semelhante (80%)",
-          "priceRange": "R$ 480 a R$ 540 (ref. BR)",
-          "searchQuery": "Guerlain Habit Rouge comprar",
-          "description": "Compartilha notas de Mandarina, Baunilha, Couro na proposta baunilha cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "guerlain-habit-rouge"
-        },
-        {
-          "name": "Uomo Intense",
-          "brand": "Valentino",
-          "similarityLabel": "Alta afinidade baunilha e cítrico (92%)",
-          "priceRange": "R$ 720 a R$ 950 (ref. BR)",
-          "searchQuery": "Valentino Uomo Intense comprar",
-          "description": "Compartilha notas de Mandarina, Sálvia Esclareia, Íris na proposta baunilha cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-uomo-intense"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Crater",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Crater comprar",
-          "description": "Compartilha notas de Fava Tonka, Baunilha na proposta aromático fougère baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-crater"
-        },
-        {
-          "name": "Giovanna Baby Premium Blanc Vanilla",
-          "brand": "Giovanna Baby",
-          "similarityLabel": "Alternativa acessível (80% afim)",
-          "priceRange": "R$ 45 a R$ 70 (ref. BR)",
-          "searchQuery": "Giovanna Baby Giovanna Baby Premium Blanc Vanilla comprar",
-          "description": "Compartilha notas de Baunilha na proposta baunilha cítrico (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "giovanna-baby-giovanna-baby-premium-blanc-vanilla"
         }
       ]
     }
@@ -5193,255 +4944,6 @@
           "searchQuery": "Nuancielo Ark of Gold comprar",
           "description": "Compartilha notas de Bergamota, Cedro na proposta amadeirado aromático pralinê (EDP (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-ark-of-gold"
-        }
-      ]
-    }
-  },
-  {
-    "id": "valentino-uomo-intense-edp",
-    "name": "Valentino Uomo Intense Eau de Parfum",
-    "brand": "Valentino",
-    "line": "Valentino Uomo",
-    "imageUrl": "/images/perfumes/valentino-uomo-intense-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Couro Oriental",
-    "perfumer": "Perfumaria Valentino",
-    "year": 2016,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Valentino Uomo (Couro Oriental)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#4A4340",
-    "bottleAccentHex": "#1F1B1A",
-    "bottleMeaning": "Identidade visual da linha Valentino Uomo com foco em atalcado e baunilha.",
-    "summary": "Valentino Uomo Intense Eau de Parfum de Valentino traz perfil couro oriental com notas de Mandarina, Sálvia Esclareia, Íris, Baunilha Negra.",
-    "occasions": [
-      "Noite fria",
-      "Jantares elegantes",
-      "Inverno"
-    ],
-    "climateStats": {
-      "inverno": 86,
-      "primavera": 64,
-      "verao": 32,
-      "outono": 84,
-      "dia": 54,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "atalcado",
-        "pct": 32
-      },
-      {
-        "name": "baunilha",
-        "pct": 26
-      },
-      {
-        "name": "âmbar",
-        "pct": 22
-      },
-      {
-        "name": "amadeirado",
-        "pct": 20
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina",
-        "Sálvia Esclareia"
-      ],
-      "coracao": [
-        "Íris",
-        "Fava Tonka"
-      ],
-      "fundo": [
-        "Baunilha Negra",
-        "Couro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Valentino Valentino Uomo Intense Eau de Parfum (50ml, 100ml)",
-        "brand": "Valentino",
-        "priceRange": "R$ 650 a R$ 840",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Valentino Valentino Uomo Intense Eau de Parfum comprar",
-        "note": "Versão oficial EDP (15 a 20%) dentro da linha Valentino Uomo de Valentino."
-      },
-      "similares": [
-        {
-          "name": "Odyssey Homme",
-          "brand": "Armaf",
-          "similarityLabel": "Proposta atalcado e baunilha semelhante (82%)",
-          "priceRange": "R$ 220 a R$ 390 (ref. BR)",
-          "searchQuery": "Armaf Odyssey Homme comprar",
-          "description": "Compartilha notas de Íris, Baunilha Negra, Couro na proposta oriental (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-odyssey-homme"
-        },
-        {
-          "name": "Prada L'Homme Intense Eau de Parfum",
-          "brand": "Prada",
-          "similarityLabel": "Proposta atalcado e âmbar semelhante (76%)",
-          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
-          "searchQuery": "Prada Prada L'Homme Intense Eau de Parfum comprar",
-          "description": "Compartilha notas de Íris, Fava Tonka, Couro na proposta oriental amadeirado íris couro (EDP (15 a 20%)).",
-          "linkedPerfumeId": "prada-lhomme-intense"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Absoluto Cod",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Par Fun Absoluto Cod comprar",
-          "description": "Compartilha notas de Mandarina, Fava Tonka, Baunilha Negra na proposta oriental especiado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-absoluto-cod"
-        },
-        {
-          "name": "Kayaan Classic",
-          "brand": "Al Wataniah",
-          "similarityLabel": "Contratipo de perfil próximo (89%)",
-          "priceRange": "R$ 169 a R$ 229 (ref. BR)",
-          "searchQuery": "Al Wataniah Kayaan Classic comprar",
-          "description": "Compartilha notas de Íris, Baunilha Negra na proposta amadeirado floral íris (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-wataniah-kayaan-classic"
-        }
-      ]
-    }
-  },
-  {
-    "id": "valentino-voce-viva",
-    "name": "Voce Viva",
-    "brand": "Valentino",
-    "line": "Voce",
-    "imageUrl": "/images/perfumes/valentino-voce-viva.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Honorine Blanc",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Valentino alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Valentino centrada nos acordes amadeirado e baunilha.",
-    "summary": "Voce Viva, de Valentino, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Mandarina e Bergamota, evolui com Flor de Laranjeira e Gardênia e firma base de Baunilha e Fava Tonka.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina",
-        "Bergamota",
-        "Gengibre"
-      ],
-      "coracao": [
-        "Flor de Laranjeira",
-        "Gardênia"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Fava Tonka",
-        "Almíscar",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Valentino Voce Viva (100ml)",
-        "brand": "Valentino",
-        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Valentino Voce Viva comprar",
-        "note": "Versão EDP de Valentino comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Tendre Poison",
-          "brand": "Dior",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
-          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
-          "searchQuery": "Dior Tendre Poison comprar",
-          "description": "Compartilha notas de Mandarina, Baunilha, Sândalo na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "dior-tendre-poison"
-        },
-        {
-          "name": "Hugo Deep Red",
-          "brand": "Hugo Boss",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
-          "searchQuery": "Hugo Boss Hugo Deep Red comprar",
-          "description": "Compartilha notas de Mandarina, Gengibre, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "hugo-boss-hugo-deep-red"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXV (Chloe)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
-          "searchQuery": "Brian Peterson LXV (Chloe) comprar",
-          "description": "Compartilha notas de Bergamota, Baunilha, Sândalo na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxv-chloe"
-        },
-        {
-          "name": "La Folie",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
-          "searchQuery": "Par Fun La Folie comprar",
-          "description": "Compartilha notas de Baunilha, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-la-folie"
         }
       ]
     }
@@ -5911,10 +5413,10 @@
           "name": "Spicebomb Extreme Eau de Parfum",
           "brand": "Viktor & Rolf",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+          "priceRange": "R$ 740 a R$ 950 (ref. BR)",
           "searchQuery": "Viktor & Rolf Spicebomb Extreme Eau de Parfum comprar",
           "description": "Compartilha notas de Canela, Lavanda, Baunilha na proposta oriental especiado tabaco baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "vr-spicebomb-extreme"
+          "linkedPerfumeId": "spicebomb-extreme"
         },
         {
           "name": "Stronger With You Intensely",

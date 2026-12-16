@@ -9,6 +9,7 @@ import {
   getUniquePerfumeNotes,
   perfumeHasAllNotes,
 } from '../../domain/services/noteFilterUtils';
+import { resolvePerfumeOwnPriceRange } from '../../domain/services/perfumePriceUtils';
 import { PERFUMES_CATALOG } from '../../infrastructure/data/perfumesCatalog';
 
 class InMemoryComparisonStorage implements IComparisonStorage {
@@ -386,5 +387,46 @@ describe('ManageComparisonUseCase', () => {
     const removed = useCase.toggle(third.ids, 'b');
     expect(removed.status).toBe('removed');
     expect(removed.ids).toEqual(['a', 'c']);
+  });
+});
+
+describe('Catalog deduplication and own-price consistency', () => {
+  it('keeps deduplicated brands/perfumes and synchronizes linked recommendation prices', () => {
+    const byId = new Map(PERFUMES_CATALOG.map((item) => [item.id, item]));
+
+    const montaleCrazyInLove = PERFUMES_CATALOG.filter(
+      (item) => item.brand === 'Montale' && /crazy in love/i.test(item.name),
+    );
+    expect(montaleCrazyInLove).toHaveLength(1);
+    expect(montaleCrazyInLove[0].id).toBe('montale-crazy-in-love');
+
+    const sacratuEuforiaItems = PERFUMES_CATALOG.filter(
+      (item) => item.brand === 'Sacratu' && /euforia/i.test(item.name),
+    );
+    expect(sacratuEuforiaItems).toHaveLength(1);
+    expect(sacratuEuforiaItems[0].id).toBe('sacratu-euforia');
+    expect(resolvePerfumeOwnPriceRange(sacratuEuforiaItems[0])).toBe('R$ 135 a R$ 169 (ref. BR)');
+
+    const deprecatedBrands = new Set([
+      'Europerfumes Montale',
+      'Ciclo',
+      'Dolce e Gabanna',
+      'alabsar',
+      'maisonalhambra',
+      'Loccitane',
+    ]);
+    expect(PERFUMES_CATALOG.some((item) => deprecatedBrands.has(item.brand))).toBe(false);
+
+    for (const perfume of PERFUMES_CATALOG) {
+      for (const rec of [...perfume.buyingGuide.similares, ...perfume.buyingGuide.inspirados]) {
+        if (!rec.linkedPerfumeId) continue;
+        const linked = byId.get(rec.linkedPerfumeId);
+        expect(linked).toBeDefined();
+        if (linked) {
+          expect(rec.brand).toBe(linked.brand);
+          expect(rec.priceRange).toBe(resolvePerfumeOwnPriceRange(linked));
+        }
+      }
+    }
   });
 });

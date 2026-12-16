@@ -589,6 +589,126 @@
     }
   },
   {
+    "id": "iscents-ferou-black",
+    "name": "FEROU BLACK",
+    "brand": "I-Scents",
+    "line": "FEROU",
+    "imageUrl": "/images/perfumes/iscents-ferou-black.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Iscents",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Iscents alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Iscents centrada nos acordes amadeirado e baunilha.",
+    "summary": "FEROU BLACK, de Iscents, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com A frescura vibrante de maçã e bergamota, evolui com A combinação intensa de canela e rosa e firma base de O poder do cedro e envolvente.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "A frescura vibrante de maçã",
+        "bergamota"
+      ],
+      "coracao": [
+        "A combinação intensa de canela",
+        "rosa",
+        "jasmim exalam sofisticação",
+        "sensualidade"
+      ],
+      "fundo": [
+        "O poder do cedro",
+        "envolvente",
+        "resultando em uma fragrância bombástica",
+        "inesquecível"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Iscents FEROU BLACK (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Iscents FEROU BLACK comprar",
+        "note": "Versão oficial EDT de Iscents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Javanese Patchouli Essenze",
+          "brand": "Ermenegildo Zegna",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 650 a R$ 830 (ref. BR)",
+          "searchQuery": "Ermenegildo Zegna Javanese Patchouli Essenze comprar",
+          "description": "Compartilha notas de bergamota, rosa, O poder do cedro na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "ermenegildo-zegna-javanese-patchouli-essenze"
+        },
+        {
+          "name": "Lion Noir",
+          "brand": "WePink",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (79%)",
+          "priceRange": "R$ 104 a R$ 132 (ref. BR)",
+          "searchQuery": "WePink Lion Noir comprar",
+          "description": "Compartilha notas de rosa, jasmim exalam sofisticação na proposta amadeirado cítrico (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-lion-noir"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Blu Fresh",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala Blu Fresh comprar",
+          "description": "Compartilha notas de O poder do cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-blu-fresh"
+        }
+      ]
+    }
+  },
+  {
     "id": "i-scents-importado-belle",
     "name": "Importado Belle",
     "brand": "I-Scents",
@@ -682,10 +802,10 @@
           "name": "\"Classique\"",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 440 a R$ 500 (ref. BR)",
+          "priceRange": "R$ 560 a R$ 730 (ref. BR)",
           "searchQuery": "Jean Paul Gaultier \"Classique\" comprar",
           "description": "Compartilha notas de as notas de rosa, a base é marcada por notas de baunilha, âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "jean-paul-gaultier-classique"
+          "linkedPerfumeId": "jpg-classique-edp"
         },
         {
           "name": "Durrat Al Aroos Love",
@@ -1060,10 +1180,10 @@
           "name": "Al Oud Amethyst Lattafa",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
           "searchQuery": "Lattafa Perfumes Al Oud Amethyst Lattafa comprar",
           "description": "Compartilha notas de as notas de rosa, jasmim se combinam harmoniosamente, a base é enriquecida com notas de âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst-lattafa"
+          "linkedPerfumeId": "lattafa-perfumes-al-oud-amethyst"
         }
       ],
       "inspirados": [
@@ -1326,6 +1446,134 @@
     }
   },
   {
+    "id": "iscents-noir-gem-i-scents",
+    "name": "Noir Gem I-Scents",
+    "brand": "I-Scents",
+    "line": "Noir",
+    "imageUrl": "/images/perfumes/iscents-noir-gem-i-scents.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Iscents",
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (5 a 15%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco oficial Iscents alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Iscents centrada nos acordes amadeirado e âmbar.",
+    "summary": "Noir Gem I-Scents, de Iscents, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com alecrim e artemísia, evolui com coentro e cravo e firma base de couro e sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "alecrim",
+        "artemísia",
+        "lavanda",
+        "manjericão",
+        "lúcia-lima",
+        "bergamota"
+      ],
+      "coracao": [
+        "coentro",
+        "cravo",
+        "canela",
+        "junípero",
+        "jasmim",
+        "angélica"
+      ],
+      "fundo": [
+        "couro",
+        "sândalo",
+        "abeto",
+        "âmbar",
+        "patchouli",
+        "musgo de carvalho"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Iscents Noir Gem I-Scents (100ml)",
+        "brand": "I-Scents",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Iscents Noir Gem I-Scents comprar",
+        "note": "Versão oficial EDT de Iscents comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Drakkar Noir",
+          "brand": "Guy Laroche",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+          "searchQuery": "Guy Laroche Drakkar Noir comprar",
+          "description": "Compartilha notas de alecrim, artemísia, lavanda na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "guy-laroche-drakkar-noir"
+        },
+        {
+          "name": "Original",
+          "brand": "Lacoste",
+          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
+          "priceRange": "R$ 290 a R$ 350 (ref. BR)",
+          "searchQuery": "Lacoste Original comprar",
+          "description": "Compartilha notas de lavanda, cravo, sândalo na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lacoste-original"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Inebriante For Her Eua Parfum Pocket",
+          "brand": "Hinode",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 45 a R$ 70 (ref. BR)",
+          "searchQuery": "Hinode Inebriante For Her Eua Parfum Pocket comprar",
+          "description": "Compartilha notas de bergamota, sândalo, âmbar na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "hinode-inebriante-for-her-eua-parfum-pocket"
+        }
+      ]
+    }
+  },
+  {
     "id": "i-scents-purple-rose-iscents",
     "name": "Purple Rose Iscents",
     "brand": "I-Scents",
@@ -1417,10 +1665,10 @@
           "name": "Elegance |Inspiração Olfativa Idôle",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
           "searchQuery": "Sacratu Elegance |Inspiração Olfativa Idôle comprar",
           "description": "Compartilha notas de equilibradas pela cintilante bergamota, uma pitada de pimenta rosa, a sensualidade do jasmim na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-elegance-inspiracao-olfativa-idole"
+          "linkedPerfumeId": "sacratu-elegance-edp"
         },
         {
           "name": "Nº 17 Flor Sensual",

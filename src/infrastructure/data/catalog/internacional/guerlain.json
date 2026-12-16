@@ -1107,10 +1107,10 @@
           "name": "Love Story Chloé",
           "brand": "Chloé",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 280 a R$ 350 (ref. BR)",
+          "priceRange": "R$ 540 a R$ 740 (ref. BR)",
           "searchQuery": "Chloé Love Story Chloé comprar",
           "description": "Compartilha notas de Limão siciliano, Bergamota, Rosa na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-love-story-chloe"
+          "linkedPerfumeId": "chloe-love-story-edp"
         },
         {
           "name": "Rosé",
@@ -1264,7 +1264,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
           "description": "Segue a mesma proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         }
       ]
     }
@@ -1360,10 +1360,10 @@
           "name": "Love Story Chloé",
           "brand": "Chloé",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 280 a R$ 350 (ref. BR)",
+          "priceRange": "R$ 540 a R$ 740 (ref. BR)",
           "searchQuery": "Chloé Love Story Chloé comprar",
           "description": "Compartilha notas de bergamota, limão petitgrain, flor de laranjeira na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-love-story-chloe"
+          "linkedPerfumeId": "chloe-love-story-edp"
         },
         {
           "name": "Hilfiger Girl Summer",
@@ -1625,10 +1625,10 @@
           "name": "Love Story Chloé",
           "brand": "Chloé",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 280 a R$ 350 (ref. BR)",
+          "priceRange": "R$ 540 a R$ 740 (ref. BR)",
           "searchQuery": "Chloé Love Story Chloé comprar",
           "description": "Compartilha notas de Bergamota, Neróli, Água de Flor de Laranjeira na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-love-story-chloe"
+          "linkedPerfumeId": "chloe-love-story-edp"
         }
       ],
       "inspirados": [
@@ -1999,10 +1999,10 @@
           "name": "La Victorie",
           "brand": "Eudora",
           "similarityLabel": "Proposta baunilha e cítrico semelhante (87%)",
-          "priceRange": "R$ 240 a R$ 310 (ref. BR)",
+          "priceRange": "R$ 219 a R$ 255 (ref. BR)",
           "searchQuery": "Eudora La Victorie comprar",
           "description": "Compartilha notas de Bergamota, Baunilha na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "eudora-la-victorie"
+          "linkedPerfumeId": "la-victorie-eudora"
         }
       ],
       "inspirados": [
@@ -2141,7 +2141,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson Lxvi comprar",
           "description": "Compartilha notas de Tangerina, Rosa, Nota de Peónia na proposta floral branco frutado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxvi"
+          "linkedPerfumeId": "brian-peterson-lxvi-miss-dior-blooming-bouquet"
         },
         {
           "name": "Fany",
@@ -2907,7 +2907,7 @@
           "name": "Tommy Girl Eau de Toilette",
           "brand": "Tommy Hilfiger",
           "similarityLabel": "Alternativa acessível (82% afim)",
-          "priceRange": "R$ 270 a R$ 370",
+          "priceRange": "R$ 270 a R$ 370 (ref. BR)",
           "searchQuery": "Tommy Hilfiger Tommy Girl Eau de Toilette comprar",
           "description": "Compartilha notas de Toranja, Pimenta Rosa na proposta floral frutado (EDT (8 a 14%)).",
           "linkedPerfumeId": "tommy-hilfiger-tommy-girl-edt"
@@ -3904,7 +3904,7 @@
           "name": "Fairy",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 160 a R$ 210",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Nuancielo Fairy comprar",
           "description": "Compartilha notas de Lichia, Bergamota, Rosa na proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-fairy"
@@ -4431,125 +4431,6 @@
           "searchQuery": "Par Fun Spicy comprar",
           "description": "Compartilha notas de Açafrão, Canela, Patchouli na proposta amadeirado especiado tabaco (EDP (15 a 20%)).",
           "linkedPerfumeId": "parfun-spicy"
-        }
-      ]
-    }
-  },
-  {
-    "id": "guerlain-habit-rouge",
-    "name": "Habit Rouge",
-    "brand": "Guerlain",
-    "line": "Habit",
-    "imageUrl": "/images/perfumes/guerlain-habit-rouge.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Baunilha Cítrico",
-    "perfumer": "Equipe Guerlain",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Guerlain alinhado à proposta baunilha cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Guerlain centrada nos acordes baunilha e cítrico.",
-    "summary": "Habit Rouge, de Guerlain, apresenta construção baunilha cítrico voltada ao público masculino. Abre com Limão Siciliano e Mandarina, evolui com Baunilha e Couro e firma base de Mandarina e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "fresco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Limão Siciliano",
-        "Mandarina",
-        "Baunilha"
-      ],
-      "coracao": [
-        "Baunilha",
-        "Couro"
-      ],
-      "fundo": [
-        "Mandarina",
-        "Baunilha",
-        "Couro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Guerlain Habit Rouge (100ml)",
-        "brand": "Guerlain",
-        "priceRange": "R$ 480 a R$ 540 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Guerlain Habit Rouge comprar",
-        "note": "Versão EDT de Guerlain comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Eros Eau de Parfum",
-          "brand": "Versace",
-          "similarityLabel": "Proposta baunilha e cítrico semelhante (78%)",
-          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
-          "searchQuery": "Versace Eros Eau de Parfum comprar",
-          "description": "Compartilha notas de Limão Siciliano, Mandarina, Baunilha na proposta oriental amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "versace-eros-edp"
-        },
-        {
-          "name": "Sublime Vanille",
-          "brand": "Creed",
-          "similarityLabel": "Proposta baunilha e cítrico semelhante (73%)",
-          "priceRange": "R$ 1.500 a R$ 1.620 (ref. BR)",
-          "searchQuery": "Creed Sublime Vanille comprar",
-          "description": "Compartilha notas de Limão Siciliano, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "creed-sublime-vanille"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Lussac",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 105 a R$ 159",
-          "searchQuery": "Thera Cosmeticos Lussac comprar",
-          "description": "Compartilha notas de Limão Siciliano, Baunilha na proposta oriental amadeirado cítrico (EDP (15 a 18%)).",
-          "linkedPerfumeId": "thera-lussac"
-        },
-        {
-          "name": "Alpha Blanche Eau de Parfum",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Nuancielo Alpha Blanche Eau de Parfum comprar",
-          "description": "Compartilha notas de Limão Siciliano, Baunilha na proposta cítrico cremoso baunilha limão (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-alpha-blanche"
         }
       ]
     }
@@ -5192,7 +5073,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson III comprar",
           "description": "Compartilha notas de Framboesa, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-iii"
+          "linkedPerfumeId": "brian-peterson-iii-angel-share-paradis"
         }
       ]
     }
@@ -5291,10 +5172,10 @@
           "name": "Água de Cheiro Tenerife",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alta afinidade cítrico e floral branco (89%)",
-          "priceRange": "R$ 110 a R$ 135 (ref. BR)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
           "searchQuery": "Água de Cheiro Água de Cheiro Tenerife comprar",
           "description": "Compartilha notas de Lavanda, Alecrim na proposta aromático floral branco (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "agua-de-cheiro-agua-de-cheiro-tenerife"
+          "linkedPerfumeId": "agua-de-cheiro-tenerife"
         }
       ],
       "inspirados": [
@@ -5407,7 +5288,7 @@
           "name": "5th Avenue Eau de Parfum",
           "brand": "Elizabeth Arden",
           "similarityLabel": "Proposta atalcado e floral branco semelhante (83%)",
-          "priceRange": "R$ 180 a R$ 260",
+          "priceRange": "R$ 180 a R$ 260 (ref. BR)",
           "searchQuery": "Elizabeth Arden 5th Avenue Eau de Parfum comprar",
           "description": "Compartilha notas de Bergamota, Violeta, Íris na proposta floral (EDP (15 a 20%)).",
           "linkedPerfumeId": "elizabeth-arden-5th-avenue-edp"
@@ -5817,136 +5698,6 @@
     }
   },
   {
-    "id": "guerlain-l-homme-ideal",
-    "name": "L'Homme Ideal",
-    "brand": "Guerlain",
-    "line": "L'Homme",
-    "imageUrl": "/images/perfumes/guerlain-l-homme-ideal.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Thierry Wasser",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Guerlain alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Guerlain centrada nos acordes amadeirado e baunilha.",
-    "summary": "L'Homme Ideal, de Guerlain, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Amêndoa e Spices, evolui com Cereja e Baunilha e firma base de Fava Tonka e Couro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Amêndoa",
-        "Spices",
-        "Lavanda",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Cereja",
-        "Baunilha",
-        "Incenso",
-        "Rosa Búlgara"
-      ],
-      "fundo": [
-        "Fava Tonka",
-        "Couro",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Guerlain L'Homme Ideal (100ml)",
-        "brand": "Guerlain",
-        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Guerlain L'Homme Ideal comprar",
-        "note": "Versão EDP de Guerlain comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Nightflight",
-          "brand": "Joop!",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
-          "searchQuery": "Joop! Nightflight comprar",
-          "description": "Compartilha notas de Amêndoa, Lavanda, Rosa Búlgara na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "joop-nightflight"
-        },
-        {
-          "name": "Avanguardia",
-          "brand": "Xerjoff",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 2.670 a R$ 3.470 (ref. BR)",
-          "searchQuery": "Xerjoff Avanguardia comprar",
-          "description": "Compartilha notas de Cereja, Rosa Búlgara, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "xerjoff-avanguardia"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Blu Fresh",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala Blu Fresh comprar",
-          "description": "Compartilha notas de Lavanda, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-blu-fresh"
-        },
-        {
-          "name": "Perfume Nº LVIII",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
-          "description": "Compartilha notas de Lavanda, Bergamota, Fava Tonka na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
-        }
-      ]
-    }
-  },
-  {
     "id": "guerlain-l-homme-ideal-intense",
     "name": "L'Homme Ideal Intense",
     "brand": "Guerlain",
@@ -6076,136 +5827,6 @@
     }
   },
   {
-    "id": "guerlain-l-homme-ideal-parfum",
-    "name": "L'Homme Idéal Parfum",
-    "brand": "Guerlain",
-    "line": "L'Homme",
-    "imageUrl": "/images/perfumes/guerlain-l-homme-ideal-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Guerlain",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Guerlain alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Guerlain centrada nos acordes amadeirado e cítrico.",
-    "summary": "L'Homme Idéal Parfum, de Guerlain, apresenta construção familia olfativa: voltada ao público masculino. Abre com Amaretto e Bergamota, evolui com Patchouli e Oriza e firma base de Acorde de Sândalo e Almíscar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Amaretto",
-        "Bergamota",
-        "Acorde Picante"
-      ],
-      "coracao": [
-        "Patchouli",
-        "Oriza",
-        "Notas de couro",
-        "Néroli"
-      ],
-      "fundo": [
-        "Acorde de Sândalo",
-        "Almíscar",
-        "Esteva",
-        "Vetiver"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Guerlain L'Homme Idéal Parfum (100ml)",
-        "brand": "Guerlain",
-        "priceRange": "R$ 960 a R$ 1.220 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Guerlain L'Homme Idéal Parfum comprar",
-        "note": "Versão oficial EDP de Guerlain comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Explorer Infinite",
-          "brand": "Montblanc",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
-          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
-          "searchQuery": "Montblanc Explorer Infinite comprar",
-          "description": "Compartilha notas de Bergamota, Patchouli, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "montblanc-explorer-infinite"
-        },
-        {
-          "name": "Karus Gold Absolu",
-          "brand": "Khadlaj",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 320 a R$ 420 (ref. BR)",
-          "searchQuery": "Khadlaj Karus Gold Absolu comprar",
-          "description": "Compartilha notas de Bergamota, Almíscar, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "khadlaj-karus-gold-absolu"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Hipos",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (90%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Hipos comprar",
-          "description": "Compartilha notas de Bergamota, Patchouli, Almíscar na proposta chipre frutado esfumaçado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-hipos"
-        },
-        {
-          "name": "Glorious - Inspirado Haltane Parfums de Marly",
-          "brand": "Valentino Viegas",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
-          "searchQuery": "Valentino Viegas Glorious - Inspirado Haltane Parfums de Marly comprar",
-          "description": "Compartilha notas de Bergamota, Patchouli, Notas de couro na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-viegas-glorious-inspirado-haltane-parfums-de-marly"
-        }
-      ]
-    }
-  },
-  {
     "id": "guerlain-l-homme-ideal-sport",
     "name": "L'Homme Ideal Sport",
     "brand": "Guerlain",
@@ -6287,10 +5908,10 @@
           "name": "White Fire Tiziana Terenzi",
           "brand": "Tiziana Terenzi",
           "similarityLabel": "Proposta amadeirado e floral branco semelhante (79%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "priceRange": "R$ 1.150 a R$ 1.210 (ref. BR)",
           "searchQuery": "Tiziana Terenzi White Fire Tiziana Terenzi comprar",
           "description": "Compartilha notas de Watery Notes na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "tiziana-terenzi-white-fire-tiziana-terenzi"
+          "linkedPerfumeId": "tiziana-terenzi-white-fire"
         },
         {
           "name": "Eau de Lacoste L.12.12 Blanc",
@@ -6421,7 +6042,7 @@
           "name": "Tobacco Vanille",
           "brand": "Tom Ford",
           "similarityLabel": "Mesmo conforto noturno quente em nicho",
-          "priceRange": "R$ 2.150 a R$ 2.990",
+          "priceRange": "R$ 2.150 a R$ 2.990 (ref. BR)",
           "searchQuery": "Tom Ford Tobacco Vanille comprar",
           "description": "Explora especiarias doces e frutas secas em escala ainda mais concentrada.",
           "linkedPerfumeId": "tom-ford-tobacco-vanille"
@@ -6430,7 +6051,7 @@
           "name": "The Blend Amber Saffron",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa nacional especiada ambarada",
-          "priceRange": "R$ 329 a R$ 379",
+          "priceRange": "R$ 329 a R$ 379 (ref. BR)",
           "searchQuery": "The Blend Amber Saffron O Boticario comprar",
           "description": "Troca a cereja amendoada por açafrão e especiarias quentes sobre couro e sândalo.",
           "linkedPerfumeId": "the-blend-amber-saffron"
@@ -6441,7 +6062,7 @@
           "name": "Boemia",
           "brand": "Granado",
           "similarityLabel": "Perfil noturno de especiarias e couro brasileiro",
-          "priceRange": "R$ 260 a R$ 310",
+          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
           "searchQuery": "Granado Boemia EDP comprar",
           "description": "Combina tabaco, especiarias quentes e couro com acabamento refinado.",
           "linkedPerfumeId": "boemia-granado"
@@ -7484,134 +7105,6 @@
     }
   },
   {
-    "id": "guerlain-la-petite-robe-noire",
-    "name": "La Petite Robe Noire",
-    "brand": "Guerlain",
-    "line": "La",
-    "imageUrl": "/images/perfumes/guerlain-la-petite-robe-noire.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Guerlain",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Guerlain alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Guerlain centrada nos acordes amadeirado e baunilha.",
-    "summary": "La Petite Robe Noire, de Guerlain, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Bergamota e Cereja, evolui com Chá e Rosa e firma base de Fava Tonka e Amêndoa.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Cereja",
-        "Chá"
-      ],
-      "coracao": [
-        "Chá",
-        "Rosa",
-        "Rosa Turca"
-      ],
-      "fundo": [
-        "Fava Tonka",
-        "Amêndoa",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Guerlain La Petite Robe Noire (100ml)",
-        "brand": "Guerlain",
-        "priceRange": "R$ 480 a R$ 540 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Guerlain La Petite Robe Noire comprar",
-        "note": "Versão EDP de Guerlain comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Dreams Moonlight",
-          "brand": "Coach",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 310 a R$ 410 (ref. BR)",
-          "searchQuery": "Coach Dreams Moonlight comprar",
-          "description": "Compartilha notas de Bergamota, Rosa, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "coach-dreams-moonlight"
-        },
-        {
-          "name": "Club de Nuit",
-          "brand": "Armaf",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
-          "searchQuery": "Armaf Club de Nuit comprar",
-          "description": "Compartilha notas de Bergamota, Rosa, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Mad Coco",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
-          "searchQuery": "Par Fun Mad Coco comprar",
-          "description": "Compartilha notas de Bergamota, Rosa, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-mad-coco"
-        },
-        {
-          "name": "CXXV (Gabrielle)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
-          "description": "Compartilha notas de Bergamota, Rosa, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
-        }
-      ]
-    }
-  },
-  {
     "id": "guerlain-la-petite-robe-noire-le-flacon-coeur",
     "name": "La Petite Robe Noire Le Flacon Coeur",
     "brand": "Guerlain",
@@ -7963,10 +7456,10 @@
           "name": "Oudh 36 Nuit Al Haramain",
           "brand": "Al Haramain",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
+          "priceRange": "R$ 390 a R$ 530 (ref. BR)",
           "searchQuery": "Al Haramain Oudh 36 Nuit Al Haramain comprar",
           "description": "Compartilha notas de Açafrão, Pimenta Rosa, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-oudh-36-nuit-al-haramain"
+          "linkedPerfumeId": "al-haramain-oudh-36-nuit"
         },
         {
           "name": "Library Opus VII Reckless Leather",
@@ -8392,7 +7885,7 @@
     "volumeOptions": "50ml, 100ml",
     "audience": "Feminino",
     "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Guerlain",
+    "perfumer": "Thierry Wasser e Delphine Jelk",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -8467,13 +7960,13 @@
           "linkedPerfumeId": "burberry-goddess-intense"
         },
         {
-          "name": "Mon Guerlain",
+          "name": "Mon Guerlain Eau de Parfum Intense",
           "brand": "Guerlain",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (73%)",
-          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
-          "searchQuery": "Mon Guerlain Eau de Parfum 100ml comprar",
-          "description": "Compartilha notas de Lavanda Carla, Baunilha Tahitensis, Sândalo na proposta âmbar amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mon-guerlain-edp"
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (72%)",
+          "priceRange": "R$ 740 a R$ 940 (ref. BR)",
+          "searchQuery": "Guerlain Mon Guerlain Eau de Parfum Intense comprar",
+          "description": "Compartilha notas de Lavanda Carla, Baunilha Tahitensis, Sândalo na proposta oriental amadeirado baunilha lavanda (EDP Intense (18 a 22%)).",
+          "linkedPerfumeId": "guerlain-mon-guerlain-intense"
         }
       ],
       "inspirados": [
@@ -8496,7 +7989,8 @@
           "linkedPerfumeId": "ciclo-cosmeticos-agua-de-colonia-bee"
         }
       ]
-    }
+    },
+    "year": 2017
   },
   {
     "id": "guerlain-mon-intense",
@@ -9667,136 +9161,6 @@
     }
   },
   {
-    "id": "mon-guerlain-edp",
-    "name": "Mon Guerlain",
-    "brand": "Guerlain",
-    "line": "Mon Guerlain",
-    "imageUrl": "/images/perfumes/mon-guerlain-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "30ml, 50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Âmbar Amadeirado",
-    "perfumer": "Thierry Wasser e Delphine Jelk",
-    "year": 2017,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a elegante (2h)",
-    "bottleColorType": "Frasco Quadrilóbico Claro com Suco Rosé-Âmbar",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#ECC7BB",
-    "bottleAccentHex": "#D1AF72",
-    "bottleMeaning": "O icônico frasco quadrilobe de 1908 abriga a tensão harmoniosa entre lavanda tradicional e baunilha do Tahiti cremosa.",
-    "summary": "Clássico moderno da casa Guerlain: abre com lavanda francesa e bergamota iluminadas por jasmim sambac e íris, repousando em baunilha do Tahiti, cumarina e sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Trabalho",
-      "Encontros",
-      "Eventos"
-    ],
-    "climateStats": {
-      "inverno": 84,
-      "primavera": 74,
-      "verao": 40,
-      "outono": 90,
-      "dia": 68,
-      "noite": 88
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 95
-      },
-      {
-        "name": "lavanda",
-        "pct": 86
-      },
-      {
-        "name": "atalcado",
-        "pct": 76
-      },
-      {
-        "name": "amadeirado",
-        "pct": 70
-      },
-      {
-        "name": "floral branco",
-        "pct": 66
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda Francesa",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Jasmim Sambac",
-        "Íris",
-        "Rosa"
-      ],
-      "fundo": [
-        "Baunilha do Tahiti",
-        "Sândalo Australiano",
-        "Cumarina",
-        "Benjoim"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Mon Guerlain Eau de Parfum (100ml)",
-        "brand": "Guerlain",
-        "priceRange": "R$ 620 a R$ 790 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Mon Guerlain Eau de Parfum 100ml comprar",
-        "note": "Excelente escolha para quem quer baunilha adulta, refinada e menos infantilizada pelo toque limpo de lavanda."
-      },
-      "similares": [
-        {
-          "name": "Libre Eau de Parfum",
-          "brand": "Yves Saint Laurent",
-          "similarityLabel": "Mesmo eixo lavanda + baunilha em leitura mais solar",
-          "priceRange": "R$ 650 a R$ 790",
-          "searchQuery": "YSL Libre Eau de Parfum comprar",
-          "description": "Substitui a baunilha atalcada por flor de laranjeira vibrante e energia de assinatura diurna.",
-          "linkedPerfumeId": "ysl-libre-edp"
-        },
-        {
-          "name": "Burberry Goddess",
-          "brand": "Burberry",
-          "similarityLabel": "Lavanda com trio profundo de baunilhas",
-          "priceRange": "R$ 640 a R$ 810",
-          "searchQuery": "Burberry Goddess EDP comprar",
-          "description": "Mais doce e cacau-baunilha sem a base amadeirada seca de sândalo da Guerlain.",
-          "linkedPerfumeId": "burberry-goddess-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "La Victorie",
-          "brand": "Eudora",
-          "similarityLabel": "Floral atalcado abaunilhado nacional",
-          "priceRange": "R$ 219 a R$ 259",
-          "searchQuery": "Eudora La Victorie EDP comprar",
-          "description": "Alternativa nacional em EDP focada em íris e baunilha cremosa.",
-          "linkedPerfumeId": "la-victorie-eudora"
-        },
-        {
-          "name": "Make Me Fever Off White",
-          "brand": "Mahogany",
-          "similarityLabel": "Alternativa acessível (76% afim)",
-          "priceRange": "R$ 179 a R$ 219 (ref. BR)",
-          "searchQuery": "Mahogany Make Me Fever Off White 100ml comprar",
-          "description": "Compartilha notas de Jasmim Sambac, Íris, Rosa na proposta floral oriental amadeirado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "mahogany-make-me-fever-off-white"
-        }
-      ]
-    }
-  },
-  {
     "id": "guerlain-mon-guerlain-intense",
     "name": "Mon Guerlain Eau de Parfum Intense",
     "brand": "Guerlain",
@@ -9894,10 +9258,10 @@
           "name": "Mon Guerlain",
           "brand": "Guerlain",
           "similarityLabel": "Original mais luminoso com menos patchouli",
-          "priceRange": "R$ 650 a R$ 840",
+          "priceRange": "R$ 510 a R$ 660 (ref. BR)",
           "searchQuery": "Mon Guerlain EDP comprar",
           "description": "Versão diurna e mais suave da assinatura lavanda-baunilha.",
-          "linkedPerfumeId": "mon-guerlain-edp"
+          "linkedPerfumeId": "guerlain-mon"
         },
         {
           "name": "Burberry Goddess Eau de Parfum Intense",
@@ -10799,12 +10163,12 @@
         },
         {
           "name": "Byzance",
-          "brand": "Europerfumes Ormonde Jayne",
+          "brand": "Ormonde Jayne",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (79%)",
-          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "priceRange": "R$ 1.150 a R$ 1.440 (ref. BR)",
           "searchQuery": "Europerfumes Ormonde Jayne Byzance comprar",
           "description": "Compartilha notas de Íris, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "europerfumes-ormonde-jayne-byzance"
+          "linkedPerfumeId": "ormonde-jayne-byzance"
         }
       ],
       "inspirados": [
@@ -11073,137 +10437,6 @@
           "searchQuery": "Par Fun Mad Coco comprar",
           "description": "Compartilha notas de Bergamota, Tangerina, Jasmim Sambac da Índia na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-mad-coco"
-        }
-      ]
-    }
-  },
-  {
-    "id": "guerlain-vetiver",
-    "name": "Vetiver",
-    "brand": "Guerlain",
-    "line": "Vetiver",
-    "imageUrl": "/images/perfumes/guerlain-vetiver.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Jean-Paul Guerlain",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Guerlain alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Guerlain centrada nos acordes amadeirado e baunilha.",
-    "summary": "Vetiver, de Guerlain, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Bergamota e Tabaco, evolui com Vetiver e Pimenta e firma base de Vetiver e Musgo de Carvalho.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Tabaco",
-        "Limão Siciliano",
-        "Noz-moscada"
-      ],
-      "coracao": [
-        "Vetiver",
-        "Pimenta",
-        "Carnation",
-        "Sálvia"
-      ],
-      "fundo": [
-        "Vetiver",
-        "Musgo de Carvalho",
-        "Couro",
-        "Mirra"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Guerlain Vetiver (100ml)",
-        "brand": "Guerlain",
-        "priceRange": "R$ 480 a R$ 600 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Guerlain Vetiver comprar",
-        "note": "Versão EDT de Guerlain comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Bel Ami",
-          "brand": "Hermès",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 650 a R$ 850 (ref. BR)",
-          "searchQuery": "Hermès Bel Ami comprar",
-          "description": "Compartilha notas de Bergamota, Vetiver, Carnation na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "hermes-bel-ami"
-        },
-        {
-          "name": "Man Shot",
-          "brand": "Halloween",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
-          "searchQuery": "Halloween Man Shot comprar",
-          "description": "Compartilha notas de Limão Siciliano, Pimenta, Sálvia na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "halloween-man-shot"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "WESAL",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
-          "searchQuery": "Ohana Kameala WESAL comprar",
-          "description": "Compartilha notas de Bergamota, Limão Siciliano, Vetiver na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-wesal"
-        },
-        {
-          "name": "Perfume Nº LVIII",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
-          "description": "Compartilha notas de Bergamota, Limão Siciliano, Noz-moscada na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
         }
       ]
     }

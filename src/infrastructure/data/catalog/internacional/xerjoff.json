@@ -381,6 +381,133 @@
     }
   },
   {
+    "id": "xerjoff-casamorati-1888-casafutura",
+    "name": "1888 Casafutura",
+    "brand": "Xerjoff",
+    "line": "1888",
+    "imageUrl": "/images/perfumes/xerjoff-casamorati-1888-casafutura.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Floral branco",
+    "perfumer": "Equipe Xerjoff Casamorati",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Xerjoff Casamorati alinhado à proposta amadeirado floral branco",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Xerjoff Casamorati centrada nos acordes amadeirado e floral branco.",
+    "summary": "1888 Casafutura, de Xerjoff Casamorati, apresenta construção amadeirado floral branco voltada ao público compartilhável. Abre com Lavanda e Alecrim, evolui com Tradition with a modern twist e firma base de Cedro e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Alecrim",
+        "Gerânio"
+      ],
+      "coracao": [
+        "Tradition with a modern twist"
+      ],
+      "fundo": [
+        "Cedro",
+        "Almíscar",
+        "Sândalo",
+        "Sensuality"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Xerjoff Casamorati 1888 Casafutura (100ml)",
+        "brand": "Xerjoff",
+        "priceRange": "R$ 890 a R$ 1.110 (ref. BR)",
+        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
+        "searchQuery": "Xerjoff Casamorati 1888 Casafutura comprar",
+        "note": "Versão oficial EDP de Xerjoff Casamorati comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Casafutura Xerjoff Casamorati",
+          "brand": "Xerjoff",
+          "similarityLabel": "Proposta amadeirado e floral branco semelhante (83%)",
+          "priceRange": "R$ 1.100 a R$ 1.160 (ref. BR)",
+          "searchQuery": "Xerjoff Casafutura Xerjoff Casamorati comprar",
+          "description": "Compartilha notas de Lavanda, Alecrim, Gerânio na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "xerjoff-casafutura-xerjoff-casamorati"
+        },
+        {
+          "name": "Attractive Original",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Proposta amadeirado e floral branco semelhante (82%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro Attractive Original comprar",
+          "description": "Compartilha notas de Lavanda, Sândalo na proposta amadeirado doce (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-attractive-original"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "II (Narciso Rodriguez for Her)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson II (Narciso Rodriguez for Her) comprar",
+          "description": "Compartilha notas de Lavanda, Alecrim, Gerânio na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-ii-narciso-rodriguez-for-her"
+        },
+        {
+          "name": "Eleven Roses",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Eleven Roses comprar",
+          "description": "Compartilha notas de Lavanda, Cedro, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-eleven-roses"
+        }
+      ]
+    }
+  },
+  {
     "id": "xerjoff-1888-casamorati",
     "name": "1888 Casamorati",
     "brand": "Xerjoff",
@@ -1260,7 +1387,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XIII - Inspiração Olfativa Olympéa | Paco Rabanne - comprar",
           "description": "Compartilha notas de de baunilha, sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xiii-inspiracao-olfativa-olympea-paco-rabanne"
+          "linkedPerfumeId": "brian-peterson-xiii-olympea"
         },
         {
           "name": "Vaniglia Magnific Extrait",
@@ -1387,7 +1514,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XIII - Inspiração Olfativa Olympéa | Paco Rabanne - comprar",
           "description": "Compartilha notas de de baunilha, sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xiii-inspiracao-olfativa-olympea-paco-rabanne"
+          "linkedPerfumeId": "brian-peterson-xiii-olympea"
         },
         {
           "name": "Vaniglia Magnific Extrait",
@@ -1884,10 +2011,10 @@
           "name": "Aoud Purple Rose Montale",
           "brand": "Montale",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (85%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
           "searchQuery": "Montale Aoud Purple Rose Montale comprar",
           "description": "Compartilha notas de Pimenta Rosa, Madeira de Âmbar, Oud na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-aoud-purple-rose-montale"
+          "linkedPerfumeId": "montale-aoud-purple-rose"
         }
       ],
       "inspirados": [
@@ -2036,135 +2163,6 @@
           "searchQuery": "Maison Alhambra Winsome L'Exclusif comprar",
           "description": "Compartilha notas de Bergamota, Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "maison-alhambra-winsome-l-exclusif"
-        }
-      ]
-    }
-  },
-  {
-    "id": "xerjoff-coro-xerjoff",
-    "name": "Coro Xerjoff",
-    "brand": "Xerjoff",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/xerjoff-coro-xerjoff.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Alta Perfumaria Xerjoff",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Xerjoff com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Xerjoff assinada em torno de amadeirado e âmbar.",
-    "summary": "Coro Xerjoff, da casa de nicho Xerjoff, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Maçã e Abacaxi, desenvolve corpo complexo de Manga e Abacaxi e assenta em base duradoura de Baunilha e Âmbar.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "baunilha",
-        "pct": 82
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Maçã",
-        "Abacaxi",
-        "Manga"
-      ],
-      "coracao": [
-        "Manga",
-        "Abacaxi",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Âmbar",
-        "Almíscar",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Xerjoff Coro Xerjoff (100ml)",
-        "brand": "Xerjoff",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Xerjoff Coro Xerjoff comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Myrrhe Mystere",
-          "brand": "Tom Ford",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (85%)",
-          "priceRange": "R$ 1.200 a R$ 1.550 (ref. BR)",
-          "searchQuery": "Tom Ford Myrrhe Mystere comprar",
-          "description": "Compartilha notas de Jasmim, Baunilha, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "tom-ford-myrrhe-mystere"
-        },
-        {
-          "name": "Gumin Tiziana Terenzi",
-          "brand": "Tiziana Terenzi",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (80%)",
-          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
-          "searchQuery": "Tiziana Terenzi Gumin Tiziana Terenzi comprar",
-          "description": "Compartilha notas de Abacaxi, Jasmim, Âmbar na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "tiziana-terenzi-gumin-tiziana-terenzi"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "L (Valaya)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 270 a R$ 330 (ref. BR)",
-          "searchQuery": "Brian Peterson L (Valaya) comprar",
-          "description": "Compartilha notas de Âmbar, Almíscar na proposta amadeirado âmbar (Parfum (25 a 35%)).",
-          "linkedPerfumeId": "brian-peterson-l-valaya"
-        },
-        {
-          "name": "Supremacy Collector's Edition",
-          "brand": "Afnan",
-          "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 349 a R$ 459 (ref. BR)",
-          "searchQuery": "Afnan Supremacy Collector's Edition comprar",
-          "description": "Compartilha notas de Maçã, Abacaxi, Âmbar na proposta frutado floral amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "afnan-supremacy-collectors-edition"
         }
       ]
     }
@@ -2432,135 +2430,6 @@
     }
   },
   {
-    "id": "xerjoff-duran-duran-neorio-xerjoff",
-    "name": "Duran Duran NeoRio Xerjoff",
-    "brand": "Xerjoff",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/xerjoff-duran-duran-neorio-xerjoff.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Alta Perfumaria Xerjoff",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Xerjoff com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Xerjoff assinada em torno de amadeirado e âmbar.",
-    "summary": "Duran Duran NeoRio Xerjoff, da casa de nicho Xerjoff, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Rum e Figo, desenvolve corpo complexo de Maple syrup e Açafrão e assenta em base duradoura de Peru Balsam e Fava Tonka.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "baunilha",
-        "pct": 82
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Rum",
-        "Figo",
-        "Ládano",
-        "Elemi"
-      ],
-      "coracao": [
-        "Maple syrup",
-        "Açafrão",
-        "Rosa"
-      ],
-      "fundo": [
-        "Peru Balsam",
-        "Fava Tonka",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Xerjoff Duran Duran NeoRio Xerjoff (100ml)",
-        "brand": "Xerjoff",
-        "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Xerjoff Duran Duran NeoRio Xerjoff comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Oajan Parfums de Marly",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 1.700 a R$ 2.200 (ref. BR)",
-          "searchQuery": "Parfums de Marly Oajan Parfums de Marly comprar",
-          "description": "Compartilha notas de Ládano, Fava Tonka, Patchouli na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "parfums-de-marly-oajan-parfums-de-marly"
-        },
-        {
-          "name": "Vanille Noir",
-          "brand": "Sapientiae Niche",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 390 a R$ 580 (ref. BR)",
-          "searchQuery": "Sapientiae Niche Vanille Noir comprar",
-          "description": "Compartilha notas de Rosa, Fava Tonka, Patchouli na proposta oriental ambarado baunilha (Parfum (25%+)).",
-          "linkedPerfumeId": "sapientiae-vanille-noir"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXXIV (Scandal Absolu)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
-          "description": "Compartilha notas de Rosa na proposta amadeirado doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
-        },
-        {
-          "name": "Amber Rouge",
-          "brand": "Orientica",
-          "similarityLabel": "Contratipo de perfil próximo (89%)",
-          "priceRange": "R$ 449 a R$ 589 (ref. BR)",
-          "searchQuery": "Orientica Amber Rouge comprar",
-          "description": "Compartilha notas de Açafrão na proposta amadeirado especiado ambarado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "orientica-amber-rouge"
-        }
-      ]
-    }
-  },
-  {
     "id": "xerjoff-elixir-perfume",
     "name": "Elixir Perfume",
     "brand": "Xerjoff",
@@ -2772,10 +2641,10 @@
           "name": "Amyris Femme",
           "brand": "Maison Francis Kurkdjian",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
-          "priceRange": "R$ 1.520 a R$ 1.970 (ref. BR)",
+          "priceRange": "R$ 1.450 a R$ 1.850 (ref. BR)",
           "searchQuery": "Maison Francis Kurkdjian Amyris Femme comprar",
           "description": "Compartilha notas de Laranja, Citruses, Íris na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-francis-kurkdjian-amyris-femme"
+          "linkedPerfumeId": "mfk-amyris-femme-edp"
         },
         {
           "name": "Alien",
@@ -3060,264 +2929,6 @@
     }
   },
   {
-    "id": "xerjoff-gibeon-xerjoff",
-    "name": "Gibeon Xerjoff",
-    "brand": "Xerjoff",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/xerjoff-gibeon-xerjoff.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Alta Perfumaria Xerjoff",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Xerjoff com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Xerjoff assinada em torno de amadeirado e baunilha.",
-    "summary": "Gibeon Xerjoff, da casa de nicho Xerjoff, apresenta uma construção amadeirado baunilha de perfil compartilhável. Inicia com Néroli e Canela, desenvolve corpo complexo de Íris e Rosa Búlgara e assenta em base duradoura de Baunilha e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "almiscarado",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Néroli",
-        "Canela"
-      ],
-      "coracao": [
-        "Íris",
-        "Rosa Búlgara",
-        "Patchouli"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Sândalo",
-        "Almíscar",
-        "Fava Tonka"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Xerjoff Gibeon Xerjoff (100ml)",
-        "brand": "Xerjoff",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Xerjoff Gibeon Xerjoff comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Rose Prick",
-          "brand": "Tom Ford",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (92%)",
-          "priceRange": "R$ 2.100 a R$ 2.750 (ref. BR)",
-          "searchQuery": "Tom Ford Rose Prick comprar",
-          "description": "Compartilha notas de Rosa Búlgara, Patchouli, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "tom-ford-rose-prick"
-        },
-        {
-          "name": "Chance Eau de Parfum",
-          "brand": "Chanel",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 950 a R$ 1.240 (ref. BR)",
-          "searchQuery": "Chanel Chance Eau de Parfum comprar",
-          "description": "Compartilha notas de Íris, Rosa Búlgara, Patchouli na proposta chipre floral clássico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chanel-chance-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXVI (Eternity)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
-          "description": "Compartilha notas de Rosa Búlgara, Patchouli, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
-        },
-        {
-          "name": "FLORA",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (85%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala FLORA comprar",
-          "description": "Compartilha notas de Rosa Búlgara, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-flora"
-        }
-      ]
-    }
-  },
-  {
-    "id": "xerjoff-golden-moka-coffee-break-xerjoff",
-    "name": "Golden Moka Coffee Break Xerjoff",
-    "brand": "Xerjoff",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/xerjoff-golden-moka-coffee-break-xerjoff.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Alta Perfumaria Xerjoff",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Xerjoff com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Xerjoff assinada em torno de amadeirado e âmbar.",
-    "summary": "Golden Moka Coffee Break Xerjoff, da casa de nicho Xerjoff, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Laranja Sanguínea e Citruses, desenvolve corpo complexo de Café e Oud e assenta em base duradoura de Green Notes e Incenso.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "baunilha",
-        "pct": 82
-      },
-      {
-        "name": "cítrico",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Laranja Sanguínea",
-        "Citruses",
-        "Mandarina",
-        "Limão Siciliano"
-      ],
-      "coracao": [
-        "Café",
-        "Oud",
-        "Âmbar",
-        "Incenso"
-      ],
-      "fundo": [
-        "Green Notes",
-        "Incenso",
-        "Ládano"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Xerjoff Golden Moka Coffee Break Xerjoff (100ml)",
-        "brand": "Xerjoff",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Xerjoff Golden Moka Coffee Break Xerjoff comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Aoud Blue Notes Mancera",
-          "brand": "Mancera",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Mancera Aoud Blue Notes Mancera comprar",
-          "description": "Compartilha notas de Citruses, Âmbar, Green Notes na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "mancera-aoud-blue-notes-mancera"
-        },
-        {
-          "name": "Costa Azzurra",
-          "brand": "Tom Ford",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Tom Ford Costa Azzurra comprar",
-          "description": "Compartilha notas de Citruses, Mandarina, Oud na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "tom-ford-costa-azzurra"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "The Lions Club Valer",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 270 a R$ 360 (ref. BR)",
-          "searchQuery": "Armaf The Lions Club Valer comprar",
-          "description": "Compartilha notas de Laranja Sanguínea, Mandarina, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-the-lions-club-valer"
-        },
-        {
-          "name": "XXX (Acqua di Gio)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
-          "searchQuery": "Brian Peterson XXX (Acqua di Gio) comprar",
-          "description": "Compartilha notas de Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
-        }
-      ]
-    }
-  },
-  {
     "id": "xerjoff-homme-xerjoff-17-17",
     "name": "Homme Xerjoff 17/17",
     "brand": "Xerjoff",
@@ -3532,10 +3143,10 @@
           "name": "Be My Plum Montale",
           "brand": "Montale",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "priceRange": "R$ 580 a R$ 670 (ref. BR)",
           "searchQuery": "Montale Be My Plum Montale comprar",
           "description": "Compartilha notas de Pimenta Rosa, Oud, Almíscar na proposta amadeirado baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-be-my-plum-montale"
+          "linkedPerfumeId": "montale-be-my-plum"
         },
         {
           "name": "Biblotheque",
@@ -3582,7 +3193,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Xerjoff",
+    "perfumer": "Alta Perfumaria Xerjoff",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -3695,136 +3306,6 @@
           "searchQuery": "Brian Peterson XLIX (Green Irish Tweed) comprar",
           "description": "Compartilha notas de Lavanda, Bergamota, Gerânio na proposta fougère amadeirado verde (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
-        }
-      ]
-    }
-  },
-  {
-    "id": "xerjoff-regio-casamorati-xerjoff",
-    "name": "Regio Casamorati Xerjoff",
-    "brand": "Xerjoff",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/xerjoff-regio-casamorati-xerjoff.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Especiado",
-    "perfumer": "Alta Perfumaria Xerjoff",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Xerjoff com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Xerjoff assinada em torno de amadeirado e especiado.",
-    "summary": "Regio Casamorati Xerjoff, da casa de nicho Xerjoff, apresenta uma construção amadeirado especiado de perfil compartilhável. Inicia com Lavanda e Toranja, desenvolve corpo complexo de Gerânio e Carnation e assenta em base duradoura de Vanille e Almíscar.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "especiado",
-        "pct": 81
-      },
-      {
-        "name": "cítrico",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda",
-        "Toranja",
-        "Bergamota",
-        "Limão Siciliano"
-      ],
-      "coracao": [
-        "Gerânio",
-        "Carnation",
-        "Cardamomo",
-        "Ameixa"
-      ],
-      "fundo": [
-        "Vanille",
-        "Almíscar",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Xerjoff Regio Casamorati Xerjoff (100ml)",
-        "brand": "Xerjoff",
-        "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Xerjoff Regio Casamorati Xerjoff comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Bois Marocain",
-          "brand": "Tom Ford",
-          "similarityLabel": "Alta afinidade amadeirado e especiado (92%)",
-          "priceRange": "R$ 1.250 a R$ 1.650 (ref. BR)",
-          "searchQuery": "Tom Ford Bois Marocain comprar",
-          "description": "Compartilha notas de Bergamota, Patchouli na proposta amadeirado especiado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "tom-ford-bois-marocain"
-        },
-        {
-          "name": "La Nuit de L'Homme Eau de Toilette",
-          "brand": "Yves Saint Laurent",
-          "similarityLabel": "Proposta amadeirado e especiado semelhante (79%)",
-          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
-          "searchQuery": "Yves Saint Laurent La Nuit de L'Homme Eau de Toilette comprar",
-          "description": "Compartilha notas de Lavanda, Bergamota, Cardamomo na proposta amadeirado especiado sedutor (EDT (8 a 14%)).",
-          "linkedPerfumeId": "ysl-la-nuit-de-lhomme-edt"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XLIX (Green Irísh Tweed)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson XLIX (Green Irish Tweed) comprar",
-          "description": "Compartilha notas de Lavanda, Bergamota, Gerânio na proposta fougère amadeirado verde (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
-        },
-        {
-          "name": "Blu Fresh",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala Blu Fresh comprar",
-          "description": "Compartilha notas de Lavanda, Limão Siciliano, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-blu-fresh"
         }
       ]
     }
@@ -4092,389 +3573,6 @@
     }
   },
   {
-    "id": "xerjoff-torino24-xerjoff",
-    "name": "Torino24 Xerjoff",
-    "brand": "Xerjoff",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/xerjoff-torino24-xerjoff.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Alta Perfumaria Xerjoff",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Xerjoff com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Xerjoff assinada em torno de amadeirado e cítrico.",
-    "summary": "Torino24 Xerjoff, da casa de nicho Xerjoff, apresenta uma construção amadeirado cítrico de perfil compartilhável. Inicia com Manga e Bergamota, desenvolve corpo complexo de Flor de Laranjeira e Styrax e assenta em base duradoura de Almíscar Branco e Patchouli.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "cítrico",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 76
-      },
-      {
-        "name": "almiscarado",
-        "pct": 71
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Manga",
-        "Bergamota",
-        "Mandarin",
-        "Ameixa"
-      ],
-      "coracao": [
-        "Flor de Laranjeira",
-        "Styrax",
-        "Pink Lotus"
-      ],
-      "fundo": [
-        "Almíscar Branco",
-        "Patchouli",
-        "Moss"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Xerjoff Torino24 Xerjoff (100ml)",
-        "brand": "Xerjoff",
-        "priceRange": "R$ 1.400 a R$ 1.850 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Xerjoff Torino24 Xerjoff comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Bergamota & Flor de Laranjeira",
-          "brand": "Granado",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (76%)",
-          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
-          "searchQuery": "Granado Bergamota & Flor de Laranjeira comprar",
-          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Almíscar Branco na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "granado-bergamota-flor-de-laranjeira"
-        },
-        {
-          "name": "Miss Grey",
-          "brand": "Fiorucci",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (89%)",
-          "priceRange": "R$ 65 a R$ 85 (ref. BR)",
-          "searchQuery": "Fiorucci Miss Grey comprar",
-          "description": "Compartilha notas de Bergamota, Mandarin, Almíscar Branco na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "fiorucci-miss-grey"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Regnum Opus Eau de Parfum",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Regnum Opus Eau de Parfum comprar",
-          "description": "Compartilha notas de Bergamota, Almíscar Branco, Patchouli na proposta chipre amadeirado abacaxi esfumaçado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-regnum-opus"
-        },
-        {
-          "name": "Supremacy Silver",
-          "brand": "Afnan",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 229 a R$ 299 (ref. BR)",
-          "searchQuery": "Afnan Supremacy Silver comprar",
-          "description": "Compartilha notas de Bergamota, Almíscar Branco, Patchouli na proposta amadeirado floral almiscarado abacaxi (EDP (15 a 20%)).",
-          "linkedPerfumeId": "afnan-supremacy-silver"
-        }
-      ]
-    }
-  },
-  {
-    "id": "xerjoff-torino25-xerjoff",
-    "name": "Torino25 Xerjoff",
-    "brand": "Xerjoff",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/xerjoff-torino25-xerjoff.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Alta Perfumaria Xerjoff",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Xerjoff com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Xerjoff assinada em torno de amadeirado e âmbar.",
-    "summary": "Torino25 Xerjoff, da casa de nicho Xerjoff, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Rhubarb e Toranja, desenvolve corpo complexo de Juniper e Camurça e assenta em base duradoura de Âmbar e Vetiver.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "cítrico",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Rhubarb",
-        "Toranja",
-        "Gengibre",
-        "Açafrão"
-      ],
-      "coracao": [
-        "Juniper",
-        "Camurça",
-        "Couro"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Vetiver",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Xerjoff Torino25 Xerjoff (100ml)",
-        "brand": "Xerjoff",
-        "priceRange": "R$ 1.400 a R$ 1.850 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Xerjoff Torino25 Xerjoff comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Terroir Nº 14",
-          "brand": "Avatim",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 320 a R$ 390 (ref. BR)",
-          "searchQuery": "Avatim Terroir N 14 Deo Parfum comprar",
-          "description": "Compartilha notas de Camurça, Vetiver na proposta couro frutado amadeirado (Deo Parfum (18 a 22%)).",
-          "linkedPerfumeId": "avatim-terroir-14"
-        },
-        {
-          "name": "Aoud Purple Rose Montale",
-          "brand": "Montale",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (82%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Montale Aoud Purple Rose Montale comprar",
-          "description": "Compartilha notas de Açafrão, Couro, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-aoud-purple-rose-montale"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXII (Aquamarine N Powder)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CXII (Aquamarine N Powder) comprar",
-          "description": "Compartilha notas de Gengibre, Couro, Âmbar na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxii-aquamarine-n-powder"
-        },
-        {
-          "name": "Velvet Oud",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (92%)",
-          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Velvet Oud comprar",
-          "description": "Compartilha notas de Camurça, Couro, Âmbar na proposta couro amadeirado incenso (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-velvet-oud"
-        }
-      ]
-    }
-  },
-  {
-    "id": "xerjoff-via-cavour-i-xerjoff",
-    "name": "Via Cavour I Xerjoff",
-    "brand": "Xerjoff",
-    "line": "Alta Perfumaria",
-    "imageUrl": "/images/perfumes/xerjoff-via-cavour-i-xerjoff.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Alta Perfumaria Xerjoff",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 22%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h a 3h)",
-    "bottleColorType": "Frasco de alta perfumaria Xerjoff com acabamento artístico e tampa pesada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#D4AF37",
-    "bottleMeaning": "Obra de nicho internacional Xerjoff assinada em torno de amadeirado e âmbar.",
-    "summary": "Via Cavour I Xerjoff, da casa de nicho Xerjoff, apresenta uma construção amadeirado âmbar de perfil compartilhável. Inicia com Quince e Pêssego, desenvolve corpo complexo de Chocolate Amargo e Red Berries e assenta em base duradoura de Caramelo e Baunilha de Madagascar.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 74,
-      "verao": 44,
-      "outono": 90,
-      "dia": 58,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 85
-      },
-      {
-        "name": "baunilha",
-        "pct": 82
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Quince",
-        "Pêssego"
-      ],
-      "coracao": [
-        "Chocolate Amargo",
-        "Red Berries",
-        "Rosa",
-        "Patchouli"
-      ],
-      "fundo": [
-        "Caramelo",
-        "Baunilha de Madagascar",
-        "Oud",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Xerjoff Via Cavour I Xerjoff (100ml)",
-        "brand": "Xerjoff",
-        "priceRange": "R$ 1.100 a R$ 1.450 (ref. BR)",
-        "stores": "Perfumarias de nicho no Brasil (Top Internacional, Pequi Perfumes, Iguatemi)",
-        "searchQuery": "Xerjoff Via Cavour I Xerjoff comprar",
-        "note": "Fragrância de nicho EDP importada comercialmente no segmento de luxo brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Xplicit Vanilla Mancera",
-          "brand": "Mancera",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (92%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Mancera Xplicit Vanilla Mancera comprar",
-          "description": "Compartilha notas de Chocolate Amargo, Baunilha de Madagascar, Oud na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "mancera-xplicit-vanilla-mancera"
-        },
-        {
-          "name": "Yara Moi Lattafa",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (82%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Yara Moi Lattafa comprar",
-          "description": "Compartilha notas de Pêssego, Patchouli, Caramelo na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-yara-moi-lattafa"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LIII (Layton)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson LIII (Layton) comprar",
-          "description": "Compartilha notas de Baunilha de Madagascar, Oud, Âmbar na proposta âmbar floral especiado (Parfum (25 a 35%)).",
-          "linkedPerfumeId": "brian-peterson-liii-layton"
-        },
-        {
-          "name": "Ameer Al Oudh Intense Oud",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (92%)",
-          "priceRange": "R$ 169 a R$ 229 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Ameer Al Oudh Intense Oud comprar",
-          "description": "Compartilha notas de Baunilha de Madagascar, Oud na proposta oriental amadeirado baunilha defumado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-ameer-al-oudh"
-        }
-      ]
-    }
-  },
-  {
     "id": "xerjoff-amabile",
     "name": "Amabile",
     "brand": "Xerjoff",
@@ -4694,7 +3792,7 @@
           "name": "5th Avenue Eau de Parfum",
           "brand": "Elizabeth Arden",
           "similarityLabel": "Alta afinidade floral branco e almiscarado (89%)",
-          "priceRange": "R$ 180 a R$ 260",
+          "priceRange": "R$ 180 a R$ 260 (ref. BR)",
           "searchQuery": "Elizabeth Arden 5th Avenue Eau de Parfum comprar",
           "description": "Compartilha notas de Íris, Almíscar na proposta floral (EDP (15 a 20%)).",
           "linkedPerfumeId": "elizabeth-arden-5th-avenue-edp"
@@ -4953,10 +4051,10 @@
           "name": "L'Homme Ideal",
           "brand": "Guerlain",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+          "priceRange": "R$ 590 a R$ 740 (ref. BR)",
           "searchQuery": "Guerlain L'Homme Ideal comprar",
           "description": "Compartilha notas de Cereja, Rosa, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "guerlain-l-homme-ideal"
+          "linkedPerfumeId": "lhomme-ideal-edp"
         }
       ],
       "inspirados": [
@@ -5851,10 +4949,10 @@
           "name": "The Lions Club Majestueux",
           "brand": "Armaf",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 220 a R$ 300 (ref. BR)",
+          "priceRange": "R$ 420 a R$ 530 (ref. BR)",
           "searchQuery": "Armaf The Lions Club Majestueux comprar",
           "description": "Compartilha notas de Canela, Baunilha, Cedro da Virgínia na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-the-lions-club-majestueux"
+          "linkedPerfumeId": "armaf-the-lion-s-club-majestueux"
         },
         {
           "name": "XXXIV - Inspiração Olfativa Ferrari Black | Ferrari -",
@@ -7116,7 +6214,7 @@
           "name": "Água de Colônia Lavanda Granado",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (78% afim)",
-          "priceRange": "R$ 135 a R$ 165",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Granado Agua de Colonia Lavanda Granado comprar",
           "description": "Compartilha notas de Lavanda, Bergamota, Cedro na proposta aromático lavanda (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "granado-eau-cologne-lavanda"
@@ -7138,7 +6236,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Xerjoff",
+    "perfumer": "Alta Perfumaria Xerjoff",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -7214,15 +6312,6 @@
       },
       "similares": [
         {
-          "name": "Coro Xerjoff",
-          "brand": "Xerjoff",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Xerjoff Coro Xerjoff comprar",
-          "description": "Compartilha notas de Maçã, Abacaxi, Manga na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "xerjoff-coro-xerjoff"
-        },
-        {
           "name": "NoMad",
           "brand": "Bond No. 9",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
@@ -7230,6 +6319,15 @@
           "searchQuery": "Bond No. 9 NoMad comprar",
           "description": "Compartilha notas de Baunilha, Âmbar, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "bond-no-9-nomad"
+        },
+        {
+          "name": "Atlas Glacial Valley for by Lattafa",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 340 a R$ 430 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Atlas Glacial Valley for by Lattafa comprar",
+          "description": "Compartilha notas de Abacaxi, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-perfumes-atlas-glacial-valley-for-by-lattafa"
         }
       ],
       "inspirados": [
@@ -7246,10 +6344,10 @@
           "name": "Juicy Melange Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
           "description": "Compartilha notas de Jasmim, Baunilha, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+          "linkedPerfumeId": "paris-corner-juicy-melange"
         }
       ]
     }
@@ -7784,7 +6882,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Xerjoff",
+    "perfumer": "Alta Perfumaria Xerjoff",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -7860,15 +6958,6 @@
       },
       "similares": [
         {
-          "name": "Duran Duran NeoRio Xerjoff",
-          "brand": "Xerjoff",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
-          "searchQuery": "Xerjoff Duran Duran NeoRio Xerjoff comprar",
-          "description": "Compartilha notas de Rum, Figo, Ládano na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "xerjoff-duran-duran-neorio-xerjoff"
-        },
-        {
           "name": "Arabians Tonka",
           "brand": "Montale",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
@@ -7876,6 +6965,15 @@
           "searchQuery": "Montale Arabians Tonka comprar",
           "description": "Compartilha notas de Açafrão, Rosa, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "montale-arabians-tonka"
+        },
+        {
+          "name": "Cherry Ink for",
+          "brand": "Lorenzo Pazzaglia",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.130 a R$ 1.410 (ref. BR)",
+          "searchQuery": "Lorenzo Pazzaglia Cherry Ink for comprar",
+          "description": "Compartilha notas de Rum, Rosa, Fava Tonka na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "lorenzo-pazzaglia-cherry-ink-for"
         }
       ],
       "inspirados": [
@@ -8272,7 +7370,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XV - Inspiração Olfativa Erba Pura | Xerjoff - comprar",
           "description": "Compartilha notas de Laranja siciliana, bergamota da Calábria, Almíscar branco na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xv-inspiracao-olfativa-erba-pura-xerjoff"
+          "linkedPerfumeId": "brian-peterson-xv-erba-pura"
         },
         {
           "name": "LAFAY",
@@ -8645,10 +7743,10 @@
           "name": "Sirrah Tiziana Terenzi",
           "brand": "Tiziana Terenzi",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 1.050 a R$ 1.350 (ref. BR)",
+          "priceRange": "R$ 1.150 a R$ 1.390 (ref. BR)",
           "searchQuery": "Tiziana Terenzi Sirrah Tiziana Terenzi comprar",
           "description": "Compartilha notas de Pimenta Rosa, Pimenta, Âmbar na proposta amadeirado âmbar (Extrait (20 a 35%)).",
-          "linkedPerfumeId": "tiziana-terenzi-sirrah-tiziana-terenzi"
+          "linkedPerfumeId": "tiziana-terenzi-sirrah"
         }
       ],
       "inspirados": [
@@ -8946,7 +8044,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Xerjoff",
+    "perfumer": "Alta Perfumaria Xerjoff",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -9021,15 +8119,6 @@
       },
       "similares": [
         {
-          "name": "Gibeon Xerjoff",
-          "brand": "Xerjoff",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Xerjoff Gibeon Xerjoff comprar",
-          "description": "Compartilha notas de Néroli, Canela, Íris na proposta amadeirado baunilha (EDP (15 a 22%)).",
-          "linkedPerfumeId": "xerjoff-gibeon-xerjoff"
-        },
-        {
           "name": "Nuit de Sable",
           "brand": "BDK Parfums",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
@@ -9037,6 +8126,15 @@
           "searchQuery": "BDK Parfums Nuit de Sable comprar",
           "description": "Compartilha notas de Rosa Búlgara, Sândalo, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "bdk-parfums-nuit-de-sable"
+        },
+        {
+          "name": "Le Parfait Panache Anti-perspirant Roll On",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
+          "searchQuery": "Armaf Le Parfait Panache Anti-perspirant Roll On comprar",
+          "description": "Compartilha notas de Íris, Rosa Búlgara, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-le-parfait-panache-anti-perspirant-roll-on"
         }
       ],
       "inspirados": [
@@ -9334,7 +8432,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Xerjoff",
+    "perfumer": "Alta Perfumaria Xerjoff",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -9411,15 +8509,6 @@
       },
       "similares": [
         {
-          "name": "Golden Moka Coffee Break Xerjoff",
-          "brand": "Xerjoff",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Xerjoff Golden Moka Coffee Break Xerjoff comprar",
-          "description": "Compartilha notas de Laranja Sanguínea, Citruses, Mandarina na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "xerjoff-golden-moka-coffee-break-xerjoff"
-        },
-        {
           "name": "Blue Homme",
           "brand": "Armaf",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
@@ -9427,6 +8516,15 @@
           "searchQuery": "Armaf Blue Homme comprar",
           "description": "Compartilha notas de Laranja Sanguínea, Citruses, Mandarina na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "armaf-blue-homme"
+        },
+        {
+          "name": "Costa Azzurra",
+          "brand": "Tom Ford",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
+          "priceRange": "R$ 950 a R$ 1.250 (ref. BR)",
+          "searchQuery": "Tom Ford Costa Azzurra comprar",
+          "description": "Compartilha notas de Citruses, Mandarina, Oud na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "tom-ford-costa-azzurra"
         }
       ],
       "inspirados": [
@@ -10037,10 +9135,10 @@
           "name": "Granado Oud Deo Colônia",
           "brand": "Granado",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (87%)",
-          "priceRange": "R$ 265 a R$ 310 (ref. BR)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
           "searchQuery": "Granado Granado Oud Deo Colonia comprar",
           "description": "Compartilha notas de Sândalo, Patchouli na proposta amadeirado oud especiado aromático (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "phebo-oud-edp"
+          "linkedPerfumeId": "granado-oud-colonia"
         },
         {
           "name": "Outcast Blue",
@@ -10060,7 +9158,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
           "description": "Compartilha notas de Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         },
         {
           "name": "PEACH RUM",
@@ -11055,7 +10153,7 @@
           "priceRange": "R$ 720 a R$ 950 (ref. BR)",
           "searchQuery": "Rabanne Pure XS Night Paco Rabanne comprar",
           "description": "Compartilha notas de Caramelo, Gengibre, Baunilha Bourbon na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "rabanne-pure-xs-night-paco-rabanne"
+          "linkedPerfumeId": "rabanne-pure-xs-night-paco"
         },
         {
           "name": "VIVA LA JUICY GOLD COUTURE",
@@ -11694,10 +10792,10 @@
           "name": "Neroli Portofino",
           "brand": "Tom Ford",
           "similarityLabel": "Proposta âmbar e cítrico semelhante (83%)",
-          "priceRange": "R$ 1.370 a R$ 1.780 (ref. BR)",
+          "priceRange": "R$ 1.990 a R$ 2.650 (ref. BR)",
           "searchQuery": "Tom Ford Neroli Portofino comprar",
           "description": "Compartilha notas de Laranja Sanguínea, Bergamota, Lavanda na proposta âmbar cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "tom-ford-neroli-portofino"
+          "linkedPerfumeId": "tf-neroli-portofino-edp"
         }
       ],
       "inspirados": [
@@ -11946,10 +11044,10 @@
           "name": "Elegance |Inspiração Olfativa Idôle",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
           "searchQuery": "Sacratu Elegance |Inspiração Olfativa Idôle comprar",
           "description": "Compartilha notas de Bergamota, Rosa, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-elegance-inspiracao-olfativa-idole"
+          "linkedPerfumeId": "sacratu-elegance-edp"
         },
         {
           "name": "Le Femme",
@@ -12589,10 +11687,10 @@
           "name": "My Burberry Black",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 450 a R$ 590 (ref. BR)",
+          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
           "searchQuery": "Burberry My Burberry Black comprar",
           "description": "Compartilha notas de Jasmim, Âmbar, Patchouli na proposta amadeirado âmbar (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "burberry-my-burberry-black"
+          "linkedPerfumeId": "burberry-my-burberry-black-parfum"
         }
       ],
       "inspirados": [
@@ -12864,13 +11962,13 @@
           "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
         },
         {
-          "name": "Taskeen Caramel Corner Paris Corner",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
-          "searchQuery": "Paris Corner Taskeen Caramel Corner Paris Corner comprar",
-          "description": "Compartilha notas de Leite, Caramelo, Almíscar Branco na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-taskeen-caramel-corner-paris-corner"
+          "name": "Très Chic",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Très Chic comprar",
+          "description": "Compartilha notas de Almíscar Branco, Baunilha, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-tres-chic"
         }
       ]
     }
@@ -13618,10 +12716,10 @@
           "name": "Body Mist Paradox -",
           "brand": "Ohana Kameala",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Ohana Kameala Body Mist Paradox - comprar",
           "description": "Compartilha notas de Bergamota, Âmbar, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "ohana-kameala-body-mist-paradox"
+          "linkedPerfumeId": "ohana-kameala-paradox"
         }
       ],
       "inspirados": [
@@ -13735,7 +12833,7 @@
       "similares": [
         {
           "name": "Aoud",
-          "brand": "Roja Dove",
+          "brand": "Roja Parfums",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (85%)",
           "priceRange": "R$ 2.220 a R$ 2.780 (ref. BR)",
           "searchQuery": "Roja Dove Aoud comprar",
@@ -16359,7 +15457,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Xerjoff",
+    "perfumer": "Alta Perfumaria Xerjoff",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -16431,15 +15529,6 @@
       },
       "similares": [
         {
-          "name": "Torino24 Xerjoff",
-          "brand": "Xerjoff",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 1.400 a R$ 1.850 (ref. BR)",
-          "searchQuery": "Xerjoff Torino24 Xerjoff comprar",
-          "description": "Compartilha notas de Manga, Bergamota, Mandarina na proposta amadeirado cítrico (EDP (15 a 22%)).",
-          "linkedPerfumeId": "xerjoff-torino24-xerjoff"
-        },
-        {
           "name": "Another Oud",
           "brand": "Juliette Has a Gun",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
@@ -16447,6 +15536,15 @@
           "searchQuery": "Juliette Has a Gun Another Oud comprar",
           "description": "Compartilha notas de Bergamota, Almíscar Branco na proposta amadeirado cítrico (EDP (15 a 20%)).",
           "linkedPerfumeId": "juliette-has-a-gun-another-oud"
+        },
+        {
+          "name": "Eau de Lacoste L.12.12 Pour Elle Sparkling",
+          "brand": "Lacoste",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
+          "priceRange": "R$ 290 a R$ 350 (ref. BR)",
+          "searchQuery": "Lacoste Eau de Lacoste L.12.12 Pour Elle Sparkling comprar",
+          "description": "Compartilha notas de Mandarina, Almíscar Branco, Patchouli na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "lacoste-eau-de-lacoste-l-12-12-pour-elle-sparkling"
         }
       ],
       "inspirados": [
@@ -16484,7 +15582,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Xerjoff",
+    "perfumer": "Alta Perfumaria Xerjoff",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -16560,15 +15658,6 @@
       },
       "similares": [
         {
-          "name": "Torino25 Xerjoff",
-          "brand": "Xerjoff",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 1.400 a R$ 1.850 (ref. BR)",
-          "searchQuery": "Xerjoff Torino25 Xerjoff comprar",
-          "description": "Compartilha notas de Rhubarb, Toranja, Gengibre na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "xerjoff-torino25-xerjoff"
-        },
-        {
           "name": "Memoire D' Homme",
           "brand": "Nina Ricci",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
@@ -16576,6 +15665,15 @@
           "searchQuery": "Nina Ricci Memoire D' Homme comprar",
           "description": "Compartilha notas de Toranja, Gengibre, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
           "linkedPerfumeId": "nina-ricci-memoire-d-homme"
+        },
+        {
+          "name": "Le Gemme Tygar",
+          "brand": "Bvlgari",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 4.290 a R$ 5.360 (ref. BR)",
+          "searchQuery": "Bvlgari Le Gemme Tygar comprar",
+          "description": "Compartilha notas de Toranja, Gengibre, Âmbar na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "bvlgari-le-gemme-tygar"
         }
       ],
       "inspirados": [
@@ -16945,10 +16043,10 @@
           "name": "Bade'E Al Oud Amethyst Fusion",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 250 a R$ 330 (ref. BR)",
+          "priceRange": "R$ 320 a R$ 390 (ref. BR)",
           "searchQuery": "Lattafa Perfumes Bade'E Al Oud Amethyst Fusion comprar",
           "description": "Compartilha notas de Rum, Sândalo, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-bade-e-al-oud-amethyst-fusion"
+          "linkedPerfumeId": "lattafa-perfumes-badee-al-oud-amethyst-fusion"
         },
         {
           "name": "Wild Candy",
@@ -17123,7 +16221,7 @@
     "volumeOptions": "100ml",
     "audience": "Compartilhável",
     "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Xerjoff",
+    "perfumer": "Alta Perfumaria Xerjoff",
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
@@ -17208,13 +16306,13 @@
           "linkedPerfumeId": "chloe-absolue"
         },
         {
-          "name": "Via Cavour I Xerjoff",
-          "brand": "Xerjoff",
+          "name": "Animal Pink",
+          "brand": "Ciclo Cosméticos",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.100 a R$ 1.450 (ref. BR)",
-          "searchQuery": "Xerjoff Via Cavour I Xerjoff comprar",
-          "description": "Compartilha notas de Quince, Pêssego, Chocolate Amargo na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "xerjoff-via-cavour-i-xerjoff"
+          "priceRange": "R$ 49 a R$ 74 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos Animal Pink comprar",
+          "description": "Compartilha notas de Patchouli, Baunilha de Madagascar, Âmbar na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-animal-pink"
         }
       ],
       "inspirados": [

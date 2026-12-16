@@ -29,6 +29,7 @@ import nacionalValentinoViegasJson from './nacional/valentino-viegas.json';
 import nacionalWepinkJson from './nacional/wepink.json';
 import nacionalOutrasMarcasJson from './nacional/outras-marcas.json';
 import internacional4160TuesdaysJson from './internacional/4160-tuesdays.json';
+import internacionalAbercrombieFitchJson from './internacional/abercrombie-fitch.json';
 import internacionalAdidasJson from './internacional/adidas.json';
 import internacionalAdolfoDominguezJson from './internacional/adolfo-dominguez.json';
 import internacionalAfnanJson from './internacional/afnan.json';
@@ -62,8 +63,9 @@ import internacionalCarolinaHerreraJson from './internacional/carolina-herrera.j
 import internacionalCartierJson from './internacional/cartier.json';
 import internacionalChanelJson from './internacional/chanel.json';
 import internacionalChloeJson from './internacional/chloe.json';
-import internacionalCicloJson from './internacional/ciclo.json';
+import internacionalCicloCosmeticosJson from './internacional/ciclo-cosmeticos.json';
 import internacionalCoachJson from './internacional/coach.json';
+import internacionalComptoirSudPacifiqueJson from './internacional/comptoir-sud-pacifique.json';
 import internacionalCreedJson from './internacional/creed.json';
 import internacionalCubaJson from './internacional/cuba.json';
 import internacionalDavidoffJson from './internacional/davidoff.json';
@@ -106,6 +108,7 @@ import internacionalJoMaloneLondonJson from './internacional/jo-malone-london.js
 import internacionalJohnVarvatosJson from './internacional/john-varvatos.json';
 import internacionalJuicyCoutureJson from './internacional/juicy-couture.json';
 import internacionalJulietteHasAGunJson from './internacional/juliette-has-a-gun.json';
+import internacionalJusboxJson from './internacional/jusbox.json';
 import internacionalKennethColeJson from './internacional/kenneth-cole.json';
 import internacionalKenzoJson from './internacional/kenzo.json';
 import internacionalKhadlajJson from './internacional/khadlaj.json';
@@ -208,6 +211,7 @@ export const CATALOG_PERFUMES: readonly Perfume[] = [
   ...(nacionalWepinkJson as unknown as readonly Perfume[]),
   ...(nacionalOutrasMarcasJson as unknown as readonly Perfume[]),
   ...(internacional4160TuesdaysJson as unknown as readonly Perfume[]),
+  ...(internacionalAbercrombieFitchJson as unknown as readonly Perfume[]),
   ...(internacionalAdidasJson as unknown as readonly Perfume[]),
   ...(internacionalAdolfoDominguezJson as unknown as readonly Perfume[]),
   ...(internacionalAfnanJson as unknown as readonly Perfume[]),
@@ -241,8 +245,9 @@ export const CATALOG_PERFUMES: readonly Perfume[] = [
   ...(internacionalCartierJson as unknown as readonly Perfume[]),
   ...(internacionalChanelJson as unknown as readonly Perfume[]),
   ...(internacionalChloeJson as unknown as readonly Perfume[]),
-  ...(internacionalCicloJson as unknown as readonly Perfume[]),
+  ...(internacionalCicloCosmeticosJson as unknown as readonly Perfume[]),
   ...(internacionalCoachJson as unknown as readonly Perfume[]),
+  ...(internacionalComptoirSudPacifiqueJson as unknown as readonly Perfume[]),
   ...(internacionalCreedJson as unknown as readonly Perfume[]),
   ...(internacionalCubaJson as unknown as readonly Perfume[]),
   ...(internacionalDavidoffJson as unknown as readonly Perfume[]),
@@ -285,6 +290,7 @@ export const CATALOG_PERFUMES: readonly Perfume[] = [
   ...(internacionalJohnVarvatosJson as unknown as readonly Perfume[]),
   ...(internacionalJuicyCoutureJson as unknown as readonly Perfume[]),
   ...(internacionalJulietteHasAGunJson as unknown as readonly Perfume[]),
+  ...(internacionalJusboxJson as unknown as readonly Perfume[]),
   ...(internacionalKennethColeJson as unknown as readonly Perfume[]),
   ...(internacionalKenzoJson as unknown as readonly Perfume[]),
   ...(internacionalKhadlajJson as unknown as readonly Perfume[]),

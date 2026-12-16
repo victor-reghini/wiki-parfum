@@ -245,128 +245,6 @@
     }
   },
   {
-    "id": "hugo-boss-boss-alive",
-    "name": "Boss Alive",
-    "brand": "Hugo Boss",
-    "line": "Boss",
-    "imageUrl": "/images/perfumes/hugo-boss-boss-alive.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Alemanha",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Floral branco",
-    "perfumer": "Honorine Blanc",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Hugo Boss alinhado à proposta amadeirado floral branco",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Hugo Boss centrada nos acordes amadeirado e floral branco.",
-    "summary": "Boss Alive, de Hugo Boss, apresenta construção amadeirado floral branco voltada ao público feminino. Abre com Jasmim e Vetiver, evolui com Couro e firma base de Jasmim e Vetiver.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 97
-      },
-      {
-        "name": "floral branco",
-        "pct": 81
-      },
-      {
-        "name": "fresco",
-        "pct": 68
-      },
-      {
-        "name": "especiado",
-        "pct": 61
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Jasmim",
-        "Vetiver",
-        "Couro"
-      ],
-      "coracao": [
-        "Couro"
-      ],
-      "fundo": [
-        "Jasmim",
-        "Vetiver",
-        "Couro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Hugo Boss Boss Alive (100ml)",
-        "brand": "Hugo Boss",
-        "priceRange": "R$ 470 a R$ 620 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Hugo Boss Boss Alive comprar",
-        "note": "Versão Parfum de Hugo Boss comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Alive",
-          "brand": "Hugo Boss",
-          "similarityLabel": "Alta afinidade amadeirado e floral branco (97%)",
-          "priceRange": "R$ 470 a R$ 620 (ref. BR)",
-          "searchQuery": "Hugo Boss Alive comprar",
-          "description": "Compartilha notas de Jasmim, Vetiver, Couro na proposta amadeirado floral branco (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "hugo-boss-alive"
-        },
-        {
-          "name": "Anais Anais",
-          "brand": "Cacharel",
-          "similarityLabel": "Alta afinidade amadeirado e floral branco (92%)",
-          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
-          "searchQuery": "Cacharel Anais Anais comprar",
-          "description": "Compartilha notas de Jasmim, Couro na proposta amadeirado floral branco (EDT (5 a 15%)).",
-          "linkedPerfumeId": "cacharel-anais-anais"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Leather",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Par Fun Leather comprar",
-          "description": "Compartilha notas de Jasmim, Couro na proposta couro floral âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-leather"
-        },
-        {
-          "name": "Amber & Leather",
-          "brand": "Maison Alhambra",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 179 a R$ 249 (ref. BR)",
-          "searchQuery": "Maison Alhambra Amber & Leather comprar",
-          "description": "Compartilha notas de Jasmim, Couro na proposta couro floral âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-alhambra-amber-leather"
-        }
-      ]
-    }
-  },
-  {
     "id": "hugo-boss-boss-bottled",
     "name": "Boss Bottled",
     "brand": "Hugo Boss",
@@ -456,10 +334,10 @@
           "name": "Match Point",
           "brand": "Lacoste",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (85%)",
-          "priceRange": "R$ 290 a R$ 350 (ref. BR)",
+          "priceRange": "R$ 399 a R$ 529 (ref. BR)",
           "searchQuery": "Lacoste Match Point comprar",
           "description": "Compartilha notas de Pimenta Preta, Cardamomo, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lacoste-match-point"
+          "linkedPerfumeId": "lacoste-match-point-edp"
         },
         {
           "name": "Polo 67 Extreme",
@@ -836,10 +714,10 @@
           "name": "Chloe Signature Chloe",
           "brand": "Chloé",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (82%)",
-          "priceRange": "R$ 590 a R$ 750 (ref. BR)",
+          "priceRange": "R$ 870 a R$ 1.110 (ref. BR)",
           "searchQuery": "Chloé Chloe Signature Chloe comprar",
           "description": "Compartilha notas de Peônia, Madeira de Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-chloe-signature-chloe"
+          "linkedPerfumeId": "chloe-signature-chloe"
         }
       ],
       "inspirados": [
@@ -1333,10 +1211,10 @@
           "name": "Gentleman Society",
           "brand": "Givenchy",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "priceRange": "R$ 620 a R$ 830 (ref. BR)",
           "searchQuery": "Givenchy Gentleman Society comprar",
           "description": "Compartilha notas de Baunilha, Cedro, Vetiver na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "givenchy-gentleman-society"
+          "linkedPerfumeId": "givenchy-gentleman-society-edp"
         },
         {
           "name": "Gris Charnel",
@@ -1497,131 +1375,6 @@
     }
   },
   {
-    "id": "hugo-boss-boss-bottled-parfum",
-    "name": "Boss Bottled Parfum",
-    "brand": "Hugo Boss",
-    "line": "Boss",
-    "imageUrl": "/images/perfumes/hugo-boss-boss-bottled-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Hugo Boss",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Hugo Boss alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Hugo Boss centrada nos acordes amadeirado e âmbar.",
-    "summary": "Boss Bottled Parfum, de Hugo Boss, apresenta construção familia olfativa: voltada ao público masculino. Abre com Mandarim e incenso, evolui com Orris e Acordo de Raízes de Figueira e firma base de Cedro e acorde de couro vegetal.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "atalcado",
-        "pct": 66
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarim",
-        "incenso"
-      ],
-      "coracao": [
-        "Orris",
-        "Acordo de Raízes de Figueira"
-      ],
-      "fundo": [
-        "Cedro",
-        "acorde de couro vegetal"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Hugo Boss Boss Bottled Parfum (100ml)",
-        "brand": "Hugo Boss",
-        "priceRange": "R$ 580 a R$ 750 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Hugo Boss Boss Bottled Parfum comprar",
-        "note": "Versão oficial EDP de Hugo Boss comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Music Festival",
-          "brand": "Maison Margiela",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
-          "priceRange": "R$ 780 a R$ 840 (ref. BR)",
-          "searchQuery": "Maison Margiela Music Festival comprar",
-          "description": "Compartilha notas de incenso, Cedro, acorde de couro vegetal na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "maison-margiela-music-festival"
-        },
-        {
-          "name": "Shuhrah",
-          "brand": "Rasasi",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (85%)",
-          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
-          "searchQuery": "Rasasi Shuhrah comprar",
-          "description": "Compartilha notas de Cedro, acorde de couro vegetal na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "rasasi-shuhrah"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Greenly",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
-          "searchQuery": "Par Fun Greenly comprar",
-          "description": "Compartilha notas de Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-greenly"
-        },
-        {
-          "name": "Li",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson Li comprar",
-          "description": "Compartilha notas de Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-li"
-        }
-      ]
-    }
-  },
-  {
     "id": "hugo-boss-boss-bottled-striking-lavender",
     "name": "Boss Bottled Striking Lavender",
     "brand": "Hugo Boss",
@@ -1708,10 +1461,10 @@
           "name": "Bad Boy Cobalt Electrique",
           "brand": "Carolina Herrera",
           "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
-          "priceRange": "R$ 620 a R$ 780 (ref. BR)",
+          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
           "searchQuery": "Carolina Herrera Bad Boy Cobalt Electrique comprar",
           "description": "Compartilha notas de Essência de lavanda branca na proposta amadeirado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "carolina-herrera-bad-boy-cobalt-electrique"
+          "linkedPerfumeId": "ch-bad-boy-cobalt-edp"
         },
         {
           "name": "Voyage Heritage",
@@ -1856,7 +1609,7 @@
           "name": "Lussac",
           "brand": "Thera Cosméticos",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 105 a R$ 159",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Thera Cosmeticos Lussac comprar",
           "description": "Compartilha notas de Limão Siciliano, Gengibre, Vetiver na proposta oriental amadeirado cítrico (EDP (15 a 18%)).",
           "linkedPerfumeId": "thera-lussac"
@@ -2737,10 +2490,10 @@
           "name": "Le Male Essence de",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+          "priceRange": "R$ 480 a R$ 820 (ref. BR)",
           "searchQuery": "Jean Paul Gaultier Le Male Essence de comprar",
           "description": "Compartilha notas de Bergamota, Pimenta, Cardamomo na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "jean-paul-gaultier-le-male-essence-de"
+          "linkedPerfumeId": "jean-paul-gaultier-le-male-essence-de-parfum"
         }
       ],
       "inspirados": [
@@ -2761,132 +2514,6 @@
           "searchQuery": "Par Fun Sport Alura comprar",
           "description": "Compartilha notas de Mandarina, Âmbar, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-sport-alura"
-        }
-      ]
-    }
-  },
-  {
-    "id": "hugo-boss-boss-the-scent",
-    "name": "Boss The Scent",
-    "brand": "Hugo Boss",
-    "line": "Boss",
-    "imageUrl": "/images/perfumes/hugo-boss-boss-the-scent.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Alemanha",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Bruno Jovanovic",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Hugo Boss alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Hugo Boss centrada nos acordes amadeirado e cítrico.",
-    "summary": "Boss The Scent, de Hugo Boss, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Gengibre e Mandarina, evolui com Maninka e Lavanda e firma base de Couro e Notas Amadeiradas.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "lavanda",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Gengibre",
-        "Mandarina",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Maninka",
-        "Lavanda"
-      ],
-      "fundo": [
-        "Couro",
-        "Notas Amadeiradas"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Hugo Boss Boss The Scent (100ml)",
-        "brand": "Hugo Boss",
-        "priceRange": "R$ 360 a R$ 460 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Hugo Boss Boss The Scent comprar",
-        "note": "Versão EDT de Hugo Boss comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Wanted Forever Elixir",
-          "brand": "Azzaro",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
-          "searchQuery": "Azzaro Wanted Forever Elixir comprar",
-          "description": "Compartilha notas de Mandarina, Bergamota, Lavanda na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azzaro-wanted-forever-elixir"
-        },
-        {
-          "name": "Club de Nuit Urban Man",
-          "brand": "Armaf",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
-          "searchQuery": "Armaf Club de Nuit Urban Man comprar",
-          "description": "Compartilha notas de Gengibre, Bergamota, Lavanda na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-urban-man"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Two Men",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
-          "searchQuery": "Par Fun Two Men comprar",
-          "description": "Compartilha notas de Gengibre, Lavanda na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-two-men"
-        },
-        {
-          "name": "TORINI",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Ohana Kameala TORINI comprar",
-          "description": "Compartilha notas de Lavanda, Couro na proposta amadeirado cítrico (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-torini"
         }
       ]
     }
@@ -3106,7 +2733,7 @@
           "name": "Jenipapo Desodorante Colônia",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Proposta doce e floral branco semelhante (73%)",
-          "priceRange": "R$ 110 a R$ 140",
+          "priceRange": "R$ 110 a R$ 140 (ref. BR)",
           "searchQuery": "L'Occitane au Bresil Jenipapo Desodorante Colonia comprar",
           "description": "Compartilha notas de Pêssego, Frésia na proposta floral frutado (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "loccitane-br-jenipapo-colonia"
@@ -3135,10 +2762,10 @@
           "name": "Pear Potion Emir Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (72%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
           "searchQuery": "Paris Corner Pear Potion Emir Paris Corner comprar",
           "description": "Segue a mesma proposta doce floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-pear-potion-emir-paris-corner"
+          "linkedPerfumeId": "paris-corner-pear-potion-emir"
         }
       ]
     }
@@ -3983,10 +3610,10 @@
           "name": "Natura Homem Sagaz",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade doce e frutado (97%)",
-          "priceRange": "R$ 179 a R$ 229 (ref. BR)",
+          "priceRange": "R$ 215 a R$ 265 (ref. BR)",
           "searchQuery": "Natura Homem Sagaz 100ml comprar",
           "description": "Compartilha notas de Ameixa, Baunilha, Sândalo na proposta amadeirado especiado adocicado (EDP (15 a 18%)).",
-          "linkedPerfumeId": "homem-sagaz"
+          "linkedPerfumeId": "natura-homem-sagaz"
         },
         {
           "name": "L'Homme Idéal Eau de Parfum",
@@ -4480,7 +4107,7 @@
           "name": "Arbo Botanic Desodorante Colônia",
           "brand": "O Boticário",
           "similarityLabel": "Proposta fresco e aromático semelhante (81%)",
-          "priceRange": "R$ 160 a R$ 185",
+          "priceRange": "R$ 160 a R$ 185 (ref. BR)",
           "searchQuery": "O Boticario Arbo Botanic Desodorante Colonia comprar",
           "description": "Compartilha notas de Folha de Violeta, Sândalo na proposta fougère verde aromático (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "boticario-arbo-botanik"
@@ -6248,128 +5875,6 @@
     }
   },
   {
-    "id": "hugo-boss-dark-blue",
-    "name": "Dark Blue",
-    "brand": "Hugo Boss",
-    "line": "Dark",
-    "imageUrl": "/images/perfumes/hugo-boss-dark-blue.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Hugo Boss",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Hugo Boss alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Hugo Boss centrada nos acordes amadeirado e baunilha.",
-    "summary": "Dark Blue, de Hugo Boss, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Lima e Gengibre, evolui com Cipreste e Sálvia e firma base de Patchouli e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "doce",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lima",
-        "Gengibre",
-        "Giving it a bright",
-        "Zesty start with a lively edge"
-      ],
-      "coracao": [
-        "Cipreste",
-        "Sálvia",
-        "Cardamomo",
-        "Mogno"
-      ],
-      "fundo": [
-        "Patchouli",
-        "Baunilha",
-        "Cedro",
-        "Vetiver"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Hugo Boss Dark Blue (100ml)",
-        "brand": "Hugo Boss",
-        "priceRange": "R$ 240 a R$ 300 (ref. BR)",
-        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
-        "searchQuery": "Hugo Boss Dark Blue comprar",
-        "note": "Versão oficial EDT de Hugo Boss comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Castillo Essence",
-          "brand": "WePink",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 104 a R$ 132 (ref. BR)",
-          "searchQuery": "WePink Castillo Essence comprar",
-          "description": "Compartilha notas de Gengibre, Sálvia, Cardamomo na proposta amadeirado baunilha (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "wepink-castillo-essence"
-        },
-        {
-          "name": "Venom Drakorys",
-          "brand": "L'Haya",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 340 a R$ 450 (ref. BR)",
-          "searchQuery": "L'Haya Venom Drakorys comprar",
-          "description": "Compartilha notas de Sálvia, Baunilha, Cedro na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "l-haya-venom-drakorys"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "WESAL",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
-          "searchQuery": "Ohana Kameala WESAL comprar",
-          "description": "Compartilha notas de Gengibre, Patchouli, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-wesal"
-        }
-      ]
-    }
-  },
-  {
     "id": "hugo-boss-deep-red",
     "name": "Deep Red",
     "brand": "Hugo Boss",
@@ -6488,7 +5993,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XIII - Inspiração Olfativa Olympéa | Paco Rabanne - comprar",
           "description": "Compartilha notas de Mandarina, Gengibre, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xiii-inspiracao-olfativa-olympea-paco-rabanne"
+          "linkedPerfumeId": "brian-peterson-xiii-olympea"
         }
       ]
     }
@@ -6586,10 +6091,10 @@
           "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
-          "priceRange": "R$ 450 a R$ 600 (ref. BR)",
+          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
           "searchQuery": "Azzaro The Most Wanted comprar",
           "description": "Compartilha notas de Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "azzaro-the-most-wanted"
+          "linkedPerfumeId": "azzaro-the-most-wanted-parfum"
         },
         {
           "name": "Opium Cologne",
@@ -6734,10 +6239,10 @@
           "name": "Juicy Melange Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
           "description": "Compartilha notas de Jasmim, Lírio, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+          "linkedPerfumeId": "paris-corner-juicy-melange"
         },
         {
           "name": "One Dolce",
@@ -6878,134 +6383,6 @@
           "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
           "description": "Compartilha notas de Limão Siciliano, Patchouli, Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
-        }
-      ]
-    }
-  },
-  {
-    "id": "hugo-boss-hugo-deep-red",
-    "name": "Hugo Deep Red",
-    "brand": "Hugo Boss",
-    "line": "Hugo",
-    "imageUrl": "/images/perfumes/hugo-boss-hugo-deep-red.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Alemanha",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Hugo Boss",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Hugo Boss alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Hugo Boss centrada nos acordes amadeirado e baunilha.",
-    "summary": "Hugo Deep Red, de Hugo Boss, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Laranja e Laranja Sanguínea, evolui com Tangerina e Gengibre e firma base de Sândalo e Cedro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Laranja",
-        "Laranja Sanguínea",
-        "Tangerina"
-      ],
-      "coracao": [
-        "Tangerina",
-        "Gengibre",
-        "Pera"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Cedro",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Hugo Boss Hugo Deep Red (100ml)",
-        "brand": "Hugo Boss",
-        "priceRange": "R$ 360 a R$ 420 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Hugo Boss Hugo Deep Red comprar",
-        "note": "Versão EDP de Hugo Boss comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Voce Viva",
-          "brand": "Valentino",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
-          "searchQuery": "Valentino Voce Viva comprar",
-          "description": "Compartilha notas de Tangerina, Gengibre, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-voce-viva"
-        },
-        {
-          "name": "Elegance |Inspiração Olfativa Idôle",
-          "brand": "Sacratu",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-          "searchQuery": "Sacratu Elegance |Inspiração Olfativa Idôle comprar",
-          "description": "Compartilha notas de Pera, Cedro, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-elegance-inspiracao-olfativa-idole"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Shanse",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
-          "searchQuery": "Par Fun Shanse comprar",
-          "description": "Compartilha notas de Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-shanse"
-        },
-        {
-          "name": "Très Chic",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Très Chic comprar",
-          "description": "Compartilha notas de Pera, Sândalo, Cedro na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-tres-chic"
         }
       ]
     }
@@ -7340,19 +6717,19 @@
           "name": "Bad Boy Le",
           "brand": "Carolina Herrera",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
-          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
           "searchQuery": "Carolina Herrera Bad Boy Le comprar",
           "description": "Compartilha notas de Toranja Sanguínea, Gerânio, Couro na proposta amadeirado cítrico (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "carolina-herrera-bad-boy-le"
+          "linkedPerfumeId": "ch-bad-boy-le-parfum"
         },
         {
           "name": "Ralph's Club",
           "brand": "Ralph Lauren",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
-          "priceRange": "R$ 400 a R$ 520 (ref. BR)",
+          "priceRange": "R$ 680 a R$ 870 (ref. BR)",
           "searchQuery": "Ralph Lauren Ralph's Club comprar",
           "description": "Compartilha notas de Maçã Vermelha, Toranja Sanguínea, Gerânio na proposta amadeirado cítrico (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "ralph-lauren-ralph-s-club"
+          "linkedPerfumeId": "rl-ralphs-club-parfum"
         }
       ],
       "inspirados": [
@@ -7372,7 +6749,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
           "description": "Compartilha notas de Toranja Sanguínea, Cedro, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         }
       ]
     }
@@ -7498,7 +6875,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
           "description": "Compartilha notas de Toranja, vetiver, cedro na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         }
       ]
     }
@@ -8980,7 +8357,7 @@
           "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Armaf Club de Nuit Urban Man Armaf comprar",
           "description": "Compartilha notas de Cardamomo, Lavanda, Hortelã na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-urban-man-armaf"
+          "linkedPerfumeId": "armaf-club-de-nuit-urban-man"
         },
         {
           "name": "Eau de Lacoste Blanc Eau Fraiche",
@@ -9257,125 +8634,6 @@
           "searchQuery": "Par Fun Two Sexy comprar",
           "description": "Compartilha notas de Bergamota, Sândalo, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-two-sexy"
-        }
-      ]
-    }
-  },
-  {
-    "id": "hugo-boss-reversed",
-    "name": "Reversed",
-    "brand": "Hugo Boss",
-    "line": "Reversed",
-    "imageUrl": "/images/perfumes/hugo-boss-reversed.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Hugo Boss",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Hugo Boss alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Hugo Boss centrada nos acordes amadeirado e baunilha.",
-    "summary": "Reversed, de Hugo Boss, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Amêndoa Amarga e Rosa, evolui com Cereja e Vetiver e firma base de Baunilha e Fava Tonka.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "doce",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Amêndoa Amarga",
-        "Rosa"
-      ],
-      "coracao": [
-        "Cereja",
-        "Vetiver",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Fava Tonka",
-        "Musgo de Carvalho",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Hugo Boss Reversed (100ml)",
-        "brand": "Hugo Boss",
-        "priceRange": "R$ 220 a R$ 290 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Hugo Boss Reversed comprar",
-        "note": "Versão oficial EDT de Hugo Boss comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Chloé - Signature Lumineuse",
-          "brand": "Chloé",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 600 a R$ 760 (ref. BR)",
-          "searchQuery": "Chloé Chloé - Signature Lumineuse comprar",
-          "description": "Compartilha notas de Rosa, Jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-chloe-signature-lumineuse"
-        },
-        {
-          "name": "Éclat Vanille",
-          "brand": "Nuancielo",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Éclat Vanille comprar",
-          "description": "Compartilha notas de Jasmim, Baunilha, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-eclat-vanille"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
-          "searchQuery": "In The Box Lumière Enchantée - Coleção Match Of Senses - Parfum comprar",
-          "description": "Compartilha notas de Rosa, Jasmim, Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
         }
       ]
     }
@@ -10330,7 +9588,7 @@
           "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Armaf Club de Nuit Urban Man Armaf comprar",
           "description": "Compartilha notas de Gengibre, Lavanda, Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-urban-man-armaf"
+          "linkedPerfumeId": "armaf-club-de-nuit-urban-man"
         }
       ],
       "inspirados": [

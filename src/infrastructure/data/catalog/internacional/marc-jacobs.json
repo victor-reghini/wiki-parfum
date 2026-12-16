@@ -128,124 +128,6 @@
     }
   },
   {
-    "id": "marc-jacobs-bang-bang",
-    "name": "Bang Bang",
-    "brand": "Marc Jacobs",
-    "line": "Bang",
-    "imageUrl": "/images/perfumes/marc-jacobs-bang-bang.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Marc Jacobs",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Marc Jacobs alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Marc Jacobs centrada nos acordes amadeirado e cítrico.",
-    "summary": "Bang Bang, de Marc Jacobs, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Limão Siciliano e Sândalo, evolui com Almíscar e firma base de Limão Siciliano e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "almiscarado",
-        "pct": 74
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Limão Siciliano",
-        "Sândalo",
-        "Almíscar"
-      ],
-      "coracao": [
-        "Almíscar"
-      ],
-      "fundo": [
-        "Limão Siciliano",
-        "Sândalo",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Marc Jacobs Bang Bang (100ml)",
-        "brand": "Marc Jacobs",
-        "priceRange": "R$ 420 a R$ 480 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Marc Jacobs Bang Bang comprar",
-        "note": "Versão EDT de Marc Jacobs comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Pure",
-          "brand": "Dunhill",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
-          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
-          "searchQuery": "Dunhill Pure comprar",
-          "description": "Compartilha notas de Limão Siciliano, Sândalo, Almíscar na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "dunhill-pure"
-        },
-        {
-          "name": "Uzon Extreme",
-          "brand": "Jequiti",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (78%)",
-          "priceRange": "R$ 105 a R$ 130 (ref. BR)",
-          "searchQuery": "Jequiti Uzon Extreme comprar",
-          "description": "Compartilha notas de Limão Siciliano, Sândalo, Almíscar na proposta amadeirado doce (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "jequiti-uzon-extreme"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Everest",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
-          "searchQuery": "Nuancielo Everest comprar",
-          "description": "Compartilha notas de Limão Siciliano, Sândalo, Almíscar na proposta oriental amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-everest"
-        },
-        {
-          "name": "Artemis",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (74%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Artemis comprar",
-          "description": "Compartilha notas de Sândalo, Almíscar na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-artemis"
-        }
-      ]
-    }
-  },
-  {
     "id": "marc-jacobs-blush",
     "name": "Blush",
     "brand": "Marc Jacobs",
@@ -336,10 +218,10 @@
           "name": "724",
           "brand": "Maison Francis Kurkdjian",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 1.450 a R$ 1.510 (ref. BR)",
+          "priceRange": "R$ 1.450 a R$ 1.850 (ref. BR)",
           "searchQuery": "Maison Francis Kurkdjian 724 comprar",
           "description": "Compartilha notas de Bergamota, Laranja, Jasmim na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-francis-kurkdjian-724"
+          "linkedPerfumeId": "mfk-724-edp"
         },
         {
           "name": "Daisy Love Glow",
@@ -1349,10 +1231,10 @@
           "name": "Flower In The Air Kenzo",
           "brand": "Kenzo",
           "similarityLabel": "Proposta especiado e floral branco semelhante (82%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
           "searchQuery": "Kenzo Flower In The Air Kenzo comprar",
           "description": "Compartilha notas de Pimenta Rosa, Pimenta na proposta especiado floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "kenzo-flower-in-the-air-kenzo"
+          "linkedPerfumeId": "kenzo-flower-in-the-air"
         }
       ],
       "inspirados": [
@@ -1373,134 +1255,6 @@
           "searchQuery": "Ohana Kameala OMNI AMY comprar",
           "description": "Compartilha notas de Pimenta Rosa na proposta cítrico especiado (EDP (15 a 22%)).",
           "linkedPerfumeId": "ohana-kameala-omni-amy"
-        }
-      ]
-    }
-  },
-  {
-    "id": "marc-jacobs-daisy-eau-so-fresh-spring-marc-jacobs",
-    "name": "Daisy Eau so Fresh Spring Marc Jacobs",
-    "brand": "Marc Jacobs",
-    "line": "Daisy",
-    "imageUrl": "/images/perfumes/marc-jacobs-daisy-eau-so-fresh-spring-marc-jacobs.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Especiado Floral branco",
-    "perfumer": "Alberto Morillas",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Marc Jacobs alinhado à proposta especiado floral branco",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Marc Jacobs centrada nos acordes especiado e floral branco.",
-    "summary": "Daisy Eau so Fresh Spring Marc Jacobs, de Marc Jacobs, apresenta construção especiado floral branco voltada ao público feminino. Abre com Pimenta Rosa e Pimenta, evolui com Chá Verde e Chá e firma base de Chá Verde e Chá.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "especiado",
-        "pct": 84
-      },
-      {
-        "name": "floral branco",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "aromático",
-        "pct": 73
-      },
-      {
-        "name": "fresco",
-        "pct": 66
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pimenta Rosa",
-        "Pimenta",
-        "Chá Verde"
-      ],
-      "coracao": [
-        "Chá Verde",
-        "Chá",
-        "Matcha"
-      ],
-      "fundo": [
-        "Chá Verde",
-        "Chá",
-        "Matcha"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Marc Jacobs Daisy Eau so Fresh Spring Marc Jacobs (100ml)",
-        "brand": "Marc Jacobs",
-        "priceRange": "R$ 320 a R$ 430 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Marc Jacobs Daisy Eau so Fresh Spring Marc Jacobs comprar",
-        "note": "Versão EDT de Marc Jacobs comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Flower In The Air Kenzo",
-          "brand": "Kenzo",
-          "similarityLabel": "Proposta especiado e floral branco semelhante (82%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
-          "searchQuery": "Kenzo Flower In The Air Kenzo comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Pimenta na proposta especiado floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "kenzo-flower-in-the-air-kenzo"
-        },
-        {
-          "name": "Flash",
-          "brand": "Jimmy Choo",
-          "similarityLabel": "Proposta especiado e floral branco semelhante (73%)",
-          "priceRange": "R$ 300 a R$ 400 (ref. BR)",
-          "searchQuery": "Jimmy Choo Flash comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Pimenta na proposta especiado floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "jimmy-choo-flash"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "OMNI AMY",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala OMNI AMY comprar",
-          "description": "Compartilha notas de Pimenta Rosa na proposta cítrico especiado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-omni-amy"
-        },
-        {
-          "name": "Provence",
-          "brand": "Fiorucci",
-          "similarityLabel": "Alternativa acessível (80% afim)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Fiorucci Provence comprar",
-          "description": "Compartilha notas de Pimenta Rosa na proposta amadeirado floral branco (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "fiorucci-provence"
         }
       ]
     }
@@ -2111,10 +1865,10 @@
           "name": "Juicy Melange Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (70%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
           "description": "Compartilha notas de Framboesa amarela, Almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-juicy-melange-paris-corner"
+          "linkedPerfumeId": "paris-corner-juicy-melange"
         },
         {
           "name": "Effie",
@@ -2834,7 +2588,7 @@
           "name": "Liz Flora Desodorante Colônia",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e floral branco (92%)",
-          "priceRange": "R$ 150 a R$ 175",
+          "priceRange": "R$ 150 a R$ 175 (ref. BR)",
           "searchQuery": "O Boticario Liz Flora Desodorante Colonia comprar",
           "description": "Compartilha notas de Jasmim, Sândalo, Vetiver na proposta amadeirado floral (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "boticario-liz-flora"
@@ -3084,10 +2838,10 @@
           "name": "Kenzo World Eau de Parfum",
           "brand": "Kenzo",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 460 a R$ 640 (ref. BR)",
+          "priceRange": "R$ 340 a R$ 430 (ref. BR)",
           "searchQuery": "Kenzo Kenzo World Eau de Parfum comprar",
           "description": "Compartilha notas de Jasmim na proposta floral ambroxan peônia frutas vermelhas (EDP (15 a 20%)).",
-          "linkedPerfumeId": "kenzo-world-edp"
+          "linkedPerfumeId": "kenzo-world"
         }
       ],
       "inspirados": [
@@ -3112,124 +2866,6 @@
       ]
     },
     "imageUrl": "/images/perfumes/marc-jacobs-daisy-wild-intense.png"
-  },
-  {
-    "id": "marc-jacobs-daisy-wild-marc-jacobs",
-    "name": "Daisy Wild Marc Jacobs",
-    "brand": "Marc Jacobs",
-    "line": "Daisy",
-    "imageUrl": "/images/perfumes/marc-jacobs-daisy-wild-marc-jacobs.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Floral branco",
-    "perfumer": "Sonia Constant",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Marc Jacobs alinhado à proposta amadeirado floral branco",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Marc Jacobs centrada nos acordes amadeirado e floral branco.",
-    "summary": "Daisy Wild Marc Jacobs, de Marc Jacobs, apresenta construção amadeirado floral branco voltada ao público feminino. Abre com Jasmim e Sândalo, evolui com Jasmim e Macadamia e firma base de Vetiver e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "floral branco",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Jasmim",
-        "Sândalo",
-        "Vetiver"
-      ],
-      "coracao": [
-        "Jasmim",
-        "Macadamia"
-      ],
-      "fundo": [
-        "Vetiver",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Marc Jacobs Daisy Wild Marc Jacobs (100ml)",
-        "brand": "Marc Jacobs",
-        "priceRange": "R$ 650 a R$ 850 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Marc Jacobs Daisy Wild Marc Jacobs comprar",
-        "note": "Versão EDP de Marc Jacobs comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Liz Flora Desodorante Colônia",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade amadeirado e floral branco (92%)",
-          "priceRange": "R$ 150 a R$ 175",
-          "searchQuery": "O Boticario Liz Flora Desodorante Colonia comprar",
-          "description": "Compartilha notas de Jasmim, Sândalo, Vetiver na proposta amadeirado floral (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "boticario-liz-flora"
-        },
-        {
-          "name": "Dahlia Divin",
-          "brand": "Givenchy",
-          "similarityLabel": "Alta afinidade amadeirado e floral branco (89%)",
-          "priceRange": "R$ 560 a R$ 740 (ref. BR)",
-          "searchQuery": "Givenchy Dahlia Divin comprar",
-          "description": "Compartilha notas de Jasmim, Sândalo, Vetiver na proposta chipre floral amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "givenchy-dahlia-divin"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Elena",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Elena comprar",
-          "description": "Compartilha notas de Vetiver na proposta floral (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-elena"
-        },
-        {
-          "name": "Perfume Nº XII",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson Perfume Nº XII comprar",
-          "description": "Segue a mesma proposta floral frutado amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-perfume-n-xii"
-        }
-      ]
-    }
   },
   {
     "id": "marc-jacobs-decadence",
@@ -3322,10 +2958,10 @@
           "name": "My Burberry Black",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
-          "priceRange": "R$ 450 a R$ 590 (ref. BR)",
+          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
           "searchQuery": "Burberry My Burberry Black comprar",
           "description": "Compartilha notas de Rosa, Jasmim, Âmbar na proposta amadeirado âmbar (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "burberry-my-burberry-black"
+          "linkedPerfumeId": "burberry-my-burberry-black-parfum"
         },
         {
           "name": "Les Absolus D'Orient Santal Royal",
@@ -3575,10 +3211,10 @@
           "name": "\"Classique\"",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 440 a R$ 500 (ref. BR)",
+          "priceRange": "R$ 560 a R$ 730 (ref. BR)",
           "searchQuery": "Jean Paul Gaultier \"Classique\" comprar",
           "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "jean-paul-gaultier-classique"
+          "linkedPerfumeId": "jpg-classique-edp"
         },
         {
           "name": "Tag Her",
@@ -3712,10 +3348,10 @@
           "name": "Addictive Vibration Initio",
           "brand": "Initio Parfums Privés",
           "similarityLabel": "Alta afinidade baunilha e cítrico (97%)",
-          "priceRange": "R$ 1.250 a R$ 1.650 (ref. BR)",
+          "priceRange": "R$ 1.350 a R$ 1.680 (ref. BR)",
           "searchQuery": "Initio Parfums Privés Addictive Vibration Initio comprar",
           "description": "Compartilha notas de Laranja, Flor de Laranjeira, Baunilha na proposta baunilha doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "initio-parfums-prives-addictive-vibration-initio"
+          "linkedPerfumeId": "initio-parfums-prives-addictive-vibration"
         }
       ],
       "inspirados": [
@@ -3723,10 +3359,10 @@
           "name": "Forbidden Sugar Emir Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
+          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
           "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
           "description": "Compartilha notas de Coco, Flor de Laranjeira, Baunilha na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
+          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir"
         },
         {
           "name": "Afrodite",
@@ -3844,15 +3480,6 @@
       ],
       "inspirados": [
         {
-          "name": "Forbidden Sugar Emir Paris Corner",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (91%)",
-          "priceRange": "R$ 160 a R$ 210 (ref. BR)",
-          "searchQuery": "Paris Corner Forbidden Sugar Emir Paris Corner comprar",
-          "description": "Compartilha notas de Pera, Pêssego, Flor de Laranjeira na proposta baunilha doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-forbidden-sugar-emir-paris-corner"
-        },
-        {
           "name": "Devon",
           "brand": "Par Fun",
           "similarityLabel": "Contratipo de perfil próximo (89%)",
@@ -3860,6 +3487,15 @@
           "searchQuery": "Par Fun Devon comprar",
           "description": "Compartilha notas de Flor de Laranjeira, Baunilha na proposta baunilha cítrico (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-devon"
+        },
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
         }
       ]
     }
@@ -4738,133 +4374,6 @@
     }
   },
   {
-    "id": "marc-jacobs-perfect-elixir-marc-jacobs",
-    "name": "Perfect Elixir Marc Jacobs",
-    "brand": "Marc Jacobs",
-    "line": "Perfect",
-    "imageUrl": "/images/perfumes/marc-jacobs-perfect-elixir-marc-jacobs.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Domitille Michalon Bertier",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Marc Jacobs alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Marc Jacobs centrada nos acordes amadeirado e baunilha.",
-    "summary": "Perfect Elixir Marc Jacobs, de Marc Jacobs, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Ameixa e Mel, evolui com Âmbar e Flor de Laranjeira e firma base de Baunilha e Resin.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "doce",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Ameixa",
-        "Mel",
-        "Rhubarb"
-      ],
-      "coracao": [
-        "Âmbar",
-        "Flor de Laranjeira"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Resin",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Marc Jacobs Perfect Elixir Marc Jacobs (100ml)",
-        "brand": "Marc Jacobs",
-        "priceRange": "R$ 580 a R$ 760 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Marc Jacobs Perfect Elixir Marc Jacobs comprar",
-        "note": "Versão EDP de Marc Jacobs comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Angeline",
-          "brand": "LAB 8",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
-          "searchQuery": "LAB 8 Angeline comprar",
-          "description": "Compartilha notas de Ameixa, Mel, Âmbar na proposta âmbar baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lab8-angeline"
-        },
-        {
-          "name": "Absolue",
-          "brand": "Chloé",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (72%)",
-          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
-          "searchQuery": "Chloé Absolue comprar",
-          "description": "Compartilha notas de Âmbar, Baunilha, Patchouli na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-absolue"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXXV (Gabrielle)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
-          "description": "Compartilha notas de Âmbar, Flor de Laranjeira, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
-        },
-        {
-          "name": "PROHIBIDO",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
-          "description": "Compartilha notas de Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-prohibido"
-        }
-      ]
-    }
-  },
-  {
     "id": "marc-jacobs-perfect-intense",
     "name": "Perfect Intense",
     "brand": "Marc Jacobs",
@@ -4958,132 +4467,10 @@
           "name": "Platine Blanc French Avenue",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
+          "priceRange": "R$ 270 a R$ 360 (ref. BR)",
           "searchQuery": "French Avenue Platine Blanc French Avenue comprar",
           "description": "Compartilha notas de Jasmim, Sândalo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-platine-blanc-french-avenue"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "ALIENO",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala ALIENO comprar",
-          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-alieno"
-        },
-        {
-          "name": "II (Narciso Rodriguez for Her)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (91%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Brian Peterson II (Narciso Rodriguez for Her) comprar",
-          "description": "Compartilha notas de Jasmim, Sândalo na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-ii-narciso-rodriguez-for-her"
-        }
-      ]
-    }
-  },
-  {
-    "id": "marc-jacobs-perfect-intense-marc-jacobs",
-    "name": "Perfect Intense Marc Jacobs",
-    "brand": "Marc Jacobs",
-    "line": "Perfect",
-    "imageUrl": "/images/perfumes/marc-jacobs-perfect-intense-marc-jacobs.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Domitille Michalon Bertier",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Marc Jacobs alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Marc Jacobs centrada nos acordes amadeirado e âmbar.",
-    "summary": "Perfect Intense Marc Jacobs, de Marc Jacobs, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Narcissus e Jasmim, evolui com Sândalo e Âmbar e firma base de Amêndoa e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      },
-      {
-        "name": "aromático",
-        "pct": 73
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Narcissus",
-        "Jasmim"
-      ],
-      "coracao": [
-        "Sândalo",
-        "Âmbar"
-      ],
-      "fundo": [
-        "Amêndoa",
-        "Sândalo",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Marc Jacobs Perfect Intense Marc Jacobs (100ml)",
-        "brand": "Marc Jacobs",
-        "priceRange": "R$ 500 a R$ 660 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Marc Jacobs Perfect Intense Marc Jacobs comprar",
-        "note": "Versão EDP de Marc Jacobs comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Platine Blanc French Avenue",
-          "brand": "French Avenue",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
-          "priceRange": "R$ 290 a R$ 380 (ref. BR)",
-          "searchQuery": "French Avenue Platine Blanc French Avenue comprar",
-          "description": "Compartilha notas de Jasmim, Sândalo, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-platine-blanc-french-avenue"
-        },
-        {
-          "name": "Alien",
-          "brand": "Mugler",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (77%)",
-          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
-          "searchQuery": "Mugler Alien Eau de Parfum 90ml comprar",
-          "description": "Compartilha notas de Jasmim, Âmbar na proposta âmbar amadeirado floral (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mugler-alien-edp"
+          "linkedPerfumeId": "french-avenue-platine-blanc"
         }
       ],
       "inspirados": [
@@ -5206,7 +4593,7 @@
           "name": "White Tea Eau de Toilette",
           "brand": "Elizabeth Arden",
           "similarityLabel": "Alta afinidade floral branco e almiscarado (91%)",
-          "priceRange": "R$ 190 a R$ 265",
+          "priceRange": "R$ 190 a R$ 265 (ref. BR)",
           "searchQuery": "Elizabeth Arden White Tea Eau de Toilette comprar",
           "description": "Segue a mesma proposta amadeirado floral almiscarado (EDT (8 a 14%)).",
           "linkedPerfumeId": "elizabeth-arden-white-tea-edt"
@@ -5217,7 +4604,7 @@
           "name": "Fairy",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 160 a R$ 210",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Nuancielo Fairy comprar",
           "description": "Compartilha notas de Cashmeran na proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-fairy"

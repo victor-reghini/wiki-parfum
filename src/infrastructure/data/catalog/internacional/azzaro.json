@@ -1,136 +1,5 @@
 [
   {
-    "id": "azzaro-pour-homme-edt",
-    "name": "Azzaro Pour Homme Eau de Toilette",
-    "brand": "Azzaro",
-    "line": "Azzaro Pour Homme",
-    "imageUrl": "/images/perfumes/azzaro-pour-homme-edt.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml, 200ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Fougère Aromático",
-    "perfumer": "Gérard Anthony, Martin Heiddenreich, Richard Wirtz",
-    "year": 1978,
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (8 a 14%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h45)",
-    "bottleColorType": "Frasco Azzaro Pour Homme (Fougère Aromático)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#C97A2B",
-    "bottleAccentHex": "#7A3E0A",
-    "bottleMeaning": "Identidade visual da linha Azzaro Pour Homme com foco em aromático e lavanda.",
-    "summary": "Azzaro Pour Homme Eau de Toilette de Azzaro traz perfil fougère aromático com notas de Lavanda, Anis, Vetiver, Musgo de Carvalho.",
-    "occasions": [
-      "Clássico atemporal",
-      "Escritório",
-      "Noite"
-    ],
-    "climateStats": {
-      "inverno": 86,
-      "primavera": 64,
-      "verao": 70,
-      "outono": 68,
-      "dia": 54,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "aromático",
-        "pct": 32
-      },
-      {
-        "name": "lavanda",
-        "pct": 24
-      },
-      {
-        "name": "amadeirado",
-        "pct": 24
-      },
-      {
-        "name": "especiado",
-        "pct": 20
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda",
-        "Anis",
-        "Limão",
-        "Alcaravia",
-        "Manjericão",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Vetiver",
-        "Patchouli",
-        "Sândalo",
-        "Cardamomo",
-        "Cedro"
-      ],
-      "fundo": [
-        "Musgo de Carvalho",
-        "Couro",
-        "Âmbar",
-        "Musk",
-        "Fava Tonka"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Azzaro Azzaro Pour Homme Eau de Toilette (100ml, 200ml)",
-        "brand": "Azzaro",
-        "priceRange": "R$ 320 a R$ 450",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Azzaro Azzaro Pour Homme Eau de Toilette comprar",
-        "note": "Versão oficial EDT (8 a 14%) dentro da linha Azzaro Pour Homme de Azzaro."
-      },
-      "similares": [
-        {
-          "name": "Aire Connection",
-          "brand": "Jequiti",
-          "similarityLabel": "Alta afinidade aromático e lavanda (93%)",
-          "priceRange": "R$ 49 a R$ 139 (ref. BR)",
-          "searchQuery": "Jequiti Aire Connection comprar",
-          "description": "Compartilha notas de Lavanda, Sândalo, Cedro na proposta aromático fougère (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "jequiti-aire-connection"
-        },
-        {
-          "name": "Eudora H Desodorante Colônia",
-          "brand": "Eudora",
-          "similarityLabel": "Alta afinidade aromático e lavanda (97%)",
-          "priceRange": "R$ 134 a R$ 159 (ref. BR)",
-          "searchQuery": "Eudora Eudora H Desodorante Colonia comprar",
-          "description": "Compartilha notas de Lavanda, Limão, Bergamota na proposta fougère especiado gengibre cardamomo (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "eudora-h-colonia"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Helix Man",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (90%)",
-          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Helix Man comprar",
-          "description": "Compartilha notas de Lavanda, Vetiver, Patchouli na proposta aromático especiado intenso (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-helix-man"
-        },
-        {
-          "name": "Ark of Gold",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (87%)",
-          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Ark of Gold comprar",
-          "description": "Compartilha notas de Lavanda, Bergamota, Cedro na proposta amadeirado aromático pralinê (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-ark-of-gold"
-        }
-      ]
-    }
-  },
-  {
     "id": "azzaro-chrome-edt",
     "name": "Azzaro Chrome",
     "brand": "Azzaro",
@@ -229,7 +98,7 @@
           "name": "Acqua di Giò Eau de Toilette",
           "brand": "Giorgio Armani",
           "similarityLabel": "Mesma década de ouro dos frescos cítrico-marinhos",
-          "priceRange": "R$ 490 a R$ 650",
+          "priceRange": "R$ 580 a R$ 720 (ref. BR)",
           "searchQuery": "Acqua di Gio EDT comprar",
           "description": "Menos metálico e mais salino-marinho com lima e calone.",
           "linkedPerfumeId": "acqua-di-gio-edt"
@@ -238,7 +107,7 @@
           "name": "Club de Nuit Sillage",
           "brand": "Armaf",
           "similarityLabel": "Evolução metálica cítrica de fixação mais alta",
-          "priceRange": "R$ 260 a R$ 360",
+          "priceRange": "R$ 260 a R$ 360 (ref. BR)",
           "searchQuery": "Armaf Club de Nuit Sillage comprar",
           "description": "Mantém a assinatura fresca metálica com dose reforçada de groselha preta e ambroxan.",
           "linkedPerfumeId": "armaf-cdn-sillage"
@@ -249,7 +118,7 @@
           "name": "Kaiak Clássico",
           "brand": "Natura",
           "similarityLabel": "Pilar nacional diurno para calor intenso",
-          "priceRange": "R$ 139 a R$ 169",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
           "searchQuery": "Natura Kaiak Classico comprar",
           "description": "Alternativa cotidiana brasileira com foco cítrico-aromático refrescante.",
           "linkedPerfumeId": "kaiak-classico"
@@ -262,125 +131,6 @@
           "searchQuery": "Nuancielo N047 comprar",
           "description": "Compartilha notas de Limão, Bergamota, Alecrim na proposta aromático aquático cítrico (EDP (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-n047"
-        }
-      ]
-    }
-  },
-  {
-    "id": "azzaro-azzaro-chrome-azure",
-    "name": "Azzaro Chrome Azure",
-    "brand": "Azzaro",
-    "line": "Chrome",
-    "imageUrl": "/images/perfumes/azzaro-azzaro-chrome-azure.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Aromático Aquático",
-    "perfumer": "Azzaro",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco Chrome azul-celeste intenso com tampa metálica prateada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#2B88B8",
-    "bottleAccentHex": "#9ED0E8",
-    "bottleMeaning": "Frasco original de Azzaro alinhado à assinatura aromático aquático.",
-    "summary": "Inspirado nas águas do Mediterrâneo com bergamota radiante, lavanda fresca aromática e notas marinhas salinas.",
-    "occasions": [
-      "Verão",
-      "Dia a dia",
-      "Trabalho",
-      "Primavera"
-    ],
-    "climateStats": {
-      "inverno": 54,
-      "primavera": 88,
-      "verao": 92,
-      "outono": 76,
-      "dia": 92,
-      "noite": 62
-    },
-    "accords": [
-      {
-        "name": "aquático",
-        "pct": 92
-      },
-      {
-        "name": "aromático",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 84
-      },
-      {
-        "name": "lavanda",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota"
-      ],
-      "coracao": [
-        "Lavanda"
-      ],
-      "fundo": [
-        "Notas Marinhas",
-        "Musgo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Azzaro Azzaro Chrome Azure (100ml)",
-        "brand": "Azzaro",
-        "priceRange": "R$ 360 a R$ 480 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
-        "searchQuery": "Azzaro Azzaro Chrome Azure comprar",
-        "note": "Versão oficial EDT comercializada regularmente no mercado brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Legend Spirit Eau de Toilette",
-          "brand": "Montblanc",
-          "similarityLabel": "Proposta aquático e aromático semelhante (77%)",
-          "priceRange": "R$ 360 a R$ 510 (ref. BR)",
-          "searchQuery": "Montblanc Legend Spirit Eau de Toilette comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Notas Marinhas na proposta amadeirado aromático toranja aquático (EDT (8 a 14%)).",
-          "linkedPerfumeId": "montblanc-legend-spirit"
-        },
-        {
-          "name": "Malbec Bleu",
-          "brand": "O Boticário",
-          "similarityLabel": "Proposta aquático e aromático semelhante (81%)",
-          "priceRange": "R$ 199 a R$ 229 (ref. BR)",
-          "searchQuery": "Malbec Bleu O Boticario 100ml comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Notas Marinhas na proposta fougère amadeirado aquático (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "malbec-bleu"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "N047",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
-          "searchQuery": "Nuancielo N047 comprar",
-          "description": "Compartilha notas de Bergamota, Notas Marinhas na proposta aromático aquático cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-n047"
-        },
-        {
-          "name": "Seoul 532-8 Sinsa Dong",
-          "brand": "Zara",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 149 a R$ 199 (ref. BR)",
-          "searchQuery": "Zara Seoul 532-8 Sinsa Dong comprar",
-          "description": "Compartilha notas de Lavanda, Notas Marinhas na proposta aromático especiado aquático (EDT (8 a 14%)).",
-          "linkedPerfumeId": "zara-seoul"
         }
       ]
     }
@@ -506,122 +256,6 @@
           "searchQuery": "Thera Cosmeticos Bacco comprar",
           "description": "Compartilha notas de Mandarina Verde, Notas Marinhas, Âmbar na proposta amadeirado especiado cítrico (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-bacco"
-        }
-      ]
-    }
-  },
-  {
-    "id": "azzaro-azzaro-chrome-legend",
-    "name": "Azzaro Chrome Legend",
-    "brand": "Azzaro",
-    "line": "Chrome",
-    "imageUrl": "/images/perfumes/azzaro-azzaro-chrome-legend.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "125ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Aromático Frutado",
-    "perfumer": "Christophe Raynaud",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Alta (2h)",
-    "bottleColorType": "Frasco azul-turquesa curvo alto com tampa prateada cilíndrica",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#6CA6C9",
-    "bottleAccentHex": "#B0B5BA",
-    "bottleMeaning": "Frasco original de Azzaro alinhado à assinatura aromático frutado.",
-    "summary": "Fresco de excelente fixação para o clima brasileiro combinando maçã verde e laranja amarga com chá, musgo de carvalho, vetiver e cedro.",
-    "occasions": [
-      "Dia a dia",
-      "Trabalho",
-      "Verão",
-      "Primavera"
-    ],
-    "climateStats": {
-      "inverno": 70,
-      "primavera": 80,
-      "verao": 72,
-      "outono": 76,
-      "dia": 80,
-      "noite": 78
-    },
-    "accords": [
-      {
-        "name": "frutado",
-        "pct": 90
-      },
-      {
-        "name": "aromático",
-        "pct": 88
-      },
-      {
-        "name": "aquático",
-        "pct": 82
-      },
-      {
-        "name": "amadeirado",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Maçã Verde",
-        "Laranja Amarga",
-        "Chá"
-      ],
-      "coracao": [
-        "Notas Oceânicas",
-        "Musgo",
-        "Almíscar"
-      ],
-      "fundo": [
-        "Vetiver",
-        "Cedro",
-        "Fava Tonka",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Azzaro Azzaro Chrome Legend (125ml)",
-        "brand": "Azzaro",
-        "priceRange": "R$ 280 a R$ 380 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
-        "searchQuery": "Azzaro Azzaro Chrome Legend comprar",
-        "note": "Versão oficial EDT comercializada regularmente no mercado brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Zaad Mondo",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade frutado e aromático (88%)",
-          "priceRange": "R$ 269 a R$ 319 (ref. BR)",
-          "searchQuery": "O Boticario Zaad Mondo Eau de Parfum 95ml comprar",
-          "description": "Compartilha notas de Maçã Verde, Almíscar, Vetiver na proposta amadeirado aromático aquático (EDP (15 a 18%)).",
-          "linkedPerfumeId": "zaad-mondo"
-        },
-        {
-          "name": "King of Seduction",
-          "brand": "Antonio Banderas",
-          "similarityLabel": "Proposta frutado e aquático semelhante (72%)",
-          "priceRange": "R$ 139 a R$ 195 (ref. BR)",
-          "searchQuery": "Antonio Banderas King of Seduction comprar",
-          "description": "Compartilha notas de Maçã Verde, Almíscar, Vetiver na proposta amadeirado aromático abacaxi marinho (EDT (8 a 14%)).",
-          "linkedPerfumeId": "banderas-king-of-seduction"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Yeah!",
-          "brand": "Maison Alhambra",
-          "similarityLabel": "Contratipo de perfil próximo (76%)",
-          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
-          "searchQuery": "Maison Alhambra Yeah! comprar",
-          "description": "Compartilha notas de Maçã Verde, Vetiver, Cedro na proposta aromático frutado amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-alhambra-yeah"
         }
       ]
     }
@@ -988,7 +622,7 @@
           "name": "Dark Water",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 155 a R$ 180",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "In The Box Perfumes Dark Water comprar",
           "description": "Compartilha notas de Notas Marinhas na proposta aromático aquático incensado (EDP (18%)).",
           "linkedPerfumeId": "dark-water-itb"
@@ -1009,7 +643,7 @@
     "volumeOptions": "100ml",
     "audience": "Masculino",
     "olfactoryFamily": "Cítrico Lavanda",
-    "perfumer": "Equipe Azzaro",
+    "perfumer": "Azzaro",
     "concentration": "Eau de Toilette",
     "concentrationShort": "EDT (5 a 15%)",
     "longevityHours": "6h a 8h",
@@ -1245,7 +879,7 @@
     "volumeOptions": "100ml",
     "audience": "Masculino",
     "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Azzaro",
+    "perfumer": "Christophe Raynaud",
     "concentration": "Eau de Toilette",
     "concentrationShort": "EDT (5 a 15%)",
     "longevityHours": "6h a 8h",
@@ -2081,7 +1715,7 @@
     "volumeOptions": "100ml",
     "audience": "Masculino",
     "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Azzaro",
+    "perfumer": "Gérard Anthony, Martin Heiddenreich, Richard Wirtz",
     "concentration": "Eau de Toilette",
     "concentrationShort": "EDT (5 a 15%)",
     "longevityHours": "6h a 8h",
@@ -2188,128 +1822,8 @@
           "linkedPerfumeId": "ohana-kameala-wesal"
         }
       ]
-    }
-  },
-  {
-    "id": "azzaro-silver-black",
-    "name": "Silver Black",
-    "brand": "Azzaro",
-    "line": "Silver",
-    "imageUrl": "/images/perfumes/azzaro-silver-black.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Francoise Caron Top",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Azzaro alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Azzaro centrada nos acordes amadeirado e cítrico.",
-    "summary": "Silver Black, de Azzaro, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Lima e Maçã, evolui com Coentro e Zimbro e firma base de Sândalo e Patchouli.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
     },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lima",
-        "Maçã",
-        "Anise",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Coentro",
-        "Zimbro",
-        "Cardamomo"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Patchouli",
-        "Vetiver",
-        "Almíscar Branco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Azzaro Silver Black (100ml)",
-        "brand": "Azzaro",
-        "priceRange": "R$ 310 a R$ 370 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Azzaro Silver Black comprar",
-        "note": "Versão EDT de Azzaro comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Jeans Couture",
-          "brand": "Versace",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
-          "searchQuery": "Versace Jeans Couture comprar",
-          "description": "Compartilha notas de Bergamota, Cardamomo, Sândalo na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "versace-jeans-couture"
-        },
-        {
-          "name": "Summer 2013",
-          "brand": "Burberry",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 380 a R$ 440 (ref. BR)",
-          "searchQuery": "Burberry Summer 2013 comprar",
-          "description": "Compartilha notas de Zimbro, Almíscar Branco na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "burberry-summer-2013"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Odyssey Ring My Bell",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 260 a R$ 350 (ref. BR)",
-          "searchQuery": "Armaf Odyssey Ring My Bell comprar",
-          "description": "Compartilha notas de Patchouli, Vetiver na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-odyssey-ring-my-bell"
-        }
-      ]
-    }
+    "year": 1978
   },
   {
     "id": "azzaro-silver-black-edt",
@@ -2429,117 +1943,6 @@
     }
   },
   {
-    "id": "azzaro-azzaro-sport",
-    "name": "Azzaro Sport",
-    "brand": "Azzaro",
-    "line": "Sport",
-    "imageUrl": "/images/perfumes/azzaro-azzaro-sport.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Fougère Aromático",
-    "perfumer": "Christophe Raynaud",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "5h a 7h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco cilíndrico fosco transparente com aro vermelho esportivo",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#B5C2CB",
-    "bottleAccentHex": "#C91C22",
-    "bottleMeaning": "Frasco original de Azzaro alinhado à assinatura fougère aromático.",
-    "summary": "Fresco acessível e energizante para academia e calor diário unindo toranja e lavanda à sálvia esclareia, sândalo e fava tonka.",
-    "occasions": [
-      "Dia a dia",
-      "Academia",
-      "Verão",
-      "Trabalho"
-    ],
-    "climateStats": {
-      "inverno": 54,
-      "primavera": 88,
-      "verao": 92,
-      "outono": 76,
-      "dia": 92,
-      "noite": 62
-    },
-    "accords": [
-      {
-        "name": "aromático",
-        "pct": 90
-      },
-      {
-        "name": "cítrico",
-        "pct": 86
-      },
-      {
-        "name": "lavanda",
-        "pct": 80
-      },
-      {
-        "name": "amadeirado",
-        "pct": 74
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Toranja",
-        "Lavanda"
-      ],
-      "coracao": [
-        "Sálvia Esclareia"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Fava Tonka"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Azzaro Azzaro Sport (100ml)",
-        "brand": "Azzaro",
-        "priceRange": "R$ 210 a R$ 290 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
-        "searchQuery": "Azzaro Azzaro Sport comprar",
-        "note": "Versão oficial EDT comercializada regularmente no mercado brasileiro."
-      },
-      "similares": [
-        {
-          "name": "300 Km/h Pulse",
-          "brand": "Avon",
-          "similarityLabel": "Alta afinidade aromático e cítrico (91%)",
-          "priceRange": "R$ 59 a R$ 89 (ref. BR)",
-          "searchQuery": "Avon 300 Km h Pulse 100ml comprar",
-          "description": "Compartilha notas de Lavanda, Sândalo na proposta aromático herbal (Deo Colônia (6 a 10%)).",
-          "linkedPerfumeId": "avon-300-kmh-pulse"
-        },
-        {
-          "name": "Eternity for Men Eau de Toilette",
-          "brand": "Calvin Klein",
-          "similarityLabel": "Alta afinidade aromático e cítrico (89%)",
-          "priceRange": "R$ 360 a R$ 490 (ref. BR)",
-          "searchQuery": "Calvin Klein Eternity for Men Eau de Toilette comprar",
-          "description": "Compartilha notas de Lavanda, Sândalo na proposta aromático fougère herbal (EDT (8 a 14%)).",
-          "linkedPerfumeId": "ck-eternity-men-edt"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Dark",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Sacratu Dark comprar",
-          "description": "Compartilha notas de Toranja, Sândalo na proposta amadeirado aromático azul (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-dark"
-        }
-      ]
-    }
-  },
-  {
     "id": "azzaro-sport",
     "name": "Sport",
     "brand": "Azzaro",
@@ -2552,7 +1955,7 @@
     "volumeOptions": "100ml",
     "audience": "Masculino",
     "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Azzaro",
+    "perfumer": "Christophe Raynaud",
     "concentration": "Eau de Toilette",
     "concentrationShort": "EDT (5 a 15%)",
     "longevityHours": "6h a 8h",
@@ -2629,10 +2032,10 @@
           "name": "Armani Code",
           "brand": "Giorgio Armani",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 620 a R$ 820 (ref. BR)",
+          "priceRange": "R$ 680 a R$ 890 (ref. BR)",
           "searchQuery": "Giorgio Armani Armani Code comprar",
           "description": "Compartilha notas de Sálvia Esclareia, Fava Tonka na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "giorgio-armani-armani-code"
+          "linkedPerfumeId": "armani-code-parfum"
         },
         {
           "name": "Extreme Power",
@@ -2652,124 +2055,6 @@
           "priceRange": "R$ 142 a R$ 184 (ref. BR)",
           "searchQuery": "Par Fun Zest Inside comprar",
           "description": "Compartilha notas de Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-zest-inside"
-        }
-      ]
-    }
-  },
-  {
-    "id": "azzaro-the-most-wanted",
-    "name": "The Most Wanted",
-    "brand": "Azzaro",
-    "line": "The",
-    "imageUrl": "/images/perfumes/azzaro-the-most-wanted.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Azzaro",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Azzaro alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Azzaro centrada nos acordes amadeirado e baunilha.",
-    "summary": "The Most Wanted, de Azzaro, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Gengibre e Baunilha, evolui com Baunilha Bourbon e firma base de Gengibre e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Gengibre",
-        "Baunilha",
-        "Baunilha Bourbon"
-      ],
-      "coracao": [
-        "Baunilha Bourbon"
-      ],
-      "fundo": [
-        "Gengibre",
-        "Baunilha",
-        "Baunilha Bourbon"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Azzaro The Most Wanted (100ml)",
-        "brand": "Azzaro",
-        "priceRange": "R$ 450 a R$ 600 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Azzaro The Most Wanted comprar",
-        "note": "Versão Parfum de Azzaro comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Opium Cologne",
-          "brand": "Yves Saint Laurent",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 520 a R$ 580 (ref. BR)",
-          "searchQuery": "Yves Saint Laurent Opium Cologne comprar",
-          "description": "Compartilha notas de Gengibre, Baunilha na proposta amadeirado baunilha (EDC (3 a 6%)).",
-          "linkedPerfumeId": "yves-saint-laurent-opium-cologne"
-        },
-        {
-          "name": "Uomo Born in Roma Yellow Dream",
-          "brand": "Valentino",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (79%)",
-          "priceRange": "R$ 590 a R$ 780 (ref. BR)",
-          "searchQuery": "Valentino Uomo Born in Roma Yellow Dream comprar",
-          "description": "Compartilha notas de Gengibre, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-uomo-born-in-roma-yellow-dream"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "WESAL",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
-          "searchQuery": "Ohana Kameala WESAL comprar",
-          "description": "Compartilha notas de Gengibre, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-wesal"
-        },
-        {
-          "name": "Zest Inside",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
-          "searchQuery": "Par Fun Zest Inside comprar",
-          "description": "Compartilha notas de Gengibre, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-zest-inside"
         }
       ]
@@ -2890,7 +2175,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson Lxvi comprar",
           "description": "Compartilha notas de Rosa, Pêssego, Almíscar na proposta floral branco frutado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxvi"
+          "linkedPerfumeId": "brian-peterson-lxvi-miss-dior-blooming-bouquet"
         }
       ]
     }
@@ -3348,7 +2633,7 @@
           "name": "Stronger With You Intensely",
           "brand": "Giorgio Armani",
           "similarityLabel": "Mesmo acorde de caramelo toffee quente",
-          "priceRange": "R$ 620 a R$ 790",
+          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
           "searchQuery": "Stronger With You Intensely comprar",
           "description": "Adiciona canela e lavanda com baunilha cremosa e projeção igualmente expansiva.",
           "linkedPerfumeId": "stronger-with-you-intensely"
@@ -3357,7 +2642,7 @@
           "name": "Club 6 Intenso",
           "brand": "Eudora",
           "similarityLabel": "Alternativa nacional de cardamomo e caramelo",
-          "priceRange": "R$ 135 a R$ 169",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
           "searchQuery": "Eudora Club 6 Intenso comprar",
           "description": "Compartilha as notas de topo de cardamomo e fundo quente de caramelo em faixa acessível.",
           "linkedPerfumeId": "eudora-club-6-intenso"
@@ -3368,7 +2653,7 @@
           "name": "Le Male Elixir",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Intensidade noturna de baunilha e mel",
-          "priceRange": "R$ 650 a R$ 820",
+          "priceRange": "R$ 720 a R$ 860 (ref. BR)",
           "searchQuery": "Jean Paul Gaultier Le Male Elixir comprar",
           "description": "Troca o cardamomo por lavanda, mel e fava tonka ainda mais licorosa.",
           "linkedPerfumeId": "le-male-elixir"
@@ -3625,125 +2910,6 @@
           "searchQuery": "Al Haramain Amber Oud Tobacco Edition comprar",
           "description": "Compartilha notas de Gengibre, Notas Amadeiradas, Baunilha Bourbon na proposta oriental especiado tabaco (EDP (15 a 20%)).",
           "linkedPerfumeId": "al-haramain-amber-oud-tobacco"
-        }
-      ]
-    }
-  },
-  {
-    "id": "azzaro-wanted",
-    "name": "Wanted",
-    "brand": "Azzaro",
-    "line": "Wanted",
-    "imageUrl": "/images/perfumes/azzaro-wanted.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Frutado",
-    "perfumer": "Equipe Azzaro",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Azzaro alinhado à proposta amadeirado frutado",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Azzaro centrada nos acordes amadeirado e frutado.",
-    "summary": "Wanted, de Azzaro, apresenta construção amadeirado frutado voltada ao público masculino. Abre com Bagas de Zimbro e Zimbro, evolui com Sálvia e Vetiver e firma base de Zimbro e Sálvia.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "frutado",
-        "pct": 81
-      },
-      {
-        "name": "aromático",
-        "pct": 76
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bagas de Zimbro",
-        "Zimbro",
-        "Sálvia"
-      ],
-      "coracao": [
-        "Sálvia",
-        "Vetiver"
-      ],
-      "fundo": [
-        "Zimbro",
-        "Sálvia",
-        "Vetiver"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Azzaro Wanted (100ml)",
-        "brand": "Azzaro",
-        "priceRange": "R$ 340 a R$ 450 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Azzaro Wanted comprar",
-        "note": "Versão EDP de Azzaro comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Vetiver Glacier Frozen Santal",
-          "brand": "Montblanc",
-          "similarityLabel": "Alta afinidade amadeirado e frutado (97%)",
-          "priceRange": "R$ 420 a R$ 550 (ref. BR)",
-          "searchQuery": "Montblanc Vetiver Glacier Frozen Santal comprar",
-          "description": "Compartilha notas de Zimbro, Vetiver na proposta amadeirado frutado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "montblanc-vetiver-glacier-frozen-santal"
-        },
-        {
-          "name": "Scandal Intense JPG Pour Homme",
-          "brand": "Jean Paul Gaultier",
-          "similarityLabel": "Alta afinidade amadeirado e frutado (97%)",
-          "priceRange": "R$ 670 a R$ 880 (ref. BR)",
-          "searchQuery": "Jean Paul Gaultier Scandal Intense JPG Pour Homme comprar",
-          "description": "Compartilha notas de Sálvia, Vetiver na proposta amadeirado frutado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "jean-paul-gaultier-scandal-intense-jpg-pour-homme"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Yeah!",
-          "brand": "Maison Alhambra",
-          "similarityLabel": "Contratipo de perfil próximo (86%)",
-          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
-          "searchQuery": "Maison Alhambra Yeah! comprar",
-          "description": "Compartilha notas de Bagas de Zimbro, Sálvia, Vetiver na proposta aromático frutado amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-alhambra-yeah"
-        },
-        {
-          "name": "Odyssey Mega Man",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
-          "searchQuery": "Armaf Odyssey Mega Man comprar",
-          "description": "Compartilha notas de Zimbro, Sálvia, Vetiver na proposta aromático fougère maçã sálvia (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-odyssey-mega"
         }
       ]
     }
@@ -4473,7 +3639,7 @@
           "name": "Bullet",
           "brand": "LAB 8",
           "similarityLabel": "Alta afinidade aromático e especiado (97%)",
-          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
           "searchQuery": "LAB 8 Bullet Eau de Parfum comprar",
           "description": "Compartilha notas de Gengibre, Lavanda, Limão na proposta amadeirado especiado (EDP (15 a 20%)).",
           "linkedPerfumeId": "lab8-bullet"
@@ -4750,7 +3916,7 @@
           "name": "Fairy",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 160 a R$ 210",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Nuancielo Fairy comprar",
           "description": "Segue a mesma proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-fairy"
@@ -4879,7 +4045,7 @@
           "name": "Lussac",
           "brand": "Thera Cosméticos",
           "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 105 a R$ 159",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Thera Cosmeticos Lussac comprar",
           "description": "Compartilha notas de Gengibre na proposta oriental amadeirado cítrico (EDP (15 a 18%)).",
           "linkedPerfumeId": "thera-lussac"

@@ -280,6 +280,7 @@ async function main(): Promise<void> {
   const catalogJsonBuffer = Buffer.from(JSON.stringify(catalogBundle), 'utf-8');
 
   let firestoreDocsWritten = 0;
+  let firestoreDocsDeleted = 0;
 
   if (!options.dryRun && bucket) {
     await bucket.setCorsConfiguration([
@@ -315,6 +316,19 @@ async function main(): Promise<void> {
         firestoreDocsWritten += chunk.length;
       }
 
+      const activeIds = new Set(migratedPerfumes.map((perfume) => perfume.id));
+      const existingRefs = await db.collection('perfumes').listDocuments();
+      const staleRefs = existingRefs.filter((ref) => !activeIds.has(ref.id));
+      for (let i = 0; i < staleRefs.length; i += FIRESTORE_BATCH_LIMIT) {
+        const chunk = staleRefs.slice(i, i + FIRESTORE_BATCH_LIMIT);
+        const batch = db.batch();
+        for (const ref of chunk) {
+          batch.delete(ref);
+        }
+        await batch.commit();
+        firestoreDocsDeleted += chunk.length;
+      }
+
       await db.collection('metadata').doc('catalog').set({
         version,
         updatedAt,
@@ -346,6 +360,7 @@ async function main(): Promise<void> {
   if (!options.dryRun) {
     console.log(`Imagens enviadas:       ${uploadedImagesCount} para gs://${bucketName}/perfumes/`);
     console.log(`Documentos Firestore:   ${firestoreDocsWritten} na colecao perfumes`);
+    console.log(`Documentos removidos:   ${firestoreDocsDeleted} obsoletos no Firestore`);
   }
 }
 

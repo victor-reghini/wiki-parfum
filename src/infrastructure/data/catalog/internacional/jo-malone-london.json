@@ -342,7 +342,7 @@
           "name": "Biografia Clássico Masculino Desodorante Colônia",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade cítrico e amadeirado (97%)",
-          "priceRange": "R$ 155 a R$ 180",
+          "priceRange": "R$ 155 a R$ 180 (ref. BR)",
           "searchQuery": "Natura Biografia Classico Masculino Desodorante Colonia comprar",
           "description": "Compartilha notas de Bergamota, Limão de Amalfi, Cedro da Virgínia na proposta amadeirado aromático (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "natura-biografia-classico-masculino"
@@ -353,7 +353,7 @@
           "name": "Lussac",
           "brand": "Thera Cosméticos",
           "similarityLabel": "Contratipo de perfil próximo (89%)",
-          "priceRange": "R$ 105 a R$ 159",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Thera Cosmeticos Lussac comprar",
           "description": "Compartilha notas de Bergamota, Limão de Amalfi na proposta oriental amadeirado cítrico (EDP (15 a 18%)).",
           "linkedPerfumeId": "thera-lussac"
@@ -604,7 +604,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson XIX - Inspiração Olfativa La Vie Est Belle | Lancôme - comprar",
           "description": "Compartilha notas de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xix-inspiracao-olfativa-la-vie-est-belle-lancome"
+          "linkedPerfumeId": "brian-peterson-xix-la-vie-est-belle"
         },
         {
           "name": "Candy Sugar",
@@ -1199,7 +1199,7 @@
           "name": "Twilly d' Eau Ginger",
           "brand": "Hermès",
           "similarityLabel": "Peônia vibrante com toque especiado",
-          "priceRange": "R$ 650 a R$ 890 (ref. BR)",
+          "priceRange": "R$ 580 a R$ 940 (ref. BR)",
           "searchQuery": "Hermes Twilly d'Hermes Eau Ginger comprar",
           "description": "Compartilha peônia fresca e faceta especiada suave para uso elegante diurno.",
           "linkedPerfumeId": "hermes-twilly-d-hermes-eau-ginger"
@@ -1345,7 +1345,7 @@
           "name": "Dark Water",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 155 a R$ 180",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "In The Box Perfumes Dark Water comprar",
           "description": "Compartilha notas de Sal Marinho, Sálvia na proposta aromático aquático incensado (EDP (18%)).",
           "linkedPerfumeId": "dark-water-itb"
@@ -2102,7 +2102,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
           "description": "Compartilha notas de Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-inspiracao-olfativa-terre-d-hermes-hermes"
+          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         }
       ]
     }
@@ -2581,15 +2581,6 @@
       ],
       "inspirados": [
         {
-          "name": "Daisy Eau so Fresh Spring Marc Jacobs",
-          "brand": "Marc Jacobs",
-          "similarityLabel": "Alternativa acessível (89% afim)",
-          "priceRange": "R$ 320 a R$ 430 (ref. BR)",
-          "searchQuery": "Marc Jacobs Daisy Eau so Fresh Spring Marc Jacobs comprar",
-          "description": "Compartilha notas de Chá, Rosa na proposta especiado floral branco (EDT (5 a 15%)).",
-          "linkedPerfumeId": "marc-jacobs-daisy-eau-so-fresh-spring-marc-jacobs"
-        },
-        {
           "name": "Eletric Dream",
           "brand": "Par Fun",
           "similarityLabel": "Contratipo de perfil próximo (72%)",
@@ -2597,6 +2588,15 @@
           "searchQuery": "Par Fun Eletric Dream comprar",
           "description": "Compartilha notas de Rosa na proposta especiado floral branco (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-eletric-dream"
+        },
+        {
+          "name": "Meu Verde Eau de Parfum",
+          "brand": "Tânia Bulhões",
+          "similarityLabel": "Alternativa acessível (87% afim)",
+          "priceRange": "R$ 495 a R$ 633 (ref. BR)",
+          "searchQuery": "Tânia Bulhões Meu Verde Eau de Parfum comprar",
+          "description": "Compartilha notas de Rosa na proposta especiado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tania-bulhoes-meu-verde-eau-de-parfum"
         }
       ]
     }
@@ -2686,10 +2686,10 @@
           "name": "Club de Nuit Milestone",
           "brand": "Armaf",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
+          "priceRange": "R$ 280 a R$ 360 (ref. BR)",
           "searchQuery": "Armaf Club de Nuit Milestone comprar",
           "description": "Compartilha notas de Sal Marinho na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-club-de-nuit-milestone"
+          "linkedPerfumeId": "armaf-cdn-milestone"
         },
         {
           "name": "Ego Stratis",

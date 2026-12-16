@@ -207,7 +207,7 @@
           "name": "Giovanna Baby Classic",
           "brand": "Giovanna Baby",
           "similarityLabel": "Pilar irmão com foco mais floral-rosa e menos atalcado",
-          "priceRange": "R$ 55 a R$ 89",
+          "priceRange": "R$ 55 a R$ 89 (ref. BR)",
           "searchQuery": "Giovanna Baby Classic Colonia comprar",
           "description": "Mais leve no fundo por dispensar a baunilha e a íris atalcada.",
           "linkedPerfumeId": "giovanna-baby-classic"
@@ -227,7 +227,7 @@
           "name": "Floratta Blue",
           "brand": "O Boticário",
           "similarityLabel": "Assinatura limpa almiscarada nacional",
-          "priceRange": "R$ 139 a R$ 169",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
           "searchQuery": "Floratta Blue O Boticario comprar",
           "description": "Entrega sensação de limpeza limpa-confortável com projeção um pouco maior.",
           "linkedPerfumeId": "floratta-blue"
@@ -887,10 +887,10 @@
           "name": "All of Me Intense",
           "brand": "Narciso Rodriguez",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
+          "priceRange": "R$ 649 a R$ 869 (ref. BR)",
           "searchQuery": "Narciso Rodriguez All of Me Intense comprar",
           "description": "Compartilha notas de Jasmim, Rosa, Musk na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "narciso-rodriguez-all-of-me-intense"
+          "linkedPerfumeId": "narciso-all-of-me-intense"
         },
         {
           "name": "Dahlia Divin Le Nectar",
@@ -1911,7 +1911,7 @@
           "name": "Giovanna Baby Blue",
           "brand": "Giovanna Baby",
           "similarityLabel": "Variação mais atalcada e levemente abaunilhada",
-          "priceRange": "R$ 55 a R$ 89",
+          "priceRange": "R$ 55 a R$ 89 (ref. BR)",
           "searchQuery": "Giovanna Baby Blue Colonia 100ml",
           "description": "Adiciona ylang-ylang, íris e baunilha suave ao fundo almiscarado.",
           "linkedPerfumeId": "giovanna-baby-blue"
@@ -1920,7 +1920,7 @@
           "name": "Pur Blanca",
           "brand": "Avon",
           "similarityLabel": "Limpeza floral atalcada econômica",
-          "priceRange": "R$ 49 a R$ 69",
+          "priceRange": "R$ 49 a R$ 69 (ref. BR)",
           "searchQuery": "Avon Pur Blanca comprar",
           "description": "Substitui a lavanda por hortelã e frésia, mantendo conforto branco absoluto.",
           "linkedPerfumeId": "pur-blanca-avon"
@@ -1931,7 +1931,7 @@
           "name": "Mônica Desodorante Colônia",
           "brand": "Jequiti",
           "similarityLabel": "Conforto floral branco delicado acessível",
-          "priceRange": "R$ 24 a R$ 55",
+          "priceRange": "R$ 24 a R$ 35 (ref. BR)",
           "searchQuery": "Jequiti Monica colonia comprar",
           "description": "Alternativa nacional ultracompacta de almíscar e flores limpas.",
           "linkedPerfumeId": "monica-jequiti"
@@ -2026,7 +2026,7 @@
           "name": "5th Avenue Eau de Parfum",
           "brand": "Elizabeth Arden",
           "similarityLabel": "Proposta atalcado e almiscarado semelhante (74%)",
-          "priceRange": "R$ 180 a R$ 260",
+          "priceRange": "R$ 180 a R$ 260 (ref. BR)",
           "searchQuery": "Elizabeth Arden 5th Avenue Eau de Parfum comprar",
           "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta floral (EDP (15 a 20%)).",
           "linkedPerfumeId": "elizabeth-arden-5th-avenue-edp"
@@ -2140,7 +2140,7 @@
           "name": "Savanna Style Body Splash",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade frutado e doce (97%)",
-          "priceRange": "R$ 79 a R$ 99",
+          "priceRange": "R$ 79 a R$ 99 (ref. BR)",
           "searchQuery": "Mahogany Savanna Style Body Splash comprar",
           "description": "Compartilha notas de Pêssego, Mandarina, Rosa na proposta floral frutado (Body Splash (2 a 5%)).",
           "linkedPerfumeId": "mahogany-savanna-style-splash"
@@ -2149,7 +2149,7 @@
           "name": "Jenipapo Desodorante Colônia",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alta afinidade frutado e doce (97%)",
-          "priceRange": "R$ 110 a R$ 140",
+          "priceRange": "R$ 110 a R$ 140 (ref. BR)",
           "searchQuery": "L'Occitane au Bresil Jenipapo Desodorante Colonia comprar",
           "description": "Compartilha notas de Pêssego, Mandarina, Frésia na proposta floral frutado (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "loccitane-br-jenipapo-colonia"
@@ -2485,10 +2485,10 @@
           "name": "Libre",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 610 a R$ 810 (ref. BR)",
+          "priceRange": "R$ 560 a R$ 710 (ref. BR)",
           "searchQuery": "Yves Saint Laurent Libre comprar",
           "description": "Compartilha notas de Bergamota, Lavanda, Musk na proposta baunilha âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "yves-saint-laurent-libre"
+          "linkedPerfumeId": "ysl-libre-edt"
         },
         {
           "name": "Celebrate Relics",
@@ -3101,124 +3101,6 @@
     }
   },
   {
-    "id": "giovanna-baby-giovanna-baby-lilac",
-    "name": "Giovanna Baby Lilac",
-    "brand": "Giovanna Baby",
-    "line": "Giovanna Baby",
-    "imageUrl": "/images/perfumes/giovanna-baby-giovanna-baby-lilac.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Giovanna Baby",
-    "concentration": "Deo Colônia",
-    "concentrationShort": "Deo Colônia (8 a 12%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Giovanna Baby alinhado ao perfil amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação nacional Giovanna Baby centrada nos acordes amadeirado e baunilha.",
-    "summary": "Giovanna Baby Lilac, da Giovanna Baby, apresenta perfil amadeirado baunilha voltado ao público compartilhável. Abre com Lavanda e Ylang-Ylang, evolui com Ylang-Ylang e Jasmim e firma base de Ylang-Ylang e Jasmim.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda",
-        "Ylang-Ylang"
-      ],
-      "coracao": [
-        "Ylang-Ylang",
-        "Jasmim",
-        "Musk"
-      ],
-      "fundo": [
-        "Ylang-Ylang",
-        "Jasmim",
-        "Musk"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Giovanna Baby Giovanna Baby Lilac (100ml)",
-        "brand": "Giovanna Baby",
-        "priceRange": "R$ 67 a R$ 92 (ref. BR)",
-        "stores": "Loja oficial Giovanna Baby e perfumarias no Brasil",
-        "searchQuery": "Giovanna Baby Giovanna Baby Lilac comprar",
-        "note": "Fragrância nacional Deo Colônia produzida pela casa Giovanna Baby."
-      },
-      "similares": [
-        {
-          "name": "Vesper Glitz",
-          "brand": "Ex Nihilo",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.500 a R$ 1.870 (ref. BR)",
-          "searchQuery": "Ex Nihilo Vesper Glitz comprar",
-          "description": "Compartilha notas de Ylang-Ylang, Jasmim, Musk na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "ex-nihilo-vesper-glitz"
-        },
-        {
-          "name": "Bess Sense Giovanna Baby",
-          "brand": "Giovanna Baby",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 54 a R$ 79 (ref. BR)",
-          "searchQuery": "Giovanna Baby Bess Sense Giovanna Baby comprar",
-          "description": "Compartilha notas de Ylang-Ylang, Jasmim, Musk na proposta amadeirado baunilha (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "giovanna-baby-bess-sense-giovanna-baby"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Blu Fresh",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala Blu Fresh comprar",
-          "description": "Compartilha notas de Lavanda na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-blu-fresh"
-        }
-      ]
-    }
-  },
-  {
     "id": "giovanna-baby-giovanna-baby-peach",
     "name": "Giovanna Baby Peach",
     "brand": "Giovanna Baby",
@@ -3316,7 +3198,7 @@
         },
         {
           "name": "Almafolia",
-          "brand": "Giardini Di Toscana",
+          "brand": "Giardini di Toscana",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
           "priceRange": "R$ 980 a R$ 1.040 (ref. BR)",
           "searchQuery": "Giardini Di Toscana Almafolia comprar",
@@ -3898,7 +3780,7 @@
           "priceRange": "R$ 420 a R$ 480 (ref. BR)",
           "searchQuery": "Marc Jacobs Bang Bang comprar",
           "description": "Compartilha notas de Sândalo, Musk na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "marc-jacobs-bang-bang"
+          "linkedPerfumeId": "marc-jacobs-bang"
         },
         {
           "name": "Bergamota & Flor de Laranjeira",

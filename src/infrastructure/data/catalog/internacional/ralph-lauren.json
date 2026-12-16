@@ -2155,130 +2155,6 @@
     }
   },
   {
-    "id": "ralph-lauren-polo-black",
-    "name": "Polo Black",
-    "brand": "Ralph Lauren",
-    "line": "Polo",
-    "imageUrl": "/images/perfumes/ralph-lauren-polo-black.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Ralph Lauren",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Ralph Lauren alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Ralph Lauren centrada nos acordes amadeirado e baunilha.",
-    "summary": "Polo Black, de Ralph Lauren, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Manga e Sálvia, evolui com Fava Tonka e Sândalo e firma base de Fava Tonka e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "aromático",
-        "pct": 73
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Manga",
-        "Sálvia",
-        "Fava Tonka"
-      ],
-      "coracao": [
-        "Fava Tonka",
-        "Sândalo",
-        "Patchouli"
-      ],
-      "fundo": [
-        "Fava Tonka",
-        "Sândalo",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Ralph Lauren Polo Black (100ml)",
-        "brand": "Ralph Lauren",
-        "priceRange": "R$ 360 a R$ 430 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Ralph Lauren Polo Black comprar",
-        "note": "Versão EDT de Ralph Lauren comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Coach Platinum Eau de Parfum",
-          "brand": "Coach",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 449 a R$ 599 (ref. BR)",
-          "searchQuery": "Coach Coach Platinum Eau de Parfum comprar",
-          "description": "Compartilha notas de Sálvia, Sândalo, Patchouli na proposta oriental amadeirado abacaxi baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "coach-platinum"
-        },
-        {
-          "name": "Dune Christian",
-          "brand": "Dior",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (90%)",
-          "priceRange": "R$ 520 a R$ 660 (ref. BR)",
-          "searchQuery": "Dior Dune Christian comprar",
-          "description": "Compartilha notas de Sálvia, Fava Tonka, Sândalo na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "dior-dune-christian"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XXXVII (Carlisle)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson XXXVII (Carlisle) comprar",
-          "description": "Compartilha notas de Fava Tonka, Patchouli na proposta floral frutado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xxxvii-carlisle"
-        },
-        {
-          "name": "Yeah!",
-          "brand": "Maison Alhambra",
-          "similarityLabel": "Contratipo de perfil próximo (74%)",
-          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
-          "searchQuery": "Maison Alhambra Yeah! comprar",
-          "description": "Compartilha notas de Sálvia, Fava Tonka na proposta aromático frutado amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-alhambra-yeah"
-        }
-      ]
-    }
-  },
-  {
     "id": "rl-polo-black-edt",
     "name": "Polo Black Eau de Toilette",
     "brand": "Ralph Lauren",
@@ -2501,7 +2377,7 @@
           "name": "Light Blue Eau Intense",
           "brand": "Dolce & Gabbana",
           "similarityLabel": "Frescor cítrico limpo para o mesmo clima",
-          "priceRange": "R$ 590 a R$ 740",
+          "priceRange": "R$ 590 a R$ 740 (ref. BR)",
           "searchQuery": "Dolce Gabbana Light Blue Eau Intense comprar",
           "description": "Mais voltado ao limão salino enquanto Polo Blue aposta em pepino, melão e ervas.",
           "linkedPerfumeId": "light-blue-eau-intense"
@@ -2510,7 +2386,7 @@
           "name": "Creed Green Irish Tweed",
           "brand": "Creed",
           "similarityLabel": "Fougère clássico diurno em faixa de nicho",
-          "priceRange": "R$ 2.350 a R$ 2.950",
+          "priceRange": "R$ 2.350 a R$ 2.950 (ref. BR)",
           "searchQuery": "Creed Green Irish Tweed comprar",
           "description": "Leitura aristocrática mais seca de folha de violeta e sândalo.",
           "linkedPerfumeId": "creed-green-irish-tweed"
@@ -2521,7 +2397,7 @@
           "name": "Kaiak Aero",
           "brand": "Natura",
           "similarityLabel": "Opção nacional verde-aquática para o calor",
-          "priceRange": "R$ 139 a R$ 169",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
           "searchQuery": "Natura Kaiak Aero comprar",
           "description": "Entrega energia ozônica e herbal acessível para uso diário no Brasil.",
           "linkedPerfumeId": "kaiak-aero"
@@ -2662,7 +2538,7 @@
           "name": "Dark Water",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (91%)",
-          "priceRange": "R$ 155 a R$ 180",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "In The Box Perfumes Dark Water comprar",
           "description": "Compartilha notas de Bergamota, Notas Marinhas, Patchouli na proposta aromático aquático incensado (EDP (18%)).",
           "linkedPerfumeId": "dark-water-itb"
@@ -3571,7 +3447,7 @@
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
           "searchQuery": "Brian Peterson CIII - Inspiração Olfativa Polo Green | Ralph Lauren - comprar",
           "description": "Compartilha notas de Artemísia, Alcaravia, Manjericão na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-ciii-inspiracao-olfativa-polo-green-ralph-lauren"
+          "linkedPerfumeId": "brian-peterson-ciii-polo-green"
         },
         {
           "name": "Unique Red",
@@ -3834,10 +3710,10 @@
           "name": "Granado Oud Deo Colônia",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (80% afim)",
-          "priceRange": "R$ 265 a R$ 310 (ref. BR)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
           "searchQuery": "Granado Granado Oud Deo Colonia comprar",
           "description": "Compartilha notas de Cardamomo na proposta amadeirado oud especiado aromático (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "phebo-oud-edp"
+          "linkedPerfumeId": "granado-oud-colonia"
         }
       ]
     }
@@ -4703,7 +4579,7 @@
           "name": "1 Million",
           "brand": "Rabanne",
           "similarityLabel": "Mesmo apelo frutado-especiado para noites",
-          "priceRange": "R$ 490 a R$ 650",
+          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
           "searchQuery": "Rabanne 1 Million 100ml comprar",
           "description": "Mais intenso e doce de canela e couro, enquanto Polo Red é mais frutado de cranberry.",
           "linkedPerfumeId": "one-million-rabanne"
@@ -4723,7 +4599,7 @@
           "name": "Malbec Flame",
           "brand": "O Boticário",
           "similarityLabel": "Opção nacional vibrante em tons amadeirados-especiados",
-          "priceRange": "R$ 219 a R$ 249",
+          "priceRange": "R$ 219 a R$ 249 (ref. BR)",
           "searchQuery": "Malbec Flame O Boticario comprar",
           "description": "Entrega energia apimentada e amadeirada com forte personalidade para encontros.",
           "linkedPerfumeId": "malbec-flame"
@@ -5713,10 +5589,10 @@
           "name": "Spicebomb Infrared",
           "brand": "Viktor & Rolf",
           "similarityLabel": "Alta afinidade amadeirado e especiado (90%)",
-          "priceRange": "R$ 500 a R$ 660 (ref. BR)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
           "searchQuery": "Viktor & Rolf Spicebomb Infrared comprar",
           "description": "Compartilha notas de Pimenta Rosa, Pimenta, Canela na proposta especiado floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "viktor-rolf-spicebomb-infrared"
+          "linkedPerfumeId": "vr-spicebomb-infrared"
         }
       ],
       "inspirados": [
@@ -6241,139 +6117,10 @@
           "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
           "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
           "description": "Compartilha notas de Tangerina italiana, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-inspiracao-olfativa-gabrielle-chanel"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ralph-lauren-ralph-s-club",
-    "name": "Ralph's Club",
-    "brand": "Ralph Lauren",
-    "line": "Ralph's",
-    "imageUrl": "/images/perfumes/ralph-lauren-ralph-s-club.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Dominique Ropion",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Ralph Lauren alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Ralph Lauren centrada nos acordes amadeirado e cítrico.",
-    "summary": "Ralph's Club, de Ralph Lauren, apresenta construção amadeirado cítrico voltada ao público masculino. Abre com Lavanda e Maçã, evolui com Sálvia Esclareia e Gerânio e firma base de Vetiver e Cedro da Virgínia.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "lavanda",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda",
-        "Maçã",
-        "Toranja"
-      ],
-      "coracao": [
-        "Sálvia Esclareia",
-        "Gerânio",
-        "Flor de Laranjeira"
-      ],
-      "fundo": [
-        "Vetiver",
-        "Cedro da Virgínia",
-        "Patchouli",
-        "Cashmeran"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Ralph Lauren Ralph's Club (100ml)",
-        "brand": "Ralph Lauren",
-        "priceRange": "R$ 400 a R$ 520 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Ralph Lauren Ralph's Club comprar",
-        "note": "Versão Parfum de Ralph Lauren comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Open Road",
-          "brand": "Coach",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
-          "searchQuery": "Coach Open Road comprar",
-          "description": "Compartilha notas de Lavanda, Maçã, Sálvia Esclareia na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "coach-open-road"
-        },
-        {
-          "name": "Eau de Lacoste Blanc Eau Fraiche",
-          "brand": "Lacoste",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 200 a R$ 270 (ref. BR)",
-          "searchQuery": "Lacoste Eau de Lacoste Blanc Eau Fraiche comprar",
-          "description": "Compartilha notas de Lavanda, Maçã, Toranja na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "lacoste-eau-de-lacoste-blanc-eau-fraiche"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Odyssey Ring My Bell",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 260 a R$ 350 (ref. BR)",
-          "searchQuery": "Armaf Odyssey Ring My Bell comprar",
-          "description": "Compartilha notas de Toranja, Vetiver, Cedro da Virgínia na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-odyssey-ring-my-bell"
-        },
-        {
-          "name": "XLIX (Green Irísh Tweed)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson XLIX (Green Irish Tweed) comprar",
-          "description": "Compartilha notas de Lavanda, Gerânio, Vetiver na proposta fougère amadeirado verde (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         }
       ]
     }
@@ -6474,10 +6221,10 @@
           "name": "Wild Rush",
           "brand": "Initio Parfums Privés",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
-          "priceRange": "R$ 1.820 a R$ 2.380 (ref. BR)",
+          "priceRange": "R$ 1.800 a R$ 2.350 (ref. BR)",
           "searchQuery": "Initio Parfums Privés Wild Rush comprar",
           "description": "Compartilha notas de Bergamota, Lavanda, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "initio-parfums-prives-wild-rush"
+          "linkedPerfumeId": "initio-parfums-prives-wild-rush-initio"
         }
       ],
       "inspirados": [
@@ -6605,10 +6352,10 @@
           "name": "Azzaro Pour Homme Eau de Toilette",
           "brand": "Azzaro",
           "similarityLabel": "Alternativa acessível (82% afim)",
-          "priceRange": "R$ 320 a R$ 450",
+          "priceRange": "R$ 310 a R$ 370 (ref. BR)",
           "searchQuery": "Azzaro Azzaro Pour Homme Eau de Toilette comprar",
           "description": "Compartilha notas de Lavanda, Cedro da Virgínia, Vetiver na proposta fougère aromático (EDT (8 a 14%)).",
-          "linkedPerfumeId": "azzaro-pour-homme-edt"
+          "linkedPerfumeId": "azzaro-pour-homme"
         },
         {
           "name": "Sauvage Very Cool Spray",
@@ -6720,10 +6467,10 @@
           "name": "Prada L'Homme Intense Eau de Parfum",
           "brand": "Prada",
           "similarityLabel": "Proposta amadeirado e atalcado semelhante (78%)",
-          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
+          "priceRange": "R$ 630 a R$ 830 (ref. BR)",
           "searchQuery": "Prada Prada L'Homme Intense Eau de Parfum comprar",
           "description": "Compartilha notas de Íris, Couro, Patchouli na proposta oriental amadeirado íris couro (EDP (15 a 20%)).",
-          "linkedPerfumeId": "prada-lhomme-intense"
+          "linkedPerfumeId": "prada-l-homme-intense"
         }
       ],
       "inspirados": [
@@ -6837,7 +6584,7 @@
           "name": "Jobs Intense",
           "brand": "LAB 8",
           "similarityLabel": "Alta afinidade aromático e amadeirado (89%)",
-          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
           "searchQuery": "LAB 8 Jobs Intense Eau de Parfum comprar",
           "description": "Compartilha notas de Lavanda, Maçã, Gerânio na proposta amadeirado especiado (EDP (15 a 20%)).",
           "linkedPerfumeId": "lab8-jobs-intense"
@@ -7992,10 +7739,10 @@
           "name": "Oscar Bella Blanca",
           "brand": "Oscar de la Renta",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (92%)",
-          "priceRange": "R$ 270 a R$ 350 (ref. BR)",
+          "priceRange": "R$ 340 a R$ 400 (ref. BR)",
           "searchQuery": "Oscar de la Renta Oscar Bella Blanca comprar",
           "description": "Compartilha notas de Pera, Tuberosa, Flor de Laranjeira na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "oscar-de-la-renta-oscar-bella-blanca"
+          "linkedPerfumeId": "oscar-de-la-renta-bella-blanca"
         }
       ],
       "inspirados": [
@@ -8127,10 +7874,10 @@
           "name": "Pear Potion Emir Paris Corner",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
           "searchQuery": "Paris Corner Pear Potion Emir Paris Corner comprar",
           "description": "Compartilha notas de Pera na proposta doce floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-pear-potion-emir-paris-corner"
+          "linkedPerfumeId": "paris-corner-pear-potion-emir"
         },
         {
           "name": "Elena",

@@ -91,10 +91,10 @@
           "name": "Elegance |Inspiração Olfativa Idôle",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
           "searchQuery": "Sacratu Elegance |Inspiração Olfativa Idôle comprar",
           "description": "Compartilha notas de Pera, Bergamota, Rosa na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-elegance-inspiracao-olfativa-idole"
+          "linkedPerfumeId": "sacratu-elegance-edp"
         },
         {
           "name": "Nº 17 Flor Sensual",
@@ -828,10 +828,10 @@
           "name": "Body Splash Flor de Cerejeira",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 116 a R$ 148 (ref. BR)",
+          "priceRange": "R$ 84 a R$ 104 (ref. BR)",
           "searchQuery": "Mahogany Body Splash Flor de Cerejeira comprar",
           "description": "Compartilha notas de Âmbar, Violeta na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "mahogany-body-splash-flor-de-cerejeira"
+          "linkedPerfumeId": "mahogany-amendoas-baunilha-splash"
         },
         {
           "name": "Aguas Femeninas V&L ¡Olé! Edición Limitada V&L",
@@ -956,10 +956,10 @@
           "name": "My Way Intense",
           "brand": "Giorgio Armani",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 720 a R$ 950 (ref. BR)",
+          "priceRange": "R$ 650 a R$ 840 (ref. BR)",
           "searchQuery": "Giorgio Armani My Way Intense comprar",
           "description": "Compartilha notas de Rosa, Sândalo, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "giorgio-armani-my-way-intense"
+          "linkedPerfumeId": "armani-my-way-intense"
         }
       ],
       "inspirados": [
@@ -1450,6 +1450,131 @@
           "priceRange": "R$ 55 a R$ 75 (ref. BR)",
           "searchQuery": "Ohana Kameala Blu Fresh comprar",
           "description": "Compartilha notas de Limão, Lavanda na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-blu-fresh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lavenierr-ocean-l-039avenierr-deo-parfum",
+    "name": "Océan L&#039Aveniérr Deo Parfum",
+    "brand": "L'Aveniérr",
+    "line": "Océan",
+    "imageUrl": "/images/perfumes/lavenierr-ocean-l-039avenierr-deo-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe LAVENIERR",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial LAVENIERR alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação LAVENIERR centrada nos acordes amadeirado e baunilha.",
+    "summary": "Océan L&#039Aveniérr Deo Parfum, de LAVENIERR, apresenta construção familia olfativa: voltada ao público masculino. Abre com Bergamota e Limão, evolui com Coentro e Muguet e firma base de Musk e Madeira Guaiaco.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Limão",
+        "Hortelã",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Coentro",
+        "Muguet",
+        "Jasmim",
+        "Estragão",
+        "Noz Moscada"
+      ],
+      "fundo": [
+        "Musk",
+        "Madeira Guaiaco",
+        "Baunilha",
+        "Sândalo",
+        "Vetiver",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "LAVENIERR Océan L&#039Aveniérr Deo Parfum (100ml)",
+        "brand": "L'Aveniérr",
+        "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "LAVENIERR Océan L&#039Aveniérr Deo Parfum comprar",
+        "note": "Versão oficial Parfum de LAVENIERR comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Oros",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (88%)",
+          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+          "searchQuery": "Armaf Oros comprar",
+          "description": "Compartilha notas de Limão, Pimenta Rosa, Jasmim na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-oros"
+        },
+        {
+          "name": "Malte Reserva",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 105 a R$ 130 (ref. BR)",
+          "searchQuery": "Jequiti Malte Reserva comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Rosa, Jasmim na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "jequiti-malte-reserva"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Blu Fresh",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala Blu Fresh comprar",
+          "description": "Compartilha notas de Limão, Baunilha, Patchouli na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "ohana-kameala-blu-fresh"
         }
       ]
