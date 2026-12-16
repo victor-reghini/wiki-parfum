@@ -117,13 +117,13 @@ export function NoteFilterSection({
         ref={menuContainerRef}
         className="relative flex flex-wrap items-center justify-between gap-2.5"
       >
-        <div className="flex items-center gap-2.5 min-w-0">
+        <div className="flex items-center gap-2 min-w-0">
           <NoteLeafIcon className="w-4 h-4 text-sage shrink-0" />
-          <h3 className="text-xs font-bold uppercase tracking-[0.12em] text-charcoal">
-            Filtrar por Notas Olfativas
+          <h3 className="text-[11px] font-bold uppercase tracking-[0.12em] text-charcoal">
+            Notas Olfativas
           </h3>
           {selectedNotes.length > 0 && (
-            <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-sand text-charcoal">
+            <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-sand text-charcoal tabular-nums">
               {selectedNotes.length} {selectedNotes.length === 1 ? 'ativa' : 'ativas'}
             </span>
           )}
@@ -142,9 +142,9 @@ export function NoteFilterSection({
               }}
               aria-expanded={open}
               aria-haspopup="dialog"
-              className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage/12 hover:bg-sage/20 text-sage-dark border border-sage/35 text-xs font-semibold transition"
+              className="min-h-[40px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-sand text-charcoal border border-hairline hover:border-sage/60 text-xs font-semibold transition"
             >
-              <PlusIcon className="w-3.5 h-3.5" />
+              <PlusIcon className="w-3.5 h-3.5 text-sage" />
               <span>Adicionar nota</span>
             </button>
 
@@ -237,7 +237,7 @@ export function NoteFilterSection({
             <button
               type="button"
               onClick={onClearNotes}
-              className="min-h-[44px] px-3 py-2 rounded-xl bg-alabaster hover:bg-sand text-slate hover:text-charcoal border border-hairline text-xs font-semibold transition"
+              className="min-h-[40px] px-3 py-1.5 rounded-xl bg-white hover:bg-sand text-slate hover:text-charcoal border border-hairline text-xs font-semibold transition"
             >
               Limpar notas
             </button>
@@ -280,7 +280,7 @@ export function NoteFilterSection({
                 key={note.name}
                 type="button"
                 onClick={() => onToggleNote(note.name)}
-                className="min-h-[34px] px-2.5 py-1 rounded-lg bg-alabaster hover:bg-sand border border-hairline text-xs font-medium text-charcoal transition"
+                className="min-h-[36px] px-2.5 py-1 rounded-lg bg-white hover:bg-sand border border-hairline text-xs font-medium text-charcoal transition"
               >
                 + {note.name}
               </button>

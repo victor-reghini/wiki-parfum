@@ -37,7 +37,16 @@ describe('Wiki Parfum interactive flows', () => {
 
     await screen.findByText('Catálogo Curado');
     expect(screen.getAllByText('Wiki Parfum').length).toBeGreaterThan(0);
-    expect(screen.queryByRole('button', { name: /Limpar filtros/i })).toBeNull();
+    expect((screen.getByRole('button', { name: /Limpar filtros/i }) as HTMLButtonElement).disabled).toBe(true);
+
+    // Filters start collapsed by default; expand and verify collapse toggle
+    expect(screen.queryByRole('group', { name: /Filtrar por origem/i })).toBeNull();
+    await user.click(screen.getByRole('button', { name: /^Filtros/i }));
+    expect(screen.getByRole('group', { name: /Filtrar por origem/i })).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: /Recolher filtros/i }));
+    expect(screen.queryByRole('group', { name: /Filtrar por origem/i })).toBeNull();
+    await user.click(screen.getByRole('button', { name: /^Filtros/i }));
+    expect(screen.getByRole('group', { name: /Filtrar por origem/i })).toBeTruthy();
 
     // Pagination is active with 85 perfumes
     expect(screen.getByRole('button', { name: /Mostrar mais fragrâncias/i })).toBeTruthy();
@@ -98,6 +107,7 @@ describe('Wiki Parfum interactive flows', () => {
 
     const searchInput = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
     await user.type(searchInput, 'zzzzz');
+    await user.click(screen.getByRole('button', { name: /^Buscar$/i }));
     expect(screen.getByText('Nenhum perfume encontrado com esses filtros')).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: 'Mostrar todos os perfumes' }));
@@ -412,11 +422,12 @@ describe('Wiki Parfum interactive flows', () => {
     const firstRender = render(<App />);
 
     await screen.findByText('Catálogo Curado');
-    expect(screen.queryByRole('button', { name: /Limpar filtros/i })).toBeNull();
+    expect((screen.getByRole('button', { name: /Limpar filtros/i }) as HTMLButtonElement).disabled).toBe(true);
     expect(screen.queryByLabelText(/Intensidade desejada de/i)).toBeNull();
     expect(window.localStorage.getItem('wiki-parfum:catalog-filters-v1')).toBeNull();
 
     // Apply filters and accord sliders in this session
+    await user.click(screen.getByRole('button', { name: /^Filtros/i }));
     await user.click(screen.getByRole('button', { name: 'Internacionais' }));
     await selectAtelierFilter(user, /Filtrar por marca/i, 'Dior');
     await user.click(screen.getByRole('button', { name: /Adicionar acorde/i }));
@@ -431,6 +442,7 @@ describe('Wiki Parfum interactive flows', () => {
     // Reopen app: filters from previous active session are restored
     const secondRender = render(<App />);
     expect(await screen.findByText('Ranking de Compatibilidade Olfativa')).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: /^Filtros/i }));
     expect(screen.getByLabelText('Intensidade desejada de cítrico')).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Remover nota Bergamota' })).toBeTruthy();
     expect(screen.getByRole('button', { name: /Limpar filtros/i })).toBeTruthy();
@@ -447,7 +459,7 @@ describe('Wiki Parfum interactive flows', () => {
 
     render(<App />);
     await screen.findByText('Catálogo Curado');
-    expect(screen.queryByRole('button', { name: /Limpar filtros/i })).toBeNull();
+    expect((screen.getByRole('button', { name: /Limpar filtros/i }) as HTMLButtonElement).disabled).toBe(true);
     expect(screen.queryByLabelText(/Intensidade desejada de/i)).toBeNull();
   });
 
@@ -458,6 +470,7 @@ describe('Wiki Parfum interactive flows', () => {
     await screen.findByText('Catálogo Curado');
 
     // Open note selector dialog and search for a note
+    await user.click(screen.getByRole('button', { name: /^Filtros/i }));
     await user.click(screen.getByRole('button', { name: /Adicionar nota/i }));
     const noteDialog = screen.getByRole('dialog', { name: /Escolher notas olfativas para filtrar/i });
     const noteSearch = within(noteDialog).getByLabelText('Buscar nota olfativa');

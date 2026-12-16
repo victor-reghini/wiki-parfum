@@ -136,6 +136,7 @@ export function CatalogView({
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [showAllRequested, setShowAllRequested] = useState(false);
   const sentinelRef = useRef<HTMLDivElement>(null);
+  const resultsSectionRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
@@ -230,6 +231,15 @@ export function CatalogView({
             void onEnsureFullCatalog();
           }
         }}
+        onSearchSubmit={() => {
+          if (!isCatalogComplete) {
+            void onEnsureFullCatalog();
+          }
+          resultsSectionRef.current?.scrollIntoView?.({
+            behavior: 'smooth',
+            block: 'start',
+          });
+        }}
         onUpdateAccordIntensity={onUpdateAccordIntensity}
         onAddAccord={onAddAccord}
         onRemoveAccord={onRemoveAccord}
@@ -258,7 +268,12 @@ export function CatalogView({
       )}
 
       {status === 'ready' && (
-        <section aria-label="Resultados do catálogo" className="space-y-4 sm:space-y-5">
+        <section
+          id="resultados-catalogo"
+          ref={resultsSectionRef}
+          aria-label="Resultados do catálogo"
+          className="space-y-4 sm:space-y-5 scroll-mt-20"
+        >
           <div className="flex flex-wrap items-end justify-between gap-2">
             <div>
               <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-charcoal">

@@ -13,7 +13,13 @@ import {
   CONCENTRATION_TYPE_OPTIONS,
   OCCASION_OPTIONS,
 } from '../../../infrastructure/data/accordPalette';
-import { CloseIcon, PlusIcon, SearchIcon, SlidersIcon } from '../icons/AtelierIcons';
+import {
+  ChevronDownIcon,
+  CloseIcon,
+  PlusIcon,
+  SearchIcon,
+  SlidersIcon,
+} from '../icons/AtelierIcons';
 import { AtelierFilterSelect } from './AtelierFilterSelect';
 import { NoteFilterSection } from './NoteFilterSection';
 
@@ -32,6 +38,7 @@ interface AccordSliderPanelProps {
   readonly occasionFilter: 'todas' | string;
   readonly basedOnPerfumeLabel: string | null;
   readonly onInteractFilters?: () => void;
+  readonly onSearchSubmit?: () => void;
   readonly onUpdateAccordIntensity: (name: AccordName, value: number) => void;
   readonly onAddAccord: (name: AccordName) => void;
   readonly onRemoveAccord: (name: AccordName) => void;
@@ -77,6 +84,7 @@ export function AccordSliderPanel({
   occasionFilter,
   basedOnPerfumeLabel,
   onInteractFilters,
+  onSearchSubmit,
   onUpdateAccordIntensity,
   onAddAccord,
   onRemoveAccord,
@@ -94,7 +102,7 @@ export function AccordSliderPanel({
   onClearBasedOnLabel,
 }: AccordSliderPanelProps) {
   const [showAddMenu, setShowAddMenu] = useState(false);
-  const [mobileExpanded, setMobileExpanded] = useState(false);
+  const [isExpanded, setIsExpanded] = useState(false);
   const menuContainerRef = useRef<HTMLDivElement>(null);
 
   const availableAccords = ALL_ACCORD_NAMES.filter(
@@ -112,6 +120,26 @@ export function AccordSliderPanel({
     (occasionFilter !== 'todas' ? 1 : 0);
 
   const hasAnyFilter = searchQuery.trim().length > 0 || activeSecondaryFiltersCount > 0;
+
+  const minimizedSummaryChips: string[] = [];
+  if (originFilter !== 'todas') minimizedSummaryChips.push(`Origem: ${originFilter}`);
+  if (categoryFilter !== 'todos') minimizedSummaryChips.push(`Categoria: ${categoryFilter}`);
+  if (brandFilter !== 'todas') minimizedSummaryChips.push(`Marca: ${brandFilter}`);
+  if (lineFilter !== 'todas') minimizedSummaryChips.push(`Linha: ${lineFilter}`);
+  if (concentrationFilter !== 'todas') {
+    minimizedSummaryChips.push(`Concentração: ${concentrationFilter}`);
+  }
+  if (occasionFilter !== 'todas') minimizedSummaryChips.push(`Ocasião: ${occasionFilter}`);
+  if (accordFilters.length > 0) {
+    minimizedSummaryChips.push(
+      `${accordFilters.length} ${accordFilters.length === 1 ? 'acorde' : 'acordes'}`,
+    );
+  }
+  if (noteFilters.length > 0) {
+    minimizedSummaryChips.push(
+      `${noteFilters.length} ${noteFilters.length === 1 ? 'nota' : 'notas'}`,
+    );
+  }
 
   useEffect(() => {
     if (!showAddMenu) return;
@@ -139,133 +167,134 @@ export function AccordSliderPanel({
     };
   }, [showAddMenu]);
 
+  function handleSearchFormSubmit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    onInteractFilters?.();
+    onSearchSubmit?.();
+  }
+
   return (
     <section
       aria-label="Filtros de afinidade olfativa"
-      className="bg-white rounded-3xl border border-hairline p-4 sm:p-6 lg:p-7 space-y-4 sm:space-y-5"
+      className="bg-white rounded-3xl border border-hairline p-4 sm:p-5 lg:p-6 space-y-4"
     >
-      <div
-        ref={menuContainerRef}
-        className="relative flex flex-wrap items-center justify-between gap-2.5 sm:gap-3"
+      {/* Top Search & Action Toolbar */}
+      <form
+        onSubmit={handleSearchFormSubmit}
+        role="search"
+        aria-label="Buscar fragrâncias no catálogo"
+        className="flex flex-col sm:flex-row sm:items-center gap-2.5"
       >
-        <div className="flex items-center gap-2.5 min-w-0">
-          <SlidersIcon className="w-4 h-4 text-sage shrink-0" />
-          <h2 className="text-xs font-bold uppercase tracking-[0.12em] text-charcoal">
-            Buscar por Acordes e Intensidade
-          </h2>
-          {accordFilters.length > 0 && (
-            <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-sand text-charcoal">
-              {accordFilters.length} {accordFilters.length === 1 ? 'ativo' : 'ativos'}
-            </span>
-          )}
-        </div>
-
-        <div className="flex flex-wrap items-center gap-2">
-          <div>
-            <button
-              type="button"
-              onClick={() => {
-                onInteractFilters?.();
-                setShowAddMenu((prev) => !prev);
-              }}
-              aria-expanded={showAddMenu}
-              aria-haspopup="true"
-              className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
-            >
-              <PlusIcon className="w-3.5 h-3.5" />
-              <span>Adicionar acorde</span>
-            </button>
-
-            {showAddMenu && (
-              <div
-                role="dialog"
-                aria-label="Escolher acorde para adicionar"
-                className="absolute left-0 right-0 sm:left-auto sm:right-0 top-full mt-2 w-full sm:w-72 max-w-[calc(100vw-2rem)] bg-white rounded-2xl border border-hairline shadow-lg p-3.5 z-30"
+        <div className="flex items-center gap-2 flex-1 min-w-0">
+          <div className="relative flex-1 min-w-0">
+            <label htmlFor="busca-catalogo" className="sr-only">
+              Buscar por perfume, linha, marca, país, perfumista ou nota
+            </label>
+            <SearchIcon className="w-4 h-4 text-slate absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <input
+              id="busca-catalogo"
+              type="search"
+              value={searchQuery}
+              onFocus={() => onInteractFilters?.()}
+              onChange={(event) => onSearchChange(event.target.value)}
+              placeholder="Buscar por perfume, linha, marca, nota ou perfumista..."
+              className={`w-full min-h-[44px] pl-10 py-2 rounded-xl bg-alabaster border border-hairline text-base sm:text-sm text-charcoal placeholder:text-slate focus:border-sage transition ${
+                searchQuery.length > 0 ? 'pr-10' : 'pr-4'
+              }`}
+            />
+            {searchQuery.length > 0 && (
+              <button
+                type="button"
+                onClick={() => onSearchChange('')}
+                aria-label="Limpar texto da busca"
+                className="absolute right-1.5 top-1/2 -translate-y-1/2 min-w-[34px] min-h-[34px] inline-flex items-center justify-center rounded-lg text-slate hover:text-charcoal hover:bg-sand transition"
               >
-                <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-hairline">
-                  <span className="text-xs font-semibold text-charcoal">Escolha um acorde</span>
-                  <button
-                    type="button"
-                    onClick={() => setShowAddMenu(false)}
-                    aria-label="Fechar lista de acordes"
-                    className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded-lg text-slate hover:text-charcoal hover:bg-sand transition"
-                  >
-                    <CloseIcon className="w-4 h-4" />
-                  </button>
-                </div>
-
-                {availableAccords.length > 0 ? (
-                  <div className="flex flex-wrap gap-2 max-h-56 overflow-y-auto pr-1">
-                    {availableAccords.map((name) => {
-                      const palette = ACCORD_PALETTE[name];
-                      return (
-                        <button
-                          key={name}
-                          type="button"
-                          onClick={() => {
-                            onAddAccord(name);
-                            setShowAddMenu(false);
-                          }}
-                          style={{ backgroundColor: palette.bg, color: palette.text }}
-                          className="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold capitalize hover:opacity-85 transition"
-                        >
-                          + {name}
-                        </button>
-                      );
-                    })}
-                  </div>
-                ) : (
-                  <p className="text-xs text-slate">Todos os acordes disponíveis já estão ativos.</p>
-                )}
-              </div>
+                <CloseIcon className="w-3.5 h-3.5" />
+              </button>
             )}
           </div>
 
-          {hasAnyFilter && (
-            <button
-              type="button"
-              onClick={onClearAll}
-              className="min-h-[44px] px-3.5 py-2 rounded-xl bg-alabaster hover:bg-sand text-slate hover:text-charcoal border border-hairline text-xs font-semibold transition"
-            >
-              Limpar filtros
-            </button>
-          )}
+          <button
+            type="submit"
+            className="min-h-[44px] px-4 py-2 rounded-xl bg-charcoal hover:bg-charcoal/90 text-white text-xs font-semibold inline-flex items-center justify-center gap-1.5 shrink-0 transition"
+          >
+            <SearchIcon className="w-3.5 h-3.5" />
+            <span>Buscar</span>
+          </button>
+        </div>
 
+        <div className="grid grid-cols-2 gap-2 sm:flex sm:items-center shrink-0">
           <button
             type="button"
             onClick={() => {
               onInteractFilters?.();
-              setMobileExpanded((prev) => !prev);
+              setIsExpanded((prev) => !prev);
             }}
-            aria-expanded={mobileExpanded}
-            className="sm:hidden min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-alabaster border border-hairline text-xs font-semibold text-charcoal"
+            aria-expanded={isExpanded}
+            aria-controls="painel-filtros-avancados"
+            className={`min-h-[44px] inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold transition ${
+              isExpanded
+                ? 'bg-sand/80 border-sage/45 text-charcoal hover:bg-sand'
+                : 'bg-alabaster border-hairline text-charcoal hover:bg-sand'
+            }`}
           >
-            <span>{mobileExpanded ? 'Recolher filtros' : 'Mais filtros'}</span>
-            {activeSecondaryFiltersCount > 0 && !mobileExpanded && (
-              <span className="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-sage text-white text-[11px] font-bold">
+            <SlidersIcon className="w-3.5 h-3.5 text-sage shrink-0" />
+            <span>{isExpanded ? 'Recolher filtros' : 'Filtros'}</span>
+            {activeSecondaryFiltersCount > 0 && (
+              <span className="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-sage text-white text-[11px] font-bold tabular-nums">
                 {activeSecondaryFiltersCount}
               </span>
             )}
+            <ChevronDownIcon
+              className={`w-3.5 h-3.5 text-slate transition-transform duration-150 shrink-0 ${
+                isExpanded ? 'rotate-180' : ''
+              }`}
+            />
+          </button>
+
+          <button
+            type="button"
+            onClick={onClearAll}
+            disabled={!hasAnyFilter}
+            className={`min-h-[44px] inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold transition ${
+              hasAnyFilter
+                ? 'bg-alabaster hover:bg-sand text-charcoal border-hairline'
+                : 'bg-alabaster/60 text-slate/60 border-hairline/70 cursor-not-allowed opacity-70'
+            }`}
+          >
+            <CloseIcon className="w-3.5 h-3.5 shrink-0" />
+            <span>Limpar filtros</span>
           </button>
         </div>
-      </div>
+      </form>
 
-      {/* Always-visible search bar on mobile and desktop */}
-      <div className="relative min-w-0">
-        <label htmlFor="busca-catalogo" className="sr-only">
-          Buscar por perfume, linha, marca, país, perfumista ou nota
-        </label>
-        <SearchIcon className="w-4 h-4 text-slate absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-        <input
-          id="busca-catalogo"
-          type="search"
-          value={searchQuery}
-          onFocus={() => onInteractFilters?.()}
-          onChange={(event) => onSearchChange(event.target.value)}
-          placeholder="Buscar por perfume, linha, marca, nota ou perfumista..."
-          className="w-full min-h-[44px] pl-10 pr-4 py-2 rounded-xl bg-alabaster border border-hairline text-base sm:text-sm text-charcoal placeholder:text-slate focus:border-sage transition"
-        />
-      </div>
+      {!isExpanded && minimizedSummaryChips.length > 0 && (
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-hairline">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-slate mr-0.5">
+              Ativos:
+            </span>
+            {minimizedSummaryChips.map((chip) => (
+              <span
+                key={chip}
+                className="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-sand text-charcoal"
+              >
+                {chip}
+              </span>
+            ))}
+          </div>
+          <button
+            type="button"
+            onClick={() => {
+              onInteractFilters?.();
+              setIsExpanded(true);
+            }}
+            className="text-xs font-semibold text-sage-dark hover:text-charcoal underline underline-offset-4 transition"
+          >
+            Ajustar filtros
+          </button>
+        </div>
+      )}
 
       {basedOnPerfumeLabel && (
         <div className="flex items-center justify-between gap-3 bg-alabaster border border-gold/60 rounded-2xl px-4 py-2.5">
@@ -284,129 +313,74 @@ export function AccordSliderPanel({
         </div>
       )}
 
-      <div className={`${mobileExpanded ? 'block' : 'hidden sm:block'} space-y-4`}>
-        {accordFilters.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {accordFilters.map((filter) => {
-              const palette = ACCORD_PALETTE[filter.name];
-              return (
-                <div
-                  key={filter.name}
-                  className="flex items-center gap-2.5 sm:gap-3 bg-alabaster rounded-2xl px-3 sm:px-3.5 py-2 border border-hairline"
-                >
-                  <span
-                    style={{ backgroundColor: palette.bg, color: palette.text }}
-                    className="w-24 sm:w-28 shrink-0 text-center py-1.5 px-2 rounded-lg text-xs font-semibold capitalize truncate"
-                  >
-                    {filter.name}
-                  </span>
-
-                  <div className="flex-1 flex items-center gap-2 min-w-0">
-                    <div className="relative flex-1 flex items-center min-h-[44px]">
-                      <div className="w-full h-2.5 rounded-full overflow-hidden bg-hairline pointer-events-none">
-                        <div
-                          className="h-full rounded-full transition-all duration-150"
-                          style={{ width: `${filter.intensity}%`, backgroundColor: palette.fill }}
-                        />
-                      </div>
-                      <input
-                        type="range"
-                        min={10}
-                        max={100}
-                        step={5}
-                        value={filter.intensity}
-                        onChange={(event) =>
-                          onUpdateAccordIntensity(filter.name, Number(event.target.value))
-                        }
-                        aria-label={`Intensidade desejada de ${filter.name}`}
-                        className="accord-range absolute inset-0 w-full cursor-pointer"
-                      />
-                    </div>
-                    <span className="w-10 text-right text-xs font-bold text-charcoal tabular-nums shrink-0">
-                      {filter.intensity}%
-                    </span>
-                  </div>
-
-                  <button
-                    type="button"
-                    onClick={() => onRemoveAccord(filter.name)}
-                    aria-label={`Remover filtro de ${filter.name}`}
-                    className="min-w-[40px] min-h-[40px] inline-flex items-center justify-center rounded-lg text-slate hover:text-charcoal hover:bg-sand transition shrink-0"
-                  >
-                    <CloseIcon className="w-4 h-4" />
-                  </button>
-                </div>
-              );
-            })}
-          </div>
-        ) : (
-          <div className="text-center py-5 px-4 bg-alabaster rounded-2xl border border-dashed border-hairline">
-            <p className="text-xs text-slate">
-              Nenhum acorde ativo nos controles deslizantes. Use &quot;Adicionar acorde&quot; acima para ordenar o catálogo por afinidade olfativa.
-            </p>
-          </div>
-        )}
-
-        <div
-          className="pt-4 border-t border-hairline"
-          onClick={() => onInteractFilters?.()}
-        >
-          <NoteFilterSection
-            selectedNotes={noteFilters}
-            availableNotes={availableNotes}
-            onToggleNote={onToggleNote}
-            onRemoveNote={onRemoveNote}
-            onClearNotes={onClearNotes}
-          />
-        </div>
-
-        <div className="pt-4 border-t border-hairline space-y-3">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex items-center gap-1.5 flex-wrap" role="group" aria-label="Filtrar por categoria">
-              {CATEGORIES.map((category) => {
-                const active = categoryFilter === category.value;
-                return (
-                  <button
-                    key={category.value}
-                    type="button"
-                    onClick={() => onCategoryChange(category.value)}
-                    aria-pressed={active}
-                    className={`min-h-[44px] px-3.5 py-2 rounded-xl text-xs font-semibold transition border ${
-                      active
-                        ? 'bg-charcoal text-white border-charcoal'
-                        : 'bg-alabaster text-slate border-hairline hover:text-charcoal hover:bg-sand'
-                    }`}
-                  >
-                    {category.label}
-                  </button>
-                );
-              })}
+      {isExpanded && (
+        <div id="painel-filtros-avancados" className="space-y-4 pt-4 border-t border-hairline">
+          {/* Zone 1: Standardized Segmented Controls (Origem + Categoria) */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-4">
+            <div className="min-w-0">
+              <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-slate mb-1.5 block">
+                Origem
+              </span>
+              <div
+                className="grid grid-cols-3 sm:inline-grid p-1 rounded-2xl bg-alabaster border border-hairline gap-1 w-full sm:w-auto"
+                role="group"
+                aria-label="Filtrar por origem"
+              >
+                {ORIGINS.map((origin) => {
+                  const active = originFilter === origin.value;
+                  return (
+                    <button
+                      key={origin.value}
+                      type="button"
+                      onClick={() => onOriginChange(origin.value)}
+                      aria-pressed={active}
+                      className={`min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-semibold transition text-center ${
+                        active
+                          ? 'bg-charcoal text-white shadow-xs'
+                          : 'text-slate hover:text-charcoal hover:bg-sand/70'
+                      }`}
+                    >
+                      {origin.label}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
-            <div className="flex items-center gap-1.5 flex-wrap" role="group" aria-label="Filtrar por origem">
-              {ORIGINS.map((origin) => {
-                const active = originFilter === origin.value;
-                return (
-                  <button
-                    key={origin.value}
-                    type="button"
-                    onClick={() => onOriginChange(origin.value)}
-                    aria-pressed={active}
-                    className={`min-h-[44px] px-3.5 py-2 rounded-xl text-xs font-semibold transition border ${
-                      active
-                        ? 'bg-sage text-white border-sage'
-                        : 'bg-alabaster text-slate border-hairline hover:text-charcoal hover:bg-sand'
-                    }`}
-                  >
-                    {origin.label}
-                  </button>
-                );
-              })}
+            <div className="min-w-0">
+              <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-slate mb-1.5 block">
+                Categoria
+              </span>
+              <div
+                className="grid grid-cols-2 sm:inline-grid sm:grid-cols-4 p-1 rounded-2xl bg-alabaster border border-hairline gap-1 w-full sm:w-auto"
+                role="group"
+                aria-label="Filtrar por categoria"
+              >
+                {CATEGORIES.map((category) => {
+                  const active = categoryFilter === category.value;
+                  return (
+                    <button
+                      key={category.value}
+                      type="button"
+                      onClick={() => onCategoryChange(category.value)}
+                      aria-pressed={active}
+                      className={`min-h-[40px] px-3 py-1.5 rounded-xl text-xs font-semibold transition text-center ${
+                        active
+                          ? 'bg-charcoal text-white shadow-xs'
+                          : 'text-slate hover:text-charcoal hover:bg-sand/70'
+                      }`}
+                    >
+                      {category.label}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
           </div>
 
+          {/* Zone 2: Standardized 4-Column Attribute Selects */}
           <div
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 w-full"
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 w-full"
             onClick={() => onInteractFilters?.()}
           >
             <AtelierFilterSelect
@@ -455,8 +429,163 @@ export function AccordSliderPanel({
               onChange={onOccasionChange}
             />
           </div>
+
+          {/* Zone 3: Standardized Olfactory Profile Cards (Acordes + Notas) */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 pt-4 border-t border-hairline">
+            <div className="bg-alabaster/70 rounded-2xl border border-hairline p-4 space-y-3 min-w-0">
+              <div
+                ref={menuContainerRef}
+                className="relative flex flex-wrap items-center justify-between gap-2.5"
+              >
+                <div className="flex items-center gap-2 min-w-0">
+                  <SlidersIcon className="w-4 h-4 text-sage shrink-0" />
+                  <h2 className="text-[11px] font-bold uppercase tracking-[0.12em] text-charcoal">
+                    Acordes e Intensidade
+                  </h2>
+                  {accordFilters.length > 0 && (
+                    <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-sand text-charcoal tabular-nums">
+                      {accordFilters.length} {accordFilters.length === 1 ? 'ativo' : 'ativos'}
+                    </span>
+                  )}
+                </div>
+
+                <div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onInteractFilters?.();
+                      setShowAddMenu((prev) => !prev);
+                    }}
+                    aria-expanded={showAddMenu}
+                    aria-haspopup="true"
+                    className="min-h-[40px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-sand text-charcoal border border-hairline hover:border-sage/60 text-xs font-semibold transition"
+                  >
+                    <PlusIcon className="w-3.5 h-3.5 text-sage" />
+                    <span>Adicionar acorde</span>
+                  </button>
+
+                  {showAddMenu && (
+                    <div
+                      role="dialog"
+                      aria-label="Escolher acorde para adicionar"
+                      className="absolute left-0 right-0 sm:left-auto sm:right-0 top-full mt-2 w-full sm:w-72 max-w-[calc(100vw-2rem)] bg-white rounded-2xl border border-hairline shadow-lg p-3.5 z-30 atelier-fade-in"
+                    >
+                      <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-hairline">
+                        <span className="text-xs font-semibold text-charcoal">Escolha um acorde</span>
+                        <button
+                          type="button"
+                          onClick={() => setShowAddMenu(false)}
+                          aria-label="Fechar lista de acordes"
+                          className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded-lg text-slate hover:text-charcoal hover:bg-sand transition"
+                        >
+                          <CloseIcon className="w-4 h-4" />
+                        </button>
+                      </div>
+
+                      {availableAccords.length > 0 ? (
+                        <div className="flex flex-wrap gap-2 max-h-56 overflow-y-auto pr-1">
+                          {availableAccords.map((name) => {
+                            const palette = ACCORD_PALETTE[name];
+                            return (
+                              <button
+                                key={name}
+                                type="button"
+                                onClick={() => {
+                                  onAddAccord(name);
+                                  setShowAddMenu(false);
+                                }}
+                                style={{ backgroundColor: palette.bg, color: palette.text }}
+                                className="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold capitalize hover:opacity-85 transition"
+                              >
+                                + {name}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      ) : (
+                        <p className="text-xs text-slate">Todos os acordes disponíveis já estão ativos.</p>
+                      )}
+                    </div>
+                  )}
+                </div>
+              </div>
+
+              {accordFilters.length > 0 ? (
+                <div className="space-y-2">
+                  {accordFilters.map((filter) => {
+                    const palette = ACCORD_PALETTE[filter.name];
+                    return (
+                      <div
+                        key={filter.name}
+                        className="flex items-center gap-2.5 bg-white rounded-xl px-3 py-1.5 border border-hairline"
+                      >
+                        <span
+                          style={{ backgroundColor: palette.bg, color: palette.text }}
+                          className="w-24 sm:w-28 shrink-0 text-center py-1 px-2 rounded-lg text-xs font-semibold capitalize truncate"
+                        >
+                          {filter.name}
+                        </span>
+
+                        <div className="flex-1 flex items-center gap-2 min-w-0">
+                          <div className="relative flex-1 flex items-center min-h-[44px]">
+                            <div className="w-full h-2.5 rounded-full overflow-hidden bg-hairline pointer-events-none">
+                              <div
+                                className="h-full rounded-full transition-all duration-150"
+                                style={{ width: `${filter.intensity}%`, backgroundColor: palette.fill }}
+                              />
+                            </div>
+                            <input
+                              type="range"
+                              min={10}
+                              max={100}
+                              step={5}
+                              value={filter.intensity}
+                              onChange={(event) =>
+                                onUpdateAccordIntensity(filter.name, Number(event.target.value))
+                              }
+                              aria-label={`Intensidade desejada de ${filter.name}`}
+                              className="accord-range absolute inset-0 w-full cursor-pointer"
+                            />
+                          </div>
+                          <span className="w-10 text-right text-xs font-bold text-charcoal tabular-nums shrink-0">
+                            {filter.intensity}%
+                          </span>
+                        </div>
+
+                        <button
+                          type="button"
+                          onClick={() => onRemoveAccord(filter.name)}
+                          aria-label={`Remover filtro de ${filter.name}`}
+                          className="min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded-lg text-slate hover:text-charcoal hover:bg-sand transition shrink-0"
+                        >
+                          <CloseIcon className="w-4 h-4" />
+                        </button>
+                      </div>
+                    );
+                  })}
+                </div>
+              ) : (
+                <p className="text-xs text-slate leading-relaxed">
+                  Nenhum acorde ativo. Adicione acordes acima para ranquear o catálogo por afinidade olfativa.
+                </p>
+              )}
+            </div>
+
+            <div
+              className="bg-alabaster/70 rounded-2xl border border-hairline p-4 min-w-0"
+              onClick={() => onInteractFilters?.()}
+            >
+              <NoteFilterSection
+                selectedNotes={noteFilters}
+                availableNotes={availableNotes}
+                onToggleNote={onToggleNote}
+                onRemoveNote={onRemoveNote}
+                onClearNotes={onClearNotes}
+              />
+            </div>
+          </div>
         </div>
-      </div>
+      )}
     </section>
   );
 }
