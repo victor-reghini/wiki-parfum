@@ -5,6 +5,7 @@ import type {
 } from '../entities/Perfume';
 import { normalizeNoteText } from './noteFilterUtils';
 import {
+  findLinkedOriginalPerfume,
   isSameBrandName,
   resolvePerfumeOwnPriceRange,
 } from './perfumePriceUtils';
@@ -660,7 +661,37 @@ export function enrichCatalogRecommendations(
   const minSimilares = options.minSimilares ?? 2;
   const minInspirados = options.minInspirados ?? 1;
 
-  const withSimilares = enrichCatalogWithSimilares(perfumes, minSimilares);
+  const rawWithSimilares = enrichCatalogWithSimilares(perfumes, minSimilares);
+
+  const rawById = new Map<string, Perfume>();
+  for (const perfume of rawWithSimilares) {
+    rawById.set(perfume.id, perfume);
+  }
+
+  const withSimilares = rawWithSimilares.map((perfume) => {
+    const resolvedOriginal = findLinkedOriginalPerfume(perfume, rawWithSimilares, rawById);
+    if (!resolvedOriginal) return perfume;
+
+    const syncedOriginalPrice = resolvePerfumeOwnPriceRange(resolvedOriginal);
+    if (
+      perfume.buyingGuide.original.linkedPerfumeId === resolvedOriginal.id &&
+      perfume.buyingGuide.original.priceRange === syncedOriginalPrice
+    ) {
+      return perfume;
+    }
+
+    return {
+      ...perfume,
+      buyingGuide: {
+        ...perfume.buyingGuide,
+        original: {
+          ...perfume.buyingGuide.original,
+          linkedPerfumeId: resolvedOriginal.id,
+          priceRange: syncedOriginalPrice,
+        },
+      },
+    };
+  });
 
   const byId = new Map<string, Perfume>();
   const featuresById = new Map<string, PerfumeFeatures>();

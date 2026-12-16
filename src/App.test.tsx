@@ -522,7 +522,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(within(recCardContainer).getByText('R$ 135 a R$ 169 (ref. BR)')).toBeTruthy();
 
     await user.click(recCardButton);
-    expect(await screen.findByRole('heading', { name: 'Euforia' })).toBeTruthy();
+    expect(await screen.findByRole('heading', { level: 1, name: 'Euforia' })).toBeTruthy();
     await user.click(screen.getByRole('button', { name: 'Comparar' }));
     await user.click(screen.getByRole('button', { name: /Abrir mesa comparadora/i }));
 
@@ -531,5 +531,45 @@ describe('Wiki Parfum interactive flows', () => {
     });
     expect(within(comparisonDialog).getByText('R$ 135 a R$ 169 (ref. BR)')).toBeTruthy();
     expect(within(comparisonDialog).queryByText('R$ 490 a R$ 650 (ref. BR)')).toBeNull();
+  });
+
+  it('shows the viewed contratipo with its own search link alongside a clickable Versão Original card', async () => {
+    const user = userEvent.setup();
+    window.history.replaceState(null, '', '/?perfume=ohana-kameala-afriq');
+    const firstRender = render(<App />);
+
+    expect(await screen.findByRole('heading', { level: 1, name: 'Afriq' })).toBeTruthy();
+    expect(screen.getByText('Perfume Visualizado')).toBeTruthy();
+    expect(screen.getAllByText('R$ 135 a R$ 185 (ref. BR)').length).toBeGreaterThanOrEqual(1);
+
+    const offersLink = screen.getByRole('link', { name: /Pesquisar ofertas online/i });
+    expect(decodeURIComponent(offersLink.getAttribute('href') ?? '')).toContain(
+      'Ohana Kameala Afriq comprar',
+    );
+
+    expect(screen.getByText('Versão Original')).toBeTruthy();
+    expect(screen.getByText('R$ 1.450 a R$ 1.950 (ref. BR)')).toBeTruthy();
+    expect(screen.getByRole('button', { name: "Bal d'Afrique" })).toBeTruthy();
+    expect(screen.getAllByText('Byredo').length).toBeGreaterThanOrEqual(1);
+
+    await user.click(screen.getByRole('button', { name: /Ver ficha da versão original/i }));
+    expect(await screen.findByRole('heading', { level: 1, name: "Bal d'Afrique" })).toBeTruthy();
+    expect(window.location.search).toBe('?perfume=byredo-bal-dafrique');
+
+    firstRender.unmount();
+
+    // Legacy contratipo whose buyingGuide.original.searchQuery pointed to the designer still searches the viewed perfume
+    window.history.replaceState(null, '', '/?perfume=sacratu-euforia');
+    render(<App />);
+
+    expect(await screen.findByRole('heading', { level: 1, name: 'Euforia' })).toBeTruthy();
+    const sacratuOffersLink = screen.getByRole('link', { name: /Pesquisar ofertas online/i });
+    const decodedSacratuHref = decodeURIComponent(sacratuOffersLink.getAttribute('href') ?? '');
+    expect(decodedSacratuHref).toContain('Sacratu Euforia comprar');
+    expect(decodedSacratuHref).not.toContain('Olympea');
+
+    await user.click(screen.getByRole('button', { name: /Ver ficha da versão original/i }));
+    expect(await screen.findByRole('heading', { level: 1, name: 'Olympéa' })).toBeTruthy();
+    expect(window.location.search).toBe('?perfume=olympea-edp');
   });
 });

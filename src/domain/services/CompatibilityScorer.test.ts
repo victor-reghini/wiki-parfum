@@ -406,6 +406,9 @@ describe('Catalog deduplication and own-price consistency', () => {
     expect(sacratuEuforiaItems).toHaveLength(1);
     expect(sacratuEuforiaItems[0].id).toBe('sacratu-euforia');
     expect(resolvePerfumeOwnPriceRange(sacratuEuforiaItems[0])).toBe('R$ 135 a R$ 169 (ref. BR)');
+    expect(byId.get('ohana-kameala-afriq')?.buyingGuide.original.linkedPerfumeId).toBe(
+      'byredo-bal-dafrique',
+    );
 
     const deprecatedBrands = new Set([
       'Europerfumes Montale',

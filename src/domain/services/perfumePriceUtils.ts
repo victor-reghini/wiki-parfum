@@ -72,3 +72,116 @@ export function resolvePerfumeOwnPriceRange(perfume: Perfume): string {
     ? 'R$ 135 a R$ 185 (ref. BR)'
     : 'R$ 190 a R$ 280 (ref. BR)';
 }
+
+const CONCENTRATION_SUFFIX_RE =
+  /\b(eau de parfum|eau de toilette|eau de cologne|deo parfum|deo colonia|desodorante colonia|extrait de parfum|body splash|extrait|parfum|cologne|edp|edt)\b/g;
+
+function normalizeLookupName(brand: string, name: string): string {
+  let clean = normalizeBrandForComparison(name);
+  const normBrand = normalizeBrandForComparison(brand);
+  if (normBrand) {
+    while (clean.startsWith(`${normBrand} `) && clean.length > normBrand.length + 1) {
+      clean = clean.slice(normBrand.length).trim();
+    }
+  }
+  return clean.replace(/\b\d+\s*ml\b/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function stripConcentrationForLookup(normalizedName: string): string {
+  return normalizedName.replace(CONCENTRATION_SUFFIX_RE, ' ').replace(/\s+/g, ' ').trim();
+}
+
+/**
+ * Resolves a catalog perfume reference by explicit ID or fallback brand + name
+ * matching, preferring exact name matches over containment matches.
+ */
+export function findCatalogPerfumeByNameAndBrand(
+  perfumes: readonly Perfume[],
+  byId: ReadonlyMap<string, Perfume>,
+  options: {
+    readonly linkedId?: string;
+    readonly name?: string;
+    readonly brand?: string;
+    readonly excludeId?: string;
+    readonly excludeInspirado?: boolean;
+  },
+): Perfume | undefined {
+  const { linkedId, name, brand, excludeId, excludeInspirado } = options;
+
+  if (linkedId) {
+    const direct = byId.get(linkedId);
+    if (
+      direct &&
+      direct.id !== excludeId &&
+      (!excludeInspirado || direct.category !== 'Inspirado')
+    ) {
+      return direct;
+    }
+  }
+
+  if (!name) return undefined;
+
+  const targetBrand = brand ?? '';
+  const cleanTarget = normalizeLookupName(targetBrand, name);
+  if (!cleanTarget) return undefined;
+  const noConcTarget = stripConcentrationForLookup(cleanTarget);
+
+  const candidates = perfumes.filter((item) => {
+    if (item.id === excludeId) return false;
+    if (excludeInspirado && item.category === 'Inspirado') return false;
+    return !targetBrand || isSameBrandName(item.brand, targetBrand);
+  });
+
+  const exactMatch = candidates.find(
+    (item) => normalizeLookupName(item.brand, item.name) === cleanTarget,
+  );
+  if (exactMatch) return exactMatch;
+
+  if (noConcTarget.length >= 2) {
+    const noConcMatch = candidates.find(
+      (item) => stripConcentrationForLookup(normalizeLookupName(item.brand, item.name)) === noConcTarget,
+    );
+    if (noConcMatch) return noConcMatch;
+  }
+
+  if (noConcTarget.length < 3) return undefined;
+
+  const containmentMatches = candidates
+    .map((item) => {
+      const candClean = normalizeLookupName(item.brand, item.name);
+      return { item, candClean };
+    })
+    .filter(
+      ({ candClean }) =>
+        candClean.length >= 3 &&
+        (candClean.includes(noConcTarget) || noConcTarget.includes(candClean)),
+    )
+    .sort(
+      (left, right) =>
+        Math.abs(left.candClean.length - noConcTarget.length) -
+        Math.abs(right.candClean.length - noConcTarget.length),
+    );
+
+  return containmentMatches[0]?.item;
+}
+
+/**
+ * Resolves the external original catalog entry referenced by an `Inspirado`
+ * perfume, if present in the catalog.
+ */
+export function findLinkedOriginalPerfume(
+  source: Perfume,
+  perfumes: readonly Perfume[],
+  byId: ReadonlyMap<string, Perfume>,
+): Perfume | undefined {
+  if (source.category !== 'Inspirado') return undefined;
+  if (isSameBrandName(source.buyingGuide.original.brand, source.brand)) return undefined;
+
+  return findCatalogPerfumeByNameAndBrand(perfumes, byId, {
+    linkedId: source.buyingGuide.original.linkedPerfumeId,
+    name: source.buyingGuide.original.name,
+    brand: source.buyingGuide.original.brand,
+    excludeId: source.id,
+    excludeInspirado: true,
+  });
+}
