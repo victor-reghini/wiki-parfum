@@ -1,21 +1,31 @@
-import type { ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import type { AuthUser } from '../../../domain/entities/UserAccount';
 import {
   BookGuideIcon,
   CatalogGridIcon,
+  ChevronDownIcon,
   CompareScaleIcon,
   FlaconIcon,
   HeartIcon,
   QuizCompassIcon,
+  ShieldAdminIcon,
+  UserIcon,
 } from '../icons/AtelierIcons';
 
-export type AppPage = 'catalog' | 'favorites' | 'quiz' | 'detail' | 'guide';
+export type AppPage = 'catalog' | 'favorites' | 'quiz' | 'detail' | 'guide' | 'admin';
 
 interface AppShellProps {
   readonly currentPage: AppPage;
   readonly onNavigate: (page: AppPage) => void;
   readonly comparisonCount: number;
   readonly favoritesCount: number;
+  readonly currentUser: AuthUser | null;
+  readonly isSyncingAccount: boolean;
+  readonly hasPendingLocalSync: boolean;
   readonly onOpenComparison: () => void;
+  readonly onOpenAuth: () => void;
+  readonly onOpenAccount: () => void;
+  readonly onSignOut: () => Promise<void>;
   readonly toastMessage: string | null;
   readonly children: ReactNode;
 }
@@ -25,10 +35,49 @@ export function AppShell({
   onNavigate,
   comparisonCount,
   favoritesCount,
+  currentUser,
+  isSyncingAccount,
+  hasPendingLocalSync,
   onOpenComparison,
+  onOpenAuth,
+  onOpenAccount,
+  onSignOut,
   toastMessage,
   children,
 }: AppShellProps) {
+  const [isProfileMenuOpen, setIsProfileMenuOpen] = useState(false);
+  const profileMenuRef = useRef<HTMLDivElement>(null);
+
+  const shortUserName =
+    currentUser?.displayName.split(/\s+/)[0] ||
+    currentUser?.email.split('@')[0] ||
+    'Conta';
+
+  useEffect(() => {
+    if (!isProfileMenuOpen) return;
+
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === 'Escape') {
+        setIsProfileMenuOpen(false);
+      }
+    }
+
+    function handleOutsideClick(event: MouseEvent) {
+      if (
+        profileMenuRef.current &&
+        !profileMenuRef.current.contains(event.target as Node)
+      ) {
+        setIsProfileMenuOpen(false);
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown);
+    window.addEventListener('mousedown', handleOutsideClick);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('mousedown', handleOutsideClick);
+    };
+  }, [isProfileMenuOpen]);
   return (
     <div className="min-h-dvh flex flex-col bg-alabaster text-charcoal">
       <a
@@ -58,17 +107,11 @@ export function AppShell({
             </span>
           </button>
 
-          <nav aria-label="Navegação principal" className="hidden md:flex items-center gap-5 text-sm font-medium">
+          <nav aria-label="Navegação principal" className="hidden md:flex items-center gap-6 text-sm font-medium">
             <DesktopNavButton
               active={currentPage === 'catalog'}
               label="Catálogo"
               onClick={() => onNavigate('catalog')}
-            />
-            <DesktopNavButton
-              active={currentPage === 'favorites'}
-              label="Favoritos"
-              badgeCount={favoritesCount}
-              onClick={() => onNavigate('favorites')}
             />
             <DesktopNavButton
               active={currentPage === 'quiz'}
@@ -76,23 +119,178 @@ export function AppShell({
               onClick={() => onNavigate('quiz')}
             />
             <DesktopNavButton
-              active={currentPage === 'detail'}
-              label="Ficha Olfativa"
-              onClick={() => onNavigate('detail')}
-            />
-            <DesktopNavButton
               active={currentPage === 'guide'}
               label="Guia da Perfumaria"
               onClick={() => onNavigate('guide')}
             />
+            {currentUser?.isAdmin && (
+              <DesktopNavButton
+                active={currentPage === 'admin'}
+                label="Admin"
+                onClick={() => onNavigate('admin')}
+              />
+            )}
           </nav>
 
           <div className="flex items-center gap-2">
+            <div ref={profileMenuRef} className="relative">
+              <button
+                type="button"
+                onClick={() => setIsProfileMenuOpen((prev) => !prev)}
+                aria-expanded={isProfileMenuOpen}
+                aria-haspopup="menu"
+                aria-label="Abrir menu do perfil"
+                className={`relative min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition ${
+                  isProfileMenuOpen || currentPage === 'favorites'
+                    ? 'bg-sand text-charcoal border-sage/50'
+                    : 'bg-white hover:bg-sand text-charcoal border-hairline'
+                }`}
+              >
+                <UserIcon className="w-4 h-4 text-sage shrink-0" />
+                <span className="max-w-[96px] truncate">
+                  {currentUser ? shortUserName : 'Perfil'}
+                </span>
+                {favoritesCount > 0 && (
+                  <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full text-[10px] font-bold bg-[#F9EFEE] text-[#8C3B32] border border-[#C9857C]/50 tabular-nums">
+                    {favoritesCount}
+                  </span>
+                )}
+                {isSyncingAccount && (
+                  <span className="sr-only">Sincronizando dados</span>
+                )}
+                {hasPendingLocalSync && (
+                  <span
+                    aria-label="Sincronização pendente"
+                    className="w-2 h-2 rounded-full bg-gold shrink-0"
+                  />
+                )}
+                <ChevronDownIcon
+                  className={`w-3.5 h-3.5 text-slate transition-transform duration-150 shrink-0 ${
+                    isProfileMenuOpen ? 'rotate-180' : ''
+                  }`}
+                />
+              </button>
+
+              {isProfileMenuOpen && (
+                <div
+                  role="menu"
+                  aria-label="Menu do perfil"
+                  className="absolute right-0 top-full mt-2 w-60 max-w-[calc(100vw-2rem)] bg-white rounded-2xl border border-hairline shadow-lg p-1.5 z-40 atelier-fade-in"
+                >
+                  {currentUser && (
+                    <div className="px-3 py-2 mb-1 border-b border-hairline">
+                      <p className="text-xs font-semibold text-charcoal truncate">
+                        {currentUser.displayName}
+                      </p>
+                      <p className="text-[11px] text-slate truncate">{currentUser.email}</p>
+                    </div>
+                  )}
+
+                  <button
+                    type="button"
+                    role="menuitem"
+                    onClick={() => {
+                      setIsProfileMenuOpen(false);
+                      onNavigate('favorites');
+                    }}
+                    className={`w-full min-h-[42px] px-3 py-2 rounded-xl flex items-center justify-between gap-2 text-xs font-semibold transition ${
+                      currentPage === 'favorites'
+                        ? 'bg-sand text-charcoal'
+                        : 'text-charcoal hover:bg-alabaster'
+                    }`}
+                  >
+                    <span className="inline-flex items-center gap-2">
+                      <HeartIcon
+                        className="w-4 h-4 text-[#B8685E]"
+                        filled={currentPage === 'favorites' || favoritesCount > 0}
+                      />
+                      <span>Favoritos</span>
+                    </span>
+                    {favoritesCount > 0 && (
+                      <span className="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-bold bg-[#F9EFEE] text-[#8C3B32] border border-[#C9857C]/50 tabular-nums">
+                        {favoritesCount}
+                      </span>
+                    )}
+                  </button>
+
+                  {currentUser ? (
+                    <>
+                      <button
+                        type="button"
+                        role="menuitem"
+                        onClick={() => {
+                          setIsProfileMenuOpen(false);
+                          onOpenAccount();
+                        }}
+                        className="w-full min-h-[42px] px-3 py-2 rounded-xl flex items-center justify-between gap-2 text-xs font-semibold text-charcoal hover:bg-alabaster transition"
+                      >
+                        <span className="inline-flex items-center gap-2">
+                          <UserIcon className="w-4 h-4 text-sage" />
+                          <span>Minha conta</span>
+                        </span>
+                        {hasPendingLocalSync && (
+                          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#FBF3E4] text-gold-ink border border-gold">
+                            Sincronizar
+                          </span>
+                        )}
+                      </button>
+
+                      {currentUser.isAdmin && (
+                        <button
+                          type="button"
+                          role="menuitem"
+                          onClick={() => {
+                            setIsProfileMenuOpen(false);
+                            onNavigate('admin');
+                          }}
+                          className="w-full min-h-[42px] px-3 py-2 rounded-xl flex items-center gap-2 text-xs font-semibold text-charcoal hover:bg-alabaster transition"
+                        >
+                          <ShieldAdminIcon className="w-4 h-4 text-sage" />
+                          <span>Painel Admin</span>
+                        </button>
+                      )}
+
+                      <div className="my-1 border-t border-hairline" />
+
+                      <button
+                        type="button"
+                        role="menuitem"
+                        onClick={() => {
+                          setIsProfileMenuOpen(false);
+                          void onSignOut();
+                        }}
+                        className="w-full min-h-[42px] px-3 py-2 rounded-xl flex items-center gap-2 text-xs font-semibold text-slate hover:text-charcoal hover:bg-alabaster transition"
+                      >
+                        <span>Sair da conta</span>
+                      </button>
+                    </>
+                  ) : (
+                    <>
+                      <div className="my-1 border-t border-hairline" />
+
+                      <button
+                        type="button"
+                        role="menuitem"
+                        onClick={() => {
+                          setIsProfileMenuOpen(false);
+                          onOpenAuth();
+                        }}
+                        className="w-full min-h-[42px] px-3 py-2 rounded-xl flex items-center gap-2 text-xs font-semibold text-sage-dark hover:bg-alabaster transition"
+                      >
+                        <UserIcon className="w-4 h-4 text-sage" />
+                        <span>Entrar / Criar conta</span>
+                      </button>
+                    </>
+                  )}
+                </div>
+              )}
+            </div>
+
             <button
               type="button"
               onClick={onOpenComparison}
               aria-label={`Abrir comparador com ${comparisonCount} fragrâncias`}
-              className="min-h-[44px] inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white hover:bg-sand text-charcoal text-xs font-semibold border border-hairline transition"
+              className="hidden md:inline-flex min-h-[44px] items-center gap-2 px-3.5 py-2 rounded-xl bg-white hover:bg-sand text-charcoal text-xs font-semibold border border-hairline transition"
             >
               <CompareScaleIcon className="w-4 h-4 text-sage" />
               <span className="hidden sm:inline">Comparar</span>
@@ -103,15 +301,6 @@ export function AppShell({
               >
                 {comparisonCount}
               </span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => onNavigate('quiz')}
-              className="hidden lg:inline-flex min-h-[44px] items-center gap-1.5 px-4 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
-            >
-              <QuizCompassIcon className="w-3.5 h-3.5" />
-              <span>Fazer Quiz</span>
             </button>
           </div>
         </div>
@@ -146,6 +335,11 @@ export function AppShell({
             <button type="button" onClick={onOpenComparison} className="hover:text-charcoal transition">
               Comparador ({comparisonCount})
             </button>
+            {currentUser?.isAdmin && (
+              <button type="button" onClick={() => onNavigate('admin')} className="hover:text-charcoal transition">
+                Admin
+              </button>
+            )}
           </div>
         </div>
       </footer>
@@ -154,7 +348,7 @@ export function AppShell({
         aria-label="Navegação mobile"
         className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-hairline px-2 pt-1.5 pb-[calc(0.5rem+env(safe-area-inset-bottom))]"
       >
-        <div className="grid grid-cols-5 gap-1 max-w-md mx-auto">
+        <div className="grid grid-cols-4 gap-1 max-w-md mx-auto">
           <MobileNavButton
             active={currentPage === 'catalog'}
             label="Catálogo"
@@ -162,23 +356,18 @@ export function AppShell({
             icon={<CatalogGridIcon className="w-5 h-5" />}
           />
           <MobileNavButton
-            active={currentPage === 'favorites'}
-            label="Favoritos"
-            badgeCount={favoritesCount}
-            onClick={() => onNavigate('favorites')}
-            icon={<HeartIcon className="w-5 h-5" filled={currentPage === 'favorites'} />}
+            active={false}
+            label="Comparar"
+            ariaLabel={`Comparar (${comparisonCount})`}
+            badgeCount={comparisonCount}
+            onClick={onOpenComparison}
+            icon={<CompareScaleIcon className="w-5 h-5" />}
           />
           <MobileNavButton
             active={currentPage === 'quiz'}
             label="Quiz"
             onClick={() => onNavigate('quiz')}
             icon={<QuizCompassIcon className="w-5 h-5" />}
-          />
-          <MobileNavButton
-            active={currentPage === 'detail'}
-            label="Ficha"
-            onClick={() => onNavigate('detail')}
-            icon={<FlaconIcon className="w-5 h-5" />}
           />
           <MobileNavButton
             active={currentPage === 'guide'}
@@ -207,12 +396,10 @@ export function AppShell({
 function DesktopNavButton({
   active,
   label,
-  badgeCount,
   onClick,
 }: {
   readonly active: boolean;
   readonly label: string;
-  readonly badgeCount?: number;
   readonly onClick: () => void;
 }) {
   return (
@@ -220,18 +407,13 @@ function DesktopNavButton({
       type="button"
       onClick={onClick}
       aria-current={active ? 'page' : undefined}
-      className={`min-h-[44px] py-4 border-b-2 inline-flex items-center gap-1.5 transition ${
+      className={`min-h-[44px] py-4 border-b-2 inline-flex items-center gap-1.5 whitespace-nowrap transition ${
         active
           ? 'text-charcoal border-sage font-semibold'
           : 'text-slate hover:text-charcoal border-transparent'
       }`}
     >
       <span>{label}</span>
-      {typeof badgeCount === 'number' && badgeCount > 0 && (
-        <span className="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-bold bg-[#F9EFEE] text-[#8C3B32] border border-[#C9857C]/50 tabular-nums">
-          {badgeCount}
-        </span>
-      )}
     </button>
   );
 }
@@ -239,12 +421,14 @@ function DesktopNavButton({
 function MobileNavButton({
   active,
   label,
+  ariaLabel,
   badgeCount,
   onClick,
   icon,
 }: {
   readonly active: boolean;
   readonly label: string;
+  readonly ariaLabel?: string;
   readonly badgeCount?: number;
   readonly onClick: () => void;
   readonly icon: ReactNode;
@@ -253,6 +437,7 @@ function MobileNavButton({
     <button
       type="button"
       onClick={onClick}
+      aria-label={ariaLabel}
       aria-current={active ? 'page' : undefined}
       className={`relative min-h-[48px] flex flex-col items-center justify-center gap-0.5 rounded-xl px-1 py-1.5 transition ${
         active ? 'text-sage bg-sand font-semibold' : 'text-slate hover:text-charcoal'
@@ -261,8 +446,8 @@ function MobileNavButton({
       <span className="relative inline-flex">
         {icon}
         {typeof badgeCount === 'number' && badgeCount > 0 && (
-          <span className="absolute -top-1.5 -right-2.5 min-w-[16px] h-4 px-1 rounded-full bg-[#B8685E] text-white text-[10px] font-bold inline-flex items-center justify-center tabular-nums">
-            {badgeCount > 99 ? '99+' : badgeCount}
+          <span className="absolute -top-1.5 -right-2.5 min-w-[16px] h-4 px-1 rounded-full bg-sage text-white text-[10px] font-bold inline-flex items-center justify-center tabular-nums">
+            {badgeCount}
           </span>
         )}
       </span>

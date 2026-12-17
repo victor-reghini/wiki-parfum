@@ -20,6 +20,16 @@ export function useFavorites(dependencies: AppDependencies) {
     [dependencies.manageFavorites],
   );
 
+  const replaceFavorites = useCallback(
+    (ids: readonly string[]) => {
+      const next = dependencies.manageFavorites.replace(ids);
+      favoriteIdsRef.current = next;
+      setFavoriteIds(next);
+      return next;
+    },
+    [dependencies.manageFavorites],
+  );
+
   const clearFavorites = useCallback(() => {
     const cleared = dependencies.manageFavorites.clear();
     favoriteIdsRef.current = cleared;
@@ -30,6 +40,7 @@ export function useFavorites(dependencies: AppDependencies) {
     favoriteIds,
     favoriteIdSet,
     toggleFavorite,
+    replaceFavorites,
     clearFavorites,
   };
 }

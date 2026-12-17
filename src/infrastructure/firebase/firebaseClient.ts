@@ -1,4 +1,5 @@
 import type { FirebaseApp } from 'firebase/app';
+import type { Auth } from 'firebase/auth';
 import type { Firestore } from 'firebase/firestore';
 import type { FirebaseStorage } from 'firebase/storage';
 import type { FirebaseWebConfig } from './firebaseConfig';
@@ -10,6 +11,7 @@ export interface FirebaseServices {
 }
 
 let cachedAppPromise: Promise<FirebaseApp> | null = null;
+let cachedAuthPromise: Promise<Auth> | null = null;
 let cachedStoragePromise: Promise<FirebaseStorage> | null = null;
 let cachedFirestorePromise: Promise<Firestore> | null = null;
 let cachedConfigKey: string | null = null;
@@ -19,6 +21,7 @@ function ensureConfigScope(config: FirebaseWebConfig): void {
   if (cachedConfigKey !== configKey) {
     cachedConfigKey = configKey;
     cachedAppPromise = null;
+    cachedAuthPromise = null;
     cachedStoragePromise = null;
     cachedFirestorePromise = null;
   }
@@ -50,6 +53,22 @@ export function getFirebaseApp(config: FirebaseWebConfig): Promise<FirebaseApp> 
     });
 
   return cachedAppPromise;
+}
+
+export function getFirebaseAuth(config: FirebaseWebConfig): Promise<Auth> {
+  ensureConfigScope(config);
+  if (cachedAuthPromise) {
+    return cachedAuthPromise;
+  }
+
+  cachedAuthPromise = Promise.all([getFirebaseApp(config), import('firebase/auth')])
+    .then(([app, { getAuth }]) => getAuth(app))
+    .catch((error: unknown) => {
+      cachedAuthPromise = null;
+      throw error;
+    });
+
+  return cachedAuthPromise;
 }
 
 export function getFirebaseStorage(config: FirebaseWebConfig): Promise<FirebaseStorage> {

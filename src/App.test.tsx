@@ -3,7 +3,11 @@ import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-li
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
+import type { AuthUser, UserAccountProfile } from './domain/entities/UserAccount';
+import type { IAuthGateway } from './domain/repositories/AuthGateway';
+import type { IUserProfileRepository } from './domain/repositories/UserProfileRepository';
 import { PERFUMES_CATALOG } from './infrastructure/data/perfumesCatalog';
+import { createAppDependencies, type AppDependencies } from './infrastructure/di/container';
 
 async function selectAtelierFilter(
   user: ReturnType<typeof userEvent.setup>,
@@ -642,9 +646,12 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(screen.getByRole('button', { name: 'Favoritar' }));
     expect(screen.getByRole('button', { name: 'Nos favoritos' })).toBeTruthy();
 
-    // Navigate to Favoritos menu from desktop navigation
-    const desktopNav = screen.getByRole('navigation', { name: 'Navegação principal' });
-    await user.click(within(desktopNav).getByRole('button', { name: /Favoritos/i }));
+    // Navigate to Favoritos via the Profile submenu; verify Ficha Olfativa and header Fazer Quiz are absent
+    expect(screen.queryByRole('button', { name: 'Ficha Olfativa' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Fazer Quiz' })).toBeNull();
+    await user.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }));
+    const profileMenu = screen.getByRole('menu', { name: 'Menu do perfil' });
+    await user.click(within(profileMenu).getByRole('menuitem', { name: /Favoritos/i }));
 
     expect(await screen.findByRole('heading', { name: 'Perfumes Favoritos' })).toBeTruthy();
     expect(window.location.search).toBe('?pagina=favoritos');
@@ -786,4 +793,277 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(screen.getByRole('button', { name: 'Limpar avaliações' }));
     expect(await screen.findByRole('heading', { name: 'Catálogo' })).toBeTruthy();
   }, 15_000);
+
+  it('prompts to sync unlinked localStorage on sign-up/sign-in, restores on new device, and exposes Admin Panel', async () => {
+    const user = userEvent.setup();
+
+    const cloudProfiles = new Map<string, UserAccountProfile>();
+    const accounts = new Map<string, { user: AuthUser; password: string }>([
+      [
+        'admin@wikiparfum.com',
+        {
+          user: {
+            uid: 'admin-1',
+            email: 'admin@wikiparfum.com',
+            displayName: 'Victor Admin',
+            isAdmin: true,
+          },
+          password: 'password123',
+        },
+      ],
+    ]);
+
+    let activeUser: AuthUser | null = null;
+    const listeners = new Set<(next: AuthUser | null) => void>();
+    const notify = () => {
+      for (const listener of listeners) {
+        listener(activeUser);
+      }
+    };
+
+    const mockAuthGateway: IAuthGateway = {
+      isConfigured: () => true,
+      subscribe(listener) {
+        listeners.add(listener);
+        return () => {
+          listeners.delete(listener);
+        };
+      },
+      async signInWithEmail(email, password) {
+        const entry = accounts.get(email.trim().toLowerCase());
+        if (!entry || entry.password !== password) {
+          throw new Error('E-mail ou senha incorretos.');
+        }
+        activeUser = entry.user;
+        notify();
+        return entry.user;
+      },
+      async signUpWithEmail(name, email, password) {
+        const normalized = email.trim().toLowerCase();
+        const created: AuthUser = {
+          uid: `user-${accounts.size + 1}`,
+          email: normalized,
+          displayName: name.trim(),
+          isAdmin: false,
+        };
+        accounts.set(normalized, { user: created, password });
+        activeUser = created;
+        notify();
+        return created;
+      },
+      async sendPasswordReset() {},
+      async updateDisplayName(name) {
+        if (!activeUser) throw new Error('Sem usuário');
+        activeUser = { ...activeUser, displayName: name.trim() };
+        accounts.set(activeUser.email, { user: activeUser, password: 'password123' });
+        notify();
+        return activeUser;
+      },
+      async signOut() {
+        activeUser = null;
+        notify();
+      },
+    };
+
+    const mockProfileRepo: IUserProfileRepository = {
+      async getProfile(uid) {
+        return cloudProfiles.get(uid) ?? null;
+      },
+      async saveProfile(profile) {
+        cloudProfiles.set(profile.uid, profile);
+      },
+      async listAllProfiles() {
+        return Array.from(cloudProfiles.values());
+      },
+    };
+
+    const baseDeps1 = createAppDependencies();
+    const deps1: AppDependencies = {
+      ...baseDeps1,
+      authGateway: mockAuthGateway,
+      userProfileRepository: mockProfileRepo,
+    };
+
+    // 1. Anonymous user creates unlinked local data (favorite, rating, quiz)
+    const firstRender = render(<App dependencies={deps1} />);
+    await screen.findByRole('heading', { name: 'Catálogo' });
+
+    const searchInput = screen.getByLabelText(
+      /Buscar por perfume, linha, marca, país, perfumista ou nota/i,
+    );
+    fireEvent.change(searchInput, { target: { value: 'Bleu de Chanel Eau de Parfum' } });
+    await user.click(
+      await screen.findByRole('button', { name: 'Adicionar Bleu de Chanel Eau de Parfum aos favoritos' }),
+    );
+    await user.click(
+      screen.getByRole('button', { name: 'Amei Bleu de Chanel Eau de Parfum' }),
+    );
+
+    // Complete quick quiz anonymously
+    await user.click(screen.getByRole('button', { name: 'Fazer Quiz Olfativo' }));
+    expect(
+      await screen.findByText(/Descubra sua matriz olfativa e os perfumes ideais/i, undefined, {
+        timeout: 4000,
+      }),
+    ).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: /Iniciar Quiz Olfativo \(18 perguntas\)/i }));
+    for (let i = 0; i < 18; i += 1) {
+      await user.click(screen.getByRole('radio', { name: 'Concordo' }));
+    }
+    await user.click(screen.getByRole('button', { name: 'Gerar Relatório Olfativo' }));
+    expect(await screen.findByText('Proporção dos 4 Arquétipos Olfativos')).toBeTruthy();
+
+    // 2. Create account -> local data must NOT be erased; prompt modal must appear
+    await user.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }));
+    await user.click(
+      within(screen.getByRole('menu', { name: 'Menu do perfil' })).getByRole('menuitem', {
+        name: /Entrar \/ Criar conta/i,
+      }),
+    );
+    const authDialog = await screen.findByRole('dialog', { name: /Entrar na sua conta/i });
+    await user.click(within(authDialog).getByRole('button', { name: 'Criar conta' }));
+    await user.type(within(authDialog).getByLabelText('Nome completo'), 'Marina Silva');
+    await user.type(within(authDialog).getByLabelText('E-mail'), 'marina@exemplo.com');
+    await user.type(within(authDialog).getByLabelText('Senha'), 'senha123');
+    await user.click(within(authDialog).getByRole('button', { name: 'Cadastrar e entrar' }));
+
+    const syncDialog = await screen.findByRole('dialog', {
+      name: /Deseja sincronizar com sua conta\?/i,
+    });
+    expect(within(syncDialog).getByText('1 perfume favorito')).toBeTruthy();
+    expect(within(syncDialog).getByText('1 avaliação de gosto')).toBeTruthy();
+    expect(within(syncDialog).getByText(/respostas e resultado do Quiz Olfativo/i)).toBeTruthy();
+
+    // Confirm sync with new account
+    await user.click(
+      within(syncDialog).getByRole('button', { name: 'Sim, sincronizar com minha conta' }),
+    );
+    await waitFor(() => {
+      expect(
+        screen.queryByRole('dialog', { name: /Deseja sincronizar com sua conta\?/i }),
+      ).toBeNull();
+    });
+
+    const savedCloud = Array.from(cloudProfiles.values()).find(
+      (p) => p.email === 'marina@exemplo.com',
+    );
+    expect(savedCloud).toBeTruthy();
+    expect(savedCloud!.displayName).toBe('Marina Silva');
+    expect(savedCloud!.favoriteIds).toContain('bleu-de-chanel-edp');
+    expect(savedCloud!.ratings['bleu-de-chanel-edp']).toBe('love');
+    expect(savedCloud!.quizResult?.answeredCount).toBe(18);
+    expect(Object.keys(savedCloud!.quizState?.answers ?? {}).length).toBe(18);
+
+    // 3. Simulate logging in on a fresh device (empty localStorage) -> restores cloud data!
+    firstRender.unmount();
+    activeUser = null;
+    window.localStorage.clear();
+    window.history.replaceState(null, '', '/');
+
+    const baseDeps2 = createAppDependencies();
+    const deps2: AppDependencies = {
+      ...baseDeps2,
+      authGateway: mockAuthGateway,
+      userProfileRepository: mockProfileRepo,
+    };
+
+    const secondRender = render(<App dependencies={deps2} />);
+    await screen.findByRole('heading', { name: 'Catálogo' });
+
+    await user.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }));
+    await user.click(
+      within(screen.getByRole('menu', { name: 'Menu do perfil' })).getByRole('menuitem', {
+        name: /Entrar \/ Criar conta/i,
+      }),
+    );
+    const loginDialog2 = await screen.findByRole('dialog', { name: /Entrar na sua conta/i });
+    await user.type(within(loginDialog2).getByLabelText('E-mail'), 'marina@exemplo.com');
+    await user.type(within(loginDialog2).getByLabelText('Senha'), 'senha123');
+    await user.click(within(loginDialog2).getByRole('button', { name: 'Entrar com e-mail' }));
+
+    // Restored favorites and ratings without showing sync prompt
+    expect(
+      screen.queryByRole('dialog', { name: /Deseja sincronizar com sua conta\?/i }),
+    ).toBeNull();
+
+    await user.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }));
+    await user.click(
+      within(screen.getByRole('menu', { name: 'Menu do perfil' })).getByRole('menuitem', {
+        name: /Favoritos/i,
+      }),
+    );
+    expect(await screen.findByRole('button', { name: 'Bleu de Chanel Eau de Parfum' })).toBeTruthy();
+
+    // Verify "Não, usar apenas dados da conta" branch when unlinked data exists on a clean browser
+    secondRender.unmount();
+    activeUser = null;
+    window.localStorage.clear();
+    window.history.replaceState(null, '', '/');
+    const deps3: AppDependencies = {
+      ...createAppDependencies(),
+      authGateway: mockAuthGateway,
+      userProfileRepository: mockProfileRepo,
+    };
+    const thirdRender = render(<App dependencies={deps3} />);
+    await screen.findByRole('heading', { name: 'Catálogo' });
+
+    const search3 = screen.getByLabelText(
+      /Buscar por perfume, linha, marca, país, perfumista ou nota/i,
+    );
+    fireEvent.change(search3, { target: { value: 'Malbec Tradicional' } });
+    await user.click(
+      await screen.findByRole('button', { name: 'Adicionar Malbec Tradicional aos favoritos' }),
+    );
+    await user.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }));
+    await user.click(
+      within(screen.getByRole('menu', { name: 'Menu do perfil' })).getByRole('menuitem', {
+        name: /Entrar \/ Criar conta/i,
+      }),
+    );
+    const loginDialog3 = await screen.findByRole('dialog', { name: /Entrar na sua conta/i });
+    await user.type(within(loginDialog3).getByLabelText('E-mail'), 'marina@exemplo.com');
+    await user.type(within(loginDialog3).getByLabelText('Senha'), 'senha123');
+    await user.click(within(loginDialog3).getByRole('button', { name: 'Entrar com e-mail' }));
+
+    const syncDialog3 = await screen.findByRole('dialog', {
+      name: /Deseja sincronizar com sua conta\?/i,
+    });
+    await user.click(
+      within(syncDialog3).getByRole('button', { name: 'Não, usar apenas dados da conta' }),
+    );
+    await waitFor(() => {
+      expect(
+        screen.queryByRole('dialog', { name: /Deseja sincronizar com sua conta\?/i }),
+      ).toBeNull();
+    });
+
+    // 4. Sign in as Admin and inspect Admin Panel (?pagina=admin)
+    thirdRender.unmount();
+    activeUser = null;
+    window.localStorage.clear();
+    window.history.replaceState(null, '', '/?pagina=admin');
+    const deps4: AppDependencies = {
+      ...createAppDependencies(),
+      authGateway: mockAuthGateway,
+      userProfileRepository: mockProfileRepo,
+    };
+    render(<App dependencies={deps4} />);
+
+    await user.click(await screen.findByRole('button', { name: 'Entrar como administrador' }));
+    const adminLoginDialog = await screen.findByRole('dialog', { name: /Entrar na sua conta/i });
+    await user.type(within(adminLoginDialog).getByLabelText('E-mail'), 'admin@wikiparfum.com');
+    await user.type(within(adminLoginDialog).getByLabelText('Senha'), 'password123');
+    await user.click(within(adminLoginDialog).getByRole('button', { name: 'Entrar com e-mail' }));
+
+    expect(
+      await screen.findByRole('heading', { name: 'Painel Administrativo de Usuários' }),
+    ).toBeTruthy();
+    expect(await screen.findByText('Marina Silva')).toBeTruthy();
+    expect(screen.getByText('marina@exemplo.com')).toBeTruthy();
+    expect(screen.getAllByText(/Bleu de Chanel Eau de Parfum \(Chanel\)/i).length).toBeGreaterThanOrEqual(2);
+    expect(screen.getByText(savedCloud!.quizResult!.compoundArchetype)).toBeTruthy();
+
+    await user.click(screen.getByRole('button', { name: /Ver respostas do quiz \(18\)/i }));
+    expect(screen.getAllByText('Concordo').length).toBe(18);
+  }, 20_000);
 });

@@ -66,6 +66,12 @@ export function resolveFirebaseWebConfig(
     return null;
   }
 
+  return resolveFirebaseAuthConfig(env);
+}
+
+export function resolveFirebaseAuthConfig(
+  env: Record<string, string | undefined>,
+): FirebaseWebConfig | null {
   const apiKey = readRequiredEnv(env, 'VITE_FIREBASE_API_KEY');
   const authDomain = readRequiredEnv(env, 'VITE_FIREBASE_AUTH_DOMAIN');
   const projectId = readRequiredEnv(env, 'VITE_FIREBASE_PROJECT_ID');

@@ -31,6 +31,12 @@ export class ManageRatingsUseCase {
     return { ratings: next, activeRating: rating };
   }
 
+  replace(ratings: PerfumeRatingsMap): PerfumeRatingsMap {
+    const next: Record<string, PerfumeRatingValue> = { ...ratings };
+    this.storage.save(next);
+    return next;
+  }
+
   clear(): PerfumeRatingsMap {
     this.storage.save({});
     return {};

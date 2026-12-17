@@ -1,10 +1,13 @@
 import type { AccordWeight } from '../../../domain/entities/Perfume';
+import type { QuizReport } from '../../../domain/entities/Quiz';
 import type { PerfumeRatingsMap, PerfumeRatingValue } from '../../../domain/entities/Rating';
-import { appDependencies } from '../../../infrastructure/di/container';
+import type { SavedQuizState } from '../../../domain/repositories/QuizStorage';
+import { appDependencies, type AppDependencies } from '../../../infrastructure/di/container';
 import { useOlfactoryQuiz } from '../../hooks/useOlfactoryQuiz';
 import { QuizView } from './QuizView';
 
 interface QuizPageProps {
+  readonly dependencies?: AppDependencies;
   readonly comparisonIds: readonly string[];
   readonly favoriteIds: readonly string[];
   readonly ratings: PerfumeRatingsMap;
@@ -13,9 +16,12 @@ interface QuizPageProps {
   readonly onToggleFavorite: (perfumeId: string) => void;
   readonly onRatePerfume: (perfumeId: string, rating: PerfumeRatingValue) => void;
   readonly onApplyAccordsToCatalog: (accords: readonly AccordWeight[]) => void;
+  readonly onQuizEvaluated?: (state: SavedQuizState, report: QuizReport) => void;
+  readonly onQuizCleared?: () => void;
 }
 
 export function QuizPage({
+  dependencies = appDependencies,
   comparisonIds,
   favoriteIds,
   ratings,
@@ -24,8 +30,10 @@ export function QuizPage({
   onToggleFavorite,
   onRatePerfume,
   onApplyAccordsToCatalog,
+  onQuizEvaluated,
+  onQuizCleared,
 }: QuizPageProps) {
-  const quiz = useOlfactoryQuiz(appDependencies);
+  const quiz = useOlfactoryQuiz(dependencies, { onQuizEvaluated, onQuizCleared });
 
   return (
     <QuizView

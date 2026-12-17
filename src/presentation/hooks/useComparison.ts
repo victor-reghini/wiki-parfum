@@ -18,6 +18,16 @@ export function useComparison(dependencies: AppDependencies) {
     [dependencies.manageComparison],
   );
 
+  const replaceComparison = useCallback(
+    (ids: readonly string[]) => {
+      const next = dependencies.manageComparison.replace(ids);
+      comparisonIdsRef.current = next;
+      setComparisonIds(next);
+      return next;
+    },
+    [dependencies.manageComparison],
+  );
+
   const clearComparison = useCallback(() => {
     const cleared = dependencies.manageComparison.clear();
     comparisonIdsRef.current = cleared;
@@ -27,6 +37,7 @@ export function useComparison(dependencies: AppDependencies) {
   return {
     comparisonIds,
     togglePerfume,
+    replaceComparison,
     clearComparison,
   };
 }

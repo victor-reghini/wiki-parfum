@@ -1,6 +1,184 @@
 rules_version = '2';
+
 service cloud.firestore {
   match /databases/{database}/documents {
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: perfumes
+    // Document ID: {perfumeId} (slug string)
+    // Access: Public read-only catalog (managed exclusively via Admin SDK)
+    //
+    // Collection: metadata
+    // Document ID: {docId} (e.g., 'catalog')
+    // Access: Public read-only catalog metadata (managed exclusively via Admin SDK)
+    //
+    // Collection: admins
+    // Document ID: {adminUid} (Firebase Auth UID)
+    // Access: Owner can check existence of own admin marker (`get`);
+    //         `list` and all client writes are denied (managed via Admin SDK)
+    //
+    // Collection: users
+    // Document ID: {userId} (Firebase Auth UID)
+    // Fields:
+    //   - uid: string (required, must equal {userId}, immutable)
+    //   - displayName: string (required, <= 120 chars)
+    //   - email: string (required, <= 254 chars)
+    //   - favoriteIds: list<string> (required, <= 1000 items)
+    //   - comparisonIds: list<string> (required, <= 3 items)
+    //   - ratings: map<string, string> (required, <= 2000 entries)
+    //   - quizState: map | null (optional/nullable; mode in ['quick', 'full'], answers <= 100, preferences map)
+    //   - quizResult: map | null (optional/nullable; summary fields with strict keys and size limits)
+    //   - createdAt: string (required, <= 64 chars, immutable once set)
+    //   - updatedAt: string (required, <= 64 chars)
+    //
+    // ===============================================================
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isAuthenticatedOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() && (
+        ('admin' in request.auth.token && request.auth.token.admin == true) ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function uidUnchanged(userId) {
+      return !('uid' in request.resource.data) || request.resource.data.uid == userId;
+    }
+
+    function uidNotModified() {
+      return !('uid' in request.resource.data) || request.resource.data.uid == resource.data.uid;
+    }
+
+    function hasRequiredFields(data, fields) {
+      return data.keys().hasAll(fields);
+    }
+
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+
+    function isValidQuizState(quizState) {
+      return quizState is map &&
+        hasOnlyAllowedFields(quizState, ['mode', 'answers', 'preferences']) &&
+        hasRequiredFields(quizState, ['mode', 'answers', 'preferences']) &&
+        quizState.mode is string &&
+        quizState.mode in ['quick', 'full'] &&
+        quizState.answers is map &&
+        quizState.answers.size() <= 100 &&
+        quizState.preferences is map &&
+        hasOnlyAllowedFields(quizState.preferences, ['wearAudience', 'attractAudience', 'restrictions']) &&
+        hasRequiredFields(quizState.preferences, ['wearAudience', 'attractAudience', 'restrictions']) &&
+        quizState.preferences.wearAudience is string &&
+        quizState.preferences.wearAudience.size() <= 32 &&
+        quizState.preferences.attractAudience is string &&
+        quizState.preferences.attractAudience.size() <= 32 &&
+        quizState.preferences.restrictions is list &&
+        quizState.preferences.restrictions.size() <= 20;
+    }
+
+    function isValidQuizResult(quizResult) {
+      return quizResult is map &&
+        hasOnlyAllowedFields(quizResult, [
+          'mode',
+          'answeredCount',
+          'compoundArchetype',
+          'archetypeSummary',
+          'preferredAccords',
+          'restrictionSummaries',
+          'updatedAt'
+        ]) &&
+        hasRequiredFields(quizResult, [
+          'mode',
+          'answeredCount',
+          'compoundArchetype',
+          'archetypeSummary',
+          'preferredAccords',
+          'restrictionSummaries',
+          'updatedAt'
+        ]) &&
+        quizResult.mode is string &&
+        quizResult.mode in ['quick', 'full'] &&
+        quizResult.answeredCount is number &&
+        quizResult.answeredCount >= 0 &&
+        quizResult.answeredCount <= 1000 &&
+        quizResult.compoundArchetype is string &&
+        quizResult.compoundArchetype.size() <= 160 &&
+        quizResult.archetypeSummary is string &&
+        quizResult.archetypeSummary.size() <= 1000 &&
+        quizResult.preferredAccords is list &&
+        quizResult.preferredAccords.size() <= 50 &&
+        quizResult.restrictionSummaries is list &&
+        quizResult.restrictionSummaries.size() <= 50 &&
+        quizResult.updatedAt is string &&
+        quizResult.updatedAt.size() <= 64;
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data is map &&
+        hasOnlyAllowedFields(data, [
+          'uid',
+          'displayName',
+          'email',
+          'favoriteIds',
+          'comparisonIds',
+          'ratings',
+          'quizState',
+          'quizResult',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        hasRequiredFields(data, [
+          'uid',
+          'displayName',
+          'email',
+          'favoriteIds',
+          'comparisonIds',
+          'ratings',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.uid is string &&
+        data.uid == userId &&
+        data.uid.size() <= 128 &&
+        data.displayName is string &&
+        data.displayName.size() <= 120 &&
+        data.email is string &&
+        data.email.size() <= 254 &&
+        data.favoriteIds is list &&
+        data.favoriteIds.size() <= 1000 &&
+        data.comparisonIds is list &&
+        data.comparisonIds.size() <= 3 &&
+        data.ratings is map &&
+        data.ratings.size() <= 2000 &&
+        (!('quizState' in data) || data.quizState == null || isValidQuizState(data.quizState)) &&
+        (!('quizResult' in data) || data.quizResult == null || isValidQuizResult(data.quizResult)) &&
+        data.createdAt is string &&
+        data.createdAt.size() <= 64 &&
+        data.updatedAt is string &&
+        data.updatedAt.size() <= 64;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
     match /perfumes/{perfumeId} {
       allow read: if true;
       allow write: if false;
@@ -9,6 +187,29 @@ service cloud.firestore {
     match /metadata/{docId} {
       allow read: if true;
       allow write: if false;
+    }
+
+    match /admins/{adminUid} {
+      allow get: if isAuthenticated() && request.auth.uid == adminUid;
+      allow list, write: if false;
+    }
+
+    match /users/{userId} {
+      allow get: if isAuthenticated() && (request.auth.uid == userId || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isAuthenticatedOwner(userId) &&
+        uidUnchanged(userId) &&
+        isValidUserProfile(request.resource.data, userId);
+      allow update: if isAuthenticatedOwner(userId) &&
+        uidNotModified() &&
+        isValidUserProfile(request.resource.data, userId) &&
+        (!('createdAt' in resource.data) || request.resource.data.createdAt == resource.data.createdAt);
+      allow delete: if isAuthenticatedOwner(userId);
+    }
+
+    // Default deny catch-all for any unmatched paths or subcollections
+    match /{document=**} {
+      allow read, write: if false;
     }
   }
 }

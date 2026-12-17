@@ -8,9 +8,12 @@ import {
   useRef,
   useState,
 } from 'react';
+import { buildQuizResultSummary } from './application/useCases/SyncUserDataUseCase';
 import type { AccordWeight, Perfume, PerfumeCategory } from './domain/entities/Perfume';
+import type { QuizReport } from './domain/entities/Quiz';
 import type { PerfumeRatingValue } from './domain/entities/Rating';
-import { appDependencies } from './infrastructure/di/container';
+import type { SavedQuizState } from './domain/repositories/QuizStorage';
+import { appDependencies, type AppDependencies } from './infrastructure/di/container';
 import {
   parseRouteFromSearch,
   pushBrowserRoute,
@@ -22,10 +25,35 @@ import { useComparison } from './presentation/hooks/useComparison';
 import { useFavorites } from './presentation/hooks/useFavorites';
 import { usePerfumeCatalog } from './presentation/hooks/usePerfumeCatalog';
 import { usePerfumeRatings } from './presentation/hooks/usePerfumeRatings';
+import { useUserAccount } from './presentation/hooks/useUserAccount';
 
 const ComparisonModal = lazy(() =>
   import('./presentation/components/compare/ComparisonModal').then((module) => ({
     default: module.ComparisonModal,
+  })),
+);
+
+const AuthModal = lazy(() =>
+  import('./presentation/components/auth/AuthModal').then((module) => ({
+    default: module.AuthModal,
+  })),
+);
+
+const SyncLocalDataModal = lazy(() =>
+  import('./presentation/components/auth/SyncLocalDataModal').then((module) => ({
+    default: module.SyncLocalDataModal,
+  })),
+);
+
+const AccountModal = lazy(() =>
+  import('./presentation/components/auth/AccountModal').then((module) => ({
+    default: module.AccountModal,
+  })),
+);
+
+const AdminPanelView = lazy(() =>
+  import('./presentation/components/admin/AdminPanelView').then((module) => ({
+    default: module.AdminPanelView,
   })),
 );
 
@@ -53,11 +81,15 @@ const GuidePage = lazy(() =>
   })),
 );
 
-export function App() {
-  const perfumeRatings = usePerfumeRatings(appDependencies);
-  const catalog = usePerfumeCatalog(appDependencies, perfumeRatings.ratings);
-  const comparison = useComparison(appDependencies);
-  const favorites = useFavorites(appDependencies);
+interface AppProps {
+  readonly dependencies?: AppDependencies;
+}
+
+export function App({ dependencies = appDependencies }: AppProps = {}) {
+  const perfumeRatings = usePerfumeRatings(dependencies);
+  const catalog = usePerfumeCatalog(dependencies, perfumeRatings.ratings);
+  const comparison = useComparison(dependencies);
+  const favorites = useFavorites(dependencies);
 
   const initialRouteRef = useRef(
     parseRouteFromSearch(typeof window !== 'undefined' ? window.location.search : ''),
@@ -70,6 +102,8 @@ export function App() {
   );
   const [hydratedPerfumes, setHydratedPerfumes] = useState<Readonly<Record<string, Perfume>>>({});
   const [isComparisonOpen, setIsComparisonOpen] = useState(false);
+  const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
+  const [isAccountModalOpen, setIsAccountModalOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const toastTimerRef = useRef<number | null>(null);
   const didApplyInitialFiltersRef = useRef(false);
@@ -84,6 +118,14 @@ export function App() {
       setToastMessage(null);
     }, 2800);
   }, []);
+
+  const account = useUserAccount({
+    dependencies,
+    replaceFavorites: favorites.replaceFavorites,
+    replaceComparison: comparison.replaceComparison,
+    replaceRatings: perfumeRatings.replaceRatings,
+    onToast: showToast,
+  });
 
   useEffect(() => {
     return () => {
@@ -216,34 +258,39 @@ export function App() {
     (perfumeId: string) => {
       const result = comparison.togglePerfume(perfumeId);
       if (result === 'added') {
+        account.scheduleCloudSync();
         showToast('Perfume adicionado à mesa comparadora.');
       } else if (result === 'removed') {
+        account.scheduleCloudSync();
         showToast('Perfume removido da mesa comparadora.');
       } else {
         showToast('Limite de 3 fragrâncias no comparador atingido. Remova uma para trocar.');
       }
     },
-    [comparison, showToast],
+    [account, comparison, showToast],
   );
 
   const handleToggleFavorite = useCallback(
     (perfumeId: string) => {
       const status = favorites.toggleFavorite(perfumeId);
+      account.scheduleCloudSync();
       showToast(
         status === 'added' ? 'Perfume salvo nos favoritos.' : 'Perfume removido dos favoritos.',
       );
     },
-    [favorites, showToast],
+    [account, favorites, showToast],
   );
 
   const handleClearFavorites = useCallback(() => {
     favorites.clearFavorites();
+    account.scheduleCloudSync();
     showToast('Lista de favoritos limpa.');
-  }, [favorites, showToast]);
+  }, [account, favorites, showToast]);
 
   const handleRatePerfume = useCallback(
     (perfumeId: string, rating: PerfumeRatingValue) => {
       const next = perfumeRatings.ratePerfume(perfumeId, rating);
+      account.scheduleCloudSync();
       if (next === 'love') {
         showToast('Marcado como Amei! Usaremos isso nas suas recomendações.');
       } else if (next === 'like') {
@@ -254,7 +301,7 @@ export function App() {
         showToast('Avaliação removida.');
       }
     },
-    [perfumeRatings, showToast],
+    [account, perfumeRatings, showToast],
   );
 
   const handleToggleRecommendationFilter = useCallback(() => {
@@ -275,8 +322,23 @@ export function App() {
 
   const handleClearRatings = useCallback(() => {
     perfumeRatings.clearRatings();
+    account.scheduleCloudSync();
     showToast('Todas as avaliações foram limpas.');
-  }, [perfumeRatings, showToast]);
+  }, [account, perfumeRatings, showToast]);
+
+  const handleQuizEvaluated = useCallback(
+    (quizState: SavedQuizState, report: QuizReport) => {
+      const quizResult = buildQuizResultSummary(report);
+      dependencies.localSyncMetadata.saveQuizResultSummary(quizResult);
+      account.scheduleCloudSync({ quizState, quizResult });
+    },
+    [account, dependencies.localSyncMetadata],
+  );
+
+  const handleQuizCleared = useCallback(() => {
+    dependencies.localSyncMetadata.saveQuizResultSummary(null);
+    account.scheduleCloudSync({ quizState: null, quizResult: null });
+  }, [account, dependencies.localSyncMetadata]);
 
   const handleSearchByAccords = useCallback(
     (perfume: Perfume) => {
@@ -347,7 +409,7 @@ export function App() {
       }
       if (!selectedPerfume || selectedPerfume.isDetailHydrated === false) {
         let cancelled = false;
-        void appDependencies.getCatalog.findById(selectedPerfumeId).then((loaded) => {
+        void dependencies.getCatalog.findById(selectedPerfumeId).then((loaded) => {
           if (!cancelled && loaded) {
             setHydratedPerfumes((prev) => ({ ...prev, [loaded.id]: loaded }));
           }
@@ -357,6 +419,8 @@ export function App() {
         };
       }
     } else if (currentPage === 'quiz' && !catalog.isCatalogComplete) {
+      void catalog.ensureFullCatalog();
+    } else if (currentPage === 'admin' && !catalog.isCatalogComplete) {
       void catalog.ensureFullCatalog();
     } else if (
       currentPage === 'favorites' &&
@@ -369,6 +433,7 @@ export function App() {
   }, [
     catalog,
     currentPage,
+    dependencies.getCatalog,
     favoritePerfumes.length,
     favorites.favoriteIds.length,
     selectedPerfume,
@@ -391,6 +456,8 @@ export function App() {
       document.title = 'Quiz Olfativo | Wiki Parfum';
     } else if (currentPage === 'guide') {
       document.title = 'Guia da Perfumaria | Wiki Parfum';
+    } else if (currentPage === 'admin') {
+      document.title = 'Painel Administrativo | Wiki Parfum';
     } else {
       document.title = 'Wiki Parfum - Enciclopédia e Curadoria de Perfumes';
     }
@@ -420,6 +487,15 @@ export function App() {
     pushBrowserRoute({ page: 'catalog' });
   }, [catalog]);
   const handleExploreCatalog = useCallback(() => navigateTo('catalog'), [navigateTo]);
+  const handleOpenAuth = useCallback(() => setIsAuthModalOpen(true), []);
+  const handleCloseAuth = useCallback(() => setIsAuthModalOpen(false), []);
+  const handleOpenAccount = useCallback(() => setIsAccountModalOpen(true), []);
+  const handleCloseAccount = useCallback(() => setIsAccountModalOpen(false), []);
+  const handleOpenAdmin = useCallback(() => navigateTo('admin'), [navigateTo]);
+  const loadAllAdminProfiles = useCallback(
+    () => dependencies.userProfileRepository.listAllProfiles(),
+    [dependencies.userProfileRepository],
+  );
 
   return (
     <AppShell
@@ -427,7 +503,13 @@ export function App() {
       onNavigate={navigateTo}
       comparisonCount={comparedPerfumes.length}
       favoritesCount={favorites.favoriteIds.length}
+      currentUser={account.user}
+      isSyncingAccount={account.isSyncing}
+      hasPendingLocalSync={Boolean(account.pendingLocalSync && account.hasDismissedPendingSync)}
       onOpenComparison={handleOpenComparison}
+      onOpenAuth={handleOpenAuth}
+      onOpenAccount={handleOpenAccount}
+      onSignOut={account.signOut}
       toastMessage={toastMessage}
     >
       {currentPage === 'catalog' && (
@@ -514,6 +596,8 @@ export function App() {
       {currentPage === 'quiz' && (
         <Suspense fallback={<LoadingState message="Carregando Quiz Olfativo..." />}>
           <QuizPage
+            key={account.quizSyncVersion}
+            dependencies={dependencies}
             comparisonIds={comparison.comparisonIds}
             favoriteIds={favorites.favoriteIds}
             ratings={perfumeRatings.ratings}
@@ -522,6 +606,8 @@ export function App() {
             onToggleFavorite={handleToggleFavorite}
             onRatePerfume={handleRatePerfume}
             onApplyAccordsToCatalog={handleApplyQuizAccords}
+            onQuizEvaluated={handleQuizEvaluated}
+            onQuizCleared={handleQuizCleared}
           />
         </Suspense>
       )}
@@ -558,6 +644,19 @@ export function App() {
         </Suspense>
       )}
 
+      {currentPage === 'admin' && (
+        <Suspense fallback={<LoadingState message="Carregando Painel Administrativo..." />}>
+          <AdminPanelView
+            currentUser={account.user}
+            allPerfumes={catalog.perfumes}
+            isLoadingCatalog={catalog.isLoadingFull || catalog.status === 'loading'}
+            loadAllProfiles={loadAllAdminProfiles}
+            onOpenAuth={handleOpenAuth}
+            onOpenDetail={openPerfumeDetail}
+          />
+        </Suspense>
+      )}
+
       {isComparisonOpen && (
         <Suspense fallback={null}>
           <ComparisonModal
@@ -567,9 +666,52 @@ export function App() {
             onRemove={handleToggleCompare}
             onClear={() => {
               comparison.clearComparison();
+              account.scheduleCloudSync();
               showToast('Mesa comparadora esvaziada.');
             }}
             onOpenDetail={openPerfumeDetail}
+          />
+        </Suspense>
+      )}
+
+      {isAuthModalOpen && (
+        <Suspense fallback={null}>
+          <AuthModal
+            isOpen={isAuthModalOpen}
+            authGateway={dependencies.authGateway}
+            onClose={handleCloseAuth}
+            onSuccess={showToast}
+          />
+        </Suspense>
+      )}
+
+      {account.pendingLocalSync && !account.hasDismissedPendingSync && (
+        <Suspense fallback={null}>
+          <SyncLocalDataModal
+            isOpen={true}
+            pendingSync={account.pendingLocalSync}
+            onConfirmSync={account.confirmSyncLocalToAccount}
+            onDeclineUseCloud={account.declineSyncUseAccountData}
+            onDismiss={account.dismissPendingSync}
+          />
+        </Suspense>
+      )}
+
+      {isAccountModalOpen && (
+        <Suspense fallback={null}>
+          <AccountModal
+            isOpen={isAccountModalOpen}
+            user={account.user}
+            favoritesCount={favorites.favoriteIds.length}
+            ratingsCount={perfumeRatings.ratingStats.totalCount}
+            hasQuiz={account.hasSavedQuiz}
+            isSyncing={account.isSyncing}
+            hasPendingSync={Boolean(account.pendingLocalSync && account.hasDismissedPendingSync)}
+            onClose={handleCloseAccount}
+            onUpdateDisplayName={account.updateDisplayName}
+            onReopenPendingSync={account.reopenPendingSync}
+            onOpenAdmin={handleOpenAdmin}
+            onSignOut={account.signOut}
           />
         </Suspense>
       )}

@@ -12,7 +12,8 @@
     "catalog:sync-similares": "tsx scripts/sync-catalog-similares.ts",
     "catalog:dedupe": "tsx scripts/deduplicate-catalog.ts",
     "firebase:migrate": "tsx scripts/migrate-to-firebase.ts",
-    "firebase:migrate:dry": "tsx scripts/migrate-to-firebase.ts --dry-run"
+    "firebase:migrate:dry": "tsx scripts/migrate-to-firebase.ts --dry-run",
+    "firebase:set-admin": "tsx scripts/set-admin.ts"
   },
   "dependencies": {
     "firebase": "^13.5.0",

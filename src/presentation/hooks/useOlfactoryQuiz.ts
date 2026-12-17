@@ -8,6 +8,7 @@ import type {
   QuizPreferences,
   QuizReport,
 } from '../../domain/entities/Quiz';
+import type { SavedQuizState } from '../../domain/repositories/QuizStorage';
 import { DefaultOlfactoryQuizEngine } from '../../domain/services/OlfactoryQuizEngine';
 import { NOTABLE_FIGURES } from '../../infrastructure/data/notableFigures';
 import { QUIZ_QUESTIONS } from '../../infrastructure/data/quizQuestions';
@@ -16,13 +17,21 @@ import { LocalQuizStorage } from '../../infrastructure/storage/LocalQuizStorage'
 
 export type QuizStage = 'intro' | 'questions' | 'report';
 
+interface UseOlfactoryQuizCallbacks {
+  readonly onQuizEvaluated?: (state: SavedQuizState, report: QuizReport) => void;
+  readonly onQuizCleared?: () => void;
+}
+
 const DEFAULT_PREFERENCES: QuizPreferences = {
   wearAudience: 'todos',
   attractAudience: 'todos',
   restrictions: [],
 };
 
-export function useOlfactoryQuiz(dependencies: AppDependencies) {
+export function useOlfactoryQuiz(
+  dependencies: AppDependencies,
+  callbacks?: UseOlfactoryQuizCallbacks,
+) {
   const evaluateQuiz = useMemo(() => {
     const quizEngine = new DefaultOlfactoryQuizEngine(dependencies.compatibilityScorer);
     const quizStorage = new LocalQuizStorage();
@@ -145,10 +154,11 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
       });
       setReport(evaluated);
       setStage('report');
+      callbacks?.onQuizEvaluated?.({ mode, answers, preferences }, evaluated);
     } finally {
       setIsSubmitting(false);
     }
-  }, [answers, evaluateQuiz, mode, preferences]);
+  }, [answers, callbacks, evaluateQuiz, mode, preferences]);
 
   const openSavedReport = useCallback(async () => {
     hasUserNavigatedRef.current = true;
@@ -177,7 +187,8 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
     setPreferences(DEFAULT_PREFERENCES);
     setCurrentIndex(0);
     setStage('intro');
-  }, [evaluateQuiz]);
+    callbacks?.onQuizCleared?.();
+  }, [callbacks, evaluateQuiz]);
 
   const answeredCount = useMemo(
     () => activeQuestions.filter((q) => answers[q.id] !== undefined).length,

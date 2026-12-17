@@ -26,6 +26,16 @@ export function usePerfumeRatings(dependencies: AppDependencies) {
     [dependencies.manageRatings],
   );
 
+  const replaceRatings = useCallback(
+    (nextRatings: PerfumeRatingsMap) => {
+      const replaced = dependencies.manageRatings.replace(nextRatings);
+      ratingsRef.current = replaced;
+      setRatings(replaced);
+      return replaced;
+    },
+    [dependencies.manageRatings],
+  );
+
   const clearRatings = useCallback(() => {
     const cleared = dependencies.manageRatings.clear();
     ratingsRef.current = cleared;
@@ -55,6 +65,7 @@ export function usePerfumeRatings(dependencies: AppDependencies) {
     ratings,
     ratingStats,
     ratePerfume,
+    replaceRatings,
     clearRatings,
   };
 }

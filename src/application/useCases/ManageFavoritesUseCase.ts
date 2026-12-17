@@ -26,6 +26,12 @@ export class ManageFavoritesUseCase {
     return { ids: next, status: 'added' };
   }
 
+  replace(ids: readonly string[]): readonly string[] {
+    const next = Array.from(new Set(ids));
+    this.storage.saveIds(next);
+    return next;
+  }
+
   clear(): readonly string[] {
     this.storage.saveIds([]);
     return [];
