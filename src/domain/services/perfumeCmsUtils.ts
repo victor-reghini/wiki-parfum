@@ -5,7 +5,9 @@ import type {
   Perfume,
   PerfumeCategory,
   PerfumeOrigin,
+  PerfumePurchaseLink,
 } from '../entities/Perfume';
+import { sanitizePurchaseLinks } from './purchaseLinkResolver';
 
 export interface PerfumeCmsDraft {
   readonly id: string;
@@ -31,6 +33,7 @@ export interface PerfumeCmsDraft {
   readonly topoNotes: string;
   readonly coracaoNotes: string;
   readonly fundoNotes: string;
+  readonly purchaseLinks: readonly PerfumePurchaseLink[];
 }
 
 export const CONCENTRATION_LABELS: Record<ConcentrationType, { full: string; short: string }> = {
@@ -94,6 +97,7 @@ export function createDraftFromPerfume(perfume?: Perfume | null): PerfumeCmsDraf
       topoNotes: '',
       coracaoNotes: '',
       fundoNotes: '',
+      purchaseLinks: [],
     };
   }
 
@@ -121,6 +125,7 @@ export function createDraftFromPerfume(perfume?: Perfume | null): PerfumeCmsDraf
     topoNotes: perfume.pyramid.topo.join(', '),
     coracaoNotes: perfume.pyramid.coracao.join(', '),
     fundoNotes: perfume.pyramid.fundo.join(', '),
+    purchaseLinks: [...(perfume.buyingGuide.purchaseLinks ?? [])],
   };
 }
 
@@ -154,6 +159,7 @@ export function buildPerfumeFromCmsDraft(
   const imageUrl = draft.imageUrl.trim() || existingPerfume?.imageUrl || `/images/perfumes/${id}.png`;
   const occasions = draft.occasions.length > 0 ? [...draft.occasions] : ['Dia'];
   const priceRange = draft.priceRange.trim() || 'Sob consulta (ref. BR)';
+  const sanitizedPurchaseLinks = sanitizePurchaseLinks(draft.purchaseLinks);
 
   return {
     id,
@@ -211,6 +217,7 @@ export function buildPerfumeFromCmsDraft(
       },
       similares: existingPerfume?.buyingGuide.similares ?? [],
       inspirados: existingPerfume?.buyingGuide.inspirados ?? [],
+      ...(sanitizedPurchaseLinks.length > 0 ? { purchaseLinks: sanitizedPurchaseLinks } : {}),
     },
   };
 }

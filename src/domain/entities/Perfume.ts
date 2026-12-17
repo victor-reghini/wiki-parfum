@@ -65,10 +65,19 @@ export interface AlternativeRecommendation {
   readonly linkedPerfumeId?: string;
 }
 
+export type PurchaseLinkType = 'amazon_affiliate' | 'official_store' | 'retailer';
+
+export interface PerfumePurchaseLink {
+  readonly url: string;
+  readonly label: string;
+  readonly type: PurchaseLinkType;
+}
+
 export interface BuyingGuide {
   readonly original: OriginalPurchaseOption;
   readonly similares: readonly AlternativeRecommendation[];
   readonly inspirados: readonly AlternativeRecommendation[];
+  readonly purchaseLinks?: readonly PerfumePurchaseLink[];
 }
 
 export interface Perfume {

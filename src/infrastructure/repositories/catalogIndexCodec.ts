@@ -7,6 +7,8 @@ import type {
   Perfume,
   PerfumeCategory,
   PerfumeOrigin,
+  PerfumePurchaseLink,
+  PurchaseLinkType,
 } from '../../domain/entities/Perfume';
 import { extractCatalogNotes, type NoteOption } from '../../domain/services/noteFilterUtils';
 import { resolvePerfumeOwnPriceRange } from '../../domain/services/perfumePriceUtils';
@@ -33,6 +35,17 @@ const AUDIENCES_ENUM: readonly AudienceProfile[] = [
   'Compartilhável',
 ];
 const GLASS_STYLES_ENUM: readonly BottleGlassStyle[] = ['clear', 'tinted', 'smoked', 'opaque'];
+const PURCHASE_LINK_TYPES_ENUM: readonly PurchaseLinkType[] = [
+  'amazon_affiliate',
+  'official_store',
+  'retailer',
+];
+
+export type CompactPurchaseLinkTuple = readonly [
+  typeIdx: number,
+  label: string,
+  url: string,
+];
 
 export interface CatalogBootstrapPayload {
   readonly format: 'bootstrap-v1';
@@ -74,6 +87,7 @@ export type CompactPerfumeTuple = readonly [
   accords: readonly (readonly [number, number])[],
   pyramid: readonly [readonly number[], readonly number[], readonly number[]],
   ownPriceRangeIdx: number,
+  purchaseLinks?: readonly CompactPurchaseLinkTuple[],
 ];
 
 export interface CompactCatalogIndexV1 {
@@ -267,50 +281,108 @@ export function encodeCompactCatalogIndex(
     const audienceIdx = Math.max(0, AUDIENCES_ENUM.indexOf(perfume.audience));
     const glassIdx = Math.max(0, GLASS_STYLES_ENUM.indexOf(perfume.bottleGlassStyle));
 
-    return [
-      perfume.id,
-      perfume.name,
-      intern(perfume.brand),
-      perfume.line && perfume.line.trim().length > 0 ? intern(perfume.line) : -1,
-      perfume.isPartialSheet ? 1 : 0,
-      imageFlag,
-      categoryIdx,
-      originIdx,
-      intern(perfume.country),
-      concentrationTypeIdx,
-      intern(perfume.volumeOptions),
-      audienceIdx,
-      intern(perfume.olfactoryFamily),
-      intern(perfume.perfumer),
-      perfume.year ?? null,
-      intern(perfume.concentration),
-      intern(perfume.concentrationShort),
-      intern(perfume.longevityHours),
-      intern(perfume.projection),
-      glassIdx,
-      intern(perfume.bottleLiquidHex),
-      intern(perfume.bottleAccentHex),
-      perfume.summary,
-      perfume.occasions.map((occ) => intern(occ)),
-      [
-        perfume.climateStats.inverno,
-        perfume.climateStats.primavera,
-        perfume.climateStats.verao,
-        perfume.climateStats.outono,
-        perfume.climateStats.dia,
-        perfume.climateStats.noite,
-      ],
-      perfume.accords.map((accord) => [
-        accordIndexMap.get(accord.name) ?? 0,
-        accord.pct,
-      ]),
-      [
-        perfume.pyramid.topo.map((n) => intern(n)),
-        perfume.pyramid.coracao.map((n) => intern(n)),
-        perfume.pyramid.fundo.map((n) => intern(n)),
-      ],
-      intern(resolvePerfumeOwnPriceRange(perfume)),
-    ];
+    const customPurchaseLinks = perfume.buyingGuide.purchaseLinks;
+    const encodedPurchaseLinks: CompactPurchaseLinkTuple[] | undefined =
+      customPurchaseLinks && customPurchaseLinks.length > 0
+        ? customPurchaseLinks.map((link) => [
+            Math.max(0, PURCHASE_LINK_TYPES_ENUM.indexOf(link.type)),
+            link.label,
+            link.url,
+          ])
+        : undefined;
+
+    const baseTuple: CompactPerfumeTuple = encodedPurchaseLinks
+      ? [
+          perfume.id,
+          perfume.name,
+          intern(perfume.brand),
+          perfume.line && perfume.line.trim().length > 0 ? intern(perfume.line) : -1,
+          perfume.isPartialSheet ? 1 : 0,
+          imageFlag,
+          categoryIdx,
+          originIdx,
+          intern(perfume.country),
+          concentrationTypeIdx,
+          intern(perfume.volumeOptions),
+          audienceIdx,
+          intern(perfume.olfactoryFamily),
+          intern(perfume.perfumer),
+          perfume.year ?? null,
+          intern(perfume.concentration),
+          intern(perfume.concentrationShort),
+          intern(perfume.longevityHours),
+          intern(perfume.projection),
+          glassIdx,
+          intern(perfume.bottleLiquidHex),
+          intern(perfume.bottleAccentHex),
+          perfume.summary,
+          perfume.occasions.map((occ) => intern(occ)),
+          [
+            perfume.climateStats.inverno,
+            perfume.climateStats.primavera,
+            perfume.climateStats.verao,
+            perfume.climateStats.outono,
+            perfume.climateStats.dia,
+            perfume.climateStats.noite,
+          ],
+          perfume.accords.map((accord) => [
+            accordIndexMap.get(accord.name) ?? 0,
+            accord.pct,
+          ]),
+          [
+            perfume.pyramid.topo.map((n) => intern(n)),
+            perfume.pyramid.coracao.map((n) => intern(n)),
+            perfume.pyramid.fundo.map((n) => intern(n)),
+          ],
+          intern(resolvePerfumeOwnPriceRange(perfume)),
+          encodedPurchaseLinks,
+        ]
+      : [
+          perfume.id,
+          perfume.name,
+          intern(perfume.brand),
+          perfume.line && perfume.line.trim().length > 0 ? intern(perfume.line) : -1,
+          perfume.isPartialSheet ? 1 : 0,
+          imageFlag,
+          categoryIdx,
+          originIdx,
+          intern(perfume.country),
+          concentrationTypeIdx,
+          intern(perfume.volumeOptions),
+          audienceIdx,
+          intern(perfume.olfactoryFamily),
+          intern(perfume.perfumer),
+          perfume.year ?? null,
+          intern(perfume.concentration),
+          intern(perfume.concentrationShort),
+          intern(perfume.longevityHours),
+          intern(perfume.projection),
+          glassIdx,
+          intern(perfume.bottleLiquidHex),
+          intern(perfume.bottleAccentHex),
+          perfume.summary,
+          perfume.occasions.map((occ) => intern(occ)),
+          [
+            perfume.climateStats.inverno,
+            perfume.climateStats.primavera,
+            perfume.climateStats.verao,
+            perfume.climateStats.outono,
+            perfume.climateStats.dia,
+            perfume.climateStats.noite,
+          ],
+          perfume.accords.map((accord) => [
+            accordIndexMap.get(accord.name) ?? 0,
+            accord.pct,
+          ]),
+          [
+            perfume.pyramid.topo.map((n) => intern(n)),
+            perfume.pyramid.coracao.map((n) => intern(n)),
+            perfume.pyramid.fundo.map((n) => intern(n)),
+          ],
+          intern(resolvePerfumeOwnPriceRange(perfume)),
+        ];
+
+    return baseTuple;
   });
 
   return {
@@ -385,6 +457,15 @@ export function decodeCompactCatalogIndex(
 
     const pyramidRaw = t[26];
     const ownPriceRange = str(t[27]);
+    const rawPurchaseLinks = t[28];
+    const purchaseLinks: PerfumePurchaseLink[] | undefined =
+      Array.isArray(rawPurchaseLinks) && rawPurchaseLinks.length > 0
+        ? rawPurchaseLinks.map(([typeIdx, label, url]) => ({
+            type: PURCHASE_LINK_TYPES_ENUM[typeIdx] ?? 'official_store',
+            label,
+            url,
+          }))
+        : undefined;
 
     perfumes[i] = {
       id,
@@ -439,6 +520,7 @@ export function decodeCompactCatalogIndex(
         },
         similares: [],
         inspirados: [],
+        ...(purchaseLinks ? { purchaseLinks } : {}),
       },
     };
   }

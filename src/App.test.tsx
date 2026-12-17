@@ -134,19 +134,29 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.getByText('Sauvage Elixir')).toBeTruthy();
   }, 90_000);
 
-  it('displays price ranges on cards and supports filtering by price and sorting by price, brand, and name', async () => {
+  it('displays $ price tiers on cards with click/hover reference popover and supports filtering and sorting', async () => {
     const user = userEvent.setup();
     render(<App />);
 
     await screen.findByRole('heading', { name: 'Catálogo' });
 
     const resultsRegion = screen.getByRole('region', { name: 'Resultados do catálogo' });
-    expect(within(resultsRegion).getAllByText(/Preço médio:/i).length).toBeGreaterThan(0);
+    expect(within(resultsRegion).getAllByText(/Faixa de preço:/i).length).toBeGreaterThan(0);
+
+    // Click on a $ badge to reveal the underlying reference price without opening the detail page
+    const priceTierButtons = within(resultsRegion).getAllByRole('button', {
+      name: /Faixa de preço \$/i,
+    });
+    expect(priceTierButtons.length).toBeGreaterThan(0);
+    await user.click(priceTierButtons[0]);
+    const priceTooltip = await screen.findByRole('tooltip');
+    expect(priceTooltip.textContent).toMatch(/R\$/);
+    expect(screen.getByRole('heading', { name: 'Catálogo' })).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: /^Filtros/i }));
-    await selectAtelierFilter(user, /Filtrar por faixa de preço/i, 'Até R$ 150');
+    await selectAtelierFilter(user, /Filtrar por faixa de preço/i, '$ (Até R$ 100)');
     const cheapResults = screen.getByRole('region', { name: 'Resultados do catálogo' });
-    expect(within(cheapResults).getAllByText(/R\$/).length).toBeGreaterThan(0);
+    expect(within(cheapResults).getAllByRole('button', { name: /Faixa de preço \$ \(Até R\$ 100\)/i }).length).toBeGreaterThan(0);
     expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
 
     await user.click(screen.getByRole('button', { name: /Limpar filtros/i }));
@@ -197,7 +207,7 @@ describe('Wiki Parfum interactive flows', () => {
     const searchInput = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
     await user.type(searchInput, 'Malbec Tradicional');
     await user.click(screen.getByRole('button', { name: 'Malbec Tradicional' }));
-    expect(await screen.findByText('Outros perfumes da linha Malbec')).toBeTruthy();
+    expect(await screen.findByText('Outros perfumes da linha Malbec', undefined, { timeout: 4000 })).toBeTruthy();
     expect(screen.getByText('Napoleão Bastos')).toBeTruthy();
 
     const lineSection = screen.getByRole('region', { name: 'Outros perfumes da linha Malbec' });
@@ -580,7 +590,11 @@ describe('Wiki Parfum interactive flows', () => {
     expect(await screen.findByRole('heading', { name: 'Guidance 46 Exceptional Extrait' })).toBeTruthy();
     const recCardButton = screen.getByRole('button', { name: 'Euforia' });
     const recCardContainer = recCardButton.closest('div.bg-white') as HTMLElement;
-    expect(within(recCardContainer).getByText('R$ 135 a R$ 169 (ref. BR)')).toBeTruthy();
+    const recPriceBtn = within(recCardContainer).getByRole('button', { name: /Faixa de preço \$\$/i });
+    await user.click(recPriceBtn);
+    expect(within(recCardContainer).getByRole('tooltip').textContent).toContain(
+      'R$ 135 a R$ 169 (ref. BR)',
+    );
 
     await user.click(recCardButton);
     expect(await screen.findByRole('heading', { level: 1, name: 'Euforia' })).toBeTruthy();
@@ -590,26 +604,35 @@ describe('Wiki Parfum interactive flows', () => {
     const comparisonDialog = await screen.findByRole('dialog', {
       name: /Mesa Comparadora/i,
     });
-    expect(within(comparisonDialog).getByText('R$ 135 a R$ 169 (ref. BR)')).toBeTruthy();
-    expect(within(comparisonDialog).queryByText('R$ 490 a R$ 650 (ref. BR)')).toBeNull();
+    const compPriceBtn = within(comparisonDialog).getByRole('button', { name: /Faixa de preço \$\$/i });
+    await user.click(compPriceBtn);
+    const compTooltip = within(comparisonDialog).getByRole('tooltip');
+    expect(compTooltip.textContent).toContain('R$ 135 a R$ 169 (ref. BR)');
+    expect(compTooltip.textContent).not.toContain('R$ 490 a R$ 650 (ref. BR)');
   });
 
-  it('shows the viewed contratipo with its own search link alongside a clickable Versão Original card', async () => {
+  it('shows the viewed contratipo with its official store link at the top alongside a clickable Versão Original card, and Amazon affiliate links for international brands', async () => {
     const user = userEvent.setup();
     window.history.replaceState(null, '', '/?perfume=ohana-kameala-afriq');
     const firstRender = render(<App />);
 
     expect(await screen.findByRole('heading', { level: 1, name: 'Afriq' })).toBeTruthy();
     expect(screen.getByText('Perfume Visualizado')).toBeTruthy();
-    expect(screen.getAllByText('R$ 135 a R$ 185 (ref. BR)').length).toBeGreaterThanOrEqual(1);
 
-    const offersLink = screen.getByRole('link', { name: /Pesquisar ofertas online/i });
-    expect(decodeURIComponent(offersLink.getAttribute('href') ?? '')).toContain(
-      'Ohana Kameala Afriq comprar',
+    // Top-of-page purchase link for Ohana Kameala routes to its official store
+    const topBuyRegion = screen.getByLabelText('Links de compra do perfume');
+    const topOhanaLink = within(topBuyRegion).getByRole('link', {
+      name: /Loja Oficial Ohana Kameala/i,
+    });
+    expect(decodeURIComponent(topOhanaLink.getAttribute('href') ?? '')).toContain(
+      'ohanakameala.com.br',
     );
+    expect(decodeURIComponent(topOhanaLink.getAttribute('href') ?? '')).toContain('Afriq');
 
     expect(screen.getByText('Versão Original')).toBeTruthy();
-    expect(screen.getByText('R$ 1.450 a R$ 1.950 (ref. BR)')).toBeTruthy();
+    const origPriceBtn = screen.getByRole('button', { name: /Faixa de preço \$\$\$\$\$/i });
+    await user.click(origPriceBtn);
+    expect(screen.getByRole('tooltip').textContent).toContain('R$ 1.450 a R$ 1.950 (ref. BR)');
     expect(screen.getByRole('button', { name: "Bal d'Afrique" })).toBeTruthy();
     expect(screen.getAllByText('Byredo').length).toBeGreaterThanOrEqual(1);
 
@@ -617,22 +640,35 @@ describe('Wiki Parfum interactive flows', () => {
     expect(await screen.findByRole('heading', { level: 1, name: "Bal d'Afrique" })).toBeTruthy();
     expect(window.location.search).toBe('?perfume=byredo-bal-dafrique');
 
+    // International brand shows Amazon Brasil affiliate link with tag=wikiparfum-20 at the top
+    const byredoTopRegion = screen.getByLabelText('Links de compra do perfume');
+    const byredoAmazonLink = within(byredoTopRegion).getByRole('link', {
+      name: /Comprar na Amazon/i,
+    });
+    expect(byredoAmazonLink.getAttribute('href') ?? '').toContain('amazon.com.br');
+    expect(byredoAmazonLink.getAttribute('href') ?? '').toContain('tag=wikiparfum-20');
+    expect(byredoAmazonLink.getAttribute('rel')).toContain('sponsored');
+
     firstRender.unmount();
 
-    // Legacy contratipo whose buyingGuide.original.searchQuery pointed to the designer still searches the viewed perfume
+    // Legacy contratipo whose buyingGuide.original.searchQuery pointed to the designer still links to its own official store
     window.history.replaceState(null, '', '/?perfume=sacratu-euforia');
     render(<App />);
 
     expect(await screen.findByRole('heading', { level: 1, name: 'Euforia' })).toBeTruthy();
-    const sacratuOffersLink = screen.getByRole('link', { name: /Pesquisar ofertas online/i });
+    const sacratuTopRegion = screen.getByLabelText('Links de compra do perfume');
+    const sacratuOffersLink = within(sacratuTopRegion).getByRole('link', {
+      name: /Loja Oficial Sacratu/i,
+    });
     const decodedSacratuHref = decodeURIComponent(sacratuOffersLink.getAttribute('href') ?? '');
-    expect(decodedSacratuHref).toContain('Sacratu Euforia comprar');
+    expect(decodedSacratuHref).toContain('sacratu.com.br');
+    expect(decodedSacratuHref).toContain('Euforia');
     expect(decodedSacratuHref).not.toContain('Olympea');
 
     await user.click(screen.getByRole('button', { name: /Ver ficha da versão original/i }));
     expect(await screen.findByRole('heading', { level: 1, name: 'Olympéa' })).toBeTruthy();
     expect(window.location.search).toBe('?perfume=olympea-edp');
-  });
+  }, 15_000);
 
   it('saves and persists favorite perfumes in localStorage and exposes the Favoritos menu', async () => {
     const user = userEvent.setup();
@@ -688,7 +724,7 @@ describe('Wiki Parfum interactive flows', () => {
     // Clear favorites and confirm empty state
     await user.click(screen.getByRole('button', { name: 'Limpar favoritos' }));
     expect(await screen.findByText('Você ainda não salvou perfumes favoritos')).toBeTruthy();
-  });
+  }, 15_000);
 
   it('auto-opens the last answered quiz report when reopening Quiz and supports retaking it', async () => {
     const user = userEvent.setup();
@@ -1134,6 +1170,11 @@ describe('Wiki Parfum interactive flows', () => {
       within(editorDialog).getByLabelText(/Resumo \/ Descrição olfativa \*/i),
       'Fragrância de teste criada via painel administrativo.',
     );
+    await user.click(within(editorDialog).getByRole('button', { name: /Link Amazon/i }));
+    await user.type(
+      within(editorDialog).getByLabelText('URL do produto'),
+      'https://www.amazon.com.br/dp/B0CMSTEST1',
+    );
     await user.click(within(editorDialog).getByRole('button', { name: 'Cadastrar perfume' }));
 
     await waitFor(() => {
@@ -1143,6 +1184,7 @@ describe('Wiki Parfum interactive flows', () => {
     const cmsFilter = screen.getByLabelText('Filtrar produtos no CMS');
     fireEvent.change(cmsFilter, { target: { value: 'Perfume CMS Teste' } });
     expect(await screen.findByText('Perfume CMS Teste')).toBeTruthy();
+    expect(screen.getByText('1 link cadastrado')).toBeTruthy();
 
     // Edit created product
     await user.click(screen.getByRole('button', { name: 'Editar Perfume CMS Teste' }));

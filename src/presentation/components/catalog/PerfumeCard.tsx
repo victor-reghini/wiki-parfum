@@ -10,6 +10,7 @@ import { parsePerfumePriceBounds } from '../../../domain/services/perfumePriceUt
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
 import { PerfumeRatingControl } from '../common/PerfumeRatingControl';
+import { PriceTierBadge } from '../common/PriceTierBadge';
 import { CheckIcon, CompareScaleIcon, HeartIcon } from '../icons/AtelierIcons';
 
 const MAX_CARD_NOTES = 8;
@@ -161,11 +162,9 @@ export const PerfumeCard = memo(function PerfumeCard({
               <span aria-hidden="true" className="text-hairline">
                 ·
               </span>
-              <span>
-                Preço médio:{' '}
-                <strong className="text-gold-ink font-semibold tabular-nums">
-                  {priceInfo.shortLabel}
-                </strong>
+              <span className="inline-flex items-center gap-1.5">
+                <span>Faixa de preço:</span>
+                <PriceTierBadge parsedPrice={priceInfo} size="sm" align="center" />
               </span>
             </div>
 

@@ -8,6 +8,7 @@ import { resolvePerfumeOwnPriceRange } from '../../../domain/services/perfumePri
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { QUIZ_QUESTIONS } from '../../../infrastructure/data/quizQuestions';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
+import { PriceTierBadge } from '../common/PriceTierBadge';
 import { EmptyState, ErrorState, LoadingState } from '../common/StateFeedback';
 import { PlusIcon, SearchIcon, ShieldAdminIcon } from '../icons/AtelierIcons';
 import { ProductEditorModal } from './ProductEditorModal';
@@ -782,10 +783,28 @@ export function AdminPanelView({
                       <h2 className="font-serif text-xl font-semibold text-charcoal truncate">
                         {perfume.name}
                       </h2>
-                      <p className="text-xs text-slate">
-                        {perfume.concentrationShort} · {resolvePerfumeOwnPriceRange(perfume)} ·{' '}
+                      <div className="flex flex-wrap items-center gap-2 text-xs text-slate">
+                        <span>{perfume.concentrationShort}</span>
+                        <span aria-hidden="true">·</span>
+                        <PriceTierBadge
+                          priceRange={resolvePerfumeOwnPriceRange(perfume)}
+                          size="sm"
+                        />
+                        {perfume.buyingGuide.purchaseLinks &&
+                          perfume.buyingGuide.purchaseLinks.length > 0 && (
+                            <>
+                              <span aria-hidden="true">·</span>
+                              <span className="px-2 py-0.5 rounded-md bg-sage/12 text-sage-dark font-semibold text-[11px]">
+                                {perfume.buyingGuide.purchaseLinks.length}{' '}
+                                {perfume.buyingGuide.purchaseLinks.length === 1
+                                  ? 'link cadastrado'
+                                  : 'links cadastrados'}
+                              </span>
+                            </>
+                          )}
+                        <span aria-hidden="true">·</span>
                         <span className="font-mono text-[11px]">{perfume.id}</span>
-                      </p>
+                      </div>
                     </div>
                   </div>
 

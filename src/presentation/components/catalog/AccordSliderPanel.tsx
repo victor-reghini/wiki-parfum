@@ -8,6 +8,7 @@ import type {
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
 import type { NoteOption } from '../../../domain/services/noteFilterUtils';
 import {
+  formatPriceRangeFilterLabel,
   PRICE_RANGE_FILTER_OPTIONS,
   type PriceRangeFilter,
 } from '../../../domain/services/perfumePriceUtils';
@@ -491,6 +492,7 @@ export function AccordSliderPanel({
               allValue="todos"
               allLabel="Todas as faixas"
               options={PRICE_RANGE_FILTER_OPTIONS}
+              formatOptionLabel={formatPriceRangeFilterLabel}
               onChange={(value) => onPriceRangeChange(value as PriceRangeFilter)}
             />
           </div>

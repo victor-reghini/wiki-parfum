@@ -38,7 +38,20 @@ describe('catalogIndexCodec', () => {
     const subset = mapPerfumeImagesToFirebaseStorage(PERFUMES_CATALOG.slice(0, 60), bucket).map(
       (item, idx) =>
         idx === 0
-          ? { ...item, imageUrl: 'https://cdn.custom.example/custom.webp' }
+          ? {
+              ...item,
+              imageUrl: 'https://cdn.custom.example/custom.webp',
+              buyingGuide: {
+                ...item.buyingGuide,
+                purchaseLinks: [
+                  {
+                    type: 'amazon_affiliate' as const,
+                    label: 'Comprar na Amazon',
+                    url: 'https://www.amazon.com.br/dp/B09TEST123?tag=wikiparfum-20',
+                  },
+                ],
+              },
+            }
           : idx === 1
             ? { ...item, imageUrl: '' }
             : item,
@@ -74,6 +87,7 @@ describe('catalogIndexCodec', () => {
       expect(restored!.imageUrl).toBe(original.imageUrl);
       expect(restored!.isDetailHydrated).toBe(false);
       expect(resolvePerfumeOwnPriceRange(restored!)).toBe(resolvePerfumeOwnPriceRange(original));
+      expect(restored!.buyingGuide.purchaseLinks).toEqual(original.buyingGuide.purchaseLinks);
     }
   });
 });

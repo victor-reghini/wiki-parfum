@@ -282,3 +282,20 @@ export function SeasonIcon({ kind, className }: { kind: 'primavera' | 'verao' | 
       );
   }
 }
+
+export function ShoppingBagIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true" {...props}>
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M6.5 8.5h11l-1 11.5a1.5 1.5 0 0 1-1.5 1.4H9A1.5 1.5 0 0 1 7.5 20l-1-11.5Z"
+      />
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M9 8.5V6.8a3 3 0 0 1 6 0v1.7"
+      />
+    </svg>
+  );
+}

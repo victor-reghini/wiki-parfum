@@ -9,6 +9,7 @@ interface ImportMetaEnv {
   readonly VITE_FIREBASE_MESSAGING_SENDER_ID?: string;
   readonly VITE_FIREBASE_APP_ID?: string;
   readonly VITE_FIREBASE_CATALOG_PATH?: string;
+  readonly VITE_AMAZON_ASSOCIATE_TAG?: string;
 }
 
 interface ImportMeta {

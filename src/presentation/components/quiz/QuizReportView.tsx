@@ -11,6 +11,7 @@ import { resolvePerfumeOwnPriceRange } from '../../../domain/services/perfumePri
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
 import { PerfumeRatingControl } from '../common/PerfumeRatingControl';
+import { PriceTierBadge } from '../common/PriceTierBadge';
 import {
   CheckIcon,
   CompareScaleIcon,
@@ -337,9 +338,12 @@ export function QuizReportView({
                             <p className="text-xs font-semibold text-sage">
                               {item.matchPercent}% compatível
                             </p>
-                            <p className="text-[11px] text-slate">
-                              {resolvePerfumeOwnPriceRange(item.perfume)}
-                            </p>
+                            <div className="pt-0.5">
+                              <PriceTierBadge
+                                priceRange={resolvePerfumeOwnPriceRange(item.perfume)}
+                                size="sm"
+                              />
+                            </div>
                           </div>
                         </div>
 
@@ -539,8 +543,9 @@ function RecommendationCard({
             <span className="px-2 py-0.5 rounded-md bg-white border border-hairline font-semibold text-charcoal">
               {rec.perfume.concentrationShort}
             </span>
-            <span className="px-2 py-0.5 rounded-md bg-sand font-semibold text-gold-ink">
-              {tierMeta.label}: {resolvePerfumeOwnPriceRange(rec.perfume)}
+            <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-sand font-semibold text-gold-ink">
+              <span>{tierMeta.label}:</span>
+              <PriceTierBadge priceRange={resolvePerfumeOwnPriceRange(rec.perfume)} size="sm" />
             </span>
           </div>
 

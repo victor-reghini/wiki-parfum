@@ -10,6 +10,7 @@ interface AtelierFilterSelectProps {
   readonly allValue?: string;
   readonly allLabel: string;
   readonly options: readonly string[];
+  readonly formatOptionLabel?: (option: string) => string;
   readonly searchable?: boolean;
   readonly searchPlaceholder?: string;
   readonly onChange: (value: string) => void;
@@ -32,6 +33,7 @@ export function AtelierFilterSelect({
   allValue = 'todas',
   allLabel,
   options,
+  formatOptionLabel,
   searchable = false,
   searchPlaceholder = 'Buscar...',
   onChange,
@@ -49,21 +51,31 @@ export function AtelierFilterSelect({
   const searchInputId = `${id}-busca`;
   const isActive = value !== allValue;
   const showSearch = searchable && options.length > 8;
-  const displayValue = isActive ? value : allLabel;
+  const getOptionLabel = (opt: string) => (formatOptionLabel ? formatOptionLabel(opt) : opt);
+  const displayValue = isActive ? getOptionLabel(value) : allLabel;
 
   const filteredOptions = useMemo(() => {
     const normalized = normalizeText(query);
     if (!normalized) return options;
-    return options.filter((opt) => normalizeText(opt).includes(normalized));
-  }, [options, query]);
+    return options.filter(
+      (opt) =>
+        normalizeText(opt).includes(normalized) ||
+        normalizeText(formatOptionLabel ? formatOptionLabel(opt) : opt).includes(normalized),
+    );
+  }, [formatOptionLabel, options, query]);
 
   const selectableItems = useMemo(() => {
     const normalized = normalizeText(query);
+    const mapped = filteredOptions.map((opt) => ({
+      value: opt,
+      label: formatOptionLabel ? formatOptionLabel(opt) : opt,
+      isAll: false,
+    }));
     if (!normalized || normalizeText(allLabel).includes(normalized)) {
-      return [{ value: allValue, label: allLabel, isAll: true }, ...filteredOptions.map((opt) => ({ value: opt, label: opt, isAll: false }))];
+      return [{ value: allValue, label: allLabel, isAll: true }, ...mapped];
     }
-    return filteredOptions.map((opt) => ({ value: opt, label: opt, isAll: false }));
-  }, [allLabel, allValue, filteredOptions, query]);
+    return mapped;
+  }, [allLabel, allValue, filteredOptions, formatOptionLabel, query]);
 
   function closeMenu(returnFocus: boolean) {
     setOpen(false);

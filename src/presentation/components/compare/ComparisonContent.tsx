@@ -2,6 +2,7 @@ import type { Perfume } from '../../../domain/entities/Perfume';
 import { resolvePerfumeOwnPriceRange } from '../../../domain/services/perfumePriceUtils';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
+import { PriceTierBadge } from '../common/PriceTierBadge';
 import { CloseIcon } from '../icons/AtelierIcons';
 
 interface ComparisonContentProps {
@@ -107,10 +108,14 @@ export function ComparisonContent({
                 <dt className="text-slate">Projeção</dt>
                 <dd className="font-semibold text-charcoal text-right">{perfume.projection}</dd>
               </div>
-              <div className="flex justify-between gap-2">
-                <dt className="text-slate">Preço médio</dt>
-                <dd className="font-semibold text-charcoal text-right">
-                  {resolvePerfumeOwnPriceRange(perfume)}
+              <div className="flex items-center justify-between gap-2">
+                <dt className="text-slate">Faixa de preço</dt>
+                <dd className="text-right">
+                  <PriceTierBadge
+                    priceRange={resolvePerfumeOwnPriceRange(perfume)}
+                    size="sm"
+                    align="right"
+                  />
                 </dd>
               </div>
             </dl>

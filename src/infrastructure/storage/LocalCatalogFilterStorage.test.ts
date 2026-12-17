@@ -39,7 +39,7 @@ describe('LocalCatalogFilterStorage', () => {
         lineFilter: 'Sauvage',
         concentrationFilter: 'EDP',
         occasionFilter: 'Noite',
-        priceRangeFilter: 'R$ 151 a R$ 300',
+        priceRangeFilter: '$$',
         sortBy: 'preco-asc',
         accordFilters: [
           { name: 'cítrico', intensity: 140 },
@@ -61,7 +61,7 @@ describe('LocalCatalogFilterStorage', () => {
       lineFilter: 'todas',
       concentrationFilter: 'EDP',
       occasionFilter: 'Noite',
-      priceRangeFilter: 'R$ 151 a R$ 300',
+      priceRangeFilter: '$$',
       recommendationFilter: false,
       sortBy: 'preco-asc',
       accordFilters: [
@@ -104,6 +104,16 @@ describe('LocalCatalogFilterStorage', () => {
     };
     storage.save(recSnapshot);
     expect(storage.load()).toEqual(recSnapshot);
+
+    // Migrates legacy BRL filter labels cleanly into $ - $$$$$ tiers
+    window.localStorage.setItem(
+      CATALOG_FILTER_STORAGE_KEY,
+      JSON.stringify({
+        ...DEFAULT_CATALOG_FILTER_SNAPSHOT,
+        priceRangeFilter: 'R$ 151 a R$ 300',
+      }),
+    );
+    expect(storage.load()?.priceRangeFilter).toBe('$$');
   });
 
   it('clears persisted storage when saving an inactive default snapshot', () => {

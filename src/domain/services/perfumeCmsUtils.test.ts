@@ -98,6 +98,13 @@ describe('perfumeCmsUtils & LocalAdminCatalogRepository', () => {
         ...draft,
         name: 'Alfa Edição Especial',
         priceRange: 'R$ 290 a R$ 350 (ref. BR)',
+        purchaseLinks: [
+          {
+            url: 'https://www.amazon.com.br/dp/B09TEST123',
+            label: 'Comprar na Amazon',
+            type: 'amazon_affiliate',
+          },
+        ],
       },
       sample,
     );
@@ -105,6 +112,8 @@ describe('perfumeCmsUtils & LocalAdminCatalogRepository', () => {
     expect(updated.id).toBe(sample.id);
     expect(updated.name).toBe('Alfa Edição Especial');
     expect(updated.buyingGuide.original.priceRange).toBe('R$ 290 a R$ 350 (ref. BR)');
+    expect(updated.buyingGuide.purchaseLinks).toHaveLength(1);
+    expect(updated.buyingGuide.purchaseLinks?.[0].url).toContain('tag=wikiparfum-20');
     expect(updated.buyingGuide.similares).toEqual(sample.buyingGuide.similares);
     expect(updated.climateStats).toEqual(sample.climateStats);
   });

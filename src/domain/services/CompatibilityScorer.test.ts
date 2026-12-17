@@ -505,12 +505,12 @@ describe('Price range filtering and catalog sorting', () => {
       line: 'todas',
       concentrationType: 'todas',
       occasion: 'todas',
-      priceRange: 'Até R$ 150',
+      priceRange: '$$',
       accordFilters: [],
     });
     expect(cheap.length).toBeGreaterThan(0);
-    expect(cheap.every((r) => parsePerfumePriceBounds(r.perfume).min <= 150)).toBe(true);
-    expect(cheap.every((r) => matchesPriceRangeFilter(r.perfume, 'Até R$ 150'))).toBe(true);
+    expect(cheap.every((r) => parsePerfumePriceBounds(r.perfume).tier.symbol === '$$')).toBe(true);
+    expect(cheap.every((r) => matchesPriceRangeFilter(r.perfume, '$$'))).toBe(true);
   });
 
   it('sorts catalog by price ascending/descending, name descending, and brand ascending/descending', () => {

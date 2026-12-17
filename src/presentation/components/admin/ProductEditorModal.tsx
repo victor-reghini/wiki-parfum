@@ -7,6 +7,8 @@ import type {
   Perfume,
   PerfumeCategory,
   PerfumeOrigin,
+  PerfumePurchaseLink,
+  PurchaseLinkType,
 } from '../../../domain/entities/Perfume';
 import {
   buildPerfumeFromCmsDraft,
@@ -14,6 +16,13 @@ import {
   slugifyPerfumeId,
   type PerfumeCmsDraft,
 } from '../../../domain/services/perfumeCmsUtils';
+import { parsePriceRangeText } from '../../../domain/services/perfumePriceUtils';
+import {
+  getAmazonAssociateTag,
+  isAmazonUrl,
+  isValidHttpUrl,
+  resolvePerfumePurchaseOptions,
+} from '../../../domain/services/purchaseLinkResolver';
 import {
   ACCORD_PALETTE,
   ALL_ACCORD_NAMES,
@@ -32,6 +41,11 @@ interface ProductEditorModalProps {
 const CATEGORIES: readonly PerfumeCategory[] = ['Original', 'Similar', 'Inspirado'];
 const ORIGINS: readonly PerfumeOrigin[] = ['Nacional', 'Internacional'];
 const AUDIENCES: readonly AudienceProfile[] = ['Masculino', 'Feminino', 'Compartilhável'];
+const PURCHASE_LINK_TYPES: readonly { readonly value: PurchaseLinkType; readonly label: string }[] = [
+  { value: 'amazon_affiliate', label: 'Afiliado Amazon' },
+  { value: 'official_store', label: 'Loja Oficial' },
+  { value: 'retailer', label: 'Outra Loja / Perfumaria' },
+];
 
 export function ProductEditorModal({
   isOpen,
@@ -92,6 +106,28 @@ export function ProductEditorModal({
   const isEditing = Boolean(existingPerfume);
   const activeAccordNames = new Set(draft.accords.map((a) => a.name));
   const unusedAccords = ALL_ACCORD_NAMES.filter((name) => !activeAccordNames.has(name));
+  const parsedDraftPrice = parsePriceRangeText(draft.priceRange);
+  const amazonTag = getAmazonAssociateTag();
+  const autoFallbackLink =
+    draft.brand.trim() || draft.name.trim()
+      ? resolvePerfumePurchaseOptions({
+          ...(existingPerfume ?? buildPerfumeFromCmsDraft({ ...draft, purchaseLinks: [] }, null)),
+          brand: draft.brand.trim() || existingPerfume?.brand || '',
+          name: draft.name.trim() || existingPerfume?.name || '',
+          buyingGuide: {
+            original: {
+              name: draft.name.trim() || existingPerfume?.name || '',
+              brand: draft.brand.trim() || existingPerfume?.brand || '',
+              priceRange: draft.priceRange,
+              stores: '',
+              searchQuery: '',
+              note: '',
+            },
+            similares: [],
+            inspirados: [],
+          },
+        }).primary
+      : null;
 
   function updateField<K extends keyof PerfumeCmsDraft>(key: K, value: PerfumeCmsDraft[K]) {
     setDraft((prev) => {
@@ -156,6 +192,65 @@ export function ProductEditorModal({
     }));
   }
 
+  function addPurchaseLink(type: PurchaseLinkType = 'amazon_affiliate') {
+    const defaultLabel =
+      type === 'amazon_affiliate'
+        ? 'Comprar na Amazon'
+        : type === 'official_store'
+          ? draft.brand.trim()
+            ? `Ver na Loja Oficial ${draft.brand.trim()}`
+            : 'Ver na loja oficial'
+          : 'Ver oferta na loja';
+
+    setDraft((prev) => ({
+      ...prev,
+      purchaseLinks: [...prev.purchaseLinks, { url: '', label: defaultLabel, type }],
+    }));
+  }
+
+  function updatePurchaseLink(
+    index: number,
+    patch: Partial<PerfumePurchaseLink>,
+  ) {
+    setDraft((prev) => ({
+      ...prev,
+      purchaseLinks: prev.purchaseLinks.map((item, idx) => {
+        if (idx !== index) return item;
+        const next: PerfumePurchaseLink = { ...item, ...patch };
+        if (patch.url !== undefined && isAmazonUrl(patch.url)) {
+          return {
+            ...next,
+            type: 'amazon_affiliate',
+            label:
+              !next.label.trim() || next.label === 'Ver na loja oficial'
+                ? 'Comprar na Amazon'
+                : next.label,
+          };
+        }
+        return next;
+      }),
+    }));
+  }
+
+  function removePurchaseLink(index: number) {
+    setDraft((prev) => ({
+      ...prev,
+      purchaseLinks: prev.purchaseLinks.filter((_, idx) => idx !== index),
+    }));
+  }
+
+  function promotePurchaseLinkToPrimary(index: number) {
+    if (index <= 0) return;
+    setDraft((prev) => {
+      const target = prev.purchaseLinks[index];
+      if (!target) return prev;
+      return {
+        ...prev,
+        purchaseLinks: [target, ...prev.purchaseLinks.filter((_, idx) => idx !== index)],
+      };
+    });
+  }
+
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setErrorMessage(null);
@@ -174,6 +269,16 @@ export function ProductEditorModal({
     }
     if (draft.accords.length === 0) {
       setErrorMessage('Adicione pelo menos 1 acorde olfativo.');
+      return;
+    }
+
+    const invalidPurchaseLink = draft.purchaseLinks.find(
+      (link) => link.url.trim().length > 0 && !isValidHttpUrl(link.url),
+    );
+    if (invalidPurchaseLink) {
+      setErrorMessage(
+        'Informe uma URL válida iniciando com http:// ou https:// nos links de compra.',
+      );
       return;
     }
 
@@ -397,6 +502,11 @@ export function ProductEditorModal({
                 placeholder="Ex.: R$ 150 a R$ 220 (ref. BR)"
                 className="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-alabaster border border-hairline text-sm text-charcoal focus:border-sage focus:outline-none"
               />
+              {parsedDraftPrice.hasNumericPrice && (
+                <span className="text-[11px] text-gold-ink font-semibold block">
+                  Exibição principal: {parsedDraftPrice.tier.symbol} ({parsedDraftPrice.tier.rangeLabel})
+                </span>
+              )}
             </div>
 
             <div className="space-y-1">
@@ -479,6 +589,150 @@ export function ProductEditorModal({
                 className="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-alabaster border border-hairline text-sm text-charcoal focus:border-sage focus:outline-none"
               />
             </div>
+          </div>
+
+          {/* Purchase & Affiliate Links */}
+          <div className="rounded-2xl bg-alabaster border border-hairline p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span className="text-xs font-bold uppercase tracking-wider text-charcoal block">
+                  Links de Compra e Afiliados
+                </span>
+                <p className="text-[11px] text-slate mt-0.5">
+                  Links da Amazon recebem automaticamente sua tag de afiliado (
+                  <span className="font-mono text-charcoal">{amazonTag}</span>). O primeiro link
+                  aparece como botão principal no topo da ficha.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => addPurchaseLink('amazon_affiliate')}
+                  className="min-h-[36px] inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white hover:bg-sand border border-hairline text-[11px] font-semibold text-charcoal transition"
+                >
+                  <PlusIcon className="w-3 h-3 text-sage" />
+                  <span>Link Amazon</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => addPurchaseLink('official_store')}
+                  className="min-h-[36px] inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white hover:bg-sand border border-hairline text-[11px] font-semibold text-charcoal transition"
+                >
+                  <PlusIcon className="w-3 h-3 text-sage" />
+                  <span>Loja Oficial / Outro</span>
+                </button>
+              </div>
+            </div>
+
+            {draft.purchaseLinks.length === 0 ? (
+              <div className="rounded-xl bg-white border border-hairline px-3.5 py-2.5 text-xs text-slate space-y-1">
+                <p>
+                  Nenhum link personalizado cadastrado. O catálogo gera automaticamente o link mais
+                  indicado para esta marca.
+                </p>
+                {autoFallbackLink && (
+                  <p className="text-[11px] text-charcoal">
+                    <strong>Link automático atual:</strong> {autoFallbackLink.label} (
+                    {autoFallbackLink.storeName})
+                  </p>
+                )}
+              </div>
+            ) : (
+              <div className="space-y-2.5">
+                {draft.purchaseLinks.map((link, idx) => (
+                  <div
+                    key={idx}
+                    className="rounded-xl bg-white border border-hairline p-3 space-y-2.5"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-gold-ink">
+                        {idx === 0 ? 'Link Principal (Topo da Ficha)' : `Link Secundário #${idx + 1}`}
+                      </span>
+                      <div className="flex items-center gap-1.5">
+                        {idx > 0 && (
+                          <button
+                            type="button"
+                            onClick={() => promotePurchaseLinkToPrimary(idx)}
+                            className="min-h-[32px] px-2.5 py-1 rounded-lg bg-alabaster hover:bg-sand border border-hairline text-[11px] font-semibold text-charcoal transition"
+                          >
+                            Tornar principal
+                          </button>
+                        )}
+                        <button
+                          type="button"
+                          onClick={() => removePurchaseLink(idx)}
+                          aria-label={`Remover link de compra ${idx + 1}`}
+                          className="min-w-[32px] min-h-[32px] inline-flex items-center justify-center rounded-lg text-slate hover:text-[#8C3B32] hover:bg-[#F9EFEE] transition"
+                        >
+                          <CloseIcon className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
+                    </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                      <div className="space-y-1">
+                        <label
+                          htmlFor={`cms-link-type-${idx}`}
+                          className="text-[11px] font-semibold text-charcoal block"
+                        >
+                          Tipo
+                        </label>
+                        <select
+                          id={`cms-link-type-${idx}`}
+                          value={link.type}
+                          onChange={(e) =>
+                            updatePurchaseLink(idx, {
+                              type: e.target.value as PurchaseLinkType,
+                            })
+                          }
+                          className="w-full min-h-[40px] px-3 py-1.5 rounded-xl bg-alabaster border border-hairline text-xs text-charcoal focus:border-sage focus:outline-none"
+                        >
+                          {PURCHASE_LINK_TYPES.map((option) => (
+                            <option key={option.value} value={option.value}>
+                              {option.label}
+                            </option>
+                          ))}
+                        </select>
+                      </div>
+
+                      <div className="space-y-1 sm:col-span-2">
+                        <label
+                          htmlFor={`cms-link-label-${idx}`}
+                          className="text-[11px] font-semibold text-charcoal block"
+                        >
+                          Texto do botão
+                        </label>
+                        <input
+                          id={`cms-link-label-${idx}`}
+                          type="text"
+                          value={link.label}
+                          onChange={(e) => updatePurchaseLink(idx, { label: e.target.value })}
+                          placeholder="Ex.: Comprar na Amazon ou Loja Oficial"
+                          className="w-full min-h-[40px] px-3 py-1.5 rounded-xl bg-alabaster border border-hairline text-xs text-charcoal focus:border-sage focus:outline-none"
+                        />
+                      </div>
+                    </div>
+
+                    <div className="space-y-1">
+                      <label
+                        htmlFor={`cms-link-url-${idx}`}
+                        className="text-[11px] font-semibold text-charcoal block"
+                      >
+                        URL do produto
+                      </label>
+                      <input
+                        id={`cms-link-url-${idx}`}
+                        type="url"
+                        value={link.url}
+                        onChange={(e) => updatePurchaseLink(idx, { url: e.target.value })}
+                        placeholder="https://www.amazon.com.br/dp/... ou https://www.lojaoficial.com.br/..."
+                        className="w-full min-h-[40px] px-3 py-1.5 rounded-xl bg-alabaster border border-hairline text-xs text-charcoal focus:border-sage focus:outline-none"
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
 
           {/* Image URL & Upload */}

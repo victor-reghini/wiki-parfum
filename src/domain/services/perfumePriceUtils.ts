@@ -73,39 +73,88 @@ export function resolvePerfumeOwnPriceRange(perfume: Perfume): string {
     : 'R$ 190 a R$ 280 (ref. BR)';
 }
 
-export type PriceRangeFilter =
-  | 'todos'
-  | 'Até R$ 150'
-  | 'R$ 151 a R$ 300'
-  | 'R$ 301 a R$ 500'
-  | 'R$ 501 a R$ 1.000'
-  | 'Acima de R$ 1.000';
+export type PriceTierSymbol = '$' | '$$' | '$$$' | '$$$$' | '$$$$$';
 
-export const PRICE_RANGE_FILTER_OPTIONS: readonly Exclude<PriceRangeFilter, 'todos'>[] = [
-  'Até R$ 150',
-  'R$ 151 a R$ 300',
-  'R$ 301 a R$ 500',
-  'R$ 501 a R$ 1.000',
-  'Acima de R$ 1.000',
+export interface PriceTierMeta {
+  readonly symbol: PriceTierSymbol;
+  readonly level: 1 | 2 | 3 | 4 | 5;
+  readonly rangeLabel: string;
+  readonly filterLabel: string;
+}
+
+export const PRICE_TIER_DEFINITIONS: Record<PriceTierSymbol, PriceTierMeta> = {
+  $: {
+    symbol: '$',
+    level: 1,
+    rangeLabel: 'Até R$ 100',
+    filterLabel: '$ (Até R$ 100)',
+  },
+  $$: {
+    symbol: '$$',
+    level: 2,
+    rangeLabel: 'R$ 101 a R$ 300',
+    filterLabel: '$$ (R$ 101 a R$ 300)',
+  },
+  $$$: {
+    symbol: '$$$',
+    level: 3,
+    rangeLabel: 'R$ 301 a R$ 800',
+    filterLabel: '$$$ (R$ 301 a R$ 800)',
+  },
+  $$$$: {
+    symbol: '$$$$',
+    level: 4,
+    rangeLabel: 'R$ 801 a R$ 1.200',
+    filterLabel: '$$$$ (R$ 801 a R$ 1.200)',
+  },
+  $$$$$: {
+    symbol: '$$$$$',
+    level: 5,
+    rangeLabel: 'Acima de R$ 1.200',
+    filterLabel: '$$$$$ (Acima de R$ 1.200)',
+  },
+};
+
+export type PriceRangeFilter = 'todos' | PriceTierSymbol;
+
+export const PRICE_RANGE_FILTER_OPTIONS: readonly PriceTierSymbol[] = [
+  '$',
+  '$$',
+  '$$$',
+  '$$$$',
+  '$$$$$',
 ];
+
+export function formatPriceRangeFilterLabel(value: string): string {
+  if (value in PRICE_TIER_DEFINITIONS) {
+    return PRICE_TIER_DEFINITIONS[value as PriceTierSymbol].filterLabel;
+  }
+  return value;
+}
+
+export function resolvePriceTierFromAmount(referenceAmount: number): PriceTierMeta {
+  if (referenceAmount <= 100) return PRICE_TIER_DEFINITIONS.$;
+  if (referenceAmount <= 300) return PRICE_TIER_DEFINITIONS.$$;
+  if (referenceAmount <= 800) return PRICE_TIER_DEFINITIONS.$$$;
+  if (referenceAmount <= 1200) return PRICE_TIER_DEFINITIONS.$$$$;
+  return PRICE_TIER_DEFINITIONS.$$$$$;
+}
 
 export interface ParsedPerfumePrice {
   readonly min: number;
   readonly max: number;
+  readonly midpoint: number;
+  readonly hasNumericPrice: boolean;
   readonly formatted: string;
   readonly shortLabel: string;
+  readonly tier: PriceTierMeta;
 }
 
 const PARSED_PRICE_CACHE = new WeakMap<Perfume, ParsedPerfumePrice>();
 const BRL_AMOUNT_RE = /R\$\s*([\d.]+)/g;
 
-export function parsePerfumePriceBounds(perfume: Perfume): ParsedPerfumePrice {
-  const cached = PARSED_PRICE_CACHE.get(perfume);
-  if (cached) {
-    return cached;
-  }
-
-  const formatted = resolvePerfumeOwnPriceRange(perfume);
+export function parsePriceRangeText(raw: string): ParsedPerfumePrice {
+  const formatted = formatReferencePriceRange(raw);
   const amounts: number[] = [];
   BRL_AMOUNT_RE.lastIndex = 0;
   let match: RegExpExecArray | null;
@@ -116,11 +165,24 @@ export function parsePerfumePriceBounds(perfume: Perfume): ParsedPerfumePrice {
     }
   }
 
+  const hasNumericPrice = amounts.length > 0;
   const min = amounts[0] ?? 0;
   const max = amounts[1] ?? min;
+  const midpoint = hasNumericPrice ? Math.round((min + max) / 2) : 0;
   const shortLabel = formatted.replace(/\s*\(ref\.\s*BR\)\s*$/i, '').trim();
+  const tier = resolvePriceTierFromAmount(midpoint);
 
-  const result: ParsedPerfumePrice = { min, max, formatted, shortLabel };
+  return { min, max, midpoint, hasNumericPrice, formatted, shortLabel, tier };
+}
+
+export function parsePerfumePriceBounds(perfume: Perfume): ParsedPerfumePrice {
+  const cached = PARSED_PRICE_CACHE.get(perfume);
+  if (cached) {
+    return cached;
+  }
+
+  const formatted = resolvePerfumeOwnPriceRange(perfume);
+  const result = parsePriceRangeText(formatted);
   PARSED_PRICE_CACHE.set(perfume, result);
   return result;
 }
@@ -130,19 +192,12 @@ export function matchesPriceRangeFilter(perfume: Perfume, filter: PriceRangeFilt
     return true;
   }
 
-  const { min } = parsePerfumePriceBounds(perfume);
-  switch (filter) {
-    case 'Até R$ 150':
-      return min <= 150;
-    case 'R$ 151 a R$ 300':
-      return min > 150 && min <= 300;
-    case 'R$ 301 a R$ 500':
-      return min > 300 && min <= 500;
-    case 'R$ 501 a R$ 1.000':
-      return min > 500 && min <= 1000;
-    case 'Acima de R$ 1.000':
-      return min > 1000;
+  const parsed = parsePerfumePriceBounds(perfume);
+  if (!parsed.hasNumericPrice) {
+    return false;
   }
+
+  return parsed.tier.symbol === filter;
 }
 
 const CONCENTRATION_SUFFIX_RE =

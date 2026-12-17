@@ -26,6 +26,13 @@ const VALID_ORIGINS = new Set<PerfumeOrigin>(['Nacional', 'Internacional']);
 const VALID_CONCENTRATIONS = new Set<ConcentrationType>(CONCENTRATION_TYPE_OPTIONS);
 const VALID_ACCORDS = new Set<AccordName>(ALL_ACCORD_NAMES);
 const VALID_PRICE_RANGES = new Set<PriceRangeFilter>(['todos', ...PRICE_RANGE_FILTER_OPTIONS]);
+const LEGACY_PRICE_RANGE_MAP: Readonly<Record<string, PriceRangeFilter>> = {
+  'Até R$ 150': '$',
+  'R$ 151 a R$ 300': '$$',
+  'R$ 301 a R$ 500': '$$$',
+  'R$ 501 a R$ 1.000': '$$$$',
+  'Acima de R$ 1.000': '$$$$$',
+};
 const VALID_SORT_OPTIONS = new Set<CatalogSortOption>([
   'recomendacao',
   'afinidade',
@@ -135,11 +142,14 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
           : DEFAULT_CATALOG_FILTER_SNAPSHOT.concentrationFilter;
 
       const occasionFilter = sanitizeSelectValue(record.occasionFilter);
-      const priceRangeFilter: PriceRangeFilter =
-        typeof record.priceRangeFilter === 'string' &&
-        VALID_PRICE_RANGES.has(record.priceRangeFilter as PriceRangeFilter)
-          ? (record.priceRangeFilter as PriceRangeFilter)
-          : DEFAULT_CATALOG_FILTER_SNAPSHOT.priceRangeFilter;
+      const rawPriceRange =
+        typeof record.priceRangeFilter === 'string' ? record.priceRangeFilter : '';
+      const priceRangeFilter: PriceRangeFilter = VALID_PRICE_RANGES.has(
+        rawPriceRange as PriceRangeFilter,
+      )
+        ? (rawPriceRange as PriceRangeFilter)
+        : (LEGACY_PRICE_RANGE_MAP[rawPriceRange] ??
+          DEFAULT_CATALOG_FILTER_SNAPSHOT.priceRangeFilter);
 
       const searchQuery = typeof record.searchQuery === 'string' ? record.searchQuery : '';
       const basedOnPerfumeLabel =
