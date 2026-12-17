@@ -8,16 +8,23 @@ service cloud.firestore {
     //
     // Collection: perfumes
     // Document ID: {perfumeId} (slug string)
-    // Access: Public read-only catalog (managed exclusively via Admin SDK)
+    // Access: Public read-only catalog; admins can create, update, and delete
+    //         validated perfume documents via Admin Product CMS
     //
     // Collection: metadata
     // Document ID: {docId} (e.g., 'catalog')
-    // Access: Public read-only catalog metadata (managed exclusively via Admin SDK)
+    // Access: Public read-only catalog metadata; admins can create and update
+    //         metadata map documents (deletes denied)
     //
     // Collection: admins
     // Document ID: {adminUid} (Firebase Auth UID)
-    // Access: Owner can check existence of own admin marker (`get`);
-    //         `list` and all client writes are denied (managed via Admin SDK)
+    // Fields:
+    //   - uid: string (required, must equal {adminUid}, <= 128 chars)
+    //   - email: string (required, <= 254 chars)
+    //   - role: string (required, must equal 'admin')
+    //   - updatedAt: string (required, <= 64 chars)
+    // Access: Users can check existence of own admin marker (`get`);
+    //         admins can get/list/create/update markers and delete other admins
     //
     // Collection: users
     // Document ID: {userId} (Firebase Auth UID)
@@ -130,6 +137,64 @@ service cloud.firestore {
         quizResult.updatedAt.size() <= 64;
     }
 
+    function isValidAdminMarker(data, adminUid) {
+      return data is map &&
+        hasOnlyAllowedFields(data, ['uid', 'email', 'role', 'updatedAt']) &&
+        hasRequiredFields(data, ['uid', 'email', 'role', 'updatedAt']) &&
+        data.uid is string &&
+        data.uid == adminUid &&
+        data.uid.size() <= 128 &&
+        data.email is string &&
+        data.email.size() <= 254 &&
+        data.role == 'admin' &&
+        data.updatedAt is string &&
+        data.updatedAt.size() <= 64;
+    }
+
+    function isValidPerfumeDoc(data, perfumeId) {
+      return data is map &&
+        hasRequiredFields(data, [
+          'id',
+          'name',
+          'brand',
+          'category',
+          'origin',
+          'concentrationType',
+          'accords',
+          'pyramid',
+          'buyingGuide'
+        ]) &&
+        data.id is string &&
+        data.id == perfumeId &&
+        data.id.size() > 0 &&
+        data.id.size() <= 160 &&
+        data.name is string &&
+        data.name.size() > 0 &&
+        data.name.size() <= 200 &&
+        data.brand is string &&
+        data.brand.size() > 0 &&
+        data.brand.size() <= 120 &&
+        data.category is string &&
+        data.category in ['Original', 'Similar', 'Inspirado'] &&
+        data.origin is string &&
+        data.origin in ['Nacional', 'Internacional'] &&
+        data.concentrationType is string &&
+        data.concentrationType in ['Body Splash', 'Deo Colônia', 'EDT', 'EDP', 'Parfum'] &&
+        data.accords is list &&
+        data.accords.size() > 0 &&
+        data.accords.size() <= 20 &&
+        data.pyramid is map &&
+        hasRequiredFields(data.pyramid, ['topo', 'coracao', 'fundo']) &&
+        data.pyramid.topo is list &&
+        data.pyramid.coracao is list &&
+        data.pyramid.fundo is list &&
+        data.buyingGuide is map &&
+        hasRequiredFields(data.buyingGuide, ['original', 'similares', 'inspirados']) &&
+        data.buyingGuide.original is map &&
+        data.buyingGuide.similares is list &&
+        data.buyingGuide.inspirados is list;
+    }
+
     function isValidUserProfile(data, userId) {
       return data is map &&
         hasOnlyAllowedFields(data, [
@@ -181,17 +246,21 @@ service cloud.firestore {
 
     match /perfumes/{perfumeId} {
       allow read: if true;
-      allow write: if false;
+      allow create, update: if isAdmin() && isValidPerfumeDoc(request.resource.data, perfumeId);
+      allow delete: if isAdmin();
     }
 
     match /metadata/{docId} {
       allow read: if true;
-      allow write: if false;
+      allow create, update: if isAdmin() && request.resource.data is map;
+      allow delete: if false;
     }
 
     match /admins/{adminUid} {
-      allow get: if isAuthenticated() && request.auth.uid == adminUid;
-      allow list, write: if false;
+      allow get: if isAuthenticated() && (request.auth.uid == adminUid || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && isValidAdminMarker(request.resource.data, adminUid);
+      allow delete: if isAdmin() && request.auth.uid != adminUid;
     }
 
     match /users/{userId} {
@@ -204,7 +273,7 @@ service cloud.firestore {
         uidNotModified() &&
         isValidUserProfile(request.resource.data, userId) &&
         (!('createdAt' in resource.data) || request.resource.data.createdAt == resource.data.createdAt);
-      allow delete: if isAuthenticatedOwner(userId);
+      allow delete: if isAuthenticatedOwner(userId) || (isAdmin() && request.auth.uid != userId);
     }
 
     // Default deny catch-all for any unmatched paths or subcollections

@@ -294,6 +294,25 @@ export class FirebasePerfumeRepository implements IPerfumeRepository {
     }
   }
 
+  applyCatalogUpdate(
+    perfumes: readonly Perfume[],
+    mutatedPerfume?: Perfume,
+    deletedId?: string,
+  ): void {
+    if (mutatedPerfume) {
+      this.hydratedById.set(mutatedPerfume.id, mutatedPerfume);
+    }
+    if (deletedId) {
+      this.hydratedById.delete(deletedId);
+    }
+    const merged = this.mergeHydratedRecords(perfumes);
+    this.cachedPerfumes = merged;
+    this.catalogMeta = this.buildMetaFromPerfumes(merged, true);
+    this.bootstrapResult = { perfumes: merged.slice(0, 24), meta: this.catalogMeta };
+    this.notifyListeners(merged);
+    void this.bundleCache.write(merged);
+  }
+
   private buildMetaFromPerfumes(
     perfumes: readonly Perfume[],
     isComplete: boolean,

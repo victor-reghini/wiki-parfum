@@ -173,12 +173,12 @@ input[type="range"].accord-range::-moz-range-thumb {
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: none;
   }
 }
 
 .atelier-fade-in {
-  animation: atelierFadeIn 0.22s ease-out forwards;
+  animation: atelierFadeIn 0.22s ease-out;
 }
 
 .perfume-card {

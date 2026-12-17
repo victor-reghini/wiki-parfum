@@ -4,6 +4,7 @@ import { ManageComparisonUseCase } from '../../application/useCases/ManageCompar
 import { ManageFavoritesUseCase } from '../../application/useCases/ManageFavoritesUseCase';
 import { ManageRatingsUseCase } from '../../application/useCases/ManageRatingsUseCase';
 import { RankPerfumesUseCase } from '../../application/useCases/RankPerfumesUseCase';
+import type { IAdminCatalogRepository } from '../../domain/repositories/AdminCatalogRepository';
 import type { IAuthGateway } from '../../domain/repositories/AuthGateway';
 import type { ICatalogFilterStorage } from '../../domain/repositories/CatalogFilterStorage';
 import type { IPerfumeRepository } from '../../domain/repositories/PerfumeRepository';
@@ -12,6 +13,7 @@ import {
   WeightedAccordCompatibilityScorer,
   type ICompatibilityScorer,
 } from '../../domain/services/CompatibilityScorer';
+import { FirebaseAdminCatalogRepository } from '../firebase/FirebaseAdminCatalogRepository';
 import { FirebaseAuthGateway } from '../firebase/FirebaseAuthGateway';
 import {
   resolveFirebaseAuthConfig,
@@ -22,6 +24,7 @@ import { FirestoreUserProfileRepository } from '../firebase/FirestoreUserProfile
 import { createFirebasePerfumeRepository } from '../repositories/FirebasePerfumeRepository';
 import { StaticEducationRepository } from '../repositories/StaticEducationRepository';
 import { StaticPerfumeRepository } from '../repositories/StaticPerfumeRepository';
+import { LocalAdminCatalogRepository } from '../storage/LocalAdminCatalogRepository';
 import { LocalCatalogFilterStorage } from '../storage/LocalCatalogFilterStorage';
 import { LocalComparisonStorage } from '../storage/LocalComparisonStorage';
 import { LocalFavoritesStorage } from '../storage/LocalFavoritesStorage';
@@ -41,6 +44,7 @@ export interface AppDependencies {
   readonly catalogFilterStorage: ICatalogFilterStorage;
   readonly authGateway: IAuthGateway;
   readonly userProfileRepository: IUserProfileRepository;
+  readonly adminCatalogRepository: IAdminCatalogRepository;
   readonly localSyncMetadata: LocalSyncMetadataStorage;
 }
 
@@ -75,6 +79,10 @@ export function createAppDependencies(env?: Record<string, string | undefined>):
   const userProfileRepository: IUserProfileRepository = firebaseAuthConfig
     ? new FirestoreUserProfileRepository(firebaseAuthConfig)
     : new NoopUserProfileRepository();
+  const cmsConfig = firebaseConfig ?? firebaseAuthConfig;
+  const adminCatalogRepository: IAdminCatalogRepository = cmsConfig
+    ? new FirebaseAdminCatalogRepository(cmsConfig)
+    : new LocalAdminCatalogRepository();
 
   return {
     perfumeRepository,
@@ -88,6 +96,7 @@ export function createAppDependencies(env?: Record<string, string | undefined>):
     catalogFilterStorage,
     authGateway,
     userProfileRepository,
+    adminCatalogRepository,
     localSyncMetadata,
   };
 }

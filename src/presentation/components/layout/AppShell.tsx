@@ -12,7 +12,7 @@ import {
   UserIcon,
 } from '../icons/AtelierIcons';
 
-export type AppPage = 'catalog' | 'favorites' | 'quiz' | 'detail' | 'guide' | 'admin';
+export type AppPage = 'catalog' | 'favorites' | 'compare' | 'quiz' | 'detail' | 'guide' | 'admin';
 
 interface AppShellProps {
   readonly currentPage: AppPage;
@@ -150,11 +150,6 @@ export function AppShell({
                 <span className="max-w-[96px] truncate">
                   {currentUser ? shortUserName : 'Perfil'}
                 </span>
-                {favoritesCount > 0 && (
-                  <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full text-[10px] font-bold bg-[#F9EFEE] text-[#8C3B32] border border-[#C9857C]/50 tabular-nums">
-                    {favoritesCount}
-                  </span>
-                )}
                 {isSyncingAccount && (
                   <span className="sr-only">Sincronizando dados</span>
                 )}
@@ -193,24 +188,17 @@ export function AppShell({
                       setIsProfileMenuOpen(false);
                       onNavigate('favorites');
                     }}
-                    className={`w-full min-h-[42px] px-3 py-2 rounded-xl flex items-center justify-between gap-2 text-xs font-semibold transition ${
+                    className={`w-full min-h-[42px] px-3 py-2 rounded-xl flex items-center gap-2 text-xs font-semibold transition ${
                       currentPage === 'favorites'
                         ? 'bg-sand text-charcoal'
                         : 'text-charcoal hover:bg-alabaster'
                     }`}
                   >
-                    <span className="inline-flex items-center gap-2">
-                      <HeartIcon
-                        className="w-4 h-4 text-[#B8685E]"
-                        filled={currentPage === 'favorites' || favoritesCount > 0}
-                      />
-                      <span>Favoritos</span>
-                    </span>
-                    {favoritesCount > 0 && (
-                      <span className="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-bold bg-[#F9EFEE] text-[#8C3B32] border border-[#C9857C]/50 tabular-nums">
-                        {favoritesCount}
-                      </span>
-                    )}
+                    <HeartIcon
+                      className="w-4 h-4 text-[#B8685E]"
+                      filled={currentPage === 'favorites' || favoritesCount > 0}
+                    />
+                    <span>Favoritos</span>
                   </button>
 
                   {currentUser ? (
@@ -356,11 +344,10 @@ export function AppShell({
             icon={<CatalogGridIcon className="w-5 h-5" />}
           />
           <MobileNavButton
-            active={false}
+            active={currentPage === 'compare'}
             label="Comparar"
-            ariaLabel={`Comparar (${comparisonCount})`}
-            badgeCount={comparisonCount}
-            onClick={onOpenComparison}
+            ariaLabel="Comparar fragrâncias"
+            onClick={() => onNavigate('compare')}
             icon={<CompareScaleIcon className="w-5 h-5" />}
           />
           <MobileNavButton
@@ -422,14 +409,12 @@ function MobileNavButton({
   active,
   label,
   ariaLabel,
-  badgeCount,
   onClick,
   icon,
 }: {
   readonly active: boolean;
   readonly label: string;
   readonly ariaLabel?: string;
-  readonly badgeCount?: number;
   readonly onClick: () => void;
   readonly icon: ReactNode;
 }) {
@@ -443,14 +428,7 @@ function MobileNavButton({
         active ? 'text-sage bg-sand font-semibold' : 'text-slate hover:text-charcoal'
       }`}
     >
-      <span className="relative inline-flex">
-        {icon}
-        {typeof badgeCount === 'number' && badgeCount > 0 && (
-          <span className="absolute -top-1.5 -right-2.5 min-w-[16px] h-4 px-1 rounded-full bg-sage text-white text-[10px] font-bold inline-flex items-center justify-center tabular-nums">
-            {badgeCount}
-          </span>
-        )}
-      </span>
+      <span className="relative inline-flex">{icon}</span>
       <span className="text-[11px] leading-tight truncate max-w-full">{label}</span>
     </button>
   );

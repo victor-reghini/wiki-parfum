@@ -1,14 +1,25 @@
 rules_version = '2';
 service firebase.storage {
   match /b/{bucket}/o {
+    function isAdmin() {
+      return request.auth != null && (
+        request.auth.token.admin == true ||
+        firestore.exists(/databases/(default)/documents/admins/$(request.auth.uid))
+      );
+    }
+
     match /perfumes/{allPaths=**} {
       allow read: if true;
-      allow write: if false;
+      allow write: if isAdmin() &&
+        request.resource.size <= 5 * 1024 * 1024 &&
+        request.resource.contentType.matches('image/.*');
     }
 
     match /catalog/{allPaths=**} {
       allow read: if true;
-      allow write: if false;
+      allow write: if isAdmin() &&
+        request.resource.size <= 45 * 1024 * 1024 &&
+        request.resource.contentType.matches('application/json.*');
     }
   }
 }

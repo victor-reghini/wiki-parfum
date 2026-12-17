@@ -225,4 +225,47 @@ export class FirestoreUserProfileRepository implements IUserProfileRepository {
     });
     return profiles;
   }
+
+  async listAdminUids(): Promise<ReadonlySet<string>> {
+    const [db, { collection, getDocs }] = await Promise.all([
+      getFirebaseFirestore(this.config),
+      import('firebase/firestore'),
+    ]);
+    const snapshot = await getDocs(collection(db, 'admins'));
+    const uids = new Set<string>();
+    snapshot.forEach((docSnap) => {
+      uids.add(docSnap.id);
+    });
+    return uids;
+  }
+
+  async grantAdmin(uid: string, email: string): Promise<void> {
+    const [db, { doc, setDoc }] = await Promise.all([
+      getFirebaseFirestore(this.config),
+      import('firebase/firestore'),
+    ]);
+    await setDoc(doc(db, 'admins', uid), {
+      uid,
+      email,
+      role: 'admin',
+      updatedAt: new Date().toISOString(),
+    });
+  }
+
+  async revokeAdmin(uid: string): Promise<void> {
+    const [db, { deleteDoc, doc }] = await Promise.all([
+      getFirebaseFirestore(this.config),
+      import('firebase/firestore'),
+    ]);
+    await deleteDoc(doc(db, 'admins', uid));
+  }
+
+  async deleteUserProfile(uid: string): Promise<void> {
+    const [db, { deleteDoc, doc }] = await Promise.all([
+      getFirebaseFirestore(this.config),
+      import('firebase/firestore'),
+    ]);
+    await deleteDoc(doc(db, 'users', uid));
+    await deleteDoc(doc(db, 'admins', uid)).catch(() => undefined);
+  }
 }

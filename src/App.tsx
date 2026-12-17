@@ -33,6 +33,12 @@ const ComparisonModal = lazy(() =>
   })),
 );
 
+const ComparisonPage = lazy(() =>
+  import('./presentation/components/compare/ComparisonPage').then((module) => ({
+    default: module.ComparisonPage,
+  })),
+);
+
 const AuthModal = lazy(() =>
   import('./presentation/components/auth/AuthModal').then((module) => ({
     default: module.AuthModal,
@@ -441,10 +447,10 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
   ]);
 
   useEffect(() => {
-    if (isComparisonOpen && !catalog.isCatalogComplete) {
+    if ((isComparisonOpen || currentPage === 'compare') && !catalog.isCatalogComplete) {
       void catalog.ensureFullCatalog();
     }
-  }, [catalog, isComparisonOpen]);
+  }, [catalog, currentPage, isComparisonOpen]);
 
   useEffect(() => {
     if (typeof document === 'undefined') return;
@@ -452,6 +458,8 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
       document.title = `${selectedPerfume.name} - ${selectedPerfume.brand} | Wiki Parfum`;
     } else if (currentPage === 'favorites') {
       document.title = 'Favoritos | Wiki Parfum';
+    } else if (currentPage === 'compare') {
+      document.title = 'Comparador | Wiki Parfum';
     } else if (currentPage === 'quiz') {
       document.title = 'Quiz Olfativo | Wiki Parfum';
     } else if (currentPage === 'guide') {
@@ -472,8 +480,23 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
       .filter((perfume): perfume is Perfume => perfume !== undefined);
   }, [catalog.perfumes, comparison.comparisonIds, hydratedPerfumes]);
 
-  const handleOpenComparison = useCallback(() => setIsComparisonOpen(true), []);
+  const handleOpenComparison = useCallback(() => {
+    if (
+      typeof window !== 'undefined' &&
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(max-width: 767px)').matches
+    ) {
+      navigateTo('compare');
+      return;
+    }
+    setIsComparisonOpen(true);
+  }, [navigateTo]);
   const handleCloseComparison = useCallback(() => setIsComparisonOpen(false), []);
+  const handleClearComparison = useCallback(() => {
+    comparison.clearComparison();
+    account.scheduleCloudSync();
+    showToast('Mesa comparadora esvaziada.');
+  }, [account, comparison, showToast]);
   const handleClearAllFilters = useCallback(() => {
     catalog.clearAllFilters();
     pushBrowserRoute({ page: 'catalog' });
@@ -495,6 +518,82 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
   const loadAllAdminProfiles = useCallback(
     () => dependencies.userProfileRepository.listAllProfiles(),
     [dependencies.userProfileRepository],
+  );
+  const loadAdminUids = useCallback(
+    () => dependencies.userProfileRepository.listAdminUids(),
+    [dependencies.userProfileRepository],
+  );
+  const handleAdminGrantAdmin = useCallback(
+    async (uid: string, email: string) => {
+      await dependencies.userProfileRepository.grantAdmin(uid, email);
+      showToast('Usuário promovido a administrador.');
+    },
+    [dependencies.userProfileRepository, showToast],
+  );
+  const handleAdminRevokeAdmin = useCallback(
+    async (uid: string) => {
+      await dependencies.userProfileRepository.revokeAdmin(uid);
+      showToast('Permissão de administrador removida.');
+    },
+    [dependencies.userProfileRepository, showToast],
+  );
+  const handleAdminDeleteUserProfile = useCallback(
+    async (uid: string) => {
+      await dependencies.userProfileRepository.deleteUserProfile(uid);
+      showToast('Usuário removido do painel administrativo.');
+    },
+    [dependencies.userProfileRepository, showToast],
+  );
+  const handleAdminFindPerfumeById = useCallback(
+    (perfumeId: string) => dependencies.getCatalog.findById(perfumeId),
+    [dependencies.getCatalog],
+  );
+  const handleAdminUpsertPerfume = useCallback(
+    async (perfume: Perfume, imageFile?: File | null) => {
+      const currentCatalog = catalog.isCatalogComplete
+        ? catalog.perfumes
+        : await catalog.ensureFullCatalog();
+      const result = await dependencies.adminCatalogRepository.upsertPerfume(
+        perfume,
+        currentCatalog,
+        imageFile,
+      );
+      dependencies.getCatalog.applyCatalogUpdate(result.catalog, result.perfume);
+      setHydratedPerfumes((prev) => ({
+        ...prev,
+        [result.perfume.id]: result.perfume,
+      }));
+      showToast(
+        result.publishedToStorage
+          ? 'Perfume salvo e catálogo publicado.'
+          : 'Perfume salvo no catálogo.',
+      );
+    },
+    [catalog, dependencies.adminCatalogRepository, dependencies.getCatalog, showToast],
+  );
+  const handleAdminDeletePerfume = useCallback(
+    async (perfumeId: string) => {
+      const currentCatalog = catalog.isCatalogComplete
+        ? catalog.perfumes
+        : await catalog.ensureFullCatalog();
+      const result = await dependencies.adminCatalogRepository.deletePerfume(
+        perfumeId,
+        currentCatalog,
+      );
+      dependencies.getCatalog.applyCatalogUpdate(result.catalog, undefined, perfumeId);
+      setHydratedPerfumes((prev) => {
+        if (!(perfumeId in prev)) return prev;
+        const next = { ...prev };
+        delete next[perfumeId];
+        return next;
+      });
+      showToast(
+        result.publishedToStorage
+          ? 'Perfume removido e catálogo atualizado.'
+          : 'Perfume removido do catálogo.',
+      );
+    },
+    [catalog, dependencies.adminCatalogRepository, dependencies.getCatalog, showToast],
   );
 
   return (
@@ -593,6 +692,22 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
         </Suspense>
       )}
 
+      {currentPage === 'compare' && (
+        <Suspense fallback={<LoadingState message="Carregando comparador..." />}>
+          <ComparisonPage
+            perfumes={comparedPerfumes}
+            isLoadingCatalog={
+              catalog.status === 'loading' ||
+              (catalog.isLoadingFull && comparedPerfumes.length < comparison.comparisonIds.length)
+            }
+            onRemove={handleToggleCompare}
+            onClear={handleClearComparison}
+            onOpenDetail={openPerfumeDetail}
+            onExploreCatalog={handleExploreCatalog}
+          />
+        </Suspense>
+      )}
+
       {currentPage === 'quiz' && (
         <Suspense fallback={<LoadingState message="Carregando Quiz Olfativo..." />}>
           <QuizPage
@@ -649,8 +764,16 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
           <AdminPanelView
             currentUser={account.user}
             allPerfumes={catalog.perfumes}
+            totalCatalogCount={catalog.totalCatalogCount}
             isLoadingCatalog={catalog.isLoadingFull || catalog.status === 'loading'}
             loadAllProfiles={loadAllAdminProfiles}
+            loadAdminUids={loadAdminUids}
+            onGrantAdmin={handleAdminGrantAdmin}
+            onRevokeAdmin={handleAdminRevokeAdmin}
+            onDeleteUserProfile={handleAdminDeleteUserProfile}
+            onFindPerfumeById={handleAdminFindPerfumeById}
+            onUpsertPerfume={handleAdminUpsertPerfume}
+            onDeletePerfume={handleAdminDeletePerfume}
             onOpenAuth={handleOpenAuth}
             onOpenDetail={openPerfumeDetail}
           />
@@ -664,11 +787,7 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
             perfumes={comparedPerfumes}
             onClose={handleCloseComparison}
             onRemove={handleToggleCompare}
-            onClear={() => {
-              comparison.clearComparison();
-              account.scheduleCloudSync();
-              showToast('Mesa comparadora esvaziada.');
-            }}
+            onClear={handleClearComparison}
             onOpenDetail={openPerfumeDetail}
           />
         </Suspense>

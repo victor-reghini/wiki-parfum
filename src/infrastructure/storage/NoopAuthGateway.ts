@@ -47,4 +47,20 @@ export class NoopUserProfileRepository implements IUserProfileRepository {
   async listAllProfiles(): Promise<readonly UserAccountProfile[]> {
     return [];
   }
+
+  async listAdminUids(): Promise<ReadonlySet<string>> {
+    return new Set();
+  }
+
+  async grantAdmin(): Promise<void> {
+    // No-op when Firebase is not configured
+  }
+
+  async revokeAdmin(): Promise<void> {
+    // No-op when Firebase is not configured
+  }
+
+  async deleteUserProfile(): Promise<void> {
+    // No-op when Firebase is not configured
+  }
 }

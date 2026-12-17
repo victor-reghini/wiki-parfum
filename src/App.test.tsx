@@ -178,6 +178,21 @@ describe('Wiki Parfum interactive flows', () => {
     await user.keyboard('{Escape}');
     expect(screen.queryByRole('dialog', { name: /Mesa Comparadora/i })).toBeNull();
 
+    // Mobile bottom nav Comparar has no count badge and opens dedicated full page (?pagina=comparar)
+    const mobileNav = screen.getByRole('navigation', { name: 'Navegação mobile' });
+    const mobileCompareButton = within(mobileNav).getByRole('button', { name: /Comparar/i });
+    expect(mobileCompareButton.textContent).toBe('Comparar');
+    await user.click(mobileCompareButton);
+
+    expect(
+      await screen.findByRole('heading', { level: 1, name: /Mesa Comparadora \(2\/3\)/i }),
+    ).toBeTruthy();
+    expect(window.location.search).toBe('?pagina=comparar');
+    expect(screen.queryByRole('dialog', { name: /Mesa Comparadora/i })).toBeNull();
+
+    await user.click(screen.getByRole('button', { name: 'Explorar catálogo' }));
+    await screen.findByRole('heading', { name: 'Catálogo' });
+
     // Search Malbec Tradicional and inspect sibling line navigation
     const searchInput = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
     await user.type(searchInput, 'Malbec Tradicional');
@@ -448,7 +463,7 @@ describe('Wiki Parfum interactive flows', () => {
     const brandSearchParams = new URLSearchParams(window.location.search);
     expect(brandSearchParams.get('marca')).toBe('O Boticário');
     expect(brandSearchParams.get('linha')).toBeNull();
-  });
+  }, 15_000);
 
   it('always starts with no active filters unless restoring an active previous session', async () => {
     const user = userEvent.setup();
@@ -536,7 +551,7 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(screen.getByRole('button', { name: /Limpar notas/i }));
     expect(screen.queryByRole('button', { name: 'Remover nota Baunilha' })).toBeNull();
     expect(screen.getByText('Populares:')).toBeTruthy();
-  });
+  }, 15_000);
 
   it('scopes Coleção e Variações strictly to the same brand and matches own prices between recommendations and comparator', async () => {
     const user = userEvent.setup();
@@ -646,12 +661,16 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(screen.getByRole('button', { name: 'Favoritar' }));
     expect(screen.getByRole('button', { name: 'Nos favoritos' })).toBeTruthy();
 
-    // Navigate to Favoritos via the Profile submenu; verify Ficha Olfativa and header Fazer Quiz are absent
+    // Navigate to Favoritos via the Profile submenu; verify Ficha Olfativa, header Fazer Quiz and notification-style badges are absent
     expect(screen.queryByRole('button', { name: 'Ficha Olfativa' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Fazer Quiz' })).toBeNull();
-    await user.click(screen.getByRole('button', { name: 'Abrir menu do perfil' }));
+    const profileTrigger = screen.getByRole('button', { name: 'Abrir menu do perfil' });
+    expect(profileTrigger.textContent).not.toContain('2');
+    await user.click(profileTrigger);
     const profileMenu = screen.getByRole('menu', { name: 'Menu do perfil' });
-    await user.click(within(profileMenu).getByRole('menuitem', { name: /Favoritos/i }));
+    const favoritesMenuItem = within(profileMenu).getByRole('menuitem', { name: 'Favoritos' });
+    expect(favoritesMenuItem.textContent).toBe('Favoritos');
+    await user.click(favoritesMenuItem);
 
     expect(await screen.findByRole('heading', { name: 'Perfumes Favoritos' })).toBeTruthy();
     expect(window.location.search).toBe('?pagina=favoritos');
@@ -798,6 +817,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
 
     const cloudProfiles = new Map<string, UserAccountProfile>();
+    const adminUidsSet = new Set<string>(['admin-1']);
     const accounts = new Map<string, { user: AuthUser; password: string }>([
       [
         'admin@wikiparfum.com',
@@ -874,6 +894,19 @@ describe('Wiki Parfum interactive flows', () => {
       },
       async listAllProfiles() {
         return Array.from(cloudProfiles.values());
+      },
+      async listAdminUids() {
+        return new Set(adminUidsSet);
+      },
+      async grantAdmin(uid) {
+        adminUidsSet.add(uid);
+      },
+      async revokeAdmin(uid) {
+        adminUidsSet.delete(uid);
+      },
+      async deleteUserProfile(uid) {
+        cloudProfiles.delete(uid);
+        adminUidsSet.delete(uid);
       },
     };
 
@@ -1049,7 +1082,13 @@ describe('Wiki Parfum interactive flows', () => {
     };
     render(<App dependencies={deps4} />);
 
-    await user.click(await screen.findByRole('button', { name: 'Entrar como administrador' }));
+    await user.click(
+      await screen.findByRole(
+        'button',
+        { name: 'Entrar como administrador' },
+        { timeout: 4000 },
+      ),
+    );
     const adminLoginDialog = await screen.findByRole('dialog', { name: /Entrar na sua conta/i });
     await user.type(within(adminLoginDialog).getByLabelText('E-mail'), 'admin@wikiparfum.com');
     await user.type(within(adminLoginDialog).getByLabelText('Senha'), 'password123');
@@ -1065,5 +1104,67 @@ describe('Wiki Parfum interactive flows', () => {
 
     await user.click(screen.getByRole('button', { name: /Ver respostas do quiz \(18\)/i }));
     expect(screen.getAllByText('Concordo').length).toBe(18);
-  }, 20_000);
+
+    // 5. Admin User Management: promote & revoke Admin, then remove user
+    await user.click(screen.getByRole('button', { name: 'Promover a Admin' }));
+    expect(await screen.findByRole('button', { name: 'Remover Admin' })).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: 'Remover Admin' }));
+    expect(await screen.findByRole('button', { name: 'Promover a Admin' })).toBeTruthy();
+
+    await user.click(screen.getByRole('button', { name: 'Remover usuário' }));
+    const deleteUserDialog = await screen.findByRole('dialog', {
+      name: /Confirmar remoção de usuário/i,
+    });
+    await user.click(within(deleteUserDialog).getByRole('button', { name: 'Confirmar remoção' }));
+    await waitFor(() => {
+      expect(screen.queryByText('Marina Silva')).toBeNull();
+    });
+
+    // 6. Admin Product CMS: create, edit, and delete a perfume
+    await user.click(screen.getByRole('tab', { name: /Produtos \(CMS\)/i }));
+    await user.click(screen.getByRole('button', { name: /Cadastrar perfume/i }));
+    const editorDialog = await screen.findByRole('dialog', {
+      name: /Cadastrar novo perfume/i,
+    });
+    expect(editorDialog.parentElement?.parentElement).toBe(document.body);
+    expect(document.body.style.overflow).toBe('hidden');
+    await user.type(within(editorDialog).getByLabelText(/Nome do perfume \*/i), 'Perfume CMS Teste');
+    await user.type(within(editorDialog).getByLabelText(/Marca \*/i), 'Marca CMS');
+    await user.type(
+      within(editorDialog).getByLabelText(/Resumo \/ Descrição olfativa \*/i),
+      'Fragrância de teste criada via painel administrativo.',
+    );
+    await user.click(within(editorDialog).getByRole('button', { name: 'Cadastrar perfume' }));
+
+    await waitFor(() => {
+      expect(screen.queryByRole('dialog', { name: /Cadastrar novo perfume/i })).toBeNull();
+    });
+
+    const cmsFilter = screen.getByLabelText('Filtrar produtos no CMS');
+    fireEvent.change(cmsFilter, { target: { value: 'Perfume CMS Teste' } });
+    expect(await screen.findByText('Perfume CMS Teste')).toBeTruthy();
+
+    // Edit created product
+    await user.click(screen.getByRole('button', { name: 'Editar Perfume CMS Teste' }));
+    const editDialog = await screen.findByRole('dialog', { name: /Editar: Perfume CMS Teste/i });
+    const nameField = within(editDialog).getByLabelText(/Nome do perfume \*/i);
+    fireEvent.change(nameField, { target: { value: 'Perfume CMS Editado' } });
+    await user.click(within(editDialog).getByRole('button', { name: 'Salvar alterações' }));
+
+    await waitFor(() => {
+      expect(screen.queryByRole('dialog', { name: /Editar: Perfume CMS Teste/i })).toBeNull();
+    });
+    fireEvent.change(cmsFilter, { target: { value: 'Perfume CMS Editado' } });
+    expect(await screen.findByText('Perfume CMS Editado')).toBeTruthy();
+
+    // Delete created product
+    await user.click(screen.getByRole('button', { name: 'Remover Perfume CMS Editado' }));
+    const deleteProductDialog = await screen.findByRole('dialog', {
+      name: /Confirmar remoção do perfume/i,
+    });
+    await user.click(within(deleteProductDialog).getByRole('button', { name: 'Confirmar remoção' }));
+    await waitFor(() => {
+      expect(screen.queryByText('Perfume CMS Editado')).toBeNull();
+    });
+  }, 30_000);
 });

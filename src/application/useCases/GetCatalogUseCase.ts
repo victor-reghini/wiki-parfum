@@ -45,4 +45,12 @@ export class GetCatalogUseCase {
   subscribe(listener: (perfumes: readonly Perfume[]) => void): () => void {
     return this.repository.subscribe ? this.repository.subscribe(listener) : () => undefined;
   }
+
+  applyCatalogUpdate(
+    perfumes: readonly Perfume[],
+    mutatedPerfume?: Perfume,
+    deletedId?: string,
+  ): void {
+    this.repository.applyCatalogUpdate?.(perfumes, mutatedPerfume, deletedId);
+  }
 }

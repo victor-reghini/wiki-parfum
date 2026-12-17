@@ -25,4 +25,9 @@ export interface IPerfumeRepository {
   loadFull?(): Promise<readonly Perfume[]>;
   getMetadata?(): CatalogSnapshotMeta | null;
   subscribe?(listener: (perfumes: readonly Perfume[]) => void): () => void;
+  applyCatalogUpdate?(
+    perfumes: readonly Perfume[],
+    mutatedPerfume?: Perfume,
+    deletedId?: string,
+  ): void;
 }
