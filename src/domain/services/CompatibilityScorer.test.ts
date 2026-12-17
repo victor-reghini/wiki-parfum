@@ -11,6 +11,7 @@ import {
 } from '../../domain/services/noteFilterUtils';
 import {
   matchesPriceRangeFilter,
+  normalizeBrandForComparison,
   parsePerfumePriceBounds,
   resolvePerfumeOwnPriceRange,
 } from '../../domain/services/perfumePriceUtils';
@@ -421,8 +422,61 @@ describe('Catalog deduplication and own-price consistency', () => {
       'alabsar',
       'maisonalhambra',
       'Loccitane',
+      'Banderas',
+      'Gianni Versace',
+      'Kintessence LLC BDK',
+      'Kintessence LLC Frapin',
+      'Kintessence LLC Goldfield & Banks',
+      'Kintessence LLC Liquides Imaginaires',
+      'LuckyScent Indult',
+      'LuckyScent Widian',
+      'Beta Beauty Marc-Antoine Barrios',
+      'PROFUSA FRAGRANCES, INC Profumum Roma',
+      'House of Oud',
+      "Etat Libre D'Orange",
+      'NYSOS PARFUM',
+      'Cosmic Kylie Jenner',
+      'KYLIE JENNER',
+      'Chanson DEau',
+      'J del Pozo',
+      'JESUS DEL POZO',
+      'Assala Prime',
     ]);
     expect(PERFUMES_CATALOG.some((item) => deprecatedBrands.has(item.brand))).toBe(false);
+
+    const powerUrban = PERFUMES_CATALOG.filter(
+      (item) => /power of seduction power urban/i.test(item.name),
+    );
+    expect(powerUrban).toHaveLength(1);
+    expect(powerUrban[0].brand).toBe('Antonio Banderas');
+
+    const compactKey = (value: string) =>
+      value
+        .normalize('NFD')
+        .replace(/\p{Diacritic}/gu, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]/g, '');
+    const genderBucket = (p: (typeof PERFUMES_CATALOG)[number]) => {
+      const norm = normalizeBrandForComparison(p.name);
+      if (/\b(for women|for woman|for her|pour femme|feminino|feminina|fem)\b/.test(norm)) {
+        return 'F';
+      }
+      if (/\b(for men|for man|for him|pour homme|masculino|masculina|masc|homme|man)\b/.test(norm)) {
+        return 'M';
+      }
+      return p.audience === 'Feminino' ? 'F' : p.audience === 'Masculino' ? 'M' : 'U';
+    };
+    const seenKeys = new Set<string>();
+    for (const perfume of PERFUMES_CATALOG) {
+      let clean = normalizeBrandForComparison(perfume.name);
+      const nb = normalizeBrandForComparison(perfume.brand);
+      if (nb && clean.startsWith(`${nb} `)) {
+        clean = clean.slice(nb.length).trim();
+      }
+      const key = `${compactKey(perfume.brand)}::${compactKey(clean)}::${perfume.concentrationType}::${genderBucket(perfume)}`;
+      expect(seenKeys.has(key)).toBe(false);
+      seenKeys.add(key);
+    }
 
     for (const perfume of PERFUMES_CATALOG) {
       for (const rec of [...perfume.buyingGuide.similares, ...perfume.buyingGuide.inspirados]) {

@@ -451,7 +451,7 @@
           "linkedPerfumeId": "lanvin-l-homme"
         },
         {
-          "name": "Enigma |",
+          "name": "Enigma",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -469,125 +469,6 @@
           "searchQuery": "Ohana Kameala WESAL comprar",
           "description": "Compartilha notas de Bergamota na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "ohana-kameala-wesal"
-        }
-      ]
-    }
-  },
-  {
-    "id": "antonio-banderas-blue-seduction",
-    "name": "Blue Seduction",
-    "brand": "Antonio Banderas",
-    "line": "Blue",
-    "imageUrl": "/images/perfumes/antonio-banderas-blue-seduction.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Espanha",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Doce Floral branco",
-    "perfumer": "Olivier Cresp",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Antonio Banderas alinhado à proposta doce floral branco",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Antonio Banderas centrada nos acordes doce e floral branco.",
-    "summary": "Blue Seduction, de Antonio Banderas, apresenta construção doce floral branco voltada ao público feminino. Abre com Pera e Framboesa, evolui com Rosa e Violeta e firma base de Rosa e Violeta.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "doce",
-        "pct": 84
-      },
-      {
-        "name": "floral branco",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "aquático",
-        "pct": 75
-      },
-      {
-        "name": "atalcado",
-        "pct": 66
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pera",
-        "Framboesa",
-        "Rosa"
-      ],
-      "coracao": [
-        "Rosa",
-        "Violeta",
-        "Açúcar"
-      ],
-      "fundo": [
-        "Rosa",
-        "Violeta",
-        "Açúcar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Antonio Banderas Blue Seduction (100ml)",
-        "brand": "Antonio Banderas",
-        "priceRange": "R$ 150 a R$ 210 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Antonio Banderas Blue Seduction comprar",
-        "note": "Versão EDT de Antonio Banderas comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "J'adore",
-          "brand": "Dior",
-          "similarityLabel": "Proposta doce e floral branco semelhante (81%)",
-          "priceRange": "R$ 740 a R$ 940 (ref. BR)",
-          "searchQuery": "Dior Jadore Eau de Parfum 100ml comprar",
-          "description": "Compartilha notas de Pera, Framboesa, Rosa na proposta floral frutado dourado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "dior-jadore-edp"
-        },
-        {
-          "name": "Floratta Red Blossom",
-          "brand": "O Boticário",
-          "similarityLabel": "Proposta doce e floral branco semelhante (73%)",
-          "priceRange": "R$ 144 a R$ 169 (ref. BR)",
-          "searchQuery": "O Boticario Floratta Red Blossom comprar",
-          "description": "Compartilha notas de Pera, Framboesa, Rosa na proposta floral frutado maçã flor de laranjeira (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "floratta-red-blossom"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Pear Potion Emir Paris Corner",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
-          "searchQuery": "Paris Corner Pear Potion Emir Paris Corner comprar",
-          "description": "Compartilha notas de Pera, Framboesa na proposta doce floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-pear-potion-emir"
         }
       ]
     }
@@ -685,7 +566,7 @@
       },
       "similares": [
         {
-          "name": "Claudia Leitte",
+          "name": "Claudia Leitte Desodorante Colônia",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
           "priceRange": "R$ 110 a R$ 149 (ref. BR)",
@@ -714,7 +595,8 @@
           "linkedPerfumeId": "in-the-box-perfumes-le-coton-blanc"
         }
       ]
-    }
+    },
+    "year": 2008
   },
   {
     "id": "antonio-banderas-blue-seduction-wave",
@@ -1288,7 +1170,7 @@
           "linkedPerfumeId": "malbec-noir"
         },
         {
-          "name": "Montblanc Vetiver Glacier",
+          "name": "Vetiver Glacier",
           "brand": "Montblanc",
           "similarityLabel": "Alta afinidade especiado e amadeirado (97%)",
           "priceRange": "R$ 1.310 a R$ 1.670 (ref. BR)",
@@ -1421,7 +1303,7 @@
       ],
       "inspirados": [
         {
-          "name": "XIX - Inspiração Olfativa La Vie Est Belle | Lancôme -",
+          "name": "XIX (La Vie Est Belle)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -1530,7 +1412,7 @@
           "linkedPerfumeId": "adolfo-dominguez-neroli-eau-de-toioette"
         },
         {
-          "name": "Yara Elixir Lattafa",
+          "name": "Yara Elixir",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
           "priceRange": "R$ 249 a R$ 339 (ref. BR)",
@@ -1643,7 +1525,7 @@
       },
       "similares": [
         {
-          "name": "Voce Viva",
+          "name": "Voce Viva Eau de Parfum",
           "brand": "Valentino",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 620 a R$ 810 (ref. BR)",
@@ -2120,7 +2002,7 @@
           "linkedPerfumeId": "adolfo-dominguez-neroli-eau-de-toioette"
         },
         {
-          "name": "Yara Elixir Lattafa",
+          "name": "Yara Elixir",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
           "priceRange": "R$ 249 a R$ 339 (ref. BR)",
@@ -2470,7 +2352,7 @@
       },
       "similares": [
         {
-          "name": "Sweet |Inspiração Olfativa Scandal By Night",
+          "name": "Sweet",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 135 a R$ 169 (ref. BR)",
@@ -2736,125 +2618,6 @@
     }
   },
   {
-    "id": "antonio-banderas-her-secret-flame-fem",
-    "name": "HER SECRET FLAME FEM",
-    "brand": "Antonio Banderas",
-    "line": "HER",
-    "imageUrl": "/images/perfumes/antonio-banderas-her-secret-flame-fem.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Espanha",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Antonio Banderas",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Antonio Banderas alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Antonio Banderas centrada nos acordes amadeirado e âmbar.",
-    "summary": "HER SECRET FLAME FEM, de Antonio Banderas, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com frutadas de ameixa e No centro, evolui com do jasmim. Para fechar e as e firma base de de âmbar e sensual.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "frutadas de ameixa",
-        "No centro",
-        "as"
-      ],
-      "coracao": [
-        "do jasmim. Para fechar",
-        "as"
-      ],
-      "fundo": [
-        "de âmbar",
-        "sensual",
-        "marcante",
-        "perfeita para momentos especiais.\""
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Antonio Banderas HER SECRET FLAME FEM (100ml)",
-        "brand": "Antonio Banderas",
-        "priceRange": "R$ 210 a R$ 270 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Antonio Banderas HER SECRET FLAME FEM comprar",
-        "note": "Versão oficial EDT de Antonio Banderas comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Decadence",
-          "brand": "Marc Jacobs",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 420 a R$ 510 (ref. BR)",
-          "searchQuery": "Marc Jacobs Decadence comprar",
-          "description": "Compartilha notas de frutadas de ameixa, do jasmim. Para fechar, de âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "marc-jacobs-decadence"
-        },
-        {
-          "name": "Ghala",
-          "brand": "Al Wataniah",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 120 a R$ 170 (ref. BR)",
-          "searchQuery": "Al Wataniah Ghala comprar",
-          "description": "Compartilha notas de do jasmim. Para fechar, de âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-wataniah-ghala"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXIX - Inspiração Olfativa Prada L´Homme | Prada - comprar",
-          "description": "Compartilha notas de de âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
-        }
-      ]
-    }
-  },
-  {
     "id": "antonio-banderas-intense-the-icon-supreme",
     "name": "Intense The Icon Supreme",
     "brand": "Antonio Banderas",
@@ -2945,12 +2708,12 @@
       "similares": [
         {
           "name": "The Icon Supreme Intense",
-          "brand": "Banderas",
+          "brand": "Antonio Banderas",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 140 a R$ 190 (ref. BR)",
           "searchQuery": "Banderas The Icon Supreme Intense comprar",
           "description": "Compartilha notas de Bergamota, neroli, cardamomo na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "banderas-the-icon-supreme-intense"
+          "linkedPerfumeId": "antonio-banderas-the-icon-supreme-intense"
         },
         {
           "name": "L'Homme",
@@ -3073,13 +2836,13 @@
           "linkedPerfumeId": "jean-paul-gaultier-essence-de"
         },
         {
-          "name": "King of Seduction Absolute",
-          "brand": "Banderas",
+          "name": "Marinho",
+          "brand": "Be",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
-          "searchQuery": "Banderas King of Seduction Absolute comprar",
-          "description": "Compartilha notas de Pomela, Toranja, Amêndoa Verde na proposta familia olfativa: (EDT (5 a 15%)).",
-          "linkedPerfumeId": "banderas-king-of-seduction-absolute"
+          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
+          "searchQuery": "Be Marinho comprar",
+          "description": "Compartilha notas de Lavanda, Vetiver na proposta familia olfativa: (Deo Colônia (5 a 10%)).",
+          "linkedPerfumeId": "be-marinho"
         }
       ],
       "inspirados": [
@@ -3665,13 +3428,13 @@
           "linkedPerfumeId": "john-varvatos-x-nick-jonas-silver"
         },
         {
-          "name": "Power of Seduction Power Urban",
-          "brand": "Banderas",
+          "name": "Encre Noire A L'Extreme",
+          "brand": "Lalique",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 150 a R$ 200 (ref. BR)",
-          "searchQuery": "Banderas Power of Seduction Power Urban comprar",
-          "description": "Compartilha notas de é fresca, amadeirada aromática.  Nela, o sândalo na proposta familia olfativa: (EDT (5 a 15%)).",
-          "linkedPerfumeId": "banderas-power-of-seduction-power-urban"
+          "priceRange": "R$ 210 a R$ 280 (ref. BR)",
+          "searchQuery": "Lalique Encre Noire A L'Extreme comprar",
+          "description": "Compartilha notas de o sândalo na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lalique-encre-noire-a-l-extreme"
         }
       ],
       "inspirados": [
@@ -3901,7 +3664,7 @@
       },
       "similares": [
         {
-          "name": "Le Male",
+          "name": "Le Male Eau de Toilette",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 560 a R$ 690 (ref. BR)",
@@ -4161,7 +3924,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lxxxv",
+          "name": "LXXXV (Goldea)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -4273,7 +4036,7 @@
           "linkedPerfumeId": "rabanne-invictus-aqua"
         },
         {
-          "name": "Nautica Voyage Eau de Toilette",
+          "name": "Voyage",
           "brand": "Nautica",
           "similarityLabel": "Alta afinidade aquático e fresco (90%)",
           "priceRange": "R$ 130 a R$ 190 (ref. BR)",
@@ -4291,126 +4054,6 @@
           "searchQuery": "Nuancielo N047 comprar",
           "description": "Compartilha notas de Bergamota na proposta aromático aquático cítrico (EDP (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-n047"
-        }
-      ]
-    }
-  },
-  {
-    "id": "banderas-blue-seduction-women",
-    "name": "Blue Seduction for Women",
-    "brand": "Antonio Banderas",
-    "line": "Seduction",
-    "imageUrl": "/images/perfumes/banderas-blue-seduction-women.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Espanha",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Aquático Melão Pera",
-    "perfumer": "Perfumaria Antonio Banderas",
-    "year": 2008,
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (8 a 14%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h45)",
-    "bottleColorType": "Frasco Seduction (Floral Aquático Melão Pera)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#9CD8EC",
-    "bottleAccentHex": "#5E98AD",
-    "bottleMeaning": "Identidade visual da linha Seduction com foco em frutado e aquático.",
-    "summary": "Blue Seduction for Women de Antonio Banderas traz perfil floral aquático melão pera com notas de Melão, Folha de Violeta, Peônia, Patchouli.",
-    "occasions": [
-      "Dia",
-      "Verão",
-      "Primavera",
-      "Trabalho"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 86,
-      "verao": 92,
-      "outono": 68,
-      "dia": 88,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "frutado",
-        "pct": 90
-      },
-      {
-        "name": "aquático",
-        "pct": 88
-      },
-      {
-        "name": "fresco",
-        "pct": 86
-      },
-      {
-        "name": "floral branco",
-        "pct": 76
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Melão",
-        "Folha de Violeta",
-        "Pera",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Peônia",
-        "Gardênia",
-        "Jasmim",
-        "Lírio-do-Vale",
-        "Rosa Búlgara"
-      ],
-      "fundo": [
-        "Patchouli",
-        "Almíscar",
-        "Benjoim",
-        "Framboesa"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Antonio Banderas Blue Seduction for Women (50ml, 100ml)",
-        "brand": "Antonio Banderas",
-        "priceRange": "R$ 135 a R$ 189 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Antonio Banderas Blue Seduction for Women comprar",
-        "note": "Versão oficial EDT (8 a 14%) dentro da linha Seduction de Antonio Banderas."
-      },
-      "similares": [
-        {
-          "name": "Ninfa das Águas",
-          "brand": "L'Occitane au Brésil",
-          "similarityLabel": "Alta afinidade frutado e aquático (91%)",
-          "priceRange": "R$ 169 a R$ 219 (ref. BR)",
-          "searchQuery": "Loccitane au Bresil Ninfa das Aguas Colonia comprar",
-          "description": "Compartilha notas de Pera, Lírio-do-Vale, Rosa Búlgara na proposta floral verde aquático (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "loccitane-ninfa-das-aguas"
-        },
-        {
-          "name": "Delina La Rosée Eau de Parfum",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Alta afinidade frutado e aquático (91%)",
-          "priceRange": "R$ 1.990 a R$ 2.490 (ref. BR)",
-          "searchQuery": "Parfums de Marly Delina La Rosee Eau de Parfum comprar",
-          "description": "Compartilha notas de Pera, Bergamota, Peônia na proposta floral frutado aquático (EDP (15 a 20%)).",
-          "linkedPerfumeId": "pdm-delina-la-rosee"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Elegance Eau de Parfum",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
-          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
-          "description": "Compartilha notas de Pera, Bergamota, Jasmim na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-elegance-edp"
         }
       ]
     }
@@ -4744,13 +4387,13 @@
       },
       "similares": [
         {
-          "name": "Blue Seduction",
-          "brand": "Banderas",
+          "name": "Blue Seduction for Men",
+          "brand": "Antonio Banderas",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
-          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
+          "priceRange": "R$ 135 a R$ 189 (ref. BR)",
           "searchQuery": "Banderas Blue Seduction comprar",
           "description": "Compartilha notas de Bergamota, Cassis, Hortelã na proposta familia olfativa: (EDT (5 a 15%)).",
-          "linkedPerfumeId": "banderas-blue-seduction"
+          "linkedPerfumeId": "banderas-blue-seduction-men"
         },
         {
           "name": "Most Wanted",
@@ -4991,13 +4634,13 @@
           "linkedPerfumeId": "nishane-thorns-become-roses"
         },
         {
-          "name": "Seduction X",
-          "brand": "Banderas",
+          "name": "Prolixe",
+          "brand": "Histoires de Parfums",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
-          "searchQuery": "Banderas Seduction X comprar",
-          "description": "Compartilha notas de Aromático, Especiado, Amadeirado na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "banderas-seduction-x"
+          "priceRange": "R$ 1.010 a R$ 1.260 (ref. BR)",
+          "searchQuery": "Histoires de Parfums Prolixe comprar",
+          "description": "Compartilha notas de Pimenta-rosa, Cardamomo, Gengibre na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "histoires-de-parfums-prolixe"
         }
       ],
       "inspirados": [
@@ -5127,7 +4770,7 @@
       ],
       "inspirados": [
         {
-          "name": "XLIII - Inspiração Creed Aventus Absolu | Creed-",
+          "name": "XLIII (Creed Aventus Absolu)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -5349,13 +4992,13 @@
           "linkedPerfumeId": "burberry-hero"
         },
         {
-          "name": "The Golden Secret",
-          "brand": "Banderas",
-          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
-          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
-          "searchQuery": "Banderas The Golden Secret comprar",
-          "description": "Compartilha notas de Hortelã, Notas verdes, Maçã na proposta familia olfativa: (EDT (5 a 15%)).",
-          "linkedPerfumeId": "banderas-the-golden-secret"
+          "name": "Parfum",
+          "brand": "Dolce & Gabbana",
+          "similarityLabel": "Proposta frutado e coco semelhante (73%)",
+          "priceRange": "R$ 500 a R$ 640 (ref. BR)",
+          "searchQuery": "Dolce & Gabbana Parfum comprar",
+          "description": "Segue a mesma proposta familia olfativa: (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "dolce-gabbana-parfum"
         }
       ],
       "inspirados": [
@@ -5584,13 +5227,13 @@
           "linkedPerfumeId": "hinode-h-men-impact"
         },
         {
-          "name": "The Icon Attitude",
-          "brand": "Banderas",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
-          "searchQuery": "Banderas The Icon Attitude comprar",
-          "description": "Compartilha notas de Mandarina, Néctar de Pera, Lavanda na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "banderas-the-icon-attitude"
+          "name": "Wild Zone Masc Edt",
+          "brand": "La Rive",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (80%)",
+          "priceRange": "R$ 90 a R$ 140 (ref. BR)",
+          "searchQuery": "La Rive Wild Zone Masc Edt comprar",
+          "description": "Compartilha notas de Mandarina, Lavanda, Gerânio na proposta amadeirado baunilha (EDT (5 a 15%)).",
+          "linkedPerfumeId": "la-rive-wild-zone-masc-edt"
         }
       ],
       "inspirados": [
@@ -5711,7 +5354,7 @@
       ],
       "inspirados": [
         {
-          "name": "Juicy Melange Paris Corner",
+          "name": "Juicy Melange",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 160 a R$ 220 (ref. BR)",
@@ -5827,7 +5470,7 @@
       ],
       "inspirados": [
         {
-          "name": "Juicy Melange Paris Corner",
+          "name": "Juicy Melange",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 160 a R$ 220 (ref. BR)",
@@ -5932,13 +5575,13 @@
           "linkedPerfumeId": "amouage-reflection-45"
         },
         {
-          "name": "The Icon Elixir Intense",
-          "brand": "Banderas",
+          "name": "Bdk Vanille Leather",
+          "brand": "BDK Parfums",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 270 a R$ 340 (ref. BR)",
-          "searchQuery": "Banderas The Icon Elixir Intense comprar",
-          "description": "Compartilha notas de Acorde de Frutas Vermelhas, Jasmim, Pimenta-rosa na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "banderas-the-icon-elixir-intense"
+          "priceRange": "R$ 2.470 a R$ 3.160 (ref. BR)",
+          "searchQuery": "BDK Parfums Bdk Vanille Leather comprar",
+          "description": "Compartilha notas de Jasmim, Pimenta-rosa, Benjoim na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "bdk-parfums-bdk-vanille-leather"
         }
       ],
       "inspirados": [
@@ -6163,13 +5806,13 @@
           "linkedPerfumeId": "montblanc-emblem-elixir"
         },
         {
-          "name": "The Icon Splendid",
-          "brand": "Banderas",
+          "name": "Flashback",
+          "brand": "Curatrix",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 150 a R$ 200 (ref. BR)",
-          "searchQuery": "Banderas The Icon Splendid comprar",
-          "description": "Compartilha notas de Mandarina, Pimenta rosa, Peônia na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "banderas-the-icon-splendid"
+          "priceRange": "R$ 1.430 a R$ 1.790 (ref. BR)",
+          "searchQuery": "Curatrix Flashback comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta rosa, Peônia na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "curatrix-flashback"
         }
       ],
       "inspirados": [
@@ -6284,13 +5927,13 @@
           "linkedPerfumeId": "azzaro-most-wanted"
         },
         {
-          "name": "The Icon Supreme Intense",
-          "brand": "Banderas",
+          "name": "Intense The Icon Supreme",
+          "brand": "Antonio Banderas",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 140 a R$ 190 (ref. BR)",
-          "searchQuery": "Banderas The Icon Supreme Intense comprar",
-          "description": "Compartilha notas de Bergamota, neroli, cardamomo na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "banderas-the-icon-supreme-intense"
+          "priceRange": "R$ 150 a R$ 200 (ref. BR)",
+          "searchQuery": "Antonio Banderas Intense The Icon Supreme comprar",
+          "description": "Compartilha notas de Bergamota, neroli, cardamomo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "antonio-banderas-intense-the-icon-supreme"
         }
       ],
       "inspirados": [
@@ -6895,13 +6538,13 @@
           "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
         },
         {
-          "name": "The Secret Privé",
-          "brand": "Banderas",
+          "name": "Uomo Intense Born In Roma",
+          "brand": "Valentino",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 230 a R$ 300 (ref. BR)",
-          "searchQuery": "Banderas The Secret Privé comprar",
-          "description": "Compartilha notas de Limão, Canela, Alecrim na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "banderas-the-secret-prive"
+          "priceRange": "R$ 690 a R$ 880 (ref. BR)",
+          "searchQuery": "Valentino Uomo Intense Born In Roma comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta familia olfativa: (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-uomo-intense-born-in-roma"
         }
       ],
       "inspirados": [
@@ -7038,7 +6681,7 @@
           "linkedPerfumeId": "ohana-kameala-torini"
         },
         {
-          "name": "CVIII - Inspiração Olfativa Terre d'Hermès | Hermès -",
+          "name": "CVIII (Terre d'Hermès)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -7290,7 +6933,7 @@
           "linkedPerfumeId": "ohana-kameala-torini"
         },
         {
-          "name": "CVIII - Inspiração Olfativa Terre d'Hermès | Hermès -",
+          "name": "CVIII (Terre d'Hermès)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",

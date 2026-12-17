@@ -357,7 +357,7 @@
           "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         },
         {
-          "name": "Juicy Melange Paris Corner",
+          "name": "Juicy Melange",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 160 a R$ 220 (ref. BR)",
@@ -871,252 +871,6 @@
       ]
     },
     "imageUrl": "/images/perfumes/narciso-bleu-noir-edt.png"
-  },
-  {
-    "id": "narciso-rodriguez-for-her-musc-nude",
-    "name": "For Her Musc Nude",
-    "brand": "Narciso Rodriguez",
-    "line": "For",
-    "imageUrl": "/images/perfumes/narciso-rodriguez-for-her-musc-nude.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Narciso Rodriguez",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Narciso Rodriguez alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Narciso Rodriguez centrada nos acordes amadeirado e baunilha.",
-    "summary": "For Her Musc Nude, de Narciso Rodriguez, apresenta construção familia olfativa: voltada ao público feminino. Abre com almíscar e pimenta rosa, evolui com bouquet floral branco e firma base de óleo de rosa e a flor de laranjeira.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "almiscarado",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "almíscar",
-        "pimenta rosa"
-      ],
-      "coracao": [
-        "bouquet floral branco"
-      ],
-      "fundo": [
-        "óleo de rosa",
-        "a flor de laranjeira"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Narciso Rodriguez For Her Musc Nude (100ml)",
-        "brand": "Narciso Rodriguez",
-        "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Narciso Rodriguez For Her Musc Nude comprar",
-        "note": "Versão oficial EDP de Narciso Rodriguez comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Chance Eau de Parfum",
-          "brand": "Chanel",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 950 a R$ 1.240 (ref. BR)",
-          "searchQuery": "Chanel Chance Eau de Parfum comprar",
-          "description": "Compartilha notas de almíscar, pimenta rosa na proposta chipre floral clássico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chanel-chance-edp"
-        },
-        {
-          "name": "Zanzibar",
-          "brand": "Mahogany",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
-          "priceRange": "R$ 149 a R$ 189 (ref. BR)",
-          "searchQuery": "Mahogany Zanzibar 100ml comprar",
-          "description": "Compartilha notas de almíscar, pimenta rosa, a flor de laranjeira na proposta floral oriental especiado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "mahogany-zanzibar"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Dácia",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Dacia comprar",
-          "description": "Compartilha notas de almíscar, pimenta rosa na proposta chipre floral pimenta rosa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-dacia"
-        },
-        {
-          "name": "FLORA",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (85%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala FLORA comprar",
-          "description": "Compartilha notas de pimenta rosa na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-flora"
-        }
-      ]
-    }
-  },
-  {
-    "id": "narciso-rodriguez-for-him-vetiver-musc",
-    "name": "For Him Vetiver Musc",
-    "brand": "Narciso Rodriguez",
-    "line": "For",
-    "imageUrl": "/images/perfumes/narciso-rodriguez-for-him-vetiver-musc.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Narciso Rodriguez",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Narciso Rodriguez alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Narciso Rodriguez centrada nos acordes amadeirado e especiado.",
-    "summary": "For Him Vetiver Musc, de Narciso Rodriguez, apresenta construção familia olfativa: voltada ao público masculino. Abre com Noz-moscada, evolui com Cardamomo picante e firma base de Gerânio Bourbon.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "especiado",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "coco",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Noz-moscada"
-      ],
-      "coracao": [
-        "Cardamomo picante"
-      ],
-      "fundo": [
-        "Gerânio Bourbon"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Narciso Rodriguez For Him Vetiver Musc (100ml)",
-        "brand": "Narciso Rodriguez",
-        "priceRange": "R$ 490 a R$ 630 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Narciso Rodriguez For Him Vetiver Musc comprar",
-        "note": "Versão oficial EDT de Narciso Rodriguez comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "The Golden Secret",
-          "brand": "Banderas",
-          "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
-          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
-          "searchQuery": "Banderas The Golden Secret comprar",
-          "description": "Compartilha notas de Noz-moscada na proposta familia olfativa: (EDT (5 a 15%)).",
-          "linkedPerfumeId": "banderas-the-golden-secret"
-        },
-        {
-          "name": "Extreme",
-          "brand": "Jimmy Choo",
-          "similarityLabel": "Alta afinidade amadeirado e especiado (90%)",
-          "priceRange": "R$ 370 a R$ 490 (ref. BR)",
-          "searchQuery": "Jimmy Choo Extreme comprar",
-          "description": "Compartilha notas de Noz-moscada na proposta amadeirado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "jimmy-choo-extreme"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Verticce",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (70%)",
-          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
-          "searchQuery": "Azza Parfums Verticce comprar",
-          "description": "Compartilha notas de Noz-moscada na proposta amadeirado aromático azul (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-verticce"
-        },
-        {
-          "name": "N015",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (70%)",
-          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
-          "searchQuery": "Nuancielo N015 comprar",
-          "description": "Compartilha notas de Noz-moscada na proposta amadeirado aromático azul (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-n015"
-        }
-      ]
-    }
   },
   {
     "id": "narciso-for-her-edp",
@@ -1697,7 +1451,7 @@
       },
       "similares": [
         {
-          "name": "L' Aventure Gold Al Haramain",
+          "name": "L' Aventure Gold",
           "brand": "Al Haramain",
           "similarityLabel": "Proposta baunilha e cítrico semelhante (78%)",
           "priceRange": "R$ 240 a R$ 300 (ref. BR)",
@@ -1726,7 +1480,7 @@
           "linkedPerfumeId": "thera-afrodite"
         },
         {
-          "name": "Forbidden Sugar Emir Paris Corner",
+          "name": "Forbidden Sugar Emir",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
           "priceRange": "R$ 160 a R$ 220 (ref. BR)",
@@ -2475,7 +2229,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lxv",
+          "name": "LXV (Chloe)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 115 a R$ 145 (ref. BR)",
@@ -2584,7 +2338,7 @@
       },
       "similares": [
         {
-          "name": "Platine Blanc French Avenue",
+          "name": "Platine Blanc",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 270 a R$ 360 (ref. BR)",
@@ -2593,7 +2347,7 @@
           "linkedPerfumeId": "french-avenue-platine-blanc"
         },
         {
-          "name": "Blue Matcha Montale",
+          "name": "Blue Matcha",
           "brand": "Montale",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 750 a R$ 810 (ref. BR)",

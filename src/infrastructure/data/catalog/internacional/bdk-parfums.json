@@ -345,7 +345,7 @@
       },
       "similares": [
         {
-          "name": "Mahogany Night",
+          "name": "Night",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 220 a R$ 270 (ref. BR)",
@@ -1880,7 +1880,7 @@
       },
       "similares": [
         {
-          "name": "Gentleman Society",
+          "name": "Gentleman Society Eau de Parfum",
           "brand": "Givenchy",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 620 a R$ 830 (ref. BR)",
@@ -2006,7 +2006,7 @@
       },
       "similares": [
         {
-          "name": "Gentleman Society",
+          "name": "Gentleman Society Eau de Parfum",
           "brand": "Givenchy",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 620 a R$ 830 (ref. BR)",
@@ -2677,6 +2677,136 @@
           "searchQuery": "Par Fun Ventus Ela comprar",
           "description": "Compartilha notas de Maçã na proposta amadeirado âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-ventus-ela"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kintessence-llc-bdk-pas-ce-soir-extrait",
+    "name": "Pas ce Soir Extrait",
+    "brand": "BDK Parfums",
+    "line": "Pas",
+    "imageUrl": "/images/perfumes/kintessence-llc-bdk-pas-ce-soir-extrait.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Kintessence LLC BDK",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Kintessence LLC BDK alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Kintessence LLC BDK centrada nos acordes amadeirado e baunilha.",
+    "summary": "Pas ce Soir Extrait, de BDK Parfums, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Pimenta Preta e Gengibre, evolui com Jasmim e Quince Chutney e firma base de Patchouli e Benjoim.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Preta",
+        "Gengibre",
+        "Cocoa extract",
+        "Pera"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Quince Chutney",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Benjoim",
+        "Cashmeran",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Kintessence LLC BDK Pas ce Soir Extrait (100ml)",
+        "brand": "BDK Parfums",
+        "priceRange": "R$ 1.730 a R$ 2.160 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Kintessence LLC BDK Pas ce Soir Extrait comprar",
+        "note": "Versão oficial Parfum de Kintessence LLC BDK comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "GODDY inspirado em Goddess - BB",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
+          "searchQuery": "Ohana Kameala GODDY inspirado em Goddess - BB comprar",
+          "description": "Compartilha notas de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
+        },
+        {
+          "name": "Enigma Pour Homme",
+          "brand": "Roja Parfums",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.600 a R$ 1.820 (ref. BR)",
+          "searchQuery": "Roja Parfums Enigma Pour Homme comprar",
+          "description": "Compartilha notas de Pimenta Preta, Gengibre, Jasmim na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "roja-parfums-enigma-pour-homme"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Classe Co",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Classe Co comprar",
+          "description": "Compartilha notas de Gengibre, Jasmim, Flor de Laranjeira na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-classe-co"
+        },
+        {
+          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
+          "searchQuery": "In The Box Lumière Enchantée - Coleção Match Of Senses - Parfum comprar",
+          "description": "Compartilha notas de Jasmim, Patchouli, Baunilha na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
         }
       ]
     }
@@ -3408,7 +3538,7 @@
       },
       "similares": [
         {
-          "name": "Italian|",
+          "name": "Italian",
           "brand": "Sacratu",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -3553,7 +3683,7 @@
       ],
       "inspirados": [
         {
-          "name": "XIII - Inspiração Olfativa Olympéa | Paco Rabanne -",
+          "name": "XIII (Olympéa)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -3562,7 +3692,7 @@
           "linkedPerfumeId": "brian-peterson-xiii-olympea"
         },
         {
-          "name": "Juicy Melange Paris Corner",
+          "name": "Juicy Melange",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 160 a R$ 220 (ref. BR)",
@@ -3661,7 +3791,7 @@
       },
       "similares": [
         {
-          "name": "The Most Wanted",
+          "name": "The Most Wanted Parfum",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (79%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -3681,7 +3811,7 @@
       ],
       "inspirados": [
         {
-          "name": "XIII - Inspiração Olfativa Olympéa | Paco Rabanne -",
+          "name": "XIII (Olympéa)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -3947,7 +4077,7 @@
           "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
         },
         {
-          "name": "Juicy Melange Paris Corner",
+          "name": "Juicy Melange",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 160 a R$ 220 (ref. BR)",
@@ -4067,7 +4197,7 @@
       ],
       "inspirados": [
         {
-          "name": "XIII - Inspiração Olfativa Olympéa | Paco Rabanne -",
+          "name": "XIII (Olympéa)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -4421,7 +4551,7 @@
       },
       "similares": [
         {
-          "name": "\"Classique\"",
+          "name": "Classique Eau de Parfum",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (83%)",
           "priceRange": "R$ 560 a R$ 730 (ref. BR)",
@@ -4568,7 +4698,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCIII - Inspiração Olfativa Idole | Lancôme -",
+          "name": "XCIII (Idole)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -4706,7 +4836,7 @@
           "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
         },
         {
-          "name": "Juicy Melange Paris Corner",
+          "name": "Juicy Melange",
           "brand": "Paris Corner",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 160 a R$ 220 (ref. BR)",

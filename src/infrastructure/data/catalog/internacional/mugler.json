@@ -1,133 +1,5 @@
 [
   {
-    "id": "mugler-a-men",
-    "name": "A Men",
-    "brand": "Mugler",
-    "line": "A",
-    "imageUrl": "/images/perfumes/mugler-a-men.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Mugler",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Mugler alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Mugler centrada nos acordes amadeirado e baunilha.",
-    "summary": "A Men, de Mugler, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Lavanda e Hortelã, evolui com Café e Cedro e firma base de Cedro do Atlas e Patchouli.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "lavanda",
-        "pct": 78
-      },
-      {
-        "name": "aromático",
-        "pct": 73
-      },
-      {
-        "name": "almiscarado",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda",
-        "Hortelã",
-        "Café"
-      ],
-      "coracao": [
-        "Café",
-        "Cedro",
-        "Cedro do Atlas"
-      ],
-      "fundo": [
-        "Cedro do Atlas",
-        "Patchouli",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Mugler A Men (100ml)",
-        "brand": "Mugler",
-        "priceRange": "R$ 460 a R$ 520 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Mugler A Men comprar",
-        "note": "Versão EDT de Mugler comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Boss Bottled Night",
-          "brand": "Hugo Boss",
-          "similarityLabel": "Proposta amadeirado e lavanda semelhante (78%)",
-          "priceRange": "R$ 360 a R$ 420 (ref. BR)",
-          "searchQuery": "Hugo Boss Boss Bottled Night comprar",
-          "description": "Compartilha notas de Lavanda, Almíscar na proposta amadeirado lavanda (EDT (5 a 15%)).",
-          "linkedPerfumeId": "hugo-boss-boss-bottled-night"
-        },
-        {
-          "name": "B-612",
-          "brand": "Nishane",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
-          "priceRange": "R$ 1.200 a R$ 1.260 (ref. BR)",
-          "searchQuery": "Nishane B-612 comprar",
-          "description": "Compartilha notas de Lavanda, Cedro, Patchouli na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "nishane-b-612"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XXXII (Boss Bottled Night)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 100 a R$ 120 (ref. BR)",
-          "searchQuery": "Brian Peterson XXXII (Boss Bottled Night) comprar",
-          "description": "Compartilha notas de Hortelã, Cedro, Almíscar na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xxxii-boss-bottled-night"
-        },
-        {
-          "name": "X (Sauvage EDT)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (76%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Brian Peterson X (Sauvage EDT) comprar",
-          "description": "Compartilha notas de Lavanda, Almíscar na proposta baunilha doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-x-sauvage-edt"
-        }
-      ]
-    }
-  },
-  {
     "id": "mugler-a-men-stellar",
     "name": "A Men Stellar",
     "brand": "Mugler",
@@ -495,7 +367,7 @@
           "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
         },
         {
-          "name": "Lattafa Habik",
+          "name": "Habik",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 290 a R$ 360 (ref. BR)",
@@ -4640,7 +4512,7 @@
           "linkedPerfumeId": "montblanc-lady-emblem-l-eau"
         },
         {
-          "name": "Delina La Rosee",
+          "name": "Delina La Rosée Eau de Parfum",
           "brand": "Parfums de Marly",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
           "priceRange": "R$ 1.990 a R$ 2.490 (ref. BR)",
@@ -5374,7 +5246,7 @@
           "linkedPerfumeId": "creed-silver-mountain-water"
         },
         {
-          "name": "Encre Noire Lalique",
+          "name": "Encre Noire",
           "brand": "Lalique",
           "similarityLabel": "Proposta frutado e aromático semelhante (83%)",
           "priceRange": "R$ 260 a R$ 320 (ref. BR)",

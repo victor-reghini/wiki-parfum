@@ -35,7 +35,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
     expect(screen.getAllByText('Wiki Parfum').length).toBeGreaterThan(0);
     expect((screen.getByRole('button', { name: /Limpar filtros/i }) as HTMLButtonElement).disabled).toBe(true);
 
@@ -111,7 +111,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.getByText('Nenhum perfume encontrado com esses filtros')).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: 'Mostrar todos os perfumes' }));
-    expect(screen.getByText('Catálogo')).toBeTruthy();
+    expect(screen.getByRole('heading', { name: 'Catálogo' })).toBeTruthy();
 
     // Test pagination expansion
     await user.click(screen.getByRole('button', { name: /Mostrar mais fragrâncias/i }));
@@ -134,7 +134,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
 
     const resultsRegion = screen.getByRole('region', { name: 'Resultados do catálogo' });
     expect(within(resultsRegion).getAllByText(/Preço médio:/i).length).toBeGreaterThan(0);
@@ -159,7 +159,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
 
     const compareButtons = screen.getAllByRole('button', { name: /^Comparar$/i });
     await user.click(compareButtons[0]);
@@ -215,7 +215,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
 
     const mainNav = screen.getByRole('navigation', { name: 'Navegação principal' });
     await user.click(within(mainNav).getByRole('button', { name: 'Guia da Perfumaria' }));
@@ -244,7 +244,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
 
     const searchInput = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
     await user.type(searchInput, 'Bleu de Chanel Eau de Parfum');
@@ -306,7 +306,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
 
     await user.click(screen.getByRole('button', { name: 'Fazer Quiz Olfativo' }));
     expect(
@@ -364,7 +364,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
 
     const searchInput = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
     await user.type(searchInput, 'Malbec Tradicional');
@@ -422,7 +422,7 @@ describe('Wiki Parfum interactive flows', () => {
     // Use Breadcrumb Line filter (Malbec) to jump back to filtered catalog
     const crumbAfterBack = screen.getByRole('navigation', { name: 'Navegação estrutural' });
     await user.click(within(crumbAfterBack).getByRole('button', { name: 'Malbec' }));
-    expect(await screen.findByText('Catálogo')).toBeTruthy();
+    expect(await screen.findByRole('heading', { name: 'Catálogo' })).toBeTruthy();
     const lineSearchParams = new URLSearchParams(window.location.search);
     expect(lineSearchParams.get('marca')).toBe('O Boticário');
     expect(lineSearchParams.get('linha')).toBe('Malbec');
@@ -436,7 +436,7 @@ describe('Wiki Parfum interactive flows', () => {
     // Test Breadcrumb Brand filter (O Boticário)
     const crumbBrand = screen.getByRole('navigation', { name: 'Navegação estrutural' });
     await user.click(within(crumbBrand).getByRole('button', { name: 'O Boticário' }));
-    expect(await screen.findByText('Catálogo')).toBeTruthy();
+    expect(await screen.findByRole('heading', { name: 'Catálogo' })).toBeTruthy();
     const brandSearchParams = new URLSearchParams(window.location.search);
     expect(brandSearchParams.get('marca')).toBe('O Boticário');
     expect(brandSearchParams.get('linha')).toBeNull();
@@ -446,7 +446,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     const firstRender = render(<App />);
 
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
     expect((screen.getByRole('button', { name: /Limpar filtros/i }) as HTMLButtonElement).disabled).toBe(true);
     expect(screen.queryByLabelText(/Intensidade desejada de/i)).toBeNull();
     expect(window.localStorage.getItem('wiki-parfum:catalog-filters-v1')).toBeNull();
@@ -477,13 +477,13 @@ describe('Wiki Parfum interactive flows', () => {
 
     // Clear all filters and remount: app starts cleanly without filters
     await user.click(screen.getByRole('button', { name: /Limpar filtros/i }));
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
     expect(window.localStorage.getItem('wiki-parfum:catalog-filters-v1')).toBeNull();
 
     secondRender.unmount();
 
     render(<App />);
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
     expect((screen.getByRole('button', { name: /Limpar filtros/i }) as HTMLButtonElement).disabled).toBe(true);
     expect(screen.queryByLabelText(/Intensidade desejada de/i)).toBeNull();
   });
@@ -492,7 +492,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await screen.findByText('Catálogo');
+    await screen.findByRole('heading', { name: 'Catálogo' });
 
     // Open note selector dialog and search for a note
     await user.click(screen.getByRole('button', { name: /^Filtros/i }));

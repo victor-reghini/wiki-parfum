@@ -598,7 +598,7 @@
       ],
       "inspirados": [
         {
-          "name": "XIX - Inspiração Olfativa La Vie Est Belle | Lancôme -",
+          "name": "XIX (La Vie Est Belle)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -1487,132 +1487,6 @@
     }
   },
   {
-    "id": "jo-malone-london-orange-blossom",
-    "name": "Orange Blossom",
-    "brand": "Jo Malone London",
-    "line": "Orange",
-    "imageUrl": "/images/perfumes/jo-malone-london-orange-blossom.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Reino Unido",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Cítrico Frutado",
-    "perfumer": "Equipe Jo Malone London",
-    "concentration": "Eau de Cologne",
-    "concentrationShort": "EDC (3 a 6%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Jo Malone London alinhado à proposta cítrico frutado",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#589BB8",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Jo Malone London centrada nos acordes cítrico e frutado.",
-    "summary": "Orange Blossom, de Jo Malone London, apresenta construção cítrico frutado voltada ao público compartilhável. Abre com Toranja e Sálvia, evolui com Ambrette e firma base de Toranja e Sálvia.",
-    "occasions": [
-      "Dia a dia",
-      "Trabalho",
-      "Primavera",
-      "Verão"
-    ],
-    "climateStats": {
-      "inverno": 54,
-      "primavera": 88,
-      "verao": 92,
-      "outono": 76,
-      "dia": 92,
-      "noite": 70
-    },
-    "accords": [
-      {
-        "name": "cítrico",
-        "pct": 86
-      },
-      {
-        "name": "frutado",
-        "pct": 81
-      },
-      {
-        "name": "aquático",
-        "pct": 78
-      },
-      {
-        "name": "aromático",
-        "pct": 73
-      },
-      {
-        "name": "almiscarado",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Toranja",
-        "Sálvia",
-        "Ambrette"
-      ],
-      "coracao": [
-        "Ambrette"
-      ],
-      "fundo": [
-        "Toranja",
-        "Sálvia",
-        "Ambrette"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Jo Malone London Orange Blossom (100ml)",
-        "brand": "Jo Malone London",
-        "priceRange": "R$ 780 a R$ 970 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Jo Malone London Orange Blossom comprar",
-        "note": "Versão Deo Colônia de Jo Malone London comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Cool Water Summer Dive",
-          "brand": "Davidoff",
-          "similarityLabel": "Proposta cítrico e frutado semelhante (80%)",
-          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
-          "searchQuery": "Davidoff Cool Water Summer Dive comprar",
-          "description": "Compartilha notas de Toranja, Sálvia na proposta cítrico frutado (EDT (5 a 15%)).",
-          "linkedPerfumeId": "davidoff-cool-water-summer-dive"
-        },
-        {
-          "name": "212 In Ice",
-          "brand": "Carolina Herrera",
-          "similarityLabel": "Proposta cítrico e frutado semelhante (82%)",
-          "priceRange": "R$ 420 a R$ 480 (ref. BR)",
-          "searchQuery": "Carolina Herrera 212 In Ice comprar",
-          "description": "Compartilha notas de Toranja na proposta cítrico frutado (EDT (5 a 15%)).",
-          "linkedPerfumeId": "carolina-herrera-212-in-ice"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "SALE MARINO",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala SALE MARINO comprar",
-          "description": "Compartilha notas de Toranja, Sálvia na proposta aromático marinho ambreta sálvia (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-sale-marino"
-        },
-        {
-          "name": "Istambul",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
-          "searchQuery": "Par Fun Istambul comprar",
-          "description": "Segue a mesma proposta cítrico frutado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-istambul"
-        }
-      ]
-    }
-  },
-  {
     "id": "jo-malone-london-orange-blossom-cologne",
     "name": "Orange Blossom Cologne",
     "brand": "Jo Malone London",
@@ -1984,125 +1858,6 @@
           "searchQuery": "Par Fun Leather comprar",
           "description": "Compartilha notas de Patchouli, Âmbar na proposta couro floral âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "parfun-leather"
-        }
-      ]
-    }
-  },
-  {
-    "id": "jo-malone-london-pomegranate-noir-cologne",
-    "name": "Pomegranate Noir Cologne",
-    "brand": "Jo Malone London",
-    "line": "Pomegranate",
-    "imageUrl": "/images/perfumes/jo-malone-london-pomegranate-noir-cologne.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Especiado",
-    "perfumer": "Equipe Jo Malone London",
-    "concentration": "Deo Colônia",
-    "concentrationShort": "EDC (3 a 6%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Jo Malone London alinhado à proposta amadeirado especiado",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Jo Malone London centrada nos acordes amadeirado e especiado.",
-    "summary": "Pomegranate Noir Cologne, de Jo Malone London, apresenta construção amadeirado especiado voltada ao público compartilhável. Abre com Romã e Ameixa, evolui com While the e firma base de Lírio e Patchouli.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "especiado",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Romã",
-        "Ameixa",
-        "Framboesa",
-        "Cravo"
-      ],
-      "coracao": [
-        "While the"
-      ],
-      "fundo": [
-        "Lírio",
-        "Patchouli",
-        "Madeira Guaiaco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Jo Malone London Pomegranate Noir Cologne (100ml)",
-        "brand": "Jo Malone London",
-        "priceRange": "R$ 900 a R$ 1.130 (ref. BR)",
-        "stores": "Sephora BR, importadoras de nicho e lojas especializadas no Brasil",
-        "searchQuery": "Jo Malone London Pomegranate Noir Cologne comprar",
-        "note": "Versão oficial Deo Colônia de Jo Malone London comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Christian Provenzano I",
-          "brand": "Armaf",
-          "similarityLabel": "Alta afinidade amadeirado e especiado (88%)",
-          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
-          "searchQuery": "Armaf Christian Provenzano I comprar",
-          "description": "Compartilha notas de Madeira Guaiaco na proposta amadeirado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-christian-provenzano-i"
-        },
-        {
-          "name": "Signature",
-          "brand": "Tommy Bahama",
-          "similarityLabel": "Alta afinidade amadeirado e especiado (89%)",
-          "priceRange": "R$ 210 a R$ 270 (ref. BR)",
-          "searchQuery": "Tommy Bahama Signature comprar",
-          "description": "Compartilha notas de Patchouli na proposta amadeirado especiado (EDC (3 a 6%)).",
-          "linkedPerfumeId": "tommy-bahama-signature"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Absolu Premium",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (86%)",
-          "priceRange": "R$ 139 a R$ 175 (ref. BR)",
-          "searchQuery": "Azza Parfums Absolu Premium comprar",
-          "description": "Compartilha notas de Patchouli na proposta amadeirado frutado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-absolu-premium"
-        },
-        {
-          "name": "CVIII - Inspiração Olfativa Terre d'Hermès | Hermès -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
-          "description": "Compartilha notas de Patchouli na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         }
       ]
     }
@@ -2683,7 +2438,7 @@
       },
       "similares": [
         {
-          "name": "Club de Nuit Milestone",
+          "name": "Club de Nuit Milestone Eau de Parfum",
           "brand": "Armaf",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
           "priceRange": "R$ 280 a R$ 360 (ref. BR)",

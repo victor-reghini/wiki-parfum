@@ -95,7 +95,7 @@
           "linkedPerfumeId": "eliana-cristal-jequiti"
         },
         {
-          "name": "Chance Eau Tendre / Coco Mademoiselle",
+          "name": "Coco Mademoiselle Eau de Parfum",
           "brand": "Chanel",
           "similarityLabel": "Proposta chipre floral moderna de uso amplo",
           "priceRange": "R$ 950 a R$ 1.190 (ref. BR)",
@@ -4214,7 +4214,7 @@
           "linkedPerfumeId": "jequiti-radiance"
         },
         {
-          "name": "Twilly d'Hermes",
+          "name": "Twilly d'Hermès Eau de Parfum",
           "brand": "Hermès",
           "similarityLabel": "Alta afinidade amadeirado e especiado (90%)",
           "priceRange": "R$ 760 a R$ 980 (ref. BR)",
@@ -4584,125 +4584,6 @@
     }
   },
   {
-    "id": "jequiti-feminina-claudia-leitte",
-    "name": "Feminina Claudia Leitte,",
-    "brand": "Jequiti",
-    "line": "Jequiti",
-    "imageUrl": "/images/perfumes/jequiti-feminina-claudia-leitte.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Jequiti",
-    "concentration": "Deo Colônia",
-    "concentrationShort": "Deo Colônia (8 a 12%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Jequiti alinhado ao perfil amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação nacional Jequiti centrada nos acordes amadeirado e baunilha.",
-    "summary": "Feminina Claudia Leitte,, da Jequiti, apresenta perfil amadeirado baunilha voltado ao público feminino. Abre com Bergamota e Cassis, evolui com Cassis e Pêssego e firma base de Baunilha e Sândalo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Cassis",
-        "Pêssego"
-      ],
-      "coracao": [
-        "Cassis",
-        "Pêssego",
-        "Gengibre"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Sândalo",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Jequiti Feminina Claudia Leitte, (100ml)",
-        "brand": "Jequiti",
-        "priceRange": "R$ 135 a R$ 172 (ref. BR)",
-        "stores": "Consultores e loja oficial Jequiti no Brasil",
-        "searchQuery": "Jequiti Feminina Claudia Leitte, comprar",
-        "note": "Fragrância nacional Deo Colônia produzida pela casa Jequiti."
-      },
-      "similares": [
-        {
-          "name": "AMETISTA Perfume",
-          "brand": "Sacratu",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-          "searchQuery": "Sacratu AMETISTA Perfume comprar",
-          "description": "Compartilha notas de Bergamota, Cassis, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-ametista-perfume"
-        },
-        {
-          "name": "Allure Sensuelle",
-          "brand": "Chanel",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.010 a R$ 1.330 (ref. BR)",
-          "searchQuery": "Chanel Allure Sensuelle comprar",
-          "description": "Compartilha notas de Pêssego, Baunilha, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chanel-allure-sensuelle"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "PROHIBIDO",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
-          "description": "Compartilha notas de Bergamota, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-prohibido"
-        }
-      ]
-    }
-  },
-  {
     "id": "jequiti-feminina-sublime",
     "name": "Feminina Sublime,",
     "brand": "Jequiti",
@@ -4792,15 +4673,6 @@
       },
       "similares": [
         {
-          "name": "Sublime",
-          "brand": "Jequiti",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (89%)",
-          "priceRange": "R$ 115 a R$ 140 (ref. BR)",
-          "searchQuery": "Jequiti Sublime comprar",
-          "description": "Compartilha notas de Abertura vibrante, Delicada, Trazendo frescor na proposta floral branco baunilha (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "jequiti-sublime"
-        },
-        {
           "name": "24 Faubourg",
           "brand": "Hermès",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (73%)",
@@ -4808,6 +4680,15 @@
           "searchQuery": "Hermès 24 Faubourg comprar",
           "description": "Compartilha notas de Sensual do âmbar, Da baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "hermes-24-faubourg"
+        },
+        {
+          "name": "Baccara Vanille",
+          "brand": "Les Fleurs du Golfe",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (84%)",
+          "priceRange": "R$ 980 a R$ 1.230 (ref. BR)",
+          "searchQuery": "Les Fleurs du Golfe Baccara Vanille comprar",
+          "description": "Compartilha notas de Sensual do âmbar, Da baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "les-fleurs-du-golfe-baccara-vanille"
         }
       ],
       "inspirados": [
@@ -5036,7 +4917,7 @@
           "linkedPerfumeId": "coach-gold-new-york"
         },
         {
-          "name": "Firestorm French Avenue",
+          "name": "Firestorm",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
           "priceRange": "R$ 240 a R$ 300 (ref. BR)",
@@ -5047,7 +4928,7 @@
       ],
       "inspirados": [
         {
-          "name": "Mônica",
+          "name": "Mônica Desodorante Colônia",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -5382,7 +5263,7 @@
           "linkedPerfumeId": "coach-gold-new-york"
         },
         {
-          "name": "Firestorm French Avenue",
+          "name": "Firestorm",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
           "priceRange": "R$ 240 a R$ 300 (ref. BR)",
@@ -5499,7 +5380,7 @@
           "linkedPerfumeId": "mahogany-desert-code"
         },
         {
-          "name": "Água de Cheiro Tenerife",
+          "name": "Tenerife",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alta afinidade floral branco e amadeirado (97%)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -7961,121 +7842,6 @@
           "searchQuery": "Thera Cosmeticos Effie comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta oriental floral chipre (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-effie"
-        }
-      ]
-    }
-  },
-  {
-    "id": "jequiti-sublime",
-    "name": "Sublime",
-    "brand": "Jequiti",
-    "line": "Sublime",
-    "imageUrl": "/images/perfumes/jequiti-sublime.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "75ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral branco Baunilha",
-    "perfumer": "Equipe de Perfumaria Jequiti",
-    "concentration": "Deo Colônia",
-    "concentrationShort": "Deo Colônia (5 a 12%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco delicado translúcido com nuances florais e acabamento polido",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#D99AA5",
-    "bottleAccentHex": "#E8B8C0",
-    "bottleMeaning": "Identidade visual da linha Jequiti harmonizada aos acordes floral branco e baunilha.",
-    "summary": "Sublime, de Jequiti, é uma fragrância floral branco baunilha de perfil feminino criada para o mercado brasileiro. Sua evolução abre com Abertura vibrante e Delicada, revela um coração marcado por Harmoniosa e Realçando a feminilidade e assenta sobre uma base confortável de A base quente e Sensual do âmbar.",
-    "occasions": [
-      "Dia a dia",
-      "Trabalho",
-      "Primavera",
-      "Verão"
-    ],
-    "climateStats": {
-      "inverno": 70,
-      "primavera": 84,
-      "verao": 78,
-      "outono": 80,
-      "dia": 84,
-      "noite": 74
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 83
-      },
-      {
-        "name": "âmbar",
-        "pct": 76
-      },
-      {
-        "name": "fresco",
-        "pct": 67
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Abertura vibrante",
-        "Delicada",
-        "Trazendo frescor"
-      ],
-      "coracao": [
-        "Harmoniosa",
-        "Realçando a feminilidade"
-      ],
-      "fundo": [
-        "A base quente",
-        "Sensual do âmbar",
-        "Da baunilha",
-        "Intensidade"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Jequiti Sublime (75ml)",
-        "brand": "Jequiti",
-        "priceRange": "R$ 115 a R$ 140 (ref. BR)",
-        "stores": "Loja oficial Jequiti e consultores autorizados no Brasil",
-        "searchQuery": "Jequiti Sublime comprar",
-        "note": "Versão oficial Deo Colônia (5 a 12%) da perfumaria nacional Jequiti."
-      },
-      "similares": [
-        {
-          "name": "Donna Born in Roma Intense",
-          "brand": "Valentino",
-          "similarityLabel": "Proposta floral branco e baunilha semelhante (79%)",
-          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
-          "searchQuery": "Valentino Donna Born in Roma Intense comprar",
-          "description": "Compartilha notas de Sensual do âmbar, Da baunilha na proposta oriental floral baunilha bourbon (EDP Intense (18 a 22%)).",
-          "linkedPerfumeId": "valentino-donna-bir-intense"
-        },
-        {
-          "name": "Chloé L’Eau de Parfum Lumineuse",
-          "brand": "Chloé",
-          "similarityLabel": "Proposta floral branco e baunilha semelhante (80%)",
-          "priceRange": "R$ 590 a R$ 810 (ref. BR)",
-          "searchQuery": "Chloe Chloe L’Eau de Parfum Lumineuse comprar",
-          "description": "Compartilha notas de Sensual do âmbar, Da baunilha na proposta oriental floral rosa jasmim baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-lumineuse-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Jardin Flor de Cerejeira",
-          "brand": "Ciclo Cosméticos",
-          "similarityLabel": "Alternativa acessível (73% afim)",
-          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
-          "searchQuery": "Ciclo Cosméticos Jardin Flor de Cerejeira comprar",
-          "description": "Compartilha notas de Sensual do âmbar, Da baunilha na proposta floral branco baunilha (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "ciclo-cosmeticos-jardin-flor-de-cerejeira-splash"
         }
       ]
     }

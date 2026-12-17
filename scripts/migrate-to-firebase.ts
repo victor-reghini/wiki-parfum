@@ -26,6 +26,7 @@ interface CliOptions {
   readonly dryRun: boolean;
   readonly skipImages: boolean;
   readonly skipFirestore: boolean;
+  readonly pruneStaleFirestore: boolean;
 }
 
 function parseCliOptions(argv: readonly string[]): CliOptions {
@@ -34,6 +35,7 @@ function parseCliOptions(argv: readonly string[]): CliOptions {
     dryRun: flags.has('--dry-run'),
     skipImages: flags.has('--skip-images'),
     skipFirestore: flags.has('--skip-firestore'),
+    pruneStaleFirestore: flags.has('--prune-stale-firestore'),
   };
 }
 
@@ -185,6 +187,17 @@ async function main(): Promise<void> {
   let uploadedImagesCount = 0;
   let svgFallbackCount = 0;
 
+  const existingTokenByPath = new Map<string, string>();
+  if (options.skipImages && bucket) {
+    const [existingFiles] = await bucket.getFiles({ prefix: 'perfumes/' });
+    for (const file of existingFiles) {
+      const token = file.metadata?.metadata?.firebaseStorageDownloadTokens;
+      if (typeof token === 'string' && token.length > 0) {
+        existingTokenByPath.set(file.name, token.split(',')[0].trim());
+      }
+    }
+  }
+
   const migratedPerfumes = await runWithConcurrency(
     PERFUMES_CATALOG,
     MAX_UPLOAD_CONCURRENCY,
@@ -197,23 +210,12 @@ async function main(): Promise<void> {
       const storageObjectPath = `perfumes/${perfume.id}.webp`;
 
       if (options.skipImages) {
-        if (bucket) {
-          const file = bucket.file(storageObjectPath);
-          const [exists] = await file.exists();
-          if (exists) {
-            const [meta] = await file.getMetadata();
-            const existingToken = meta.metadata?.firebaseStorageDownloadTokens;
-            if (typeof existingToken === 'string' && existingToken.length > 0) {
-              return stripUndefinedDeep({
-                ...perfume,
-                imageUrl: buildFirebaseStorageUrl(
-                  bucketName,
-                  storageObjectPath,
-                  existingToken.split(',')[0].trim(),
-                ),
-              });
-            }
-          }
+        const token = existingTokenByPath.get(storageObjectPath);
+        if (token) {
+          return stripUndefinedDeep({
+            ...perfume,
+            imageUrl: buildFirebaseStorageUrl(bucketName, storageObjectPath, token),
+          });
         }
         return stripUndefinedDeep(perfume);
       }
@@ -434,15 +436,17 @@ async function main(): Promise<void> {
       },
     });
 
-    if (!options.skipFirestore && db) {
-      for (let i = 0; i < migratedPerfumes.length; i += FIRESTORE_BATCH_LIMIT) {
-        const chunk = migratedPerfumes.slice(i, i + FIRESTORE_BATCH_LIMIT);
-        const batch = db.batch();
-        for (const perfume of chunk) {
-          batch.set(db.collection('perfumes').doc(perfume.id), perfume);
+    if (db && (!options.skipFirestore || options.pruneStaleFirestore)) {
+      if (!options.skipFirestore) {
+        for (let i = 0; i < migratedPerfumes.length; i += FIRESTORE_BATCH_LIMIT) {
+          const chunk = migratedPerfumes.slice(i, i + FIRESTORE_BATCH_LIMIT);
+          const batch = db.batch();
+          for (const perfume of chunk) {
+            batch.set(db.collection('perfumes').doc(perfume.id), perfume);
+          }
+          await batch.commit();
+          firestoreDocsWritten += chunk.length;
         }
-        await batch.commit();
-        firestoreDocsWritten += chunk.length;
       }
 
       const activeIds = new Set(migratedPerfumes.map((perfume) => perfume.id));

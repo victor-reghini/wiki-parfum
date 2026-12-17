@@ -1786,6 +1786,134 @@
     }
   },
   {
+    "id": "granado-figo-confit",
+    "name": "Figo Confit",
+    "brand": "Granado",
+    "line": "Figo",
+    "imageUrl": "/images/perfumes/granado-figo-confit.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Granado",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Granado alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Granado centrada nos acordes amadeirado e âmbar.",
+    "summary": "Figo Confit, de Granado, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Figo e Davana, evolui com Cashmeran e Lírio do Vale e firma base de Tâmara e Cedro.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Figo",
+        "Davana",
+        "Ameixa"
+      ],
+      "coracao": [
+        "Cashmeran",
+        "Lírio do Vale",
+        "Rosa"
+      ],
+      "fundo": [
+        "Tâmara",
+        "Cedro",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Granado Figo Confit (100ml)",
+        "brand": "Granado",
+        "priceRange": "R$ 1.340 a R$ 1.680 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Granado Figo Confit comprar",
+        "note": "Versão oficial EDP de Granado comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Dirty Violet",
+          "brand": "Heretic",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 1.240 a R$ 1.550 (ref. BR)",
+          "searchQuery": "Heretic Dirty Violet comprar",
+          "description": "Compartilha notas de Rosa, Cedro, Ládano na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "heretic-dirty-violet"
+        },
+        {
+          "name": "Coco Love Creation",
+          "brand": "Paris Corner",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 340 a R$ 430 (ref. BR)",
+          "searchQuery": "Paris Corner Coco Love Creation comprar",
+          "description": "Compartilha notas de Lírio do Vale, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-coco-love-creation"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "NARCIZ CRYSTAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala NARCIZ CRYSTAL comprar",
+          "description": "Compartilha notas de Cashmeran, Rosa, Cedro na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-narciz-crystal"
+        },
+        {
+          "name": "Sweet Fruity Juice",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 195 (ref. BR)",
+          "searchQuery": "In The Box Sweet Fruity Juice comprar",
+          "description": "Compartilha notas de Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-sweet-fruity-juice"
+        }
+      ]
+    }
+  },
+  {
     "id": "granado-figo-vintage-colonia",
     "name": "Figo Vintage - – Colônia",
     "brand": "Granado",
@@ -1893,13 +2021,141 @@
       ],
       "inspirados": [
         {
-          "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
+          "name": "LXXIX (Prada L´Homme)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 110 a R$ 130 (ref. BR)",
           "searchQuery": "Brian Peterson LXXIX - Inspiração Olfativa Prada L´Homme | Prada - comprar",
           "description": "Compartilha notas de pimenta preta, cardamomo, violeta na proposta amadeirado âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
+        }
+      ]
+    }
+  },
+  {
+    "id": "granado-framboesa-noir",
+    "name": "Framboesa Noir",
+    "brand": "Granado",
+    "line": "Framboesa",
+    "imageUrl": "/images/perfumes/granado-framboesa-noir.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Âmbar",
+    "perfumer": "Equipe Granado",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Granado alinhado à proposta amadeirado âmbar",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Granado centrada nos acordes amadeirado e âmbar.",
+    "summary": "Framboesa Noir, de Granado, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Framboesa e Maçã Verde, evolui com Cedro e Lavanda e firma base de Couro e Rum.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 75
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Framboesa",
+        "Maçã Verde",
+        "Jasmim"
+      ],
+      "coracao": [
+        "Cedro",
+        "Lavanda",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Couro",
+        "Rum",
+        "Ládano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Granado Framboesa Noir (100ml)",
+        "brand": "Granado",
+        "priceRange": "R$ 1.340 a R$ 1.680 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Granado Framboesa Noir comprar",
+        "note": "Versão oficial EDP de Granado comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Rooh Hayati by Al Rehab",
+          "brand": "Al Rehab",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 310 a R$ 390 (ref. BR)",
+          "searchQuery": "AL REHAB Rooh Hayati by Al Rehab comprar",
+          "description": "Compartilha notas de Framboesa, Jasmim, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-rehab-rooh-hayati-by-al-rehab"
+        },
+        {
+          "name": "Odyssey Candee Special Edition",
+          "brand": "Armaf",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
+          "searchQuery": "Armaf Odyssey Candee Special Edition comprar",
+          "description": "Compartilha notas de Framboesa, Jasmim, Gerânio na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-odyssey-candee-special-edition"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "LXXXIV (Scandal Absolu)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
+          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
+          "description": "Compartilha notas de Maçã Verde, Couro na proposta amadeirado doce (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
+        },
+        {
+          "name": "Vortex",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Vortex comprar",
+          "description": "Compartilha notas de Jasmim na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-vortex"
         }
       ]
     }
@@ -2136,6 +2392,134 @@
     }
   },
   {
+    "id": "granado-madreperola",
+    "name": "Madrepérola",
+    "brand": "Granado",
+    "line": "Madrepérola",
+    "imageUrl": "/images/perfumes/granado-madreperola.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Granado",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Granado alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Granado centrada nos acordes amadeirado e baunilha.",
+    "summary": "Madrepérola, de Granado, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Limão Siciliano e Incenso, evolui com Ylang-Ylang e Tuberosa e firma base de Fava Tonka e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão Siciliano",
+        "Incenso",
+        "Pimenta Preta"
+      ],
+      "coracao": [
+        "Ylang-Ylang",
+        "Tuberosa",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Almíscar",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Granado Madrepérola (100ml)",
+        "brand": "Granado",
+        "priceRange": "R$ 1.340 a R$ 1.680 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Granado Madrepérola comprar",
+        "note": "Versão oficial EDP de Granado comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Tentations - Paloma Picasso",
+          "brand": "Pablo Picasso",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 850 a R$ 1.090 (ref. BR)",
+          "searchQuery": "Pablo Picasso Tentations - Paloma Picasso comprar",
+          "description": "Compartilha notas de Incenso, Flor de Laranjeira, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "pablo-picasso-tentations-paloma-picasso"
+        },
+        {
+          "name": "Shanghai 1930",
+          "brand": "Astrophil & Stella",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.580 a R$ 1.980 (ref. BR)",
+          "searchQuery": "Astrophil & Stella Shanghai 1930 comprar",
+          "description": "Compartilha notas de Ylang-Ylang, Tuberosa, Fava Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "astrophil-stella-shanghai-1930"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "PROHIBIDO",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala PROHIBIDO comprar",
+          "description": "Compartilha notas de Incenso, Almíscar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-prohibido"
+        },
+        {
+          "name": "Dubai Gold",
+          "brand": "Valentino Viegas",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
+          "searchQuery": "Valentino Viegas Dubai Gold comprar",
+          "description": "Compartilha notas de Limão Siciliano, Almíscar, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-viegas-dubai-gold"
+        }
+      ]
+    }
+  },
+  {
     "id": "granado-mandarina-e-sandalo",
     "name": "Mandarina e Sândalo",
     "brand": "Granado",
@@ -2347,7 +2731,7 @@
           "linkedPerfumeId": "wepink-happy-new-year"
         },
         {
-          "name": "Cebolinha",
+          "name": "Cebolinha Desodorante Colônia",
           "brand": "Jequiti",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
           "priceRange": "R$ 24 a R$ 55 (ref. BR)",
@@ -3629,7 +4013,7 @@
       },
       "similares": [
         {
-          "name": "Água de Colônia Limão Siciliano",
+          "name": "Limão Siciliano",
           "brand": "Phebo",
           "similarityLabel": "Mesmo grupo botânico pós-banho",
           "priceRange": "R$ 105 a R$ 139 (ref. BR)",
@@ -3754,7 +4138,7 @@
           "linkedPerfumeId": "initio-atomic-rose"
         },
         {
-          "name": "Mônica",
+          "name": "Mônica Desodorante Colônia",
           "brand": "Jequiti",
           "similarityLabel": "Proposta baunilha e doce semelhante (81%)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -4333,7 +4717,7 @@
       },
       "similares": [
         {
-          "name": "Boemia",
+          "name": "Boemia Eau de Parfum",
           "brand": "Granado",
           "similarityLabel": "Parceiro noturno da mesma coleção",
           "priceRange": "R$ 360 a R$ 420 (ref. BR)",
@@ -4580,7 +4964,7 @@
           "linkedPerfumeId": "avatim-terroir-06"
         },
         {
-          "name": "Carioca",
+          "name": "Carioca Eau de Toilette",
           "brand": "Granado",
           "similarityLabel": "Fresco cítrico solar da mesma marca",
           "priceRange": "R$ 260 a R$ 320 (ref. BR)",
@@ -4700,7 +5084,7 @@
           "linkedPerfumeId": "granado-infusao-botanica"
         },
         {
-          "name": "Narciso Rodriguez For Her / Lily",
+          "name": "Lily Eau de Parfum",
           "brand": "O Boticário",
           "similarityLabel": "Floral branco de lírio e musk elegante",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -4811,7 +5195,7 @@
       },
       "similares": [
         {
-          "name": "Boemia",
+          "name": "Boemia Eau de Parfum",
           "brand": "Granado",
           "similarityLabel": "Amadeirado quente da mesma coleção Vintage",
           "priceRange": "R$ 360 a R$ 420 (ref. BR)",
@@ -4950,7 +5334,7 @@
       ],
       "inspirados": [
         {
-          "name": "CVIII - Inspiração Olfativa Terre d'Hermès | Hermès -",
+          "name": "CVIII (Terre d'Hermès)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -5689,7 +6073,7 @@
           "linkedPerfumeId": "coach-gold-new-york"
         },
         {
-          "name": "Rosas Roubadas Eau de Parfum",
+          "name": "Rosas Roubadas",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Proposta âmbar e especiado semelhante (87%)",
           "priceRange": "R$ 320 a R$ 390 (ref. BR)",
@@ -6084,7 +6468,7 @@
       ],
       "inspirados": [
         {
-          "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
+          "name": "LXXIX (Prada L´Homme)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 110 a R$ 130 (ref. BR)",
@@ -6576,7 +6960,7 @@
           "linkedPerfumeId": "phebo-aromaticos-rosmarino"
         },
         {
-          "name": "Bang Bang",
+          "name": "Bang",
           "brand": "Marc Jacobs",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (79%)",
           "priceRange": "R$ 420 a R$ 480 (ref. BR)",
@@ -6724,7 +7108,7 @@
           "linkedPerfumeId": "par-fun-mandarine"
         },
         {
-          "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
+          "name": "CXXV (Gabrielle)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",
@@ -7198,7 +7582,7 @@
       },
       "similares": [
         {
-          "name": "Ejaazi",
+          "name": "Ejaazi Eau de Parfum",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 129 a R$ 179 (ref. BR)",
@@ -7465,7 +7849,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lxv",
+          "name": "LXV (Chloe)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 115 a R$ 145 (ref. BR)",
@@ -8053,7 +8437,7 @@
       },
       "similares": [
         {
-          "name": "Terre d’Hermès Eau de Toilette",
+          "name": "Terre d'Hermès",
           "brand": "Hermès",
           "similarityLabel": "Pimenta e madeira seca com pendor clássico",
           "priceRange": "R$ 680 a R$ 820 (ref. BR)",
@@ -8187,7 +8571,7 @@
       },
       "similares": [
         {
-          "name": "Carioca",
+          "name": "Carioca Eau de Toilette",
           "brand": "Granado",
           "similarityLabel": "Solar floral cítrico da mesma linha Vintage",
           "priceRange": "R$ 260 a R$ 320 (ref. BR)",
@@ -8463,6 +8847,134 @@
           "searchQuery": "Ohana Kameala LALINA ROSEE comprar",
           "description": "Compartilha notas de musk, cedro na proposta floral frutado almiscarado (EDP (15 a 22%)).",
           "linkedPerfumeId": "ohana-kameala-lalina-rosee"
+        }
+      ]
+    }
+  },
+  {
+    "id": "granado-yes-nos-temos-banana",
+    "name": "Yes Nós Temos Banana!",
+    "brand": "Granado",
+    "line": "Yes",
+    "imageUrl": "/images/perfumes/granado-yes-nos-temos-banana.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Amadeirado Doce",
+    "perfumer": "Equipe Granado",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Granado alinhado à proposta amadeirado doce",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Granado centrada nos acordes amadeirado e doce.",
+    "summary": "Yes Nós Temos Banana!, de Granado, apresenta construção amadeirado doce voltada ao público feminino. Abre com Banana e Figo, evolui com Banana Leaf e Íris e firma base de Almíscar e Sândalo.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Banana",
+        "Figo",
+        "Pêssego"
+      ],
+      "coracao": [
+        "Banana Leaf",
+        "Íris",
+        "Hay"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Sândalo",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Granado Yes Nós Temos Banana! (100ml)",
+        "brand": "Granado",
+        "priceRange": "R$ 1.340 a R$ 1.680 (ref. BR)",
+        "stores": "Importadoras de alta perfumaria e lojas de nicho no Brasil",
+        "searchQuery": "Granado Yes Nós Temos Banana! comprar",
+        "note": "Versão oficial EDP de Granado comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Nude",
+          "brand": "Bijan",
+          "similarityLabel": "Alta afinidade amadeirado e doce (97%)",
+          "priceRange": "R$ 210 a R$ 270 (ref. BR)",
+          "searchQuery": "Bijan Nude comprar",
+          "description": "Compartilha notas de Íris, Almíscar, Cedro na proposta amadeirado doce (EDT (5 a 15%)).",
+          "linkedPerfumeId": "bijan-nude"
+        },
+        {
+          "name": "Delicious Mango Crush by Le Bonheur Perfumes",
+          "brand": "Le Bonheur",
+          "similarityLabel": "Alta afinidade amadeirado e doce (97%)",
+          "priceRange": "R$ 340 a R$ 430 (ref. BR)",
+          "searchQuery": "Le Bonheur Delicious Mango Crush by Le Bonheur Perfumes comprar",
+          "description": "Compartilha notas de Pêssego, Almíscar, Sândalo na proposta amadeirado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "le-bonheur-delicious-mango-crush-by-le-bonheur-perfumes"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fany",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Fany comprar",
+          "description": "Compartilha notas de Íris, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-fany"
+        },
+        {
+          "name": "III (Angel Share Paradis)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson III comprar",
+          "description": "Compartilha notas de Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "brian-peterson-iii-angel-share-paradis"
         }
       ]
     }

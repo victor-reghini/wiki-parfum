@@ -1,132 +1,5 @@
 [
   {
-    "id": "afnan-9-am",
-    "name": "9 AM",
-    "brand": "Afnan",
-    "line": "9",
-    "imageUrl": "/images/perfumes/afnan-9-am.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Emirados Árabes",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Âmbar Cítrico",
-    "perfumer": "Equipe Afnan",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Afnan alinhado à proposta âmbar cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Afnan centrada nos acordes âmbar e cítrico.",
-    "summary": "9 AM, de Afnan, apresenta construção âmbar cítrico voltada ao público feminino. Abre com Tangerina e bergamota, evolui com Groselha-preta e framboesa e firma base de Almíscar e laranja.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "âmbar",
-        "pct": 86
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Tangerina",
-        "bergamota",
-        "toranja"
-      ],
-      "coracao": [
-        "Groselha-preta",
-        "framboesa"
-      ],
-      "fundo": [
-        "Almíscar",
-        "laranja",
-        "âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Afnan 9 AM (100ml)",
-        "brand": "Afnan",
-        "priceRange": "R$ 320 a R$ 410 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Afnan 9 AM comprar",
-        "note": "Versão oficial EDP de Afnan comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Omnia Indian Garnet",
-          "brand": "Bvlgari",
-          "similarityLabel": "Alta afinidade âmbar e cítrico (90%)",
-          "priceRange": "R$ 450 a R$ 510 (ref. BR)",
-          "searchQuery": "Bvlgari Omnia Indian Garnet comprar",
-          "description": "Compartilha notas de Tangerina, laranja, âmbar na proposta âmbar cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "bvlgari-omnia-indian-garnet"
-        },
-        {
-          "name": "Radiance Passion",
-          "brand": "Jequiti",
-          "similarityLabel": "Alta afinidade âmbar e cítrico (97%)",
-          "priceRange": "R$ 130 a R$ 160 (ref. BR)",
-          "searchQuery": "Jequiti Radiance Passion comprar",
-          "description": "Compartilha notas de Tangerina, bergamota, framboesa na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "jequiti-radiance-passion"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Forever's",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala Forever's comprar",
-          "description": "Compartilha notas de Tangerina, bergamota, framboesa na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-forever-s"
-        },
-        {
-          "name": "Citrus Éclat",
-          "brand": "Valentino Viegas",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Valentino Viegas Citrus Eclat comprar",
-          "description": "Compartilha notas de Tangerina, bergamota, laranja na proposta cítrico frutado mandarina laranja (EDP (15 a 22%)).",
-          "linkedPerfumeId": "valentino-viegas-citrus-eclat"
-        }
-      ]
-    }
-  },
-  {
     "id": "afnan-9-am-dive-arabe-parfum",
     "name": "9 AM Dive - - - - Árabe Parfum",
     "brand": "Afnan",
@@ -245,7 +118,7 @@
           "linkedPerfumeId": "par-fun-ble"
         },
         {
-          "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
+          "name": "CXXV (Gabrielle)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",
@@ -982,124 +855,6 @@
     "imageUrl": "/images/perfumes/afnan-9pm-night-out.png"
   },
   {
-    "id": "afnan-9am-pour-femme",
-    "name": "9am pour Femme",
-    "brand": "Afnan",
-    "line": "9am",
-    "imageUrl": "/images/perfumes/afnan-9am-pour-femme.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Emirados Árabes Unidos",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Afnan",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Afnan alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Afnan centrada nos acordes amadeirado e âmbar.",
-    "summary": "9am pour Femme, de Afnan, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Mandarina e Bergamota, evolui com Groselha Preta e Framboesa e firma base de Almíscar e Âmbar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina",
-        "Bergamota",
-        "Toranja"
-      ],
-      "coracao": [
-        "Groselha Preta",
-        "Framboesa"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Âmbar",
-        "Laranja"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Afnan 9am pour Femme (100ml)",
-        "brand": "Afnan",
-        "priceRange": "R$ 190 a R$ 340 (ref. BR)",
-        "stores": "Importadoras oficiais e perfumarias selecionadas no Brasil",
-        "searchQuery": "Afnan 9am pour Femme comprar",
-        "note": "Versão EDP de Afnan comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Goldea",
-          "brand": "Bvlgari",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 450 a R$ 510 (ref. BR)",
-          "searchQuery": "Bvlgari Goldea comprar",
-          "description": "Compartilha notas de Bergamota, Framboesa, Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "bvlgari-goldea"
-        },
-        {
-          "name": "Forever",
-          "brand": "Guess",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
-          "searchQuery": "Guess Forever comprar",
-          "description": "Compartilha notas de Mandarina, Bergamota, Framboesa na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "guess-forever"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Forever's",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala Forever's comprar",
-          "description": "Compartilha notas de Mandarina, Bergamota, Framboesa na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-forever-s"
-        }
-      ]
-    }
-  },
-  {
     "id": "afnan-9pm-pour-femme",
     "name": "9pm Pour Femme",
     "brand": "Afnan",
@@ -1190,7 +945,7 @@
       },
       "similares": [
         {
-          "name": "Body Splash Flor de Cerejeira",
+          "name": "Flor de Cerejeira Body Splash",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 84 a R$ 104 (ref. BR)",
@@ -1199,7 +954,7 @@
           "linkedPerfumeId": "mahogany-amendoas-baunilha-splash"
         },
         {
-          "name": "Eau Des Merveilles",
+          "name": "Eau des Merveilles Eau de Toilette",
           "brand": "Hermès",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 620 a R$ 790 (ref. BR)",
@@ -1699,7 +1454,7 @@
           "linkedPerfumeId": "yves-saint-laurent-la-nuit-de-l-homme-ysl"
         },
         {
-          "name": "Haltane",
+          "name": "Haltane Eau de Parfum",
           "brand": "Parfums de Marly",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
           "priceRange": "R$ 2.150 a R$ 2.750 (ref. BR)",
@@ -2082,7 +1837,7 @@
       ],
       "inspirados": [
         {
-          "name": "XIII - Inspiração Olfativa Olympéa | Paco Rabanne -",
+          "name": "XIII (Olympéa)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -3056,7 +2811,7 @@
       ],
       "inspirados": [
         {
-          "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
+          "name": "CXXV (Gabrielle)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",
@@ -3922,7 +3677,7 @@
           "linkedPerfumeId": "par-fun-gabi"
         },
         {
-          "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
+          "name": "CXXV (Gabrielle)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",
@@ -4167,7 +3922,7 @@
       ],
       "inspirados": [
         {
-          "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
+          "name": "LXXIX (Prada L´Homme)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 110 a R$ 130 (ref. BR)",
@@ -4766,7 +4521,7 @@
       ],
       "inspirados": [
         {
-          "name": "LXXIX - Inspiração Olfativa Prada L´Homme | Prada -",
+          "name": "LXXIX (Prada L´Homme)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 110 a R$ 130 (ref. BR)",
@@ -5242,7 +4997,7 @@
       ],
       "inspirados": [
         {
-          "name": "XIII - Inspiração Olfativa Olympéa | Paco Rabanne -",
+          "name": "XIII (Olympéa)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -5578,7 +5333,7 @@
       },
       "similares": [
         {
-          "name": "Khamrah Lattafa",
+          "name": "Khamrah Eau de Parfum",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 240 a R$ 330 (ref. BR)",
@@ -5694,7 +5449,7 @@
       },
       "similares": [
         {
-          "name": "Dolce & Gabbana Light Blue Edt",
+          "name": "Light Blue",
           "brand": "Dolce & Gabbana",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 540 a R$ 690 (ref. BR)",
@@ -5723,7 +5478,7 @@
           "linkedPerfumeId": "valentino-viegas-checkmate"
         },
         {
-          "name": "CIII - Inspiração Olfativa Polo Green | Ralph Lauren -",
+          "name": "CIII (Polo Green)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -5986,7 +5741,7 @@
           "linkedPerfumeId": "ohana-kameala-flora"
         },
         {
-          "name": "XIII - Inspiração Olfativa Olympéa | Paco Rabanne -",
+          "name": "XIII (Olympéa)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -6929,7 +6684,7 @@
       ],
       "inspirados": [
         {
-          "name": "CXXV - Inspiração Olfativa Gabrielle | Chanel -",
+          "name": "CXXV (Gabrielle)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",

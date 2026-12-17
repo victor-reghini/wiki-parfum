@@ -127,6 +127,136 @@
     }
   },
   {
+    "id": "house-of-oud-doux-ennui",
+    "name": "Doux Ennui",
+    "brand": "The House of Oud",
+    "line": "Doux",
+    "imageUrl": "/images/perfumes/house-of-oud-doux-ennui.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Cristian Calabro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial House of Oud alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação House of Oud centrada nos acordes amadeirado e baunilha.",
+    "summary": "Doux Ennui, de The House of Oud, apresenta construção amadeirado baunilha voltada ao público compartilhável. Abre com Apricot Jam e Ylang Ylang, evolui com Butter e Pêssego e firma base de Baunilha e Osmanthus.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "floral branco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Apricot Jam",
+        "Ylang Ylang",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Butter",
+        "Pêssego",
+        "Ylang Ylang",
+        "Salt"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Osmanthus",
+        "Âmbar",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "House of Oud Doux Ennui (100ml)",
+        "brand": "The House of Oud",
+        "priceRange": "R$ 1.350 a R$ 1.440 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "House of Oud Doux Ennui comprar",
+        "note": "Versão EDP de House of Oud comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Intense Peach",
+          "brand": "Nuancielo",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Intense Peach comprar",
+          "description": "Compartilha notas de Mandarina, Pêssego, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-intense-peach"
+        },
+        {
+          "name": "Khoul",
+          "brand": "Blend Oud",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.100 a R$ 1.160 (ref. BR)",
+          "searchQuery": "Blend Oud Khoul comprar",
+          "description": "Compartilha notas de Pêssego, Baunilha, Âmbar na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "blend-oud-khoul"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "One Dolce",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun One Dolce comprar",
+          "description": "Compartilha notas de Mandarina, Pêssego, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-one-dolce"
+        },
+        {
+          "name": "CXXV (Gabrielle)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Brian Peterson CXXV (Gabrielle) comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
+        }
+      ]
+    }
+  },
+  {
     "id": "the-house-of-oud-emerald-green",
     "name": "Emerald Green",
     "brand": "The House of Oud",
@@ -645,6 +775,134 @@
     }
   },
   {
+    "id": "house-of-oud-keep-glazed",
+    "name": "Keep Glazed",
+    "brand": "The House of Oud",
+    "line": "Keep",
+    "imageUrl": "/images/perfumes/house-of-oud-keep-glazed.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Cítrico",
+    "perfumer": "Cristian Calabro",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial House of Oud alinhado à proposta amadeirado cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação House of Oud centrada nos acordes amadeirado e cítrico.",
+    "summary": "Keep Glazed, de The House of Oud, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Manga e Morango, evolui com Chantilly e Coco e firma base de Fruity Notes e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "coco",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Manga",
+        "Morango",
+        "Limão Siciliano"
+      ],
+      "coracao": [
+        "Chantilly",
+        "Coco",
+        "Gengibre"
+      ],
+      "fundo": [
+        "Fruity Notes",
+        "Almíscar",
+        "Precious Woods"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "House of Oud Keep Glazed (100ml)",
+        "brand": "The House of Oud",
+        "priceRange": "R$ 1.350 a R$ 1.410 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
+        "searchQuery": "House of Oud Keep Glazed comprar",
+        "note": "Versão EDP de House of Oud comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Cocoventura",
+          "brand": "Sapientiae Niche",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
+          "priceRange": "R$ 175 a R$ 215 (ref. BR)",
+          "searchQuery": "Sapientiae Niche Cocoventura comprar",
+          "description": "Compartilha notas de Limão Siciliano, Coco na proposta cítrico coco (EDP (15 a 22%)).",
+          "linkedPerfumeId": "sapientiae-niche-cocoventura"
+        },
+        {
+          "name": "L'Eau Par Kenzo Wild Edition",
+          "brand": "Kenzo",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
+          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
+          "searchQuery": "Kenzo L'Eau Par Kenzo Wild Edition comprar",
+          "description": "Compartilha notas de Limão Siciliano, Gengibre, Almíscar na proposta amadeirado cítrico (EDT (5 a 15%)).",
+          "linkedPerfumeId": "kenzo-l-eau-par-kenzo-wild-edition"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Gabi",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
+          "searchQuery": "Par Fun Gabi comprar",
+          "description": "Compartilha notas de Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-gabi"
+        },
+        {
+          "name": "Heer",
+          "brand": "Paris Corner",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 380 a R$ 500 (ref. BR)",
+          "searchQuery": "Paris Corner Heer comprar",
+          "description": "Compartilha notas de Gengibre, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "paris-corner-heer"
+        }
+      ]
+    }
+  },
+  {
     "id": "the-house-of-oud-live-in-colors",
     "name": "Live in Colors",
     "brand": "The House of Oud",
@@ -859,7 +1117,7 @@
       },
       "similares": [
         {
-          "name": "The Most Wanted",
+          "name": "The Most Wanted Parfum",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -879,7 +1137,7 @@
       ],
       "inspirados": [
         {
-          "name": "XIII - Inspiração Olfativa Olympéa | Paco Rabanne -",
+          "name": "XIII (Olympéa)",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -1505,7 +1763,7 @@
       },
       "similares": [
         {
-          "name": "Giovanna Baby Lilac",
+          "name": "Giovanna Baby Lilac Body Splash",
           "brand": "Giovanna Baby",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 35 a R$ 55 (ref. BR)",

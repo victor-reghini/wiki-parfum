@@ -1,127 +1,5 @@
 [
   {
-    "id": "rasasi-daarej",
-    "name": "Daarej",
-    "brand": "Rasasi",
-    "line": "Daarej",
-    "imageUrl": "/images/perfumes/rasasi-daarej.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Emirados Árabes",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Rasasi",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rasasi alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rasasi centrada nos acordes amadeirado e âmbar.",
-    "summary": "Daarej, de Rasasi, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Pêssego e Notas Verdes, evolui com Heliotrópio e Orquídea e firma base de Caramelo e Almíscar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pêssego",
-        "Notas Verdes",
-        "Laranja",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Heliotrópio",
-        "Orquídea",
-        "Tuberosa",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Caramelo",
-        "Almíscar",
-        "Vetiver",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rasasi Daarej (100ml)",
-        "brand": "Rasasi",
-        "priceRange": "R$ 160 a R$ 220 (ref. BR)",
-        "stores": "Importadoras árabes e grandes marketplaces no Brasil",
-        "searchQuery": "Rasasi Daarej comprar",
-        "note": "Versão EDP de Rasasi comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Odyssey Candee Special Edition",
-          "brand": "Armaf",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 150 a R$ 210 (ref. BR)",
-          "searchQuery": "Armaf Odyssey Candee Special Edition comprar",
-          "description": "Compartilha notas de Pêssego, Jasmim, Caramelo na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-odyssey-candee-special-edition"
-        },
-        {
-          "name": "Yara Moi Lattafa",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (82%)",
-          "priceRange": "R$ 190 a R$ 250 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Yara Moi Lattafa comprar",
-          "description": "Compartilha notas de Pêssego, Jasmim, Caramelo na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-perfumes-yara-moi"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXVII (Delphinus)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
-          "description": "Compartilha notas de Bergamota, Jasmim, Almíscar na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
-        }
-      ]
-    }
-  },
-  {
     "id": "rasasi-daarej-femme-magnetic",
     "name": "Daarej Femme Magnetic",
     "brand": "Rasasi",
@@ -209,7 +87,7 @@
       },
       "similares": [
         {
-          "name": "Al Oud Amethyst Lattafa",
+          "name": "Al Oud Amethyst",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 190 a R$ 250 (ref. BR)",
@@ -481,128 +359,6 @@
     "imageUrl": "/images/perfumes/rasasi-daarej-pour-homme.png"
   },
   {
-    "id": "rasasi-hawas",
-    "name": "Hawas",
-    "brand": "Rasasi",
-    "line": "Hawas",
-    "imageUrl": "/images/perfumes/rasasi-hawas.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Emirados Árabes",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Rasasi",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rasasi alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rasasi centrada nos acordes amadeirado e âmbar.",
-    "summary": "Hawas, de Rasasi, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Bergamota e Maçã, evolui com Watery Notes e Ameixa e firma base de Âmbar Cinzento e Almíscar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Maçã",
-        "Canela",
-        "Limão Siciliano"
-      ],
-      "coracao": [
-        "Watery Notes",
-        "Ameixa",
-        "Flor de Laranjeira",
-        "Cardamon"
-      ],
-      "fundo": [
-        "Âmbar Cinzento",
-        "Almíscar",
-        "Driftwood",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rasasi Hawas (100ml)",
-        "brand": "Rasasi",
-        "priceRange": "R$ 190 a R$ 260 (ref. BR)",
-        "stores": "Importadoras árabes e grandes marketplaces no Brasil",
-        "searchQuery": "Rasasi Hawas comprar",
-        "note": "Versão EDP de Rasasi comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Moscow Mule",
-          "brand": "Juliette Has a Gun",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 720 a R$ 780 (ref. BR)",
-          "searchQuery": "Juliette Has a Gun Moscow Mule comprar",
-          "description": "Compartilha notas de Bergamota, Maçã, Limão Siciliano na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "juliette-has-a-gun-moscow-mule"
-        },
-        {
-          "name": "Tabarome Millesime",
-          "brand": "Creed",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 1.550 a R$ 1.610 (ref. BR)",
-          "searchQuery": "Creed Tabarome Millesime comprar",
-          "description": "Compartilha notas de Bergamota, Âmbar Cinzento, Patchouli na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "creed-tabarome-millesime"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXVII (Delphinus)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
-          "description": "Compartilha notas de Bergamota, Flor de Laranjeira, Âmbar Cinzento na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
-        }
-      ]
-    }
-  },
-  {
     "id": "rasasi-hawas-addiction",
     "name": "Hawas Addiction",
     "brand": "Rasasi",
@@ -690,7 +446,7 @@
       },
       "similares": [
         {
-          "name": "Sheikh Al Shuyukh Luxe Lattafa",
+          "name": "Sheikh Al Shuyukh Luxe",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
           "priceRange": "R$ 190 a R$ 250 (ref. BR)",
@@ -719,7 +475,7 @@
           "linkedPerfumeId": "lattafa-ameer-al-oudh"
         },
         {
-          "name": "The Lions Club Majestueux",
+          "name": "The Lion's Club Majestueux",
           "brand": "Armaf",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 420 a R$ 530 (ref. BR)",
@@ -1314,7 +1070,7 @@
       },
       "similares": [
         {
-          "name": "Addictive Vibration Initio",
+          "name": "Addictive Vibration",
           "brand": "Initio Parfums Privés",
           "similarityLabel": "Proposta baunilha e cítrico semelhante (80%)",
           "priceRange": "R$ 1.350 a R$ 1.680 (ref. BR)",
@@ -1690,7 +1446,7 @@
           "linkedPerfumeId": "ciclo-cosmeticos-move-splash"
         },
         {
-          "name": "Athénaïs Parfums de Marly",
+          "name": "Athénaïs",
           "brand": "Parfums de Marly",
           "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
           "priceRange": "R$ 1.790 a R$ 2.330 (ref. BR)",
@@ -2525,7 +2281,7 @@
           "linkedPerfumeId": "ajmal-aurum-elixir"
         },
         {
-          "name": "Bade'E Al Oud Amethyst Fusion",
+          "name": "Badee Al Oud Amethyst Fusion",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 320 a R$ 390 (ref. BR)",
@@ -3854,7 +3610,7 @@
           "linkedPerfumeId": "lab8-effervescent"
         },
         {
-          "name": "Ejaazi Lattafa",
+          "name": "Ejaazi Eau de Parfum",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
           "priceRange": "R$ 129 a R$ 179 (ref. BR)",
@@ -4109,13 +3865,13 @@
           "linkedPerfumeId": "hinode-empire-woman-glam"
         },
         {
-          "name": "Weekend For Men",
+          "name": "Weekend Edt",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (91%)",
-          "priceRange": "R$ 280 a R$ 390 (ref. BR)",
+          "priceRange": "R$ 340 a R$ 440 (ref. BR)",
           "searchQuery": "Burberry Weekend For Men comprar",
           "description": "Compartilha notas de Bergamota, Sândalo na proposta cítrico amadeirado (EDT (5 a 15%)).",
-          "linkedPerfumeId": "burberry-weekend-for-men"
+          "linkedPerfumeId": "burberry-weekend-edt"
         }
       ],
       "inspirados": [
@@ -4599,7 +4355,7 @@
           "linkedPerfumeId": "nishane-thorns-become-roses"
         },
         {
-          "name": "Aoud Purple Rose Montale",
+          "name": "Aoud Purple Rose",
           "brand": "Montale",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 580 a R$ 640 (ref. BR)",
@@ -4985,127 +4741,6 @@
           "searchQuery": "Valentino Viegas Opera Hell comprar",
           "description": "Compartilha notas de Âmbar Cinzento, Couro na proposta amadeirado doce (EDP (15 a 22%)).",
           "linkedPerfumeId": "valentino-viegas-opera-hell"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rasasi-shuhrah",
-    "name": "Shuhrah",
-    "brand": "Rasasi",
-    "line": "Shuhrah",
-    "imageUrl": "/images/perfumes/rasasi-shuhrah.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Emirados Árabes",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Rasasi",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rasasi alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rasasi centrada nos acordes amadeirado e âmbar.",
-    "summary": "Shuhrah, de Rasasi, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Tomato Leaf e Frésia, evolui com Rosa e Sândalo e firma base de Couro e Oud.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Tomato Leaf",
-        "Frésia",
-        "Rosa"
-      ],
-      "coracao": [
-        "Rosa",
-        "Sândalo",
-        "Cedro",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Couro",
-        "Oud",
-        "Almíscar",
-        "Musgo de Carvalho"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rasasi Shuhrah (100ml)",
-        "brand": "Rasasi",
-        "priceRange": "R$ 160 a R$ 220 (ref. BR)",
-        "stores": "Importadoras árabes e grandes marketplaces no Brasil",
-        "searchQuery": "Rasasi Shuhrah comprar",
-        "note": "Versão EDP de Rasasi comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Bottled Absolu Intense",
-          "brand": "Hugo Boss",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
-          "priceRange": "R$ 600 a R$ 800 (ref. BR)",
-          "searchQuery": "Hugo Boss Bottled Absolu Intense comprar",
-          "description": "Compartilha notas de Cedro, Couro na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "hugo-boss-bottled-absolu-intense"
-        },
-        {
-          "name": "Aoud Purple Rose Montale",
-          "brand": "Montale",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
-          "priceRange": "R$ 580 a R$ 640 (ref. BR)",
-          "searchQuery": "Montale Aoud Purple Rose Montale comprar",
-          "description": "Compartilha notas de Rosa, Sândalo, Couro na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "montale-aoud-purple-rose"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "II (Narciso Rodriguez for Her)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Brian Peterson II (Narciso Rodriguez for Her) comprar",
-          "description": "Compartilha notas de Sândalo, Cedro, Jasmim na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-ii-narciso-rodriguez-for-her"
         }
       ]
     }

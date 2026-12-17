@@ -29,7 +29,6 @@ import nacionalValentinoViegasJson from './nacional/valentino-viegas.json';
 import nacionalWepinkJson from './nacional/wepink.json';
 import nacionalOutrasMarcasJson from './nacional/outras-marcas.json';
 import internacional4160TuesdaysJson from './internacional/4160-tuesdays.json';
-import internacionalAbercrombieFitchJson from './internacional/abercrombie-fitch.json';
 import internacionalAdidasJson from './internacional/adidas.json';
 import internacionalAdolfoDominguezJson from './internacional/adolfo-dominguez.json';
 import internacionalAfnanJson from './internacional/afnan.json';
@@ -42,9 +41,9 @@ import internacionalAntonioBanderasJson from './internacional/antonio-banderas.j
 import internacionalArianaGrandeJson from './internacional/ariana-grande.json';
 import internacionalArmafJson from './internacional/armaf.json';
 import internacionalArteProfumiJson from './internacional/arte-profumi.json';
+import internacionalAssalaJson from './internacional/assala.json';
 import internacionalAtelierCologneJson from './internacional/atelier-cologne.json';
 import internacionalAzzaroJson from './internacional/azzaro.json';
-import internacionalBanderasJson from './internacional/banderas.json';
 import internacionalBdkParfumsJson from './internacional/bdk-parfums.json';
 import internacionalBenettonJson from './internacional/benetton.json';
 import internacionalBirkholzJson from './internacional/birkholz.json';
@@ -63,7 +62,6 @@ import internacionalCarolinaHerreraJson from './internacional/carolina-herrera.j
 import internacionalCartierJson from './internacional/cartier.json';
 import internacionalChanelJson from './internacional/chanel.json';
 import internacionalChloeJson from './internacional/chloe.json';
-import internacionalCicloCosmeticosJson from './internacional/ciclo-cosmeticos.json';
 import internacionalCoachJson from './internacional/coach.json';
 import internacionalComptoirSudPacifiqueJson from './internacional/comptoir-sud-pacifique.json';
 import internacionalCreedJson from './internacional/creed.json';
@@ -88,6 +86,7 @@ import internacionalFrenchAvenueJson from './internacional/french-avenue.json';
 import internacionalGiardiniDiToscanaJson from './internacional/giardini-di-toscana.json';
 import internacionalGiorgioArmaniJson from './internacional/giorgio-armani.json';
 import internacionalGivenchyJson from './internacional/givenchy.json';
+import internacionalGoldfieldBanksJson from './internacional/goldfield-banks.json';
 import internacionalGruccioneJson from './internacional/gruccione.json';
 import internacionalGucciJson from './internacional/gucci.json';
 import internacionalGuerlainJson from './internacional/guerlain.json';
@@ -119,6 +118,7 @@ import internacionalLancomeJson from './internacional/lancome.json';
 import internacionalLattafaPerfumesJson from './internacional/lattafa-perfumes.json';
 import internacionalLeBonheurJson from './internacional/le-bonheur.json';
 import internacionalLescentJson from './internacional/lescent.json';
+import internacionalLiquidesImaginairesJson from './internacional/liquides-imaginaires.json';
 import internacionalLizClaiborneJson from './internacional/liz-claiborne.json';
 import internacionalLmParfumsJson from './internacional/lm-parfums.json';
 import internacionalLorenzoVilloresiJson from './internacional/lorenzo-villoresi.json';
@@ -211,7 +211,6 @@ export const CATALOG_PERFUMES: readonly Perfume[] = [
   ...(nacionalWepinkJson as unknown as readonly Perfume[]),
   ...(nacionalOutrasMarcasJson as unknown as readonly Perfume[]),
   ...(internacional4160TuesdaysJson as unknown as readonly Perfume[]),
-  ...(internacionalAbercrombieFitchJson as unknown as readonly Perfume[]),
   ...(internacionalAdidasJson as unknown as readonly Perfume[]),
   ...(internacionalAdolfoDominguezJson as unknown as readonly Perfume[]),
   ...(internacionalAfnanJson as unknown as readonly Perfume[]),
@@ -224,9 +223,9 @@ export const CATALOG_PERFUMES: readonly Perfume[] = [
   ...(internacionalArianaGrandeJson as unknown as readonly Perfume[]),
   ...(internacionalArmafJson as unknown as readonly Perfume[]),
   ...(internacionalArteProfumiJson as unknown as readonly Perfume[]),
+  ...(internacionalAssalaJson as unknown as readonly Perfume[]),
   ...(internacionalAtelierCologneJson as unknown as readonly Perfume[]),
   ...(internacionalAzzaroJson as unknown as readonly Perfume[]),
-  ...(internacionalBanderasJson as unknown as readonly Perfume[]),
   ...(internacionalBdkParfumsJson as unknown as readonly Perfume[]),
   ...(internacionalBenettonJson as unknown as readonly Perfume[]),
   ...(internacionalBirkholzJson as unknown as readonly Perfume[]),
@@ -245,7 +244,6 @@ export const CATALOG_PERFUMES: readonly Perfume[] = [
   ...(internacionalCartierJson as unknown as readonly Perfume[]),
   ...(internacionalChanelJson as unknown as readonly Perfume[]),
   ...(internacionalChloeJson as unknown as readonly Perfume[]),
-  ...(internacionalCicloCosmeticosJson as unknown as readonly Perfume[]),
   ...(internacionalCoachJson as unknown as readonly Perfume[]),
   ...(internacionalComptoirSudPacifiqueJson as unknown as readonly Perfume[]),
   ...(internacionalCreedJson as unknown as readonly Perfume[]),
@@ -270,6 +268,7 @@ export const CATALOG_PERFUMES: readonly Perfume[] = [
   ...(internacionalGiardiniDiToscanaJson as unknown as readonly Perfume[]),
   ...(internacionalGiorgioArmaniJson as unknown as readonly Perfume[]),
   ...(internacionalGivenchyJson as unknown as readonly Perfume[]),
+  ...(internacionalGoldfieldBanksJson as unknown as readonly Perfume[]),
   ...(internacionalGruccioneJson as unknown as readonly Perfume[]),
   ...(internacionalGucciJson as unknown as readonly Perfume[]),
   ...(internacionalGuerlainJson as unknown as readonly Perfume[]),
@@ -301,6 +300,7 @@ export const CATALOG_PERFUMES: readonly Perfume[] = [
   ...(internacionalLattafaPerfumesJson as unknown as readonly Perfume[]),
   ...(internacionalLeBonheurJson as unknown as readonly Perfume[]),
   ...(internacionalLescentJson as unknown as readonly Perfume[]),
+  ...(internacionalLiquidesImaginairesJson as unknown as readonly Perfume[]),
   ...(internacionalLizClaiborneJson as unknown as readonly Perfume[]),
   ...(internacionalLmParfumsJson as unknown as readonly Perfume[]),
   ...(internacionalLorenzoVilloresiJson as unknown as readonly Perfume[]),
