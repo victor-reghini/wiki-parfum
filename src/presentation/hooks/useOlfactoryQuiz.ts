@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { EvaluateQuizUseCase } from '../../application/useCases/EvaluateQuizUseCase';
 import type {
   AllergyRestrictionId,
@@ -42,19 +42,44 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [report, setReport] = useState<QuizReport | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isLoadingSavedReport, setIsLoadingSavedReport] = useState<boolean>(() =>
+    Boolean(evaluateQuiz.loadSavedState()),
+  );
+  const hasUserNavigatedRef = useRef(false);
 
   useEffect(() => {
+    let cancelled = false;
     const saved = evaluateQuiz.loadSavedState();
-    if (saved) {
-      setMode(saved.mode);
-      setPreferences(saved.preferences);
-      setAnswers(saved.answers);
-      void evaluateQuiz.loadSavedReport().then((loaded) => {
+    if (!saved) {
+      setIsLoadingSavedReport(false);
+      return undefined;
+    }
+
+    setMode(saved.mode);
+    setPreferences(saved.preferences);
+    setAnswers(saved.answers);
+    setIsLoadingSavedReport(true);
+
+    void evaluateQuiz
+      .loadSavedReport()
+      .then((loaded) => {
+        if (cancelled) return;
         if (loaded) {
           setReport(loaded);
+          if (!hasUserNavigatedRef.current) {
+            setStage('report');
+          }
+        }
+      })
+      .finally(() => {
+        if (!cancelled) {
+          setIsLoadingSavedReport(false);
         }
       });
-    }
+
+    return () => {
+      cancelled = true;
+    };
   }, [evaluateQuiz]);
 
   const activeQuestions = useMemo(
@@ -83,6 +108,7 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
   }, []);
 
   const startQuiz = useCallback((chosenMode: QuizMode) => {
+    hasUserNavigatedRef.current = true;
     setMode(chosenMode);
     setAnswers({});
     setCurrentIndex(0);
@@ -109,6 +135,7 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
   }, [activeQuestions.length]);
 
   const submitQuiz = useCallback(async () => {
+    hasUserNavigatedRef.current = true;
     setIsSubmitting(true);
     try {
       const evaluated = await evaluateQuiz.evaluate({
@@ -124,6 +151,7 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
   }, [answers, evaluateQuiz, mode, preferences]);
 
   const openSavedReport = useCallback(async () => {
+    hasUserNavigatedRef.current = true;
     if (report) {
       setStage('report');
       return;
@@ -136,11 +164,13 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
   }, [evaluateQuiz, report]);
 
   const restartToIntro = useCallback(() => {
+    hasUserNavigatedRef.current = true;
     setStage('intro');
     setCurrentIndex(0);
   }, []);
 
   const clearSavedAndRestart = useCallback(() => {
+    hasUserNavigatedRef.current = true;
     evaluateQuiz.clearSaved();
     setAnswers({});
     setReport(null);
@@ -169,6 +199,7 @@ export function useOlfactoryQuiz(dependencies: AppDependencies) {
     answeredCount,
     report,
     isSubmitting,
+    isLoadingSavedReport,
     startQuiz,
     answerQuestion,
     goPrevious,

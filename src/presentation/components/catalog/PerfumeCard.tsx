@@ -8,7 +8,7 @@ import {
 import { parsePerfumePriceBounds } from '../../../domain/services/perfumePriceUtils';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
-import { CheckIcon, CompareScaleIcon } from '../icons/AtelierIcons';
+import { CheckIcon, CompareScaleIcon, HeartIcon } from '../icons/AtelierIcons';
 
 const MAX_CARD_NOTES = 8;
 
@@ -19,8 +19,10 @@ interface PerfumeCardProps {
   readonly activeAccordFilters: readonly AccordFilter[];
   readonly activeNoteFilters: readonly string[];
   readonly isInComparison: boolean;
+  readonly isFavorite: boolean;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
+  readonly onToggleFavorite: (perfumeId: string) => void;
 }
 
 export const PerfumeCard = memo(function PerfumeCard({
@@ -30,8 +32,10 @@ export const PerfumeCard = memo(function PerfumeCard({
   activeAccordFilters,
   activeNoteFilters,
   isInComparison,
+  isFavorite,
   onOpenDetail,
   onToggleCompare,
+  onToggleFavorite,
 }: PerfumeCardProps) {
   const { perfume, compatibility } = item;
   const topAccords = perfume.accords.slice(0, 4);
@@ -211,28 +215,49 @@ export const PerfumeCard = memo(function PerfumeCard({
         )}
 
         <div className="flex items-center justify-between gap-2 pt-1">
-          <button
-            type="button"
-            onClick={() => onToggleCompare(perfume.id)}
-            aria-pressed={isInComparison}
-            className={`relative z-10 cursor-pointer min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition ${
-              isInComparison
-                ? 'bg-sand text-charcoal border-sage'
-                : 'bg-alabaster text-slate border-hairline hover:text-charcoal hover:bg-sand'
-            }`}
-          >
-            {isInComparison ? (
-              <>
-                <CheckIcon className="w-3.5 h-3.5 text-sage" />
-                <span>No comparador</span>
-              </>
-            ) : (
-              <>
-                <CompareScaleIcon className="w-3.5 h-3.5" />
-                <span>Comparar</span>
-              </>
-            )}
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => onToggleFavorite(perfume.id)}
+              aria-pressed={isFavorite}
+              aria-label={
+                isFavorite
+                  ? `Remover ${perfume.name} dos favoritos`
+                  : `Adicionar ${perfume.name} aos favoritos`
+              }
+              title={isFavorite ? 'Remover dos favoritos' : 'Salvar nos favoritos'}
+              className={`relative z-10 cursor-pointer min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-xl border transition ${
+                isFavorite
+                  ? 'bg-[#F9EFEE] text-[#B8685E] border-[#C9857C]/60'
+                  : 'bg-alabaster text-slate border-hairline hover:text-[#B8685E] hover:bg-sand'
+              }`}
+            >
+              <HeartIcon className="w-4 h-4" filled={isFavorite} />
+            </button>
+
+            <button
+              type="button"
+              onClick={() => onToggleCompare(perfume.id)}
+              aria-pressed={isInComparison}
+              className={`relative z-10 cursor-pointer min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition ${
+                isInComparison
+                  ? 'bg-sand text-charcoal border-sage'
+                  : 'bg-alabaster text-slate border-hairline hover:text-charcoal hover:bg-sand'
+              }`}
+            >
+              {isInComparison ? (
+                <>
+                  <CheckIcon className="w-3.5 h-3.5 text-sage" />
+                  <span>No comparador</span>
+                </>
+              ) : (
+                <>
+                  <CompareScaleIcon className="w-3.5 h-3.5" />
+                  <span>Comparar</span>
+                </>
+              )}
+            </button>
+          </div>
 
           <button
             type="button"

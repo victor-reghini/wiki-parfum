@@ -4,15 +4,17 @@ import {
   CatalogGridIcon,
   CompareScaleIcon,
   FlaconIcon,
+  HeartIcon,
   QuizCompassIcon,
 } from '../icons/AtelierIcons';
 
-export type AppPage = 'catalog' | 'quiz' | 'detail' | 'guide';
+export type AppPage = 'catalog' | 'favorites' | 'quiz' | 'detail' | 'guide';
 
 interface AppShellProps {
   readonly currentPage: AppPage;
   readonly onNavigate: (page: AppPage) => void;
   readonly comparisonCount: number;
+  readonly favoritesCount: number;
   readonly onOpenComparison: () => void;
   readonly toastMessage: string | null;
   readonly children: ReactNode;
@@ -22,6 +24,7 @@ export function AppShell({
   currentPage,
   onNavigate,
   comparisonCount,
+  favoritesCount,
   onOpenComparison,
   toastMessage,
   children,
@@ -55,11 +58,17 @@ export function AppShell({
             </span>
           </button>
 
-          <nav aria-label="Navegação principal" className="hidden md:flex items-center gap-6 text-sm font-medium">
+          <nav aria-label="Navegação principal" className="hidden md:flex items-center gap-5 text-sm font-medium">
             <DesktopNavButton
               active={currentPage === 'catalog'}
               label="Catálogo"
               onClick={() => onNavigate('catalog')}
+            />
+            <DesktopNavButton
+              active={currentPage === 'favorites'}
+              label="Favoritos"
+              badgeCount={favoritesCount}
+              onClick={() => onNavigate('favorites')}
             />
             <DesktopNavButton
               active={currentPage === 'quiz'}
@@ -125,6 +134,9 @@ export function AppShell({
             <button type="button" onClick={() => onNavigate('catalog')} className="hover:text-charcoal transition">
               Catálogo
             </button>
+            <button type="button" onClick={() => onNavigate('favorites')} className="hover:text-charcoal transition">
+              Favoritos ({favoritesCount})
+            </button>
             <button type="button" onClick={() => onNavigate('quiz')} className="hover:text-charcoal transition">
               Quiz Olfativo
             </button>
@@ -142,12 +154,19 @@ export function AppShell({
         aria-label="Navegação mobile"
         className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-hairline px-2 pt-1.5 pb-[calc(0.5rem+env(safe-area-inset-bottom))]"
       >
-        <div className="grid grid-cols-4 gap-1 max-w-md mx-auto">
+        <div className="grid grid-cols-5 gap-1 max-w-md mx-auto">
           <MobileNavButton
             active={currentPage === 'catalog'}
             label="Catálogo"
             onClick={() => onNavigate('catalog')}
             icon={<CatalogGridIcon className="w-5 h-5" />}
+          />
+          <MobileNavButton
+            active={currentPage === 'favorites'}
+            label="Favoritos"
+            badgeCount={favoritesCount}
+            onClick={() => onNavigate('favorites')}
+            icon={<HeartIcon className="w-5 h-5" filled={currentPage === 'favorites'} />}
           />
           <MobileNavButton
             active={currentPage === 'quiz'}
@@ -188,10 +207,12 @@ export function AppShell({
 function DesktopNavButton({
   active,
   label,
+  badgeCount,
   onClick,
 }: {
   readonly active: boolean;
   readonly label: string;
+  readonly badgeCount?: number;
   readonly onClick: () => void;
 }) {
   return (
@@ -199,13 +220,18 @@ function DesktopNavButton({
       type="button"
       onClick={onClick}
       aria-current={active ? 'page' : undefined}
-      className={`min-h-[44px] py-4 border-b-2 transition ${
+      className={`min-h-[44px] py-4 border-b-2 inline-flex items-center gap-1.5 transition ${
         active
           ? 'text-charcoal border-sage font-semibold'
           : 'text-slate hover:text-charcoal border-transparent'
       }`}
     >
-      {label}
+      <span>{label}</span>
+      {typeof badgeCount === 'number' && badgeCount > 0 && (
+        <span className="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-bold bg-[#F9EFEE] text-[#8C3B32] border border-[#C9857C]/50 tabular-nums">
+          {badgeCount}
+        </span>
+      )}
     </button>
   );
 }
@@ -213,11 +239,13 @@ function DesktopNavButton({
 function MobileNavButton({
   active,
   label,
+  badgeCount,
   onClick,
   icon,
 }: {
   readonly active: boolean;
   readonly label: string;
+  readonly badgeCount?: number;
   readonly onClick: () => void;
   readonly icon: ReactNode;
 }) {
@@ -226,12 +254,19 @@ function MobileNavButton({
       type="button"
       onClick={onClick}
       aria-current={active ? 'page' : undefined}
-      className={`min-h-[48px] flex flex-col items-center justify-center gap-0.5 rounded-xl px-2 py-1.5 transition ${
+      className={`relative min-h-[48px] flex flex-col items-center justify-center gap-0.5 rounded-xl px-1 py-1.5 transition ${
         active ? 'text-sage bg-sand font-semibold' : 'text-slate hover:text-charcoal'
       }`}
     >
-      {icon}
-      <span className="text-[11px] leading-tight">{label}</span>
+      <span className="relative inline-flex">
+        {icon}
+        {typeof badgeCount === 'number' && badgeCount > 0 && (
+          <span className="absolute -top-1.5 -right-2.5 min-w-[16px] h-4 px-1 rounded-full bg-[#B8685E] text-white text-[10px] font-bold inline-flex items-center justify-center tabular-nums">
+            {badgeCount > 99 ? '99+' : badgeCount}
+          </span>
+        )}
+      </span>
+      <span className="text-[11px] leading-tight truncate max-w-full">{label}</span>
     </button>
   );
 }

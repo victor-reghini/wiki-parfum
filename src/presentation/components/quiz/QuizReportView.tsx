@@ -12,6 +12,7 @@ import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
 import {
   CheckIcon,
   CompareScaleIcon,
+  HeartIcon,
   QuizCompassIcon,
   SlidersIcon,
 } from '../icons/AtelierIcons';
@@ -26,8 +27,10 @@ type RecommendationTabKey =
 interface QuizReportViewProps {
   readonly report: QuizReport;
   readonly comparisonIds: readonly string[];
+  readonly favoriteIds: readonly string[];
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
+  readonly onToggleFavorite: (perfumeId: string) => void;
   readonly onApplyAccordsToCatalog: (accords: readonly AccordWeight[]) => void;
   readonly onRestart: () => void;
   readonly onClearAndRestart: () => void;
@@ -74,8 +77,10 @@ const TIER_KEYS: readonly PriceTierKey[] = ['acessivel', 'intermediario', 'impor
 export function QuizReportView({
   report,
   comparisonIds,
+  favoriteIds,
   onOpenDetail,
   onToggleCompare,
+  onToggleFavorite,
   onApplyAccordsToCatalog,
   onRestart,
   onClearAndRestart,
@@ -142,9 +147,9 @@ export function QuizReportView({
             <button
               type="button"
               onClick={onRestart}
-              className="min-h-[44px] px-4 py-2.5 rounded-xl bg-sand hover:bg-hairline border border-hairline text-xs font-semibold text-charcoal transition"
+              className="min-h-[44px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-charcoal hover:bg-charcoal/90 text-white text-xs font-semibold transition"
             >
-              Ajustar preferências e refazer
+              Responder quiz novamente
             </button>
 
             <button
@@ -235,8 +240,10 @@ export function QuizReportView({
                 key={rec.perfume.id}
                 rec={rec}
                 isInComparison={comparisonIds.includes(rec.perfume.id)}
+                isFavorite={favoriteIds.includes(rec.perfume.id)}
                 onOpenDetail={onOpenDetail}
                 onToggleCompare={onToggleCompare}
+                onToggleFavorite={onToggleFavorite}
               />
             ))}
           </div>
@@ -329,6 +336,31 @@ export function QuizReportView({
                         </div>
 
                         <div className="flex items-center gap-2 pt-2 border-t border-hairline">
+                          <button
+                            type="button"
+                            onClick={() => onToggleFavorite(item.perfume.id)}
+                            aria-pressed={favoriteIds.includes(item.perfume.id)}
+                            aria-label={
+                              favoriteIds.includes(item.perfume.id)
+                                ? `Remover ${item.perfume.name} dos favoritos`
+                                : `Adicionar ${item.perfume.name} aos favoritos`
+                            }
+                            title={
+                              favoriteIds.includes(item.perfume.id)
+                                ? 'Remover dos favoritos'
+                                : 'Salvar nos favoritos'
+                            }
+                            className={`min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-xl border transition ${
+                              favoriteIds.includes(item.perfume.id)
+                                ? 'bg-[#F9EFEE] text-[#B8685E] border-[#C9857C]/60'
+                                : 'bg-white text-slate border-hairline hover:text-[#B8685E] hover:bg-sand'
+                            }`}
+                          >
+                            <HeartIcon
+                              className="w-4 h-4"
+                              filled={favoriteIds.includes(item.perfume.id)}
+                            />
+                          </button>
                           <button
                             type="button"
                             onClick={() => onToggleCompare(item.perfume.id)}
@@ -456,13 +488,17 @@ export function QuizReportView({
 function RecommendationCard({
   rec,
   isInComparison,
+  isFavorite,
   onOpenDetail,
   onToggleCompare,
+  onToggleFavorite,
 }: {
   readonly rec: ScoredPerfumeRecommendation;
   readonly isInComparison: boolean;
+  readonly isFavorite: boolean;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
+  readonly onToggleFavorite: (perfumeId: string) => void;
 }) {
   const tierMeta = PRICE_TIER_LABELS[rec.priceTier];
 
@@ -507,24 +543,45 @@ function RecommendationCard({
       </div>
 
       <div className="flex items-center justify-between gap-2 pt-3 border-t border-hairline">
-        <button
-          type="button"
-          onClick={() => onToggleCompare(rec.perfume.id)}
-          aria-pressed={isInComparison}
-          className="min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white hover:bg-sand border border-hairline text-xs font-semibold text-charcoal transition"
-        >
-          {isInComparison ? (
-            <>
-              <CheckIcon className="w-3.5 h-3.5 text-sage" />
-              <span>No comparador</span>
-            </>
-          ) : (
-            <>
-              <CompareScaleIcon className="w-3.5 h-3.5 text-sage" />
-              <span>Comparar</span>
-            </>
-          )}
-        </button>
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => onToggleFavorite(rec.perfume.id)}
+            aria-pressed={isFavorite}
+            aria-label={
+              isFavorite
+                ? `Remover ${rec.perfume.name} dos favoritos`
+                : `Adicionar ${rec.perfume.name} aos favoritos`
+            }
+            title={isFavorite ? 'Remover dos favoritos' : 'Salvar nos favoritos'}
+            className={`min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-xl border transition ${
+              isFavorite
+                ? 'bg-[#F9EFEE] text-[#B8685E] border-[#C9857C]/60'
+                : 'bg-white text-slate border-hairline hover:text-[#B8685E] hover:bg-sand'
+            }`}
+          >
+            <HeartIcon className="w-4 h-4" filled={isFavorite} />
+          </button>
+
+          <button
+            type="button"
+            onClick={() => onToggleCompare(rec.perfume.id)}
+            aria-pressed={isInComparison}
+            className="min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white hover:bg-sand border border-hairline text-xs font-semibold text-charcoal transition"
+          >
+            {isInComparison ? (
+              <>
+                <CheckIcon className="w-3.5 h-3.5 text-sage" />
+                <span>No comparador</span>
+              </>
+            ) : (
+              <>
+                <CompareScaleIcon className="w-3.5 h-3.5 text-sage" />
+                <span>Comparar</span>
+              </>
+            )}
+          </button>
+        </div>
 
         <button
           type="button"

@@ -610,4 +610,103 @@ describe('Wiki Parfum interactive flows', () => {
     expect(await screen.findByRole('heading', { level: 1, name: 'Olympéa' })).toBeTruthy();
     expect(window.location.search).toBe('?perfume=olympea-edp');
   });
+
+  it('saves and persists favorite perfumes in localStorage and exposes the Favoritos menu', async () => {
+    const user = userEvent.setup();
+    const firstRender = render(<App />);
+
+    await screen.findByRole('heading', { name: 'Catálogo' });
+
+    const searchInput = screen.getByLabelText(
+      /Buscar por perfume, linha, marca, país, perfumista ou nota/i,
+    );
+    await user.type(searchInput, 'Bleu de Chanel Eau de Parfum');
+
+    await user.click(
+      screen.getByRole('button', { name: 'Adicionar Bleu de Chanel Eau de Parfum aos favoritos' }),
+    );
+    expect(
+      screen.getByRole('button', { name: 'Remover Bleu de Chanel Eau de Parfum dos favoritos' }),
+    ).toBeTruthy();
+
+    // Open another perfume detail and favorite it there as well
+    await user.clear(searchInput);
+    await user.type(searchInput, 'Malbec Tradicional');
+    await user.click(screen.getByRole('button', { name: 'Malbec Tradicional' }));
+    expect(await screen.findByRole('heading', { name: 'Malbec Tradicional' })).toBeTruthy();
+
+    await user.click(screen.getByRole('button', { name: 'Favoritar' }));
+    expect(screen.getByRole('button', { name: 'Nos favoritos' })).toBeTruthy();
+
+    // Navigate to Favoritos menu from desktop navigation
+    const desktopNav = screen.getByRole('navigation', { name: 'Navegação principal' });
+    await user.click(within(desktopNav).getByRole('button', { name: /Favoritos/i }));
+
+    expect(await screen.findByRole('heading', { name: 'Perfumes Favoritos' })).toBeTruthy();
+    expect(window.location.search).toBe('?pagina=favoritos');
+    expect(screen.getByRole('button', { name: 'Malbec Tradicional' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' })).toBeTruthy();
+
+    // Verify persistence across full remount via localStorage
+    firstRender.unmount();
+    render(<App />);
+
+    expect(await screen.findByRole('heading', { name: 'Perfumes Favoritos' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Malbec Tradicional' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' })).toBeTruthy();
+
+    // Clear favorites and confirm empty state
+    await user.click(screen.getByRole('button', { name: 'Limpar favoritos' }));
+    expect(await screen.findByText('Você ainda não salvou perfumes favoritos')).toBeTruthy();
+  });
+
+  it('auto-opens the last answered quiz report when reopening Quiz and supports retaking it', async () => {
+    const user = userEvent.setup();
+    const firstRender = render(<App />);
+
+    await screen.findByRole('heading', { name: 'Catálogo' });
+
+    await user.click(screen.getByRole('button', { name: 'Fazer Quiz Olfativo' }));
+    expect(
+      await screen.findByText(/Descubra sua matriz olfativa e os perfumes ideais/i),
+    ).toBeTruthy();
+
+    await user.click(screen.getByRole('button', { name: /Iniciar Quiz Olfativo \(18 perguntas\)/i }));
+    expect(await screen.findByText('Pergunta 1 de 18')).toBeTruthy();
+
+    for (let i = 0; i < 18; i += 1) {
+      await user.click(
+        screen.getByRole('radio', { name: i % 2 === 0 ? 'Concordo' : 'Discordo' }),
+      );
+    }
+
+    await user.click(screen.getByRole('button', { name: 'Gerar Relatório Olfativo' }));
+    expect(await screen.findByText('Proporção dos 4 Arquétipos Olfativos')).toBeTruthy();
+
+    // Navigate away and return to Quiz -> must open directly on the last report
+    const desktopNav = screen.getByRole('navigation', { name: 'Navegação principal' });
+    await user.click(within(desktopNav).getByRole('button', { name: 'Catálogo' }));
+    await screen.findByRole('heading', { name: 'Catálogo' });
+
+    await user.click(within(desktopNav).getByRole('button', { name: 'Quiz Olfativo' }));
+    expect(await screen.findByText('Proporção dos 4 Arquétipos Olfativos')).toBeTruthy();
+    expect(screen.queryByRole('button', { name: /Iniciar Quiz Olfativo/i })).toBeNull();
+
+    // Reopen across full app remount at /?pagina=quiz -> also opens directly on last report
+    firstRender.unmount();
+    window.history.replaceState(null, '', '/?pagina=quiz');
+    render(<App />);
+
+    expect(await screen.findByText('Proporção dos 4 Arquétipos Olfativos')).toBeTruthy();
+
+    // Click retake button and verify quiz can be answered again cleanly
+    await user.click(screen.getByRole('button', { name: 'Responder quiz novamente' }));
+    expect(
+      await screen.findByRole('button', { name: /Iniciar Quiz Olfativo \(18 perguntas\)/i }),
+    ).toBeTruthy();
+    expect(screen.getByRole('button', { name: /Ver meu último relatório/i })).toBeTruthy();
+
+    await user.click(screen.getByRole('button', { name: /Iniciar Quiz Olfativo \(18 perguntas\)/i }));
+    expect(await screen.findByText('Pergunta 1 de 18')).toBeTruthy();
+  });
 });

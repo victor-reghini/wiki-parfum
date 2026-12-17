@@ -14,6 +14,7 @@ import {
   AXES_META,
 } from '../../../domain/services/OlfactoryQuizEngine';
 import type { QuizStage } from '../../hooks/useOlfactoryQuiz';
+import { LoadingState } from '../common/StateFeedback';
 import { CheckIcon, QuizCompassIcon } from '../icons/AtelierIcons';
 import { LikertScale } from './LikertScale';
 import { QuestionExplainModal } from './QuestionExplainModal';
@@ -30,7 +31,9 @@ interface QuizViewProps {
   readonly answeredCount: number;
   readonly report: QuizReport | null;
   readonly isSubmitting: boolean;
+  readonly isLoadingSavedReport: boolean;
   readonly comparisonIds: readonly string[];
+  readonly favoriteIds: readonly string[];
   readonly onWearAudienceChange: (value: AudiencePreference) => void;
   readonly onAttractAudienceChange: (value: AudiencePreference) => void;
   readonly onToggleRestriction: (id: AllergyRestrictionId) => void;
@@ -44,6 +47,7 @@ interface QuizViewProps {
   readonly onClearAndRestart: () => void;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
+  readonly onToggleFavorite: (perfumeId: string) => void;
   readonly onApplyAccordsToCatalog: (accords: readonly AccordWeight[]) => void;
 }
 
@@ -65,7 +69,9 @@ export function QuizView({
   answeredCount,
   report,
   isSubmitting,
+  isLoadingSavedReport,
   comparisonIds,
+  favoriteIds,
   onWearAudienceChange,
   onAttractAudienceChange,
   onToggleRestriction,
@@ -79,6 +85,7 @@ export function QuizView({
   onClearAndRestart,
   onOpenDetail,
   onToggleCompare,
+  onToggleFavorite,
   onApplyAccordsToCatalog,
 }: QuizViewProps) {
   const [chosenIntroMode, setChosenIntroMode] = useState<QuizMode>(mode);
@@ -121,13 +128,19 @@ export function QuizView({
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [stage, currentQuestion, isExplainOpen, onAnswerQuestion, onGoPrevious]);
 
+  if (isLoadingSavedReport && stage === 'intro') {
+    return <LoadingState message="Carregando seu último resultado do Quiz..." />;
+  }
+
   if (stage === 'report' && report) {
     return (
       <QuizReportView
         report={report}
         comparisonIds={comparisonIds}
+        favoriteIds={favoriteIds}
         onOpenDetail={onOpenDetail}
         onToggleCompare={onToggleCompare}
+        onToggleFavorite={onToggleFavorite}
         onApplyAccordsToCatalog={onApplyAccordsToCatalog}
         onRestart={onRestartToIntro}
         onClearAndRestart={onClearAndRestart}

@@ -18,11 +18,18 @@ import { CatalogView } from './presentation/components/catalog/CatalogView';
 import { LoadingState } from './presentation/components/common/StateFeedback';
 import { AppShell, type AppPage } from './presentation/components/layout/AppShell';
 import { useComparison } from './presentation/hooks/useComparison';
+import { useFavorites } from './presentation/hooks/useFavorites';
 import { usePerfumeCatalog } from './presentation/hooks/usePerfumeCatalog';
 
 const ComparisonModal = lazy(() =>
   import('./presentation/components/compare/ComparisonModal').then((module) => ({
     default: module.ComparisonModal,
+  })),
+);
+
+const FavoritesView = lazy(() =>
+  import('./presentation/components/favorites/FavoritesView').then((module) => ({
+    default: module.FavoritesView,
   })),
 );
 
@@ -47,6 +54,7 @@ const GuidePage = lazy(() =>
 export function App() {
   const catalog = usePerfumeCatalog(appDependencies);
   const comparison = useComparison(appDependencies);
+  const favorites = useFavorites(appDependencies);
 
   const initialRouteRef = useRef(
     parseRouteFromSearch(typeof window !== 'undefined' ? window.location.search : ''),
@@ -215,6 +223,21 @@ export function App() {
     [comparison, showToast],
   );
 
+  const handleToggleFavorite = useCallback(
+    (perfumeId: string) => {
+      const status = favorites.toggleFavorite(perfumeId);
+      showToast(
+        status === 'added' ? 'Perfume salvo nos favoritos.' : 'Perfume removido dos favoritos.',
+      );
+    },
+    [favorites, showToast],
+  );
+
+  const handleClearFavorites = useCallback(() => {
+    favorites.clearFavorites();
+    showToast('Lista de favoritos limpa.');
+  }, [favorites, showToast]);
+
   const handleSearchByAccords = useCallback(
     (perfume: Perfume) => {
       catalog.loadFromPerfume(perfume);
@@ -261,6 +284,22 @@ export function App() {
     return null;
   }, [catalog.isCatalogComplete, catalog.perfumes, hydratedPerfumes, selectedPerfumeId]);
 
+  const favoritePerfumes = useMemo(() => {
+    if (favorites.favoriteIds.length === 0) {
+      return [];
+    }
+    const lookup = new Map<string, Perfume>();
+    for (const perfume of catalog.perfumes) {
+      lookup.set(perfume.id, perfume);
+    }
+    for (const [id, perfume] of Object.entries(hydratedPerfumes)) {
+      lookup.set(id, perfume);
+    }
+    return favorites.favoriteIds
+      .map((id) => lookup.get(id))
+      .filter((perfume): perfume is Perfume => perfume !== undefined);
+  }, [catalog.perfumes, favorites.favoriteIds, hydratedPerfumes]);
+
   useEffect(() => {
     if (currentPage === 'detail') {
       if (!catalog.isCatalogComplete) {
@@ -279,9 +318,22 @@ export function App() {
       }
     } else if (currentPage === 'quiz' && !catalog.isCatalogComplete) {
       void catalog.ensureFullCatalog();
+    } else if (
+      currentPage === 'favorites' &&
+      !catalog.isCatalogComplete &&
+      favorites.favoriteIds.length > favoritePerfumes.length
+    ) {
+      void catalog.ensureFullCatalog();
     }
     return undefined;
-  }, [catalog, currentPage, selectedPerfume, selectedPerfumeId]);
+  }, [
+    catalog,
+    currentPage,
+    favoritePerfumes.length,
+    favorites.favoriteIds.length,
+    selectedPerfume,
+    selectedPerfumeId,
+  ]);
 
   useEffect(() => {
     if (isComparisonOpen && !catalog.isCatalogComplete) {
@@ -293,6 +345,8 @@ export function App() {
     if (typeof document === 'undefined') return;
     if (currentPage === 'detail' && selectedPerfume) {
       document.title = `${selectedPerfume.name} - ${selectedPerfume.brand} | Wiki Parfum`;
+    } else if (currentPage === 'favorites') {
+      document.title = 'Favoritos | Wiki Parfum';
     } else if (currentPage === 'quiz') {
       document.title = 'Quiz Olfativo | Wiki Parfum';
     } else if (currentPage === 'guide') {
@@ -325,12 +379,14 @@ export function App() {
     setCurrentPage('catalog');
     pushBrowserRoute({ page: 'catalog' });
   }, [catalog]);
+  const handleExploreCatalog = useCallback(() => navigateTo('catalog'), [navigateTo]);
 
   return (
     <AppShell
       currentPage={currentPage}
       onNavigate={navigateTo}
       comparisonCount={comparedPerfumes.length}
+      favoritesCount={favorites.favoriteIds.length}
       onOpenComparison={handleOpenComparison}
       toastMessage={toastMessage}
     >
@@ -361,6 +417,7 @@ export function App() {
           hasNonDefaultSort={catalog.hasNonDefaultSort}
           basedOnPerfumeLabel={catalog.basedOnPerfumeLabel}
           comparisonIds={comparison.comparisonIds}
+          favoriteIdSet={favorites.favoriteIdSet}
           onUpdateAccordIntensity={catalog.updateAccordIntensity}
           onAddAccord={catalog.addAccordFilter}
           onRemoveAccord={catalog.removeAccordFilter}
@@ -380,17 +437,39 @@ export function App() {
           onClearBasedOnLabel={catalog.clearBasedOnLabel}
           onOpenDetail={openPerfumeDetail}
           onToggleCompare={handleToggleCompare}
+          onToggleFavorite={handleToggleFavorite}
           onOpenGuide={handleOpenGuide}
           onOpenQuiz={handleOpenQuiz}
         />
+      )}
+
+      {currentPage === 'favorites' && (
+        <Suspense fallback={<LoadingState message="Carregando Favoritos..." />}>
+          <FavoritesView
+            favoritePerfumes={favoritePerfumes}
+            totalFavoriteIds={favorites.favoriteIds.length}
+            isLoadingCatalog={
+              catalog.status === 'loading' ||
+              (catalog.isLoadingFull && favoritePerfumes.length < favorites.favoriteIds.length)
+            }
+            comparisonIds={comparison.comparisonIds}
+            onOpenDetail={openPerfumeDetail}
+            onToggleCompare={handleToggleCompare}
+            onToggleFavorite={handleToggleFavorite}
+            onClearFavorites={handleClearFavorites}
+            onExploreCatalog={handleExploreCatalog}
+          />
+        </Suspense>
       )}
 
       {currentPage === 'quiz' && (
         <Suspense fallback={<LoadingState message="Carregando Quiz Olfativo..." />}>
           <QuizPage
             comparisonIds={comparison.comparisonIds}
+            favoriteIds={favorites.favoriteIds}
             onOpenDetail={openPerfumeDetail}
             onToggleCompare={handleToggleCompare}
+            onToggleFavorite={handleToggleFavorite}
             onApplyAccordsToCatalog={handleApplyQuizAccords}
           />
         </Suspense>
@@ -404,12 +483,14 @@ export function App() {
               perfume={selectedPerfume}
               allPerfumes={catalog.perfumes}
               isInComparison={comparison.comparisonIds.includes(selectedPerfume.id)}
+              isFavorite={favorites.favoriteIdSet.has(selectedPerfume.id)}
               onBackToCatalog={handleBackToCatalog}
               onFilterByBrand={handleFilterByBrandFromBreadcrumb}
               onFilterByLine={handleFilterByLineFromBreadcrumb}
               onSelectPerfume={openPerfumeDetail}
               onSearchByAccords={handleSearchByAccords}
               onToggleCompare={handleToggleCompare}
+              onToggleFavorite={handleToggleFavorite}
               onOpenComparison={handleOpenComparison}
             />
           </Suspense>

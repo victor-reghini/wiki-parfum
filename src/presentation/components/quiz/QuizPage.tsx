@@ -5,15 +5,19 @@ import { QuizView } from './QuizView';
 
 interface QuizPageProps {
   readonly comparisonIds: readonly string[];
+  readonly favoriteIds: readonly string[];
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
+  readonly onToggleFavorite: (perfumeId: string) => void;
   readonly onApplyAccordsToCatalog: (accords: readonly AccordWeight[]) => void;
 }
 
 export function QuizPage({
   comparisonIds,
+  favoriteIds,
   onOpenDetail,
   onToggleCompare,
+  onToggleFavorite,
   onApplyAccordsToCatalog,
 }: QuizPageProps) {
   const quiz = useOlfactoryQuiz(appDependencies);
@@ -30,7 +34,9 @@ export function QuizPage({
       answeredCount={quiz.answeredCount}
       report={quiz.report}
       isSubmitting={quiz.isSubmitting}
+      isLoadingSavedReport={quiz.isLoadingSavedReport}
       comparisonIds={comparisonIds}
+      favoriteIds={favoriteIds}
       onWearAudienceChange={quiz.setWearAudience}
       onAttractAudienceChange={quiz.setAttractAudience}
       onToggleRestriction={quiz.toggleRestriction}
@@ -44,6 +50,7 @@ export function QuizPage({
       onClearAndRestart={quiz.clearSavedAndRestart}
       onOpenDetail={onOpenDetail}
       onToggleCompare={onToggleCompare}
+      onToggleFavorite={onToggleFavorite}
       onApplyAccordsToCatalog={onApplyAccordsToCatalog}
     />
   );

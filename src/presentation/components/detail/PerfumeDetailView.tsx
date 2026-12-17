@@ -13,6 +13,7 @@ import {
   CheckIcon,
   CompareScaleIcon,
   ExternalLinkIcon,
+  HeartIcon,
   SeasonIcon,
   SlidersIcon,
 } from '../icons/AtelierIcons';
@@ -21,12 +22,14 @@ interface PerfumeDetailViewProps {
   readonly perfume: Perfume;
   readonly allPerfumes: readonly Perfume[];
   readonly isInComparison: boolean;
+  readonly isFavorite: boolean;
   readonly onBackToCatalog: () => void;
   readonly onFilterByBrand: (brand: string) => void;
   readonly onFilterByLine: (brand: string, line: string) => void;
   readonly onSelectPerfume: (perfumeId: string) => void;
   readonly onSearchByAccords: (perfume: Perfume) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
+  readonly onToggleFavorite: (perfumeId: string) => void;
   readonly onOpenComparison: () => void;
 }
 
@@ -46,12 +49,14 @@ export function PerfumeDetailView({
   perfume,
   allPerfumes,
   isInComparison,
+  isFavorite,
   onBackToCatalog,
   onFilterByBrand,
   onFilterByLine,
   onSelectPerfume,
   onSearchByAccords,
   onToggleCompare,
+  onToggleFavorite,
   onOpenComparison,
 }: PerfumeDetailViewProps) {
   const detailTopRef = useRef<HTMLDivElement>(null);
@@ -305,6 +310,19 @@ export function PerfumeDetailView({
                   >
                     <SlidersIcon className="w-3.5 h-3.5" />
                     <span>Buscar por estes acordes</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onToggleFavorite(perfume.id)}
+                    aria-pressed={isFavorite}
+                    className={`min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border transition ${
+                      isFavorite
+                        ? 'bg-[#F9EFEE] text-[#8C3B32] border-[#C9857C]/60'
+                        : 'bg-alabaster text-charcoal border-hairline hover:bg-sand'
+                    }`}
+                  >
+                    <HeartIcon className="w-3.5 h-3.5" filled={isFavorite} />
+                    <span>{isFavorite ? 'Nos favoritos' : 'Favoritar'}</span>
                   </button>
                   <button
                     type="button"

@@ -46,6 +46,7 @@ interface CatalogViewProps {
   readonly hasNonDefaultSort: boolean;
   readonly basedOnPerfumeLabel: string | null;
   readonly comparisonIds: readonly string[];
+  readonly favoriteIdSet: ReadonlySet<string>;
   readonly onUpdateAccordIntensity: (name: AccordName, value: number) => void;
   readonly onAddAccord: (name: AccordName) => void;
   readonly onRemoveAccord: (name: AccordName) => void;
@@ -65,6 +66,7 @@ interface CatalogViewProps {
   readonly onClearBasedOnLabel: () => void;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
+  readonly onToggleFavorite: (perfumeId: string) => void;
   readonly onOpenGuide: () => void;
   readonly onOpenQuiz: () => void;
 }
@@ -125,6 +127,7 @@ export function CatalogView({
   hasNonDefaultSort,
   basedOnPerfumeLabel,
   comparisonIds,
+  favoriteIdSet,
   onUpdateAccordIntensity,
   onAddAccord,
   onRemoveAccord,
@@ -144,6 +147,7 @@ export function CatalogView({
   onClearBasedOnLabel,
   onOpenDetail,
   onToggleCompare,
+  onToggleFavorite,
   onOpenGuide,
   onOpenQuiz,
 }: CatalogViewProps) {
@@ -366,8 +370,10 @@ export function CatalogView({
                     activeAccordFilters={accordFilters}
                     activeNoteFilters={noteFilters}
                     isInComparison={comparisonIds.includes(item.perfume.id)}
+                    isFavorite={favoriteIdSet.has(item.perfume.id)}
                     onOpenDetail={onOpenDetail}
                     onToggleCompare={onToggleCompare}
+                    onToggleFavorite={onToggleFavorite}
                   />
                 ))}
               </div>

@@ -1,5 +1,6 @@
 export type NavigationRoute =
   | { readonly page: 'catalog'; readonly brand?: string; readonly line?: string }
+  | { readonly page: 'favorites' }
   | { readonly page: 'detail'; readonly perfumeId: string }
   | { readonly page: 'quiz' }
   | { readonly page: 'guide' };
@@ -12,6 +13,9 @@ export function parseRouteFromSearch(search: string): NavigationRoute {
   }
 
   const pagina = params.get('pagina')?.trim().toLowerCase();
+  if (pagina === 'favoritos') {
+    return { page: 'favorites' };
+  }
   if (pagina === 'quiz') {
     return { page: 'quiz' };
   }
@@ -31,6 +35,10 @@ export function buildUrlFromRoute(route: NavigationRoute, pathname = '/'): strin
     const params = new URLSearchParams();
     params.set('perfume', route.perfumeId);
     return `${basePath}?${params.toString()}`;
+  }
+
+  if (route.page === 'favorites') {
+    return `${basePath}?pagina=favoritos`;
   }
 
   if (route.page === 'quiz') {

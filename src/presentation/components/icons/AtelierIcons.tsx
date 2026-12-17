@@ -45,6 +45,28 @@ export function CompareScaleIcon(props: IconProps) {
   );
 }
 
+export function HeartIcon({
+  filled = false,
+  ...props
+}: IconProps & { readonly filled?: boolean }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill={filled ? 'currentColor' : 'none'}
+      stroke="currentColor"
+      strokeWidth="1.75"
+      aria-hidden="true"
+      {...props}
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M12 20.5s-7.5-4.7-9.3-9C1.5 8.6 3.2 5.2 6.4 4.5c2-.4 4 .5 5.6 2.3 1.6-1.8 3.6-2.7 5.6-2.3 3.2.7 4.9 4.1 3.7 7-1.8 4.3-9.3 9-9.3 9Z"
+      />
+    </svg>
+  );
+}
+
 export function QuizCompassIcon(props: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true" {...props}>
