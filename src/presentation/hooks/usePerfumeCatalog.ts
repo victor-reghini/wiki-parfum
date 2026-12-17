@@ -8,6 +8,7 @@ import type {
   PerfumeCategory,
   PerfumeOrigin,
 } from '../../domain/entities/Perfume';
+import type { PerfumeRatingsMap } from '../../domain/entities/Rating';
 import {
   DEFAULT_CATALOG_FILTER_SNAPSHOT,
   hasActiveCatalogFilters,
@@ -18,13 +19,17 @@ import type { CatalogSnapshotMeta } from '../../domain/repositories/PerfumeRepos
 import type { AccordFilter } from '../../domain/services/CompatibilityScorer';
 import { extractCatalogNotes, normalizeNoteText } from '../../domain/services/noteFilterUtils';
 import type { PriceRangeFilter } from '../../domain/services/perfumePriceUtils';
+import { buildRatingTasteProfile } from '../../domain/services/RatingRecommendationScorer';
 import type { AppDependencies } from '../../infrastructure/di/container';
 
 export type AsyncStatus = 'loading' | 'ready' | 'error';
 
 const PT_BR_COLLATOR = new Intl.Collator('pt-BR');
 
-export function usePerfumeCatalog(dependencies: AppDependencies) {
+export function usePerfumeCatalog(
+  dependencies: AppDependencies,
+  ratings: PerfumeRatingsMap = {},
+) {
   const [perfumes, setPerfumes] = useState<readonly Perfume[]>([]);
   const [catalogMeta, setCatalogMeta] = useState<CatalogSnapshotMeta | null>(null);
   const [status, setStatus] = useState<AsyncStatus>('loading');
@@ -56,6 +61,9 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
   const [priceRangeFilter, setPriceRangeFilter] = useState<PriceRangeFilter>(
     initialSnapshot.priceRangeFilter,
   );
+  const [recommendationFilter, setRecommendationFilter] = useState<boolean>(
+    initialSnapshot.recommendationFilter,
+  );
   const [sortBy, setSortBy] = useState<CatalogSortOption>(initialSnapshot.sortBy);
   const [accordFilters, setAccordFilters] = useState<readonly AccordFilter[]>(
     initialSnapshot.accordFilters,
@@ -65,11 +73,22 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     initialSnapshot.basedOnPerfumeLabel,
   );
 
+  const ratingsCount = useMemo(() => Object.keys(ratings).length, [ratings]);
+
   useEffect(() => {
     if (accordFilters.length === 0 && sortBy === 'afinidade') {
-      setSortBy('nome-asc');
+      setSortBy(recommendationFilter ? 'recomendacao' : 'nome-asc');
     }
-  }, [accordFilters.length, sortBy]);
+  }, [accordFilters.length, recommendationFilter, sortBy]);
+
+  useEffect(() => {
+    if (ratingsCount === 0 && (recommendationFilter || sortBy === 'recomendacao')) {
+      setRecommendationFilter(false);
+      if (sortBy === 'recomendacao') {
+        setSortBy(accordFilters.length > 0 ? 'afinidade' : 'nome-asc');
+      }
+    }
+  }, [accordFilters.length, ratingsCount, recommendationFilter, sortBy]);
 
   useEffect(() => {
     dependencies.catalogFilterStorage.save({
@@ -81,6 +100,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       concentrationFilter,
       occasionFilter,
       priceRangeFilter,
+      recommendationFilter,
       sortBy,
       accordFilters,
       noteFilters,
@@ -96,6 +116,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     concentrationFilter,
     occasionFilter,
     priceRangeFilter,
+    recommendationFilter,
     sortBy,
     accordFilters,
     noteFilters,
@@ -180,7 +201,11 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dependencies.getCatalog]);
 
-  const hasNonDefaultSort = hasNonDefaultCatalogSort({ sortBy, accordFilters });
+  const hasNonDefaultSort = hasNonDefaultCatalogSort({
+    sortBy,
+    accordFilters,
+    recommendationFilter,
+  });
 
   const hasAnyActiveFilter =
     searchQuery.trim().length > 0 ||
@@ -191,6 +216,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     concentrationFilter !== 'todas' ||
     occasionFilter !== 'todas' ||
     priceRangeFilter !== 'todos' ||
+    recommendationFilter ||
     accordFilters.length > 0 ||
     noteFilters.length > 0 ||
     hasNonDefaultSort;
@@ -260,6 +286,12 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
 
   const deferredSearchQuery = useDeferredValue(searchQuery);
   const deferredAccordFilters = useDeferredValue(accordFilters);
+  const deferredRatings = useDeferredValue(ratings);
+
+  const tasteProfile = useMemo(
+    () => buildRatingTasteProfile(perfumes, deferredRatings),
+    [deferredRatings, perfumes],
+  );
 
   const rankedPerfumes = useMemo(
     () =>
@@ -274,6 +306,9 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
         priceRange: priceRangeFilter,
         accordFilters: deferredAccordFilters,
         noteFilters,
+        recommendationFilter,
+        userRatings: deferredRatings,
+        tasteProfile,
         sortBy,
       }),
     [
@@ -289,6 +324,9 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       priceRangeFilter,
       deferredAccordFilters,
       noteFilters,
+      recommendationFilter,
+      deferredRatings,
+      tasteProfile,
       sortBy,
     ],
   );
@@ -347,6 +385,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     setConcentrationFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.concentrationFilter);
     setOccasionFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.occasionFilter);
     setPriceRangeFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.priceRangeFilter);
+    setRecommendationFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.recommendationFilter);
     setSortBy(DEFAULT_CATALOG_FILTER_SNAPSHOT.sortBy);
     setSearchQuery(DEFAULT_CATALOG_FILTER_SNAPSHOT.searchQuery);
     setBasedOnPerfumeLabel(DEFAULT_CATALOG_FILTER_SNAPSHOT.basedOnPerfumeLabel);
@@ -382,6 +421,19 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
 
   const clearBasedOnLabel = useCallback(() => setBasedOnPerfumeLabel(null), []);
 
+  const toggleRecommendationFilter = useCallback(() => {
+    const next = !recommendationFilter;
+    setRecommendationFilter(next);
+    if (next) {
+      setSortBy('recomendacao');
+      if (catalogMeta && !catalogMeta.isComplete) {
+        void ensureFullCatalog();
+      }
+    } else if (sortBy === 'recomendacao') {
+      setSortBy(accordFilters.length > 0 ? 'afinidade' : 'nome-asc');
+    }
+  }, [accordFilters.length, catalogMeta, ensureFullCatalog, recommendationFilter, sortBy]);
+
   const totalCatalogCount = catalogMeta ? Math.max(catalogMeta.totalCount, perfumes.length) : perfumes.length;
 
   return {
@@ -413,6 +465,10 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     setOccasionFilter,
     priceRangeFilter,
     setPriceRangeFilter,
+    recommendationFilter,
+    setRecommendationFilter,
+    toggleRecommendationFilter,
+    tasteProfile,
     sortBy,
     setSortBy,
     hasNonDefaultSort,

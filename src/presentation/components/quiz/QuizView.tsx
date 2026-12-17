@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { AccordWeight } from '../../../domain/entities/Perfume';
+import type { PerfumeRatingsMap, PerfumeRatingValue } from '../../../domain/entities/Rating';
 import type {
   AllergyRestrictionId,
   AudiencePreference,
@@ -34,6 +35,7 @@ interface QuizViewProps {
   readonly isLoadingSavedReport: boolean;
   readonly comparisonIds: readonly string[];
   readonly favoriteIds: readonly string[];
+  readonly ratings: PerfumeRatingsMap;
   readonly onWearAudienceChange: (value: AudiencePreference) => void;
   readonly onAttractAudienceChange: (value: AudiencePreference) => void;
   readonly onToggleRestriction: (id: AllergyRestrictionId) => void;
@@ -48,6 +50,7 @@ interface QuizViewProps {
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
   readonly onToggleFavorite: (perfumeId: string) => void;
+  readonly onRatePerfume: (perfumeId: string, rating: PerfumeRatingValue) => void;
   readonly onApplyAccordsToCatalog: (accords: readonly AccordWeight[]) => void;
 }
 
@@ -72,6 +75,7 @@ export function QuizView({
   isLoadingSavedReport,
   comparisonIds,
   favoriteIds,
+  ratings,
   onWearAudienceChange,
   onAttractAudienceChange,
   onToggleRestriction,
@@ -86,6 +90,7 @@ export function QuizView({
   onOpenDetail,
   onToggleCompare,
   onToggleFavorite,
+  onRatePerfume,
   onApplyAccordsToCatalog,
 }: QuizViewProps) {
   const [chosenIntroMode, setChosenIntroMode] = useState<QuizMode>(mode);
@@ -138,9 +143,11 @@ export function QuizView({
         report={report}
         comparisonIds={comparisonIds}
         favoriteIds={favoriteIds}
+        ratings={ratings}
         onOpenDetail={onOpenDetail}
         onToggleCompare={onToggleCompare}
         onToggleFavorite={onToggleFavorite}
+        onRatePerfume={onRatePerfume}
         onApplyAccordsToCatalog={onApplyAccordsToCatalog}
         onRestart={onRestartToIntro}
         onClearAndRestart={onClearAndRestart}

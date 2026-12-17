@@ -16,6 +16,7 @@ export interface CatalogFilterSnapshot {
   readonly concentrationFilter: 'todas' | ConcentrationType;
   readonly occasionFilter: 'todas' | string;
   readonly priceRangeFilter: PriceRangeFilter;
+  readonly recommendationFilter: boolean;
   readonly sortBy: CatalogSortOption;
   readonly accordFilters: readonly AccordFilter[];
   readonly noteFilters: readonly string[];
@@ -31,16 +32,20 @@ export const DEFAULT_CATALOG_FILTER_SNAPSHOT: CatalogFilterSnapshot = {
   concentrationFilter: 'todas',
   occasionFilter: 'todas',
   priceRangeFilter: 'todos',
+  recommendationFilter: false,
   sortBy: 'nome-asc',
   accordFilters: [],
   noteFilters: [],
   basedOnPerfumeLabel: null,
 };
 
-export function hasNonDefaultCatalogSort(snapshot: Pick<CatalogFilterSnapshot, 'sortBy' | 'accordFilters'>): boolean {
+export function hasNonDefaultCatalogSort(
+  snapshot: Pick<CatalogFilterSnapshot, 'sortBy' | 'accordFilters' | 'recommendationFilter'>,
+): boolean {
   return (
     snapshot.sortBy !== 'nome-asc' &&
-    !(snapshot.sortBy === 'afinidade' && snapshot.accordFilters.length === 0)
+    !(snapshot.sortBy === 'afinidade' && snapshot.accordFilters.length === 0) &&
+    !(snapshot.sortBy === 'recomendacao' && !snapshot.recommendationFilter)
   );
 }
 
@@ -56,6 +61,7 @@ export function hasActiveCatalogFilters(snapshot: CatalogFilterSnapshot): boolea
     snapshot.concentrationFilter !== 'todas' ||
     snapshot.occasionFilter !== 'todas' ||
     snapshot.priceRangeFilter !== 'todos' ||
+    snapshot.recommendationFilter ||
     hasNonDefaultCatalogSort(snapshot)
   );
 }

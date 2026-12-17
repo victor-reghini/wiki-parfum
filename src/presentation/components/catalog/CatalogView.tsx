@@ -10,11 +10,16 @@ import type {
   PerfumeCategory,
   PerfumeOrigin,
 } from '../../../domain/entities/Perfume';
+import type { PerfumeRatingsMap, PerfumeRatingValue } from '../../../domain/entities/Rating';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
 import type { NoteOption } from '../../../domain/services/noteFilterUtils';
 import type { PriceRangeFilter } from '../../../domain/services/perfumePriceUtils';
+import type { RatingTasteProfile } from '../../../domain/services/RatingRecommendationScorer';
+import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import type { AsyncStatus } from '../../hooks/usePerfumeCatalog';
+import type { RatingStats } from '../../hooks/usePerfumeRatings';
 import { EmptyState, ErrorState } from '../common/StateFeedback';
+import { DoubleThumbUpIcon } from '../icons/AtelierIcons';
 import { AccordSliderPanel } from './AccordSliderPanel';
 import { PerfumeCard } from './PerfumeCard';
 
@@ -42,11 +47,15 @@ interface CatalogViewProps {
   readonly concentrationFilter: 'todas' | ConcentrationType;
   readonly occasionFilter: 'todas' | string;
   readonly priceRangeFilter: PriceRangeFilter;
+  readonly recommendationFilter: boolean;
   readonly sortBy: CatalogSortOption;
   readonly hasNonDefaultSort: boolean;
   readonly basedOnPerfumeLabel: string | null;
   readonly comparisonIds: readonly string[];
   readonly favoriteIdSet: ReadonlySet<string>;
+  readonly ratings: PerfumeRatingsMap;
+  readonly ratingStats: RatingStats;
+  readonly tasteProfile: RatingTasteProfile | null;
   readonly onUpdateAccordIntensity: (name: AccordName, value: number) => void;
   readonly onAddAccord: (name: AccordName) => void;
   readonly onRemoveAccord: (name: AccordName) => void;
@@ -62,11 +71,14 @@ interface CatalogViewProps {
   readonly onConcentrationChange: (value: 'todas' | ConcentrationType) => void;
   readonly onOccasionChange: (value: 'todas' | string) => void;
   readonly onPriceRangeChange: (value: PriceRangeFilter) => void;
+  readonly onToggleRecommendationFilter: () => void;
   readonly onSortChange: (value: CatalogSortOption) => void;
   readonly onClearBasedOnLabel: () => void;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
   readonly onToggleFavorite: (perfumeId: string) => void;
+  readonly onRatePerfume: (perfumeId: string, rating: PerfumeRatingValue) => void;
+  readonly onClearRatings: () => void;
   readonly onOpenGuide: () => void;
   readonly onOpenQuiz: () => void;
 }
@@ -123,11 +135,15 @@ export function CatalogView({
   concentrationFilter,
   occasionFilter,
   priceRangeFilter,
+  recommendationFilter,
   sortBy,
   hasNonDefaultSort,
   basedOnPerfumeLabel,
   comparisonIds,
   favoriteIdSet,
+  ratings,
+  ratingStats,
+  tasteProfile,
   onUpdateAccordIntensity,
   onAddAccord,
   onRemoveAccord,
@@ -143,11 +159,14 @@ export function CatalogView({
   onConcentrationChange,
   onOccasionChange,
   onPriceRangeChange,
+  onToggleRecommendationFilter,
   onSortChange,
   onClearBasedOnLabel,
   onOpenDetail,
   onToggleCompare,
   onToggleFavorite,
+  onRatePerfume,
+  onClearRatings,
   onOpenGuide,
   onOpenQuiz,
 }: CatalogViewProps) {
@@ -168,6 +187,7 @@ export function CatalogView({
     concentrationFilter,
     occasionFilter,
     priceRangeFilter,
+    recommendationFilter,
     sortBy,
     accordFilters,
     noteFilters,
@@ -246,8 +266,11 @@ export function CatalogView({
         concentrationFilter={concentrationFilter}
         occasionFilter={occasionFilter}
         priceRangeFilter={priceRangeFilter}
+        recommendationFilter={recommendationFilter}
+        ratingsCount={ratingStats.totalCount}
         hasNonDefaultSort={hasNonDefaultSort}
         basedOnPerfumeLabel={basedOnPerfumeLabel}
+        onToggleRecommendationFilter={onToggleRecommendationFilter}
         onInteractFilters={() => {
           if (!isCatalogComplete) {
             void onEnsureFullCatalog();
@@ -300,7 +323,11 @@ export function CatalogView({
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-charcoal">
-                {hasActiveSliders ? 'Ranking de Compatibilidade Olfativa' : 'Catálogo'}
+                {hasActiveSliders
+                  ? 'Ranking de Compatibilidade Olfativa'
+                  : recommendationFilter
+                    ? 'Recomendados para Você'
+                    : 'Catálogo'}
               </h2>
               <p className="text-xs sm:text-sm text-slate mt-0.5">
                 {isLoadingFull && !isCatalogComplete
@@ -309,7 +336,9 @@ export function CatalogView({
                     ? `Exibindo ${visiblePerfumes.length} de ${effectiveTotalMatches} fragrâncias encontradas (catálogo total: ${totalCatalogCount})`
                     : hasActiveSliders
                       ? `Mostrando ${rankedPerfumes.length} de ${totalCatalogCount} fragrâncias ordenadas pelos ${accordFilters.length} acordes ativos`
-                      : `${rankedPerfumes.length} fragrâncias disponíveis para consulta`}
+                      : recommendationFilter
+                        ? `Mostrando ${rankedPerfumes.length} fragrâncias alinhadas às suas ${ratingStats.totalCount} avaliações`
+                        : `${rankedPerfumes.length} fragrâncias disponíveis para consulta`}
               </p>
             </div>
 
@@ -319,6 +348,29 @@ export function CatalogView({
                   Maior afinidade no topo
                 </span>
               )}
+
+              <button
+                type="button"
+                aria-pressed={recommendationFilter}
+                onClick={onToggleRecommendationFilter}
+                className={`min-h-[44px] inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border text-xs font-semibold transition ${
+                  recommendationFilter
+                    ? 'bg-charcoal text-white border-charcoal'
+                    : 'bg-white text-charcoal border-hairline hover:bg-sand'
+                }`}
+              >
+                <DoubleThumbUpIcon className="w-4 h-4 shrink-0" filled={recommendationFilter} />
+                <span>Recomendados para você</span>
+                {ratingStats.totalCount > 0 && (
+                  <span
+                    className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-bold tabular-nums ${
+                      recommendationFilter ? 'bg-white/20 text-white' : 'bg-sand text-charcoal'
+                    }`}
+                  >
+                    {ratingStats.totalCount}
+                  </span>
+                )}
+              </button>
 
               <div className="flex items-center gap-2 bg-white border border-hairline rounded-xl px-3 py-1 min-h-[44px]">
                 <label
@@ -339,6 +391,9 @@ export function CatalogView({
                   }}
                   className="bg-transparent text-xs font-semibold text-charcoal focus:outline-none py-1 pr-1"
                 >
+                  {ratingStats.totalCount > 0 && (
+                    <option value="recomendacao">Recomendados para você</option>
+                  )}
                   {hasActiveSliders && <option value="afinidade">Maior afinidade</option>}
                   <option value="nome-asc">Nome (A-Z)</option>
                   <option value="nome-desc">Nome (Z-A)</option>
@@ -350,6 +405,80 @@ export function CatalogView({
               </div>
             </div>
           </div>
+
+          {recommendationFilter && tasteProfile && (
+            <div
+              role="region"
+              aria-label="Resumo do seu perfil de avaliações"
+              className="bg-white rounded-2xl border border-gold/60 p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3"
+            >
+              <div className="space-y-2">
+                <div className="flex flex-wrap items-center gap-2 text-xs">
+                  <span className="font-bold uppercase tracking-wider text-gold-ink">
+                    Perfil das suas avaliações
+                  </span>
+                  <span className="text-slate">
+                    {ratingStats.loveCount} Amei · {ratingStats.likeCount} Gostei ·{' '}
+                    {ratingStats.dislikeCount} Não gostei
+                  </span>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-1.5">
+                  {tasteProfile.topPreferredAccords.length > 0 && (
+                    <>
+                      <span className="text-[11px] font-semibold text-slate mr-0.5">
+                        Priorizando:
+                      </span>
+                      {tasteProfile.topPreferredAccords.map((accord) => {
+                        const palette = ACCORD_PALETTE[accord];
+                        return (
+                          <span
+                            key={accord}
+                            style={{ backgroundColor: palette.bg, color: palette.text }}
+                            className="text-[11px] font-semibold px-2.5 py-0.5 rounded-md capitalize"
+                          >
+                            {accord}
+                          </span>
+                        );
+                      })}
+                    </>
+                  )}
+                  {tasteProfile.topAvoidedAccords.length > 0 && (
+                    <>
+                      <span className="text-[11px] font-semibold text-slate ml-1.5 mr-0.5">
+                        Evitando:
+                      </span>
+                      {tasteProfile.topAvoidedAccords.map((accord) => (
+                        <span
+                          key={accord}
+                          className="text-[11px] font-medium px-2.5 py-0.5 rounded-md bg-[#F9EFEE] text-[#8C3B32] border border-[#C9857C]/40 capitalize"
+                        >
+                          {accord}
+                        </span>
+                      ))}
+                    </>
+                  )}
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  onClick={onToggleRecommendationFilter}
+                  className="min-h-[40px] px-3 py-1.5 rounded-xl bg-alabaster hover:bg-sand border border-hairline text-xs font-semibold text-charcoal transition"
+                >
+                  Desativar filtro
+                </button>
+                <button
+                  type="button"
+                  onClick={onClearRatings}
+                  className="min-h-[40px] px-3 py-1.5 rounded-xl bg-sand hover:bg-hairline border border-hairline text-xs font-semibold text-charcoal transition"
+                >
+                  Limpar avaliações
+                </button>
+              </div>
+            </div>
+          )}
 
           {rankedPerfumes.length === 0 ? (
             <EmptyState
@@ -367,13 +496,18 @@ export function CatalogView({
                     item={item}
                     rankIndex={index}
                     hasActiveSliders={hasActiveSliders}
+                    showCompatibility={
+                      hasActiveSliders || recommendationFilter || sortBy === 'recomendacao'
+                    }
                     activeAccordFilters={accordFilters}
                     activeNoteFilters={noteFilters}
                     isInComparison={comparisonIds.includes(item.perfume.id)}
                     isFavorite={favoriteIdSet.has(item.perfume.id)}
+                    userRating={ratings[item.perfume.id] ?? null}
                     onOpenDetail={onOpenDetail}
                     onToggleCompare={onToggleCompare}
                     onToggleFavorite={onToggleFavorite}
+                    onRatePerfume={onRatePerfume}
                   />
                 ))}
               </div>

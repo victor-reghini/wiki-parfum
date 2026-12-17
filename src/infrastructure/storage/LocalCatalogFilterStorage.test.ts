@@ -62,6 +62,7 @@ describe('LocalCatalogFilterStorage', () => {
       concentrationFilter: 'EDP',
       occasionFilter: 'Noite',
       priceRangeFilter: 'R$ 151 a R$ 300',
+      recommendationFilter: false,
       sortBy: 'preco-asc',
       accordFilters: [
         { name: 'cítrico', intensity: 100 },
@@ -95,6 +96,14 @@ describe('LocalCatalogFilterStorage', () => {
     };
     storage.save(noteOnlySnapshot);
     expect(storage.load()).toEqual(noteOnlySnapshot);
+
+    const recSnapshot = {
+      ...DEFAULT_CATALOG_FILTER_SNAPSHOT,
+      recommendationFilter: true,
+      sortBy: 'recomendacao' as const,
+    };
+    storage.save(recSnapshot);
+    expect(storage.load()).toEqual(recSnapshot);
   });
 
   it('clears persisted storage when saving an inactive default snapshot', () => {

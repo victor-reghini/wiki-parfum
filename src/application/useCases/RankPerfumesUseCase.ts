@@ -4,6 +4,7 @@ import type {
   PerfumeCategory,
   PerfumeOrigin,
 } from '../../domain/entities/Perfume';
+import type { PerfumeRatingsMap } from '../../domain/entities/Rating';
 import type {
   AccordFilter,
   CompatibilityResult,
@@ -15,8 +16,13 @@ import {
   parsePerfumePriceBounds,
   type PriceRangeFilter,
 } from '../../domain/services/perfumePriceUtils';
+import {
+  scorePerfumeByTasteProfile,
+  type RatingTasteProfile,
+} from '../../domain/services/RatingRecommendationScorer';
 
 export type CatalogSortOption =
+  | 'recomendacao'
   | 'afinidade'
   | 'nome-asc'
   | 'nome-desc'
@@ -36,6 +42,9 @@ export interface CatalogFilterCriteria {
   readonly priceRange?: PriceRangeFilter;
   readonly accordFilters: readonly AccordFilter[];
   readonly noteFilters?: readonly string[];
+  readonly recommendationFilter?: boolean;
+  readonly userRatings?: PerfumeRatingsMap;
+  readonly tasteProfile?: RatingTasteProfile | null;
   readonly sortBy?: CatalogSortOption;
 }
 
@@ -99,32 +108,84 @@ export class RankPerfumesUseCase {
   execute(perfumes: readonly Perfume[], criteria: CatalogFilterCriteria): readonly RankedPerfume[] {
     const normalizedQuery = criteria.searchQuery ? normalizeText(criteria.searchQuery) : '';
     const hasAccordFilters = criteria.accordFilters.length > 0;
+    const tasteProfile = criteria.tasteProfile ?? null;
+    const hasTasteProfile = Boolean(tasteProfile);
+    const useRecommendationFilter = Boolean(criteria.recommendationFilter && hasTasteProfile);
+
+    let effectiveSort: CatalogSortOption;
+    if (criteria.sortBy) {
+      if (criteria.sortBy === 'recomendacao' && !hasTasteProfile) {
+        effectiveSort = hasAccordFilters ? 'afinidade' : 'nome-asc';
+      } else if (criteria.sortBy === 'afinidade' && !hasAccordFilters) {
+        effectiveSort = useRecommendationFilter ? 'recomendacao' : 'nome-asc';
+      } else {
+        effectiveSort = criteria.sortBy;
+      }
+    } else if (useRecommendationFilter) {
+      effectiveSort = 'recomendacao';
+    } else if (hasAccordFilters) {
+      effectiveSort = 'afinidade';
+    } else {
+      effectiveSort = 'nome-asc';
+    }
+
+    const useRatingScoring =
+      hasTasteProfile && (useRecommendationFilter || effectiveSort === 'recomendacao');
     const results: RankedPerfume[] = [];
 
     for (let i = 0; i < perfumes.length; i += 1) {
       const perfume = perfumes[i];
+      if (useRecommendationFilter && criteria.userRatings?.[perfume.id] === 'dislike') {
+        continue;
+      }
       if (!matchesCriteria(perfume, criteria, normalizedQuery)) {
         continue;
       }
-      results.push({
-        perfume,
-        compatibility: this.scorer.score(perfume, criteria.accordFilters),
-      });
+
+      let compatibility: CompatibilityResult;
+      if (useRatingScoring && tasteProfile) {
+        const ratingCompat = scorePerfumeByTasteProfile(perfume, tasteProfile);
+        if (hasAccordFilters) {
+          const accordCompat = this.scorer.score(perfume, criteria.accordFilters);
+          const blendedScore = Math.round(0.5 * accordCompat.score + 0.5 * ratingCompat.score);
+          compatibility = {
+            score: blendedScore,
+            matchedCount: accordCompat.matchedCount,
+            totalFilters: accordCompat.totalFilters,
+            label:
+              blendedScore >= 80
+                ? 'Altamente recomendado'
+                : blendedScore >= 62
+                  ? 'Boa afinidade'
+                  : 'Menor afinidade',
+            tier: blendedScore >= 80 ? 'high' : blendedScore >= 62 ? 'medium' : 'low',
+          };
+        } else {
+          compatibility = ratingCompat;
+        }
+      } else {
+        compatibility = this.scorer.score(perfume, criteria.accordFilters);
+      }
+
+      results.push({ perfume, compatibility });
     }
 
-    const effectiveSort: CatalogSortOption = criteria.sortBy
-      ? criteria.sortBy === 'afinidade' && !hasAccordFilters
-        ? 'nome-asc'
-        : criteria.sortBy
-      : hasAccordFilters
-        ? 'afinidade'
-        : 'nome-asc';
-
-    if (effectiveSort === 'nome-asc' && isAlreadySortedByName(results)) {
-      return results;
+    let finalResults = results;
+    if (useRecommendationFilter && tasteProfile) {
+      const minScore = tasteProfile.positiveCount > 0 ? 52 : 60;
+      const qualified = results.filter((item) => item.compatibility.score >= minScore);
+      if (qualified.length > 0) {
+        finalResults = qualified;
+      }
     }
 
-    return results.sort((a, b) => compareRankedPerfumes(a, b, effectiveSort));
+    if (effectiveSort === 'nome-asc' && isAlreadySortedByName(finalResults)) {
+      return finalResults;
+    }
+
+    return finalResults.sort((a, b) =>
+      compareRankedPerfumes(a, b, effectiveSort, criteria.userRatings),
+    );
   }
 }
 
@@ -132,8 +193,20 @@ function compareRankedPerfumes(
   a: RankedPerfume,
   b: RankedPerfume,
   sortBy: CatalogSortOption,
+  userRatings?: PerfumeRatingsMap,
 ): number {
   switch (sortBy) {
+    case 'recomendacao': {
+      if (b.compatibility.score !== a.compatibility.score) {
+        return b.compatibility.score - a.compatibility.score;
+      }
+      const aRated = Boolean(userRatings?.[a.perfume.id]);
+      const bRated = Boolean(userRatings?.[b.perfume.id]);
+      if (aRated !== bRated) {
+        return aRated ? 1 : -1;
+      }
+      return PT_BR_COLLATOR.compare(a.perfume.name, b.perfume.name);
+    }
     case 'afinidade': {
       if (b.compatibility.score !== a.compatibility.score) {
         return b.compatibility.score - a.compatibility.score;

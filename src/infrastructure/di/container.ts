@@ -2,6 +2,7 @@ import { GetCatalogUseCase } from '../../application/useCases/GetCatalogUseCase'
 import { GetEducationContentUseCase } from '../../application/useCases/GetEducationContentUseCase';
 import { ManageComparisonUseCase } from '../../application/useCases/ManageComparisonUseCase';
 import { ManageFavoritesUseCase } from '../../application/useCases/ManageFavoritesUseCase';
+import { ManageRatingsUseCase } from '../../application/useCases/ManageRatingsUseCase';
 import { RankPerfumesUseCase } from '../../application/useCases/RankPerfumesUseCase';
 import type { ICatalogFilterStorage } from '../../domain/repositories/CatalogFilterStorage';
 import type { IPerfumeRepository } from '../../domain/repositories/PerfumeRepository';
@@ -19,6 +20,7 @@ import { StaticPerfumeRepository } from '../repositories/StaticPerfumeRepository
 import { LocalCatalogFilterStorage } from '../storage/LocalCatalogFilterStorage';
 import { LocalComparisonStorage } from '../storage/LocalComparisonStorage';
 import { LocalFavoritesStorage } from '../storage/LocalFavoritesStorage';
+import { LocalRatingsStorage } from '../storage/LocalRatingsStorage';
 
 export interface AppDependencies {
   readonly perfumeRepository: IPerfumeRepository;
@@ -28,6 +30,7 @@ export interface AppDependencies {
   readonly rankPerfumes: RankPerfumesUseCase;
   readonly manageComparison: ManageComparisonUseCase;
   readonly manageFavorites: ManageFavoritesUseCase;
+  readonly manageRatings: ManageRatingsUseCase;
   readonly catalogFilterStorage: ICatalogFilterStorage;
 }
 
@@ -50,6 +53,7 @@ export function createAppDependencies(env?: Record<string, string | undefined>):
   const educationRepository = new StaticEducationRepository();
   const comparisonStorage = new LocalComparisonStorage();
   const favoritesStorage = new LocalFavoritesStorage();
+  const ratingsStorage = new LocalRatingsStorage();
   const catalogFilterStorage = new LocalCatalogFilterStorage();
   const compatibilityScorer = new WeightedAccordCompatibilityScorer();
 
@@ -61,6 +65,7 @@ export function createAppDependencies(env?: Record<string, string | undefined>):
     rankPerfumes: new RankPerfumesUseCase(compatibilityScorer),
     manageComparison: new ManageComparisonUseCase(comparisonStorage),
     manageFavorites: new ManageFavoritesUseCase(favoritesStorage),
+    manageRatings: new ManageRatingsUseCase(ratingsStorage),
     catalogFilterStorage,
   };
 }

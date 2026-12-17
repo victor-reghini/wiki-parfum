@@ -1,5 +1,6 @@
 import { useLayoutEffect, useMemo, useRef } from 'react';
 import type { Perfume } from '../../../domain/entities/Perfume';
+import type { PerfumeRatingValue } from '../../../domain/entities/Rating';
 import {
   findCatalogPerfumeByNameAndBrand,
   findLinkedOriginalPerfume,
@@ -9,6 +10,7 @@ import {
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { BottleIllustration } from '../common/BottleIllustration';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
+import { PerfumeRatingControl } from '../common/PerfumeRatingControl';
 import {
   CheckIcon,
   CompareScaleIcon,
@@ -23,6 +25,7 @@ interface PerfumeDetailViewProps {
   readonly allPerfumes: readonly Perfume[];
   readonly isInComparison: boolean;
   readonly isFavorite: boolean;
+  readonly userRating: PerfumeRatingValue | null;
   readonly onBackToCatalog: () => void;
   readonly onFilterByBrand: (brand: string) => void;
   readonly onFilterByLine: (brand: string, line: string) => void;
@@ -30,6 +33,7 @@ interface PerfumeDetailViewProps {
   readonly onSearchByAccords: (perfume: Perfume) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
   readonly onToggleFavorite: (perfumeId: string) => void;
+  readonly onRatePerfume: (perfumeId: string, rating: PerfumeRatingValue) => void;
   readonly onOpenComparison: () => void;
 }
 
@@ -50,6 +54,7 @@ export function PerfumeDetailView({
   allPerfumes,
   isInComparison,
   isFavorite,
+  userRating,
   onBackToCatalog,
   onFilterByBrand,
   onFilterByLine,
@@ -57,6 +62,7 @@ export function PerfumeDetailView({
   onSearchByAccords,
   onToggleCompare,
   onToggleFavorite,
+  onRatePerfume,
   onOpenComparison,
 }: PerfumeDetailViewProps) {
   const detailTopRef = useRef<HTMLDivElement>(null);
@@ -347,6 +353,30 @@ export function PerfumeDetailView({
                     )}
                   </button>
                 </div>
+              </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-2xl bg-alabaster border border-hairline px-3.5 py-2.5">
+                <div className="space-y-0.5">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-charcoal block">
+                    Sua avaliação
+                  </span>
+                  <span className="text-[11px] text-slate block">
+                    {userRating === 'love'
+                      ? 'Você marcou como Amei (peso reforçado nas recomendações).'
+                      : userRating === 'like'
+                        ? 'Você marcou como Gostei para melhorar suas recomendações.'
+                        : userRating === 'dislike'
+                          ? 'Você marcou como Não gostei. Evitaremos perfis parecidos.'
+                          : 'Avalie para personalizar o filtro de recomendações do catálogo.'}
+                  </span>
+                </div>
+                <PerfumeRatingControl
+                  perfumeId={perfume.id}
+                  perfumeName={perfume.name}
+                  rating={userRating}
+                  onRate={onRatePerfume}
+                  variant="labeled"
+                />
               </div>
 
               <div className="space-y-2">

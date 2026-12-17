@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { AccordWeight } from '../../../domain/entities/Perfume';
+import type { PerfumeRatingsMap, PerfumeRatingValue } from '../../../domain/entities/Rating';
 import type {
   PriceTierKey,
   QuizReport,
@@ -9,6 +10,7 @@ import { PRICE_TIER_LABELS } from '../../../domain/services/OlfactoryQuizEngine'
 import { resolvePerfumeOwnPriceRange } from '../../../domain/services/perfumePriceUtils';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
+import { PerfumeRatingControl } from '../common/PerfumeRatingControl';
 import {
   CheckIcon,
   CompareScaleIcon,
@@ -28,9 +30,11 @@ interface QuizReportViewProps {
   readonly report: QuizReport;
   readonly comparisonIds: readonly string[];
   readonly favoriteIds: readonly string[];
+  readonly ratings: PerfumeRatingsMap;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
   readonly onToggleFavorite: (perfumeId: string) => void;
+  readonly onRatePerfume: (perfumeId: string, rating: PerfumeRatingValue) => void;
   readonly onApplyAccordsToCatalog: (accords: readonly AccordWeight[]) => void;
   readonly onRestart: () => void;
   readonly onClearAndRestart: () => void;
@@ -78,9 +82,11 @@ export function QuizReportView({
   report,
   comparisonIds,
   favoriteIds,
+  ratings,
   onOpenDetail,
   onToggleCompare,
   onToggleFavorite,
+  onRatePerfume,
   onApplyAccordsToCatalog,
   onRestart,
   onClearAndRestart,
@@ -241,9 +247,11 @@ export function QuizReportView({
                 rec={rec}
                 isInComparison={comparisonIds.includes(rec.perfume.id)}
                 isFavorite={favoriteIds.includes(rec.perfume.id)}
+                userRating={ratings[rec.perfume.id] ?? null}
                 onOpenDetail={onOpenDetail}
                 onToggleCompare={onToggleCompare}
                 onToggleFavorite={onToggleFavorite}
+                onRatePerfume={onRatePerfume}
               />
             ))}
           </div>
@@ -489,16 +497,20 @@ function RecommendationCard({
   rec,
   isInComparison,
   isFavorite,
+  userRating,
   onOpenDetail,
   onToggleCompare,
   onToggleFavorite,
+  onRatePerfume,
 }: {
   readonly rec: ScoredPerfumeRecommendation;
   readonly isInComparison: boolean;
   readonly isFavorite: boolean;
+  readonly userRating: PerfumeRatingValue | null;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
   readonly onToggleFavorite: (perfumeId: string) => void;
+  readonly onRatePerfume: (perfumeId: string, rating: PerfumeRatingValue) => void;
 }) {
   const tierMeta = PRICE_TIER_LABELS[rec.priceTier];
 
@@ -542,8 +554,20 @@ function RecommendationCard({
         </div>
       </div>
 
-      <div className="flex items-center justify-between gap-2 pt-3 border-t border-hairline">
-        <div className="flex items-center gap-2">
+      <div className="space-y-2.5 pt-3 border-t border-hairline">
+        <div className="flex items-center justify-between gap-2">
+          <span className="text-[11px] font-semibold text-slate">Avaliar recomendação</span>
+          <PerfumeRatingControl
+            perfumeId={rec.perfume.id}
+            perfumeName={rec.perfume.name}
+            rating={userRating}
+            onRate={onRatePerfume}
+            variant="compact"
+          />
+        </div>
+
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
           <button
             type="button"
             onClick={() => onToggleFavorite(rec.perfume.id)}
@@ -583,13 +607,14 @@ function RecommendationCard({
           </button>
         </div>
 
-        <button
-          type="button"
-          onClick={() => onOpenDetail(rec.perfume.id)}
-          className="min-h-[44px] px-4 py-2 rounded-xl bg-charcoal hover:bg-charcoal/90 text-white text-xs font-semibold transition"
-        >
-          Abrir ficha completa
-        </button>
+          <button
+            type="button"
+            onClick={() => onOpenDetail(rec.perfume.id)}
+            className="min-h-[44px] px-4 py-2 rounded-xl bg-charcoal hover:bg-charcoal/90 text-white text-xs font-semibold transition"
+          >
+            Abrir ficha completa
+          </button>
+        </div>
       </div>
     </article>
   );

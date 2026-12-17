@@ -1,5 +1,6 @@
 import { memo } from 'react';
 import type { RankedPerfume } from '../../../application/useCases/RankPerfumesUseCase';
+import type { PerfumeRatingValue } from '../../../domain/entities/Rating';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
 import {
   getUniquePerfumeNotes,
@@ -8,6 +9,7 @@ import {
 import { parsePerfumePriceBounds } from '../../../domain/services/perfumePriceUtils';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
+import { PerfumeRatingControl } from '../common/PerfumeRatingControl';
 import { CheckIcon, CompareScaleIcon, HeartIcon } from '../icons/AtelierIcons';
 
 const MAX_CARD_NOTES = 8;
@@ -16,35 +18,44 @@ interface PerfumeCardProps {
   readonly item: RankedPerfume;
   readonly rankIndex: number;
   readonly hasActiveSliders: boolean;
+  readonly showCompatibility?: boolean;
   readonly activeAccordFilters: readonly AccordFilter[];
   readonly activeNoteFilters: readonly string[];
   readonly isInComparison: boolean;
   readonly isFavorite: boolean;
+  readonly userRating?: PerfumeRatingValue | null;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
   readonly onToggleFavorite: (perfumeId: string) => void;
+  readonly onRatePerfume?: (perfumeId: string, rating: PerfumeRatingValue) => void;
 }
 
 export const PerfumeCard = memo(function PerfumeCard({
   item,
   rankIndex,
   hasActiveSliders,
+  showCompatibility = hasActiveSliders,
   activeAccordFilters,
   activeNoteFilters,
   isInComparison,
   isFavorite,
+  userRating = null,
   onOpenDetail,
   onToggleCompare,
   onToggleFavorite,
+  onRatePerfume,
 }: PerfumeCardProps) {
   const { perfume, compatibility } = item;
   const topAccords = perfume.accords.slice(0, 4);
   const priceInfo = parsePerfumePriceBounds(perfume);
 
-  const activeNoteSet = new Set(activeNoteFilters.map(normalizeNoteText).filter(Boolean));
+  const activeNoteSet =
+    activeNoteFilters.length > 0
+      ? new Set(activeNoteFilters.map(normalizeNoteText).filter(Boolean))
+      : null;
   const allNotes = getUniquePerfumeNotes(perfume);
   const orderedNotes =
-    activeNoteSet.size > 0
+    activeNoteSet && activeNoteSet.size > 0
       ? [
           ...allNotes.filter((note) => activeNoteSet.has(normalizeNoteText(note))),
           ...allNotes.filter((note) => !activeNoteSet.has(normalizeNoteText(note))),
@@ -76,7 +87,7 @@ export const PerfumeCard = memo(function PerfumeCard({
       className="perfume-card relative group cursor-pointer bg-white rounded-3xl border border-hairline hover:border-gold/80 hover:shadow-[0_10px_28px_rgba(31,36,33,0.06)] p-5 sm:p-6 transition flex flex-col justify-between"
     >
       <div>
-        {hasActiveSliders && (
+        {showCompatibility && (
           <div className="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-hairline">
             <div className="flex items-center gap-2">
               <span className="w-6 h-6 rounded-full bg-alabaster border border-hairline text-[11px] font-bold text-charcoal inline-flex items-center justify-center tabular-nums">
@@ -191,7 +202,9 @@ export const PerfumeCard = memo(function PerfumeCard({
             </span>
             <div className="flex flex-wrap items-center gap-1.5">
               {visibleNotes.map((note) => {
-                const isFiltered = activeNoteSet.has(normalizeNoteText(note));
+                const isFiltered = Boolean(
+                  activeNoteSet && activeNoteSet.has(normalizeNoteText(note)),
+                );
                 return (
                   <span
                     key={note}
@@ -211,6 +224,27 @@ export const PerfumeCard = memo(function PerfumeCard({
                 </span>
               )}
             </div>
+          </div>
+        )}
+
+        {onRatePerfume && (
+          <div className="flex items-center justify-between gap-2 pt-1">
+            <span className="text-[11px] font-semibold text-slate">
+              {userRating === 'love'
+                ? 'Você amou'
+                : userRating === 'like'
+                  ? 'Você gostou'
+                  : userRating === 'dislike'
+                    ? 'Não gostei'
+                    : 'Avalie este perfume'}
+            </span>
+            <PerfumeRatingControl
+              perfumeId={perfume.id}
+              perfumeName={perfume.name}
+              rating={userRating}
+              onRate={onRatePerfume}
+              variant="compact"
+            />
           </div>
         )}
 

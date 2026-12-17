@@ -67,6 +67,77 @@ export function HeartIcon({
   );
 }
 
+export function ThumbUpIcon({
+  filled = false,
+  ...props
+}: IconProps & { readonly filled?: boolean }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill={filled ? 'currentColor' : 'none'}
+      stroke="currentColor"
+      strokeWidth="1.75"
+      aria-hidden="true"
+      {...props}
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M7 10.5v9.5H4.2A1.2 1.2 0 0 1 3 18.8v-7.1a1.2 1.2 0 0 1 1.2-1.2H7Zm0 0 3.7-6.4a1.6 1.6 0 0 1 2.9.8V9h5a2 2 0 0 1 1.96 2.4l-1.3 6.5A2 2 0 0 1 17.3 19.5H7"
+      />
+    </svg>
+  );
+}
+
+export function ThumbDownIcon({
+  filled = false,
+  ...props
+}: IconProps & { readonly filled?: boolean }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill={filled ? 'currentColor' : 'none'}
+      stroke="currentColor"
+      strokeWidth="1.75"
+      aria-hidden="true"
+      {...props}
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M7 13.5V4H4.2A1.2 1.2 0 0 0 3 5.2v7.1a1.2 1.2 0 0 0 1.2 1.2H7Zm0 0 3.7 6.4a1.6 1.6 0 0 0 2.9-.8V15h5a2 2 0 0 0 1.96-2.4l-1.3-6.5A2 2 0 0 0 17.3 4.5H7"
+      />
+    </svg>
+  );
+}
+
+export function DoubleThumbUpIcon({
+  filled = false,
+  ...props
+}: IconProps & { readonly filled?: boolean }) {
+  return (
+    <svg
+      viewBox="0 0 26 24"
+      fill={filled ? 'currentColor' : 'none'}
+      stroke="currentColor"
+      strokeWidth="1.7"
+      aria-hidden="true"
+      {...props}
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M5.5 11v8.5H3.3a1 1 0 0 1-1-1v-6.5a1 1 0 0 1 1-1h2.2Zm0 0L8.7 5.5a1.4 1.4 0 0 1 2.5.7V9.8h4.2a1.7 1.7 0 0 1 1.65 2.05l-1 5.15a1.7 1.7 0 0 1-1.66 1.35H5.5"
+      />
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M15.2 6.5 17 3.4a1.3 1.3 0 0 1 2.35.65v3.2h3.15a1.6 1.6 0 0 1 1.56 1.92l-.9 4.53a1.6 1.6 0 0 1-1.56 1.28H18.4"
+      />
+    </svg>
+  );
+}
+
 export function QuizCompassIcon(props: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true" {...props}>

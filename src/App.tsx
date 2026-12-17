@@ -9,6 +9,7 @@ import {
   useState,
 } from 'react';
 import type { AccordWeight, Perfume, PerfumeCategory } from './domain/entities/Perfume';
+import type { PerfumeRatingValue } from './domain/entities/Rating';
 import { appDependencies } from './infrastructure/di/container';
 import {
   parseRouteFromSearch,
@@ -20,6 +21,7 @@ import { AppShell, type AppPage } from './presentation/components/layout/AppShel
 import { useComparison } from './presentation/hooks/useComparison';
 import { useFavorites } from './presentation/hooks/useFavorites';
 import { usePerfumeCatalog } from './presentation/hooks/usePerfumeCatalog';
+import { usePerfumeRatings } from './presentation/hooks/usePerfumeRatings';
 
 const ComparisonModal = lazy(() =>
   import('./presentation/components/compare/ComparisonModal').then((module) => ({
@@ -52,7 +54,8 @@ const GuidePage = lazy(() =>
 );
 
 export function App() {
-  const catalog = usePerfumeCatalog(appDependencies);
+  const perfumeRatings = usePerfumeRatings(appDependencies);
+  const catalog = usePerfumeCatalog(appDependencies, perfumeRatings.ratings);
   const comparison = useComparison(appDependencies);
   const favorites = useFavorites(appDependencies);
 
@@ -238,6 +241,43 @@ export function App() {
     showToast('Lista de favoritos limpa.');
   }, [favorites, showToast]);
 
+  const handleRatePerfume = useCallback(
+    (perfumeId: string, rating: PerfumeRatingValue) => {
+      const next = perfumeRatings.ratePerfume(perfumeId, rating);
+      if (next === 'love') {
+        showToast('Marcado como Amei! Usaremos isso nas suas recomendações.');
+      } else if (next === 'like') {
+        showToast('Marcado como Gostei. Usaremos isso nas suas recomendações.');
+      } else if (next === 'dislike') {
+        showToast('Marcado como Não gostei. Evitaremos perfis parecidos nas recomendações.');
+      } else {
+        showToast('Avaliação removida.');
+      }
+    },
+    [perfumeRatings, showToast],
+  );
+
+  const handleToggleRecommendationFilter = useCallback(() => {
+    if (perfumeRatings.ratingStats.totalCount === 0) {
+      showToast(
+        'Avalie ao menos um perfume (Não gostei, Gostei ou Amei) para ativar recomendações personalizadas.',
+      );
+      return;
+    }
+    const willActivate = !catalog.recommendationFilter;
+    catalog.toggleRecommendationFilter();
+    showToast(
+      willActivate
+        ? 'Filtro de recomendações ativado com base nas suas avaliações.'
+        : 'Filtro de recomendações desativado.',
+    );
+  }, [catalog, perfumeRatings.ratingStats.totalCount, showToast]);
+
+  const handleClearRatings = useCallback(() => {
+    perfumeRatings.clearRatings();
+    showToast('Todas as avaliações foram limpas.');
+  }, [perfumeRatings, showToast]);
+
   const handleSearchByAccords = useCallback(
     (perfume: Perfume) => {
       catalog.loadFromPerfume(perfume);
@@ -413,11 +453,15 @@ export function App() {
           concentrationFilter={catalog.concentrationFilter}
           occasionFilter={catalog.occasionFilter}
           priceRangeFilter={catalog.priceRangeFilter}
+          recommendationFilter={catalog.recommendationFilter}
           sortBy={catalog.sortBy}
           hasNonDefaultSort={catalog.hasNonDefaultSort}
           basedOnPerfumeLabel={catalog.basedOnPerfumeLabel}
           comparisonIds={comparison.comparisonIds}
           favoriteIdSet={favorites.favoriteIdSet}
+          ratings={perfumeRatings.ratings}
+          ratingStats={perfumeRatings.ratingStats}
+          tasteProfile={catalog.tasteProfile}
           onUpdateAccordIntensity={catalog.updateAccordIntensity}
           onAddAccord={catalog.addAccordFilter}
           onRemoveAccord={catalog.removeAccordFilter}
@@ -433,11 +477,14 @@ export function App() {
           onConcentrationChange={catalog.setConcentrationFilter}
           onOccasionChange={catalog.setOccasionFilter}
           onPriceRangeChange={catalog.setPriceRangeFilter}
+          onToggleRecommendationFilter={handleToggleRecommendationFilter}
           onSortChange={catalog.setSortBy}
           onClearBasedOnLabel={catalog.clearBasedOnLabel}
           onOpenDetail={openPerfumeDetail}
           onToggleCompare={handleToggleCompare}
           onToggleFavorite={handleToggleFavorite}
+          onRatePerfume={handleRatePerfume}
+          onClearRatings={handleClearRatings}
           onOpenGuide={handleOpenGuide}
           onOpenQuiz={handleOpenQuiz}
         />
@@ -453,9 +500,11 @@ export function App() {
               (catalog.isLoadingFull && favoritePerfumes.length < favorites.favoriteIds.length)
             }
             comparisonIds={comparison.comparisonIds}
+            ratings={perfumeRatings.ratings}
             onOpenDetail={openPerfumeDetail}
             onToggleCompare={handleToggleCompare}
             onToggleFavorite={handleToggleFavorite}
+            onRatePerfume={handleRatePerfume}
             onClearFavorites={handleClearFavorites}
             onExploreCatalog={handleExploreCatalog}
           />
@@ -467,9 +516,11 @@ export function App() {
           <QuizPage
             comparisonIds={comparison.comparisonIds}
             favoriteIds={favorites.favoriteIds}
+            ratings={perfumeRatings.ratings}
             onOpenDetail={openPerfumeDetail}
             onToggleCompare={handleToggleCompare}
             onToggleFavorite={handleToggleFavorite}
+            onRatePerfume={handleRatePerfume}
             onApplyAccordsToCatalog={handleApplyQuizAccords}
           />
         </Suspense>
@@ -484,6 +535,7 @@ export function App() {
               allPerfumes={catalog.perfumes}
               isInComparison={comparison.comparisonIds.includes(selectedPerfume.id)}
               isFavorite={favorites.favoriteIdSet.has(selectedPerfume.id)}
+              userRating={perfumeRatings.ratings[selectedPerfume.id] ?? null}
               onBackToCatalog={handleBackToCatalog}
               onFilterByBrand={handleFilterByBrandFromBreadcrumb}
               onFilterByLine={handleFilterByLineFromBreadcrumb}
@@ -491,6 +543,7 @@ export function App() {
               onSearchByAccords={handleSearchByAccords}
               onToggleCompare={handleToggleCompare}
               onToggleFavorite={handleToggleFavorite}
+              onRatePerfume={handleRatePerfume}
               onOpenComparison={handleOpenComparison}
             />
           </Suspense>

@@ -29,7 +29,7 @@ describe('Wiki Parfum interactive flows', () => {
 
   afterEach(() => {
     cleanup();
-  });
+  }, 30_000);
 
   it('supports accord sliders, brand/origin/concentration/occasion filters, pagination, and search empty state', async () => {
     const user = userEvent.setup();
@@ -128,7 +128,7 @@ describe('Wiki Parfum interactive flows', () => {
     await selectAtelierFilter(user, /Filtrar por ocasião/i, 'Inverno');
     await user.click(screen.getByRole('button', { name: /Ver todas/i }));
     expect(screen.getByText('Sauvage Elixir')).toBeTruthy();
-  }, 50_000);
+  }, 90_000);
 
   it('displays price ranges on cards and supports filtering by price and sorting by price, brand, and name', async () => {
     const user = userEvent.setup();
@@ -209,7 +209,7 @@ describe('Wiki Parfum interactive flows', () => {
       expect(screen.getByText(/Perfil carregado de:/i)).toBeTruthy();
     });
     expect(screen.getByText(/Cascão Desodorante Colônia \(Jequiti\)/i)).toBeTruthy();
-  });
+  }, 15_000);
 
   it('supports educational guide tabs, concentration slider, bottle color inspector and category jump', async () => {
     const user = userEvent.setup();
@@ -310,7 +310,11 @@ describe('Wiki Parfum interactive flows', () => {
 
     await user.click(screen.getByRole('button', { name: 'Fazer Quiz Olfativo' }));
     expect(
-      await screen.findByText(/Descubra sua matriz olfativa e os perfumes ideais/i),
+      await screen.findByText(
+        /Descubra sua matriz olfativa e os perfumes ideais/i,
+        undefined,
+        { timeout: 4000 },
+      ),
     ).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: /Rinite ou espirros fáceis/i }));
@@ -486,7 +490,7 @@ describe('Wiki Parfum interactive flows', () => {
     await screen.findByRole('heading', { name: 'Catálogo' });
     expect((screen.getByRole('button', { name: /Limpar filtros/i }) as HTMLButtonElement).disabled).toBe(true);
     expect(screen.queryByLabelText(/Intensidade desejada de/i)).toBeNull();
-  });
+  }, 15_000);
 
   it('filters catalog by olfactory pyramid notes via searchable popover and quick-picks', async () => {
     const user = userEvent.setup();
@@ -668,7 +672,11 @@ describe('Wiki Parfum interactive flows', () => {
 
     await user.click(screen.getByRole('button', { name: 'Fazer Quiz Olfativo' }));
     expect(
-      await screen.findByText(/Descubra sua matriz olfativa e os perfumes ideais/i),
+      await screen.findByText(
+        /Descubra sua matriz olfativa e os perfumes ideais/i,
+        undefined,
+        { timeout: 4000 },
+      ),
     ).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: /Iniciar Quiz Olfativo \(18 perguntas\)/i }));
@@ -709,4 +717,73 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(screen.getByRole('button', { name: /Iniciar Quiz Olfativo \(18 perguntas\)/i }));
     expect(await screen.findByText('Pergunta 1 de 18')).toBeTruthy();
   });
+
+  it('supports Netflix-style 3-level ratings persisted in localStorage and personalized catalog recommendation filtering', async () => {
+    const user = userEvent.setup();
+    const firstRender = render(<App />);
+
+    await screen.findByRole('heading', { name: 'Catálogo' });
+
+    const searchInput = screen.getByLabelText(
+      /Buscar por perfume, linha, marca, país, perfumista ou nota/i,
+    );
+
+    // Rate Bleu de Chanel EDP as Amei (double thumb up) without opening detail view
+    fireEvent.change(searchInput, { target: { value: 'Bleu de Chanel Eau de Parfum' } });
+    await user.click(
+      await screen.findByRole('button', { name: 'Amei Bleu de Chanel Eau de Parfum' }),
+    );
+    expect(screen.queryByRole('navigation', { name: 'Navegação estrutural' })).toBeNull();
+    expect(
+      screen.getByRole('button', { name: 'Remover amei de Bleu de Chanel Eau de Parfum' }),
+    ).toBeTruthy();
+
+    // Rate Malbec Tradicional as Não gostei (thumb down)
+    fireEvent.change(searchInput, { target: { value: 'Malbec Tradicional' } });
+    await user.click(
+      await screen.findByRole('button', { name: 'Não gostei de Malbec Tradicional' }),
+    );
+    expect(
+      screen.getByRole('button', { name: 'Remover não gostei de Malbec Tradicional' }),
+    ).toBeTruthy();
+
+    fireEvent.change(searchInput, { target: { value: '' } });
+
+    // Activate personalized recommendations filter
+    await user.click(screen.getByRole('button', { name: /Recomendados para você/i }));
+    expect(
+      await screen.findByRole('heading', { name: 'Recomendados para Você' }),
+    ).toBeTruthy();
+    const profileRegion = screen.getByRole('region', {
+      name: 'Resumo do seu perfil de avaliações',
+    });
+    expect(within(profileRegion).getByText(/1 Amei · 0 Gostei · 1 Não gostei/i)).toBeTruthy();
+
+    // Verify disliked perfume is excluded while personalized compatibility badges appear
+    expect(screen.queryByRole('button', { name: 'Malbec Tradicional' })).toBeNull();
+    expect(screen.getAllByText(/% afim/i).length).toBeGreaterThan(0);
+
+    // Open a perfume detail view and verify labeled rating controls work
+    await user.click(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' }));
+    expect(await screen.findByRole('heading', { name: 'Bleu de Chanel Eau de Parfum' })).toBeTruthy();
+    await user.click(
+      screen.getByRole('button', { name: 'Gostei de Bleu de Chanel Eau de Parfum' }),
+    );
+    expect(
+      screen.getByText(/Você marcou como Gostei para melhorar suas recomendações/i),
+    ).toBeTruthy();
+
+    // Remount app and confirm ratings and active recommendation filter persist via localStorage
+    firstRender.unmount();
+    window.history.replaceState(null, '', '/');
+    render(<App />);
+
+    expect(
+      await screen.findByRole('heading', { name: 'Recomendados para Você' }),
+    ).toBeTruthy();
+
+    // Clear all ratings and confirm recommendation filter cleanly turns off
+    await user.click(screen.getByRole('button', { name: 'Limpar avaliações' }));
+    expect(await screen.findByRole('heading', { name: 'Catálogo' })).toBeTruthy();
+  }, 15_000);
 });

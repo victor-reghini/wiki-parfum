@@ -20,6 +20,7 @@ import {
 import {
   ChevronDownIcon,
   CloseIcon,
+  DoubleThumbUpIcon,
   PlusIcon,
   SearchIcon,
   SlidersIcon,
@@ -41,10 +42,13 @@ interface AccordSliderPanelProps {
   readonly concentrationFilter: 'todas' | ConcentrationType;
   readonly occasionFilter: 'todas' | string;
   readonly priceRangeFilter: PriceRangeFilter;
+  readonly recommendationFilter: boolean;
+  readonly ratingsCount: number;
   readonly hasNonDefaultSort?: boolean;
   readonly basedOnPerfumeLabel: string | null;
   readonly onInteractFilters?: () => void;
   readonly onSearchSubmit?: () => void;
+  readonly onToggleRecommendationFilter: () => void;
   readonly onUpdateAccordIntensity: (name: AccordName, value: number) => void;
   readonly onAddAccord: (name: AccordName) => void;
   readonly onRemoveAccord: (name: AccordName) => void;
@@ -90,10 +94,13 @@ export function AccordSliderPanel({
   concentrationFilter,
   occasionFilter,
   priceRangeFilter,
+  recommendationFilter,
+  ratingsCount,
   hasNonDefaultSort = false,
   basedOnPerfumeLabel,
   onInteractFilters,
   onSearchSubmit,
+  onToggleRecommendationFilter,
   onUpdateAccordIntensity,
   onAddAccord,
   onRemoveAccord,
@@ -128,12 +135,14 @@ export function AccordSliderPanel({
     (lineFilter !== 'todas' ? 1 : 0) +
     (concentrationFilter !== 'todas' ? 1 : 0) +
     (occasionFilter !== 'todas' ? 1 : 0) +
-    (priceRangeFilter !== 'todos' ? 1 : 0);
+    (priceRangeFilter !== 'todos' ? 1 : 0) +
+    (recommendationFilter ? 1 : 0);
 
   const hasAnyFilter =
     searchQuery.trim().length > 0 || activeSecondaryFiltersCount > 0 || hasNonDefaultSort;
 
   const minimizedSummaryChips: string[] = [];
+  if (recommendationFilter) minimizedSummaryChips.push('Recomendados para você');
   if (originFilter !== 'todas') minimizedSummaryChips.push(`Origem: ${originFilter}`);
   if (categoryFilter !== 'todos') minimizedSummaryChips.push(`Categoria: ${categoryFilter}`);
   if (brandFilter !== 'todas') minimizedSummaryChips.push(`Marca: ${brandFilter}`);
@@ -328,6 +337,38 @@ export function AccordSliderPanel({
 
       {isExpanded && (
         <div id="painel-filtros-avancados" className="space-y-4 pt-4 border-t border-hairline">
+          {/* Personalized recommendation banner inside expanded panel */}
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl bg-alabaster border border-hairline p-3.5">
+            <div className="space-y-0.5">
+              <span className="text-xs font-semibold text-charcoal block">
+                Curadoria pelas suas avaliações
+              </span>
+              <span className="text-[11px] text-slate block">
+                {ratingsCount > 0
+                  ? `Baseado em ${ratingsCount} ${ratingsCount === 1 ? 'avaliação salva' : 'avaliações salvas'} neste dispositivo.`
+                  : 'Avalie perfumes nos cards ou na ficha para desbloquear recomendações personalizadas.'}
+              </span>
+            </div>
+            <button
+              type="button"
+              aria-pressed={recommendationFilter}
+              onClick={() => {
+                onInteractFilters?.();
+                onToggleRecommendationFilter();
+              }}
+              className={`min-h-[44px] inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl border text-xs font-semibold shrink-0 transition ${
+                recommendationFilter
+                  ? 'bg-charcoal text-white border-charcoal'
+                  : 'bg-white text-charcoal border-hairline hover:bg-sand'
+              }`}
+            >
+              <DoubleThumbUpIcon className="w-4 h-4" filled={recommendationFilter} />
+              <span>
+                {recommendationFilter ? 'Filtro de recomendações ativo' : 'Filtrar por minhas avaliações'}
+              </span>
+            </button>
+          </div>
+
           {/* Zone 1: Standardized Segmented Controls (Origem + Categoria) */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-4">
             <div className="min-w-0">

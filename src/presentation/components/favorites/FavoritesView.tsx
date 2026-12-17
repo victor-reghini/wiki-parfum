@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import type { RankedPerfume } from '../../../application/useCases/RankPerfumesUseCase';
 import type { Perfume } from '../../../domain/entities/Perfume';
+import type { PerfumeRatingsMap, PerfumeRatingValue } from '../../../domain/entities/Rating';
 import { getUniquePerfumeNotes, normalizeNoteText } from '../../../domain/services/noteFilterUtils';
 import { PerfumeCard } from '../catalog/PerfumeCard';
 import { EmptyState, LoadingState } from '../common/StateFeedback';
@@ -11,9 +12,11 @@ interface FavoritesViewProps {
   readonly totalFavoriteIds: number;
   readonly isLoadingCatalog: boolean;
   readonly comparisonIds: readonly string[];
+  readonly ratings: PerfumeRatingsMap;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
   readonly onToggleFavorite: (perfumeId: string) => void;
+  readonly onRatePerfume: (perfumeId: string, rating: PerfumeRatingValue) => void;
   readonly onClearFavorites: () => void;
   readonly onExploreCatalog: () => void;
 }
@@ -31,9 +34,11 @@ export function FavoritesView({
   totalFavoriteIds,
   isLoadingCatalog,
   comparisonIds,
+  ratings,
   onOpenDetail,
   onToggleCompare,
   onToggleFavorite,
+  onRatePerfume,
   onClearFavorites,
   onExploreCatalog,
 }: FavoritesViewProps) {
@@ -166,9 +171,11 @@ export function FavoritesView({
                   activeNoteFilters={[]}
                   isInComparison={comparisonIds.includes(item.perfume.id)}
                   isFavorite={true}
+                  userRating={ratings[item.perfume.id] ?? null}
                   onOpenDetail={onOpenDetail}
                   onToggleCompare={onToggleCompare}
                   onToggleFavorite={onToggleFavorite}
+                  onRatePerfume={onRatePerfume}
                 />
               ))}
             </div>

@@ -27,6 +27,7 @@ const VALID_CONCENTRATIONS = new Set<ConcentrationType>(CONCENTRATION_TYPE_OPTIO
 const VALID_ACCORDS = new Set<AccordName>(ALL_ACCORD_NAMES);
 const VALID_PRICE_RANGES = new Set<PriceRangeFilter>(['todos', ...PRICE_RANGE_FILTER_OPTIONS]);
 const VALID_SORT_OPTIONS = new Set<CatalogSortOption>([
+  'recomendacao',
   'afinidade',
   'nome-asc',
   'nome-desc',
@@ -148,6 +149,7 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
           : null;
       const accordFilters = sanitizeAccordFilters(record.accordFilters);
       const noteFilters = sanitizeNoteFilters(record.noteFilters);
+      const recommendationFilter = record.recommendationFilter === true;
 
       let sortBy: CatalogSortOption =
         typeof record.sortBy === 'string' &&
@@ -155,6 +157,9 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
           ? (record.sortBy as CatalogSortOption)
           : DEFAULT_CATALOG_FILTER_SNAPSHOT.sortBy;
       if (sortBy === 'afinidade' && accordFilters.length === 0) {
+        sortBy = 'nome-asc';
+      }
+      if (sortBy === 'recomendacao' && !recommendationFilter) {
         sortBy = 'nome-asc';
       }
 
@@ -167,6 +172,7 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
         concentrationFilter,
         occasionFilter,
         priceRangeFilter,
+        recommendationFilter,
         sortBy,
         accordFilters,
         noteFilters,
