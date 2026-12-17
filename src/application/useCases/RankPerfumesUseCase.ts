@@ -10,6 +10,20 @@ import type {
   ICompatibilityScorer,
 } from '../../domain/services/CompatibilityScorer';
 import { perfumeHasAllNotes } from '../../domain/services/noteFilterUtils';
+import {
+  matchesPriceRangeFilter,
+  parsePerfumePriceBounds,
+  type PriceRangeFilter,
+} from '../../domain/services/perfumePriceUtils';
+
+export type CatalogSortOption =
+  | 'afinidade'
+  | 'nome-asc'
+  | 'nome-desc'
+  | 'marca-asc'
+  | 'marca-desc'
+  | 'preco-asc'
+  | 'preco-desc';
 
 export interface CatalogFilterCriteria {
   readonly searchQuery: string;
@@ -19,8 +33,10 @@ export interface CatalogFilterCriteria {
   readonly line: 'todas' | string;
   readonly concentrationType: 'todas' | ConcentrationType;
   readonly occasion: 'todas' | string;
+  readonly priceRange?: PriceRangeFilter;
   readonly accordFilters: readonly AccordFilter[];
   readonly noteFilters?: readonly string[];
+  readonly sortBy?: CatalogSortOption;
 }
 
 export interface RankedPerfume {
@@ -96,16 +112,68 @@ export class RankPerfumesUseCase {
       });
     }
 
-    if (!hasAccordFilters && isAlreadySortedByName(results)) {
+    const effectiveSort: CatalogSortOption = criteria.sortBy
+      ? criteria.sortBy === 'afinidade' && !hasAccordFilters
+        ? 'nome-asc'
+        : criteria.sortBy
+      : hasAccordFilters
+        ? 'afinidade'
+        : 'nome-asc';
+
+    if (effectiveSort === 'nome-asc' && isAlreadySortedByName(results)) {
       return results;
     }
 
-    return results.sort((a, b) => {
+    return results.sort((a, b) => compareRankedPerfumes(a, b, effectiveSort));
+  }
+}
+
+function compareRankedPerfumes(
+  a: RankedPerfume,
+  b: RankedPerfume,
+  sortBy: CatalogSortOption,
+): number {
+  switch (sortBy) {
+    case 'afinidade': {
       if (b.compatibility.score !== a.compatibility.score) {
         return b.compatibility.score - a.compatibility.score;
       }
       return PT_BR_COLLATOR.compare(a.perfume.name, b.perfume.name);
-    });
+    }
+    case 'nome-asc':
+      return PT_BR_COLLATOR.compare(a.perfume.name, b.perfume.name);
+    case 'nome-desc':
+      return PT_BR_COLLATOR.compare(b.perfume.name, a.perfume.name);
+    case 'marca-asc': {
+      const brandCmp = PT_BR_COLLATOR.compare(a.perfume.brand, b.perfume.brand);
+      return brandCmp !== 0 ? brandCmp : PT_BR_COLLATOR.compare(a.perfume.name, b.perfume.name);
+    }
+    case 'marca-desc': {
+      const brandCmp = PT_BR_COLLATOR.compare(b.perfume.brand, a.perfume.brand);
+      return brandCmp !== 0 ? brandCmp : PT_BR_COLLATOR.compare(a.perfume.name, b.perfume.name);
+    }
+    case 'preco-asc': {
+      const priceA = parsePerfumePriceBounds(a.perfume);
+      const priceB = parsePerfumePriceBounds(b.perfume);
+      if (priceA.min !== priceB.min) {
+        return priceA.min - priceB.min;
+      }
+      if (priceA.max !== priceB.max) {
+        return priceA.max - priceB.max;
+      }
+      return PT_BR_COLLATOR.compare(a.perfume.name, b.perfume.name);
+    }
+    case 'preco-desc': {
+      const priceA = parsePerfumePriceBounds(a.perfume);
+      const priceB = parsePerfumePriceBounds(b.perfume);
+      if (priceB.max !== priceA.max) {
+        return priceB.max - priceA.max;
+      }
+      if (priceB.min !== priceA.min) {
+        return priceB.min - priceA.min;
+      }
+      return PT_BR_COLLATOR.compare(a.perfume.name, b.perfume.name);
+    }
   }
 }
 
@@ -147,6 +215,14 @@ function matchesCriteria(
   }
 
   if (criteria.occasion !== 'todas' && !perfume.occasions.includes(criteria.occasion)) {
+    return false;
+  }
+
+  if (
+    criteria.priceRange &&
+    criteria.priceRange !== 'todos' &&
+    !matchesPriceRangeFilter(perfume, criteria.priceRange)
+  ) {
     return false;
   }
 

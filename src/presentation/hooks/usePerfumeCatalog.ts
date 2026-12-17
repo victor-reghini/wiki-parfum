@@ -1,4 +1,5 @@
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import type { CatalogSortOption } from '../../application/useCases/RankPerfumesUseCase';
 import type {
   AccordName,
   AccordWeight,
@@ -7,32 +8,21 @@ import type {
   PerfumeCategory,
   PerfumeOrigin,
 } from '../../domain/entities/Perfume';
-import type { CatalogSnapshotMeta } from '../../domain/repositories/PerfumeRepository';
 import {
   DEFAULT_CATALOG_FILTER_SNAPSHOT,
+  hasActiveCatalogFilters,
+  hasNonDefaultCatalogSort,
   type CatalogFilterSnapshot,
 } from '../../domain/repositories/CatalogFilterStorage';
+import type { CatalogSnapshotMeta } from '../../domain/repositories/PerfumeRepository';
 import type { AccordFilter } from '../../domain/services/CompatibilityScorer';
 import { extractCatalogNotes, normalizeNoteText } from '../../domain/services/noteFilterUtils';
+import type { PriceRangeFilter } from '../../domain/services/perfumePriceUtils';
 import type { AppDependencies } from '../../infrastructure/di/container';
 
 export type AsyncStatus = 'loading' | 'ready' | 'error';
 
 const PT_BR_COLLATOR = new Intl.Collator('pt-BR');
-
-function snapshotHasActiveFilters(snapshot: CatalogFilterSnapshot): boolean {
-  return (
-    snapshot.searchQuery.trim().length > 0 ||
-    snapshot.categoryFilter !== 'todos' ||
-    snapshot.originFilter !== 'todas' ||
-    snapshot.brandFilter !== 'todas' ||
-    snapshot.lineFilter !== 'todas' ||
-    snapshot.concentrationFilter !== 'todas' ||
-    snapshot.occasionFilter !== 'todas' ||
-    snapshot.accordFilters.length > 0 ||
-    snapshot.noteFilters.length > 0
-  );
-}
 
 export function usePerfumeCatalog(dependencies: AppDependencies) {
   const [perfumes, setPerfumes] = useState<readonly Perfume[]>([]);
@@ -63,6 +53,10 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
   const [occasionFilter, setOccasionFilter] = useState<'todas' | string>(
     initialSnapshot.occasionFilter,
   );
+  const [priceRangeFilter, setPriceRangeFilter] = useState<PriceRangeFilter>(
+    initialSnapshot.priceRangeFilter,
+  );
+  const [sortBy, setSortBy] = useState<CatalogSortOption>(initialSnapshot.sortBy);
   const [accordFilters, setAccordFilters] = useState<readonly AccordFilter[]>(
     initialSnapshot.accordFilters,
   );
@@ -70,6 +64,12 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
   const [basedOnPerfumeLabel, setBasedOnPerfumeLabel] = useState<string | null>(
     initialSnapshot.basedOnPerfumeLabel,
   );
+
+  useEffect(() => {
+    if (accordFilters.length === 0 && sortBy === 'afinidade') {
+      setSortBy('nome-asc');
+    }
+  }, [accordFilters.length, sortBy]);
 
   useEffect(() => {
     dependencies.catalogFilterStorage.save({
@@ -80,6 +80,8 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       lineFilter,
       concentrationFilter,
       occasionFilter,
+      priceRangeFilter,
+      sortBy,
       accordFilters,
       noteFilters,
       basedOnPerfumeLabel,
@@ -93,6 +95,8 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     lineFilter,
     concentrationFilter,
     occasionFilter,
+    priceRangeFilter,
+    sortBy,
     accordFilters,
     noteFilters,
     basedOnPerfumeLabel,
@@ -148,7 +152,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       setPerfumes(initial.perfumes);
       setCatalogMeta(initial.meta);
       setStatus('ready');
-      if (!initial.meta.isComplete && snapshotHasActiveFilters(initialSnapshot)) {
+      if (!initial.meta.isComplete && hasActiveCatalogFilters(initialSnapshot)) {
         void ensureFullCatalog();
       }
     } catch {
@@ -176,6 +180,8 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dependencies.getCatalog]);
 
+  const hasNonDefaultSort = hasNonDefaultCatalogSort({ sortBy, accordFilters });
+
   const hasAnyActiveFilter =
     searchQuery.trim().length > 0 ||
     categoryFilter !== 'todos' ||
@@ -184,8 +190,10 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     lineFilter !== 'todas' ||
     concentrationFilter !== 'todas' ||
     occasionFilter !== 'todas' ||
+    priceRangeFilter !== 'todos' ||
     accordFilters.length > 0 ||
-    noteFilters.length > 0;
+    noteFilters.length > 0 ||
+    hasNonDefaultSort;
 
   useEffect(() => {
     if (status === 'ready' && catalogMeta && !catalogMeta.isComplete && hasAnyActiveFilter) {
@@ -207,6 +215,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       setOriginFilter('todas');
       setConcentrationFilter('todas');
       setOccasionFilter('todas');
+      setPriceRangeFilter('todos');
       setNoteFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.noteFilters);
       setBasedOnPerfumeLabel(null);
       if (catalogMeta && !catalogMeta.isComplete) {
@@ -262,8 +271,10 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
         line: lineFilter,
         concentrationType: concentrationFilter,
         occasion: occasionFilter,
+        priceRange: priceRangeFilter,
         accordFilters: deferredAccordFilters,
         noteFilters,
+        sortBy,
       }),
     [
       dependencies.rankPerfumes,
@@ -275,8 +286,10 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       lineFilter,
       concentrationFilter,
       occasionFilter,
+      priceRangeFilter,
       deferredAccordFilters,
       noteFilters,
+      sortBy,
     ],
   );
 
@@ -292,6 +305,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
       if (prev.some((filter) => filter.name === name)) return prev;
       return [...prev, { name, intensity: 70 }];
     });
+    setSortBy('afinidade');
     setBasedOnPerfumeLabel(null);
   }, []);
 
@@ -332,6 +346,8 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     setLineFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.lineFilter);
     setConcentrationFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.concentrationFilter);
     setOccasionFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.occasionFilter);
+    setPriceRangeFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.priceRangeFilter);
+    setSortBy(DEFAULT_CATALOG_FILTER_SNAPSHOT.sortBy);
     setSearchQuery(DEFAULT_CATALOG_FILTER_SNAPSHOT.searchQuery);
     setBasedOnPerfumeLabel(DEFAULT_CATALOG_FILTER_SNAPSHOT.basedOnPerfumeLabel);
     dependencies.catalogFilterStorage.clear();
@@ -344,6 +360,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
         intensity: accord.pct,
       })),
     );
+    setSortBy('afinidade');
     setBasedOnPerfumeLabel(label);
     setCategoryFilter('todos');
     setOriginFilter('todas');
@@ -351,6 +368,7 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     setLineFilter('todas');
     setConcentrationFilter('todas');
     setOccasionFilter('todas');
+    setPriceRangeFilter('todos');
     setNoteFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.noteFilters);
     setSearchQuery('');
   }, []);
@@ -393,6 +411,11 @@ export function usePerfumeCatalog(dependencies: AppDependencies) {
     setConcentrationFilter,
     occasionFilter,
     setOccasionFilter,
+    priceRangeFilter,
+    setPriceRangeFilter,
+    sortBy,
+    setSortBy,
+    hasNonDefaultSort,
     accordFilters,
     noteFilters,
     basedOnPerfumeLabel,

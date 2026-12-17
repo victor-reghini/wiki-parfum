@@ -39,6 +39,8 @@ describe('LocalCatalogFilterStorage', () => {
         lineFilter: 'Sauvage',
         concentrationFilter: 'EDP',
         occasionFilter: 'Noite',
+        priceRangeFilter: 'R$ 151 a R$ 300',
+        sortBy: 'preco-asc',
         accordFilters: [
           { name: 'cítrico', intensity: 140 },
           { name: 'cítrico', intensity: 50 },
@@ -59,6 +61,8 @@ describe('LocalCatalogFilterStorage', () => {
       lineFilter: 'todas',
       concentrationFilter: 'EDP',
       occasionFilter: 'Noite',
+      priceRangeFilter: 'R$ 151 a R$ 300',
+      sortBy: 'preco-asc',
       accordFilters: [
         { name: 'cítrico', intensity: 100 },
         { name: 'amadeirado', intensity: 10 },
@@ -66,6 +70,14 @@ describe('LocalCatalogFilterStorage', () => {
       noteFilters: ['Bergamota', 'Baunilha'],
       basedOnPerfumeLabel: 'Dior Sauvage',
     });
+
+    const invalidPriceAndSort = {
+      ...DEFAULT_CATALOG_FILTER_SNAPSHOT,
+      priceRangeFilter: 'Faixa inventada',
+      sortBy: 'afinidade',
+    };
+    window.localStorage.setItem(CATALOG_FILTER_STORAGE_KEY, JSON.stringify(invalidPriceAndSort));
+    expect(storage.load()).toBeNull();
 
     const customSnapshot = {
       ...DEFAULT_CATALOG_FILTER_SNAPSHOT,

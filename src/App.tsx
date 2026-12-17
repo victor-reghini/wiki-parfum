@@ -356,6 +356,9 @@ export function App() {
           availableLines={catalog.availableLines}
           concentrationFilter={catalog.concentrationFilter}
           occasionFilter={catalog.occasionFilter}
+          priceRangeFilter={catalog.priceRangeFilter}
+          sortBy={catalog.sortBy}
+          hasNonDefaultSort={catalog.hasNonDefaultSort}
           basedOnPerfumeLabel={catalog.basedOnPerfumeLabel}
           comparisonIds={comparison.comparisonIds}
           onUpdateAccordIntensity={catalog.updateAccordIntensity}
@@ -372,6 +375,8 @@ export function App() {
           onLineChange={catalog.setLineFilter}
           onConcentrationChange={catalog.setConcentrationFilter}
           onOccasionChange={catalog.setOccasionFilter}
+          onPriceRangeChange={catalog.setPriceRangeFilter}
+          onSortChange={catalog.setSortBy}
           onClearBasedOnLabel={catalog.clearBasedOnLabel}
           onOpenDetail={openPerfumeDetail}
           onToggleCompare={handleToggleCompare}

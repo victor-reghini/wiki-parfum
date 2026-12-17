@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,7 +8,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
 
   <script>
     tailwind.config = {
@@ -44,9 +47,11 @@
       width: 6px;
       height: 6px;
     }
+
     ::-webkit-scrollbar-track {
       background: transparent;
     }
+
     ::-webkit-scrollbar-thumb {
       background: #D6D1C7;
       border-radius: 9999px;
@@ -83,6 +88,7 @@
       -webkit-appearance: none;
       background: transparent;
     }
+
     input[type='range']::-webkit-slider-thumb {
       -webkit-appearance: none;
       height: 20px;
@@ -95,9 +101,11 @@
       margin-top: -7px;
       transition: transform 0.15s ease;
     }
+
     input[type='range']::-webkit-slider-thumb:hover {
       transform: scale(1.12);
     }
+
     input[type='range']::-webkit-slider-runnable-track {
       width: 100%;
       height: 6px;
@@ -112,6 +120,7 @@
       border-radius: 999px;
       background: transparent;
     }
+
     input[type='range'].accord-slider::-webkit-slider-thumb {
       margin-top: -5px;
       height: 20px;
@@ -123,12 +132,21 @@
     .fade-in {
       animation: fadeIn 0.3s ease-out forwards;
     }
+
     @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
   </style>
 </head>
+
 <body class="min-h-screen flex flex-col">
 
   <!-- ===================================================================== -->
@@ -138,7 +156,8 @@
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
       <!-- Identificação do Protótipo -->
       <div class="flex items-center gap-2.5">
-        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gold/20 text-gold text-xs font-semibold">✦</span>
+        <span
+          class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gold/20 text-gold text-xs font-semibold">✦</span>
         <span class="text-xs font-medium tracking-wide text-stone-200">
           PROTOTYPE SPEC <span class="text-stone-400 mx-1">•</span> <strong class="text-white">Atelier Olfativo</strong>
         </span>
@@ -146,14 +165,16 @@
 
       <!-- Alternador de Tela (Desktop vs Mobile 390px) -->
       <div class="flex items-center bg-white/10 p-1 rounded-xl border border-white/10">
-        <button id="btn-view-desktop" onclick="setViewport('desktop')" class="flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium transition bg-white text-charcoal shadow-sm">
+        <button id="btn-view-desktop" onclick="setViewport('desktop')"
+          class="flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium transition bg-white text-charcoal shadow-sm">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <rect x="2" y="3" width="20" height="14" rx="2" />
             <path d="M8 21h8M12 17v4" />
           </svg>
           Desktop (100%)
         </button>
-        <button id="btn-view-mobile" onclick="setViewport('mobile')" class="flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium transition text-stone-300 hover:text-white">
+        <button id="btn-view-mobile" onclick="setViewport('mobile')"
+          class="flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium transition text-stone-300 hover:text-white">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <rect x="6" y="2" width="12" height="20" rx="2.5" />
             <path d="M12 18h.01" />
@@ -165,9 +186,12 @@
       <!-- Atalhos de Navegação Rápida entre Telas -->
       <div class="hidden md:flex items-center gap-1.5 text-xs">
         <span class="text-stone-400 mr-1">Telas:</span>
-        <button onclick="navigateTo('catalog')" class="px-2.5 py-1 rounded-md hover:bg-white/10 text-stone-200 transition">1. Catálogo</button>
-        <button onclick="openPerfumeDetail('le-beau-narcisse')" class="px-2.5 py-1 rounded-md hover:bg-white/10 text-stone-200 transition">2. Ficha Técnica</button>
-        <button onclick="navigateTo('guide')" class="px-2.5 py-1 rounded-md hover:bg-white/10 text-stone-200 transition">3. Guia Educacional</button>
+        <button onclick="navigateTo('catalog')"
+          class="px-2.5 py-1 rounded-md hover:bg-white/10 text-stone-200 transition">1. Catálogo</button>
+        <button onclick="openPerfumeDetail('le-beau-narcisse')"
+          class="px-2.5 py-1 rounded-md hover:bg-white/10 text-stone-200 transition">2. Ficha Técnica</button>
+        <button onclick="navigateTo('guide')"
+          class="px-2.5 py-1 rounded-md hover:bg-white/10 text-stone-200 transition">3. Guia Educacional</button>
       </div>
     </div>
   </div>
@@ -178,12 +202,15 @@
   <div id="viewport-shell" class="desktop-frame flex flex-col justify-between">
 
     <!-- Notch decorativo visível apenas no modo Mobile -->
-    <div id="mobile-notch" class="hidden sticky top-0 z-40 bg-alabaster/95 backdrop-blur-md pt-2 pb-1 px-6 flex items-center justify-between text-[11px] font-semibold text-charcoal border-b border-hairline/60">
+    <div id="mobile-notch"
+      class="hidden sticky top-0 z-40 bg-alabaster/95 backdrop-blur-md pt-2 pb-1 px-6 flex items-center justify-between text-[11px] font-semibold text-charcoal border-b border-hairline/60">
       <span>09:41</span>
       <div class="w-24 h-4 bg-charcoal rounded-full"></div>
       <div class="flex items-center gap-1">
         <span>5G</span>
-        <div class="w-4 h-2.5 border border-charcoal rounded-[3px] p-[1px]"><div class="w-full h-full bg-charcoal rounded-[1px]"></div></div>
+        <div class="w-4 h-2.5 border border-charcoal rounded-[3px] p-[1px]">
+          <div class="w-full h-full bg-charcoal rounded-[1px]"></div>
+        </div>
       </div>
     </div>
 
@@ -194,32 +221,39 @@
       <div id="header-inner" class="max-w-6xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between">
         <!-- Marca -->
         <button onclick="navigateTo('catalog')" class="flex items-center gap-2.5 text-left group">
-          <div class="w-8 h-8 rounded-full bg-sand border border-hairline flex items-center justify-center text-sage group-hover:border-gold transition">
+          <div
+            class="w-8 h-8 rounded-full bg-sand border border-hairline flex items-center justify-center text-sage group-hover:border-gold transition">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-              <path d="M9 3h6v3H9zM10 6h4v2.5c2.5.8 4 3 4 5.8V19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-4.7c0-2.8 1.5-5 4-5.8V6z" />
+              <path
+                d="M9 3h6v3H9zM10 6h4v2.5c2.5.8 4 3 4 5.8V19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-4.7c0-2.8 1.5-5 4-5.8V6z" />
             </svg>
           </div>
           <div>
-            <span class="font-serif text-xl font-semibold tracking-tight text-charcoal block leading-none">Atelier Olfativo</span>
+            <span class="font-serif text-xl font-semibold tracking-tight text-charcoal block leading-none">Atelier
+              Olfativo</span>
             <span class="text-[10px] uppercase tracking-[0.18em] text-slate block mt-0.5">Arquivo & Curadoria</span>
           </div>
         </button>
 
         <!-- Navegação Desktop -->
         <nav id="desktop-nav" class="flex items-center gap-7 text-sm font-medium">
-          <button onclick="navigateTo('catalog')" id="nav-catalog" class="text-charcoal border-b-2 border-sage py-5 transition">
+          <button onclick="navigateTo('catalog')" id="nav-catalog"
+            class="text-charcoal border-b-2 border-sage py-5 transition">
             Catálogo
           </button>
-          <button onclick="openPerfumeDetail(state.selectedPerfumeId)" id="nav-detail" class="text-slate hover:text-charcoal border-b-2 border-transparent py-5 transition">
+          <button onclick="openPerfumeDetail(state.selectedPerfumeId)" id="nav-detail"
+            class="text-slate hover:text-charcoal border-b-2 border-transparent py-5 transition">
             Ficha Olfativa
           </button>
-          <button onclick="navigateTo('guide')" id="nav-guide" class="text-slate hover:text-charcoal border-b-2 border-transparent py-5 transition">
+          <button onclick="navigateTo('guide')" id="nav-guide"
+            class="text-slate hover:text-charcoal border-b-2 border-transparent py-5 transition">
             Guia da Perfumaria
           </button>
         </nav>
 
         <!-- Ação sutil -->
-        <button onclick="navigateTo('guide')" id="header-cta" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sand hover:bg-hairline/70 text-charcoal text-xs font-medium border border-hairline transition">
+        <button onclick="navigateTo('guide')" id="header-cta"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sand hover:bg-hairline/70 text-charcoal text-xs font-medium border border-hairline transition">
           <span>Aprender Notas</span>
           <span class="text-gold">→</span>
         </button>
@@ -236,8 +270,10 @@
     <!-- =================================================================== -->
     <!-- BARRA DE NAVEGAÇÃO INFERIOR (ATIVA AUTOMATICAMENTE NO MODO MOBILE)  -->
     <!-- =================================================================== -->
-    <nav id="mobile-bottom-nav" class="hidden sticky bottom-0 z-40 bg-white/95 backdrop-blur-md border-t border-hairline px-4 py-2 flex items-center justify-around">
-      <button onclick="navigateTo('catalog')" id="mnav-catalog" class="flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-sage font-semibold">
+    <nav id="mobile-bottom-nav"
+      class="hidden sticky bottom-0 z-40 bg-white/95 backdrop-blur-md border-t border-hairline px-4 py-2 flex items-center justify-around">
+      <button onclick="navigateTo('catalog')" id="mnav-catalog"
+        class="flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-sage font-semibold">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
           <rect x="3" y="3" width="7" height="7" rx="1.5" />
           <rect x="14" y="3" width="7" height="7" rx="1.5" />
@@ -247,24 +283,29 @@
         <span class="text-[11px]">Catálogo</span>
       </button>
 
-      <button onclick="openPerfumeDetail(state.selectedPerfumeId)" id="mnav-detail" class="flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-slate">
+      <button onclick="openPerfumeDetail(state.selectedPerfumeId)" id="mnav-detail"
+        class="flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-slate">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
           <path d="M9 3h6v3H9zM10 6h4v2.5c2.5.8 4 3 4 5.8V19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-4.7c0-2.8 1.5-5 4-5.8V6z" />
         </svg>
         <span class="text-[11px]">Ficha</span>
       </button>
 
-      <button onclick="navigateTo('guide')" id="mnav-guide" class="flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-slate">
+      <button onclick="navigateTo('guide')" id="mnav-guide"
+        class="flex flex-col items-center gap-1 py-1 px-3 rounded-xl text-slate">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-          <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          <path
+            d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
         </svg>
         <span class="text-[11px]">Guia</span>
       </button>
     </nav>
 
     <!-- Toast Notification Sutil (Substitui alert) -->
-    <div id="toast-box" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-300">
-      <div class="bg-charcoal text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2">
+    <div id="toast-box"
+      class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-300">
+      <div
+        class="bg-charcoal text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2">
         <span class="text-gold">✦</span>
         <span id="toast-message">Ação concluída</span>
       </div>
@@ -277,21 +318,21 @@
   <script>
     // Paleta dessaturada e suave para barras de acordes (identidade limpa, sem poluição visual)
     const ACCORD_PALETTE = {
-      'baunilha':       { bg: '#F7F1D5', fill: '#E8DC9E', text: '#5C5329' },
-      'almiscarado':    { bg: '#ECE4F0', fill: '#D5C3DE', text: '#52415C' },
-      'doce':           { bg: '#F6DFDE', fill: '#E8B8B5', text: '#6E3634' },
-      'cítrico':        { bg: '#F5F4CE', fill: '#E4E29B', text: '#575625' },
-      'atalcado':       { bg: '#EFE6DC', fill: '#DECBB6', text: '#594A3A' },
-      'floral branco':  { bg: '#EDF2F7', fill: '#CBD8E6', text: '#3B4A59' },
-      'aromático':      { bg: '#DCEBE6', fill: '#B3D6CA', text: '#2E5247' },
-      'coco':           { bg: '#F2ECE1', fill: '#DFD2BC', text: '#594E3B' },
-      'âmbar':          { bg: '#EED9C4', fill: '#DBB691', text: '#634324' },
-      'aquático':       { bg: '#DCEEF5', fill: '#B1D9E8', text: '#2B505E' },
-      'fresco':         { bg: '#E3F2F1', fill: '#B8DEDB', text: '#2E524F' },
-      'frutado':        { bg: '#F7E1D7', fill: '#E8BFA9', text: '#693D29' },
-      'amadeirado':     { bg: '#E5DDD3', fill: '#C9B9A6', text: '#4D4031' },
-      'especiado':      { bg: '#F2DFD3', fill: '#DFB9A2', text: '#633E26' },
-      'lavanda':        { bg: '#E5E2F2', fill: '#C7C1E3', text: '#423C61' },
+      'baunilha': { bg: '#F7F1D5', fill: '#E8DC9E', text: '#5C5329' },
+      'almiscarado': { bg: '#ECE4F0', fill: '#D5C3DE', text: '#52415C' },
+      'doce': { bg: '#F6DFDE', fill: '#E8B8B5', text: '#6E3634' },
+      'cítrico': { bg: '#F5F4CE', fill: '#E4E29B', text: '#575625' },
+      'atalcado': { bg: '#EFE6DC', fill: '#DECBB6', text: '#594A3A' },
+      'floral branco': { bg: '#EDF2F7', fill: '#CBD8E6', text: '#3B4A59' },
+      'aromático': { bg: '#DCEBE6', fill: '#B3D6CA', text: '#2E5247' },
+      'coco': { bg: '#F2ECE1', fill: '#DFD2BC', text: '#594E3B' },
+      'âmbar': { bg: '#EED9C4', fill: '#DBB691', text: '#634324' },
+      'aquático': { bg: '#DCEEF5', fill: '#B1D9E8', text: '#2B505E' },
+      'fresco': { bg: '#E3F2F1', fill: '#B8DEDB', text: '#2E524F' },
+      'frutado': { bg: '#F7E1D7', fill: '#E8BFA9', text: '#693D29' },
+      'amadeirado': { bg: '#E5DDD3', fill: '#C9B9A6', text: '#4D4031' },
+      'especiado': { bg: '#F2DFD3', fill: '#DFB9A2', text: '#633E26' },
+      'lavanda': { bg: '#E5E2F2', fill: '#C7C1E3', text: '#423C61' },
     };
 
     const ALL_ACCORD_NAMES = Object.keys(ACCORD_PALETTE);
@@ -1169,11 +1210,10 @@
                 <h2 class="text-xs font-bold uppercase tracking-[0.14em] text-charcoal">
                   Buscar por Acordes & Intensidade
                 </h2>
-                ${
-                  hasActiveSliders
-                    ? `<span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-sand text-charcoal">${state.accordFilters.length} ativos</span>`
-                    : ''
-                }
+                ${hasActiveSliders
+          ? `<span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-sand text-charcoal">${state.accordFilters.length} ativos</span>`
+          : ''
+        }
               </div>
 
               <div class="flex items-center gap-2">
@@ -1186,21 +1226,19 @@
                     <span>+ Adicionar nota</span>
                   </button>
 
-                  ${
-                    state.showAddAccordMenu
-                      ? `
+                  ${state.showAddAccordMenu
+          ? `
                       <div class="absolute right-0 mt-2 w-60 bg-white rounded-2xl border border-hairline shadow-xl p-3 z-30">
                         <div class="flex items-center justify-between pb-2 mb-2 border-b border-hairline">
                           <span class="text-[11px] font-semibold text-slate">Escolha uma nota/acorde:</span>
                           <button onclick="state.showAddAccordMenu = false; render();" class="text-xs text-slate hover:text-charcoal">✕</button>
                         </div>
                         <div class="flex flex-wrap gap-1.5 max-h-48 overflow-y-auto">
-                          ${
-                            availableToAdd.length > 0
-                              ? availableToAdd
-                                  .map((name) => {
-                                    const pal = ACCORD_PALETTE[name];
-                                    return `
+                          ${availableToAdd.length > 0
+            ? availableToAdd
+              .map((name) => {
+                const pal = ACCORD_PALETTE[name];
+                return `
                                       <button
                                         onclick="addAccordFilter('${name}')"
                                         style="background-color:${pal.bg}; color:${pal.text};"
@@ -1209,20 +1247,19 @@
                                         + ${name}
                                       </button>
                                     `;
-                                  })
-                                  .join('')
-                              : '<span class="text-xs text-slate">Todas as notas já foram adicionadas.</span>'
-                          }
+              })
+              .join('')
+            : '<span class="text-xs text-slate">Todas as notas já foram adicionadas.</span>'
+          }
                         </div>
                       </div>
                     `
-                      : ''
-                  }
+          : ''
+        }
                 </div>
 
-                ${
-                  hasActiveSliders
-                    ? `
+                ${hasActiveSliders
+          ? `
                     <button
                       onclick="clearAccordFilters()"
                       class="px-3 py-1.5 rounded-xl bg-alabaster hover:bg-sand text-slate hover:text-charcoal border border-hairline text-xs font-medium transition"
@@ -1230,12 +1267,11 @@
                       Limpar
                     </button>
                   `
-                    : ''
-                }
+          : ''
+        }
 
-                ${
-                  isMobile
-                    ? `
+                ${isMobile
+          ? `
                     <button
                       onclick="state.mobileFiltersExpanded = !state.mobileFiltersExpanded; render();"
                       class="px-2.5 py-1.5 rounded-xl bg-alabaster border border-hairline text-xs text-charcoal"
@@ -1243,15 +1279,14 @@
                       ${state.mobileFiltersExpanded ? 'Recolher' : 'Expandir'}
                     </button>
                   `
-                    : ''
-                }
+          : ''
+        }
               </div>
             </div>
 
             <!-- Banner "Baseado em [Perfume]" quando acionado pela ficha -->
-            ${
-              state.basedOnPerfumeName
-                ? `
+            ${state.basedOnPerfumeName
+          ? `
                 <div class="flex items-center justify-between gap-3 bg-alabaster border border-gold/40 rounded-2xl px-4 py-2.5">
                   <div class="text-xs">
                     <span class="text-slate">Perfil carregado de:</span>
@@ -1260,20 +1295,18 @@
                   <button onclick="state.basedOnPerfumeName = null; render();" class="text-xs text-slate hover:text-charcoal">✕</button>
                 </div>
               `
-                : ''
-            }
+          : ''
+        }
 
             <!-- Grid de Slide Inputs (Controles Deslizantes de Intensidade) -->
-            ${
-              !isMobile || state.mobileFiltersExpanded
-                ? `
+            ${!isMobile || state.mobileFiltersExpanded
+          ? `
                 <div class="grid ${isMobile ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-2'} gap-3">
-                  ${
-                    state.accordFilters.length > 0
-                      ? state.accordFilters
-                          .map((filter) => {
-                            const pal = ACCORD_PALETTE[filter.name] || { bg: '#F3F0EA', fill: '#D6CFC2', text: '#1F2421' };
-                            return `
+                  ${state.accordFilters.length > 0
+            ? state.accordFilters
+              .map((filter) => {
+                const pal = ACCORD_PALETTE[filter.name] || { bg: '#F3F0EA', fill: '#D6CFC2', text: '#1F2421' };
+                return `
                               <div class="flex items-center gap-3 bg-alabaster rounded-2xl px-3.5 py-2.5 border border-hairline/90">
                                 <!-- Badge do Acorde -->
                                 <span
@@ -1318,14 +1351,14 @@
                                 </button>
                               </div>
                             `;
-                          })
-                          .join('')
-                      : `
+              })
+              .join('')
+            : `
                         <div class="col-span-full text-center py-6 bg-alabaster rounded-2xl border border-dashed border-hairline">
                           <p class="text-xs text-slate">Nenhuma nota selecionada nos sliders. Adicione uma nota acima para ranquear por compatibilidade.</p>
                         </div>
                       `
-                  }
+          }
                 </div>
 
                 <!-- Filtros Secundários: Busca Textual + Categoria (Original / Similar / Inspirado) -->
@@ -1346,27 +1379,26 @@
 
                   <div class="flex items-center gap-1.5 overflow-x-auto">
                     ${['todos', 'Original', 'Similar', 'Inspirado']
-                      .map((cat) => {
-                        const active = state.categoryFilter === cat;
-                        return `
+            .map((cat) => {
+              const active = state.categoryFilter === cat;
+              return `
                           <button
                             onclick="state.categoryFilter = '${cat}'; render();"
-                            class="px-3 py-1.5 rounded-xl text-xs font-medium capitalize shrink-0 transition border ${
-                              active
-                                ? 'bg-charcoal text-white border-charcoal'
-                                : 'bg-alabaster text-slate border-hairline hover:text-charcoal'
-                            }"
+                            class="px-3 py-1.5 rounded-xl text-xs font-medium capitalize shrink-0 transition border ${active
+                  ? 'bg-charcoal text-white border-charcoal'
+                  : 'bg-alabaster text-slate border-hairline hover:text-charcoal'
+                }"
                           >
                             ${cat === 'todos' ? 'Todos' : cat + 's'}
                           </button>
                         `;
-                      })
-                      .join('')}
+            })
+            .join('')}
                   </div>
                 </div>
               `
-                : ''
-            }
+          : ''
+        }
           </section>
 
           <!-- =============================================================== -->
@@ -1375,50 +1407,47 @@
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h2 class="font-serif text-2xl font-semibold text-charcoal">
-                ${hasActiveSliders ? 'Ranking de Compatibilidade Olfativa' : 'Catálogo Curado'}
+                ${hasActiveSliders ? 'Ranking de Compatibilidade Olfativa' : 'Catálogo'}
               </h2>
               <p class="text-xs text-slate">
-                ${
-                  hasActiveSliders
-                    ? `Ordenado da maior para a menor afinidade com seus ${state.accordFilters.length} controles deslizantes`
-                    : `${rankedPerfumes.length} fragrâncias disponíveis`
-                }
+                ${hasActiveSliders
+          ? `Ordenado da maior para a menor afinidade com seus ${state.accordFilters.length} controles deslizantes`
+          : `${rankedPerfumes.length} fragrâncias disponíveis`
+        }
               </p>
             </div>
-            ${
-              hasActiveSliders
-                ? `<span class="text-[11px] text-sage font-medium bg-sage/10 px-3 py-1 rounded-full">↓ Maior compatibilidade no topo</span>`
-                : ''
-            }
+            ${hasActiveSliders
+          ? `<span class="text-[11px] text-sage font-medium bg-sage/10 px-3 py-1 rounded-full">↓ Maior compatibilidade no topo</span>`
+          : ''
+        }
           </div>
 
           <!-- Grid de Cards Ordenados -->
           <div class="grid ${isMobile ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-2'} gap-5">
             ${rankedPerfumes
-              .map(({ perfume: p, compatibility }, index) => {
-                const topAccords = p.accords.slice(0, 4);
-                const score = compatibility.score;
+          .map(({ perfume: p, compatibility }, index) => {
+            const topAccords = p.accords.slice(0, 4);
+            const score = compatibility.score;
 
-                // Cor sutil do badge de compatibilidade conforme o score
-                let badgeClasses = 'bg-sage/15 text-sage border-sage/30';
-                let barColor = '#5E716A';
-                if (score < 60) {
-                  badgeClasses = 'bg-sand text-slate border-hairline';
-                  barColor = '#A8A298';
-                } else if (score < 82) {
-                  badgeClasses = 'bg-gold/15 text-charcoal border-gold/40';
-                  barColor = '#B89B72';
-                }
+            // Cor sutil do badge de compatibilidade conforme o score
+            let badgeClasses = 'bg-sage/15 text-sage border-sage/30';
+            let barColor = '#5E716A';
+            if (score < 60) {
+              badgeClasses = 'bg-sand text-slate border-hairline';
+              barColor = '#A8A298';
+            } else if (score < 82) {
+              badgeClasses = 'bg-gold/15 text-charcoal border-gold/40';
+              barColor = '#B89B72';
+            }
 
-                return `
+            return `
                   <article
                     onclick="openPerfumeDetail('${p.id}')"
                     class="group cursor-pointer bg-white rounded-3xl border border-hairline hover:border-gold/70 p-6 transition-all duration-300 hover:shadow-[0_12px_30px_rgba(31,36,33,0.06)] flex flex-col justify-between relative"
                   >
                     <!-- Faixa Superior: Posição no Ranking + Badge de Compatibilidade -->
-                    ${
-                      hasActiveSliders
-                        ? `
+                    ${hasActiveSliders
+                ? `
                         <div class="flex items-center justify-between gap-3 pb-4 mb-4 border-b border-hairline/80">
                           <div class="flex items-center gap-2">
                             <span class="w-6 h-6 rounded-full bg-alabaster border border-hairline text-[11px] font-bold text-charcoal flex items-center justify-center">
@@ -1437,8 +1466,8 @@
                           </div>
                         </div>
                       `
-                        : ''
-                    }
+                : ''
+              }
 
                     <div class="flex items-start gap-5">
                       <!-- Frasco Minimalista -->
@@ -1482,10 +1511,10 @@
                     <div class="mt-5 pt-4 border-t border-hairline flex items-center justify-between gap-2">
                       <div class="flex flex-wrap gap-1.5">
                         ${topAccords
-                          .map((a) => {
-                            const pal = ACCORD_PALETTE[a.name] || { bg: '#F3F0EA', text: '#1F2421' };
-                            const isFiltered = state.accordFilters.some((f) => f.name === a.name);
-                            return `
+                .map((a) => {
+                  const pal = ACCORD_PALETTE[a.name] || { bg: '#F3F0EA', text: '#1F2421' };
+                  const isFiltered = state.accordFilters.some((f) => f.name === a.name);
+                  return `
                               <span
                                 style="background-color:${pal.bg}; color:${pal.text};"
                                 class="text-[11px] font-medium px-2.5 py-0.5 rounded-full capitalize ${isFiltered ? 'ring-1 ring-charcoal/40 font-semibold' : ''}"
@@ -1493,8 +1522,8 @@
                                 ${a.name} · ${a.pct}%
                               </span>
                             `;
-                          })
-                          .join('')}
+                })
+                .join('')}
                       </div>
                       <span class="text-xs font-medium text-sage group-hover:translate-x-0.5 transition shrink-0">
                         Ficha →
@@ -1502,8 +1531,8 @@
                     </div>
                   </article>
                 `;
-              })
-              .join('')}
+          })
+          .join('')}
           </div>
         </div>
       `;
@@ -1525,14 +1554,14 @@
             </button>
             <div class="flex items-center gap-1.5">
               ${PERFUMES.map(
-                (item) => `
+        (item) => `
                   <button
                     onclick="openPerfumeDetail('${item.id}')"
                     class="w-2.5 h-2.5 rounded-full transition ${item.id === p.id ? 'bg-sage scale-125' : 'bg-hairline hover:bg-slate/40'}"
                     title="${item.name}"
                   ></button>
                 `
-              ).join('')}
+      ).join('')}
             </div>
           </div>
 
@@ -1599,9 +1628,9 @@
                   </div>
                   <div class="space-y-1.5">
                     ${p.accords
-                      .map((acc) => {
-                        const pal = ACCORD_PALETTE[acc.name] || { bg: '#EFECE6', text: '#1F2421' };
-                        return `
+          .map((acc) => {
+            const pal = ACCORD_PALETTE[acc.name] || { bg: '#EFECE6', text: '#1F2421' };
+            return `
                           <div class="w-full bg-alabaster rounded-lg overflow-hidden h-7 flex items-center">
                             <div
                               style="width:${acc.pct}%; background-color:${pal.bg}; color:${pal.text};"
@@ -1612,8 +1641,8 @@
                             </div>
                           </div>
                         `;
-                      })
-                      .join('')}
+          })
+          .join('')}
                   </div>
                 </div>
               </div>
@@ -1677,15 +1706,15 @@
               <!-- Barras de Estações e Período -->
               <div class="grid grid-cols-2 gap-3">
                 ${[
-                  { label: 'Primavera', val: p.climateStats.primavera, icon: '🌿' },
-                  { label: 'Verão', val: p.climateStats.verao, icon: '☀️' },
-                  { label: 'Outono', val: p.climateStats.outono, icon: '🍂' },
-                  { label: 'Inverno', val: p.climateStats.inverno, icon: '❄️' },
-                  { label: 'Uso Diurno', val: p.climateStats.dia, icon: '🌤️' },
-                  { label: 'Uso Noturno', val: p.climateStats.noite, icon: '🌙' },
-                ]
-                  .map(
-                    (st) => `
+          { label: 'Primavera', val: p.climateStats.primavera, icon: '🌿' },
+          { label: 'Verão', val: p.climateStats.verao, icon: '☀️' },
+          { label: 'Outono', val: p.climateStats.outono, icon: '🍂' },
+          { label: 'Inverno', val: p.climateStats.inverno, icon: '❄️' },
+          { label: 'Uso Diurno', val: p.climateStats.dia, icon: '🌤️' },
+          { label: 'Uso Noturno', val: p.climateStats.noite, icon: '🌙' },
+        ]
+          .map(
+            (st) => `
                     <div class="bg-alabaster rounded-2xl p-3.5 border border-hairline/80">
                       <div class="flex items-center justify-between text-xs mb-2">
                         <span class="font-medium text-charcoal">${st.icon} ${st.label}</span>
@@ -1696,8 +1725,8 @@
                       </div>
                     </div>
                   `
-                  )
-                  .join('')}
+          )
+          .join('')}
               </div>
 
               <!-- Tags de Ocasiões Recomendadas -->
@@ -1753,8 +1782,8 @@
                     </span>
                   </div>
                   ${p.buyingOptions.similares
-                    .map(
-                      (sim) => `
+          .map(
+            (sim) => `
                       <div class="bg-white rounded-xl p-3.5 border border-hairline/80">
                         <div class="flex items-center justify-between gap-2">
                           <strong class="text-xs font-semibold text-charcoal">${sim.name}</strong>
@@ -1767,8 +1796,8 @@
                         <p class="text-[11px] text-slate mt-2 leading-relaxed">${sim.desc}</p>
                       </div>
                     `
-                    )
-                    .join('')}
+          )
+          .join('')}
                 </div>
                 <button
                   onclick="showToast('Comparativo de similares salvo na lista!')"
@@ -1787,8 +1816,8 @@
                     </span>
                   </div>
                   ${p.buyingOptions.inspirados
-                    .map(
-                      (ins) => `
+          .map(
+            (ins) => `
                       <div class="bg-white rounded-xl p-3.5 border border-hairline/80">
                         <div class="flex items-center justify-between gap-2">
                           <strong class="text-xs font-semibold text-charcoal">${ins.name}</strong>
@@ -1801,8 +1830,8 @@
                         <p class="text-[11px] text-slate mt-2 leading-relaxed">${ins.desc}</p>
                       </div>
                     `
-                    )
-                    .join('')}
+          )
+          .join('')}
                 </div>
                 <button
                   onclick="showToast('Buscando melhores preços de inspirados...')"
@@ -1851,11 +1880,10 @@
               <div class="${isMobile ? '' : 'md:col-span-5'} flex flex-col items-center gap-2.5 py-2">
                 <button
                   onclick="state.activePyramidLevel = 'topo'; render();"
-                  class="w-44 py-3.5 px-4 rounded-t-3xl rounded-b-xl text-center transition border ${
-                    state.activePyramidLevel === 'topo'
-                      ? 'bg-sage text-white border-sage shadow-sm'
-                      : 'bg-alabaster text-charcoal border-hairline hover:border-sage/50'
-                  }"
+                  class="w-44 py-3.5 px-4 rounded-t-3xl rounded-b-xl text-center transition border ${state.activePyramidLevel === 'topo'
+          ? 'bg-sage text-white border-sage shadow-sm'
+          : 'bg-alabaster text-charcoal border-hairline hover:border-sage/50'
+        }"
                 >
                   <span class="text-[10px] uppercase tracking-wider block opacity-80">Saída</span>
                   <strong class="font-serif text-lg">Notas de Topo</strong>
@@ -1863,11 +1891,10 @@
 
                 <button
                   onclick="state.activePyramidLevel = 'coracao'; render();"
-                  class="w-60 py-3.5 px-4 rounded-xl text-center transition border ${
-                    state.activePyramidLevel === 'coracao'
-                      ? 'bg-sage text-white border-sage shadow-sm'
-                      : 'bg-alabaster text-charcoal border-hairline hover:border-sage/50'
-                  }"
+                  class="w-60 py-3.5 px-4 rounded-xl text-center transition border ${state.activePyramidLevel === 'coracao'
+          ? 'bg-sage text-white border-sage shadow-sm'
+          : 'bg-alabaster text-charcoal border-hairline hover:border-sage/50'
+        }"
                 >
                   <span class="text-[10px] uppercase tracking-wider block opacity-80">Corpo</span>
                   <strong class="font-serif text-lg">Notas de Coração</strong>
@@ -1875,11 +1902,10 @@
 
                 <button
                   onclick="state.activePyramidLevel = 'fundo'; render();"
-                  class="w-72 max-w-full py-3.5 px-4 rounded-b-3xl rounded-t-xl text-center transition border ${
-                    state.activePyramidLevel === 'fundo'
-                      ? 'bg-sage text-white border-sage shadow-sm'
-                      : 'bg-alabaster text-charcoal border-hairline hover:border-sage/50'
-                  }"
+                  class="w-72 max-w-full py-3.5 px-4 rounded-b-3xl rounded-t-xl text-center transition border ${state.activePyramidLevel === 'fundo'
+          ? 'bg-sage text-white border-sage shadow-sm'
+          : 'bg-alabaster text-charcoal border-hairline hover:border-sage/50'
+        }"
                 >
                   <span class="text-[10px] uppercase tracking-wider block opacity-80">Base</span>
                   <strong class="font-serif text-lg">Notas de Fundo</strong>
@@ -1900,8 +1926,8 @@
                   <span class="text-[11px] uppercase tracking-wider text-slate block mb-2">Exemplos comuns:</span>
                   <div class="flex flex-wrap gap-1.5">
                     ${activePyr.examples
-                      .map((ex) => `<span class="px-3 py-1 rounded-full bg-white border border-hairline text-xs text-charcoal font-medium">${ex}</span>`)
-                      .join('')}
+          .map((ex) => `<span class="px-3 py-1 rounded-full bg-white border border-hairline text-xs text-charcoal font-medium">${ex}</span>`)
+          .join('')}
                   </div>
                 </div>
               </div>
@@ -1919,19 +1945,18 @@
             <!-- Seletor Rápido em Pills -->
             <div class="flex flex-wrap gap-2">
               ${CONCENTRATIONS.map(
-                (c, idx) => `
+            (c, idx) => `
                   <button
                     onclick="state.selectedConcentrationIdx = ${idx}; render();"
-                    class="px-3.5 py-2 rounded-xl text-xs font-semibold transition border ${
-                      state.selectedConcentrationIdx === idx
-                        ? 'bg-charcoal text-white border-charcoal'
-                        : 'bg-alabaster text-slate border-hairline hover:text-charcoal'
-                    }"
+                    class="px-3.5 py-2 rounded-xl text-xs font-semibold transition border ${state.selectedConcentrationIdx === idx
+                ? 'bg-charcoal text-white border-charcoal'
+                : 'bg-alabaster text-slate border-hairline hover:text-charcoal'
+              }"
                   >
                     ${c.abbr} • ${c.oilPct}
                   </button>
                 `
-              ).join('')}
+          ).join('')}
             </div>
 
             <!-- Slider Visual -->
@@ -1992,37 +2017,37 @@
 
             <div class="grid ${isMobile ? 'grid-cols-1' : 'grid-cols-2 lg:grid-cols-4'} gap-4">
               ${[
-                {
-                  title: 'Cristalino & Azul Claro',
-                  swatch: '#DCEEF5',
-                  border: '#B8D8E6',
-                  family: 'Cítricos, Aquáticos & Limpos',
-                  desc: 'Sinaliza leveza, frescor marinho, notas ozônicas e sensação de banho tomado. Ideal para dias quentes.',
-                },
-                {
-                  title: 'Verde Botânico',
-                  swatch: '#DCEBE6',
-                  border: '#B5D1C8',
-                  family: 'Herbais, Aromáticos & Fougère',
-                  desc: 'Remete a folhas esmagadas, alecrim, vetiver, figo e musgo de carvalho. Natural e revigorante.',
-                },
-                {
-                  title: 'Âmbar & Dourado',
-                  swatch: '#EED9C4',
-                  border: '#D9B896',
-                  family: 'Orientais, Baunilha & Especiados',
-                  desc: 'Indica presença de baunilha natural (que escurece com o tempo), resinas, mel e flores opulentes.',
-                },
-                {
-                  title: 'Opaco, Fumê ou Escuro',
-                  swatch: '#2C322F',
-                  border: '#1F2421',
-                  family: 'Noturnos, Intensos & Proteção UV',
-                  desc: 'Além de comunicar mistério e densidade (oud, couro, incenso), bloqueia raios UV que oxidam óleos nobres.',
-                },
-              ]
-                .map(
-                  (c) => `
+          {
+            title: 'Cristalino & Azul Claro',
+            swatch: '#DCEEF5',
+            border: '#B8D8E6',
+            family: 'Cítricos, Aquáticos & Limpos',
+            desc: 'Sinaliza leveza, frescor marinho, notas ozônicas e sensação de banho tomado. Ideal para dias quentes.',
+          },
+          {
+            title: 'Verde Botânico',
+            swatch: '#DCEBE6',
+            border: '#B5D1C8',
+            family: 'Herbais, Aromáticos & Fougère',
+            desc: 'Remete a folhas esmagadas, alecrim, vetiver, figo e musgo de carvalho. Natural e revigorante.',
+          },
+          {
+            title: 'Âmbar & Dourado',
+            swatch: '#EED9C4',
+            border: '#D9B896',
+            family: 'Orientais, Baunilha & Especiados',
+            desc: 'Indica presença de baunilha natural (que escurece com o tempo), resinas, mel e flores opulentes.',
+          },
+          {
+            title: 'Opaco, Fumê ou Escuro',
+            swatch: '#2C322F',
+            border: '#1F2421',
+            family: 'Noturnos, Intensos & Proteção UV',
+            desc: 'Além de comunicar mistério e densidade (oud, couro, incenso), bloqueia raios UV que oxidam óleos nobres.',
+          },
+        ]
+          .map(
+            (c) => `
                   <div class="bg-alabaster rounded-2xl p-5 border border-hairline flex flex-col justify-between space-y-3">
                     <div>
                       <div class="w-10 h-10 rounded-2xl mb-3 shadow-inner" style="background-color:${c.swatch}; border:1px solid ${c.border};"></div>
@@ -2032,8 +2057,8 @@
                     </div>
                   </div>
                 `
-                )
-                .join('')}
+          )
+          .join('')}
             </div>
           </section>
         </div>
@@ -2060,4 +2085,5 @@
     });
   </script>
 </body>
+
 </html>

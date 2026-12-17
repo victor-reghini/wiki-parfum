@@ -73,6 +73,78 @@ export function resolvePerfumeOwnPriceRange(perfume: Perfume): string {
     : 'R$ 190 a R$ 280 (ref. BR)';
 }
 
+export type PriceRangeFilter =
+  | 'todos'
+  | 'Até R$ 150'
+  | 'R$ 151 a R$ 300'
+  | 'R$ 301 a R$ 500'
+  | 'R$ 501 a R$ 1.000'
+  | 'Acima de R$ 1.000';
+
+export const PRICE_RANGE_FILTER_OPTIONS: readonly Exclude<PriceRangeFilter, 'todos'>[] = [
+  'Até R$ 150',
+  'R$ 151 a R$ 300',
+  'R$ 301 a R$ 500',
+  'R$ 501 a R$ 1.000',
+  'Acima de R$ 1.000',
+];
+
+export interface ParsedPerfumePrice {
+  readonly min: number;
+  readonly max: number;
+  readonly formatted: string;
+  readonly shortLabel: string;
+}
+
+const PARSED_PRICE_CACHE = new WeakMap<Perfume, ParsedPerfumePrice>();
+const BRL_AMOUNT_RE = /R\$\s*([\d.]+)/g;
+
+export function parsePerfumePriceBounds(perfume: Perfume): ParsedPerfumePrice {
+  const cached = PARSED_PRICE_CACHE.get(perfume);
+  if (cached) {
+    return cached;
+  }
+
+  const formatted = resolvePerfumeOwnPriceRange(perfume);
+  const amounts: number[] = [];
+  BRL_AMOUNT_RE.lastIndex = 0;
+  let match: RegExpExecArray | null;
+  while ((match = BRL_AMOUNT_RE.exec(formatted)) !== null) {
+    const parsed = Number.parseInt(match[1].replace(/\./g, ''), 10);
+    if (Number.isFinite(parsed)) {
+      amounts.push(parsed);
+    }
+  }
+
+  const min = amounts[0] ?? 0;
+  const max = amounts[1] ?? min;
+  const shortLabel = formatted.replace(/\s*\(ref\.\s*BR\)\s*$/i, '').trim();
+
+  const result: ParsedPerfumePrice = { min, max, formatted, shortLabel };
+  PARSED_PRICE_CACHE.set(perfume, result);
+  return result;
+}
+
+export function matchesPriceRangeFilter(perfume: Perfume, filter: PriceRangeFilter): boolean {
+  if (filter === 'todos') {
+    return true;
+  }
+
+  const { min } = parsePerfumePriceBounds(perfume);
+  switch (filter) {
+    case 'Até R$ 150':
+      return min <= 150;
+    case 'R$ 151 a R$ 300':
+      return min > 150 && min <= 300;
+    case 'R$ 301 a R$ 500':
+      return min > 300 && min <= 500;
+    case 'R$ 501 a R$ 1.000':
+      return min > 500 && min <= 1000;
+    case 'Acima de R$ 1.000':
+      return min > 1000;
+  }
+}
+
 const CONCENTRATION_SUFFIX_RE =
   /\b(eau de parfum|eau de toilette|eau de cologne|deo parfum|deo colonia|desodorante colonia|extrait de parfum|body splash|extrait|parfum|cologne|edp|edt)\b/g;
 

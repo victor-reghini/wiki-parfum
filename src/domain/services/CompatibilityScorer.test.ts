@@ -9,7 +9,11 @@ import {
   getUniquePerfumeNotes,
   perfumeHasAllNotes,
 } from '../../domain/services/noteFilterUtils';
-import { resolvePerfumeOwnPriceRange } from '../../domain/services/perfumePriceUtils';
+import {
+  matchesPriceRangeFilter,
+  parsePerfumePriceBounds,
+  resolvePerfumeOwnPriceRange,
+} from '../../domain/services/perfumePriceUtils';
 import { PERFUMES_CATALOG } from '../../infrastructure/data/perfumesCatalog';
 
 class InMemoryComparisonStorage implements IComparisonStorage {
@@ -430,6 +434,77 @@ describe('Catalog deduplication and own-price consistency', () => {
           expect(rec.priceRange).toBe(resolvePerfumeOwnPriceRange(linked));
         }
       }
+    }
+  });
+});
+
+describe('Price range filtering and catalog sorting', () => {
+  const ranker = new RankPerfumesUseCase(new WeightedAccordCompatibilityScorer());
+  const sample = PERFUMES_CATALOG.slice(0, 80);
+
+  it('parses price bounds and filters perfumes by price bracket', () => {
+    const cheap = ranker.execute(sample, {
+      searchQuery: '',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'todas',
+      line: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      priceRange: 'Até R$ 150',
+      accordFilters: [],
+    });
+    expect(cheap.length).toBeGreaterThan(0);
+    expect(cheap.every((r) => parsePerfumePriceBounds(r.perfume).min <= 150)).toBe(true);
+    expect(cheap.every((r) => matchesPriceRangeFilter(r.perfume, 'Até R$ 150'))).toBe(true);
+  });
+
+  it('sorts catalog by price ascending/descending, name descending, and brand ascending/descending', () => {
+    const baseCriteria = {
+      searchQuery: '',
+      category: 'todos' as const,
+      origin: 'todas' as const,
+      brand: 'todas',
+      line: 'todas',
+      concentrationType: 'todas' as const,
+      occasion: 'todas',
+      accordFilters: [],
+    };
+
+    const byPriceAsc = ranker.execute(sample, { ...baseCriteria, sortBy: 'preco-asc' });
+    for (let i = 1; i < byPriceAsc.length; i += 1) {
+      expect(parsePerfumePriceBounds(byPriceAsc[i].perfume).min).toBeGreaterThanOrEqual(
+        parsePerfumePriceBounds(byPriceAsc[i - 1].perfume).min,
+      );
+    }
+
+    const byPriceDesc = ranker.execute(sample, { ...baseCriteria, sortBy: 'preco-desc' });
+    for (let i = 1; i < byPriceDesc.length; i += 1) {
+      expect(parsePerfumePriceBounds(byPriceDesc[i - 1].perfume).max).toBeGreaterThanOrEqual(
+        parsePerfumePriceBounds(byPriceDesc[i].perfume).max,
+      );
+    }
+
+    const collator = new Intl.Collator('pt-BR');
+    const byNameDesc = ranker.execute(sample, { ...baseCriteria, sortBy: 'nome-desc' });
+    for (let i = 1; i < byNameDesc.length; i += 1) {
+      expect(
+        collator.compare(byNameDesc[i - 1].perfume.name, byNameDesc[i].perfume.name),
+      ).toBeGreaterThanOrEqual(0);
+    }
+
+    const byBrandAsc = ranker.execute(sample, { ...baseCriteria, sortBy: 'marca-asc' });
+    for (let i = 1; i < byBrandAsc.length; i += 1) {
+      expect(
+        collator.compare(byBrandAsc[i - 1].perfume.brand, byBrandAsc[i].perfume.brand),
+      ).toBeLessThanOrEqual(0);
+    }
+
+    const byBrandDesc = ranker.execute(sample, { ...baseCriteria, sortBy: 'marca-desc' });
+    for (let i = 1; i < byBrandDesc.length; i += 1) {
+      expect(
+        collator.compare(byBrandDesc[i - 1].perfume.brand, byBrandDesc[i].perfume.brand),
+      ).toBeGreaterThanOrEqual(0);
     }
   });
 });

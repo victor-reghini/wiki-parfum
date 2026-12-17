@@ -8,6 +8,10 @@ import type {
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
 import type { NoteOption } from '../../../domain/services/noteFilterUtils';
 import {
+  PRICE_RANGE_FILTER_OPTIONS,
+  type PriceRangeFilter,
+} from '../../../domain/services/perfumePriceUtils';
+import {
   ACCORD_PALETTE,
   ALL_ACCORD_NAMES,
   CONCENTRATION_TYPE_OPTIONS,
@@ -36,6 +40,8 @@ interface AccordSliderPanelProps {
   readonly availableLines: readonly string[];
   readonly concentrationFilter: 'todas' | ConcentrationType;
   readonly occasionFilter: 'todas' | string;
+  readonly priceRangeFilter: PriceRangeFilter;
+  readonly hasNonDefaultSort?: boolean;
   readonly basedOnPerfumeLabel: string | null;
   readonly onInteractFilters?: () => void;
   readonly onSearchSubmit?: () => void;
@@ -53,6 +59,7 @@ interface AccordSliderPanelProps {
   readonly onLineChange: (value: 'todas' | string) => void;
   readonly onConcentrationChange: (value: 'todas' | ConcentrationType) => void;
   readonly onOccasionChange: (value: 'todas' | string) => void;
+  readonly onPriceRangeChange: (value: PriceRangeFilter) => void;
   readonly onClearBasedOnLabel: () => void;
 }
 
@@ -82,6 +89,8 @@ export function AccordSliderPanel({
   availableLines,
   concentrationFilter,
   occasionFilter,
+  priceRangeFilter,
+  hasNonDefaultSort = false,
   basedOnPerfumeLabel,
   onInteractFilters,
   onSearchSubmit,
@@ -99,6 +108,7 @@ export function AccordSliderPanel({
   onLineChange,
   onConcentrationChange,
   onOccasionChange,
+  onPriceRangeChange,
   onClearBasedOnLabel,
 }: AccordSliderPanelProps) {
   const [showAddMenu, setShowAddMenu] = useState(false);
@@ -117,9 +127,11 @@ export function AccordSliderPanel({
     (brandFilter !== 'todas' ? 1 : 0) +
     (lineFilter !== 'todas' ? 1 : 0) +
     (concentrationFilter !== 'todas' ? 1 : 0) +
-    (occasionFilter !== 'todas' ? 1 : 0);
+    (occasionFilter !== 'todas' ? 1 : 0) +
+    (priceRangeFilter !== 'todos' ? 1 : 0);
 
-  const hasAnyFilter = searchQuery.trim().length > 0 || activeSecondaryFiltersCount > 0;
+  const hasAnyFilter =
+    searchQuery.trim().length > 0 || activeSecondaryFiltersCount > 0 || hasNonDefaultSort;
 
   const minimizedSummaryChips: string[] = [];
   if (originFilter !== 'todas') minimizedSummaryChips.push(`Origem: ${originFilter}`);
@@ -130,6 +142,7 @@ export function AccordSliderPanel({
     minimizedSummaryChips.push(`Concentração: ${concentrationFilter}`);
   }
   if (occasionFilter !== 'todas') minimizedSummaryChips.push(`Ocasião: ${occasionFilter}`);
+  if (priceRangeFilter !== 'todos') minimizedSummaryChips.push(`Preço: ${priceRangeFilter}`);
   if (accordFilters.length > 0) {
     minimizedSummaryChips.push(
       `${accordFilters.length} ${accordFilters.length === 1 ? 'acorde' : 'acordes'}`,
@@ -378,9 +391,9 @@ export function AccordSliderPanel({
             </div>
           </div>
 
-          {/* Zone 2: Standardized 4-Column Attribute Selects */}
+          {/* Zone 2: Standardized 5-Column Attribute Selects */}
           <div
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 w-full"
+            className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3 w-full"
             onClick={() => onInteractFilters?.()}
           >
             <AtelierFilterSelect
@@ -427,6 +440,17 @@ export function AccordSliderPanel({
               allLabel="Todas"
               options={OCCASION_OPTIONS}
               onChange={onOccasionChange}
+            />
+
+            <AtelierFilterSelect
+              id="filtro-preco"
+              label="Faixa de preço"
+              ariaLabel="Filtrar por faixa de preço"
+              value={priceRangeFilter}
+              allValue="todos"
+              allLabel="Todas as faixas"
+              options={PRICE_RANGE_FILTER_OPTIONS}
+              onChange={(value) => onPriceRangeChange(value as PriceRangeFilter)}
             />
           </div>
 

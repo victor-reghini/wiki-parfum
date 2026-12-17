@@ -5,6 +5,7 @@ import {
   getUniquePerfumeNotes,
   normalizeNoteText,
 } from '../../../domain/services/noteFilterUtils';
+import { parsePerfumePriceBounds } from '../../../domain/services/perfumePriceUtils';
 import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
 import { CheckIcon, CompareScaleIcon } from '../icons/AtelierIcons';
@@ -34,6 +35,7 @@ export const PerfumeCard = memo(function PerfumeCard({
 }: PerfumeCardProps) {
   const { perfume, compatibility } = item;
   const topAccords = perfume.accords.slice(0, 4);
+  const priceInfo = parsePerfumePriceBounds(perfume);
 
   const activeNoteSet = new Set(activeNoteFilters.map(normalizeNoteText).filter(Boolean));
   const allNotes = getUniquePerfumeNotes(perfume);
@@ -135,8 +137,20 @@ export const PerfumeCard = memo(function PerfumeCard({
                   Ficha resumida
                 </span>
               )}
-              <span className="text-xs text-slate">
+            </div>
+
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1.5 text-xs text-slate">
+              <span>
                 Fixação: <strong className="text-charcoal font-semibold">{perfume.longevityHours}</strong>
+              </span>
+              <span aria-hidden="true" className="text-hairline">
+                ·
+              </span>
+              <span>
+                Preço médio:{' '}
+                <strong className="text-gold-ink font-semibold tabular-nums">
+                  {priceInfo.shortLabel}
+                </strong>
               </span>
             </div>
 

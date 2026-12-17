@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import type { RankedPerfume } from '../../../application/useCases/RankPerfumesUseCase';
+import type {
+  CatalogSortOption,
+  RankedPerfume,
+} from '../../../application/useCases/RankPerfumesUseCase';
 import type {
   AccordName,
   ConcentrationType,
@@ -9,6 +12,7 @@ import type {
 } from '../../../domain/entities/Perfume';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
 import type { NoteOption } from '../../../domain/services/noteFilterUtils';
+import type { PriceRangeFilter } from '../../../domain/services/perfumePriceUtils';
 import type { AsyncStatus } from '../../hooks/usePerfumeCatalog';
 import { EmptyState, ErrorState } from '../common/StateFeedback';
 import { AccordSliderPanel } from './AccordSliderPanel';
@@ -37,6 +41,9 @@ interface CatalogViewProps {
   readonly availableLines: readonly string[];
   readonly concentrationFilter: 'todas' | ConcentrationType;
   readonly occasionFilter: 'todas' | string;
+  readonly priceRangeFilter: PriceRangeFilter;
+  readonly sortBy: CatalogSortOption;
+  readonly hasNonDefaultSort: boolean;
   readonly basedOnPerfumeLabel: string | null;
   readonly comparisonIds: readonly string[];
   readonly onUpdateAccordIntensity: (name: AccordName, value: number) => void;
@@ -53,6 +60,8 @@ interface CatalogViewProps {
   readonly onLineChange: (value: 'todas' | string) => void;
   readonly onConcentrationChange: (value: 'todas' | ConcentrationType) => void;
   readonly onOccasionChange: (value: 'todas' | string) => void;
+  readonly onPriceRangeChange: (value: PriceRangeFilter) => void;
+  readonly onSortChange: (value: CatalogSortOption) => void;
   readonly onClearBasedOnLabel: () => void;
   readonly onOpenDetail: (perfumeId: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
@@ -111,6 +120,9 @@ export function CatalogView({
   availableLines,
   concentrationFilter,
   occasionFilter,
+  priceRangeFilter,
+  sortBy,
+  hasNonDefaultSort,
   basedOnPerfumeLabel,
   comparisonIds,
   onUpdateAccordIntensity,
@@ -127,6 +139,8 @@ export function CatalogView({
   onLineChange,
   onConcentrationChange,
   onOccasionChange,
+  onPriceRangeChange,
+  onSortChange,
   onClearBasedOnLabel,
   onOpenDetail,
   onToggleCompare,
@@ -149,6 +163,8 @@ export function CatalogView({
     lineFilter,
     concentrationFilter,
     occasionFilter,
+    priceRangeFilter,
+    sortBy,
     accordFilters,
     noteFilters,
   ]);
@@ -225,6 +241,8 @@ export function CatalogView({
         availableLines={availableLines}
         concentrationFilter={concentrationFilter}
         occasionFilter={occasionFilter}
+        priceRangeFilter={priceRangeFilter}
+        hasNonDefaultSort={hasNonDefaultSort}
         basedOnPerfumeLabel={basedOnPerfumeLabel}
         onInteractFilters={() => {
           if (!isCatalogComplete) {
@@ -254,6 +272,7 @@ export function CatalogView({
         onLineChange={onLineChange}
         onConcentrationChange={onConcentrationChange}
         onOccasionChange={onOccasionChange}
+        onPriceRangeChange={onPriceRangeChange}
         onClearBasedOnLabel={onClearBasedOnLabel}
       />
 
@@ -274,10 +293,10 @@ export function CatalogView({
           aria-label="Resultados do catálogo"
           className="space-y-4 sm:space-y-5 scroll-mt-20"
         >
-          <div className="flex flex-wrap items-end justify-between gap-2">
+          <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-charcoal">
-                {hasActiveSliders ? 'Ranking de Compatibilidade Olfativa' : 'Catálogo Curado'}
+                {hasActiveSliders ? 'Ranking de Compatibilidade Olfativa' : 'Catálogo'}
               </h2>
               <p className="text-xs sm:text-sm text-slate mt-0.5">
                 {isLoadingFull && !isCatalogComplete
@@ -290,11 +309,42 @@ export function CatalogView({
               </p>
             </div>
 
-            {hasActiveSliders && rankedPerfumes.length > 0 && (
-              <span className="text-xs font-semibold text-sage-dark bg-sage/12 px-3 py-1 rounded-lg">
-                Maior afinidade no topo
-              </span>
-            )}
+            <div className="flex flex-wrap items-center gap-2.5">
+              {hasActiveSliders && rankedPerfumes.length > 0 && (
+                <span className="text-xs font-semibold text-sage-dark bg-sage/12 px-3 py-1.5 rounded-xl">
+                  Maior afinidade no topo
+                </span>
+              )}
+
+              <div className="flex items-center gap-2 bg-white border border-hairline rounded-xl px-3 py-1 min-h-[44px]">
+                <label
+                  htmlFor="ordenar-catalogo"
+                  className="text-[11px] font-bold uppercase tracking-[0.1em] text-slate whitespace-nowrap"
+                >
+                  Ordenar
+                </label>
+                <select
+                  id="ordenar-catalogo"
+                  aria-label="Ordenar catálogo por"
+                  value={sortBy}
+                  onChange={(event) => {
+                    if (!isCatalogComplete) {
+                      void onEnsureFullCatalog();
+                    }
+                    onSortChange(event.target.value as CatalogSortOption);
+                  }}
+                  className="bg-transparent text-xs font-semibold text-charcoal focus:outline-none py-1 pr-1"
+                >
+                  {hasActiveSliders && <option value="afinidade">Maior afinidade</option>}
+                  <option value="nome-asc">Nome (A-Z)</option>
+                  <option value="nome-desc">Nome (Z-A)</option>
+                  <option value="marca-asc">Marca (A-Z)</option>
+                  <option value="marca-desc">Marca (Z-A)</option>
+                  <option value="preco-asc">Menor preço</option>
+                  <option value="preco-desc">Maior preço</option>
+                </select>
+              </div>
+            </div>
           </div>
 
           {rankedPerfumes.length === 0 ? (

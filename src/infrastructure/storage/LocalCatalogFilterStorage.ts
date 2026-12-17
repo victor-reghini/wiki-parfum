@@ -1,3 +1,4 @@
+import type { CatalogSortOption } from '../../application/useCases/RankPerfumesUseCase';
 import type {
   AccordName,
   ConcentrationType,
@@ -12,6 +13,10 @@ import {
 } from '../../domain/repositories/CatalogFilterStorage';
 import type { AccordFilter } from '../../domain/services/CompatibilityScorer';
 import { normalizeNoteText } from '../../domain/services/noteFilterUtils';
+import {
+  PRICE_RANGE_FILTER_OPTIONS,
+  type PriceRangeFilter,
+} from '../../domain/services/perfumePriceUtils';
 import { ALL_ACCORD_NAMES, CONCENTRATION_TYPE_OPTIONS } from '../data/accordPalette';
 
 export const CATALOG_FILTER_STORAGE_KEY = 'wiki-parfum:catalog-filters-v1';
@@ -20,6 +25,16 @@ const VALID_CATEGORIES = new Set<PerfumeCategory>(['Original', 'Similar', 'Inspi
 const VALID_ORIGINS = new Set<PerfumeOrigin>(['Nacional', 'Internacional']);
 const VALID_CONCENTRATIONS = new Set<ConcentrationType>(CONCENTRATION_TYPE_OPTIONS);
 const VALID_ACCORDS = new Set<AccordName>(ALL_ACCORD_NAMES);
+const VALID_PRICE_RANGES = new Set<PriceRangeFilter>(['todos', ...PRICE_RANGE_FILTER_OPTIONS]);
+const VALID_SORT_OPTIONS = new Set<CatalogSortOption>([
+  'afinidade',
+  'nome-asc',
+  'nome-desc',
+  'marca-asc',
+  'marca-desc',
+  'preco-asc',
+  'preco-desc',
+]);
 
 function clampAccordIntensity(value: unknown): number | null {
   if (typeof value !== 'number' || !Number.isFinite(value)) {
@@ -119,6 +134,12 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
           : DEFAULT_CATALOG_FILTER_SNAPSHOT.concentrationFilter;
 
       const occasionFilter = sanitizeSelectValue(record.occasionFilter);
+      const priceRangeFilter: PriceRangeFilter =
+        typeof record.priceRangeFilter === 'string' &&
+        VALID_PRICE_RANGES.has(record.priceRangeFilter as PriceRangeFilter)
+          ? (record.priceRangeFilter as PriceRangeFilter)
+          : DEFAULT_CATALOG_FILTER_SNAPSHOT.priceRangeFilter;
+
       const searchQuery = typeof record.searchQuery === 'string' ? record.searchQuery : '';
       const basedOnPerfumeLabel =
         typeof record.basedOnPerfumeLabel === 'string' &&
@@ -128,6 +149,15 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
       const accordFilters = sanitizeAccordFilters(record.accordFilters);
       const noteFilters = sanitizeNoteFilters(record.noteFilters);
 
+      let sortBy: CatalogSortOption =
+        typeof record.sortBy === 'string' &&
+        VALID_SORT_OPTIONS.has(record.sortBy as CatalogSortOption)
+          ? (record.sortBy as CatalogSortOption)
+          : DEFAULT_CATALOG_FILTER_SNAPSHOT.sortBy;
+      if (sortBy === 'afinidade' && accordFilters.length === 0) {
+        sortBy = 'nome-asc';
+      }
+
       const snapshot: CatalogFilterSnapshot = {
         searchQuery,
         categoryFilter,
@@ -136,6 +166,8 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
         lineFilter,
         concentrationFilter,
         occasionFilter,
+        priceRangeFilter,
+        sortBy,
         accordFilters,
         noteFilters,
         basedOnPerfumeLabel,

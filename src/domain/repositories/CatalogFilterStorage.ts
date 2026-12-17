@@ -1,9 +1,11 @@
+import type { CatalogSortOption } from '../../application/useCases/RankPerfumesUseCase';
 import type {
   ConcentrationType,
   PerfumeCategory,
   PerfumeOrigin,
 } from '../entities/Perfume';
 import type { AccordFilter } from '../services/CompatibilityScorer';
+import type { PriceRangeFilter } from '../services/perfumePriceUtils';
 
 export interface CatalogFilterSnapshot {
   readonly searchQuery: string;
@@ -13,6 +15,8 @@ export interface CatalogFilterSnapshot {
   readonly lineFilter: 'todas' | string;
   readonly concentrationFilter: 'todas' | ConcentrationType;
   readonly occasionFilter: 'todas' | string;
+  readonly priceRangeFilter: PriceRangeFilter;
+  readonly sortBy: CatalogSortOption;
   readonly accordFilters: readonly AccordFilter[];
   readonly noteFilters: readonly string[];
   readonly basedOnPerfumeLabel: string | null;
@@ -26,10 +30,19 @@ export const DEFAULT_CATALOG_FILTER_SNAPSHOT: CatalogFilterSnapshot = {
   lineFilter: 'todas',
   concentrationFilter: 'todas',
   occasionFilter: 'todas',
+  priceRangeFilter: 'todos',
+  sortBy: 'nome-asc',
   accordFilters: [],
   noteFilters: [],
   basedOnPerfumeLabel: null,
 };
+
+export function hasNonDefaultCatalogSort(snapshot: Pick<CatalogFilterSnapshot, 'sortBy' | 'accordFilters'>): boolean {
+  return (
+    snapshot.sortBy !== 'nome-asc' &&
+    !(snapshot.sortBy === 'afinidade' && snapshot.accordFilters.length === 0)
+  );
+}
 
 export function hasActiveCatalogFilters(snapshot: CatalogFilterSnapshot): boolean {
   return (
@@ -41,7 +54,9 @@ export function hasActiveCatalogFilters(snapshot: CatalogFilterSnapshot): boolea
     snapshot.brandFilter !== 'todas' ||
     snapshot.lineFilter !== 'todas' ||
     snapshot.concentrationFilter !== 'todas' ||
-    snapshot.occasionFilter !== 'todas'
+    snapshot.occasionFilter !== 'todas' ||
+    snapshot.priceRangeFilter !== 'todos' ||
+    hasNonDefaultCatalogSort(snapshot)
   );
 }
 
