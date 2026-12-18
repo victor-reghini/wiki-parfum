@@ -40,7 +40,12 @@ interface ProductEditorModalProps {
 
 const CATEGORIES: readonly PerfumeCategory[] = ['Original', 'Similar', 'Inspirado'];
 const ORIGINS: readonly PerfumeOrigin[] = ['Nacional', 'Internacional'];
-const AUDIENCES: readonly AudienceProfile[] = ['Masculino', 'Feminino', 'Compartilhável'];
+const AUDIENCES: readonly AudienceProfile[] = [
+  'Masculino',
+  'Feminino',
+  'Compartilhável',
+  'Infantil',
+];
 const PURCHASE_LINK_TYPES: readonly { readonly value: PurchaseLinkType; readonly label: string }[] = [
   { value: 'amazon_affiliate', label: 'Afiliado Amazon' },
   { value: 'official_store', label: 'Loja Oficial' },

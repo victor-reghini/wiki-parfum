@@ -17,7 +17,12 @@ import {
 } from '../../domain/repositories/CatalogFilterStorage';
 import type { CatalogSnapshotMeta } from '../../domain/repositories/PerfumeRepository';
 import type { AccordFilter } from '../../domain/services/CompatibilityScorer';
-import { extractCatalogNotes, normalizeNoteText } from '../../domain/services/noteFilterUtils';
+import type { AudienceFilter } from '../../domain/services/audienceFilterUtils';
+import {
+  extractCatalogNotes,
+  getUniquePerfumeNotes,
+  normalizeNoteText,
+} from '../../domain/services/noteFilterUtils';
 import type { PriceRangeFilter } from '../../domain/services/perfumePriceUtils';
 import { buildRatingTasteProfile } from '../../domain/services/RatingRecommendationScorer';
 import type { AppDependencies } from '../../infrastructure/di/container';
@@ -47,6 +52,9 @@ export function usePerfumeCatalog(
   );
   const [originFilter, setOriginFilter] = useState<'todas' | PerfumeOrigin>(
     initialSnapshot.originFilter,
+  );
+  const [audienceFilter, setAudienceFilter] = useState<AudienceFilter>(
+    initialSnapshot.audienceFilter,
   );
   const [brandFilter, setBrandFilterState] = useState<'todas' | string>(
     initialSnapshot.brandFilter,
@@ -95,6 +103,7 @@ export function usePerfumeCatalog(
       searchQuery,
       categoryFilter,
       originFilter,
+      audienceFilter,
       brandFilter,
       lineFilter,
       concentrationFilter,
@@ -111,6 +120,7 @@ export function usePerfumeCatalog(
     searchQuery,
     categoryFilter,
     originFilter,
+    audienceFilter,
     brandFilter,
     lineFilter,
     concentrationFilter,
@@ -211,6 +221,7 @@ export function usePerfumeCatalog(
     searchQuery.trim().length > 0 ||
     categoryFilter !== 'todos' ||
     originFilter !== 'todas' ||
+    audienceFilter !== 'todos' ||
     brandFilter !== 'todas' ||
     lineFilter !== 'todas' ||
     concentrationFilter !== 'todas' ||
@@ -239,6 +250,7 @@ export function usePerfumeCatalog(
       setSearchQuery('');
       setCategoryFilter('todos');
       setOriginFilter('todas');
+      setAudienceFilter('todos');
       setConcentrationFilter('todas');
       setOccasionFilter('todas');
       setPriceRangeFilter('todos');
@@ -299,6 +311,7 @@ export function usePerfumeCatalog(
         searchQuery: deferredSearchQuery,
         category: categoryFilter,
         origin: originFilter,
+        audience: audienceFilter,
         brand: brandFilter,
         line: lineFilter,
         concentrationType: concentrationFilter,
@@ -317,6 +330,7 @@ export function usePerfumeCatalog(
       deferredSearchQuery,
       categoryFilter,
       originFilter,
+      audienceFilter,
       brandFilter,
       lineFilter,
       concentrationFilter,
@@ -380,6 +394,7 @@ export function usePerfumeCatalog(
     setNoteFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.noteFilters);
     setCategoryFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.categoryFilter);
     setOriginFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.originFilter);
+    setAudienceFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.audienceFilter);
     setBrandFilterState(DEFAULT_CATALOG_FILTER_SNAPSHOT.brandFilter);
     setLineFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.lineFilter);
     setConcentrationFilter(DEFAULT_CATALOG_FILTER_SNAPSHOT.concentrationFilter);
@@ -403,6 +418,7 @@ export function usePerfumeCatalog(
     setBasedOnPerfumeLabel(label);
     setCategoryFilter('todos');
     setOriginFilter('todas');
+    setAudienceFilter('todos');
     setBrandFilterState('todas');
     setLineFilter('todas');
     setConcentrationFilter('todas');
@@ -418,6 +434,62 @@ export function usePerfumeCatalog(
     },
     [applyAccordWeights],
   );
+
+  const loadNotesFromPerfume = useCallback((perfume: Perfume) => {
+    const notes = getUniquePerfumeNotes(perfume);
+    setAccordFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.accordFilters);
+    setNoteFilters(notes);
+    setCategoryFilter('todos');
+    setOriginFilter('todas');
+    setAudienceFilter('todos');
+    setBrandFilterState('todas');
+    setLineFilter('todas');
+    setConcentrationFilter('todas');
+    setOccasionFilter('todas');
+    setPriceRangeFilter('todos');
+    setRecommendationFilter(false);
+    setSortBy('nome-asc');
+    setSearchQuery('');
+    setBasedOnPerfumeLabel(`Notas de ${perfume.name} (${perfume.brand})`);
+  }, []);
+
+  const loadSingleNoteFilter = useCallback((noteName: string) => {
+    const trimmed = noteName.trim();
+    if (!trimmed) return;
+    setAccordFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.accordFilters);
+    setNoteFilters([trimmed]);
+    setCategoryFilter('todos');
+    setOriginFilter('todas');
+    setAudienceFilter('todos');
+    setBrandFilterState('todas');
+    setLineFilter('todas');
+    setConcentrationFilter('todas');
+    setOccasionFilter('todas');
+    setPriceRangeFilter('todos');
+    setRecommendationFilter(false);
+    setSortBy('nome-asc');
+    setSearchQuery('');
+    setBasedOnPerfumeLabel(null);
+  }, []);
+
+  const loadOccasionFilter = useCallback((occasion: string) => {
+    const trimmed = occasion.trim();
+    if (!trimmed) return;
+    setAccordFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.accordFilters);
+    setNoteFilters(DEFAULT_CATALOG_FILTER_SNAPSHOT.noteFilters);
+    setCategoryFilter('todos');
+    setOriginFilter('todas');
+    setAudienceFilter('todos');
+    setBrandFilterState('todas');
+    setLineFilter('todas');
+    setConcentrationFilter('todas');
+    setOccasionFilter(trimmed);
+    setPriceRangeFilter('todos');
+    setRecommendationFilter(false);
+    setSortBy('nome-asc');
+    setSearchQuery('');
+    setBasedOnPerfumeLabel(null);
+  }, []);
 
   const clearBasedOnLabel = useCallback(() => setBasedOnPerfumeLabel(null), []);
 
@@ -455,6 +527,8 @@ export function usePerfumeCatalog(
     setCategoryFilter,
     originFilter,
     setOriginFilter,
+    audienceFilter,
+    setAudienceFilter,
     brandFilter,
     setBrandFilter,
     lineFilter,
@@ -485,6 +559,9 @@ export function usePerfumeCatalog(
     clearAllFilters,
     applyBrandAndLineFilter,
     loadFromPerfume,
+    loadNotesFromPerfume,
+    loadSingleNoteFilter,
+    loadOccasionFilter,
     applyAccordWeights,
   };
 }

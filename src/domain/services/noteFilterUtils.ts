@@ -142,6 +142,35 @@ export function perfumeHasAllNotes(perfume: Perfume, selectedNotes: readonly str
   return true;
 }
 
+export function normalizeSelectedNoteFilters(selectedNotes: readonly string[]): readonly string[] {
+  if (selectedNotes.length === 0) return [];
+  const seen = new Set<string>();
+  const normalizedList: string[] = [];
+  for (let i = 0; i < selectedNotes.length; i += 1) {
+    const normalized = normalizeNoteText(selectedNotes[i]);
+    if (!normalized || seen.has(normalized)) continue;
+    seen.add(normalized);
+    normalizedList.push(normalized);
+  }
+  return normalizedList;
+}
+
+export function countMatchingPerfumeNotes(
+  perfume: Perfume,
+  normalizedSelectedNotes: readonly string[],
+): number {
+  if (normalizedSelectedNotes.length === 0) return 0;
+
+  const perfumeNotes = getPerfumeNormalizedNoteSet(perfume);
+  let count = 0;
+  for (let i = 0; i < normalizedSelectedNotes.length; i += 1) {
+    if (perfumeNotes.has(normalizedSelectedNotes[i])) {
+      count += 1;
+    }
+  }
+  return count;
+}
+
 export function getMatchedPerfumeNotes(
   perfume: Perfume,
   selectedNotes: readonly string[],

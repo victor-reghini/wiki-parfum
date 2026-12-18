@@ -2,22 +2,27 @@ import { useLayoutEffect, useMemo, useRef } from 'react';
 import type { Perfume } from '../../../domain/entities/Perfume';
 import type { PerfumeRatingValue } from '../../../domain/entities/Rating';
 import {
+  formatAudienceBadgeLabel,
+  resolveEffectiveAudience,
+} from '../../../domain/services/audienceFilterUtils';
+import { getUniquePerfumeNotes } from '../../../domain/services/noteFilterUtils';
+import {
   findCatalogPerfumeByNameAndBrand,
   findLinkedOriginalPerfume,
   isSameBrandName,
+  parsePriceRangeText,
   resolvePerfumeOwnPriceRange,
 } from '../../../domain/services/perfumePriceUtils';
 import {
   resolveAlternativePurchaseLink,
   resolvePerfumePurchaseOptions,
 } from '../../../domain/services/purchaseLinkResolver';
-import { ACCORD_PALETTE } from '../../../infrastructure/data/accordPalette';
+import { ACCORD_PALETTE, OCCASION_OPTIONS } from '../../../infrastructure/data/accordPalette';
 import { BottleIllustration } from '../common/BottleIllustration';
 import { PerfumeBottleMedia } from '../common/PerfumeBottleMedia';
 import { PerfumeRatingControl } from '../common/PerfumeRatingControl';
 import { PriceTierBadge } from '../common/PriceTierBadge';
 import {
-  CheckIcon,
   CompareScaleIcon,
   ExternalLinkIcon,
   HeartIcon,
@@ -37,6 +42,9 @@ interface PerfumeDetailViewProps {
   readonly onFilterByLine: (brand: string, line: string) => void;
   readonly onSelectPerfume: (perfumeId: string) => void;
   readonly onSearchByAccords: (perfume: Perfume) => void;
+  readonly onSearchByNotes: (perfume: Perfume) => void;
+  readonly onSearchBySingleNote: (note: string) => void;
+  readonly onSearchByOccasion: (occasion: string) => void;
   readonly onToggleCompare: (perfumeId: string) => void;
   readonly onToggleFavorite: (perfumeId: string) => void;
   readonly onRatePerfume: (perfumeId: string, rating: PerfumeRatingValue) => void;
@@ -62,6 +70,9 @@ export function PerfumeDetailView({
   onFilterByLine,
   onSelectPerfume,
   onSearchByAccords,
+  onSearchByNotes,
+  onSearchBySingleNote,
+  onSearchByOccasion,
   onToggleCompare,
   onToggleFavorite,
   onRatePerfume,
@@ -112,6 +123,15 @@ export function PerfumeDetailView({
     : undefined;
 
   const viewedPriceRange = resolvePerfumeOwnPriceRange(perfume);
+  const parsedViewedPrice = useMemo(
+    () => parsePriceRangeText(viewedPriceRange),
+    [viewedPriceRange],
+  );
+  const uniquePerfumeNotes = useMemo(() => getUniquePerfumeNotes(perfume), [perfume]);
+  const primaryFilterOccasion = useMemo(() => {
+    const canonical = perfume.occasions.find((occ) => OCCASION_OPTIONS.includes(occ));
+    return canonical ?? perfume.occasions[0] ?? null;
+  }, [perfume.occasions]);
   const purchaseOptions = useMemo(() => resolvePerfumePurchaseOptions(perfume), [perfume]);
   const viewedStores = hasExternalOriginal
     ? `Loja oficial ${perfume.brand} e revendedores autorizados no Brasil`
@@ -240,7 +260,14 @@ export function PerfumeDetailView({
               <div>
                 <span className="text-[11px] text-slate block">Perfil e Ano</span>
                 <strong className="text-charcoal font-semibold">
-                  {perfume.year ? `${perfume.audience}, ${perfume.year}` : perfume.audience}
+                  {(() => {
+                    const effectiveAudience = formatAudienceBadgeLabel(
+                      resolveEffectiveAudience(perfume),
+                    );
+                    return perfume.year
+                      ? `${effectiveAudience}, ${perfume.year}`
+                      : effectiveAudience;
+                  })()}
                 </strong>
               </div>
               <div>
@@ -301,11 +328,14 @@ export function PerfumeDetailView({
                   {perfume.projection}
                 </strong>
               </div>
-              <div className="bg-alabaster rounded-2xl p-3.5 border border-hairline flex flex-col justify-between">
+              <div className="bg-alabaster rounded-2xl p-3.5 border border-hairline">
                 <span className="text-[11px] uppercase tracking-wider text-slate block">Faixa de Preço</span>
-                <div className="mt-1">
-                  <PriceTierBadge priceRange={viewedPriceRange} size="md" align="right" />
-                </div>
+                <strong
+                  title={viewedPriceRange}
+                  className="text-xs sm:text-sm font-semibold text-charcoal mt-0.5 block tabular-nums"
+                >
+                  {parsedViewedPrice.shortLabel}
+                </strong>
               </div>
             </div>
 
@@ -354,138 +384,170 @@ export function PerfumeDetailView({
               </div>
             </div>
 
-            <div className="pt-1 space-y-3">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h2 className="text-xs font-bold uppercase tracking-wider text-charcoal">
-                  Principais Acordes
-                </h2>
-                <div className="flex flex-wrap items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={() => onSearchByAccords(perfume)}
-                    className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition"
-                  >
-                    <SlidersIcon className="w-3.5 h-3.5" />
-                    <span>Buscar por estes acordes</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => onToggleFavorite(perfume.id)}
-                    aria-pressed={isFavorite}
-                    className={`min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border transition ${
-                      isFavorite
-                        ? 'bg-[#F9EFEE] text-[#8C3B32] border-[#C9857C]/60'
-                        : 'bg-alabaster text-charcoal border-hairline hover:bg-sand'
-                    }`}
-                  >
-                    <HeartIcon className="w-3.5 h-3.5" filled={isFavorite} />
-                    <span>{isFavorite ? 'Nos favoritos' : 'Favoritar'}</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => onToggleCompare(perfume.id)}
-                    aria-pressed={isInComparison}
-                    className={`min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border transition ${
-                      isInComparison
-                        ? 'bg-sand text-charcoal border-sage'
-                        : 'bg-alabaster text-charcoal border-hairline hover:bg-sand'
-                    }`}
-                  >
-                    {isInComparison ? (
-                      <>
-                        <CheckIcon className="w-3.5 h-3.5 text-sage" />
-                        <span>Salvo no comparador</span>
-                      </>
-                    ) : (
-                      <>
-                        <CompareScaleIcon className="w-3.5 h-3.5 text-sage" />
-                        <span>Comparar</span>
-                      </>
-                    )}
-                  </button>
-                </div>
-              </div>
-
-              <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-2xl bg-alabaster border border-hairline px-3.5 py-2.5">
-                <div className="space-y-0.5">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-charcoal block">
-                    Sua avaliação
-                  </span>
-                  <span className="text-[11px] text-slate block">
-                    {userRating === 'love'
-                      ? 'Você marcou como Amei (peso reforçado nas recomendações).'
-                      : userRating === 'like'
-                        ? 'Você marcou como Gostei para melhorar suas recomendações.'
-                        : userRating === 'dislike'
-                          ? 'Você marcou como Não gostei. Evitaremos perfis parecidos.'
-                          : 'Avalie para personalizar o filtro de recomendações do catálogo.'}
-                  </span>
-                </div>
-                <PerfumeRatingControl
-                  perfumeId={perfume.id}
-                  perfumeName={perfume.name}
-                  rating={userRating}
-                  onRate={onRatePerfume}
-                  variant="labeled"
-                />
-              </div>
-
-              <div className="space-y-2">
-                {perfume.accords.map((accord) => {
-                  const palette = ACCORD_PALETTE[accord.name];
-                  return (
-                    <div
-                      key={accord.name}
-                      className="w-full bg-alabaster rounded-lg overflow-hidden h-8 flex items-center"
-                    >
-                      <div
-                        style={{
-                          width: `${accord.pct}%`,
-                          backgroundColor: palette.bg,
-                          color: palette.text,
-                        }}
-                        className="h-full rounded-r-lg px-3 flex items-center justify-between gap-2 text-xs font-semibold capitalize transition-all duration-300"
-                      >
-                        <span className="truncate">{accord.name}</span>
-                        <span className="text-[11px] tabular-nums shrink-0">{accord.pct}%</span>
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
+            <div
+              aria-label="Avaliação, favoritos e comparação"
+              className="flex flex-wrap items-center gap-2 pt-1"
+            >
+              <PerfumeRatingControl
+                perfumeId={perfume.id}
+                perfumeName={perfume.name}
+                rating={userRating}
+                onRate={onRatePerfume}
+                variant="responsive"
+              />
+              <span className="w-px h-6 bg-hairline mx-0.5" aria-hidden="true" />
+              <button
+                type="button"
+                onClick={() => onToggleFavorite(perfume.id)}
+                aria-pressed={isFavorite}
+                aria-label={isFavorite ? 'Nos favoritos' : 'Favoritar'}
+                title={isFavorite ? 'Remover dos favoritos' : 'Favoritar'}
+                className={`min-w-[44px] min-h-[44px] inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-xl border text-xs font-semibold transition ${
+                  isFavorite
+                    ? 'bg-[#F9EFEE] text-[#8C3B32] border-[#C9857C]/60'
+                    : 'bg-alabaster text-slate border-hairline hover:text-[#B8685E] hover:bg-sand'
+                }`}
+              >
+                <HeartIcon className="w-4 h-4 shrink-0" filled={isFavorite} />
+                <span className="hidden sm:inline">
+                  {isFavorite ? 'Nos favoritos' : 'Favoritar'}
+                </span>
+              </button>
+              <button
+                type="button"
+                onClick={() => onToggleCompare(perfume.id)}
+                aria-pressed={isInComparison}
+                aria-label={isInComparison ? 'Salvo no comparador' : 'Comparar'}
+                title={isInComparison ? 'Remover do comparador' : 'Comparar'}
+                className={`min-w-[44px] min-h-[44px] inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-xl border text-xs font-semibold transition ${
+                  isInComparison
+                    ? 'bg-sand text-sage-dark border-sage'
+                    : 'bg-alabaster text-slate border-hairline hover:text-charcoal hover:bg-sand'
+                }`}
+              >
+                <CompareScaleIcon className="w-4 h-4 shrink-0" />
+                <span className="hidden sm:inline">
+                  {isInComparison ? 'Salvo no comparador' : 'Comparar'}
+                </span>
+              </button>
             </div>
           </div>
         </div>
       </section>
 
+      <section
+        aria-label="Principais Acordes"
+        className="bg-white rounded-3xl border border-hairline p-5 sm:p-6 space-y-5"
+      >
+        <div className="flex flex-wrap items-start justify-between gap-3">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.14em] text-sage font-bold">
+              Perfil Olfativo
+            </p>
+            <h2 className="font-serif text-2xl font-semibold text-charcoal mt-0.5">
+              Principais Acordes
+            </h2>
+          </div>
+          <button
+            type="button"
+            onClick={() => onSearchByAccords(perfume)}
+            className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition shrink-0"
+          >
+            <SlidersIcon className="w-3.5 h-3.5" />
+            <span>Buscar por estes acordes</span>
+          </button>
+        </div>
+
+        <div className="space-y-2">
+          {perfume.accords.map((accord) => {
+            const palette = ACCORD_PALETTE[accord.name];
+            return (
+              <div
+                key={accord.name}
+                className="w-full bg-alabaster rounded-lg overflow-hidden h-8 flex items-center"
+              >
+                <div
+                  style={{
+                    width: `${accord.pct}%`,
+                    backgroundColor: palette.bg,
+                    color: palette.text,
+                  }}
+                  className="h-full rounded-r-lg px-3 flex items-center justify-between gap-2 text-xs font-semibold capitalize transition-all duration-300"
+                >
+                  <span className="truncate">{accord.name}</span>
+                  <span className="text-[11px] tabular-nums shrink-0">{accord.pct}%</span>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6">
         <section className="lg:col-span-6 bg-white rounded-3xl border border-hairline p-5 sm:p-6 space-y-5">
-          <div>
-            <p className="text-[11px] uppercase tracking-[0.14em] text-sage font-bold">Estrutura Olfativa</p>
-            <h2 className="font-serif text-2xl font-semibold text-charcoal mt-0.5">Pirâmide de Notas</h2>
-            {perfume.isPartialSheet && (
-              <p className="text-xs text-slate mt-1.5 bg-alabaster border border-hairline rounded-xl px-3 py-2">
-                Ficha resumida: as notas abaixo refletem apenas o que é divulgado oficialmente pela marca, sem preenchimento estimado.
-              </p>
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <p className="text-[11px] uppercase tracking-[0.14em] text-sage font-bold">Estrutura Olfativa</p>
+              <h2 className="font-serif text-2xl font-semibold text-charcoal mt-0.5">Pirâmide de Notas</h2>
+            </div>
+            {uniquePerfumeNotes.length > 0 && (
+              <button
+                type="button"
+                onClick={() => onSearchByNotes(perfume)}
+                className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition shrink-0"
+              >
+                <SlidersIcon className="w-3.5 h-3.5" />
+                <span>Buscar por estas notas</span>
+              </button>
             )}
           </div>
+          {perfume.isPartialSheet && (
+            <p className="text-xs text-slate bg-alabaster border border-hairline rounded-xl px-3 py-2">
+              Ficha resumida: as notas abaixo refletem apenas o que é divulgado oficialmente pela marca, sem preenchimento estimado.
+            </p>
+          )}
 
           <div className="space-y-3.5">
-            <PyramidCard title="1. Notas de Topo (Saída)" duration="5 a 20 min" notes={perfume.pyramid.topo} />
+            <PyramidCard
+              title="1. Notas de Topo (Saída)"
+              duration="5 a 20 min"
+              notes={perfume.pyramid.topo}
+              onSelectNote={onSearchBySingleNote}
+            />
             <PyramidCard
               title="2. Notas de Coração (Corpo)"
               duration="20 min a 4h"
               notes={perfume.pyramid.coracao}
+              onSelectNote={onSearchBySingleNote}
             />
-            <PyramidCard title="3. Notas de Fundo (Base)" duration="4h a 12h+" notes={perfume.pyramid.fundo} />
+            <PyramidCard
+              title="3. Notas de Fundo (Base)"
+              duration="4h a 12h+"
+              notes={perfume.pyramid.fundo}
+              onSelectNote={onSearchBySingleNote}
+            />
           </div>
         </section>
 
         <section className="lg:col-span-6 bg-white rounded-3xl border border-hairline p-5 sm:p-6 flex flex-col justify-between gap-5">
-          <div>
-            <p className="text-[11px] uppercase tracking-[0.14em] text-sage font-bold">Clima e Momento</p>
-            <h2 className="font-serif text-2xl font-semibold text-charcoal mt-0.5">Quando Usar</h2>
-            <p className="text-xs text-slate mt-1">
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <p className="text-[11px] uppercase tracking-[0.14em] text-sage font-bold">Clima e Momento</p>
+                <h2 className="font-serif text-2xl font-semibold text-charcoal mt-0.5">Quando Usar</h2>
+              </div>
+              {primaryFilterOccasion && (
+                <button
+                  type="button"
+                  onClick={() => onSearchByOccasion(primaryFilterOccasion)}
+                  className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage hover:bg-sage-dark text-white text-xs font-semibold transition shrink-0"
+                >
+                  <SlidersIcon className="w-3.5 h-3.5" />
+                  <span>Buscar por {primaryFilterOccasion}</span>
+                </button>
+              )}
+            </div>
+            <p className="text-xs text-slate">
               Adequação estimada pela volatilidade das notas e pela concentração de essência.
             </p>
           </div>
@@ -510,16 +572,24 @@ export function PerfumeDetailView({
             ))}
           </div>
 
-          <div className="pt-3 border-t border-hairline flex flex-wrap items-center gap-2">
-            <span className="text-xs font-semibold text-slate mr-1">Ocasiões recomendadas:</span>
-            {perfume.occasions.map((occasion) => (
-              <span
-                key={occasion}
-                className="px-3 py-1 rounded-lg bg-sand text-charcoal text-xs font-medium"
-              >
-                {occasion}
-              </span>
-            ))}
+          <div className="pt-3 border-t border-hairline space-y-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-xs font-semibold text-slate mr-1">Ocasiões recomendadas:</span>
+              {perfume.occasions.map((occasion) => (
+                <button
+                  key={occasion}
+                  type="button"
+                  onClick={() => onSearchByOccasion(occasion)}
+                  title={`Filtrar catálogo por ${occasion}`}
+                  className="min-h-[36px] px-3 py-1 rounded-lg bg-sand hover:bg-sage hover:text-white text-charcoal text-xs font-medium transition cursor-pointer"
+                >
+                  {occasion}
+                </button>
+              ))}
+            </div>
+            <p className="text-[11px] text-slate">
+              Clique em uma ocasião para filtrar o catálogo por este momento de uso.
+            </p>
           </div>
         </section>
       </div>
@@ -1023,10 +1093,12 @@ function PyramidCard({
   title,
   duration,
   notes,
+  onSelectNote,
 }: {
   readonly title: string;
   readonly duration: string;
   readonly notes: readonly string[];
+  readonly onSelectNote: (note: string) => void;
 }) {
   return (
     <div className="bg-alabaster rounded-2xl p-4 border border-hairline space-y-2.5">
@@ -1039,12 +1111,15 @@ function PyramidCard({
       ) : (
         <div className="flex flex-wrap gap-1.5">
           {notes.map((note) => (
-            <span
+            <button
               key={note}
-              className="px-3 py-1 rounded-full bg-white border border-hairline text-xs text-charcoal font-medium"
+              type="button"
+              onClick={() => onSelectNote(note)}
+              title={`Filtrar catálogo pela nota ${note}`}
+              className="min-h-[32px] px-3 py-1 rounded-full bg-white hover:bg-sage hover:text-white hover:border-sage border border-hairline text-xs text-charcoal font-medium transition cursor-pointer"
             >
               {note}
-            </span>
+            </button>
           ))}
         </div>
       )}

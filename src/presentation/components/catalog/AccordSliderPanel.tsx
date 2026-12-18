@@ -6,6 +6,11 @@ import type {
   PerfumeOrigin,
 } from '../../../domain/entities/Perfume';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
+import {
+  AUDIENCE_FILTER_OPTIONS,
+  formatAudienceFilterLabel,
+  type AudienceFilter,
+} from '../../../domain/services/audienceFilterUtils';
 import type { NoteOption } from '../../../domain/services/noteFilterUtils';
 import {
   formatPriceRangeFilterLabel,
@@ -36,6 +41,7 @@ interface AccordSliderPanelProps {
   readonly searchQuery: string;
   readonly categoryFilter: 'todos' | PerfumeCategory;
   readonly originFilter: 'todas' | PerfumeOrigin;
+  readonly audienceFilter: AudienceFilter;
   readonly brandFilter: 'todas' | string;
   readonly availableBrands: readonly string[];
   readonly lineFilter: 'todas' | string;
@@ -60,6 +66,7 @@ interface AccordSliderPanelProps {
   readonly onSearchChange: (value: string) => void;
   readonly onCategoryChange: (value: 'todos' | PerfumeCategory) => void;
   readonly onOriginChange: (value: 'todas' | PerfumeOrigin) => void;
+  readonly onAudienceChange: (value: AudienceFilter) => void;
   readonly onBrandChange: (value: 'todas' | string) => void;
   readonly onLineChange: (value: 'todas' | string) => void;
   readonly onConcentrationChange: (value: 'todas' | ConcentrationType) => void;
@@ -88,6 +95,7 @@ export function AccordSliderPanel({
   searchQuery,
   categoryFilter,
   originFilter,
+  audienceFilter,
   brandFilter,
   availableBrands,
   lineFilter,
@@ -112,6 +120,7 @@ export function AccordSliderPanel({
   onSearchChange,
   onCategoryChange,
   onOriginChange,
+  onAudienceChange,
   onBrandChange,
   onLineChange,
   onConcentrationChange,
@@ -132,6 +141,7 @@ export function AccordSliderPanel({
     noteFilters.length +
     (categoryFilter !== 'todos' ? 1 : 0) +
     (originFilter !== 'todas' ? 1 : 0) +
+    (audienceFilter !== 'todos' ? 1 : 0) +
     (brandFilter !== 'todas' ? 1 : 0) +
     (lineFilter !== 'todas' ? 1 : 0) +
     (concentrationFilter !== 'todas' ? 1 : 0) +
@@ -146,6 +156,7 @@ export function AccordSliderPanel({
   if (recommendationFilter) minimizedSummaryChips.push('Recomendados para você');
   if (originFilter !== 'todas') minimizedSummaryChips.push(`Origem: ${originFilter}`);
   if (categoryFilter !== 'todos') minimizedSummaryChips.push(`Categoria: ${categoryFilter}`);
+  if (audienceFilter !== 'todos') minimizedSummaryChips.push(`Público: ${audienceFilter}`);
   if (brandFilter !== 'todas') minimizedSummaryChips.push(`Marca: ${brandFilter}`);
   if (lineFilter !== 'todas') minimizedSummaryChips.push(`Linha: ${lineFilter}`);
   if (concentrationFilter !== 'todas') {
@@ -433,11 +444,23 @@ export function AccordSliderPanel({
             </div>
           </div>
 
-          {/* Zone 2: Standardized 5-Column Attribute Selects */}
+          {/* Zone 2: Standardized 3x2 Attribute Selects */}
           <div
-            className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3 w-full"
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3 w-full"
             onClick={() => onInteractFilters?.()}
           >
+            <AtelierFilterSelect
+              id="filtro-publico"
+              label="Público"
+              ariaLabel="Filtrar por público"
+              value={audienceFilter}
+              allValue="todos"
+              allLabel="Todos"
+              options={AUDIENCE_FILTER_OPTIONS}
+              formatOptionLabel={formatAudienceFilterLabel}
+              onChange={(value) => onAudienceChange(value as AudienceFilter)}
+            />
+
             <AtelierFilterSelect
               id="filtro-marca"
               label="Marca"

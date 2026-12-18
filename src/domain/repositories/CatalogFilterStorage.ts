@@ -5,12 +5,14 @@ import type {
   PerfumeOrigin,
 } from '../entities/Perfume';
 import type { AccordFilter } from '../services/CompatibilityScorer';
+import type { AudienceFilter } from '../services/audienceFilterUtils';
 import type { PriceRangeFilter } from '../services/perfumePriceUtils';
 
 export interface CatalogFilterSnapshot {
   readonly searchQuery: string;
   readonly categoryFilter: 'todos' | PerfumeCategory;
   readonly originFilter: 'todas' | PerfumeOrigin;
+  readonly audienceFilter: AudienceFilter;
   readonly brandFilter: 'todas' | string;
   readonly lineFilter: 'todas' | string;
   readonly concentrationFilter: 'todas' | ConcentrationType;
@@ -27,6 +29,7 @@ export const DEFAULT_CATALOG_FILTER_SNAPSHOT: CatalogFilterSnapshot = {
   searchQuery: '',
   categoryFilter: 'todos',
   originFilter: 'todas',
+  audienceFilter: 'todos',
   brandFilter: 'todas',
   lineFilter: 'todas',
   concentrationFilter: 'todas',
@@ -56,6 +59,7 @@ export function hasActiveCatalogFilters(snapshot: CatalogFilterSnapshot): boolea
     snapshot.searchQuery.trim().length > 0 ||
     snapshot.categoryFilter !== 'todos' ||
     snapshot.originFilter !== 'todas' ||
+    snapshot.audienceFilter !== 'todos' ||
     snapshot.brandFilter !== 'todas' ||
     snapshot.lineFilter !== 'todas' ||
     snapshot.concentrationFilter !== 'todas' ||

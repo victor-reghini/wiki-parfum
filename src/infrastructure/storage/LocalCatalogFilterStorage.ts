@@ -12,6 +12,10 @@ import {
   type ICatalogFilterStorage,
 } from '../../domain/repositories/CatalogFilterStorage';
 import type { AccordFilter } from '../../domain/services/CompatibilityScorer';
+import {
+  AUDIENCE_FILTER_OPTIONS,
+  type AudienceFilter,
+} from '../../domain/services/audienceFilterUtils';
 import { normalizeNoteText } from '../../domain/services/noteFilterUtils';
 import {
   PRICE_RANGE_FILTER_OPTIONS,
@@ -23,6 +27,7 @@ export const CATALOG_FILTER_STORAGE_KEY = 'wiki-parfum:catalog-filters-v1';
 
 const VALID_CATEGORIES = new Set<PerfumeCategory>(['Original', 'Similar', 'Inspirado']);
 const VALID_ORIGINS = new Set<PerfumeOrigin>(['Nacional', 'Internacional']);
+const VALID_AUDIENCES = new Set<AudienceFilter>(['todos', ...AUDIENCE_FILTER_OPTIONS]);
 const VALID_CONCENTRATIONS = new Set<ConcentrationType>(CONCENTRATION_TYPE_OPTIONS);
 const VALID_ACCORDS = new Set<AccordName>(ALL_ACCORD_NAMES);
 const VALID_PRICE_RANGES = new Set<PriceRangeFilter>(['todos', ...PRICE_RANGE_FILTER_OPTIONS]);
@@ -135,6 +140,14 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
           ? (record.originFilter as PerfumeOrigin)
           : DEFAULT_CATALOG_FILTER_SNAPSHOT.originFilter;
 
+      const rawAudience =
+        typeof record.audienceFilter === 'string' ? record.audienceFilter.trim() : '';
+      const audienceFilter: AudienceFilter = VALID_AUDIENCES.has(rawAudience as AudienceFilter)
+        ? (rawAudience as AudienceFilter)
+        : rawAudience === 'Compartilhável'
+          ? 'Unissex'
+          : DEFAULT_CATALOG_FILTER_SNAPSHOT.audienceFilter;
+
       const concentrationFilter: 'todas' | ConcentrationType =
         typeof record.concentrationFilter === 'string' &&
         VALID_CONCENTRATIONS.has(record.concentrationFilter as ConcentrationType)
@@ -177,6 +190,7 @@ export class LocalCatalogFilterStorage implements ICatalogFilterStorage {
         searchQuery,
         categoryFilter,
         originFilter,
+        audienceFilter,
         brandFilter,
         lineFilter,
         concentrationFilter,

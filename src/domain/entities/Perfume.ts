@@ -4,7 +4,7 @@ export type PerfumeOrigin = 'Nacional' | 'Internacional';
 
 export type ConcentrationType = 'Body Splash' | 'Deo Colônia' | 'EDT' | 'EDP' | 'Parfum';
 
-export type AudienceProfile = 'Masculino' | 'Feminino' | 'Compartilhável';
+export type AudienceProfile = 'Masculino' | 'Feminino' | 'Compartilhável' | 'Infantil';
 
 export type AccordName =
   | 'baunilha'

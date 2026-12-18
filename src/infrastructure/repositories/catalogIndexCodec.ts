@@ -33,6 +33,7 @@ const AUDIENCES_ENUM: readonly AudienceProfile[] = [
   'Masculino',
   'Feminino',
   'Compartilhável',
+  'Infantil',
 ];
 const GLASS_STYLES_ENUM: readonly BottleGlassStyle[] = ['clear', 'tinted', 'smoked', 'opaque'];
 const PURCHASE_LINK_TYPES_ENUM: readonly PurchaseLinkType[] = [

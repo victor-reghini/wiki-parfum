@@ -3,6 +3,10 @@ import type { RankedPerfume } from '../../../application/useCases/RankPerfumesUs
 import type { PerfumeRatingValue } from '../../../domain/entities/Rating';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
 import {
+  formatAudienceBadgeLabel,
+  resolveEffectiveAudience,
+} from '../../../domain/services/audienceFilterUtils';
+import {
   getUniquePerfumeNotes,
   normalizeNoteText,
 } from '../../../domain/services/noteFilterUtils';
@@ -145,6 +149,9 @@ export const PerfumeCard = memo(function PerfumeCard({
               <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-sand text-charcoal">
                 {perfume.origin}
               </span>
+              <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-alabaster border border-hairline text-charcoal">
+                {formatAudienceBadgeLabel(resolveEffectiveAudience(perfume))}
+              </span>
               <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-sage/12 text-sage-dark">
                 {perfume.concentrationShort}
               </span>
@@ -164,7 +171,7 @@ export const PerfumeCard = memo(function PerfumeCard({
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <span>Faixa de preço:</span>
-                <PriceTierBadge parsedPrice={priceInfo} size="sm" align="center" />
+                <PriceTierBadge parsedPrice={priceInfo} size="sm" align="right" />
               </span>
             </div>
 
@@ -196,9 +203,16 @@ export const PerfumeCard = memo(function PerfumeCard({
 
         {visibleNotes.length > 0 && (
           <div className="space-y-1.5">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate block">
-              Notas
-            </span>
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate block">
+                Notas
+              </span>
+              {item.totalNoteFilters && item.totalNoteFilters > 1 && item.matchedNotesCount ? (
+                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-sage/12 text-sage-dark tabular-nums">
+                  {item.matchedNotesCount}/{item.totalNoteFilters} em comum
+                </span>
+              ) : null}
+            </div>
             <div className="flex flex-wrap items-center gap-1.5">
               {visibleNotes.map((note) => {
                 const isFiltered = Boolean(

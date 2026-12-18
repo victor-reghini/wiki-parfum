@@ -356,6 +356,36 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
     [catalog, showToast],
   );
 
+  const handleSearchByNotes = useCallback(
+    (perfume: Perfume) => {
+      catalog.loadNotesFromPerfume(perfume);
+      setCurrentPage('catalog');
+      pushBrowserRoute({ page: 'catalog' });
+      showToast(`Notas filtradas conforme ${perfume.name}, ordenadas por notas em comum.`);
+    },
+    [catalog, showToast],
+  );
+
+  const handleSearchBySingleNote = useCallback(
+    (note: string) => {
+      catalog.loadSingleNoteFilter(note);
+      setCurrentPage('catalog');
+      pushBrowserRoute({ page: 'catalog' });
+      showToast(`Catálogo filtrado pela nota ${note}.`);
+    },
+    [catalog, showToast],
+  );
+
+  const handleSearchByOccasion = useCallback(
+    (occasion: string) => {
+      catalog.loadOccasionFilter(occasion);
+      setCurrentPage('catalog');
+      pushBrowserRoute({ page: 'catalog' });
+      showToast(`Catálogo filtrado por ocasião: ${occasion}.`);
+    },
+    [catalog, showToast],
+  );
+
   const handleExploreCategory = useCallback(
     (category: PerfumeCategory) => {
       catalog.clearAllFilters();
@@ -627,6 +657,7 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
           searchQuery={catalog.searchQuery}
           categoryFilter={catalog.categoryFilter}
           originFilter={catalog.originFilter}
+          audienceFilter={catalog.audienceFilter}
           brandFilter={catalog.brandFilter}
           availableBrands={catalog.availableBrands}
           lineFilter={catalog.lineFilter}
@@ -653,6 +684,7 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
           onSearchChange={catalog.setSearchQuery}
           onCategoryChange={catalog.setCategoryFilter}
           onOriginChange={catalog.setOriginFilter}
+          onAudienceChange={catalog.setAudienceFilter}
           onBrandChange={catalog.setBrandFilter}
           onLineChange={catalog.setLineFilter}
           onConcentrationChange={catalog.setConcentrationFilter}
@@ -742,6 +774,9 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
               onFilterByLine={handleFilterByLineFromBreadcrumb}
               onSelectPerfume={openPerfumeDetail}
               onSearchByAccords={handleSearchByAccords}
+              onSearchByNotes={handleSearchByNotes}
+              onSearchBySingleNote={handleSearchBySingleNote}
+              onSearchByOccasion={handleSearchByOccasion}
               onToggleCompare={handleToggleCompare}
               onToggleFavorite={handleToggleFavorite}
               onRatePerfume={handleRatePerfume}

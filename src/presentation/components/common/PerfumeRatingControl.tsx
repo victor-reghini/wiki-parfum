@@ -7,7 +7,7 @@ interface PerfumeRatingControlProps {
   readonly perfumeName: string;
   readonly rating: PerfumeRatingValue | null;
   readonly onRate: (perfumeId: string, rating: PerfumeRatingValue) => void;
-  readonly variant?: 'compact' | 'labeled';
+  readonly variant?: 'compact' | 'labeled' | 'responsive';
 }
 
 const RATING_OPTIONS: readonly {
@@ -66,17 +66,22 @@ export const PerfumeRatingControl = memo(function PerfumeRatingControl({
             aria-label={ariaLabel}
             title={option.title}
             className={`relative z-10 cursor-pointer min-h-[44px] inline-flex items-center justify-center gap-1.5 rounded-xl border text-xs font-semibold transition ${
-              variant === 'labeled' ? 'px-3 py-2' : 'min-w-[44px] px-2.5 py-2'
+              variant === 'labeled'
+                ? 'px-3 py-2'
+                : variant === 'responsive'
+                  ? 'min-w-[44px] px-2.5 sm:px-3.5 py-2'
+                  : 'min-w-[44px] px-2.5 py-2'
             } ${
               active
                 ? option.activeClasses
                 : 'bg-alabaster text-slate border-hairline hover:text-charcoal hover:bg-sand'
             }`}
           >
-            {option.value === 'dislike' && <ThumbDownIcon className="w-4 h-4" filled={active} />}
-            {option.value === 'like' && <ThumbUpIcon className="w-4 h-4" filled={active} />}
-            {option.value === 'love' && <DoubleThumbUpIcon className="w-4 h-4" filled={active} />}
+            {option.value === 'dislike' && <ThumbDownIcon className="w-4 h-4 shrink-0" filled={active} />}
+            {option.value === 'like' && <ThumbUpIcon className="w-4 h-4 shrink-0" filled={active} />}
+            {option.value === 'love' && <DoubleThumbUpIcon className="w-4 h-4 shrink-0" filled={active} />}
             {variant === 'labeled' && <span>{option.shortLabel}</span>}
+            {variant === 'responsive' && <span className="hidden sm:inline">{option.shortLabel}</span>}
           </button>
         );
       })}

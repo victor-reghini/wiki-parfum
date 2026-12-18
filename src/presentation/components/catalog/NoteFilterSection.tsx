@@ -267,7 +267,7 @@ export function NoteFilterSection({
           </div>
           {selectedNotes.length > 1 && (
             <p className="text-[11px] text-slate">
-              Exibindo perfumes que contêm todas as notas selecionadas (topo, coração ou fundo).
+              Exibindo primeiro os perfumes com mais notas em comum (topo, coração ou fundo).
             </p>
           )}
         </div>

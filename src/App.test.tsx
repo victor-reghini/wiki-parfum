@@ -129,6 +129,15 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
 
     await user.click(screen.getByRole('button', { name: 'Todos' }));
+    await selectAtelierFilter(user, /Filtrar por público/i, 'Infantil');
+    expect(screen.getByText('Cebolinha Desodorante Colônia')).toBeTruthy();
+    expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
+    await user.click(screen.getByRole('button', { name: /Limpar filtro de público/i }));
+
+    await selectAtelierFilter(user, /Filtrar por público/i, 'Unissex (Compartilhável)');
+    expect(screen.getAllByText('Unissex').length).toBeGreaterThan(0);
+    await user.click(screen.getByRole('button', { name: /Limpar filtro de público/i }));
+
     await selectAtelierFilter(user, /Filtrar por ocasião/i, 'Inverno');
     await user.click(screen.getByRole('button', { name: /Ver todas/i }));
     expect(screen.getByText('Sauvage Elixir')).toBeTruthy();
@@ -548,6 +557,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.getByText('24 Faubourg')).toBeTruthy();
     expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
     const resultsRegion = screen.getByRole('region', { name: 'Resultados do catálogo' });
+    expect(within(resultsRegion).getAllByText('2/2 em comum').length).toBeGreaterThan(0);
     expect(within(resultsRegion).getAllByText('Baunilha').length).toBeGreaterThan(0);
     expect(within(resultsRegion).getAllByText('Íris').length).toBeGreaterThan(0);
     expect(within(resultsRegion).queryByText(/Baunilha \((Topo|Coração|Fundo)/i)).toBeNull();
@@ -592,7 +602,7 @@ describe('Wiki Parfum interactive flows', () => {
     const recCardContainer = recCardButton.closest('div.bg-white') as HTMLElement;
     const recPriceBtn = within(recCardContainer).getByRole('button', { name: /Faixa de preço \$\$/i });
     await user.click(recPriceBtn);
-    expect(within(recCardContainer).getByRole('tooltip').textContent).toContain(
+    expect(screen.getByRole('tooltip').textContent).toContain(
       'R$ 135 a R$ 169 (ref. BR)',
     );
 
@@ -606,7 +616,7 @@ describe('Wiki Parfum interactive flows', () => {
     });
     const compPriceBtn = within(comparisonDialog).getByRole('button', { name: /Faixa de preço \$\$/i });
     await user.click(compPriceBtn);
-    const compTooltip = within(comparisonDialog).getByRole('tooltip');
+    const compTooltip = screen.getByRole('tooltip');
     expect(compTooltip.textContent).toContain('R$ 135 a R$ 169 (ref. BR)');
     expect(compTooltip.textContent).not.toContain('R$ 490 a R$ 650 (ref. BR)');
   });
@@ -618,6 +628,15 @@ describe('Wiki Parfum interactive flows', () => {
 
     expect(await screen.findByRole('heading', { level: 1, name: 'Afriq' })).toBeTruthy();
     expect(screen.getByText('Perfume Visualizado')).toBeTruthy();
+
+    // Hero KPI shows BRL currency range directly, and icon-only quick actions sit above the standalone Principais Acordes card
+    expect(screen.getByText('R$ 135 a R$ 185')).toBeTruthy();
+    const quickActions = screen.getByLabelText('Avaliação, favoritos e comparação');
+    expect(within(quickActions).getByRole('button', { name: 'Favoritar' })).toBeTruthy();
+    expect(within(quickActions).getByRole('button', { name: 'Comparar' })).toBeTruthy();
+    expect(within(quickActions).getByRole('button', { name: /Amei Afriq/i })).toBeTruthy();
+    expect(screen.getByRole('region', { name: 'Principais Acordes' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Buscar por estas notas' })).toBeTruthy();
 
     // Top-of-page purchase link for Ohana Kameala routes to its official store
     const topBuyRegion = screen.getByLabelText('Links de compra do perfume');
@@ -668,7 +687,20 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(screen.getByRole('button', { name: /Ver ficha da versão original/i }));
     expect(await screen.findByRole('heading', { level: 1, name: 'Olympéa' })).toBeTruthy();
     expect(window.location.search).toBe('?perfume=olympea-edp');
-  }, 15_000);
+
+    // Filter catalog by notes directly from the detail pyramid card
+    await user.click(screen.getByRole('button', { name: 'Buscar por estas notas' }));
+    await screen.findByRole('heading', { name: 'Catálogo' });
+    expect(screen.getByText(/Notas de Olympéa/i)).toBeTruthy();
+    expect(screen.getAllByText(/em comum/i).length).toBeGreaterThan(0);
+
+    // Return to detail and filter by occasion directly from Quando Usar card
+    await user.click(screen.getByRole('button', { name: 'Olympéa' }));
+    await screen.findByRole('heading', { level: 1, name: 'Olympéa' });
+    await user.click(screen.getByRole('button', { name: /^Buscar por Noite$/i }));
+    await screen.findByRole('heading', { name: 'Catálogo' });
+    expect(screen.getByText('Ocasião: Noite')).toBeTruthy();
+  }, 20_000);
 
   it('saves and persists favorite perfumes in localStorage and exposes the Favoritos menu', async () => {
     const user = userEvent.setup();
@@ -825,15 +857,16 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.queryByRole('button', { name: 'Malbec Tradicional' })).toBeNull();
     expect(screen.getAllByText(/% afim/i).length).toBeGreaterThan(0);
 
-    // Open a perfume detail view and verify labeled rating controls work
+    // Open a perfume detail view and verify icon-only rating controls toggle active state
     await user.click(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' }));
     expect(await screen.findByRole('heading', { name: 'Bleu de Chanel Eau de Parfum' })).toBeTruthy();
     await user.click(
       screen.getByRole('button', { name: 'Gostei de Bleu de Chanel Eau de Parfum' }),
     );
-    expect(
-      screen.getByText(/Você marcou como Gostei para melhorar suas recomendações/i),
-    ).toBeTruthy();
+    const activeLikeBtn = screen.getByRole('button', {
+      name: 'Remover gostei de Bleu de Chanel Eau de Parfum',
+    });
+    expect(activeLikeBtn.getAttribute('aria-pressed')).toBe('true');
 
     // Remount app and confirm ratings and active recommendation filter persist via localStorage
     firstRender.unmount();

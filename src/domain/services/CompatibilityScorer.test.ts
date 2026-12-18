@@ -335,7 +335,7 @@ describe('RankPerfumesUseCase', () => {
     expect(perfumeHasAllNotes(pimentaRosaOnly!, ['Rosa'])).toBe(false);
     expect(perfumeHasAllNotes(pimentaRosaOnly!, ['pimenta rosa'])).toBe(true);
 
-    // Multi-note AND filtering + layer extraction
+    // Multi-note ranking: perfumes don't need all notes, but those with more notes in common rank first
     const byMultipleNotes = useCase.execute(PERFUMES_CATALOG, {
       searchQuery: '',
       category: 'todos',
@@ -345,15 +345,24 @@ describe('RankPerfumesUseCase', () => {
       concentrationType: 'todas',
       occasion: 'todas',
       accordFilters: [],
-      noteFilters: ['Bergamota', 'Baunilha'],
+      noteFilters: ['Bergamota', 'Baunilha', 'Lavanda'],
     });
     expect(byMultipleNotes.length).toBeGreaterThan(0);
-    expect(
-      byMultipleNotes.every((entry) => perfumeHasAllNotes(entry.perfume, ['Bergamota', 'Baunilha'])),
-    ).toBe(true);
+    expect(byMultipleNotes.every((entry) => (entry.matchedNotesCount ?? 0) >= 1)).toBe(true);
+    expect(byMultipleNotes[0].matchedNotesCount).toBe(3);
+    expect(byMultipleNotes.some((entry) => entry.matchedNotesCount === 1)).toBe(true);
+    for (let i = 1; i < byMultipleNotes.length; i += 1) {
+      expect(byMultipleNotes[i - 1].matchedNotesCount ?? 0).toBeGreaterThanOrEqual(
+        byMultipleNotes[i].matchedNotesCount ?? 0,
+      );
+    }
 
-    const matchedLayers = getMatchedPerfumeNotes(byMultipleNotes[0].perfume, ['Bergamota', 'Baunilha']);
-    expect(matchedLayers).toHaveLength(2);
+    const matchedLayers = getMatchedPerfumeNotes(byMultipleNotes[0].perfume, [
+      'Bergamota',
+      'Baunilha',
+      'Lavanda',
+    ]);
+    expect(matchedLayers).toHaveLength(3);
     expect(matchedLayers.every((m) => m.layers.length > 0)).toBe(true);
 
     const sampleWithDuplicates = {
@@ -511,6 +520,49 @@ describe('Price range filtering and catalog sorting', () => {
     expect(cheap.length).toBeGreaterThan(0);
     expect(cheap.every((r) => parsePerfumePriceBounds(r.perfume).tier.symbol === '$$')).toBe(true);
     expect(cheap.every((r) => matchesPriceRangeFilter(r.perfume, '$$'))).toBe(true);
+
+    const infantil = ranker.execute(PERFUMES_CATALOG, {
+      searchQuery: '',
+      category: 'todos',
+      origin: 'todas',
+      audience: 'Infantil',
+      brand: 'todas',
+      line: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(infantil.length).toBeGreaterThan(10);
+    expect(infantil.some((r) => r.perfume.id === 'cebolinha-jequiti')).toBe(true);
+    expect(infantil.some((r) => r.perfume.brand === 'Yves Saint Laurent')).toBe(false);
+
+    const masculino = ranker.execute(sample, {
+      searchQuery: '',
+      category: 'todos',
+      origin: 'todas',
+      audience: 'Masculino',
+      brand: 'todas',
+      line: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(masculino.length).toBeGreaterThan(0);
+    expect(masculino.every((r) => r.perfume.audience === 'Masculino')).toBe(true);
+
+    const unissex = ranker.execute(sample, {
+      searchQuery: '',
+      category: 'todos',
+      origin: 'todas',
+      audience: 'Unissex',
+      brand: 'todas',
+      line: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(unissex.length).toBeGreaterThan(0);
+    expect(unissex.every((r) => r.perfume.audience === 'Compartilhável')).toBe(true);
   });
 
   it('sorts catalog by price ascending/descending, name descending, and brand ascending/descending', () => {

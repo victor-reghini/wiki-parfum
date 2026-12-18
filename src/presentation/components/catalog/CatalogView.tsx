@@ -12,6 +12,7 @@ import type {
 } from '../../../domain/entities/Perfume';
 import type { PerfumeRatingsMap, PerfumeRatingValue } from '../../../domain/entities/Rating';
 import type { AccordFilter } from '../../../domain/services/CompatibilityScorer';
+import type { AudienceFilter } from '../../../domain/services/audienceFilterUtils';
 import type { NoteOption } from '../../../domain/services/noteFilterUtils';
 import type { PriceRangeFilter } from '../../../domain/services/perfumePriceUtils';
 import type { RatingTasteProfile } from '../../../domain/services/RatingRecommendationScorer';
@@ -40,6 +41,7 @@ interface CatalogViewProps {
   readonly searchQuery: string;
   readonly categoryFilter: 'todos' | PerfumeCategory;
   readonly originFilter: 'todas' | PerfumeOrigin;
+  readonly audienceFilter: AudienceFilter;
   readonly brandFilter: 'todas' | string;
   readonly availableBrands: readonly string[];
   readonly lineFilter: 'todas' | string;
@@ -66,6 +68,7 @@ interface CatalogViewProps {
   readonly onSearchChange: (value: string) => void;
   readonly onCategoryChange: (value: 'todos' | PerfumeCategory) => void;
   readonly onOriginChange: (value: 'todas' | PerfumeOrigin) => void;
+  readonly onAudienceChange: (value: AudienceFilter) => void;
   readonly onBrandChange: (value: 'todas' | string) => void;
   readonly onLineChange: (value: 'todas' | string) => void;
   readonly onConcentrationChange: (value: 'todas' | ConcentrationType) => void;
@@ -128,6 +131,7 @@ export function CatalogView({
   searchQuery,
   categoryFilter,
   originFilter,
+  audienceFilter,
   brandFilter,
   availableBrands,
   lineFilter,
@@ -154,6 +158,7 @@ export function CatalogView({
   onSearchChange,
   onCategoryChange,
   onOriginChange,
+  onAudienceChange,
   onBrandChange,
   onLineChange,
   onConcentrationChange,
@@ -182,6 +187,7 @@ export function CatalogView({
     searchQuery,
     categoryFilter,
     originFilter,
+    audienceFilter,
     brandFilter,
     lineFilter,
     concentrationFilter,
@@ -259,6 +265,7 @@ export function CatalogView({
         searchQuery={searchQuery}
         categoryFilter={categoryFilter}
         originFilter={originFilter}
+        audienceFilter={audienceFilter}
         brandFilter={brandFilter}
         availableBrands={availableBrands}
         lineFilter={lineFilter}
@@ -295,6 +302,7 @@ export function CatalogView({
         onSearchChange={onSearchChange}
         onCategoryChange={onCategoryChange}
         onOriginChange={onOriginChange}
+        onAudienceChange={onAudienceChange}
         onBrandChange={onBrandChange}
         onLineChange={onLineChange}
         onConcentrationChange={onConcentrationChange}

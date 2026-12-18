@@ -39,8 +39,9 @@ export function BookGuideIcon(props: IconProps) {
 
 export function CompareScaleIcon(props: IconProps) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true" {...props}>
-      <path strokeLinecap="round" strokeLinejoin="round" d="M4 7h16M4 17h16M8 7v10M16 7v10" />
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true" {...props}>
+      <path strokeLinecap="round" strokeLinejoin="round" d="M4 8h15m0 0-3.5-3.5M19 8l-3.5 3.5" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M20 16H5m0 0 3.5-3.5M5 16l3.5 3.5" />
     </svg>
   );
 }
