@@ -15,9 +15,14 @@ import type { PerfumeRatingValue } from './domain/entities/Rating';
 import type { SavedQuizState } from './domain/repositories/QuizStorage';
 import { appDependencies, type AppDependencies } from './infrastructure/di/container';
 import {
-  parseRouteFromSearch,
+  parseRouteFromLocation,
   pushBrowserRoute,
 } from './infrastructure/navigation/urlNavigation';
+import {
+  SITE_ORIGIN,
+  applyDocumentSeo,
+  buildPerfumeDetailSeo,
+} from './infrastructure/seo/documentSeo';
 import { CatalogView } from './presentation/components/catalog/CatalogView';
 import { LoadingState } from './presentation/components/common/StateFeedback';
 import { AppShell, type AppPage } from './presentation/components/layout/AppShell';
@@ -104,7 +109,10 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
   const favorites = useFavorites(dependencies);
 
   const initialRouteRef = useRef(
-    parseRouteFromSearch(typeof window !== 'undefined' ? window.location.search : ''),
+    parseRouteFromLocation(
+      typeof window !== 'undefined' ? window.location.pathname : '/',
+      typeof window !== 'undefined' ? window.location.search : '',
+    ),
   );
   const initialRoute = initialRouteRef.current;
 
@@ -176,7 +184,7 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
     if (typeof window === 'undefined') return undefined;
 
     const handlePopState = () => {
-      const route = parseRouteFromSearch(window.location.search);
+      const route = parseRouteFromLocation(window.location.pathname, window.location.search);
       if (route.page === 'detail') {
         setSelectedPerfumeId(route.perfumeId);
         setCurrentPage('detail');
@@ -492,21 +500,97 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
   useEffect(() => {
     if (typeof document === 'undefined') return;
     if (currentPage === 'detail' && selectedPerfume) {
-      document.title = `${selectedPerfume.name} - ${selectedPerfume.brand} | Wiki Parfum`;
+      applyDocumentSeo(buildPerfumeDetailSeo(selectedPerfume));
     } else if (currentPage === 'favorites') {
-      document.title = 'Favoritos | Wiki Parfum';
+      applyDocumentSeo({
+        title: 'Favoritos | Wiki Parfum',
+        description:
+          'Sua seleção pessoal de perfumes favoritos salvos no Wiki Parfum para comparar notas, fixação e preços.',
+        canonicalPath: '/favoritos',
+        robots: 'noindex, follow',
+        jsonLd: null,
+      });
     } else if (currentPage === 'compare') {
-      document.title = 'Comparador | Wiki Parfum';
+      applyDocumentSeo({
+        title: 'Comparador de Perfumes | Wiki Parfum',
+        description:
+          'Compare até 3 perfumes lado a lado por acordes, pirâmide olfativa, fixação, projeção e faixa de preço no Brasil.',
+        canonicalPath: '/comparar',
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          name: 'Comparador de Perfumes | Wiki Parfum',
+          url: `${SITE_ORIGIN}/comparar`,
+          inLanguage: 'pt-BR',
+        },
+      });
     } else if (currentPage === 'quiz') {
-      document.title = 'Quiz Olfativo | Wiki Parfum';
+      applyDocumentSeo({
+        title: 'Quiz Olfativo | Descubra seu Perfume Ideal - Wiki Parfum',
+        description:
+          'Responda ao Quiz Olfativo do Wiki Parfum e encontre perfumes nacionais, importados e contratipos sob medida para o seu estilo.',
+        canonicalPath: '/quiz',
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          name: 'Quiz Olfativo | Wiki Parfum',
+          url: `${SITE_ORIGIN}/quiz`,
+          inLanguage: 'pt-BR',
+        },
+      });
     } else if (currentPage === 'guide') {
-      document.title = 'Guia da Perfumaria | Wiki Parfum';
+      applyDocumentSeo({
+        title: 'Guia da Perfumaria: Pirâmide, Fixação e Concentrações | Wiki Parfum',
+        description:
+          'Entenda a diferença entre Body Splash, Deo Colônia, EDT, EDP e Parfum, pirâmide olfativa e dicas para fazer o perfume durar mais.',
+        canonicalPath: '/guia',
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'Guia da Perfumaria: Pirâmide, Fixação e Concentrações',
+          url: `${SITE_ORIGIN}/guia`,
+          inLanguage: 'pt-BR',
+        },
+      });
     } else if (currentPage === 'admin') {
-      document.title = 'Painel Administrativo | Wiki Parfum';
+      applyDocumentSeo({
+        title: 'Painel Administrativo | Wiki Parfum',
+        description: 'Gerenciamento editorial do catálogo Wiki Parfum.',
+        canonicalPath: '/admin',
+        robots: 'noindex, nofollow',
+        jsonLd: null,
+      });
+    } else if (catalog.brandFilter !== 'todas') {
+      applyDocumentSeo({
+        title: `Perfumes ${catalog.brandFilter} | Catálogo, Notas e Preços - Wiki Parfum`,
+        description: `Explore todos os perfumes da marca ${catalog.brandFilter} no Wiki Parfum, com notas olfativas, acordes, fixação e links de compra.`,
+        canonicalPath: `/?marca=${encodeURIComponent(catalog.brandFilter)}`,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'CollectionPage',
+          name: `Perfumes ${catalog.brandFilter}`,
+          url: `${SITE_ORIGIN}/?marca=${encodeURIComponent(catalog.brandFilter)}`,
+          inLanguage: 'pt-BR',
+        },
+      });
     } else {
-      document.title = 'Wiki Parfum - Enciclopédia e Curadoria de Perfumes';
+      applyDocumentSeo({
+        title: 'Wiki Parfum - Enciclopédia, Quiz Olfativo e Catálogo de Perfumes',
+        description:
+          'Descubra perfumes nacionais e internacionais por acordes e notas olfativas. Compare originais, similares e contratipos e faça o Quiz Olfativo.',
+        canonicalPath: '/',
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: 'Wiki Parfum',
+          url: `${SITE_ORIGIN}/`,
+          inLanguage: 'pt-BR',
+          description:
+            'Descubra perfumes nacionais e internacionais por acordes e notas olfativas. Compare originais, similares e contratipos e faça o Quiz Olfativo.',
+        },
+      });
     }
-  }, [currentPage, selectedPerfume]);
+  }, [catalog.brandFilter, currentPage, selectedPerfume]);
 
   const comparedPerfumes = useMemo(() => {
     return comparison.comparisonIds

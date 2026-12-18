@@ -206,7 +206,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(
       await screen.findByRole('heading', { level: 1, name: /Mesa Comparadora \(2\/3\)/i }),
     ).toBeTruthy();
-    expect(window.location.search).toBe('?pagina=comparar');
+    expect(window.location.pathname).toBe('/comparar');
     expect(screen.queryByRole('dialog', { name: /Mesa Comparadora/i })).toBeNull();
 
     await user.click(screen.getByRole('button', { name: 'Explorar catálogo' }));
@@ -422,7 +422,7 @@ describe('Wiki Parfum interactive flows', () => {
 
     // Wait for detail view + URL update, and verify scroll + focus are at the top of the detail page
     expect(await screen.findByRole('heading', { name: 'Malbec Tradicional' })).toBeTruthy();
-    expect(window.location.search).toBe('?perfume=malbec-tradicional');
+    expect(window.location.pathname).toBe('/perfume/malbec-tradicional');
     expect(window.scrollTo).toHaveBeenLastCalledWith({ top: 0, left: 0, behavior: 'instant' });
     const breadcrumb = screen.getByRole('navigation', { name: 'Navegação estrutural' });
     expect(document.activeElement).toBe(breadcrumb.parentElement);
@@ -447,7 +447,7 @@ describe('Wiki Parfum interactive flows', () => {
     const lineSection = screen.getByRole('region', { name: 'Outros perfumes da linha Malbec' });
     await user.click(within(lineSection).getByRole('button', { name: /Malbec Black/i }));
     expect(await screen.findByRole('heading', { name: 'Malbec Black' })).toBeTruthy();
-    expect(window.location.search).toBe('?perfume=malbec-black');
+    expect(window.location.pathname).toBe('/perfume/malbec-black');
     expect((window.scrollTo as ReturnType<typeof vi.fn>).mock.calls.length).toBeGreaterThan(
       scrollCallsBeforeSibling,
     );
@@ -657,7 +657,7 @@ describe('Wiki Parfum interactive flows', () => {
 
     await user.click(screen.getByRole('button', { name: /Ver ficha da versão original/i }));
     expect(await screen.findByRole('heading', { level: 1, name: "Bal d'Afrique" })).toBeTruthy();
-    expect(window.location.search).toBe('?perfume=byredo-bal-dafrique');
+    expect(window.location.pathname).toBe('/perfume/byredo-bal-dafrique');
 
     // International brand shows Amazon Brasil affiliate link with tag=wikiparfum-20 at the top
     const byredoTopRegion = screen.getByLabelText('Links de compra do perfume');
@@ -686,7 +686,7 @@ describe('Wiki Parfum interactive flows', () => {
 
     await user.click(screen.getByRole('button', { name: /Ver ficha da versão original/i }));
     expect(await screen.findByRole('heading', { level: 1, name: 'Olympéa' })).toBeTruthy();
-    expect(window.location.search).toBe('?perfume=olympea-edp');
+    expect(window.location.pathname).toBe('/perfume/olympea-edp');
 
     // Filter catalog by notes directly from the detail pyramid card
     await user.click(screen.getByRole('button', { name: 'Buscar por estas notas' }));
@@ -741,7 +741,7 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(favoritesMenuItem);
 
     expect(await screen.findByRole('heading', { name: 'Perfumes Favoritos' })).toBeTruthy();
-    expect(window.location.search).toBe('?pagina=favoritos');
+    expect(window.location.pathname).toBe('/favoritos');
     expect(screen.getByRole('button', { name: 'Malbec Tradicional' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' })).toBeTruthy();
 

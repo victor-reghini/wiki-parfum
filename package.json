@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && npm run seo:generate",
+    "seo:generate": "tsx scripts/generate-seo-pages.ts",
     "preview": "vite preview",
     "test": "NODE_OPTIONS=--max-old-space-size=6144 vitest run --no-file-parallelism --testTimeout=15000",
     "typecheck": "tsc --noEmit",

@@ -7,6 +7,14 @@ export type NavigationRoute =
   | { readonly page: 'guide' }
   | { readonly page: 'admin' };
 
+const CLEAN_PAGE_ROUTES: Readonly<Record<string, NavigationRoute>> = {
+  '/favoritos': { page: 'favorites' },
+  '/comparar': { page: 'compare' },
+  '/quiz': { page: 'quiz' },
+  '/guia': { page: 'guide' },
+  '/admin': { page: 'admin' },
+};
+
 export function parseRouteFromSearch(search: string): NavigationRoute {
   const params = new URLSearchParams(search);
   const perfumeId = params.get('perfume')?.trim();
@@ -36,33 +44,54 @@ export function parseRouteFromSearch(search: string): NavigationRoute {
   return { page: 'catalog', brand, line };
 }
 
-export function buildUrlFromRoute(route: NavigationRoute, pathname = '/'): string {
-  const basePath = pathname || '/';
+export function parseRouteFromLocation(pathname: string, search: string): NavigationRoute {
+  const normalizedPath = pathname.trim().replace(/\/+$/, '') || '/';
 
+  if (normalizedPath.startsWith('/perfume/')) {
+    const rawId = normalizedPath.slice('/perfume/'.length);
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch {
+      decodedId = rawId;
+    }
+    const perfumeId = decodedId.trim();
+    if (perfumeId) {
+      return { page: 'detail', perfumeId };
+    }
+  }
+
+  const directPage = CLEAN_PAGE_ROUTES[normalizedPath.toLowerCase()];
+  if (directPage) {
+    return directPage;
+  }
+
+  return parseRouteFromSearch(search);
+}
+
+export function buildUrlFromRoute(route: NavigationRoute): string {
   if (route.page === 'detail') {
-    const params = new URLSearchParams();
-    params.set('perfume', route.perfumeId);
-    return `${basePath}?${params.toString()}`;
+    return `/perfume/${encodeURIComponent(route.perfumeId)}`;
   }
 
   if (route.page === 'favorites') {
-    return `${basePath}?pagina=favoritos`;
+    return '/favoritos';
   }
 
   if (route.page === 'compare') {
-    return `${basePath}?pagina=comparar`;
+    return '/comparar';
   }
 
   if (route.page === 'quiz') {
-    return `${basePath}?pagina=quiz`;
+    return '/quiz';
   }
 
   if (route.page === 'guide') {
-    return `${basePath}?pagina=guia`;
+    return '/guia';
   }
 
   if (route.page === 'admin') {
-    return `${basePath}?pagina=admin`;
+    return '/admin';
   }
 
   const params = new URLSearchParams();
@@ -73,12 +102,12 @@ export function buildUrlFromRoute(route: NavigationRoute, pathname = '/'): strin
     params.set('linha', route.line);
   }
   const queryString = params.toString();
-  return queryString ? `${basePath}?${queryString}` : basePath;
+  return queryString ? `/?${queryString}` : '/';
 }
 
 export function pushBrowserRoute(route: NavigationRoute): void {
   if (typeof window === 'undefined') return;
-  const target = buildUrlFromRoute(route, window.location.pathname);
+  const target = buildUrlFromRoute(route);
   const current = `${window.location.pathname}${window.location.search}`;
   if (target !== current) {
     window.history.pushState(route, '', target);
@@ -87,7 +116,7 @@ export function pushBrowserRoute(route: NavigationRoute): void {
 
 export function replaceBrowserRoute(route: NavigationRoute): void {
   if (typeof window === 'undefined') return;
-  const target = buildUrlFromRoute(route, window.location.pathname);
+  const target = buildUrlFromRoute(route);
   const current = `${window.location.pathname}${window.location.search}`;
   if (target !== current) {
     window.history.replaceState(route, '', target);

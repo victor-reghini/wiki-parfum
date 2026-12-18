@@ -302,33 +302,68 @@ export function AppShell({
       </main>
 
       <footer className="hidden md:block border-t border-hairline bg-sand/50">
-        <div className="max-w-6xl mx-auto px-6 lg:px-8 py-6 flex flex-wrap items-center justify-between gap-4 text-xs text-slate">
-          <div>
-            <span className="font-serif text-base font-semibold text-charcoal mr-2">Wiki Parfum</span>
-            <span>Enciclopédia visual de notas, concentrações, frascos e curadoria de compra.</span>
-          </div>
-          <div className="flex items-center gap-5">
-            <button type="button" onClick={() => onNavigate('catalog')} className="hover:text-charcoal transition">
-              Catálogo
-            </button>
-            <button type="button" onClick={() => onNavigate('favorites')} className="hover:text-charcoal transition">
-              Favoritos ({favoritesCount})
-            </button>
-            <button type="button" onClick={() => onNavigate('quiz')} className="hover:text-charcoal transition">
-              Quiz Olfativo
-            </button>
-            <button type="button" onClick={() => onNavigate('guide')} className="hover:text-charcoal transition">
-              Guia da Perfumaria
-            </button>
-            <button type="button" onClick={onOpenComparison} className="hover:text-charcoal transition">
-              Comparador ({comparisonCount})
-            </button>
-            {currentUser?.isAdmin && (
-              <button type="button" onClick={() => onNavigate('admin')} className="hover:text-charcoal transition">
-                Admin
+        <div className="max-w-6xl mx-auto px-6 lg:px-8 py-6 space-y-4 text-xs text-slate">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span className="font-serif text-base font-semibold text-charcoal mr-2">Wiki Parfum</span>
+              <span>Enciclopédia visual de notas, concentrações, frascos e curadoria de compra.</span>
+            </div>
+            <div className="flex items-center gap-5">
+              <button type="button" onClick={() => onNavigate('catalog')} className="hover:text-charcoal transition">
+                Catálogo
               </button>
-            )}
+              <button type="button" onClick={() => onNavigate('favorites')} className="hover:text-charcoal transition">
+                Favoritos ({favoritesCount})
+              </button>
+              <button type="button" onClick={() => onNavigate('quiz')} className="hover:text-charcoal transition">
+                Quiz Olfativo
+              </button>
+              <button type="button" onClick={() => onNavigate('guide')} className="hover:text-charcoal transition">
+                Guia da Perfumaria
+              </button>
+              <button type="button" onClick={onOpenComparison} className="hover:text-charcoal transition">
+                Comparador ({comparisonCount})
+              </button>
+              {currentUser?.isAdmin && (
+                <button type="button" onClick={() => onNavigate('admin')} className="hover:text-charcoal transition">
+                  Admin
+                </button>
+              )}
+            </div>
           </div>
+
+          <nav
+            aria-label="Guias e diretórios"
+            className="pt-3 border-t border-hairline/80 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px]"
+          >
+            <span className="font-semibold text-charcoal uppercase tracking-[0.08em]">
+              Explorar guias:
+            </span>
+            <a href="/explorar/" className="hover:text-charcoal hover:underline transition">
+              Diretório completo
+            </a>
+            <a href="/notas/baunilha/" className="hover:text-charcoal hover:underline transition">
+              Notas de Baunilha
+            </a>
+            <a href="/notas/oud/" className="hover:text-charcoal hover:underline transition">
+              Notas de Oud
+            </a>
+            <a href="/notas/lavanda/" className="hover:text-charcoal hover:underline transition">
+              Notas de Lavanda
+            </a>
+            <a href="/notas/bergamota/" className="hover:text-charcoal hover:underline transition">
+              Notas de Bergamota
+            </a>
+            <a href="/marcas/o-boticario/" className="hover:text-charcoal hover:underline transition">
+              O Boticário
+            </a>
+            <a href="/marcas/natura/" className="hover:text-charcoal hover:underline transition">
+              Natura
+            </a>
+            <a href="/marcas/dior/" className="hover:text-charcoal hover:underline transition">
+              Dior
+            </a>
+          </nav>
         </div>
       </footer>
 
