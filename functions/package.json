@@ -5,8 +5,8 @@
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "serve": "npm run build && firebase emulators:start --only functions",
-    "deploy": "firebase deploy --only functions"
+    "serve": "npm run build && npx -y firebase-tools@latest emulators:start --only functions",
+    "deploy": "npx -y firebase-tools@latest deploy --only functions"
   },
   "engines": {
     "node": "22"
