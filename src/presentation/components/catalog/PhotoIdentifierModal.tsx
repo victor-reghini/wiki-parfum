@@ -311,8 +311,9 @@ export function PhotoIdentifierModal({
             <div className="rounded-2xl bg-alabaster/70 border border-hairline px-4 py-3 text-[11px] text-slate space-y-1">
               <p className="font-semibold text-charcoal">Dicas para melhor reconhecimento:</p>
               <p>
-                Enquadre o frasco de frente em um local iluminado, evitando reflexos fortes sobre o
-                nome e a concentração (EDT, EDP, Parfum).
+                Enquadre o rótulo com boa luz, evitando reflexos fortes sobre o nome e a
+                concentração (EDT, EDP, Parfum). Se o frasco não tiver texto impresso, fotografar
+                junto com a caixa ou a etiqueta do fundo aumenta bastante a precisão.
               </p>
             </div>
           </div>

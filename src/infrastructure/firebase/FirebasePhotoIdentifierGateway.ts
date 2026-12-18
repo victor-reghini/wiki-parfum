@@ -63,7 +63,7 @@ export class FirebasePhotoIdentifierGateway implements IPhotoIdentifierGateway {
       const callable = httpsCallable<IdentifyBottleRequest, IdentifyBottleResponse>(
         functions,
         'identifyPerfumeByPhoto',
-        { timeout: 35_000 },
+        { timeout: 48_000 },
       );
 
       const response = await callable(request);

@@ -11,8 +11,8 @@ if (getApps().length === 0) {
 const GEMINI_API_KEY = defineSecret('GEMINI_API_KEY');
 
 const FUNCTION_REGION = 'southamerica-east1';
-const PRIMARY_MODEL = 'gemini-3.5-flash-lite';
-const FALLBACK_MODEL = 'gemini-3.6-flash';
+const PRIMARY_MODEL = 'gemini-3.6-flash';
+const FALLBACK_MODEL = 'gemini-3.5-flash-lite';
 const DEFAULT_DAILY_LIMIT = 10;
 const MAX_IMAGE_BYTES = 5_000_000;
 const ALLOWED_MIME_TYPES = new Set([
@@ -107,7 +107,8 @@ const RESPONSE_SCHEMA = {
     },
     alternatives: {
       type: 'ARRAY',
-      description: 'Até 3 candidatos alternativos plausíveis caso haja flankers parecidos ou dúvida de concentração.',
+      description:
+        'Até 4 candidatos alternativos plausíveis (incluindo marcas e linhas diferentes quando não houver texto legível no rótulo) ou flankers próximos.',
       items: {
         type: 'OBJECT',
         properties: {
@@ -139,12 +140,14 @@ const SYSTEM_PROMPT = [
   'Você é um especialista em perfumaria internacional, árabe e brasileira (incluindo marcas nacionais como O Boticário, Natura, Eudora, Granado, Phebo, Mahogany, Avatim, Hinode, Jequiti, Avon, WePink e casas de contratipos como In The Box Perfumes, Nuancielo, Thera Cosméticos, Par Fun, Ohana Kameala, Brian Peterson, LAB 8, Sacratu, Valentino Viegas).',
   'Analise a foto enviada pelo usuário para identificar exatamente qual perfume está retratado.',
   'Regras obrigatórias:',
-  '1. Leia cuidadosamente qualquer texto visível no rótulo, tampa ou caixa (OCR) E considere formato, cor do vidro, cor do líquido e detalhes da tampa.',
-  '2. Se o frasco for de uma casa de contratipos ou linha padronizada, priorize o texto exato do rótulo.',
-  '3. Diferencie concentrações (Body Splash, Deo Colônia, EDT, EDP, Parfum) quando houver pista visual ou textual.',
-  '4. Se a imagem NÃO for de um perfume, colônia ou body splash (nem embalagem de perfume), retorne isPerfumeBottle: false e confidence: "low".',
-  '5. Quando houver flankers visualmente próximos (ex.: EDT vs EDP vs Parfum, ou edições da mesma linha), inclua até 3 opções plausíveis em alternatives.',
-  '6. Nunca invente texto que não está visível. Responda estritamente no JSON especificado.',
+  '1. Leia cuidadosamente qualquer texto visível no rótulo, tampa, fundo ou caixa (OCR).',
+  '2. Analise proporções do frasco (altura vs. largura, formato facetado ou liso, curvatura dos ombros), desenho e textura da tampa, cor do vidro/líquido e monogramas em relevo ANTES de escolher uma marca.',
+  '3. Nunca escolha uma marca cuja geometria icônica contradiga a foto (por exemplo: O Boticário Malbec é alto e cônico/afunilado; Natura Essencial possui facetas triangulares assimétricas bem marcadas; Avatim linha Seleto tem frasco retangular compacto estilo art déco facetado, monograma "S" geométrico em relevo e tampa preta cilíndrica).',
+  '4. Se o frasco for de uma casa de contratipos ou linha padronizada, priorize o texto exato do rótulo.',
+  '5. Diferencie concentrações (Body Splash, Deo Colônia, EDT, EDP, Parfum) quando houver pista visual ou textual.',
+  '6. Se a imagem NÃO for de um perfume, colônia ou body splash (nem embalagem de perfume), retorne isPerfumeBottle: false e confidence: "low".',
+  '7. Calibre confidence com rigor: só use "high" se marca E nome estiverem claramente legíveis na imagem OU se a silhueta/emblema do frasco for inconfundível. Quando NÃO houver texto legível de marca/nome no frasco, retorne SEMPRE "medium" ou "low" e preencha alternatives com 3 a 4 candidatos plausíveis de MARCAS/LINHAS DIFERENTES em vez de repetir flankers de um único palpite.',
+  '8. Nunca invente texto que não está visível. Responda estritamente no JSON especificado.',
 ].join('\n');
 
 function getDailyLimit(): number {
@@ -208,11 +211,11 @@ async function callGeminiVision(
 ): Promise<
   | { readonly ok: true; readonly analysis: BottlePhotoAnalysis }
   | {
-      readonly ok: false;
-      readonly status: number;
-      readonly errorCode: string;
-      readonly errorDetail: string;
-    }
+    readonly ok: false;
+    readonly status: number;
+    readonly errorCode: string;
+    readonly errorDetail: string;
+  }
 > {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
     model,
@@ -221,7 +224,7 @@ async function callGeminiVision(
   const response = await fetch(endpoint, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    signal: AbortSignal.timeout(22_000),
+    signal: AbortSignal.timeout(35_000),
     body: JSON.stringify({
       systemInstruction: {
         parts: [{ text: SYSTEM_PROMPT }],
@@ -354,7 +357,7 @@ async function consumeDailyQuota(
 export const identifyPerfumeByPhoto = onCall(
   {
     region: FUNCTION_REGION,
-    timeoutSeconds: 30,
+    timeoutSeconds: 45,
     memory: '256MiB',
     maxInstances: 5,
     cors: true,

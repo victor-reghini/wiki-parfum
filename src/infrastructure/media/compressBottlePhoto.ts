@@ -8,8 +8,8 @@ export interface CompressedBottlePhoto {
   readonly byteLength: number;
 }
 
-const MAX_DIMENSION_PX = 800;
-const JPEG_QUALITY = 0.82;
+const MAX_DIMENSION_PX = 1280;
+const JPEG_QUALITY = 0.88;
 const MAX_OUTPUT_BYTES = 4_800_000;
 
 function readFileAsDataUrl(file: File): Promise<string> {

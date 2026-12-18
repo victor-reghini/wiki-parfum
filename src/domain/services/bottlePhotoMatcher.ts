@@ -100,6 +100,7 @@ function scorePerfumeAgainstTarget(
   perfume: Perfume,
   target: QueryTarget,
   visibleTextTokens: readonly string[],
+  isUncertain: boolean,
 ): { readonly rawScore: number; readonly score: number; readonly reason: string } {
   const targetBrand = normalizeForMatch(target.brand);
   const targetNameRaw = normalizeForMatch(target.name);
@@ -218,7 +219,7 @@ function scorePerfumeAgainstTarget(
   }
 
   if (!target.isPrimary) {
-    score = Math.round(score * 0.82);
+    score = Math.round(score * (isUncertain ? 0.9 : 0.82));
   }
 
   if (score < 45) {
@@ -278,10 +279,13 @@ export function matchBottleAnalysisToCatalog(
 
   for (const alt of analysis.alternatives) {
     if (alt.brand || alt.name) {
+      const altBrand = alt.brand || analysis.brand;
+      const sameBrandAsPrimary =
+        !altBrand || !analysis.brand || isSameBrandName(altBrand, analysis.brand);
       targets.push({
-        brand: alt.brand || analysis.brand,
+        brand: altBrand,
         name: alt.name,
-        line: analysis.line,
+        line: sameBrandAsPrimary ? analysis.line : '',
         concentrationType: alt.concentrationType,
         isPrimary: false,
       });
@@ -292,6 +296,7 @@ export function matchBottleAnalysisToCatalog(
     return { matches: [], suggestedSearchQuery };
   }
 
+  const isUncertain = analysis.confidence !== 'high';
   const visibleTextTokens = extractSignificantTokens(analysis.visibleText);
   const bestById = new Map<string, ScoredCandidate>();
 
@@ -302,7 +307,12 @@ export function matchBottleAnalysisToCatalog(
     let bestReason = '';
 
     for (let t = 0; t < targets.length; t += 1) {
-      const scored = scorePerfumeAgainstTarget(perfume, targets[t], visibleTextTokens);
+      const scored = scorePerfumeAgainstTarget(
+        perfume,
+        targets[t],
+        visibleTextTokens,
+        isUncertain,
+      );
       if (scored.rawScore > bestRawScore) {
         bestRawScore = scored.rawScore;
         bestScore = scored.score;
