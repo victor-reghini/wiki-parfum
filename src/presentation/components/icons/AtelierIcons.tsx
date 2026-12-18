@@ -300,3 +300,16 @@ export function ShoppingBagIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function CameraIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true" {...props}>
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M4.5 8.5A2.5 2.5 0 0 1 7 6h1.6l1.2-1.8A1.5 1.5 0 0 1 11.05 3.5h1.9a1.5 1.5 0 0 1 1.25.7L15.4 6H17a2.5 2.5 0 0 1 2.5 2.5v8.5A2.5 2.5 0 0 1 17 19.5H7A2.5 2.5 0 0 1 4.5 17V8.5Z"
+      />
+      <circle cx="12" cy="12.5" r="3.25" />
+    </svg>
+  );
+}

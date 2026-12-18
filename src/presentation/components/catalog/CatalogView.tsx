@@ -84,6 +84,7 @@ interface CatalogViewProps {
   readonly onClearRatings: () => void;
   readonly onOpenGuide: () => void;
   readonly onOpenQuiz: () => void;
+  readonly onOpenPhotoIdentifier?: () => void;
 }
 
 function CatalogSkeleton() {
@@ -174,6 +175,7 @@ export function CatalogView({
   onClearRatings,
   onOpenGuide,
   onOpenQuiz,
+  onOpenPhotoIdentifier,
 }: CatalogViewProps) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [showAllRequested, setShowAllRequested] = useState(false);
@@ -292,6 +294,7 @@ export function CatalogView({
             block: 'start',
           });
         }}
+        onOpenPhotoIdentifier={onOpenPhotoIdentifier}
         onUpdateAccordIntensity={onUpdateAccordIntensity}
         onAddAccord={onAddAccord}
         onRemoveAccord={onRemoveAccord}

@@ -8,6 +8,7 @@ import type { IAdminCatalogRepository } from '../../domain/repositories/AdminCat
 import type { IAuthGateway } from '../../domain/repositories/AuthGateway';
 import type { ICatalogFilterStorage } from '../../domain/repositories/CatalogFilterStorage';
 import type { IPerfumeRepository } from '../../domain/repositories/PerfumeRepository';
+import type { IPhotoIdentifierGateway } from '../../domain/repositories/PhotoIdentifierGateway';
 import type { IUserProfileRepository } from '../../domain/repositories/UserProfileRepository';
 import {
   WeightedAccordCompatibilityScorer,
@@ -20,6 +21,10 @@ import {
   resolveFirebaseStorageBucket,
   resolveFirebaseWebConfig,
 } from '../firebase/firebaseConfig';
+import {
+  DEFAULT_FIREBASE_FUNCTIONS_REGION,
+  FirebasePhotoIdentifierGateway,
+} from '../firebase/FirebasePhotoIdentifierGateway';
 import { FirestoreUserProfileRepository } from '../firebase/FirestoreUserProfileRepository';
 import { createFirebasePerfumeRepository } from '../repositories/FirebasePerfumeRepository';
 import { StaticEducationRepository } from '../repositories/StaticEducationRepository';
@@ -31,6 +36,7 @@ import { LocalFavoritesStorage } from '../storage/LocalFavoritesStorage';
 import { LocalRatingsStorage } from '../storage/LocalRatingsStorage';
 import { LocalSyncMetadataStorage } from '../storage/LocalSyncMetadataStorage';
 import { NoopAuthGateway, NoopUserProfileRepository } from '../storage/NoopAuthGateway';
+import { NoopPhotoIdentifierGateway } from '../storage/NoopPhotoIdentifierGateway';
 
 export interface AppDependencies {
   readonly perfumeRepository: IPerfumeRepository;
@@ -45,6 +51,7 @@ export interface AppDependencies {
   readonly authGateway: IAuthGateway;
   readonly userProfileRepository: IUserProfileRepository;
   readonly adminCatalogRepository: IAdminCatalogRepository;
+  readonly photoIdentifierGateway: IPhotoIdentifierGateway;
   readonly localSyncMetadata: LocalSyncMetadataStorage;
 }
 
@@ -83,6 +90,11 @@ export function createAppDependencies(env?: Record<string, string | undefined>):
   const adminCatalogRepository: IAdminCatalogRepository = cmsConfig
     ? new FirebaseAdminCatalogRepository(cmsConfig)
     : new LocalAdminCatalogRepository();
+  const functionsRegion =
+    resolvedEnv.VITE_FIREBASE_FUNCTIONS_REGION?.trim() || DEFAULT_FIREBASE_FUNCTIONS_REGION;
+  const photoIdentifierGateway: IPhotoIdentifierGateway = cmsConfig
+    ? new FirebasePhotoIdentifierGateway(cmsConfig, functionsRegion)
+    : new NoopPhotoIdentifierGateway();
 
   return {
     perfumeRepository,
@@ -97,6 +109,7 @@ export function createAppDependencies(env?: Record<string, string | undefined>):
     authGateway,
     userProfileRepository,
     adminCatalogRepository,
+    photoIdentifierGateway,
     localSyncMetadata,
   };
 }

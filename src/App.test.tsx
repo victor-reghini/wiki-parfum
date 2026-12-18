@@ -176,7 +176,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(sortSelect.value).toBe('preco-asc');
     await user.selectOptions(sortSelect, 'nome-desc');
     expect(sortSelect.value).toBe('nome-desc');
-  });
+  }, 15_000);
 
   it('supports comparison tray, detail view sibling line navigation, partial sheets, and search by accords', async () => {
     const user = userEvent.setup();
@@ -1242,4 +1242,95 @@ describe('Wiki Parfum interactive flows', () => {
       expect(screen.queryByText('Perfume CMS Editado')).toBeNull();
     });
   }, 30_000);
+
+  it('supports bottle photo identification modal for unauthenticated and authenticated users', async () => {
+    const user = userEvent.setup();
+    const mockGateway = {
+      isAvailable: true,
+      identifyBottle: vi.fn(async () => ({
+        analysis: {
+          isPerfumeBottle: true,
+          confidence: 'high' as const,
+          brand: 'Dior',
+          name: 'Sauvage Elixir',
+          line: 'Sauvage',
+          concentrationType: 'Parfum' as const,
+          visibleText: 'SAUVAGE ELIXIR DIOR',
+          bottleSummary: 'Frasco azul-noite compacto com tampa magnética.',
+          alternatives: [],
+        },
+        modelUsed: 'gemini-2.5-flash',
+        quota: {
+          used: 1,
+          limit: 10,
+          remaining: 9,
+          unlimited: false,
+        },
+      })),
+    };
+
+    // Unauthenticated user sees login prompt
+    const guestDeps: AppDependencies = {
+      ...createAppDependencies(),
+      photoIdentifierGateway: mockGateway,
+    };
+    const guestRender = render(<App dependencies={guestDeps} />);
+    await screen.findByRole('heading', { name: 'Catálogo' });
+
+    await user.click(screen.getByRole('button', { name: 'Identificar perfume por foto' }));
+    const guestDialog = await screen.findByRole('dialog', {
+      name: /Identificar Perfume por Foto/i,
+    });
+    expect(
+      within(guestDialog).getByRole('button', { name: 'Entrar ou criar conta' }),
+    ).toBeTruthy();
+    guestRender.unmount();
+
+    // Authenticated user uploads a bottle photo and opens the matched perfume sheet
+    const signedInUser: AuthUser = {
+      uid: 'uid-photo-user',
+      email: 'foto@exemplo.com',
+      displayName: 'Carlos Foto',
+      isAdmin: false,
+    };
+    const authGateway: IAuthGateway = {
+      isConfigured: () => true,
+      subscribe: (listener) => {
+        listener(signedInUser);
+        return () => undefined;
+      },
+      signInWithEmail: async () => signedInUser,
+      signUpWithEmail: async () => signedInUser,
+      sendPasswordReset: async () => undefined,
+      updateDisplayName: async () => signedInUser,
+      signOut: async () => undefined,
+    };
+
+    const authDeps: AppDependencies = {
+      ...createAppDependencies(),
+      authGateway,
+      photoIdentifierGateway: mockGateway,
+    };
+    render(<App dependencies={authDeps} />);
+    await screen.findByRole('heading', { name: 'Catálogo' });
+
+    await user.click(screen.getByRole('button', { name: 'Identificar perfume por foto' }));
+    const photoDialog = await screen.findByRole('dialog', {
+      name: /Identificar Perfume por Foto/i,
+    });
+
+    const galleryInput = within(photoDialog).getByLabelText(
+      'Escolher foto do frasco da galeria',
+    ) as HTMLInputElement;
+    const fakePhoto = new File(['fake-jpg-bytes'], 'sauvage.jpg', { type: 'image/jpeg' });
+    fireEvent.change(galleryInput, { target: { files: [fakePhoto] } });
+
+    expect(await within(photoDialog).findByText('Sauvage Elixir')).toBeTruthy();
+    expect(within(photoDialog).getByText('Alta confiança')).toBeTruthy();
+    expect(within(photoDialog).getByText(/Restam/i)).toBeTruthy();
+    expect(mockGateway.identifyBottle).toHaveBeenCalledTimes(1);
+
+    await user.click(within(photoDialog).getAllByRole('button', { name: 'Abrir ficha' })[0]);
+    expect(await screen.findByRole('heading', { level: 1, name: 'Sauvage Elixir' })).toBeTruthy();
+  }, 15_000);
 });

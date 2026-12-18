@@ -1,0 +1,417 @@
+import { getApps, initializeApp } from 'firebase-admin/app';
+import { FieldValue, getFirestore } from 'firebase-admin/firestore';
+import { defineSecret } from 'firebase-functions/params';
+import { HttpsError, onCall } from 'firebase-functions/v2/https';
+
+if (getApps().length === 0) {
+  initializeApp();
+}
+
+const GEMINI_API_KEY = defineSecret('GEMINI_API_KEY');
+
+const FUNCTION_REGION = 'southamerica-east1';
+const PRIMARY_MODEL = 'gemini-2.5-flash';
+const FALLBACK_MODEL = 'gemini-2.5-flash-lite';
+const DEFAULT_DAILY_LIMIT = 10;
+const MAX_IMAGE_BYTES = 1_500_000;
+const ALLOWED_MIME_TYPES = new Set(['image/jpeg', 'image/webp', 'image/png']);
+const ALLOWED_CONCENTRATIONS = new Set([
+  'Body Splash',
+  'Deo Colônia',
+  'EDT',
+  'EDP',
+  'Parfum',
+]);
+
+interface IdentifyPerfumeInput {
+  readonly imageBase64?: unknown;
+  readonly mimeType?: unknown;
+}
+
+interface BottleAlternativeCandidate {
+  readonly brand: string;
+  readonly name: string;
+  readonly concentrationType: string;
+}
+
+interface BottlePhotoAnalysis {
+  readonly isPerfumeBottle: boolean;
+  readonly confidence: 'high' | 'medium' | 'low';
+  readonly brand: string;
+  readonly name: string;
+  readonly line: string;
+  readonly concentrationType: string;
+  readonly visibleText: string;
+  readonly bottleSummary: string;
+  readonly alternatives: readonly BottleAlternativeCandidate[];
+}
+
+interface GeminiGenerateContentResponse {
+  readonly candidates?: readonly {
+    readonly content?: {
+      readonly parts?: readonly {
+        readonly text?: string;
+      }[];
+    };
+  }[];
+  readonly error?: {
+    readonly code?: number;
+    readonly message?: string;
+    readonly status?: string;
+  };
+}
+
+const RESPONSE_SCHEMA = {
+  type: 'OBJECT',
+  properties: {
+    isPerfumeBottle: {
+      type: 'BOOLEAN',
+      description: 'True se a imagem mostrar um frasco, caixa ou decant rotulado de perfume/colônia/body splash.',
+    },
+    confidence: {
+      type: 'STRING',
+      enum: ['high', 'medium', 'low'],
+      description: 'Nível de confiança na identificação exata do perfume.',
+    },
+    brand: {
+      type: 'STRING',
+      description: 'Marca/casa do perfume (ex: Dior, O Boticário, Natura, Lattafa Perfumes, In The Box Perfumes, Nuancielo, Avatim). String vazia se desconhecida.',
+    },
+    name: {
+      type: 'STRING',
+      description: 'Nome principal do perfume incluindo flanker quando visível (ex: Sauvage Eau de Parfum, Malbec Gold, Essencial Oud). String vazia se desconhecido.',
+    },
+    line: {
+      type: 'STRING',
+      description: 'Linha/coleção se aplicável (ex: Sauvage, Malbec, 212, Essencial, Kaiak). String vazia se não houver.',
+    },
+    concentrationType: {
+      type: 'STRING',
+      enum: ['', 'Body Splash', 'Deo Colônia', 'EDT', 'EDP', 'Parfum'],
+      description: 'Tipo de concentração identificada no rótulo ou frasco.',
+    },
+    visibleText: {
+      type: 'STRING',
+      description: 'Texto legível encontrado no rótulo ou frasco (OCR curto).',
+    },
+    bottleSummary: {
+      type: 'STRING',
+      description: 'Descrição objetiva em português (1 frase) do frasco, cor do vidro/líquido e tampa.',
+    },
+    alternatives: {
+      type: 'ARRAY',
+      description: 'Até 3 candidatos alternativos plausíveis caso haja flankers parecidos ou dúvida de concentração.',
+      items: {
+        type: 'OBJECT',
+        properties: {
+          brand: { type: 'STRING' },
+          name: { type: 'STRING' },
+          concentrationType: {
+            type: 'STRING',
+            enum: ['', 'Body Splash', 'Deo Colônia', 'EDT', 'EDP', 'Parfum'],
+          },
+        },
+        required: ['brand', 'name', 'concentrationType'],
+      },
+    },
+  },
+  required: [
+    'isPerfumeBottle',
+    'confidence',
+    'brand',
+    'name',
+    'line',
+    'concentrationType',
+    'visibleText',
+    'bottleSummary',
+    'alternatives',
+  ],
+};
+
+const SYSTEM_PROMPT = [
+  'Você é um especialista em perfumaria internacional, árabe e brasileira (incluindo marcas nacionais como O Boticário, Natura, Eudora, Granado, Phebo, Mahogany, Avatim, Hinode, Jequiti, Avon, WePink e casas de contratipos como In The Box Perfumes, Nuancielo, Thera Cosméticos, Par Fun, Ohana Kameala, Brian Peterson, LAB 8, Sacratu, Valentino Viegas).',
+  'Analise a foto enviada pelo usuário para identificar exatamente qual perfume está retratado.',
+  'Regras obrigatórias:',
+  '1. Leia cuidadosamente qualquer texto visível no rótulo, tampa ou caixa (OCR) E considere formato, cor do vidro, cor do líquido e detalhes da tampa.',
+  '2. Se o frasco for de uma casa de contratipos ou linha padronizada, priorize o texto exato do rótulo.',
+  '3. Diferencie concentrações (Body Splash, Deo Colônia, EDT, EDP, Parfum) quando houver pista visual ou textual.',
+  '4. Se a imagem NÃO for de um perfume, colônia ou body splash (nem embalagem de perfume), retorne isPerfumeBottle: false e confidence: "low".',
+  '5. Quando houver flankers visualmente próximos (ex.: EDT vs EDP vs Parfum, ou edições da mesma linha), inclua até 3 opções plausíveis em alternatives.',
+  '6. Nunca invente texto que não está visível. Responda estritamente no JSON especificado.',
+].join('\n');
+
+function getDailyLimit(): number {
+  const raw = Number.parseInt(process.env.PHOTO_ID_DAILY_LIMIT ?? '', 10);
+  return Number.isFinite(raw) && raw > 0 ? raw : DEFAULT_DAILY_LIMIT;
+}
+
+function getTodayDateKey(): string {
+  // Brazil time (UTC-3) so the daily quota resets around midnight BRT
+  const nowBrt = new Date(Date.now() - 3 * 60 * 60 * 1000);
+  return nowBrt.toISOString().slice(0, 10);
+}
+
+function sanitizeAnalysis(raw: unknown): BottlePhotoAnalysis {
+  const record = (raw && typeof raw === 'object' ? raw : {}) as Record<string, unknown>;
+  const str = (key: string, maxLen = 200): string =>
+    typeof record[key] === 'string' ? record[key].trim().slice(0, maxLen) : '';
+
+  const rawConfidence = record.confidence;
+  const confidence: 'high' | 'medium' | 'low' =
+    rawConfidence === 'high' || rawConfidence === 'medium' || rawConfidence === 'low'
+      ? rawConfidence
+      : 'low';
+
+  const rawConc = str('concentrationType', 40);
+  const concentrationType = ALLOWED_CONCENTRATIONS.has(rawConc) ? rawConc : '';
+
+  const alternativesRaw = Array.isArray(record.alternatives) ? record.alternatives : [];
+  const alternatives: BottleAlternativeCandidate[] = [];
+  for (const item of alternativesRaw.slice(0, 4)) {
+    if (!item || typeof item !== 'object') continue;
+    const alt = item as Record<string, unknown>;
+    const brand = typeof alt.brand === 'string' ? alt.brand.trim().slice(0, 120) : '';
+    const name = typeof alt.name === 'string' ? alt.name.trim().slice(0, 160) : '';
+    const altConcRaw =
+      typeof alt.concentrationType === 'string' ? alt.concentrationType.trim().slice(0, 40) : '';
+    const altConc = ALLOWED_CONCENTRATIONS.has(altConcRaw) ? altConcRaw : '';
+    if (name || brand) {
+      alternatives.push({ brand, name, concentrationType: altConc });
+    }
+  }
+
+  return {
+    isPerfumeBottle: record.isPerfumeBottle === true,
+    confidence,
+    brand: str('brand', 120),
+    name: str('name', 160),
+    line: str('line', 120),
+    concentrationType,
+    visibleText: str('visibleText', 300),
+    bottleSummary: str('bottleSummary', 300),
+    alternatives,
+  };
+}
+
+async function callGeminiVision(
+  apiKey: string,
+  model: string,
+  imageBase64: string,
+  mimeType: string,
+): Promise<{ readonly ok: true; readonly analysis: BottlePhotoAnalysis } | { readonly ok: false; readonly status: number; readonly message: string }> {
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
+    model,
+  )}:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+  const response = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    signal: AbortSignal.timeout(22_000),
+    body: JSON.stringify({
+      systemInstruction: {
+        parts: [{ text: SYSTEM_PROMPT }],
+      },
+      contents: [
+        {
+          role: 'user',
+          parts: [
+            {
+              text: 'Identifique o perfume nesta foto e retorne o JSON estruturado.',
+            },
+            {
+              inlineData: {
+                mimeType,
+                data: imageBase64,
+              },
+            },
+          ],
+        },
+      ],
+      generationConfig: {
+        temperature: 0.1,
+        maxOutputTokens: 700,
+        responseMimeType: 'application/json',
+        responseSchema: RESPONSE_SCHEMA,
+      },
+    }),
+  });
+
+  const payload = (await response.json().catch(() => ({}))) as GeminiGenerateContentResponse;
+  if (!response.ok) {
+    return {
+      ok: false,
+      status: response.status,
+      message: payload.error?.message || `Gemini HTTP ${response.status}`,
+    };
+  }
+
+  const rawText = payload.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!rawText) {
+    return {
+      ok: false,
+      status: 502,
+      message: 'Resposta vazia do modelo de visão.',
+    };
+  }
+
+  try {
+    const parsed: unknown = JSON.parse(rawText);
+    return { ok: true, analysis: sanitizeAnalysis(parsed) };
+  } catch {
+    return {
+      ok: false,
+      status: 502,
+      message: 'Não foi possível interpretar o JSON retornado pelo modelo.',
+    };
+  }
+}
+
+async function isAdminUser(uid: string, token: Record<string, unknown>): Promise<boolean> {
+  if (token.admin === true) {
+    return true;
+  }
+  const snap = await getFirestore().doc(`admins/${uid}`).get();
+  return snap.exists;
+}
+
+async function consumeDailyQuota(
+  uid: string,
+  dailyLimit: number,
+): Promise<{ readonly allowed: boolean; readonly used: number; readonly remaining: number }> {
+  const db = getFirestore();
+  const dateKey = getTodayDateKey();
+  const quotaRef = db.doc(`photoScanQuotas/${uid}_${dateKey}`);
+
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(quotaRef);
+    const currentCount =
+      snap.exists && typeof snap.data()?.count === 'number' ? (snap.data()?.count as number) : 0;
+
+    if (currentCount >= dailyLimit) {
+      return {
+        allowed: false,
+        used: currentCount,
+        remaining: 0,
+      };
+    }
+
+    const nextCount = currentCount + 1;
+    tx.set(
+      quotaRef,
+      {
+        uid,
+        dateKey,
+        count: nextCount,
+        updatedAt: FieldValue.serverTimestamp(),
+      },
+      { merge: true },
+    );
+
+    return {
+      allowed: true,
+      used: nextCount,
+      remaining: Math.max(0, dailyLimit - nextCount),
+    };
+  });
+}
+
+export const identifyPerfumeByPhoto = onCall(
+  {
+    region: FUNCTION_REGION,
+    timeoutSeconds: 30,
+    memory: '256MiB',
+    maxInstances: 5,
+    cors: true,
+    secrets: [GEMINI_API_KEY],
+  },
+  async (request) => {
+    if (!request.auth?.uid) {
+      throw new HttpsError(
+        'unauthenticated',
+        'Entre na sua conta para identificar perfumes por foto.',
+      );
+    }
+
+    const data = (request.data ?? {}) as IdentifyPerfumeInput;
+    const rawBase64 = typeof data.imageBase64 === 'string' ? data.imageBase64.trim() : '';
+    const mimeType = typeof data.mimeType === 'string' ? data.mimeType.trim().toLowerCase() : '';
+
+    if (!rawBase64) {
+      throw new HttpsError('invalid-argument', 'Nenhuma imagem foi enviada para análise.');
+    }
+    if (!ALLOWED_MIME_TYPES.has(mimeType)) {
+      throw new HttpsError(
+        'invalid-argument',
+        'Formato de imagem não suportado. Use JPG, PNG ou WebP.',
+      );
+    }
+
+    const cleanedBase64 = rawBase64.replace(/^data:image\/[a-z0-9.+-]+;base64,/i, '');
+    const estimatedBytes = Math.floor((cleanedBase64.length * 3) / 4);
+    if (estimatedBytes <= 0 || estimatedBytes > MAX_IMAGE_BYTES) {
+      throw new HttpsError(
+        'invalid-argument',
+        'A imagem excede o limite permitido (1,5 MB). Tente enviar outra foto.',
+      );
+    }
+
+    const apiKey = GEMINI_API_KEY.value().trim();
+    if (!apiKey) {
+      throw new HttpsError(
+        'failed-precondition',
+        'Serviço de visão ainda não configurado no servidor (GEMINI_API_KEY ausente).',
+      );
+    }
+
+    const uid = request.auth.uid;
+    const admin = await isAdminUser(uid, request.auth.token as Record<string, unknown>);
+    const dailyLimit = getDailyLimit();
+
+    let quotaUsed = 0;
+    let quotaRemaining = dailyLimit;
+
+    if (!admin) {
+      const quotaResult = await consumeDailyQuota(uid, dailyLimit);
+      if (!quotaResult.allowed) {
+        throw new HttpsError(
+          'resource-exhausted',
+          `Você atingiu o limite diário de ${dailyLimit} identificações por foto. Tente novamente amanhã.`,
+        );
+      }
+      quotaUsed = quotaResult.used;
+      quotaRemaining = quotaResult.remaining;
+    }
+
+    let modelUsed = PRIMARY_MODEL;
+    let visionResult = await callGeminiVision(apiKey, PRIMARY_MODEL, cleanedBase64, mimeType);
+
+    if (!visionResult.ok && (visionResult.status === 429 || visionResult.status >= 500)) {
+      modelUsed = FALLBACK_MODEL;
+      visionResult = await callGeminiVision(apiKey, FALLBACK_MODEL, cleanedBase64, mimeType);
+    }
+
+    if (!visionResult.ok) {
+      if (visionResult.status === 429) {
+        throw new HttpsError(
+          'resource-exhausted',
+          'O serviço de reconhecimento está com alta demanda agora. Aguarde alguns instantes e tente novamente.',
+        );
+      }
+      throw new HttpsError(
+        'unavailable',
+        'Não foi possível analisar a imagem no momento. Tente novamente em instantes.',
+      );
+    }
+
+    return {
+      analysis: visionResult.analysis,
+      modelUsed,
+      quota: {
+        used: quotaUsed,
+        limit: dailyLimit,
+        remaining: admin ? dailyLimit : quotaRemaining,
+        unlimited: admin,
+      },
+    };
+  },
+);

@@ -24,6 +24,7 @@ import {
   OCCASION_OPTIONS,
 } from '../../../infrastructure/data/accordPalette';
 import {
+  CameraIcon,
   ChevronDownIcon,
   CloseIcon,
   DoubleThumbUpIcon,
@@ -55,6 +56,7 @@ interface AccordSliderPanelProps {
   readonly basedOnPerfumeLabel: string | null;
   readonly onInteractFilters?: () => void;
   readonly onSearchSubmit?: () => void;
+  readonly onOpenPhotoIdentifier?: () => void;
   readonly onToggleRecommendationFilter: () => void;
   readonly onUpdateAccordIntensity: (name: AccordName, value: number) => void;
   readonly onAddAccord: (name: AccordName) => void;
@@ -109,6 +111,7 @@ export function AccordSliderPanel({
   basedOnPerfumeLabel,
   onInteractFilters,
   onSearchSubmit,
+  onOpenPhotoIdentifier,
   onToggleRecommendationFilter,
   onUpdateAccordIntensity,
   onAddAccord,
@@ -247,6 +250,19 @@ export function AccordSliderPanel({
               </button>
             )}
           </div>
+
+          {onOpenPhotoIdentifier && (
+            <button
+              type="button"
+              onClick={onOpenPhotoIdentifier}
+              aria-label="Identificar perfume por foto"
+              title="Identificar perfume por foto do frasco"
+              className="min-w-[44px] min-h-[44px] px-3 py-2 rounded-xl bg-alabaster hover:bg-sand border border-hairline text-charcoal text-xs font-semibold inline-flex items-center justify-center gap-1.5 shrink-0 transition"
+            >
+              <CameraIcon className="w-4 h-4 text-sage shrink-0" />
+              <span className="hidden md:inline">Foto</span>
+            </button>
+          )}
 
           <button
             type="submit"

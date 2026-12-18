@@ -57,6 +57,12 @@ const AccountModal = lazy(() =>
   })),
 );
 
+const PhotoIdentifierModal = lazy(() =>
+  import('./presentation/components/catalog/PhotoIdentifierModal').then((module) => ({
+    default: module.PhotoIdentifierModal,
+  })),
+);
+
 const AdminPanelView = lazy(() =>
   import('./presentation/components/admin/AdminPanelView').then((module) => ({
     default: module.AdminPanelView,
@@ -110,6 +116,7 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
   const [isComparisonOpen, setIsComparisonOpen] = useState(false);
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
   const [isAccountModalOpen, setIsAccountModalOpen] = useState(false);
+  const [isPhotoIdentifierOpen, setIsPhotoIdentifierOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const toastTimerRef = useRef<number | null>(null);
   const didApplyInitialFiltersRef = useRef(false);
@@ -700,6 +707,7 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
           onClearRatings={handleClearRatings}
           onOpenGuide={handleOpenGuide}
           onOpenQuiz={handleOpenQuiz}
+          onOpenPhotoIdentifier={() => setIsPhotoIdentifierOpen(true)}
         />
       )}
 
@@ -847,6 +855,29 @@ export function App({ dependencies = appDependencies }: AppProps = {}) {
             onConfirmSync={account.confirmSyncLocalToAccount}
             onDeclineUseCloud={account.declineSyncUseAccountData}
             onDismiss={account.dismissPendingSync}
+          />
+        </Suspense>
+      )}
+
+      {isPhotoIdentifierOpen && (
+        <Suspense fallback={null}>
+          <PhotoIdentifierModal
+            isOpen={isPhotoIdentifierOpen}
+            isAuthenticated={Boolean(account.user)}
+            gateway={dependencies.photoIdentifierGateway}
+            perfumes={catalog.perfumes}
+            isCatalogComplete={catalog.isCatalogComplete}
+            onEnsureFullCatalog={catalog.ensureFullCatalog}
+            onOpenAuth={handleOpenAuth}
+            onSelectPerfume={openPerfumeDetail}
+            onSearchQuery={(query) => {
+              catalog.clearAllFilters();
+              catalog.setSearchQuery(query);
+              setCurrentPage('catalog');
+              pushBrowserRoute({ page: 'catalog' });
+              showToast(`Buscando "${query}" no catálogo.`);
+            }}
+            onClose={() => setIsPhotoIdentifierOpen(false)}
           />
         </Suspense>
       )}

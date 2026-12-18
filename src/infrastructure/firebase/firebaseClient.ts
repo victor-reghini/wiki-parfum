@@ -1,6 +1,7 @@
 import type { FirebaseApp } from 'firebase/app';
 import type { Auth } from 'firebase/auth';
 import type { Firestore } from 'firebase/firestore';
+import type { Functions } from 'firebase/functions';
 import type { FirebaseStorage } from 'firebase/storage';
 import type { FirebaseWebConfig } from './firebaseConfig';
 
@@ -14,6 +15,7 @@ let cachedAppPromise: Promise<FirebaseApp> | null = null;
 let cachedAuthPromise: Promise<Auth> | null = null;
 let cachedStoragePromise: Promise<FirebaseStorage> | null = null;
 let cachedFirestorePromise: Promise<Firestore> | null = null;
+const cachedFunctionsPromises = new Map<string, Promise<Functions>>();
 let cachedConfigKey: string | null = null;
 
 function ensureConfigScope(config: FirebaseWebConfig): void {
@@ -24,6 +26,7 @@ function ensureConfigScope(config: FirebaseWebConfig): void {
     cachedAuthPromise = null;
     cachedStoragePromise = null;
     cachedFirestorePromise = null;
+    cachedFunctionsPromises.clear();
   }
 }
 
@@ -111,6 +114,27 @@ export function getFirebaseFirestore(config: FirebaseWebConfig): Promise<Firesto
     });
 
   return cachedFirestorePromise;
+}
+
+export function getFirebaseFunctions(
+  config: FirebaseWebConfig,
+  region = 'southamerica-east1',
+): Promise<Functions> {
+  ensureConfigScope(config);
+  const existing = cachedFunctionsPromises.get(region);
+  if (existing) {
+    return existing;
+  }
+
+  const promise = Promise.all([getFirebaseApp(config), import('firebase/functions')])
+    .then(([app, { getFunctions }]) => getFunctions(app, region))
+    .catch((error: unknown) => {
+      cachedFunctionsPromises.delete(region);
+      throw error;
+    });
+
+  cachedFunctionsPromises.set(region, promise);
+  return promise;
 }
 
 export async function getFirebaseServices(config: FirebaseWebConfig): Promise<FirebaseServices> {
