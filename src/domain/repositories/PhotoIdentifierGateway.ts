@@ -27,9 +27,16 @@ export interface PhotoScanQuota {
   readonly unlimited: boolean;
 }
 
+export type SupportedBottleMimeType =
+  | 'image/jpeg'
+  | 'image/webp'
+  | 'image/png'
+  | 'image/heic'
+  | 'image/heif';
+
 export interface IdentifyBottleRequest {
   readonly imageBase64: string;
-  readonly mimeType: 'image/jpeg' | 'image/webp' | 'image/png';
+  readonly mimeType: SupportedBottleMimeType;
 }
 
 export interface IdentifyBottleResponse {

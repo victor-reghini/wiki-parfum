@@ -1,5 +1,6 @@
 import { getApps, initializeApp } from 'firebase-admin/app';
 import { FieldValue, getFirestore } from 'firebase-admin/firestore';
+import * as logger from 'firebase-functions/logger';
 import { defineSecret } from 'firebase-functions/params';
 import { HttpsError, onCall } from 'firebase-functions/v2/https';
 
@@ -13,8 +14,14 @@ const FUNCTION_REGION = 'southamerica-east1';
 const PRIMARY_MODEL = 'gemini-2.5-flash';
 const FALLBACK_MODEL = 'gemini-2.5-flash-lite';
 const DEFAULT_DAILY_LIMIT = 10;
-const MAX_IMAGE_BYTES = 1_500_000;
-const ALLOWED_MIME_TYPES = new Set(['image/jpeg', 'image/webp', 'image/png']);
+const MAX_IMAGE_BYTES = 5_000_000;
+const ALLOWED_MIME_TYPES = new Set([
+  'image/jpeg',
+  'image/webp',
+  'image/png',
+  'image/heic',
+  'image/heif',
+]);
 const ALLOWED_CONCENTRATIONS = new Set([
   'Body Splash',
   'Deo Colônia',
@@ -342,16 +349,16 @@ export const identifyPerfumeByPhoto = onCall(
     if (!ALLOWED_MIME_TYPES.has(mimeType)) {
       throw new HttpsError(
         'invalid-argument',
-        'Formato de imagem não suportado. Use JPG, PNG ou WebP.',
+        'Formato de imagem não suportado. Use JPG, PNG, WebP ou HEIC.',
       );
     }
 
-    const cleanedBase64 = rawBase64.replace(/^data:image\/[a-z0-9.+-]+;base64,/i, '');
+    const cleanedBase64 = rawBase64.replace(/^data:[^;]+;base64,/i, '');
     const estimatedBytes = Math.floor((cleanedBase64.length * 3) / 4);
     if (estimatedBytes <= 0 || estimatedBytes > MAX_IMAGE_BYTES) {
       throw new HttpsError(
         'invalid-argument',
-        'A imagem excede o limite permitido (1,5 MB). Tente enviar outra foto.',
+        'A imagem excede o limite permitido (5 MB). Tente enviar outra foto.',
       );
     }
 
@@ -385,12 +392,36 @@ export const identifyPerfumeByPhoto = onCall(
     let modelUsed = PRIMARY_MODEL;
     let visionResult = await callGeminiVision(apiKey, PRIMARY_MODEL, cleanedBase64, mimeType);
 
+    if (!visionResult.ok) {
+      logger.error('Gemini primary model failed', {
+        model: PRIMARY_MODEL,
+        mimeType,
+        estimatedBytes,
+        status: visionResult.status,
+        message: visionResult.message,
+      });
+    }
+
     if (!visionResult.ok && (visionResult.status === 429 || visionResult.status >= 500)) {
       modelUsed = FALLBACK_MODEL;
       visionResult = await callGeminiVision(apiKey, FALLBACK_MODEL, cleanedBase64, mimeType);
+      if (!visionResult.ok) {
+        logger.error('Gemini fallback model failed', {
+          model: FALLBACK_MODEL,
+          mimeType,
+          status: visionResult.status,
+          message: visionResult.message,
+        });
+      }
     }
 
     if (!visionResult.ok) {
+      if (visionResult.status === 400) {
+        throw new HttpsError(
+          'invalid-argument',
+          'Não foi possível ler esta imagem. Tente enviar uma foto em JPG, PNG, WebP ou HEIC nítida.',
+        );
+      }
       if (visionResult.status === 429) {
         throw new HttpsError(
           'resource-exhausted',

@@ -1,13 +1,16 @@
+import type { SupportedBottleMimeType } from '../../domain/repositories/PhotoIdentifierGateway';
+
 export interface CompressedBottlePhoto {
   readonly base64: string;
-  readonly mimeType: 'image/jpeg' | 'image/webp' | 'image/png';
+  readonly mimeType: SupportedBottleMimeType;
   readonly previewUrl: string;
+  readonly fileName: string;
   readonly byteLength: number;
 }
 
 const MAX_DIMENSION_PX = 800;
 const JPEG_QUALITY = 0.82;
-const MAX_OUTPUT_BYTES = 1_400_000;
+const MAX_OUTPUT_BYTES = 4_800_000;
 
 function readFileAsDataUrl(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
@@ -28,22 +31,43 @@ function estimateBase64Bytes(base64: string): number {
   return Math.floor((base64.length * 3) / 4);
 }
 
-function extractDataUrlParts(dataUrl: string): {
+function resolveFileMimeType(file: File): SupportedBottleMimeType | null {
+  const rawType = file.type.trim().toLowerCase();
+  if (rawType === 'image/jpeg' || rawType === 'image/jpg') return 'image/jpeg';
+  if (rawType === 'image/webp') return 'image/webp';
+  if (rawType === 'image/png') return 'image/png';
+  if (rawType === 'image/heic' || rawType === 'image/heic-sequence') return 'image/heic';
+  if (rawType === 'image/heif' || rawType === 'image/heif-sequence') return 'image/heif';
+
+  const name = file.name.toLowerCase();
+  if (name.endsWith('.jpg') || name.endsWith('.jpeg')) return 'image/jpeg';
+  if (name.endsWith('.webp')) return 'image/webp';
+  if (name.endsWith('.png')) return 'image/png';
+  if (name.endsWith('.heic')) return 'image/heic';
+  if (name.endsWith('.heif')) return 'image/heif';
+
+  return null;
+}
+
+function extractDataUrlParts(
+  dataUrl: string,
+  fallbackMimeType: SupportedBottleMimeType,
+): {
   readonly base64: string;
-  readonly mimeType: 'image/jpeg' | 'image/webp' | 'image/png';
+  readonly mimeType: SupportedBottleMimeType;
 } {
-  const match = dataUrl.match(/^data:(image\/(?:jpeg|jpg|webp|png));base64,(.+)$/i);
+  const match = dataUrl.match(/^data:(image\/(?:jpeg|jpg|webp|png|heic|heif));base64,(.+)$/i);
   if (!match) {
     const commaIdx = dataUrl.indexOf(',');
     return {
-      mimeType: 'image/jpeg',
+      mimeType: fallbackMimeType,
       base64: commaIdx >= 0 ? dataUrl.slice(commaIdx + 1) : dataUrl,
     };
   }
   const normalizedMime =
     match[1].toLowerCase() === 'image/jpg'
       ? 'image/jpeg'
-      : (match[1].toLowerCase() as 'image/jpeg' | 'image/webp' | 'image/png');
+      : (match[1].toLowerCase() as SupportedBottleMimeType);
   return {
     mimeType: normalizedMime,
     base64: match[2],
@@ -108,24 +132,29 @@ function resizeViaCanvas(dataUrl: string): Promise<string | null> {
 }
 
 export async function compressBottlePhoto(file: File): Promise<CompressedBottlePhoto> {
-  if (!file.type.startsWith('image/')) {
-    throw new Error('Selecione um arquivo de imagem válido (JPG, PNG ou WebP).');
+  const detectedMime = resolveFileMimeType(file);
+  if (!detectedMime) {
+    throw new Error('Selecione uma imagem válida (JPG, PNG, WebP ou HEIC).');
   }
 
   const rawDataUrl = await readFileAsDataUrl(file);
   const resizedDataUrl = await resizeViaCanvas(rawDataUrl);
   const finalDataUrl = resizedDataUrl ?? rawDataUrl;
-  const { base64, mimeType } = extractDataUrlParts(finalDataUrl);
+  const fallbackMime: SupportedBottleMimeType = resizedDataUrl ? 'image/jpeg' : detectedMime;
+  const { base64, mimeType } = extractDataUrlParts(finalDataUrl, fallbackMime);
   const byteLength = estimateBase64Bytes(base64);
 
   if (byteLength <= 0 || byteLength > MAX_OUTPUT_BYTES) {
-    throw new Error('A imagem ficou muito grande para análise. Tente tirar uma foto mais próxima.');
+    throw new Error(
+      'A imagem excedeu o limite de 5 MB. Tente enviar uma foto menor ou em formato JPG.',
+    );
   }
 
   return {
     base64,
     mimeType,
     previewUrl: finalDataUrl,
+    fileName: file.name,
     byteLength,
   };
 }

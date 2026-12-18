@@ -57,6 +57,8 @@ export function PhotoIdentifierModal({
 }: PhotoIdentifierModalProps) {
   const [phase, setPhase] = useState<ModalPhase>('idle');
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
+  const [previewFileName, setPreviewFileName] = useState<string>('');
+  const [previewFailed, setPreviewFailed] = useState(false);
   const [result, setResult] = useState<IdentifyBottleResponse | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [catalogSnapshot, setCatalogSnapshot] = useState<readonly Perfume[]>(perfumes);
@@ -72,6 +74,8 @@ export function PhotoIdentifierModal({
     if (!isOpen) return;
     setPhase('idle');
     setPreviewUrl(null);
+    setPreviewFileName('');
+    setPreviewFailed(false);
     setResult(null);
     setErrorMessage(null);
     if (!isCatalogComplete) {
@@ -128,6 +132,8 @@ export function PhotoIdentifierModal({
         setCatalogSnapshot(fullCatalog);
       }
       setPreviewUrl(compressed.previewUrl);
+      setPreviewFileName(compressed.fileName);
+      setPreviewFailed(false);
 
       const response = await gateway.identifyBottle({
         imageBase64: compressed.base64,
@@ -155,6 +161,8 @@ export function PhotoIdentifierModal({
   function resetToIdle() {
     setPhase('idle');
     setPreviewUrl(null);
+    setPreviewFileName('');
+    setPreviewFailed(false);
     setResult(null);
     setErrorMessage(null);
   }
@@ -200,7 +208,7 @@ export function PhotoIdentifierModal({
         <input
           ref={cameraInputRef}
           type="file"
-          accept="image/*"
+          accept="image/*,.heic,.heif"
           capture="environment"
           aria-label="Capturar foto do frasco pela câmera"
           onChange={handleFileChange}
@@ -209,7 +217,7 @@ export function PhotoIdentifierModal({
         <input
           ref={galleryInputRef}
           type="file"
-          accept="image/*"
+          accept="image/*,.heic,.heif"
           aria-label="Escolher foto do frasco da galeria"
           onChange={handleFileChange}
           className="hidden"
@@ -310,13 +318,19 @@ export function PhotoIdentifierModal({
           </div>
         ) : phase === 'analyzing' ? (
           <div className="rounded-2xl bg-alabaster border border-hairline p-5 text-center space-y-4">
-            {previewUrl && (
+            {previewUrl && !previewFailed ? (
               <img
                 src={previewUrl}
                 alt="Prévia da foto enviada"
+                onError={() => setPreviewFailed(true)}
                 className="w-36 h-44 mx-auto object-contain rounded-2xl bg-white border border-hairline p-2"
               />
-            )}
+            ) : previewFileName ? (
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-hairline text-xs font-medium text-charcoal">
+                <CameraIcon className="w-4 h-4 text-sage shrink-0" />
+                <span className="truncate max-w-[220px]">{previewFileName}</span>
+              </div>
+            ) : null}
             <div className="space-y-1" role="status" aria-live="polite">
               <p className="text-sm font-semibold text-charcoal">
                 Analisando frasco e rótulo...
@@ -328,13 +342,21 @@ export function PhotoIdentifierModal({
           </div>
         ) : phase === 'error' ? (
           <div className="rounded-2xl bg-[#F9EFEE] border border-[#C9857C]/50 p-5 space-y-4">
-            {previewUrl && (
+            {previewUrl && !previewFailed ? (
               <img
                 src={previewUrl}
                 alt="Prévia da foto enviada"
+                onError={() => setPreviewFailed(true)}
                 className="w-28 h-36 mx-auto object-contain rounded-2xl bg-white border border-hairline p-1.5"
               />
-            )}
+            ) : previewFileName ? (
+              <div className="flex justify-center">
+                <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-hairline text-xs font-medium text-charcoal">
+                  <CameraIcon className="w-4 h-4 text-sage shrink-0" />
+                  <span className="truncate max-w-[220px]">{previewFileName}</span>
+                </div>
+              </div>
+            ) : null}
             <div className="space-y-1 text-center" role="alert">
               <p className="text-sm font-semibold text-[#8C3B32]">
                 Não foi possível concluir a identificação
@@ -361,12 +383,18 @@ export function PhotoIdentifierModal({
         ) : result ? (
           <div className="space-y-4">
             <div className="flex items-start gap-3.5 rounded-2xl bg-alabaster border border-hairline p-3.5">
-              {previewUrl && (
+              {previewUrl && !previewFailed ? (
                 <img
                   src={previewUrl}
                   alt="Foto analisada do frasco"
+                  onError={() => setPreviewFailed(true)}
                   className="w-16 h-20 shrink-0 object-contain rounded-xl bg-white border border-hairline p-1"
                 />
+              ) : (
+                <div className="w-16 h-20 shrink-0 rounded-xl bg-white border border-hairline p-1.5 flex flex-col items-center justify-center gap-1 text-sage">
+                  <CameraIcon className="w-5 h-5" />
+                  <span className="text-[10px] font-semibold uppercase text-slate">Foto</span>
+                </div>
               )}
               <div className="min-w-0 flex-1 space-y-1">
                 <div className="flex flex-wrap items-center gap-1.5">
