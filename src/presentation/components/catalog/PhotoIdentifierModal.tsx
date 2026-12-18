@@ -109,7 +109,7 @@ export function PhotoIdentifierModal({
 
   const matchResult = useMemo(() => {
     if (!result) return null;
-    return matchBottleAnalysisToCatalog(result.analysis, catalogSnapshot, 4);
+    return matchBottleAnalysisToCatalog(result.analysis, catalogSnapshot, 4, result.visual);
   }, [catalogSnapshot, result]);
 
   if (!isOpen) {
@@ -168,6 +168,13 @@ export function PhotoIdentifierModal({
   }
 
   const confidenceMeta = result ? CONFIDENCE_BADGE[result.analysis.confidence] : null;
+  const visualConfirmation =
+    result?.visual?.verifiedPerfumeId &&
+    (result.visual.verificationConfidence === 'high' ||
+      result.visual.verificationConfidence === 'medium')
+      ? result.visual
+      : null;
+  const recognizedByShape = matchResult?.matches[0]?.source === 'verified';
 
   const modalNode = (
     <div
@@ -280,7 +287,7 @@ export function PhotoIdentifierModal({
 
               <div className="space-y-1">
                 <p className="text-sm font-semibold text-charcoal">
-                  Envie uma foto do frasco ou do rótulo
+                  Envie uma foto do frasco, com ou sem rótulo
                 </p>
                 <p className="text-xs text-slate leading-relaxed max-w-md mx-auto">
                   A imagem é redimensionada automaticamente no seu dispositivo antes do envio e
@@ -311,9 +318,10 @@ export function PhotoIdentifierModal({
             <div className="rounded-2xl bg-alabaster/70 border border-hairline px-4 py-3 text-[11px] text-slate space-y-1">
               <p className="font-semibold text-charcoal">Dicas para melhor reconhecimento:</p>
               <p>
-                Enquadre o rótulo com boa luz, evitando reflexos fortes sobre o nome e a
-                concentração (EDT, EDP, Parfum). Se o frasco não tiver texto impresso, fotografar
-                junto com a caixa ou a etiqueta do fundo aumenta bastante a precisão.
+                Enquadre o frasco inteiro, com a tampa, em boa luz e sem reflexos fortes. Mesmo sem
+                texto legível, o formato, a tampa e as cores são comparados com as fotos dos frascos
+                cadastrados. Se o rótulo aparecer, ele ajuda a separar versões (EDT, EDP, Parfum) de
+                frascos idênticos.
               </p>
             </div>
           </div>
@@ -337,7 +345,7 @@ export function PhotoIdentifierModal({
                 Analisando frasco e rótulo...
               </p>
               <p className="text-xs text-slate">
-                Identificando marca, linha, concentração e buscando correspondências no catálogo.
+                Lendo o rótulo e comparando o formato do frasco com as fotos do catálogo.
               </p>
             </div>
           </div>
@@ -399,7 +407,12 @@ export function PhotoIdentifierModal({
               )}
               <div className="min-w-0 flex-1 space-y-1">
                 <div className="flex flex-wrap items-center gap-1.5">
-                  {confidenceMeta && (
+                  {visualConfirmation && (
+                    <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md border bg-sage/15 text-sage-dark border-sage/35">
+                      Frasco reconhecido pela imagem
+                    </span>
+                  )}
+                  {confidenceMeta && !(visualConfirmation && recognizedByShape) && (
                     <span
                       className={`text-[11px] font-semibold px-2 py-0.5 rounded-md border ${confidenceMeta.classes}`}
                     >
@@ -417,8 +430,15 @@ export function PhotoIdentifierModal({
                   <>
                     <p className="text-sm font-semibold text-charcoal leading-snug">
                       {[result.analysis.brand, result.analysis.name].filter(Boolean).join(' · ') ||
-                        'Frasco detectado sem nome legível'}
+                        (recognizedByShape && matchResult
+                          ? `${matchResult.matches[0].perfume.brand} · ${matchResult.matches[0].perfume.name}`
+                          : 'Frasco detectado sem nome legível')}
                     </p>
+                    {visualConfirmation?.verificationReason && (
+                      <p className="text-xs text-sage-dark leading-relaxed">
+                        {visualConfirmation.verificationReason}
+                      </p>
+                    )}
                     {result.analysis.bottleSummary && (
                       <p className="text-xs text-slate leading-relaxed">
                         {result.analysis.bottleSummary}
@@ -495,7 +515,7 @@ export function PhotoIdentifierModal({
                 </p>
                 <p className="leading-relaxed">
                   {result.analysis.isPerfumeBottle
-                    ? 'Este perfume pode ainda não estar catalogado ou o rótulo estava pouco legível. Você pode buscar pelo termo detectado ou enviar outra foto.'
+                    ? 'Este perfume pode ainda não estar catalogado, ou o rótulo e o formato do frasco não ficaram claros na foto. Você pode buscar pelo termo detectado ou enviar outra foto com o frasco inteiro.'
                     : 'Tente enviar uma foto mais nítida focando no rótulo frontal do frasco.'}
                 </p>
               </div>

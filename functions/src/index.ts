@@ -3,6 +3,22 @@ import { FieldValue, getFirestore } from 'firebase-admin/firestore';
 import * as logger from 'firebase-functions/logger';
 import { defineSecret } from 'firebase-functions/params';
 import { HttpsError, onCall } from 'firebase-functions/v2/https';
+import { callGeminiJsonWithFallback } from './gemini';
+import {
+  BOTTLE_EMBEDDING_MODEL,
+  embedBottleImage,
+  warmUpBottleEmbedder,
+  type NormalizedBox,
+} from './vision/bottleEmbedder';
+import {
+  BOTTLE_EMBEDDINGS_COLLECTION,
+  downloadCatalogBottleImage,
+  getBottleIndex,
+} from './vision/bottleIndex';
+import {
+  searchBottleVisually,
+  type VisualBottleSearchResult,
+} from './vision/visualBottleSearch';
 
 if (getApps().length === 0) {
   initializeApp();
@@ -53,21 +69,6 @@ interface BottlePhotoAnalysis {
   readonly alternatives: readonly BottleAlternativeCandidate[];
 }
 
-interface GeminiGenerateContentResponse {
-  readonly candidates?: readonly {
-    readonly content?: {
-      readonly parts?: readonly {
-        readonly text?: string;
-      }[];
-    };
-  }[];
-  readonly error?: {
-    readonly code?: number;
-    readonly message?: string;
-    readonly status?: string;
-  };
-}
-
 const RESPONSE_SCHEMA = {
   type: 'OBJECT',
   properties: {
@@ -105,6 +106,12 @@ const RESPONSE_SCHEMA = {
       type: 'STRING',
       description: 'Descrição objetiva em português (1 frase) do frasco, cor do vidro/líquido e tampa.',
     },
+    bottleBox: {
+      type: 'ARRAY',
+      description:
+        'Caixa delimitadora do frasco principal (sem a caixa/embalagem) no formato [ymin, xmin, ymax, xmax], normalizada de 0 a 1000. Array vazio se não houver frasco.',
+      items: { type: 'INTEGER' },
+    },
     alternatives: {
       type: 'ARRAY',
       description:
@@ -132,6 +139,7 @@ const RESPONSE_SCHEMA = {
     'concentrationType',
     'visibleText',
     'bottleSummary',
+    'bottleBox',
     'alternatives',
   ],
 };
@@ -148,6 +156,7 @@ const SYSTEM_PROMPT = [
   '6. Se a imagem NÃO for de um perfume, colônia ou body splash (nem embalagem de perfume), retorne isPerfumeBottle: false e confidence: "low".',
   '7. Calibre confidence com rigor: só use "high" se marca E nome estiverem claramente legíveis na imagem OU se a silhueta/emblema do frasco for inconfundível. Quando NÃO houver texto legível de marca/nome no frasco, retorne SEMPRE "medium" ou "low" e preencha alternatives com 3 a 4 candidatos plausíveis de MARCAS/LINHAS DIFERENTES em vez de repetir flankers de um único palpite.',
   '8. Nunca invente texto que não está visível. Responda estritamente no JSON especificado.',
+  '9. Em bottleBox, delimite somente o frasco principal (incluindo a tampa), sem a caixa nem outros objetos; essa região será comparada com as fotos dos frascos cadastrados.',
 ].join('\n');
 
 function getDailyLimit(): number {
@@ -203,99 +212,14 @@ function sanitizeAnalysis(raw: unknown): BottlePhotoAnalysis {
   };
 }
 
-async function callGeminiVision(
-  apiKey: string,
-  model: string,
-  imageBase64: string,
-  mimeType: string,
-): Promise<
-  | { readonly ok: true; readonly analysis: BottlePhotoAnalysis }
-  | {
-    readonly ok: false;
-    readonly status: number;
-    readonly errorCode: string;
-    readonly errorDetail: string;
-  }
-> {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-    model,
-  )}:generateContent?key=${encodeURIComponent(apiKey)}`;
-
-  const response = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    signal: AbortSignal.timeout(35_000),
-    body: JSON.stringify({
-      systemInstruction: {
-        parts: [{ text: SYSTEM_PROMPT }],
-      },
-      contents: [
-        {
-          role: 'user',
-          parts: [
-            {
-              text: 'Identifique o perfume nesta foto e retorne o JSON estruturado.',
-            },
-            {
-              inlineData: {
-                mimeType,
-                data: imageBase64,
-              },
-            },
-          ],
-        },
-      ],
-      generationConfig: {
-        maxOutputTokens: 2048,
-        responseMimeType: 'application/json',
-        responseSchema: RESPONSE_SCHEMA,
-      },
-    }),
-  });
-
-  const rawBody = await response.text().catch(() => '');
-  let payload: GeminiGenerateContentResponse = {};
-  if (rawBody) {
-    try {
-      payload = JSON.parse(rawBody) as GeminiGenerateContentResponse;
-    } catch {
-      payload = {};
-    }
-  }
-
-  if (!response.ok) {
-    return {
-      ok: false,
-      status: response.status,
-      errorCode: payload.error?.status || `HTTP_${response.status}`,
-      errorDetail: (payload.error?.message || rawBody || `Gemini HTTP ${response.status}`).slice(
-        0,
-        500,
-      ),
-    };
-  }
-
-  const rawText = payload.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!rawText) {
-    return {
-      ok: false,
-      status: 502,
-      errorCode: 'EMPTY_RESPONSE',
-      errorDetail: 'Resposta vazia do modelo de visão.',
-    };
-  }
-
-  try {
-    const parsed: unknown = JSON.parse(rawText);
-    return { ok: true, analysis: sanitizeAnalysis(parsed) };
-  } catch {
-    return {
-      ok: false,
-      status: 502,
-      errorCode: 'INVALID_JSON',
-      errorDetail: 'Não foi possível interpretar o JSON retornado pelo modelo.',
-    };
-  }
+function extractBottleBox(raw: unknown): NormalizedBox | null {
+  const record = (raw && typeof raw === 'object' ? raw : {}) as Record<string, unknown>;
+  const box = record.bottleBox;
+  if (!Array.isArray(box) || box.length !== 4) return null;
+  if (!box.every((value) => typeof value === 'number' && Number.isFinite(value))) return null;
+  const [yMin, xMin, yMax, xMax] = box as number[];
+  if (yMax <= yMin || xMax <= xMin) return null;
+  return [yMin, xMin, yMax, xMax];
 }
 
 async function isAdminUser(uid: string, token: Record<string, unknown>): Promise<boolean> {
@@ -357,8 +281,10 @@ async function consumeDailyQuota(
 export const identifyPerfumeByPhoto = onCall(
   {
     region: FUNCTION_REGION,
-    timeoutSeconds: 45,
-    memory: '256MiB',
+    // Two Gemini calls (label reading, then side-by-side bottle comparison) plus the image model.
+    timeoutSeconds: 90,
+    memory: '1GiB',
+    cpu: 1,
     maxInstances: 5,
     cors: true,
     secrets: [GEMINI_API_KEY],
@@ -416,36 +342,32 @@ export const identifyPerfumeByPhoto = onCall(
       }
     }
 
-    let modelUsed = PRIMARY_MODEL;
-    let visionResult = await callGeminiVision(apiKey, PRIMARY_MODEL, cleanedBase64, mimeType);
+    // Load the image model and the catalog index while Gemini reads the label.
+    warmUpBottleEmbedder();
+    void getBottleIndex();
 
-    if (!visionResult.ok) {
-      logger.error('Gemini primary model failed', {
-        model: PRIMARY_MODEL,
-        mimeType,
-        estimatedBytes,
-        httpStatus: visionResult.status,
-        geminiCode: visionResult.errorCode,
-        geminiError: visionResult.errorDetail,
-      });
-    }
-
-    if (
-      !visionResult.ok &&
-      (visionResult.status === 404 || visionResult.status === 429 || visionResult.status >= 500)
-    ) {
-      modelUsed = FALLBACK_MODEL;
-      visionResult = await callGeminiVision(apiKey, FALLBACK_MODEL, cleanedBase64, mimeType);
-      if (!visionResult.ok) {
-        logger.error('Gemini fallback model failed', {
-          model: FALLBACK_MODEL,
+    const { result: visionResult, modelUsed } = await callGeminiJsonWithFallback(
+      {
+        apiKey,
+        systemPrompt: SYSTEM_PROMPT,
+        parts: [
+          { text: 'Identifique o perfume nesta foto e retorne o JSON estruturado.' },
+          { inlineData: { mimeType, data: cleanedBase64 } },
+        ],
+        responseSchema: RESPONSE_SCHEMA,
+        timeoutMs: 35_000,
+      },
+      [PRIMARY_MODEL, FALLBACK_MODEL],
+      (model, failure) =>
+        logger.error('Gemini model failed', {
+          model,
           mimeType,
-          httpStatus: visionResult.status,
-          geminiCode: visionResult.errorCode,
-          geminiError: visionResult.errorDetail,
-        });
-      }
-    }
+          estimatedBytes,
+          httpStatus: failure.status,
+          geminiCode: failure.errorCode,
+          geminiError: failure.errorDetail,
+        }),
+    );
 
     if (!visionResult.ok) {
       if (/api key/i.test(visionResult.errorDetail)) {
@@ -472,6 +394,30 @@ export const identifyPerfumeByPhoto = onCall(
       );
     }
 
+    const analysis = sanitizeAnalysis(visionResult.json);
+    const bottleBox = extractBottleBox(visionResult.json);
+
+    let visual: VisualBottleSearchResult | null = null;
+    if (analysis.isPerfumeBottle) {
+      try {
+        visual = await searchBottleVisually({
+          apiKey,
+          models: [PRIMARY_MODEL, FALLBACK_MODEL],
+          image: Buffer.from(cleanedBase64, 'base64'),
+          imageBase64: cleanedBase64,
+          mimeType,
+          bottleBox,
+          hint: analysis,
+        });
+      } catch (error) {
+        // Visual search is a refinement: the label-based result is still returned.
+        logger.error('Visual bottle search failed', {
+          mimeType,
+          error: error instanceof Error ? error.message : String(error),
+        });
+      }
+    }
+
     let quotaUsed = 0;
     let quotaRemaining = dailyLimit;
     if (!admin) {
@@ -481,7 +427,8 @@ export const identifyPerfumeByPhoto = onCall(
     }
 
     return {
-      analysis: visionResult.analysis,
+      analysis,
+      visual,
       modelUsed,
       quota: {
         used: quotaUsed,
@@ -490,5 +437,72 @@ export const identifyPerfumeByPhoto = onCall(
         unlimited: admin,
       },
     };
+  },
+);
+
+interface RefreshBottleEmbeddingInput {
+  readonly perfumeId?: unknown;
+  readonly brand?: unknown;
+  readonly name?: unknown;
+  readonly deleted?: unknown;
+}
+
+const PERFUME_ID_RE = /^[a-z0-9][a-z0-9-]{0,159}$/;
+
+/**
+ * Admin-only: recomputes the visual embedding of one catalog bottle after its photo changes in the
+ * admin panel (or marks it deleted), so photo search sees it without rebuilding the full index.
+ */
+export const refreshBottleEmbedding = onCall(
+  {
+    region: FUNCTION_REGION,
+    timeoutSeconds: 60,
+    memory: '1GiB',
+    cpu: 1,
+    maxInstances: 2,
+    cors: true,
+  },
+  async (request) => {
+    if (!request.auth?.uid) {
+      throw new HttpsError('unauthenticated', 'Entre na sua conta de administrador.');
+    }
+    if (!(await isAdminUser(request.auth.uid, request.auth.token as Record<string, unknown>))) {
+      throw new HttpsError('permission-denied', 'Apenas administradores podem reindexar frascos.');
+    }
+
+    const data = (request.data ?? {}) as RefreshBottleEmbeddingInput;
+    const perfumeId = typeof data.perfumeId === 'string' ? data.perfumeId.trim() : '';
+    if (!PERFUME_ID_RE.test(perfumeId)) {
+      throw new HttpsError('invalid-argument', 'ID de perfume inválido.');
+    }
+    const docRef = getFirestore().collection(BOTTLE_EMBEDDINGS_COLLECTION).doc(perfumeId);
+
+    if (data.deleted === true) {
+      await docRef.set({ id: perfumeId, deleted: true, updatedAt: FieldValue.serverTimestamp() });
+      return { perfumeId, deleted: true };
+    }
+
+    const imagePath = `perfumes/${perfumeId}.webp`;
+    const image = await downloadCatalogBottleImage(imagePath);
+    if (!image) {
+      throw new HttpsError('not-found', 'Imagem do frasco não encontrada no Storage.');
+    }
+
+    const { vector } = await embedBottleImage(image);
+    const str = (value: unknown, maxLen: number) =>
+      typeof value === 'string' ? value.trim().slice(0, maxLen) : '';
+
+    await docRef.set({
+      id: perfumeId,
+      brand: str(data.brand, 120),
+      name: str(data.name, 160),
+      imagePath,
+      model: BOTTLE_EMBEDDING_MODEL,
+      vector: Array.from(vector, (value) => Math.round(value * 1e5) / 1e5),
+      deleted: false,
+      updatedAt: FieldValue.serverTimestamp(),
+    });
+
+    return { perfumeId, deleted: false };
   },
 );

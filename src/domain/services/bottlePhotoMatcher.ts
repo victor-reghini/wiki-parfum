@@ -1,11 +1,19 @@
 import type { ConcentrationType, Perfume } from '../entities/Perfume';
-import type { BottlePhotoAnalysis } from '../repositories/PhotoIdentifierGateway';
+import type {
+  BottleConfidenceLevel,
+  BottlePhotoAnalysis,
+  VisualBottleSearchResult,
+} from '../repositories/PhotoIdentifierGateway';
 import { isSameBrandName, normalizeBrandForComparison } from './perfumePriceUtils';
+
+export type BottleMatchSource = 'text' | 'visual' | 'text+visual' | 'verified';
 
 export interface MatchedBottleCandidate {
   readonly perfume: Perfume;
   readonly score: number;
   readonly matchReason: string;
+  /** What supports the match: the label text, the bottle image, both, or the AI side-by-side check. */
+  readonly source: BottleMatchSource;
 }
 
 export interface BottleCatalogMatchResult {
@@ -249,23 +257,10 @@ function scorePerfumeAgainstTarget(
   return { rawScore: score, score: clampedScore, reason };
 }
 
-export function matchBottleAnalysisToCatalog(
+function scoreTextCandidates(
   analysis: BottlePhotoAnalysis,
   catalog: readonly Perfume[],
-  maxResults = 4,
-): BottleCatalogMatchResult {
-  const suggestedSearchQuery = [analysis.brand, analysis.name]
-    .map((part) => part.trim())
-    .filter(Boolean)
-    .join(' ') || analysis.visibleText.trim();
-
-  if (!analysis.isPerfumeBottle || catalog.length === 0) {
-    return {
-      matches: [],
-      suggestedSearchQuery,
-    };
-  }
-
+): readonly ScoredCandidate[] {
   const targets: QueryTarget[] = [];
   if (analysis.brand || analysis.name || analysis.line) {
     targets.push({
@@ -292,8 +287,8 @@ export function matchBottleAnalysisToCatalog(
     }
   }
 
-  if (targets.length === 0 && !analysis.visibleText.trim()) {
-    return { matches: [], suggestedSearchQuery };
+  if (targets.length === 0) {
+    return [];
   }
 
   const isUncertain = analysis.confidence !== 'high';
@@ -333,13 +328,147 @@ export function matchBottleAnalysisToCatalog(
     }
   }
 
-  const matches: MatchedBottleCandidate[] = Array.from(bestById.values())
+  return Array.from(bestById.values());
+}
+
+// --- Visual (image) evidence -------------------------------------------------------------------
+// Calibrated on catalog bottles pasted on cluttered backgrounds: the right bottle usually scores
+// 0.75-0.90, but the closest look-alike already reaches ~0.72 (median) because flankers and
+// contratipo houses share bottles. Similarity alone is therefore only a hint; the AI side-by-side
+// verification is what confirms a bottle.
+const VISUAL_MIN_SIMILARITY = 0.6;
+const VISUAL_MAX_NEIGHBORS = 5;
+const VISUAL_SCORE_FLOOR = 35;
+const VISUAL_SCORE_RANGE = 35;
+const VISUAL_REJECTED_FACTOR = 0.7;
+const BOTH_SOURCES_BONUS = 8;
+const VERIFIED_SCORE: Record<BottleConfidenceLevel, number> = {
+  high: 97,
+  medium: 90,
+  low: 74,
+};
+
+interface MergedCandidate {
+  readonly perfume: Perfume;
+  score: number;
+  /** Raw label score (0 for image-only candidates); breaks ties among clamped scores. */
+  readonly rawTextScore: number;
+  matchReason: string;
+  source: BottleMatchSource;
+  pinned: boolean;
+}
+
+function visualNeighborScore(similarity: number, rejectedByVerification: boolean): number {
+  const normalized = Math.min(1, Math.max(0, (similarity - VISUAL_MIN_SIMILARITY) / 0.3));
+  const score = VISUAL_SCORE_FLOOR + normalized * VISUAL_SCORE_RANGE;
+  return Math.round(rejectedByVerification ? score * VISUAL_REJECTED_FACTOR : score);
+}
+
+function mergeVisualEvidence(
+  merged: Map<string, MergedCandidate>,
+  visual: VisualBottleSearchResult,
+  catalogById: ReadonlyMap<string, Perfume>,
+): void {
+  const rejectedByVerification = visual.verified && !visual.verifiedPerfumeId;
+
+  visual.matches
+    .filter((match) => match.similarity >= VISUAL_MIN_SIMILARITY)
+    .slice(0, VISUAL_MAX_NEIGHBORS)
+    .forEach((match) => {
+      const perfume = catalogById.get(match.perfumeId);
+      if (!perfume || match.perfumeId === visual.verifiedPerfumeId) return;
+
+      const visualScore = visualNeighborScore(match.similarity, rejectedByVerification);
+      const percent = Math.round(match.similarity * 100);
+      const existing = merged.get(perfume.id);
+      if (existing) {
+        existing.score = Math.min(99, Math.max(existing.score, visualScore) + BOTH_SOURCES_BONUS);
+        existing.matchReason = 'Rótulo e formato do frasco compatíveis';
+        existing.source = 'text+visual';
+      } else {
+        merged.set(perfume.id, {
+          perfume,
+          score: visualScore,
+          rawTextScore: 0,
+          matchReason: `Frasco visualmente parecido (${percent}% de semelhança)`,
+          source: 'visual',
+          pinned: false,
+        });
+      }
+    });
+
+  const verifiedPerfume = visual.verifiedPerfumeId
+    ? catalogById.get(visual.verifiedPerfumeId)
+    : undefined;
+  const verificationConfidence = visual.verificationConfidence || 'low';
+  if (verifiedPerfume) {
+    const existing = merged.get(verifiedPerfume.id);
+    const alsoMatchesLabel = existing?.source === 'text' || existing?.source === 'text+visual';
+    merged.set(verifiedPerfume.id, {
+      perfume: verifiedPerfume,
+      score: Math.max(existing?.score ?? 0, VERIFIED_SCORE[verificationConfidence]),
+      rawTextScore: existing?.rawTextScore ?? 0,
+      matchReason: alsoMatchesLabel
+        ? 'Frasco e rótulo confirmados pela comparação visual'
+        : verificationConfidence === 'low'
+          ? 'Frasco provável pela comparação visual'
+          : 'Frasco confirmado pela comparação com a foto cadastrada',
+      source: 'verified',
+      // A side-by-side confirmation outranks a label read that was not conclusive.
+      pinned: verificationConfidence !== 'low',
+    });
+  }
+}
+
+export function matchBottleAnalysisToCatalog(
+  analysis: BottlePhotoAnalysis,
+  catalog: readonly Perfume[],
+  maxResults = 4,
+  visual?: VisualBottleSearchResult | null,
+): BottleCatalogMatchResult {
+  const labelQuery =
+    [analysis.brand, analysis.name]
+      .map((part) => part.trim())
+      .filter(Boolean)
+      .join(' ') || analysis.visibleText.trim();
+
+  if (!analysis.isPerfumeBottle || catalog.length === 0) {
+    return {
+      matches: [],
+      suggestedSearchQuery: labelQuery,
+    };
+  }
+
+  const merged = new Map<string, MergedCandidate>();
+  for (const candidate of scoreTextCandidates(analysis, catalog)) {
+    merged.set(candidate.perfume.id, {
+      perfume: candidate.perfume,
+      score: candidate.score,
+      rawTextScore: candidate.rawScore,
+      matchReason: candidate.matchReason,
+      source: 'text',
+      pinned: false,
+    });
+  }
+
+  if (visual && (visual.matches.length > 0 || visual.verifiedPerfumeId)) {
+    const catalogById = new Map(catalog.map((perfume) => [perfume.id, perfume] as const));
+    mergeVisualEvidence(merged, visual, catalogById);
+  }
+
+  const matches: MatchedBottleCandidate[] = Array.from(merged.values())
     .sort((a, b) => {
-      if (b.rawScore !== a.rawScore) return b.rawScore - a.rawScore;
+      if (a.pinned !== b.pinned) return a.pinned ? -1 : 1;
+      if (b.score !== a.score) return b.score - a.score;
+      if (b.rawTextScore !== a.rawTextScore) return b.rawTextScore - a.rawTextScore;
       return a.perfume.name.localeCompare(b.perfume.name, 'pt-BR');
     })
     .slice(0, maxResults)
-    .map(({ perfume, score, matchReason }) => ({ perfume, score, matchReason }));
+    .map(({ perfume, score, matchReason, source }) => ({ perfume, score, matchReason, source }));
+
+  const topVisual = matches.find((match) => match.source !== 'text');
+  const suggestedSearchQuery =
+    labelQuery || (topVisual ? `${topVisual.perfume.brand} ${topVisual.perfume.name}` : '');
 
   return {
     matches,

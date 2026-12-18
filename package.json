@@ -16,7 +16,8 @@
     "firebase:migrate:dry": "tsx scripts/migrate-to-firebase.ts --dry-run",
     "firebase:set-admin": "tsx scripts/set-admin.ts",
     "functions:build": "npm --prefix functions run build",
-    "functions:deploy": "npx -y firebase-tools@latest deploy --only functions --project wiki-parfum-br"
+    "functions:deploy": "npx -y firebase-tools@latest deploy --only functions --project wiki-parfum-br",
+    "vision:build-index": "tsx scripts/build-bottle-embeddings.ts"
   },
   "dependencies": {
     "firebase": "^13.5.0",

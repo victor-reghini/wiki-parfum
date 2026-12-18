@@ -1,20 +1,23 @@
 {
   "name": "wiki-parfum-functions",
   "private": true,
-  "description": "Cloud Functions v2 do Wiki Parfum (identificação de perfumes por foto via Gemini Vision)",
+  "description": "Cloud Functions v2 do Wiki Parfum (identificação de perfumes por foto: Gemini Vision + busca visual por embeddings DINOv2)",
   "scripts": {
-    "build": "tsc",
+    "build": "npm run fetch-model && tsc",
     "typecheck": "tsc --noEmit",
     "serve": "npm run build && npx -y firebase-tools@latest emulators:start --only functions",
-    "deploy": "npx -y firebase-tools@latest deploy --only functions"
+    "deploy": "npx -y firebase-tools@latest deploy --only functions",
+    "fetch-model": "node scripts/fetch-vision-model.mjs"
   },
   "engines": {
     "node": "22"
   },
   "main": "lib/index.js",
   "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
     "firebase-admin": "^13.2.0",
-    "firebase-functions": "^6.3.2"
+    "firebase-functions": "^6.3.2",
+    "sharp": "^0.34.5"
   },
   "devDependencies": {
     "@types/node": "^22.13.0",

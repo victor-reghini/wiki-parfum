@@ -14,7 +14,7 @@ O **Wiki Parfum** nasceu para ajudar quem busca ou compara perfumes no Brasil a 
 - Comparação direta entre **originais, similares e contratipos/inspirados** em uma única base brasileira.
 - **Faixas de preço padronizadas** (`$` até R$ 100, `$$` R$ 101 a R$ 300, `$$$` R$ 301 a R$ 800, `$$$$` R$ 801 a R$ 1.200, `$$$$$` acima de R$ 1.200), com consulta à referência em reais ao passar o mouse ou clicar.
 - **Guia de compra** com links de afiliado da Amazon Brasil (`tag=wikiparfum-20`) e links diretos para lojas oficiais quando mais vantajoso ou exclusivo.
-- **Reconhecimento visual de frascos por foto** usando IA (Gemini Vision via Firebase Cloud Functions).
+- **Reconhecimento visual de frascos por foto** usando IA (Gemini Vision + busca por similaridade de imagem com DINOv2 via Firebase Cloud Functions), que identifica o perfume mesmo sem texto legível no frasco.
 
 ---
 
@@ -22,7 +22,7 @@ O **Wiki Parfum** nasceu para ajudar quem busca ou compara perfumes no Brasil a 
 
 - **Catálogo interativo:** busca priorizada (`nome > marca > linha/coleção > notas e acordes > demais campos`), sliders de acordes, filtro por notas (ordenado por maior número de notas em comum), filtro por público, marca, linha, origem, concentração, ocasião e faixa de preço.
 - **Ficha olfativa completa (`/perfume/<id>`):** KPIs de concentração, fixação, projeção e preço em reais; pirâmide olfativa e ocasiões clicáveis para filtrar o catálogo; acordes principais; avaliação (`Não gostei`, `Gostei`, `Amei`); favoritos; comparador e bloco "Onde comprar".
-- **Identificador de Perfume por Foto:** envia a imagem redimensionada no navegador (`1280px`) para uma Cloud Function v2 com Gemini Vision (`gemini-3.6-flash` com fallback para `gemini-3.5-flash-lite`), cruza a análise com o catálogo local e aplica cota diária por usuário no Firestore (10/dia; ilimitado para admins).
+- **Identificador de Perfume por Foto:** envia a imagem redimensionada no navegador (`1280px`) para uma Cloud Function v2 com Gemini Vision (`gemini-3.6-flash` com fallback para `gemini-3.5-flash-lite`), lê o rótulo e localiza o frasco na foto; em seguida compara o recorte do frasco com as imagens de todos os frascos cadastrados (embeddings DINOv2) e, quando o rótulo não é conclusivo, pede ao Gemini que confira a foto lado a lado com os frascos mais parecidos. O resultado combina rótulo e formato do frasco, e aplica cota diária por usuário no Firestore (10/dia; ilimitado para admins).
 - **Quiz Olfativo (`/quiz`):** questionário em 6 eixos com restrições de alergia, relatório personalizado e persistência do último resultado.
 - **Mesa Comparadora (`/comparar`):** comparação lado a lado de até 3 fragrâncias.
 - **Favoritos e Recomendações (`/favoritos`):** salvos em `localStorage` para visitantes e sincronizados na nuvem para usuários autenticados.
@@ -62,7 +62,9 @@ O frontend segue uma organização inspirada em **Clean Architecture**, separand
 ```text
 wiki-parfum/
 ├── functions/                  # Firebase Cloud Functions v2 (Node 22)
-│   ├── src/index.ts            # Callable identifyPerfumeByPhoto (Gemini Vision + cota)
+│   ├── src/index.ts            # Callables identifyPerfumeByPhoto (Gemini + busca visual + cota) e refreshBottleEmbedding
+│   ├── src/vision/             # Embeddings DINOv2 dos frascos, índice visual e verificação lado a lado
+│   ├── scripts/fetch-vision-model.mjs  # Baixa o modelo de visão para functions/models no build
 │   └── package.json
 ├── public/                     # Assets estáticos, robots.txt, manifest e og-image.jpg
 ├── scripts/                    # Automação de catálogo, migração Firebase e SEO
@@ -70,7 +72,8 @@ wiki-parfum/
 │   ├── sync-catalog-similares.ts
 │   ├── deduplicate-catalog.ts
 │   ├── migrate-to-firebase.ts
-│   └── set-admin.ts
+│   ├── set-admin.ts
+│   └── build-bottle-embeddings.ts # Gera o índice visual dos frascos (busca por foto sem texto)
 ├── src/
 │   ├── application/
 │   │   └── useCases/           # Casos de uso (ex.: sincronização de dados do usuário)
@@ -152,6 +155,19 @@ Para publicar e usar a função `identifyPerfumeByPhoto`, salve sua chave do Goo
 npx -y firebase-tools@latest functions:secrets:set GEMINI_API_KEY --project wiki-parfum-br
 ```
 
+### Índice visual dos frascos (busca por foto sem texto)
+A busca por foto compara a imagem enviada com as fotos dos frascos cadastrados usando embeddings do modelo **DINOv2-small** (ONNX quantizado, ~24 MB, executado dentro da Cloud Function com `@huggingface/transformers`). O índice fica no Storage, fora do acesso público (`vision/bottle-embeddings.v1.json` + `.bin`, ~4 MB para ~10,7 mil frascos).
+
+```bash
+npm --prefix functions install           # o script reutiliza o pré-processamento das functions
+npm run vision:build-index -- --dry-run  # gera em .vision-index/ sem enviar (≈ 10 min)
+npm run vision:build-index               # gera e envia ao Storage (requer GOOGLE_APPLICATION_CREDENTIALS)
+```
+
+- Rode o script novamente após importações em lote de perfumes/imagens. Imagens trocadas pelo painel `/admin` são reindexadas automaticamente pela função `refreshBottleEmbedding` (coleção `bottleEmbeddings` no Firestore).
+- Sem o índice, a identificação continua funcionando apenas pelo rótulo.
+- Se trocar o modelo ou o pré-processamento em `functions/src/vision/bottleEmbedder.ts`, gere o índice inteiro de novo.
+
 ---
 
 ## Como Rodar o Projeto
@@ -199,6 +215,7 @@ npm run preview
 | `npm run firebase:migrate:dry` | Simula o envio do catálogo local para o Firebase Storage/Firestore. |
 | `npm run firebase:migrate` | Executa a migração do catálogo para o Firebase. |
 | `npm run firebase:set-admin` | Concede permissão de administrador via Firebase Admin SDK. |
+| `npm run vision:build-index` | Gera e envia o índice visual dos frascos usado pela busca por foto (`--dry-run` só gera localmente). |
 | `npm run functions:build` | Compila as Cloud Functions em `functions/lib`. |
 | `npm run functions:deploy` | Faz deploy das Cloud Functions v2 para `wiki-parfum-br` via `npx -y firebase-tools@latest`. |
 

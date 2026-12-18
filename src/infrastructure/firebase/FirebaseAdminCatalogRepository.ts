@@ -10,7 +10,7 @@ import {
   encodeCompactCatalogIndex,
   sortPerfumesByDefaultOrder,
 } from '../repositories/catalogIndexCodec';
-import { getFirebaseFirestore, getFirebaseStorage } from './firebaseClient';
+import { getFirebaseFirestore, getFirebaseFunctions, getFirebaseStorage } from './firebaseClient';
 import {
   buildFirebaseStoragePublicUrl,
   DEFAULT_FIREBASE_BOOTSTRAP_PATH,
@@ -83,7 +83,35 @@ async function resizeImageToWebpBlob(
 }
 
 export class FirebaseAdminCatalogRepository implements IAdminCatalogRepository {
-  constructor(private readonly config: FirebaseWebConfig) {}
+  constructor(
+    private readonly config: FirebaseWebConfig,
+    private readonly functionsRegion = 'southamerica-east1',
+  ) {}
+
+  /**
+   * Keeps the visual photo-search index in step with the bottle images. Best effort and not awaited
+   * by the admin flow: a failure only delays the bottle until the next full index rebuild.
+   */
+  private refreshBottleEmbedding(
+    perfume: Pick<Perfume, 'id' | 'brand' | 'name'>,
+    deleted = false,
+  ): void {
+    void Promise.all([
+      getFirebaseFunctions(this.config, this.functionsRegion),
+      import('firebase/functions'),
+    ])
+      .then(([functions, { httpsCallable }]) =>
+        httpsCallable(functions, 'refreshBottleEmbedding', { timeout: 60_000 })({
+          perfumeId: perfume.id,
+          brand: perfume.brand,
+          name: perfume.name,
+          deleted,
+        }),
+      )
+      .catch((error: unknown) => {
+        console.warn('Não foi possível atualizar o índice visual do frasco.', error);
+      });
+  }
 
   private async uploadPerfumeImage(
     perfumeId: string,
@@ -215,6 +243,9 @@ export class FirebaseAdminCatalogRepository implements IAdminCatalogRepository {
     await setDoc(doc(db, 'perfumes', normalizedTarget.id), stripUndefinedDeep(normalizedTarget));
 
     const publishedToStorage = await this.republishCatalogArtifacts(sortedCatalog);
+    if (imageFile) {
+      this.refreshBottleEmbedding(normalizedTarget);
+    }
 
     return {
       perfume: normalizedTarget,
@@ -232,6 +263,7 @@ export class FirebaseAdminCatalogRepository implements IAdminCatalogRepository {
       import('firebase/firestore'),
     ]);
     await deleteDoc(doc(db, 'perfumes', perfumeId));
+    this.refreshBottleEmbedding({ id: perfumeId, brand: '', name: '' }, true);
 
     const filtered = currentCatalog.filter((item) => item.id !== perfumeId);
     const sortedCatalog = sortPerfumesByDefaultOrder(filtered);

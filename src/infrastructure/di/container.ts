@@ -87,11 +87,11 @@ export function createAppDependencies(env?: Record<string, string | undefined>):
     ? new FirestoreUserProfileRepository(firebaseAuthConfig)
     : new NoopUserProfileRepository();
   const cmsConfig = firebaseConfig ?? firebaseAuthConfig;
-  const adminCatalogRepository: IAdminCatalogRepository = cmsConfig
-    ? new FirebaseAdminCatalogRepository(cmsConfig)
-    : new LocalAdminCatalogRepository();
   const functionsRegion =
     resolvedEnv.VITE_FIREBASE_FUNCTIONS_REGION?.trim() || DEFAULT_FIREBASE_FUNCTIONS_REGION;
+  const adminCatalogRepository: IAdminCatalogRepository = cmsConfig
+    ? new FirebaseAdminCatalogRepository(cmsConfig, functionsRegion)
+    : new LocalAdminCatalogRepository();
   const photoIdentifierGateway: IPhotoIdentifierGateway = cmsConfig
     ? new FirebasePhotoIdentifierGateway(cmsConfig, functionsRegion)
     : new NoopPhotoIdentifierGateway();
