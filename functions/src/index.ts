@@ -11,8 +11,8 @@ if (getApps().length === 0) {
 const GEMINI_API_KEY = defineSecret('GEMINI_API_KEY');
 
 const FUNCTION_REGION = 'southamerica-east1';
-const PRIMARY_MODEL = 'gemini-2.5-flash';
-const FALLBACK_MODEL = 'gemini-2.5-flash-lite';
+const PRIMARY_MODEL = 'gemini-3.5-flash-lite';
+const FALLBACK_MODEL = 'gemini-3.6-flash';
 const DEFAULT_DAILY_LIMIT = 10;
 const MAX_IMAGE_BYTES = 5_000_000;
 const ALLOWED_MIME_TYPES = new Set([
@@ -94,8 +94,8 @@ const RESPONSE_SCHEMA = {
     },
     concentrationType: {
       type: 'STRING',
-      enum: ['', 'Body Splash', 'Deo Colônia', 'EDT', 'EDP', 'Parfum'],
-      description: 'Tipo de concentração identificada no rótulo ou frasco.',
+      description:
+        'Tipo de concentração identificada no rótulo ou frasco: Body Splash, Deo Colônia, EDT, EDP, Parfum, ou string vazia se desconhecida.',
     },
     visibleText: {
       type: 'STRING',
@@ -115,7 +115,7 @@ const RESPONSE_SCHEMA = {
           name: { type: 'STRING' },
           concentrationType: {
             type: 'STRING',
-            enum: ['', 'Body Splash', 'Deo Colônia', 'EDT', 'EDP', 'Parfum'],
+            description: 'Body Splash, Deo Colônia, EDT, EDP, Parfum, ou string vazia.',
           },
         },
         required: ['brand', 'name', 'concentrationType'],
@@ -205,7 +205,15 @@ async function callGeminiVision(
   model: string,
   imageBase64: string,
   mimeType: string,
-): Promise<{ readonly ok: true; readonly analysis: BottlePhotoAnalysis } | { readonly ok: false; readonly status: number; readonly message: string }> {
+): Promise<
+  | { readonly ok: true; readonly analysis: BottlePhotoAnalysis }
+  | {
+      readonly ok: false;
+      readonly status: number;
+      readonly errorCode: string;
+      readonly errorDetail: string;
+    }
+> {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
     model,
   )}:generateContent?key=${encodeURIComponent(apiKey)}`;
@@ -235,20 +243,32 @@ async function callGeminiVision(
         },
       ],
       generationConfig: {
-        temperature: 0.1,
-        maxOutputTokens: 700,
+        maxOutputTokens: 2048,
         responseMimeType: 'application/json',
         responseSchema: RESPONSE_SCHEMA,
       },
     }),
   });
 
-  const payload = (await response.json().catch(() => ({}))) as GeminiGenerateContentResponse;
+  const rawBody = await response.text().catch(() => '');
+  let payload: GeminiGenerateContentResponse = {};
+  if (rawBody) {
+    try {
+      payload = JSON.parse(rawBody) as GeminiGenerateContentResponse;
+    } catch {
+      payload = {};
+    }
+  }
+
   if (!response.ok) {
     return {
       ok: false,
       status: response.status,
-      message: payload.error?.message || `Gemini HTTP ${response.status}`,
+      errorCode: payload.error?.status || `HTTP_${response.status}`,
+      errorDetail: (payload.error?.message || rawBody || `Gemini HTTP ${response.status}`).slice(
+        0,
+        500,
+      ),
     };
   }
 
@@ -257,7 +277,8 @@ async function callGeminiVision(
     return {
       ok: false,
       status: 502,
-      message: 'Resposta vazia do modelo de visão.',
+      errorCode: 'EMPTY_RESPONSE',
+      errorDetail: 'Resposta vazia do modelo de visão.',
     };
   }
 
@@ -268,7 +289,8 @@ async function callGeminiVision(
     return {
       ok: false,
       status: 502,
-      message: 'Não foi possível interpretar o JSON retornado pelo modelo.',
+      errorCode: 'INVALID_JSON',
+      errorDetail: 'Não foi possível interpretar o JSON retornado pelo modelo.',
     };
   }
 }
@@ -279,6 +301,13 @@ async function isAdminUser(uid: string, token: Record<string, unknown>): Promise
   }
   const snap = await getFirestore().doc(`admins/${uid}`).get();
   return snap.exists;
+}
+
+async function getCurrentDailyUsage(uid: string): Promise<number> {
+  const db = getFirestore();
+  const dateKey = getTodayDateKey();
+  const snap = await db.doc(`photoScanQuotas/${uid}_${dateKey}`).get();
+  return snap.exists && typeof snap.data()?.count === 'number' ? (snap.data()?.count as number) : 0;
 }
 
 async function consumeDailyQuota(
@@ -353,7 +382,7 @@ export const identifyPerfumeByPhoto = onCall(
       );
     }
 
-    const cleanedBase64 = rawBase64.replace(/^data:[^;]+;base64,/i, '');
+    const cleanedBase64 = rawBase64.replace(/^data:[^;]+;base64,/i, '').replace(/\s+/g, '');
     const estimatedBytes = Math.floor((cleanedBase64.length * 3) / 4);
     if (estimatedBytes <= 0 || estimatedBytes > MAX_IMAGE_BYTES) {
       throw new HttpsError(
@@ -374,19 +403,14 @@ export const identifyPerfumeByPhoto = onCall(
     const admin = await isAdminUser(uid, request.auth.token as Record<string, unknown>);
     const dailyLimit = getDailyLimit();
 
-    let quotaUsed = 0;
-    let quotaRemaining = dailyLimit;
-
     if (!admin) {
-      const quotaResult = await consumeDailyQuota(uid, dailyLimit);
-      if (!quotaResult.allowed) {
+      const currentUsage = await getCurrentDailyUsage(uid);
+      if (currentUsage >= dailyLimit) {
         throw new HttpsError(
           'resource-exhausted',
           `Você atingiu o limite diário de ${dailyLimit} identificações por foto. Tente novamente amanhã.`,
         );
       }
-      quotaUsed = quotaResult.used;
-      quotaRemaining = quotaResult.remaining;
     }
 
     let modelUsed = PRIMARY_MODEL;
@@ -397,25 +421,36 @@ export const identifyPerfumeByPhoto = onCall(
         model: PRIMARY_MODEL,
         mimeType,
         estimatedBytes,
-        status: visionResult.status,
-        message: visionResult.message,
+        httpStatus: visionResult.status,
+        geminiCode: visionResult.errorCode,
+        geminiError: visionResult.errorDetail,
       });
     }
 
-    if (!visionResult.ok && (visionResult.status === 429 || visionResult.status >= 500)) {
+    if (
+      !visionResult.ok &&
+      (visionResult.status === 404 || visionResult.status === 429 || visionResult.status >= 500)
+    ) {
       modelUsed = FALLBACK_MODEL;
       visionResult = await callGeminiVision(apiKey, FALLBACK_MODEL, cleanedBase64, mimeType);
       if (!visionResult.ok) {
         logger.error('Gemini fallback model failed', {
           model: FALLBACK_MODEL,
           mimeType,
-          status: visionResult.status,
-          message: visionResult.message,
+          httpStatus: visionResult.status,
+          geminiCode: visionResult.errorCode,
+          geminiError: visionResult.errorDetail,
         });
       }
     }
 
     if (!visionResult.ok) {
+      if (/api key/i.test(visionResult.errorDetail)) {
+        throw new HttpsError(
+          'failed-precondition',
+          'A chave do serviço de reconhecimento (GEMINI_API_KEY) é inválida ou não tem permissão.',
+        );
+      }
       if (visionResult.status === 400) {
         throw new HttpsError(
           'invalid-argument',
@@ -432,6 +467,14 @@ export const identifyPerfumeByPhoto = onCall(
         'unavailable',
         'Não foi possível analisar a imagem no momento. Tente novamente em instantes.',
       );
+    }
+
+    let quotaUsed = 0;
+    let quotaRemaining = dailyLimit;
+    if (!admin) {
+      const quotaResult = await consumeDailyQuota(uid, dailyLimit);
+      quotaUsed = quotaResult.used;
+      quotaRemaining = quotaResult.remaining;
     }
 
     return {
