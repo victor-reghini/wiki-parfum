@@ -61,10 +61,22 @@ export interface RankedPerfume {
   readonly compatibility: CompatibilityResult;
   readonly matchedNotesCount?: number;
   readonly totalNoteFilters?: number;
+  readonly searchRank?: number;
+}
+
+interface NormalizedPerfumeSearchIndex {
+  readonly name: string;
+  readonly brand: string;
+  readonly line: string;
+  readonly brandAndName: string;
+  readonly notesAndAccords: readonly string[];
+  readonly notesAndAccordsText: string;
+  readonly otherFieldsText: string;
+  readonly fullHaystack: string;
 }
 
 const PT_BR_COLLATOR = new Intl.Collator('pt-BR');
-const SEARCH_TEXT_CACHE = new WeakMap<Perfume, string>();
+const SEARCH_INDEX_CACHE = new WeakMap<Perfume, NormalizedPerfumeSearchIndex>();
 
 function normalizeText(input: string): string {
   return input
@@ -74,49 +86,155 @@ function normalizeText(input: string): string {
     .replace(/\p{Diacritic}/gu, '');
 }
 
-function getNormalizedSearchHaystack(perfume: Perfume): string {
-  const cached = SEARCH_TEXT_CACHE.get(perfume);
+function getNormalizedSearchIndex(perfume: Perfume): NormalizedPerfumeSearchIndex {
+  const cached = SEARCH_INDEX_CACHE.get(perfume);
   if (cached !== undefined) {
     return cached;
   }
 
-  const parts: string[] = [
-    perfume.name,
-    perfume.brand,
+  const name = normalizeText(perfume.name);
+  const brand = normalizeText(perfume.brand);
+  const line = perfume.line ? normalizeText(perfume.line) : '';
+  const brandAndName = `${brand} ${name}`.trim();
+
+  const notesAndAccords: string[] = [];
+  for (let i = 0; i < perfume.pyramid.topo.length; i += 1) {
+    const n = normalizeText(perfume.pyramid.topo[i]);
+    if (n) notesAndAccords.push(n);
+  }
+  for (let i = 0; i < perfume.pyramid.coracao.length; i += 1) {
+    const n = normalizeText(perfume.pyramid.coracao[i]);
+    if (n) notesAndAccords.push(n);
+  }
+  for (let i = 0; i < perfume.pyramid.fundo.length; i += 1) {
+    const n = normalizeText(perfume.pyramid.fundo[i]);
+    if (n) notesAndAccords.push(n);
+  }
+  for (let i = 0; i < perfume.accords.length; i += 1) {
+    const a = normalizeText(perfume.accords[i].name);
+    if (a) notesAndAccords.push(a);
+  }
+  const notesAndAccordsText = notesAndAccords.join('\n');
+
+  const otherParts: string[] = [
+    perfume.olfactoryFamily,
+    perfume.perfumer,
     perfume.country,
     perfume.origin,
-    perfume.perfumer,
-    perfume.olfactoryFamily,
+    perfume.audience,
+    perfume.category,
     perfume.concentration,
     perfume.concentrationShort,
     perfume.concentrationType,
+    ...perfume.occasions,
   ];
-  if (perfume.line) {
-    parts.push(perfume.line);
-  }
-  for (let i = 0; i < perfume.accords.length; i += 1) {
-    parts.push(perfume.accords[i].name);
-  }
-  for (let i = 0; i < perfume.pyramid.topo.length; i += 1) {
-    parts.push(perfume.pyramid.topo[i]);
-  }
-  for (let i = 0; i < perfume.pyramid.coracao.length; i += 1) {
-    parts.push(perfume.pyramid.coracao[i]);
-  }
-  for (let i = 0; i < perfume.pyramid.fundo.length; i += 1) {
-    parts.push(perfume.pyramid.fundo[i]);
+  const otherFieldsText = normalizeText(otherParts.join('\n'));
+  const fullHaystack = `${name}\n${brand}\n${line}\n${notesAndAccordsText}\n${otherFieldsText}`;
+
+  const index: NormalizedPerfumeSearchIndex = {
+    name,
+    brand,
+    line,
+    brandAndName,
+    notesAndAccords,
+    notesAndAccordsText,
+    otherFieldsText,
+    fullHaystack,
+  };
+  SEARCH_INDEX_CACHE.set(perfume, index);
+  return index;
+}
+
+/**
+ * Evaluates a perfume against a normalized search query in strict priority order:
+ * 1. Nome do perfume (exact > startsWith > includes > brand+name)
+ * 2. Marca (exact > startsWith > includes)
+ * 3. Coleção / Linha (exact > startsWith > includes)
+ * 4. Notas e Acordes (exact > includes)
+ * 5. Demais campos (família, perfumista, país, origem, público, concentração, ocasiões, multi-token)
+ *
+ * Returns `null` when the perfume does not match the query.
+ */
+export function getSearchMatchRank(
+  perfume: Perfume,
+  normalizedQuery: string,
+  queryTokens: readonly string[],
+): number | null {
+  if (!normalizedQuery) return 0;
+
+  const idx = getNormalizedSearchIndex(perfume);
+
+  // 1. Nome do perfume
+  if (idx.name === normalizedQuery) return 10;
+  if (idx.name.startsWith(normalizedQuery)) return 11;
+  if (idx.name.includes(normalizedQuery)) return 12;
+  if (queryTokens.length > 1 && idx.brandAndName.includes(normalizedQuery)) return 13;
+
+  // 2. Marca
+  if (idx.brand === normalizedQuery) return 20;
+  if (idx.brand.startsWith(normalizedQuery)) return 21;
+  if (idx.brand.includes(normalizedQuery)) return 22;
+
+  // 3. Coleção / Linha
+  if (idx.line) {
+    if (idx.line === normalizedQuery) return 30;
+    if (idx.line.startsWith(normalizedQuery)) return 31;
+    if (idx.line.includes(normalizedQuery)) return 32;
   }
 
-  const haystack = normalizeText(parts.join('\n'));
-  SEARCH_TEXT_CACHE.set(perfume, haystack);
-  return haystack;
+  // 4. Notas e Acordes
+  if (idx.notesAndAccordsText.includes(normalizedQuery)) {
+    for (let i = 0; i < idx.notesAndAccords.length; i += 1) {
+      if (idx.notesAndAccords[i] === normalizedQuery) {
+        return 40;
+      }
+    }
+    return 41;
+  }
+
+  // 5. Demais campos
+  if (idx.otherFieldsText.includes(normalizedQuery)) return 50;
+
+  // Multi-word query fallback (e.g. "dior baunilha" or "boticario malbec")
+  if (queryTokens.length > 1) {
+    let allTokensMatch = true;
+    for (let i = 0; i < queryTokens.length; i += 1) {
+      if (!idx.fullHaystack.includes(queryTokens[i])) {
+        allTokensMatch = false;
+        break;
+      }
+    }
+    if (allTokensMatch) {
+      let nameHits = 0;
+      let brandHits = 0;
+      let lineHits = 0;
+      for (let i = 0; i < queryTokens.length; i += 1) {
+        const token = queryTokens[i];
+        if (idx.name.includes(token)) nameHits += 1;
+        if (idx.brand.includes(token)) brandHits += 1;
+        if (idx.line && idx.line.includes(token)) lineHits += 1;
+      }
+      if (nameHits === queryTokens.length) return 12;
+      if (nameHits > 0 && brandHits > 0) return 14;
+      if (nameHits > 0) return 15;
+      if (brandHits > 0) return 23;
+      if (lineHits > 0) return 33;
+      return 51;
+    }
+  }
+
+  return null;
 }
 
 export class RankPerfumesUseCase {
   constructor(private readonly scorer: ICompatibilityScorer) {}
 
   execute(perfumes: readonly Perfume[], criteria: CatalogFilterCriteria): readonly RankedPerfume[] {
-    const normalizedQuery = criteria.searchQuery ? normalizeText(criteria.searchQuery) : '';
+    const normalizedQuery = criteria.searchQuery
+      ? normalizeText(criteria.searchQuery).replace(/\s+/g, ' ')
+      : '';
+    const queryTokens = normalizedQuery ? normalizedQuery.split(' ').filter(Boolean) : [];
+    const hasSearchQuery = normalizedQuery.length > 0;
     const normalizedNoteFilters = normalizeSelectedNoteFilters(criteria.noteFilters ?? []);
     const hasNoteFilters = normalizedNoteFilters.length > 0;
     const hasAccordFilters = criteria.accordFilters.length > 0;
@@ -150,7 +268,14 @@ export class RankPerfumesUseCase {
       if (useRecommendationFilter && criteria.userRatings?.[perfume.id] === 'dislike') {
         continue;
       }
-      if (!matchesCriteria(perfume, criteria, normalizedQuery)) {
+      if (!matchesNonSearchCriteria(perfume, criteria)) {
+        continue;
+      }
+
+      const searchRank = hasSearchQuery
+        ? getSearchMatchRank(perfume, normalizedQuery, queryTokens)
+        : 0;
+      if (searchRank === null) {
         continue;
       }
 
@@ -186,16 +311,17 @@ export class RankPerfumesUseCase {
         compatibility = this.scorer.score(perfume, criteria.accordFilters);
       }
 
-      results.push(
-        hasNoteFilters
+      results.push({
+        perfume,
+        compatibility,
+        ...(hasNoteFilters
           ? {
-              perfume,
-              compatibility,
               matchedNotesCount,
               totalNoteFilters: normalizedNoteFilters.length,
             }
-          : { perfume, compatibility },
-      );
+          : {}),
+        ...(hasSearchQuery ? { searchRank } : {}),
+      });
     }
 
     let finalResults = results;
@@ -207,12 +333,24 @@ export class RankPerfumesUseCase {
       }
     }
 
-    if (!hasNoteFilters && effectiveSort === 'nome-asc' && isAlreadySortedByName(finalResults)) {
+    if (
+      !hasSearchQuery &&
+      !hasNoteFilters &&
+      effectiveSort === 'nome-asc' &&
+      isAlreadySortedByName(finalResults)
+    ) {
       return finalResults;
     }
 
     return finalResults.sort((a, b) =>
-      compareRankedPerfumes(a, b, effectiveSort, hasNoteFilters, criteria.userRatings),
+      compareRankedPerfumes(
+        a,
+        b,
+        effectiveSort,
+        hasSearchQuery,
+        hasNoteFilters,
+        criteria.userRatings,
+      ),
     );
   }
 }
@@ -221,9 +359,18 @@ function compareRankedPerfumes(
   a: RankedPerfume,
   b: RankedPerfume,
   sortBy: CatalogSortOption,
+  hasSearchQuery: boolean,
   hasNoteFilters: boolean,
   userRatings?: PerfumeRatingsMap,
 ): number {
+  if (hasSearchQuery && sortBy === 'nome-asc') {
+    const aRank = a.searchRank ?? 99;
+    const bRank = b.searchRank ?? 99;
+    if (aRank !== bRank) {
+      return aRank - bRank;
+    }
+  }
+
   if (
     hasNoteFilters &&
     (sortBy === 'nome-asc' || sortBy === 'afinidade')
@@ -299,10 +446,9 @@ function isAlreadySortedByName(items: readonly RankedPerfume[]): boolean {
   return true;
 }
 
-function matchesCriteria(
+function matchesNonSearchCriteria(
   perfume: Perfume,
   criteria: CatalogFilterCriteria,
-  normalizedQuery: string,
 ): boolean {
   if (criteria.category !== 'todos' && perfume.category !== criteria.category) {
     return false;
@@ -357,9 +503,5 @@ function matchesCriteria(
     return false;
   }
 
-  if (!normalizedQuery) {
-    return true;
-  }
-
-  return getNormalizedSearchHaystack(perfume).includes(normalizedQuery);
+  return true;
 }

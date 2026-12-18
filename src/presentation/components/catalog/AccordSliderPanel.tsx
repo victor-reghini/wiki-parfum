@@ -232,7 +232,7 @@ export function AccordSliderPanel({
               onFocus={() => onInteractFilters?.()}
               onChange={(event) => onSearchChange(event.target.value)}
               placeholder="Buscar por perfume, linha, marca, nota ou perfumista..."
-              className={`w-full min-h-[44px] pl-10 py-2 rounded-xl bg-alabaster border border-hairline text-base sm:text-sm text-charcoal placeholder:text-slate focus:border-sage transition ${
+              className={`w-full min-h-[44px] pl-10 py-2 rounded-xl bg-alabaster border border-hairline text-base sm:text-sm text-charcoal placeholder:text-slate focus:border-sage transition [&::-webkit-search-cancel-button]:hidden ${
                 searchQuery.length > 0 ? 'pr-10' : 'pr-4'
               }`}
             />

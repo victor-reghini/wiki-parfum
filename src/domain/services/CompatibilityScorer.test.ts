@@ -565,6 +565,106 @@ describe('Price range filtering and catalog sorting', () => {
     expect(unissex.every((r) => r.perfume.audience === 'Compartilhável')).toBe(true);
   });
 
+  it('ranks search results strictly by: name > brand > collection/line > notes & accords > other fields', () => {
+    const base = PERFUMES_CATALOG[0];
+    const syntheticCatalog = [
+      {
+        ...base,
+        id: 'match-other',
+        name: 'Aaa Outro Campo',
+        brand: 'Casa Neutro',
+        line: 'Linha Neutro',
+        perfumer: 'Mestre Musk',
+        accords: [{ name: 'cítrico' as const, pct: 80 }],
+        pyramid: { topo: ['Limão'], coracao: ['Jasmim'], fundo: ['Cedro'] },
+      },
+      {
+        ...base,
+        id: 'match-note',
+        name: '1922 By J.M.',
+        brand: 'Keune',
+        line: '1922',
+        perfumer: 'Perfumista Teste',
+        accords: [{ name: 'amadeirado' as const, pct: 80 }],
+        pyramid: { topo: ['Eucalipto'], coracao: ['Figo'], fundo: ['Musk'] },
+      },
+      {
+        ...base,
+        id: 'match-line',
+        name: 'Aaa Coleção',
+        brand: 'Casa Teste',
+        line: 'Musk Collection',
+        perfumer: 'Perfumista Teste',
+        accords: [{ name: 'cítrico' as const, pct: 80 }],
+        pyramid: { topo: ['Limão'], coracao: ['Rosa'], fundo: ['Cedro'] },
+      },
+      {
+        ...base,
+        id: 'match-brand',
+        name: 'Aaa Marca',
+        brand: 'Musk House',
+        line: 'Clássicos',
+        perfumer: 'Perfumista Teste',
+        accords: [{ name: 'cítrico' as const, pct: 80 }],
+        pyramid: { topo: ['Limão'], coracao: ['Rosa'], fundo: ['Cedro'] },
+      },
+      {
+        ...base,
+        id: 'match-name',
+        name: 'Zzz Musk Intense',
+        brand: 'Avon',
+        line: 'Clássicos',
+        perfumer: 'Perfumista Teste',
+        accords: [{ name: 'cítrico' as const, pct: 80 }],
+        pyramid: { topo: ['Limão'], coracao: ['Rosa'], fundo: ['Cedro'] },
+      },
+      {
+        ...base,
+        id: 'match-name-prefix',
+        name: 'Musk Marine',
+        brand: 'Avon',
+        line: 'Clássicos',
+        perfumer: 'Perfumista Teste',
+        accords: [{ name: 'cítrico' as const, pct: 80 }],
+        pyramid: { topo: ['Limão'], coracao: ['Rosa'], fundo: ['Cedro'] },
+      },
+    ];
+
+    const ranked = ranker.execute(syntheticCatalog, {
+      searchQuery: 'musk',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'todas',
+      line: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+
+    expect(ranked.map((entry) => entry.perfume.id)).toEqual([
+      'match-name-prefix',
+      'match-name',
+      'match-brand',
+      'match-line',
+      'match-note',
+      'match-other',
+    ]);
+
+    // Real catalog sanity check: searching "musk" places perfumes named Musk before note-only matches like "1922 By J.M."
+    const realMusk = ranker.execute(PERFUMES_CATALOG, {
+      searchQuery: 'musk',
+      category: 'todos',
+      origin: 'todas',
+      brand: 'todas',
+      line: 'todas',
+      concentrationType: 'todas',
+      occasion: 'todas',
+      accordFilters: [],
+    });
+    expect(realMusk.length).toBeGreaterThan(0);
+    expect(realMusk[0].perfume.name.toLowerCase()).toContain('musk');
+  });
+
   it('sorts catalog by price ascending/descending, name descending, and brand ascending/descending', () => {
     const baseCriteria = {
       searchQuery: '',
