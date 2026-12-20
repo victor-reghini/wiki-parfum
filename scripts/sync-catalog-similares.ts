@@ -3,7 +3,10 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import type { Perfume } from '../src/domain/entities/Perfume';
 import { normalizeNoteText } from '../src/domain/services/noteFilterUtils';
-import { enrichCatalogRecommendations } from '../src/domain/services/similarPerfumesResolver';
+import {
+  appendNationalBrandAlternatives,
+  enrichCatalogRecommendations,
+} from '../src/domain/services/similarPerfumesResolver';
 import { PERFUMES_CATALOG } from '../src/infrastructure/data/perfumesCatalog';
 
 const MIN_SIMILARES = 2;
@@ -193,10 +196,12 @@ async function cleanStaleFiles(dir: string, expectedFiles: Set<string>): Promise
 export async function syncCatalogPerfumes(
   basePerfumes: readonly Perfume[] = PERFUMES_CATALOG,
 ): Promise<readonly Perfume[]> {
-  const enriched = enrichCatalogRecommendations(basePerfumes, {
-    minSimilares: MIN_SIMILARES,
-    minInspirados: MIN_INSPIRADOS,
-  });
+  const enriched = appendNationalBrandAlternatives(
+    enrichCatalogRecommendations(basePerfumes, {
+      minSimilares: MIN_SIMILARES,
+      minInspirados: MIN_INSPIRADOS,
+    }),
+  );
   validateCatalog(enriched);
 
   const partitions = partitionByOriginAndBrand(enriched);

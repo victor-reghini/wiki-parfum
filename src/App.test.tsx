@@ -68,6 +68,8 @@ describe('Wiki Parfum interactive flows', () => {
     await selectAtelierFilter(user, /Filtrar por concentração/i, 'Body Splash');
     await selectAtelierFilter(user, /Filtrar por marca/i, 'O Boticário');
     expect(screen.getByText('Cuide-se Bem Deleite Body Splash')).toBeTruthy();
+    // A marca tem mais body splashes do que cabem na primeira página.
+    await user.click(screen.getByRole('button', { name: /Mostrar mais fragrâncias/i }));
     expect(screen.getByText('Nativa SPA Ameixa Body Splash')).toBeTruthy();
     await selectAtelierFilter(user, /Filtrar por marca/i, 'Natura');
     expect(screen.getByText('Tododia Ameixa e Flor de Baunilha')).toBeTruthy();
@@ -220,7 +222,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.getByText('Napoleão Bastos')).toBeTruthy();
 
     const lineSection = screen.getByRole('region', { name: 'Outros perfumes da linha Malbec' });
-    await user.click(within(lineSection).getByRole('button', { name: /Malbec Black/i }));
+    await user.click(within(lineSection).getByRole('button', { name: /Malbec Black(?! Legend)/i }));
     expect(await screen.findByRole('heading', { name: 'Malbec Black' })).toBeTruthy();
 
     // Verify redundant back button and quick selector were removed from detail view
@@ -445,7 +447,7 @@ describe('Wiki Parfum interactive flows', () => {
     // Navigate to another perfume (Malbec Black) and verify scroll/focus reset + multi-step URL history Back
     const scrollCallsBeforeSibling = (window.scrollTo as ReturnType<typeof vi.fn>).mock.calls.length;
     const lineSection = screen.getByRole('region', { name: 'Outros perfumes da linha Malbec' });
-    await user.click(within(lineSection).getByRole('button', { name: /Malbec Black/i }));
+    await user.click(within(lineSection).getByRole('button', { name: /Malbec Black(?! Legend)/i }));
     expect(await screen.findByRole('heading', { name: 'Malbec Black' })).toBeTruthy();
     expect(window.location.pathname).toBe('/perfume/malbec-black');
     expect((window.scrollTo as ReturnType<typeof vi.fn>).mock.calls.length).toBeGreaterThan(

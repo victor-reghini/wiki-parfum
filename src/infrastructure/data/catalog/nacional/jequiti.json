@@ -113,6 +113,15 @@
           "searchQuery": "Jequiti Claudia Leitte colonia comprar",
           "description": "Mais chipre-patchouli e baunilha cremosa.",
           "linkedPerfumeId": "claudia-leitte-jequiti"
+        },
+        {
+          "name": "Imari Naturelle",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (83% afim)",
+          "priceRange": "R$ 80 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Imari Naturelle comprar",
+          "description": "Compartilha notas de Frutas Vermelhas Exóticas, Âmbar na proposta floral chypre (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-imari-naturelle"
         }
       ]
     }
@@ -336,6 +345,15 @@
           "searchQuery": "O.U.i Paris L'Amour-Esse 142 Eau de Parfum comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Flor de Laranjeira na proposta floral branco ylang-ylang sândalo (EDP (15 a 20%)).",
           "linkedPerfumeId": "oui-lamour-esse-142"
+        },
+        {
+          "name": "Far Away Infinity Intense",
+          "brand": "Avon",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (83%)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Infinity Intense comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Sândalo na proposta floral amadeirado almiscarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-far-away-infinity-intense"
         }
       ],
       "inspirados": [
@@ -453,6 +471,15 @@
           "searchQuery": "Jequiti Malte Reserva comprar",
           "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "jequiti-malte-reserva"
+        },
+        {
+          "name": "1920 Gold",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (81%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro 1920 Gold comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta baunilha cítrico (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-1920-gold"
         }
       ],
       "inspirados": [
@@ -464,6 +491,102 @@
           "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
           "description": "Compartilha notas de Jasmim, Rosa, Flor de Laranjeira na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-aire-crush",
+    "name": "Aire Crush",
+    "brand": "Jequiti",
+    "line": "Aire",
+    "imageUrl": "/images/perfumes/jequiti-aire-crush.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Vibrante",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Aire (Floral Vibrante)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C12761",
+    "bottleAccentHex": "#5A2F55",
+    "bottleMeaning": "Identidade visual da linha Aire com foco em floral branco.",
+    "summary": "Aire Crush de Jequiti é uma fragrância de família floral vibrante. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 100
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Aire Crush (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Aire Crush comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Aire de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Kriska Flores",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade floral branco (97%)",
+          "priceRange": "R$ 105 a R$ 185 (ref. BR)",
+          "searchQuery": "Natura Kriska Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kriska-flores"
+        },
+        {
+          "name": "Deluxe",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade floral branco (97%)",
+          "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+          "searchQuery": "Jequiti Deluxe comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "jequiti-deluxe"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Tododia Flores",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (94% afim)",
+          "priceRange": "R$ 45 a R$ 85 (ref. BR)",
+          "searchQuery": "Natura Tododia Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-tododia-flores"
         }
       ]
     }
@@ -583,6 +706,106 @@
           "searchQuery": "Jequiti Vida Alegre Flor De Pitaya comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco amadeirado (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "jequiti-vida-alegre-flor-de-pitaya-splash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-bem-me-quer-magia",
+    "name": "Bem-Me-Quer Magia",
+    "brand": "Jequiti",
+    "line": "Bem-Me-Quer",
+    "imageUrl": "/images/perfumes/jequiti-bem-me-quer-magia.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Fresco Almiscarado",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Bem-Me-Quer (Fresco Almiscarado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#2F8D94",
+    "bottleAccentHex": "#B63380",
+    "bottleMeaning": "Identidade visual da linha Bem-Me-Quer com foco em fresco e almiscarado.",
+    "summary": "Bem-Me-Quer Magia de Jequiti é uma fragrância de família fresco almiscarado. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "fresco",
+        "pct": 67
+      },
+      {
+        "name": "almiscarado",
+        "pct": 33
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Bem-Me-Quer Magia (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Bem-Me-Quer Magia comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Bem-Me-Quer de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "VôVó Feminino",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade fresco e almiscarado (97%)",
+          "priceRange": "R$ 105 a R$ 180 (ref. BR)",
+          "searchQuery": "Natura VoVo Feminino comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta fresco almiscarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-vovo-feminino"
+        },
+        {
+          "name": "Cuide-se Bem Beijinho",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade fresco (90%)",
+          "priceRange": "R$ 75 a R$ 95 (ref. BR)",
+          "searchQuery": "O Boticario Cuide-se Bem Beijinho comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta fresco (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "boticario-cuide-se-bem-beijinho"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Luna",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (90% afim)",
+          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
+          "searchQuery": "Natura Luna comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta fresco (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-luna-body-splash"
         }
       ]
     }
@@ -809,6 +1032,15 @@
           "searchQuery": "Lancome La Vie Est Belle Soleil Cristal comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta chipre floral coco solar (EDP (15 a 20%)).",
           "linkedPerfumeId": "lancome-lveb-soleil-cristal"
+        },
+        {
+          "name": "Velvet Sensual",
+          "brand": "Eudora",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (85%)",
+          "priceRange": "R$ 80 a R$ 105 (ref. BR)",
+          "searchQuery": "Eudora Velvet Sensual comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta ambarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-velvet-sensual"
         }
       ],
       "inspirados": [
@@ -935,6 +1167,110 @@
           "searchQuery": "Ohana Kameala OMNI AMY comprar",
           "description": "Compartilha notas de Pimenta Rosa na proposta cítrico especiado (EDP (15 a 22%)).",
           "linkedPerfumeId": "ohana-kameala-omni-amy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-caminho-das-aguas-flor-de-lotus",
+    "name": "Caminho Das Águas Flor De Lotus",
+    "brand": "Jequiti",
+    "line": "Caminho",
+    "imageUrl": "/images/perfumes/jequiti-caminho-das-aguas-flor-de-lotus.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Delicada",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Caminho (Floral Delicada)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E0719F",
+    "bottleAccentHex": "#E0719F",
+    "bottleMeaning": "Identidade visual da linha Caminho com foco em floral branco e aquático.",
+    "summary": "Caminho Das Águas Flor De Lotus de Jequiti traz perfil floral delicada com notas de Acorde aquático, Flor de lótus, Musk.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 46
+      },
+      {
+        "name": "aquático",
+        "pct": 27
+      },
+      {
+        "name": "fresco",
+        "pct": 27
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde aquático"
+      ],
+      "coracao": [
+        "Flor de lótus"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Caminho Das Águas Flor De Lotus (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Caminho Das Aguas Flor De Lotus comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Caminho de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Vitória-Régia Flor do Dia Desodorante Colônia",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Alta afinidade floral branco e aquático (91%)",
+          "priceRange": "R$ 155 a R$ 190 (ref. BR)",
+          "searchQuery": "L'Occitane au Bresil Vitoria-Regia Flor do Dia Desodorante Colonia comprar",
+          "description": "Compartilha notas de Flor de lótus, Musk na proposta floral aquático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "loccitane-br-vitoria-regia-flor-dia"
+        },
+        {
+          "name": "L'Eau d'Issey Eau de Toilette",
+          "brand": "Issey Miyake",
+          "similarityLabel": "Proposta floral branco e aquático semelhante (87%)",
+          "priceRange": "R$ 430 a R$ 610 (ref. BR)",
+          "searchQuery": "Issey Miyake L'Eau d'Issey Eau de Toilette comprar",
+          "description": "Compartilha notas de Acorde aquático, Musk na proposta floral aquático lótus lírio (EDT (8 a 14%)).",
+          "linkedPerfumeId": "issey-miyake-leau-dissey-femme-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Brisia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Brisia comprar",
+          "description": "Segue a mesma proposta floral aquático hortelã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-brisia"
         }
       ]
     }
@@ -1152,6 +1488,15 @@
           "searchQuery": "WePink L.you comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "wepink-l-you"
+        },
+        {
+          "name": "Far Away Infinity Intense",
+          "brand": "Avon",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (85%)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Infinity Intense comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim na proposta floral amadeirado almiscarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-far-away-infinity-intense"
         }
       ],
       "inspirados": [
@@ -1269,6 +1614,15 @@
           "searchQuery": "O.U.i Paris L'Amour-Esse 142 Eau de Parfum comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Morango na proposta floral branco ylang-ylang sândalo (EDP (15 a 20%)).",
           "linkedPerfumeId": "oui-lamour-esse-142"
+        },
+        {
+          "name": "Dream Amor No Ar",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (81%)",
+          "priceRange": "R$ 75 a R$ 100 (ref. BR)",
+          "searchQuery": "O Boticario Dream Amor No Ar comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral cítrico (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "boticario-dream-amor-no-ar"
         }
       ],
       "inspirados": [
@@ -1376,6 +1730,15 @@
           "searchQuery": "Lattafa Perfumes Yara Tous (Laranja) Eau de Parfum comprar",
           "description": "Compartilha notas de Coco na proposta floral frutado tropical manga coco (EDP (15 a 20%)).",
           "linkedPerfumeId": "lattafa-yara-tous"
+        },
+        {
+          "name": "Kriska Amarena Amore",
+          "brand": "Natura",
+          "similarityLabel": "Proposta doce e frutado semelhante (83%)",
+          "priceRange": "R$ 80 a R$ 145 (ref. BR)",
+          "searchQuery": "Natura Kriska Amarena Amore comprar",
+          "description": "Compartilha notas de Maçã, Caramelo, Coco na proposta frutal gourmand (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-kriska-amarena-amore"
         }
       ],
       "inspirados": [
@@ -1491,6 +1854,15 @@
           "searchQuery": "Fiorucci Golden comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta cítrico floral branco (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "fiorucci-golden"
+        },
+        {
+          "name": "Glamour Myriad",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (82%)",
+          "priceRange": "R$ 155 a R$ 200 (ref. BR)",
+          "searchQuery": "O Boticario Glamour Myriad comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina na proposta especiado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-glamour-myriad"
         }
       ],
       "inspirados": [
@@ -1608,6 +1980,15 @@
           "searchQuery": "Calvin Klein CK One Collector's Bottle comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta cítrico aromático (EDT (8 a 14%)).",
           "linkedPerfumeId": "calvin-klein-ck-one-collector-s-bottle"
+        },
+        {
+          "name": "Água de Néroli",
+          "brand": "Phebo",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (80%)",
+          "priceRange": "R$ 95 a R$ 125 (ref. BR)",
+          "searchQuery": "Phebo Agua de Neroli colonia comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina na proposta cítrico floral amadeirado (Colônia (5 a 8%)).",
+          "linkedPerfumeId": "phebo-agua-de-neroli"
         }
       ],
       "inspirados": [
@@ -2687,6 +3068,15 @@
           "searchQuery": "Jequiti Aire Evolution comprar",
           "description": "Compartilha notas de Toranja, Mandarina, Gengibre na proposta aromático fougère (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "jequiti-aire-evolution"
+        },
+        {
+          "name": "300 Km/h Supersonic",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (87% afim)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon 300 Km/h Supersonic comprar",
+          "description": "Compartilha notas de Limão, Vetiver na proposta aromático fougère (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-300-km-h-supersonic"
         }
       ]
     }
@@ -3154,6 +3544,15 @@
           "searchQuery": "Jequiti Eu Conquisto Vanilla comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta oriental (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "jequiti-eu-conquisto-vanilla-splash"
+        },
+        {
+          "name": "Essencial Mirra Feminino",
+          "brand": "Natura",
+          "similarityLabel": "Proposta floral branco e amadeirado semelhante (82%)",
+          "priceRange": "R$ 249 a R$ 289 (ref. BR)",
+          "searchQuery": "Natura Essencial Mirra Feminino 100ml comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta Rosa, Jasmim na proposta amadeirado oriental resinoso (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "essencial-mirra-feminino"
         }
       ],
       "inspirados": [
@@ -3384,6 +3783,15 @@
           "searchQuery": "Marc Jacobs Decadence Eau So Decadent comprar",
           "description": "Compartilha notas de Jasmim, Âmbar na proposta oriental floral frutado (EDT (8 a 15%)).",
           "linkedPerfumeId": "marc-jacobs-decadence-eau-so-decadent"
+        },
+        {
+          "name": "Coffee Woman Spicy",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade floral branco e frutado (88%)",
+          "priceRange": "R$ 155 a R$ 200 (ref. BR)",
+          "searchQuery": "O Boticario Coffee Woman Spicy comprar",
+          "description": "Compartilha notas de Jasmim, Rosa, Âmbar na proposta especiado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-coffee-woman-spicy"
         }
       ],
       "inspirados": [
@@ -3395,6 +3803,494 @@
           "searchQuery": "Jequiti Eu Conquisto Vanilla comprar",
           "description": "Compartilha notas de Jasmim, Rosa, Flor de Laranjeira na proposta oriental (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "jequiti-eu-conquisto-vanilla-splash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-deluxe",
+    "name": "Deluxe",
+    "brand": "Jequiti",
+    "line": "Deluxe",
+    "imageUrl": "/images/perfumes/jequiti-deluxe.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Deluxe (Floral)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#15265E",
+    "bottleAccentHex": "#152250",
+    "bottleMeaning": "Identidade visual da linha Deluxe com foco em floral branco.",
+    "summary": "Deluxe de Jequiti é uma fragrância de família floral. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 100
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Deluxe (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Deluxe comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Deluxe de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Kriska Flores",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade floral branco (97%)",
+          "priceRange": "R$ 105 a R$ 185 (ref. BR)",
+          "searchQuery": "Natura Kriska Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kriska-flores"
+        },
+        {
+          "name": "Aire Crush",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade floral branco (97%)",
+          "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+          "searchQuery": "Jequiti Aire Crush comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral vibrante (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "jequiti-aire-crush"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Tododia Flores",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (94% afim)",
+          "priceRange": "R$ 45 a R$ 85 (ref. BR)",
+          "searchQuery": "Natura Tododia Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-tododia-flores"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-deluxe-marsala",
+    "name": "Deluxe Marsala",
+    "brand": "Jequiti",
+    "line": "Deluxe",
+    "imageUrl": "/images/perfumes/jequiti-deluxe-marsala.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Sensual",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Deluxe (Oriental Sensual)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9F2B48",
+    "bottleAccentHex": "#84253E",
+    "bottleMeaning": "Identidade visual da linha Deluxe com foco em âmbar e fresco.",
+    "summary": "Deluxe Marsala de Jequiti é uma fragrância de família oriental sensual. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 73
+      },
+      {
+        "name": "fresco",
+        "pct": 27
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Deluxe Marsala (200ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Deluxe Marsala comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Deluxe de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Eu Minhas Escolhas Confiança",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade âmbar e fresco (97%)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Eu Minhas Escolhas Confianca comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-eu-minhas-escolhas-confianca"
+        },
+        {
+          "name": "Instance Âmbar Precioso",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade âmbar (89%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "Eudora Instance Ambar Precioso comprar",
+          "description": "Compartilha notas de Acorde floral, Âmbar na proposta âmbar frutal (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "eudora-instance-ambar-precioso"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eu Minhas Escolhas Liberdade",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Eu Minhas Escolhas Liberdade comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-eu-minhas-escolhas-liberdade"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-deluxe-men-eclipse",
+    "name": "Deluxe Men Eclipse",
+    "brand": "Jequiti",
+    "line": "Deluxe",
+    "imageUrl": "/images/perfumes/jequiti-deluxe-men-eclipse.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirada quente e sensual",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Deluxe (Amadeirada quente e sensual)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#243048",
+    "bottleAccentHex": "#212835",
+    "bottleMeaning": "Identidade visual da linha Deluxe com foco em amadeirado.",
+    "summary": "Deluxe Men Eclipse de Jequiti é uma fragrância de família amadeirada quente e sensual. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 100
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Notas amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Deluxe Men Eclipse (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Deluxe Men Eclipse comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Deluxe de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Black Essential Charm",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade amadeirado (97%)",
+          "priceRange": "R$ 80 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Black Essential Charm comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Notas amadeiradas na proposta amadeirado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-black-essential-charm"
+        },
+        {
+          "name": "Biografia Inspire",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade amadeirado (97%)",
+          "priceRange": "R$ 145 a R$ 250 (ref. BR)",
+          "searchQuery": "Natura Biografia Inspire comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Notas amadeiradas na proposta amadeirado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-biografia-inspire"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Humor Transforma",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (81% afim)",
+          "priceRange": "R$ 65 a R$ 120 (ref. BR)",
+          "searchQuery": "Natura Humor Transforma comprar",
+          "description": "Compartilha notas de Acorde fresco, Notas amadeiradas na proposta amadeirado especiado (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-humor-transforma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-deluxe-moonlight",
+    "name": "Deluxe Moonlight",
+    "brand": "Jequiti",
+    "line": "Deluxe",
+    "imageUrl": "/images/perfumes/jequiti-deluxe-moonlight.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral elegante",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Deluxe (Floral elegante)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#2E284C",
+    "bottleAccentHex": "#2B254A",
+    "bottleMeaning": "Identidade visual da linha Deluxe com foco em floral branco e almiscarado.",
+    "summary": "Deluxe Moonlight de Jequiti traz perfil floral elegante com notas de Acorde fresco, Acorde floral, Musk.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 53
+      },
+      {
+        "name": "almiscarado",
+        "pct": 47
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Deluxe Moonlight (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Deluxe Moonlight comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Deluxe de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Kriska Flores",
+          "brand": "Natura",
+          "similarityLabel": "Proposta floral branco semelhante (75%)",
+          "priceRange": "R$ 105 a R$ 185 (ref. BR)",
+          "searchQuery": "Natura Kriska Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kriska-flores"
+        },
+        {
+          "name": "Aire Crush",
+          "brand": "Jequiti",
+          "similarityLabel": "Proposta floral branco semelhante (75%)",
+          "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+          "searchQuery": "Jequiti Aire Crush comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral vibrante (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "jequiti-aire-crush"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Deluxe",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (75% afim)",
+          "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+          "searchQuery": "Jequiti Deluxe comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "jequiti-deluxe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-desiree-scarlet",
+    "name": "Desirée Scarlet",
+    "brand": "Jequiti",
+    "line": "Desirée",
+    "imageUrl": "/images/perfumes/jequiti-desiree-scarlet.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Chypre Sensual",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Desirée (Chypre Sensual)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C72329",
+    "bottleAccentHex": "#6E222A",
+    "bottleMeaning": "Identidade visual da linha Desirée com foco em amadeirado.",
+    "summary": "Desirée Scarlet de Jequiti é uma fragrância de família chypre sensual. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 100
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Notas amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Desirée Scarlet (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Desiree Scarlet comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Desirée de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Luna Fascinante",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade amadeirado (94%)",
+          "priceRange": "R$ 90 a R$ 160 (ref. BR)",
+          "searchQuery": "Natura Luna Fascinante comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Notas amadeiradas na proposta chypre amadeirado (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-luna-fascinante-body-splash"
+        },
+        {
+          "name": "Humor Transforma",
+          "brand": "Natura",
+          "similarityLabel": "Proposta amadeirado semelhante (81%)",
+          "priceRange": "R$ 65 a R$ 120 (ref. BR)",
+          "searchQuery": "Natura Humor Transforma comprar",
+          "description": "Compartilha notas de Acorde fresco, Notas amadeiradas na proposta amadeirado especiado (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-humor-transforma"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Segue a mesma proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
         }
       ]
     }
@@ -3648,6 +4544,110 @@
     }
   },
   {
+    "id": "jequiti-eu-amo-chocolate-caramelo",
+    "name": "Eu Amo Chocolate Caramelo",
+    "brand": "Jequiti",
+    "line": "Eu",
+    "imageUrl": "/images/perfumes/jequiti-eu-amo-chocolate-caramelo.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Doce Fresco",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Eu (Doce Fresco)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#885123",
+    "bottleAccentHex": "#352721",
+    "bottleMeaning": "Identidade visual da linha Eu com foco em doce e fresco.",
+    "summary": "Eu Amo Chocolate Caramelo de Jequiti traz perfil doce fresco com notas de Um convite doce, Acolhedor, A cremosidade do chocolate se destaca, O toque caramelizado finaliza.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 81
+      },
+      {
+        "name": "fresco",
+        "pct": 19
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Um convite doce",
+        "Acolhedor"
+      ],
+      "coracao": [
+        "A cremosidade do chocolate se destaca",
+        "Trazendo calor",
+        "Indulgência",
+        "•"
+      ],
+      "fundo": [
+        "O toque caramelizado finaliza"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Eu Amo Chocolate Caramelo (200ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Eu Amo Chocolate Caramelo comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Eu de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Kriska Donut Delicia",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade doce (93%)",
+          "priceRange": "R$ 80 a R$ 145 (ref. BR)",
+          "searchQuery": "Natura Kriska Donut Delicia comprar",
+          "description": "Compartilha notas de O toque caramelizado finaliza na proposta doce baunilha (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-kriska-donut-delicia"
+        },
+        {
+          "name": "Cuide-se Bem Deleite Chocolatudo",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade doce e fresco (97%)",
+          "priceRange": "R$ 75 a R$ 95 (ref. BR)",
+          "searchQuery": "O Boticario Cuide-se Bem Deleite Chocolatudo comprar",
+          "description": "Segue a mesma proposta doce fresco (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "boticario-cuide-se-bem-deleite-chocolatudo"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "OMNI AMY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala OMNI AMY comprar",
+          "description": "Segue a mesma proposta cítrico especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-omni-amy"
+        }
+      ]
+    }
+  },
+  {
     "id": "jequiti-eu-conquisto-vanilla-splash",
     "name": "Eu Conquisto Vanilla",
     "brand": "Jequiti",
@@ -3751,6 +4751,15 @@
           "searchQuery": "Valentino Voce Viva Intensa comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Jasmim na proposta oriental floral (EDP (15 a 20%)).",
           "linkedPerfumeId": "valentino-voce-viva-intensa"
+        },
+        {
+          "name": "Diva Nuit",
+          "brand": "Eudora",
+          "similarityLabel": "Proposta floral branco e baunilha semelhante (83%)",
+          "priceRange": "R$ 95 a R$ 210 (ref. BR)",
+          "searchQuery": "Eudora Diva Nuit comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta Rosa, Jasmim na proposta oriental floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-diva-nuit"
         }
       ],
       "inspirados": [
@@ -3869,6 +4878,15 @@
           "searchQuery": "Jequiti Candy Land Bala De Morango comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "jequiti-candy-land-bala-de-morango"
+        },
+        {
+          "name": "Feelin' Flame For Her",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade floral branco e cítrico (97%)",
+          "priceRange": "R$ 165 a R$ 205 (ref. BR)",
+          "searchQuery": "Hinode Feelin' Flame For Her comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-feelin-flame-for-her"
         }
       ],
       "inspirados": [
@@ -3880,6 +4898,406 @@
           "searchQuery": "Jequiti Marvel Comics Poderes comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "jequiti-marvel-comics-poderes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-eu-minhas-escolhas-confianca",
+    "name": "Eu Minhas Escolhas Confiança",
+    "brand": "Jequiti",
+    "line": "Eu",
+    "imageUrl": "/images/perfumes/jequiti-eu-minhas-escolhas-confianca.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Eu (Oriental)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C92D6D",
+    "bottleAccentHex": "#952550",
+    "bottleMeaning": "Identidade visual da linha Eu com foco em âmbar e fresco.",
+    "summary": "Eu Minhas Escolhas Confiança de Jequiti é uma fragrância de família oriental. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 73
+      },
+      {
+        "name": "fresco",
+        "pct": 27
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Eu Minhas Escolhas Confiança (200ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Eu Minhas Escolhas Confianca comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Eu de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Deluxe Marsala",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade âmbar e fresco (97%)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Deluxe Marsala comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental sensual (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-deluxe-marsala"
+        },
+        {
+          "name": "Instance Âmbar Precioso",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade âmbar (89%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "Eudora Instance Ambar Precioso comprar",
+          "description": "Compartilha notas de Acorde floral, Âmbar na proposta âmbar frutal (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "eudora-instance-ambar-precioso"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eu Minhas Escolhas Liberdade",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Eu Minhas Escolhas Liberdade comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-eu-minhas-escolhas-liberdade"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-eu-minhas-escolhas-liberdade",
+    "name": "Eu Minhas Escolhas Liberdade",
+    "brand": "Jequiti",
+    "line": "Eu",
+    "imageUrl": "/images/perfumes/jequiti-eu-minhas-escolhas-liberdade.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Eu (Oriental)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#3C6BAC",
+    "bottleAccentHex": "#34528C",
+    "bottleMeaning": "Identidade visual da linha Eu com foco em âmbar e fresco.",
+    "summary": "Eu Minhas Escolhas Liberdade de Jequiti é uma fragrância de família oriental. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 73
+      },
+      {
+        "name": "fresco",
+        "pct": 27
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Eu Minhas Escolhas Liberdade (200ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Eu Minhas Escolhas Liberdade comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Eu de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Deluxe Marsala",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade âmbar e fresco (97%)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Deluxe Marsala comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental sensual (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-deluxe-marsala"
+        },
+        {
+          "name": "Instance Âmbar Precioso",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade âmbar (89%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "Eudora Instance Ambar Precioso comprar",
+          "description": "Compartilha notas de Acorde floral, Âmbar na proposta âmbar frutal (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "eudora-instance-ambar-precioso"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eu Minhas Escolhas Confiança",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Eu Minhas Escolhas Confianca comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-eu-minhas-escolhas-confianca"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-eu-minhas-escolhas-verdade",
+    "name": "Eu Minhas Escolhas Verdade",
+    "brand": "Jequiti",
+    "line": "Eu",
+    "imageUrl": "/images/perfumes/jequiti-eu-minhas-escolhas-verdade.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Eu (Oriental)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E56B38",
+    "bottleAccentHex": "#B04246",
+    "bottleMeaning": "Identidade visual da linha Eu com foco em âmbar e fresco.",
+    "summary": "Eu Minhas Escolhas Verdade de Jequiti é uma fragrância de família oriental. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 73
+      },
+      {
+        "name": "fresco",
+        "pct": 27
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Eu Minhas Escolhas Verdade (200ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Eu Minhas Escolhas Verdade comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Eu de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Deluxe Marsala",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade âmbar e fresco (97%)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Deluxe Marsala comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental sensual (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-deluxe-marsala"
+        },
+        {
+          "name": "Instance Âmbar Precioso",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade âmbar (89%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "Eudora Instance Ambar Precioso comprar",
+          "description": "Compartilha notas de Acorde floral, Âmbar na proposta âmbar frutal (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "eudora-instance-ambar-precioso"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eu Minhas Escolhas Confiança",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Eu Minhas Escolhas Confianca comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-eu-minhas-escolhas-confianca"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-eu-provoco-morangos-com-champagne",
+    "name": "Eu Provoco Morangos Com Champagne",
+    "brand": "Jequiti",
+    "line": "Eu",
+    "imageUrl": "/images/perfumes/jequiti-eu-provoco-morangos-com-champagne.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Frutal Sensual",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Eu (Frutal Sensual)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#CE2246",
+    "bottleAccentHex": "#932235",
+    "bottleMeaning": "Identidade visual da linha Eu com foco em frutado e fresco.",
+    "summary": "Eu Provoco Morangos Com Champagne de Jequiti traz perfil frutal sensual com notas de Champagne, Morango, Musk.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 76
+      },
+      {
+        "name": "fresco",
+        "pct": 24
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Champagne"
+      ],
+      "coracao": [
+        "Morango"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Eu Provoco Morangos Com Champagne (200ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Eu Provoco Morangos Com Champagne comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Eu de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Cuide-se Bem Amoruda",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade frutado e fresco (97%)",
+          "priceRange": "R$ 75 a R$ 100 (ref. BR)",
+          "searchQuery": "O Boticario Cuide-se Bem Amoruda comprar",
+          "description": "Compartilha notas de Morango, Musk na proposta frutal fresco (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "boticario-cuide-se-bem-amoruda"
+        },
+        {
+          "name": "Tododia Amora Vermelha e Jabuticaba",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade frutado (89%)",
+          "priceRange": "R$ 95 a R$ 165 (ref. BR)",
+          "searchQuery": "Natura Tododia Amora Vermelha e Jabuticaba comprar",
+          "description": "Compartilha notas de Morango, Musk na proposta frutal floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-tododia-amora-vermelha-e-jabuticaba"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Instance Frutas Vermelhas Body Splash",
+          "brand": "Eudora",
+          "similarityLabel": "Alternativa acessível (77% afim)",
+          "priceRange": "R$ 54 a R$ 69 (ref. BR)",
+          "searchQuery": "Eudora Instance Frutas Vermelhas Body Splash comprar",
+          "description": "Compartilha notas de Morango, Musk na proposta frutado alegre frutas vermelhas (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "eudora-instance-frutas-vermelhas-splash"
         }
       ]
     }
@@ -4102,6 +5520,15 @@
           "searchQuery": "WePink Vanilla Soft comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "wepink-vanilla-soft-splash"
+        },
+        {
+          "name": "Saver Royal Reserve",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (84%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "Água de Cheiro Saver Royal Reserve comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco amadeirado (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-saver-royal-reserve"
         }
       ],
       "inspirados": [
@@ -4337,6 +5764,15 @@
           "searchQuery": "LAB 8 Eau de Miyako comprar",
           "description": "Compartilha notas de Mandarina, Sálvia na proposta aquático cítrico amadeirado (EDP (15 a 20%)).",
           "linkedPerfumeId": "lab8-eau-de-miyako"
+        },
+        {
+          "name": "Duna",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro Duna comprar",
+          "description": "Compartilha notas de Mandarina, Patchouli na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-duna"
         }
       ],
       "inspirados": [
@@ -4700,6 +6136,15 @@
           "searchQuery": "WePink Celebrate Relics comprar",
           "description": "Compartilha notas de Sensual do âmbar, Da baunilha na proposta baunilha âmbar (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "wepink-celebrate-relics"
+        },
+        {
+          "name": "Velvet Sensual",
+          "brand": "Eudora",
+          "similarityLabel": "Alternativa acessível (86% afim)",
+          "priceRange": "R$ 80 a R$ 105 (ref. BR)",
+          "searchQuery": "Eudora Velvet Sensual comprar",
+          "description": "Compartilha notas de Sensual do âmbar, Da baunilha na proposta ambarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-velvet-sensual"
         }
       ]
     }
@@ -4807,6 +6252,15 @@
           "searchQuery": "Perry Ellis Portfolio Red comprar",
           "description": "Compartilha notas de Lavanda, Cardamomo, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
           "linkedPerfumeId": "perry-ellis-portfolio-red"
+        },
+        {
+          "name": "Elixir Man Eau de Toilette",
+          "brand": "Mahogany",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 260 a R$ 332 (ref. BR)",
+          "searchQuery": "Mahogany Elixir Man Eau de Toilette comprar",
+          "description": "Compartilha notas de Lavanda, Cardamomo, Âmbar na proposta amadeirado âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "mahogany-elixir-man-eau-de-toilette"
         }
       ],
       "inspirados": [
@@ -4924,6 +6378,15 @@
           "searchQuery": "French Avenue Firestorm French Avenue comprar",
           "description": "Compartilha notas de Envolvente do âmbar na proposta baunilha âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "french-avenue-firestorm"
+        },
+        {
+          "name": "Grace Rouge Absolu Deo Parfum",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 211 a R$ 270 (ref. BR)",
+          "searchQuery": "Hinode Grace Rouge Absolu Deo Parfum comprar",
+          "description": "Compartilha notas de Envolvente do âmbar na proposta baunilha âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "hinode-grace-rouge-absolu-deo-parfum"
         }
       ],
       "inspirados": [
@@ -5046,6 +6509,15 @@
           "searchQuery": "Ohana Kameala LA LACE inspirado em Vanilla Lace - VS comprar",
           "description": "Compartilha notas de Baunilha, Musk na proposta amadeirado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "ohana-kameala-la-lace-inspirado-em-vanilla-lace-vs"
+        },
+        {
+          "name": "Eau de Toilette Steel Flame",
+          "brand": "Mahogany",
+          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
+          "priceRange": "R$ 232 a R$ 297 (ref. BR)",
+          "searchQuery": "Mahogany Eau de Toilette Steel Flame comprar",
+          "description": "Compartilha notas de Baunilha, Musk na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "mahogany-eau-de-toilette-steel-flame"
         }
       ],
       "inspirados": [
@@ -5160,6 +6632,15 @@
           "searchQuery": "Davidoff Cool Water Sea Rose Coral comprar",
           "description": "Compartilha notas de Mandarina Notas de, Rosa Notas de na proposta amadeirado cítrico (EDP (15 a 20%)).",
           "linkedPerfumeId": "davidoff-cool-water-sea-rose-coral"
+        },
+        {
+          "name": "Jardim Real Eau de Parfum",
+          "brand": "Granado",
+          "similarityLabel": "Alta afinidade amadeirado e cítrico (89%)",
+          "priceRange": "R$ 260 a R$ 310 (ref. BR)",
+          "searchQuery": "Granado Jardim Real Eau de Parfum comprar",
+          "description": "Compartilha notas de Mandarina Notas de, Rosa Notas de, Sândalo Fragrância delicada na proposta floral branco magnólia gardênia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "granado-jardim-real"
         }
       ],
       "inspirados": [
@@ -5270,6 +6751,15 @@
           "searchQuery": "French Avenue Firestorm French Avenue comprar",
           "description": "Compartilha notas de Baunilha Fragrância marcante na proposta baunilha âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "french-avenue-firestorm"
+        },
+        {
+          "name": "Grace Rouge Absolu Deo Parfum",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
+          "priceRange": "R$ 211 a R$ 270 (ref. BR)",
+          "searchQuery": "Hinode Grace Rouge Absolu Deo Parfum comprar",
+          "description": "Compartilha notas de Baunilha Fragrância marcante na proposta baunilha âmbar (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "hinode-grace-rouge-absolu-deo-parfum"
         }
       ],
       "inspirados": [
@@ -5281,6 +6771,202 @@
           "searchQuery": "Thera Cosméticos Ipanema comprar",
           "description": "Compartilha notas de Baunilha Fragrância marcante na proposta baunilha âmbar (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "thera-cosmeticos-ipanema"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-larissa-manoela",
+    "name": "Larissa Manoela",
+    "brand": "Jequiti",
+    "line": "Larissa",
+    "imageUrl": "/images/perfumes/jequiti-larissa-manoela.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Vibrante",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Larissa (Oriental Vibrante)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#D6A095",
+    "bottleAccentHex": "#AD838A",
+    "bottleMeaning": "Identidade visual da linha Larissa com foco em âmbar e fresco.",
+    "summary": "Larissa Manoela de Jequiti é uma fragrância de família oriental vibrante. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 73
+      },
+      {
+        "name": "fresco",
+        "pct": 27
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Larissa Manoela (200ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Larissa Manoela comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Larissa de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Deluxe Marsala",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade âmbar e fresco (97%)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Deluxe Marsala comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental sensual (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-deluxe-marsala"
+        },
+        {
+          "name": "Instance Âmbar Precioso",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade âmbar (89%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "Eudora Instance Ambar Precioso comprar",
+          "description": "Compartilha notas de Acorde floral, Âmbar na proposta âmbar frutal (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "eudora-instance-ambar-precioso"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eu Minhas Escolhas Confiança",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Eu Minhas Escolhas Confianca comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-eu-minhas-escolhas-confianca"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-larissa-manoela-lacos",
+    "name": "Larissa Manoela Laços",
+    "brand": "Jequiti",
+    "line": "Larissa",
+    "imageUrl": "/images/perfumes/jequiti-larissa-manoela-lacos.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Vibrante",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Larissa (Floral Vibrante)",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#ECB5B6",
+    "bottleAccentHex": "#A4959B",
+    "bottleMeaning": "Identidade visual da linha Larissa com foco em floral branco.",
+    "summary": "Larissa Manoela Laços de Jequiti é uma fragrância de família floral vibrante. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 100
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Larissa Manoela Laços (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Larissa Manoela Lacos comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Larissa de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Kriska Flores",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade floral branco (97%)",
+          "priceRange": "R$ 105 a R$ 185 (ref. BR)",
+          "searchQuery": "Natura Kriska Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kriska-flores"
+        },
+        {
+          "name": "Aire Crush",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade floral branco (97%)",
+          "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+          "searchQuery": "Jequiti Aire Crush comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral vibrante (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "jequiti-aire-crush"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Tododia Flores",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (94% afim)",
+          "priceRange": "R$ 45 a R$ 85 (ref. BR)",
+          "searchQuery": "Natura Tododia Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-tododia-flores"
         }
       ]
     }
@@ -5506,6 +7192,15 @@
           "searchQuery": "Jequiti Portiolli Titanium Essence comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "jequiti-portiolli-titanium-essence"
+        },
+        {
+          "name": "Mirage Woman",
+          "brand": "Mahogany",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (85%)",
+          "priceRange": "R$ 130 a R$ 160 (ref. BR)",
+          "searchQuery": "Mahogany Mirage Woman comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Sândalo na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "mahogany-mirage-woman"
         }
       ],
       "inspirados": [
@@ -5625,6 +7320,15 @@
           "searchQuery": "Jequiti Água Meu Bebê Sereno comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "jequiti-agua-meu-bebe-sereno"
+        },
+        {
+          "name": "Far Away Infinity Intense",
+          "brand": "Avon",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (83%)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Infinity Intense comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Sândalo na proposta floral amadeirado almiscarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-far-away-infinity-intense"
         }
       ],
       "inspirados": [
@@ -5636,6 +7340,198 @@
           "searchQuery": "Jequiti Candy Land Bala De Morango comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "jequiti-candy-land-bala-de-morango"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-patricia-abravanel-essence",
+    "name": "Patricia Abravanel Essence",
+    "brand": "Jequiti",
+    "line": "Patricia",
+    "imageUrl": "/images/perfumes/jequiti-patricia-abravanel-essence.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Elegante",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Patricia (Oriental Elegante)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#ED9F81",
+    "bottleAccentHex": "#CD947A",
+    "bottleMeaning": "Identidade visual da linha Patricia com foco em âmbar.",
+    "summary": "Patricia Abravanel Essence de Jequiti é uma fragrância de família oriental elegante. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 100
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Patricia Abravanel Essence (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Patricia Abravanel Essence comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Patricia de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Deluxe Marsala",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade âmbar (94%)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Deluxe Marsala comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental sensual (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-deluxe-marsala"
+        },
+        {
+          "name": "Instance Âmbar Precioso",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade âmbar (95%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "Eudora Instance Ambar Precioso comprar",
+          "description": "Compartilha notas de Acorde floral, Âmbar na proposta âmbar frutal (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "eudora-instance-ambar-precioso"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eu Minhas Escolhas Confiança",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (94% afim)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Eu Minhas Escolhas Confianca comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-eu-minhas-escolhas-confianca"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-patricia-abravanel-intenso",
+    "name": "Patricia Abravanel Intenso",
+    "brand": "Jequiti",
+    "line": "Patricia",
+    "imageUrl": "/images/perfumes/jequiti-patricia-abravanel-intenso.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Sensual",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Patricia (Oriental Sensual)",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#272725",
+    "bottleAccentHex": "#262625",
+    "bottleMeaning": "Identidade visual da linha Patricia com foco em âmbar.",
+    "summary": "Patricia Abravanel Intenso de Jequiti é uma fragrância de família oriental sensual. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 100
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Patricia Abravanel Intenso (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Patricia Abravanel Intenso comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Patricia de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Deluxe Marsala",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade âmbar (94%)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Deluxe Marsala comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental sensual (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-deluxe-marsala"
+        },
+        {
+          "name": "Instance Âmbar Precioso",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade âmbar (95%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "Eudora Instance Ambar Precioso comprar",
+          "description": "Compartilha notas de Acorde floral, Âmbar na proposta âmbar frutal (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "eudora-instance-ambar-precioso"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eu Minhas Escolhas Confiança",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (94% afim)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Eu Minhas Escolhas Confianca comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Âmbar na proposta oriental (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-eu-minhas-escolhas-confianca"
         }
       ]
     }
@@ -5755,6 +7651,15 @@
           "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
           "description": "Compartilha notas de Pimenta Rosa, Jasmim, Flor de Laranjeira na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "Mirage Woman",
+          "brand": "Mahogany",
+          "similarityLabel": "Alternativa acessível (84% afim)",
+          "priceRange": "R$ 130 a R$ 160 (ref. BR)",
+          "searchQuery": "Mahogany Mirage Woman comprar",
+          "description": "Compartilha notas de Mandarina, Jasmim, Sândalo na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "mahogany-mirage-woman"
         }
       ]
     }
@@ -5863,6 +7768,15 @@
           "searchQuery": "WePink Haylas comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "wepink-haylas-splash"
+        },
+        {
+          "name": "L’eau de Lily Blanche",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (83%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "O Boticario L’eau de Lily Blanche comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-l-eau-de-lily-blanche"
         }
       ],
       "inspirados": [
@@ -6222,6 +8136,15 @@
           "searchQuery": "Jequiti Eu Conquisto Vanilla comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta oriental (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "jequiti-eu-conquisto-vanilla-splash"
+        },
+        {
+          "name": "L’eau de Lily Blanche",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e baunilha semelhante (83%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "O Boticario L’eau de Lily Blanche comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-l-eau-de-lily-blanche"
         }
       ],
       "inspirados": [
@@ -6341,6 +8264,15 @@
           "searchQuery": "Jequiti Eu Conquisto Vanilla comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta oriental (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "jequiti-eu-conquisto-vanilla-splash"
+        },
+        {
+          "name": "L’eau de Lily Blanche",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e baunilha semelhante (83%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "O Boticario L’eau de Lily Blanche comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-l-eau-de-lily-blanche"
         }
       ],
       "inspirados": [
@@ -6460,6 +8392,15 @@
           "searchQuery": "WePink Haylas comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "wepink-haylas-splash"
+        },
+        {
+          "name": "L’eau de Lily Blanche",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (83%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "O Boticario L’eau de Lily Blanche comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-l-eau-de-lily-blanche"
         }
       ],
       "inspirados": [
@@ -6590,6 +8531,15 @@
           "searchQuery": "Brian Peterson LXXVI (Eternity) comprar",
           "description": "Compartilha notas de Pimenta Rosa, Jasmim, Flor de Laranjeira na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
+        },
+        {
+          "name": "Far Away Infinity Intense",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (83% afim)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Infinity Intense comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Sândalo na proposta floral amadeirado almiscarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-far-away-infinity-intense"
         }
       ]
     }
@@ -6926,6 +8876,15 @@
           "searchQuery": "Coach Coach Dreams Sunset comprar",
           "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta oriental floral baunilha sorvete de pera (EDP (15 a 20%)).",
           "linkedPerfumeId": "coach-dreams-sunset"
+        },
+        {
+          "name": "Spot Celebration For Her",
+          "brand": "Hinode",
+          "similarityLabel": "Alta afinidade floral branco e baunilha (97%)",
+          "priceRange": "R$ 150 a R$ 185 (ref. BR)",
+          "searchQuery": "Hinode Spot Celebration For Her comprar",
+          "description": "Compartilha notas de Bergamota, Maçã, Jasmim na proposta cítrico baunilha (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "hinode-spot-celebration-for-her"
         }
       ],
       "inspirados": [
@@ -7039,6 +8998,15 @@
           "searchQuery": "YSL Libre Eau de Toilette 90ml comprar",
           "description": "Compartilha notas de Lavanda, Musk na proposta floral aromático luminoso (EDT (10 a 14%)).",
           "linkedPerfumeId": "ysl-libre-edt"
+        },
+        {
+          "name": "Thaty Desodorante Colônia",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta lavanda e aromático semelhante (83%)",
+          "priceRange": "R$ 135 a R$ 160 (ref. BR)",
+          "searchQuery": "O Boticario Thaty Desodorante Colonia comprar",
+          "description": "Compartilha notas de Lavanda, Rosa, Musk na proposta aromático lavanda (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-thaty-deo-colonia"
         }
       ],
       "inspirados": [
@@ -7148,6 +9116,15 @@
           "searchQuery": "Gucci Gucci Guilty Pour Femme Eau de Parfum comprar",
           "description": "Compartilha notas de Bergamota, Gerânio, Âmbar na proposta oriental floral lilás patchouli (EDP (15 a 20%)).",
           "linkedPerfumeId": "gucci-guilty-pour-femme-edp"
+        },
+        {
+          "name": "Kaiak Clássico Feminino Desodorante Colônia",
+          "brand": "Natura",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (86%)",
+          "priceRange": "R$ 154 a R$ 184 (ref. BR)",
+          "searchQuery": "Natura Kaiak Classico Feminino Desodorante Colonia comprar",
+          "description": "Compartilha notas de Bergamota na proposta cítrico floral bergamota jasmim (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "kaiak-classico-fem"
         }
       ],
       "inspirados": [
@@ -7262,6 +9239,15 @@
           "searchQuery": "Gucci Flora Gorgeous Jasmine Eau de Parfum comprar",
           "description": "Compartilha notas de Rosa, Sândalo na proposta floral branco jasmim sândalo (EDP (15 a 20%)).",
           "linkedPerfumeId": "gucci-flora-gorgeous-jasmine-edp"
+        },
+        {
+          "name": "Jardim Real Eau de Parfum",
+          "brand": "Granado",
+          "similarityLabel": "Alta afinidade floral branco e amadeirado (90%)",
+          "priceRange": "R$ 260 a R$ 310 (ref. BR)",
+          "searchQuery": "Granado Jardim Real Eau de Parfum comprar",
+          "description": "Compartilha notas de Rosa, Sândalo na proposta floral branco magnólia gardênia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "granado-jardim-real"
         }
       ],
       "inspirados": [
@@ -7379,6 +9365,15 @@
           "searchQuery": "WePink Heaven Santal & Fig comprar",
           "description": "Compartilha notas de Jasmim, Rosa, Flor de Laranjeira na proposta floral branco amadeirado (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "wepink-heaven-santal-fig"
+        },
+        {
+          "name": "Humor Química",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade floral branco e amadeirado (88%)",
+          "priceRange": "R$ 160 a R$ 285 (ref. BR)",
+          "searchQuery": "Natura Humor Quimica comprar",
+          "description": "Compartilha notas de Jasmim, Rosa, Flor de Laranjeira na proposta frutal floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-humor-quimica"
         }
       ],
       "inspirados": [
@@ -7495,6 +9490,15 @@
           "searchQuery": "WePink Haylas comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "wepink-haylas-splash"
+        },
+        {
+          "name": "Odor De Rosas",
+          "brand": "Phebo",
+          "similarityLabel": "Alta afinidade floral branco e cítrico (97%)",
+          "priceRange": "R$ 95 a R$ 115 (ref. BR)",
+          "searchQuery": "Phebo Odor De Rosas comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Rosa, Coco na proposta amadeirado cítrico (Deo Colônia (5 a 12%)).",
+          "linkedPerfumeId": "phebo-odor-de-rosas"
         }
       ],
       "inspirados": [
@@ -7729,6 +9733,15 @@
           "searchQuery": "Ohana Kameala WESAL comprar",
           "description": "Compartilha notas de Limão na proposta baunilha amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "ohana-kameala-wesal"
+        },
+        {
+          "name": "Eudora H Ready",
+          "brand": "Eudora",
+          "similarityLabel": "Alternativa acessível (84% afim)",
+          "priceRange": "R$ 65 a R$ 90 (ref. BR)",
+          "searchQuery": "Eudora Eudora H Ready comprar",
+          "description": "Compartilha notas de Limão, Madeira, Âmbar na proposta amadeirado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-eudora-h-ready"
         }
       ]
     }
@@ -7831,6 +9844,15 @@
           "searchQuery": "Jequiti Caminho das Águas Madeiras comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "jequiti-caminho-das-aguas-madeiras"
+        },
+        {
+          "name": "Ilía Completa",
+          "brand": "Natura",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (80%)",
+          "priceRange": "R$ 195 a R$ 340 (ref. BR)",
+          "searchQuery": "Natura Ilia Completa comprar",
+          "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta floral aquoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "natura-ilia-completa"
         }
       ],
       "inspirados": [
@@ -7842,6 +9864,102 @@
           "searchQuery": "Thera Cosmeticos Effie comprar",
           "description": "Compartilha notas de Bergamota, Mandarina, Pimenta Rosa na proposta oriental floral chipre (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-effie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-sabrina-sato",
+    "name": "Sabrina Sato",
+    "brand": "Jequiti",
+    "line": "Sabrina",
+    "imageUrl": "/images/perfumes/jequiti-sabrina-sato.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Vibrante",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Sabrina (Floral Vibrante)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#DA9AA9",
+    "bottleAccentHex": "#C78A99",
+    "bottleMeaning": "Identidade visual da linha Sabrina com foco em floral branco.",
+    "summary": "Sabrina Sato de Jequiti é uma fragrância de família floral vibrante. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 100
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Sabrina Sato (100ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Sabrina Sato comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Sabrina de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Kriska Flores",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade floral branco (97%)",
+          "priceRange": "R$ 105 a R$ 185 (ref. BR)",
+          "searchQuery": "Natura Kriska Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kriska-flores"
+        },
+        {
+          "name": "Aire Crush",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade floral branco (97%)",
+          "priceRange": "R$ 90 a R$ 180 (ref. BR)",
+          "searchQuery": "Jequiti Aire Crush comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral vibrante (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "jequiti-aire-crush"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Tododia Flores",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (94% afim)",
+          "priceRange": "R$ 45 a R$ 85 (ref. BR)",
+          "searchQuery": "Natura Tododia Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Musk na proposta floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-tododia-flores"
         }
       ]
     }
@@ -7948,6 +10066,15 @@
           "searchQuery": "Jequiti Chico Bento colonia 25ml comprar",
           "description": "Alternativa com nuance herbal-campestre da mesma linha colecionável.",
           "linkedPerfumeId": "chico-bento-jequiti"
+        },
+        {
+          "name": "300 Km/h Power",
+          "brand": "Avon",
+          "similarityLabel": "Proposta cítrico e fresco semelhante (82%)",
+          "priceRange": "R$ 59 a R$ 89 (ref. BR)",
+          "searchQuery": "Avon 300 Km h Power 100ml comprar",
+          "description": "Compartilha notas de Limão, Cedro, Almíscar (Musk) na proposta fougère cítrico (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "avon-300-kmh-power"
         }
       ],
       "inspirados": [
@@ -8186,6 +10313,15 @@
           "searchQuery": "Jequiti Cebolinha colonia comprar",
           "description": "Alternativa aquática cítrica de maior disponibilidade.",
           "linkedPerfumeId": "cebolinha-jequiti"
+        },
+        {
+          "name": "Capim-Limão",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Alta afinidade fresco e aromático (97%)",
+          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "searchQuery": "Loccitane au Bresil Capim Limao Colonia 100ml",
+          "description": "Compartilha notas de Acorde Verde, Madeiras Leves, Almíscar (Musk) na proposta cítrico verde aromático (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "loccitane-capim-limao"
         }
       ],
       "inspirados": [
@@ -8307,6 +10443,15 @@
           "searchQuery": "Jequiti Cebolinha colonia comprar",
           "description": "Menos doce e com maior ênfase em limão e notas aquáticas.",
           "linkedPerfumeId": "cebolinha-jequiti"
+        },
+        {
+          "name": "Cuide-se Bem Pessegura Body Splash",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta frutado e fresco semelhante (85%)",
+          "priceRange": "R$ 74 a R$ 94 (ref. BR)",
+          "searchQuery": "O Boticario Cuide-se Bem Pessegura Body Splash comprar",
+          "description": "Compartilha notas de Pêssego, Almíscar, Baunilha na proposta frutado aveludado pêssego (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "cuide-se-bem-pessegura-splash"
         }
       ],
       "inspirados": [
@@ -8790,6 +10935,314 @@
     }
   },
   {
+    "id": "jequiti-vida-amor-flor-de-amora",
+    "name": "Vida + Amor Flor De Amora",
+    "brand": "Jequiti",
+    "line": "Vida",
+    "imageUrl": "/images/perfumes/jequiti-vida-amor-flor-de-amora.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Refrescante Sensação: Romance,",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Vida (Oriental Refrescante Sensação: Romance,)",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#C9B3A8",
+    "bottleAccentHex": "#AFA187",
+    "bottleMeaning": "Identidade visual da linha Vida com foco em floral branco e fresco.",
+    "summary": "Vida + Amor Flor De Amora de Jequiti traz perfil oriental refrescante sensação: romance, com notas de Acorde fresco, Flor de amora, Âmbar.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 43
+      },
+      {
+        "name": "fresco",
+        "pct": 33
+      },
+      {
+        "name": "âmbar",
+        "pct": 24
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Flor de amora"
+      ],
+      "fundo": [
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Vida + Amor Flor De Amora (200ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Vida + Amor Flor De Amora comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Vida de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Floratta Rose Sucrée",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta floral branco e âmbar semelhante (75%)",
+          "priceRange": "R$ 155 a R$ 200 (ref. BR)",
+          "searchQuery": "O Boticario Floratta Rose Sucree comprar",
+          "description": "Compartilha notas de Flor de amora, Âmbar na proposta âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "boticario-floratta-rose-sucree"
+        },
+        {
+          "name": "Flor de Cerejeira Body Splash",
+          "brand": "Mahogany",
+          "similarityLabel": "Proposta floral branco e fresco semelhante (74%)",
+          "priceRange": "R$ 84 a R$ 104 (ref. BR)",
+          "searchQuery": "Mahogany Flor de Cerejeira Body Splash comprar",
+          "description": "Compartilha notas de Flor de amora, Âmbar na proposta floral frutado delicado (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "mahogany-amendoas-baunilha-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "OMNI AMY",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala OMNI AMY comprar",
+          "description": "Segue a mesma proposta cítrico especiado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-omni-amy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-vida-leve-fresia-e-flor-de-maca",
+    "name": "Vida + Leve Frésia E Flor De Maçã",
+    "brand": "Jequiti",
+    "line": "Vida",
+    "imageUrl": "/images/perfumes/jequiti-vida-leve-fresia-e-flor-de-maca.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Vida (Floral)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F37B48",
+    "bottleAccentHex": "#BD603E",
+    "bottleMeaning": "Identidade visual da linha Vida com foco em floral branco e frutado.",
+    "summary": "Vida + Leve Frésia E Flor De Maçã de Jequiti traz perfil floral com notas de Maçã, Frésia, Musk.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 74
+      },
+      {
+        "name": "frutado",
+        "pct": 26
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã"
+      ],
+      "coracao": [
+        "Frésia"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Vida + Leve Frésia E Flor De Maçã (200ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Vida + Leve Fresia E Flor De Maca comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Vida de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Essencial Sentir Intenso Feminino",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade floral branco e frutado (92%)",
+          "priceRange": "R$ 200 a R$ 350 (ref. BR)",
+          "searchQuery": "Natura Essencial Sentir Intenso Feminino comprar",
+          "description": "Compartilha notas de Maçã, Musk na proposta floral frutal (EDP (15 a 20%)).",
+          "linkedPerfumeId": "natura-essencial-sentir-intenso-feminino"
+        },
+        {
+          "name": "Chic Chérie",
+          "brand": "Eudora",
+          "similarityLabel": "Proposta floral branco semelhante (87%)",
+          "priceRange": "R$ 80 a R$ 105 (ref. BR)",
+          "searchQuery": "Eudora Chic Cherie comprar",
+          "description": "Compartilha notas de Maçã, Musk na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-chic-cherie"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aquavibe Jabuticaba",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (92% afim)",
+          "priceRange": "R$ 15 a R$ 35 (ref. BR)",
+          "searchQuery": "Avon Aquavibe Jabuticaba comprar",
+          "description": "Compartilha notas de Maçã, Musk na proposta frutal floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-aquavibe-jabuticaba"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jequiti-vida-relax-lavanda",
+    "name": "Vida + Relax Lavanda",
+    "brand": "Jequiti",
+    "line": "Vida",
+    "imageUrl": "/images/perfumes/jequiti-vida-relax-lavanda.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Refrescante Sensação : Relaxamen",
+    "perfumer": "Perfumaria Jequiti",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Vida (Floral Refrescante Sensação : Relaxamen)",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#B6AAB1",
+    "bottleAccentHex": "#A5939D",
+    "bottleMeaning": "Identidade visual da linha Vida com foco em lavanda e fresco.",
+    "summary": "Vida + Relax Lavanda de Jequiti traz perfil floral refrescante sensação : relaxamen com notas de Acorde fresco, Lavanda, Musk.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "lavanda",
+        "pct": 43
+      },
+      {
+        "name": "fresco",
+        "pct": 33
+      },
+      {
+        "name": "floral branco",
+        "pct": 24
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Lavanda"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jequiti Vida + Relax Lavanda (200ml)",
+        "brand": "Jequiti",
+        "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+        "stores": "Loja oficial Jequiti e perfumarias nacionais",
+        "searchQuery": "Jequiti Vida + Relax Lavanda comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Vida de Jequiti."
+      },
+      "similares": [
+        {
+          "name": "Giovanna Baby Classic",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Proposta lavanda e fresco semelhante (73%)",
+          "priceRange": "R$ 55 a R$ 89 (ref. BR)",
+          "searchQuery": "Giovanna Baby Classic Colonia 100ml comprar",
+          "description": "Compartilha notas de Lavanda, Musk na proposta floral almiscarado lavanda (Deo Colônia (5 a 8%)).",
+          "linkedPerfumeId": "giovanna-baby-classic"
+        },
+        {
+          "name": "Refresca Calma",
+          "brand": "Jequiti",
+          "similarityLabel": "Proposta lavanda e fresco semelhante (76%)",
+          "priceRange": "R$ 30 a R$ 50 (ref. BR)",
+          "searchQuery": "Jequiti Refresca Calma comprar",
+          "description": "Compartilha notas de Lavanda, Musk na proposta floral branco lavanda (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "jequiti-refresca-calma-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Vida Lavanda e Baunilha",
+          "brand": "Jequiti",
+          "similarityLabel": "Alternativa acessível (82% afim)",
+          "priceRange": "R$ 40 a R$ 50 (ref. BR)",
+          "searchQuery": "Jequiti Vida Lavanda e Baunilha comprar",
+          "description": "Compartilha notas de Lavanda na proposta floral branco baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "jequiti-vida-lavanda-e-baunilha-splash"
+        }
+      ]
+    }
+  },
+  {
     "id": "jequiti-vida-alegre-flor-de-pitaya-splash",
     "name": "Vida Alegre Flor De Pitaya",
     "brand": "Jequiti",
@@ -8893,6 +11346,15 @@
           "searchQuery": "Ciclo Cosméticos Jardin Bergamota Calábria comprar",
           "description": "Compartilha notas de Bergamota, Limão Siciliano, Jasmim na proposta floral branco amadeirado (Body Splash (3 a 5%)).",
           "linkedPerfumeId": "ciclo-cosmeticos-jardin-bergamota-calabria-splash"
+        },
+        {
+          "name": "Surreal Sky",
+          "brand": "Avon",
+          "similarityLabel": "Proposta floral branco e amadeirado semelhante (84%)",
+          "priceRange": "R$ 59 a R$ 85 (ref. BR)",
+          "searchQuery": "Avon Surreal Sky 75ml comprar",
+          "description": "Compartilha notas de Bergamota, Limão Siciliano, Mandarina na proposta floral cítrico amadeirado (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "avon-surreal-sky"
         }
       ],
       "inspirados": [

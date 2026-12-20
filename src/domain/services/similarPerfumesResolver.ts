@@ -963,3 +963,133 @@ export function ensureCatalogRecommendations(
 
   return enrichCatalogRecommendations(perfumes, options);
 }
+
+/**
+ * Grandes marcas brasileiras que o site sempre tenta sugerir nas recomendações
+ * (similares ou inspirados/contratipos), quando existe um par olfativo de qualidade.
+ */
+export const MAJOR_NATIONAL_BRANDS: readonly string[] = [
+  'Natura',
+  'O Boticário',
+  'Avon',
+  'Eudora',
+  'Jequiti',
+  'Hinode',
+  'Mahogany',
+  'Granado',
+  'Phebo',
+  "L'Occitane au Brésil",
+  'Água de Cheiro',
+  'Tânia Bulhões',
+];
+
+/** Marcas citadas como prioritárias: levam um pequeno bônus no desempate. */
+const PRIORITY_NATIONAL_BRANDS = new Set(['Natura', 'O Boticário', 'Avon', 'Jequiti', 'Eudora']);
+const MINIATURE_NAME_RE = /\b(pocket|mini|miniatura|travel|kit)\b/i;
+const KIDS_NAME_RE = /(?<![\p{L}])(beb[eê]s?|baby|infantil|kids|crian[cç]as?|teen)(?![\p{L}])/iu;
+
+/** Afinidade mínima para sugerir uma marca nacional (mesmo critério das recomendações curadas). */
+function isGoodNationalMatch(match: CandidateMatch): boolean {
+  return (
+    (match.accordCosine >= 0.8 && match.sharedCanonicalCount >= 2) ||
+    (match.accordCosine >= 0.85 && match.sharedCanonicalCount >= 1 && match.familyOverlap > 0)
+  );
+}
+
+/**
+ * Garante que cada perfume tenha, quando possível, ao menos uma sugestão de uma grande marca
+ * brasileira (de outra marca que não a sua) entre similares e inspirados.
+ *
+ * - Perfumes que já recomendam uma dessas marcas ficam como estão (idempotente).
+ * - O melhor par nacional entra em `inspirados` como "Alternativa acessível" quando custa até 5%
+ *   a mais que o perfume; caso contrário, entra em `similares`.
+ * - Sem par com afinidade suficiente, nada é adicionado.
+ */
+export function appendNationalBrandAlternatives(
+  perfumes: readonly Perfume[],
+  brands: readonly string[] = MAJOR_NATIONAL_BRANDS,
+): readonly Perfume[] {
+  const brandSet = new Set(brands);
+  const byId = new Map<string, Perfume>();
+  for (const perfume of perfumes) byId.set(perfume.id, perfume);
+
+  const pool = perfumes.filter(
+    (p) => brandSet.has(p.brand) && p.category !== 'Inspirado' &&
+      !MINIATURE_NAME_RE.test(p.name) &&
+      !KIDS_NAME_RE.test(p.name),
+  );
+  if (pool.length === 0) return perfumes;
+
+  const featuresById = new Map<string, PerfumeFeatures>();
+  const priceById = new Map<string, ReturnType<typeof resolveOwnPriceInfo>>();
+  const featuresOf = (p: Perfume): PerfumeFeatures => {
+    let f = featuresById.get(p.id);
+    if (!f) {
+      f = extractFeatures(p);
+      featuresById.set(p.id, f);
+    }
+    return f;
+  };
+  const priceOf = (p: Perfume) => {
+    let info = priceById.get(p.id);
+    if (!info) {
+      info = resolveOwnPriceInfo(p);
+      priceById.set(p.id, info);
+    }
+    return info;
+  };
+
+  const recommendedBrand = (item: AlternativeRecommendation): string =>
+    (item.linkedPerfumeId ? byId.get(item.linkedPerfumeId)?.brand : undefined) ?? item.brand;
+
+  return perfumes.map((perfume) => {
+    const { similares, inspirados, original } = perfume.buyingGuide;
+    const alreadyHasNational = [...similares, ...inspirados].some((item) => {
+      const brand = recommendedBrand(item);
+      return brandSet.has(brand) && brand !== perfume.brand;
+    });
+    if (alreadyHasNational) return perfume;
+
+    const takenIds = new Set<string>([perfume.id]);
+    for (const item of [...similares, ...inspirados]) {
+      if (item.linkedPerfumeId) takenIds.add(item.linkedPerfumeId);
+    }
+    if (original.linkedPerfumeId) takenIds.add(original.linkedPerfumeId);
+
+    const sourceFeatures = featuresOf(perfume);
+    let best: CandidateMatch | null = null;
+    let bestRank = Number.NEGATIVE_INFINITY;
+    for (const cand of pool) {
+      if (takenIds.has(cand.id) || cand.brand === perfume.brand) continue;
+      if (!isAudienceCompatible(perfume.audience, cand.audience)) continue;
+      const match = scoreCandidate(perfume, sourceFeatures, cand, featuresOf(cand));
+      if (!isGoodNationalMatch(match)) continue;
+      const ranked = match.score + (PRIORITY_NATIONAL_BRANDS.has(cand.brand) ? 0.02 : 0);
+      if (!best || ranked > bestRank) {
+        best = match;
+        bestRank = ranked;
+      }
+    }
+    if (!best) return perfume;
+
+    const sourcePrice = priceOf(perfume).midpoint;
+    const candPrice = priceOf(best.candidate);
+    const isAffordable = !Number.isFinite(sourcePrice) || candPrice.midpoint <= sourcePrice * 1.05;
+
+    return {
+      ...perfume,
+      buyingGuide: isAffordable
+        ? {
+            ...perfume.buyingGuide,
+            inspirados: [
+              ...inspirados,
+              formatInspiredRecommendation(best, false, candPrice.priceRange, candPrice.searchQuery),
+            ],
+          }
+        : {
+            ...perfume.buyingGuide,
+            similares: [...similares, formatRecommendation(best)],
+          },
+    };
+  });
+}

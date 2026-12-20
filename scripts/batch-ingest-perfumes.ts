@@ -223,24 +223,15 @@ async function runWithConcurrency<T, R>(
   return results;
 }
 
-async function main(): Promise<void> {
-  const args = process.argv.slice(2);
-  const inputIdx = args.indexOf('--input');
-  const inputPath = inputIdx >= 0 ? args[inputIdx + 1] : undefined;
-  if (!inputPath || !existsSync(inputPath)) {
-    throw new Error('Uso: npx tsx scripts/batch-ingest-perfumes.ts --input <batch.json> [--no-sync] [--allow-svg-fallback] [--save-previews]');
-  }
-  const allowSvgFallback = args.includes('--allow-svg-fallback');
-  const skipSync = args.includes('--no-sync');
-  const savePreviews = args.includes('--save-previews');
+type WebpSink = (id: string, webp: Buffer) => Promise<void>;
 
-  if (!existsSync(VISION_BIN)) {
-    throw new Error(`Binário ${VISION_BIN} não encontrado. Compile scripts/vision-cutout.swift.`);
+async function createWebpSink(stageDir: string | undefined): Promise<WebpSink> {
+  if (stageDir) {
+    const dir = path.resolve(stageDir, 'perfumes');
+    await mkdir(dir, { recursive: true });
+    console.log(`Modo stage: imagens gravadas em ${dir} (nada é enviado ao Storage).`);
+    return (id, webp) => writeFile(path.join(dir, `${id}.webp`), webp);
   }
-
-  const protectedKeys = new Set(Object.keys(process.env));
-  loadEnvFileIfPresent(path.resolve(process.cwd(), '.env'), protectedKeys);
-  loadEnvFileIfPresent(path.resolve(process.cwd(), '.env.local'), protectedKeys);
 
   const bucketName =
     process.env.FIREBASE_STORAGE_BUCKET?.trim() ||
@@ -259,6 +250,46 @@ async function main(): Promise<void> {
       ? getApps()[0]
       : initializeApp({ credential: applicationDefault(), storageBucket: bucketName });
   const bucket = getStorage(app).bucket(bucketName);
+  return async (id, webp) => {
+    await bucket.file(`perfumes/${id}.webp`).save(webp, {
+      resumable: false,
+      metadata: {
+        contentType: 'image/webp',
+        cacheControl: 'public, max-age=31536000, immutable',
+        metadata: { firebaseStorageDownloadTokens: randomUUID() },
+      },
+    });
+  };
+}
+
+async function main(): Promise<void> {
+  const args = process.argv.slice(2);
+  const inputIdx = args.indexOf('--input');
+  const inputPath = inputIdx >= 0 ? args[inputIdx + 1] : undefined;
+  if (!inputPath || !existsSync(inputPath)) {
+    throw new Error(
+      'Uso: npx tsx scripts/batch-ingest-perfumes.ts --input <batch.json> [--no-sync] [--allow-svg-fallback] [--save-previews] [--stage-dir <dir>]',
+    );
+  }
+  // --stage-dir grava os .webp localmente (sem enviar ao Storage) para revisão antes do upload.
+  const stageIdx = args.indexOf('--stage-dir');
+  const stageDir = stageIdx >= 0 ? args[stageIdx + 1] : undefined;
+  if (stageIdx >= 0 && !stageDir) {
+    throw new Error('Informe o diretório após --stage-dir.');
+  }
+  const allowSvgFallback = args.includes('--allow-svg-fallback');
+  const skipSync = args.includes('--no-sync');
+  const savePreviews = args.includes('--save-previews');
+
+  if (!existsSync(VISION_BIN)) {
+    throw new Error(`Binário ${VISION_BIN} não encontrado. Compile scripts/vision-cutout.swift.`);
+  }
+
+  const protectedKeys = new Set(Object.keys(process.env));
+  loadEnvFileIfPresent(path.resolve(process.cwd(), '.env'), protectedKeys);
+  loadEnvFileIfPresent(path.resolve(process.cwd(), '.env.local'), protectedKeys);
+
+  const saveWebp = await createWebpSink(stageDir);
 
   const rawCandidates = JSON.parse(readFileSync(inputPath, 'utf-8')) as IngestCandidate[];
   const existingIds = new Set(PERFUMES_CATALOG.map((p) => p.id));
@@ -361,14 +392,7 @@ async function main(): Promise<void> {
           if (savePreviews) {
             await writeFile(path.join(PREVIEW_DIR, `ingest-${candidate.id}.webp`), selected.webp);
           }
-          await bucket.file(`perfumes/${candidate.id}.webp`).save(selected.webp, {
-            resumable: false,
-            metadata: {
-              contentType: 'image/webp',
-              cacheControl: 'public, max-age=31536000, immutable',
-              metadata: { firebaseStorageDownloadTokens: randomUUID() },
-            },
-          });
+          await saveWebp(candidate.id, selected.webp);
           uploadedWebp += 1;
           hasCleanWebp = true;
         }
