@@ -48,3 +48,8 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    # Impede que o site seja exibido dentro de outro (clickjacking) e bloqueia plugins e
+    # redirecionamento de formulários; scripts e conexões seguem liberados para o Firebase.
+    Content-Security-Policy = "frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(self), microphone=(), geolocation=(), payment=(), usb=()"

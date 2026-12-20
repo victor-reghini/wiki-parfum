@@ -235,7 +235,7 @@
           "linkedPerfumeId": "armaf-odyssey-limoni"
         },
         {
-          "name": "Lisboa Colombo Avenida do Colegio Militar EDT",
+          "name": "Lisboa Colombo Avenida do Colegio Militar",
           "brand": "Zara",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 149 a R$ 199 (ref. BR)",
@@ -341,7 +341,7 @@
           "linkedPerfumeId": "af-beauty-jair-bolsonaro"
         },
         {
-          "name": "Light Blue Pour Homme Eau de Toilette",
+          "name": "Light Blue Pour Homme",
           "brand": "Dolce & Gabbana",
           "similarityLabel": "Alta afinidade cítrico e aromático (97%)",
           "priceRange": "R$ 490 a R$ 650 (ref. BR)",
@@ -1032,7 +1032,7 @@
           "linkedPerfumeId": "ohana-kameala-afriq"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -1131,7 +1131,7 @@
       },
       "similares": [
         {
-          "name": "51 Pour Femme Essence De",
+          "name": "51 Pour Femme Essence de Parfum",
           "brand": "Roja Parfums",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
           "priceRange": "R$ 1.600 a R$ 1.660 (ref. BR)",
@@ -1552,7 +1552,7 @@
       },
       "similares": [
         {
-          "name": "Wanted Eau de Parfum",
+          "name": "Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Alta afinidade amadeirado e aromático (92%)",
           "priceRange": "R$ 360 a R$ 650 (ref. BR)",
@@ -1590,7 +1590,7 @@
           "linkedPerfumeId": "azza-verticce"
         },
         {
-          "name": "Coffee Man Sense Desodorante Colônia",
+          "name": "Coffee Man Sense",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 199 a R$ 229 (ref. BR)",
@@ -1691,7 +1691,7 @@
       },
       "similares": [
         {
-          "name": "Essencial Clássico Masculino Deo Parfum",
+          "name": "Essencial Clássico Masculino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade aromático e cítrico (90%)",
           "priceRange": "R$ 239 a R$ 279 (ref. BR)",
@@ -1733,7 +1733,7 @@
   },
   {
     "id": "ralph-lauren-polo-67-eau-de-parfum",
-    "name": "Polo 67 Eau de Parfum",
+    "name": "Polo 67",
     "brand": "Ralph Lauren",
     "line": "Polo",
     "imageUrl": "/images/perfumes/ralph-lauren-polo-67-eau-de-parfum.png",
@@ -2222,7 +2222,7 @@
           "linkedPerfumeId": "jimmy-choo-stars"
         },
         {
-          "name": "Meu Primeiro Humor Desodorante Colônia",
+          "name": "Meu Primeiro Humor",
           "brand": "Natura",
           "similarityLabel": "Proposta cítrico e frutado semelhante (74%)",
           "priceRange": "R$ 139 a R$ 164 (ref. BR)",
@@ -2255,7 +2255,7 @@
   },
   {
     "id": "rl-polo-black-edt",
-    "name": "Polo Black Eau de Toilette",
+    "name": "Polo Black",
     "brand": "Ralph Lauren",
     "line": "Polo",
     "imageUrl": "/images/perfumes/rl-polo-black-edt.png",
@@ -2515,7 +2515,7 @@
   },
   {
     "id": "rl-polo-blue-edp",
-    "name": "Polo Blue Eau de Parfum",
+    "name": "Polo Blue",
     "brand": "Ralph Lauren",
     "line": "Polo",
     "imageUrl": "/images/perfumes/rl-polo-blue-edp.png",
@@ -2605,7 +2605,7 @@
       },
       "similares": [
         {
-          "name": "Acqua di Giò Parfum",
+          "name": "Acqua di Giò",
           "brand": "Giorgio Armani",
           "similarityLabel": "Alta afinidade aromático e aquático (92%)",
           "priceRange": "R$ 720 a R$ 850 (ref. BR)",
@@ -2641,6 +2641,132 @@
           "searchQuery": "In The Box Perfumes Dark Water comprar",
           "description": "Compartilha notas de Bergamota, Notas Marinhas, Patchouli na proposta aromático aquático incensado (EDP (18%)).",
           "linkedPerfumeId": "dark-water-itb"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rl-polo-blue-parfum",
+    "name": "Polo Blue",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/rl-polo-blue-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "Parfum",
+    "volumeOptions": "75ml, 125ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aquático Carvalho",
+    "perfumer": "Carlos Benaïm e Pascal Gaurin",
+    "year": 2022,
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Polo (Amadeirado Aquático Carvalho)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#152B4E",
+    "bottleAccentHex": "#D1A046",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de amadeirado e aromático.",
+    "summary": "Madeiras recicladas de barril de carvalho, olíbano resinoso e cardamomo aprofundam o frescor azul-marinho clássico da linha Polo.",
+    "occasions": [
+      "Trabalho",
+      "Noite",
+      "Outono",
+      "Primavera"
+    ],
+    "climateStats": {
+      "inverno": 74,
+      "primavera": 82,
+      "verao": 68,
+      "outono": 88,
+      "dia": 82,
+      "noite": 86
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "aromático",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "aquático",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Cardamomo",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Sálvia Esclareia",
+        "Vetiver",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Carvalho",
+        "Olíbano",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Blue Parfum (75ml, 125ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 680 a R$ 870 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Blue Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Kaiak Sonar",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade amadeirado e aromático (93%)",
+          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
+          "searchQuery": "Natura Kaiak Sonar comprar",
+          "description": "Compartilha notas de Cardamomo, Lavanda, Sálvia Esclareia na proposta aromático aquático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kaiak-sonar"
+        },
+        {
+          "name": "Attraction Sensation Para Ele",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade amadeirado e aromático (91%)",
+          "priceRange": "R$ 109 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Attraction Sensation Para Ele 75ml comprar",
+          "description": "Compartilha notas de Cardamomo, Lavanda, Vetiver na proposta amadeirado aromático couro (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "avon-attraction-sensation-ele"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Vetiver, Jasmim na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        },
+        {
+          "name": "Amber Oud Bleu Edition",
+          "brand": "Al Haramain",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 320 a R$ 420 (ref. BR)",
+          "searchQuery": "Al Haramain Amber Oud Bleu Edition comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Vetiver, Jasmim na proposta amadeirado aromático toranja (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-haramain-amber-oud-bleu"
         }
       ]
     }
@@ -2790,270 +2916,6 @@
     }
   },
   {
-    "id": "rl-polo-blue-parfum",
-    "name": "Polo Blue Parfum",
-    "brand": "Ralph Lauren",
-    "line": "Polo",
-    "imageUrl": "/images/perfumes/rl-polo-blue-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "Parfum",
-    "volumeOptions": "75ml, 125ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Aquático Carvalho",
-    "perfumer": "Carlos Benaïm e Pascal Gaurin",
-    "year": 2022,
-    "concentration": "Parfum / Extrait",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Polo (Amadeirado Aquático Carvalho)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#152B4E",
-    "bottleAccentHex": "#D1A046",
-    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de amadeirado e aromático.",
-    "summary": "Madeiras recicladas de barril de carvalho, olíbano resinoso e cardamomo aprofundam o frescor azul-marinho clássico da linha Polo.",
-    "occasions": [
-      "Trabalho",
-      "Noite",
-      "Outono",
-      "Primavera"
-    ],
-    "climateStats": {
-      "inverno": 74,
-      "primavera": 82,
-      "verao": 68,
-      "outono": 88,
-      "dia": 82,
-      "noite": 86
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "aromático",
-        "pct": 88
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "aquático",
-        "pct": 76
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina",
-        "Cardamomo",
-        "Pimenta Rosa"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Sálvia Esclareia",
-        "Vetiver",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Carvalho",
-        "Olíbano",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Ralph Lauren Polo Blue Parfum (75ml, 125ml)",
-        "brand": "Ralph Lauren",
-        "priceRange": "R$ 680 a R$ 870 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Ralph Lauren Polo Blue Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Polo de Ralph Lauren."
-      },
-      "similares": [
-        {
-          "name": "Kaiak Sonar",
-          "brand": "Natura",
-          "similarityLabel": "Alta afinidade amadeirado e aromático (93%)",
-          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
-          "searchQuery": "Natura Kaiak Sonar comprar",
-          "description": "Compartilha notas de Cardamomo, Lavanda, Sálvia Esclareia na proposta aromático aquático (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "natura-kaiak-sonar"
-        },
-        {
-          "name": "Attraction Sensation Para Ele",
-          "brand": "Avon",
-          "similarityLabel": "Alta afinidade amadeirado e aromático (91%)",
-          "priceRange": "R$ 109 a R$ 145 (ref. BR)",
-          "searchQuery": "Avon Attraction Sensation Para Ele 75ml comprar",
-          "description": "Compartilha notas de Cardamomo, Lavanda, Vetiver na proposta amadeirado aromático couro (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "avon-attraction-sensation-ele"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Verticce",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (75%)",
-          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
-          "searchQuery": "Azza Parfums Verticce comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Vetiver, Jasmim na proposta amadeirado aromático azul (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-verticce"
-        },
-        {
-          "name": "Amber Oud Bleu Edition",
-          "brand": "Al Haramain",
-          "similarityLabel": "Contratipo de perfil próximo (75%)",
-          "priceRange": "R$ 320 a R$ 420 (ref. BR)",
-          "searchQuery": "Al Haramain Amber Oud Bleu Edition comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Vetiver, Jasmim na proposta amadeirado aromático toranja (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-amber-oud-bleu"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ralph-lauren-polo-blue-parfum-de",
-    "name": "Polo Blue Parfum De",
-    "brand": "Ralph Lauren",
-    "line": "Polo",
-    "imageUrl": "/images/perfumes/ralph-lauren-polo-blue-parfum-de.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Ralph Lauren",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Ralph Lauren alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Ralph Lauren centrada nos acordes amadeirado e âmbar.",
-    "summary": "Polo Blue Parfum De, de Ralph Lauren, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Óleo de mandarim e óleo de cardamomo, evolui com Vetiver e coração de salva esclereia e firma base de Madeira de carvalho reciclada e óleo de olíbano.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Óleo de mandarim",
-        "óleo de cardamomo",
-        "pimenta rosa"
-      ],
-      "coracao": [
-        "Vetiver",
-        "coração de salva esclereia",
-        "coração de lavanda",
-        "acorde de jasmim"
-      ],
-      "fundo": [
-        "Madeira de carvalho reciclada",
-        "óleo de olíbano",
-        "coração de patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Ralph Lauren Polo Blue Parfum De (100ml)",
-        "brand": "Ralph Lauren",
-        "priceRange": "R$ 640 a R$ 820 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Ralph Lauren Polo Blue Parfum De comprar",
-        "note": "Versão oficial Parfum de Ralph Lauren comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Sport",
-          "brand": "Fiorucci",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 50 a R$ 70 (ref. BR)",
-          "searchQuery": "Fiorucci Sport comprar",
-          "description": "Compartilha notas de pimenta rosa, coração de lavanda na proposta amadeirado lavanda (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "fiorucci-sport"
-        },
-        {
-          "name": "Arabians",
-          "brand": "Montale",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 750 a R$ 810 (ref. BR)",
-          "searchQuery": "Montale Arabians comprar",
-          "description": "Compartilha notas de pimenta rosa, Vetiver, coração de lavanda na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "montale-arabians"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Mohan",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
-          "searchQuery": "In The Box Mohan comprar",
-          "description": "Compartilha notas de pimenta rosa, Vetiver, acorde de jasmim na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "in-the-box-perfumes-mohan"
-        },
-        {
-          "name": "LXXXIV (Scandal Absolu)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXXIV (Scandal Absolu) comprar",
-          "description": "Compartilha notas de pimenta rosa na proposta amadeirado doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
-        },
-        {
-          "name": "Natura Homem Neo Deo Parfum",
-          "brand": "Natura",
-          "similarityLabel": "Alternativa acessível (91% afim)",
-          "priceRange": "R$ 189 a R$ 229 (ref. BR)",
-          "searchQuery": "Natura Natura Homem Neo Deo Parfum comprar",
-          "description": "Compartilha notas de pimenta rosa, Vetiver, coração de lavanda na proposta amadeirado intenso cashmeran copaíba (Deo Parfum (15 a 20%)).",
-          "linkedPerfumeId": "natura-homem-neo"
-        }
-      ]
-    }
-  },
-  {
     "id": "ralph-lauren-polo-blue-sport",
     "name": "Polo Blue Sport",
     "brand": "Ralph Lauren",
@@ -3181,7 +3043,7 @@
           "linkedPerfumeId": "brian-peterson-cxii-aquamarine-n-powder"
         },
         {
-          "name": "Masculina Uzon Original,",
+          "name": "Uzon Original",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 108 a R$ 138 (ref. BR)",
@@ -3318,7 +3180,7 @@
           "linkedPerfumeId": "azza-code"
         },
         {
-          "name": "Empire Gold Desodorante Colônia",
+          "name": "Empire Gold",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 159 a R$ 199 (ref. BR)",
@@ -3331,7 +3193,7 @@
   },
   {
     "id": "ralph-lauren-polo-cologne-intense-eau-de-parfum",
-    "name": "Polo Cologne Intense Eau de Parfum",
+    "name": "Polo Cologne Intense",
     "brand": "Ralph Lauren",
     "line": "Polo",
     "imageUrl": "/images/perfumes/ralph-lauren-polo-cologne-intense-eau-de-parfum.png",
@@ -3428,7 +3290,7 @@
           "linkedPerfumeId": "lattafa-perfumes-maahir-legacy"
         },
         {
-          "name": "Sauvage Eau de Toilette",
+          "name": "Sauvage",
           "brand": "Dior",
           "similarityLabel": "Alta afinidade aromático e especiado (93%)",
           "priceRange": "R$ 680 a R$ 820 (ref. BR)",
@@ -3464,152 +3326,6 @@
           "searchQuery": "O Boticario Botica 214 Verano en Firenze Masculino comprar",
           "description": "Compartilha notas de Manjericão, Toranja, Patchouli na proposta aromático (EDP (15 a 20%)).",
           "linkedPerfumeId": "boticario-botica-214-verano-en-firenze-masculino"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ralph-lauren-polo-de",
-    "name": "Polo De",
-    "brand": "Ralph Lauren",
-    "line": "Polo",
-    "imageUrl": "/images/perfumes/ralph-lauren-polo-de.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Ralph Lauren",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Ralph Lauren alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Ralph Lauren centrada nos acordes amadeirado e âmbar.",
-    "summary": "Polo De, de Ralph Lauren, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Artemísia e Alcaravia, evolui com Cravo e Couro e firma base de Âmbar e Patchouli.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Artemísia",
-        "Alcaravia",
-        "Coentro",
-        "Bagas de Zimbro",
-        "Manjericão",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Cravo",
-        "Couro",
-        "Camomila",
-        "Pimenta",
-        "Jasmim",
-        "Rosa"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Patchouli",
-        "Musgo de Carvalho",
-        "Vetiver",
-        "Cedro",
-        "Tabaco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Ralph Lauren Polo De (100ml)",
-        "brand": "Ralph Lauren",
-        "priceRange": "R$ 640 a R$ 820 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Ralph Lauren Polo De comprar",
-        "note": "Versão oficial EDT de Ralph Lauren comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Vetiver Pour Homme",
-          "brand": "Roja Parfums",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 1.750 a R$ 1.810 (ref. BR)",
-          "searchQuery": "Roja Parfums Vetiver Pour Homme comprar",
-          "description": "Compartilha notas de Bergamota, Jasmim, Rosa na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "roja-parfums-vetiver-pour-homme"
-        },
-        {
-          "name": "Acqua Di Gio Essenza",
-          "brand": "Giorgio Armani",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 790 a R$ 1.040 (ref. BR)",
-          "searchQuery": "Giorgio Armani Acqua Di Gio Essenza comprar",
-          "description": "Compartilha notas de Manjericão, Bergamota, Pimenta na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "giorgio-armani-acqua-di-gio-essenza"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CIII (Polo Green)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CIII - Inspiração Olfativa Polo Green | Ralph Lauren - comprar",
-          "description": "Compartilha notas de Artemísia, Alcaravia, Manjericão na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-ciii-polo-green"
-        },
-        {
-          "name": "Unique Red",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 162 a R$ 207 (ref. BR)",
-          "searchQuery": "In The Box Unique Red comprar",
-          "description": "Compartilha notas de Jasmim, Âmbar, Cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "in-the-box-perfumes-unique-red"
-        },
-        {
-          "name": "Grace",
-          "brand": "Hinode",
-          "similarityLabel": "Alternativa acessível (82% afim)",
-          "priceRange": "R$ 162 a R$ 207 (ref. BR)",
-          "searchQuery": "Hinode Grace comprar",
-          "description": "Compartilha notas de Jasmim, Rosa, Âmbar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "hinode-grace"
         }
       ]
     }
@@ -3741,7 +3457,7 @@
           "linkedPerfumeId": "thera-clyde"
         },
         {
-          "name": "Empire Gold Desodorante Colônia",
+          "name": "Empire Gold",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 159 a R$ 199 (ref. BR)",
@@ -3840,7 +3556,7 @@
       },
       "similares": [
         {
-          "name": "K by Dolce & Gabbana Eau de Parfum",
+          "name": "K by Dolce & Gabbana",
           "brand": "Dolce & Gabbana",
           "similarityLabel": "Proposta especiado e amadeirado semelhante (79%)",
           "priceRange": "R$ 540 a R$ 710 (ref. BR)",
@@ -3869,7 +3585,7 @@
           "linkedPerfumeId": "avon-300-kmh-electric"
         },
         {
-          "name": "Oud - Colônia",
+          "name": "Oud",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (80% afim)",
           "priceRange": "R$ 170 a R$ 220 (ref. BR)",
@@ -3968,7 +3684,7 @@
       },
       "similares": [
         {
-          "name": "Bleu de Chanel Eau de Parfum",
+          "name": "Bleu de Chanel",
           "brand": "Chanel",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
           "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
@@ -4139,7 +3855,7 @@
           "linkedPerfumeId": "ohana-kameala-born-uomo"
         },
         {
-          "name": "Zaad Eau de Parfum",
+          "name": "Zaad",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -4152,7 +3868,7 @@
   },
   {
     "id": "rl-polo-green-edt",
-    "name": "Polo Green (Original) Eau de Toilette",
+    "name": "Polo Green (Original)",
     "brand": "Ralph Lauren",
     "line": "Polo",
     "imageUrl": "/images/perfumes/rl-polo-green-edt.png",
@@ -4247,7 +3963,7 @@
       },
       "similares": [
         {
-          "name": "Zaad Eau de Parfum",
+          "name": "Zaad",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e aromático (91%)",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -4508,7 +4224,7 @@
       },
       "similares": [
         {
-          "name": "Natura Homem Essence Deo Parfum",
+          "name": "Natura Homem Essence",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade amadeirado e especiado (88%)",
           "priceRange": "R$ 189 a R$ 229 (ref. BR)",
@@ -4797,6 +4513,144 @@
     }
   },
   {
+    "id": "rl-polo-red-parfum",
+    "name": "Polo Red",
+    "brand": "Ralph Lauren",
+    "line": "Polo",
+    "imageUrl": "/images/perfumes/rl-polo-red-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "Parfum",
+    "volumeOptions": "75ml, 125ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado Absinto",
+    "perfumer": "Ralph Lauren Studio",
+    "year": 2023,
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Polo (Amadeirado Especiado Absinto)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9C1822",
+    "bottleAccentHex": "#18181A",
+    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de cítrico e aromático.",
+    "summary": "Laranja sanguínea vibrante, absinto herbal aromático e lavanda rica sobre opoponax quente, cedro e almíscar sedutor.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 34,
+      "outono": 90,
+      "dia": 50,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "lavanda",
+        "pct": 78
+      },
+      {
+        "name": "amadeirado",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja Sanguínea",
+        "Bergamota",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Absinto",
+        "Lavanda",
+        "Raiz de Íris"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Cedro",
+        "Opoponax"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Polo Red Parfum (75ml, 125ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 650 a R$ 840 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Polo Red Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Polo de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Viking",
+          "brand": "Creed",
+          "similarityLabel": "Proposta cítrico e aromático semelhante (77%)",
+          "priceRange": "R$ 2.100 a R$ 2.950 (ref. BR)",
+          "searchQuery": "Creed Viking comprar",
+          "description": "Compartilha notas de Laranja Sanguínea, Bergamota, Pimenta Rosa na proposta amadeirado aromático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "creed-viking"
+        },
+        {
+          "name": "La Nuit de L'Homme",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Proposta cítrico e aromático semelhante (76%)",
+          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
+          "searchQuery": "Yves Saint Laurent La Nuit de L'Homme Eau de Toilette comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Cedro na proposta amadeirado especiado sedutor (EDT (8 a 14%)).",
+          "linkedPerfumeId": "ysl-la-nuit-de-lhomme-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dark",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Dark comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Cedro na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-dark"
+        },
+        {
+          "name": "N015",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N015 comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Cedro na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n015"
+        },
+        {
+          "name": "Quasar Brave",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (80% afim)",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
+          "searchQuery": "Quasar Brave O Boticario 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Rosa, Lavanda na proposta fougère amadeirado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "quasar-brave"
+        }
+      ]
+    }
+  },
+  {
     "id": "ralph-lauren-polo-red-extreme",
     "name": "Polo Red Extreme",
     "brand": "Ralph Lauren",
@@ -5042,151 +4896,13 @@
           "linkedPerfumeId": "valentino-viegas-opera-hell"
         },
         {
-          "name": "Masculina Uzon Original,",
+          "name": "Uzon Original",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 108 a R$ 138 (ref. BR)",
           "searchQuery": "Jequiti Masculina Uzon Original, comprar",
           "description": "Compartilha notas de Lavanda, Âmbar, Cedro na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
           "linkedPerfumeId": "jequiti-masculina-uzon-original"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rl-polo-red-parfum",
-    "name": "Polo Red Parfum",
-    "brand": "Ralph Lauren",
-    "line": "Polo",
-    "imageUrl": "/images/perfumes/rl-polo-red-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "Parfum",
-    "volumeOptions": "75ml, 125ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Especiado Absinto",
-    "perfumer": "Ralph Lauren Studio",
-    "year": 2023,
-    "concentration": "Parfum / Extrait",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Polo (Amadeirado Especiado Absinto)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#9C1822",
-    "bottleAccentHex": "#18181A",
-    "bottleMeaning": "Identidade visual da linha Polo com foco em acordes de cítrico e aromático.",
-    "summary": "Laranja sanguínea vibrante, absinto herbal aromático e lavanda rica sobre opoponax quente, cedro e almíscar sedutor.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 86,
-      "primavera": 64,
-      "verao": 34,
-      "outono": 90,
-      "dia": 50,
-      "noite": 92
-    },
-    "accords": [
-      {
-        "name": "cítrico",
-        "pct": 86
-      },
-      {
-        "name": "aromático",
-        "pct": 84
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "lavanda",
-        "pct": 78
-      },
-      {
-        "name": "amadeirado",
-        "pct": 76
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Laranja Sanguínea",
-        "Bergamota",
-        "Pimenta Rosa"
-      ],
-      "coracao": [
-        "Absinto",
-        "Lavanda",
-        "Raiz de Íris"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Cedro",
-        "Opoponax"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Ralph Lauren Polo Red Parfum (75ml, 125ml)",
-        "brand": "Ralph Lauren",
-        "priceRange": "R$ 650 a R$ 840 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Ralph Lauren Polo Red Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Polo de Ralph Lauren."
-      },
-      "similares": [
-        {
-          "name": "Viking",
-          "brand": "Creed",
-          "similarityLabel": "Proposta cítrico e aromático semelhante (77%)",
-          "priceRange": "R$ 2.100 a R$ 2.950 (ref. BR)",
-          "searchQuery": "Creed Viking comprar",
-          "description": "Compartilha notas de Laranja Sanguínea, Bergamota, Pimenta Rosa na proposta amadeirado aromático (EDP (15 a 20%)).",
-          "linkedPerfumeId": "creed-viking"
-        },
-        {
-          "name": "La Nuit de L'Homme Eau de Toilette",
-          "brand": "Yves Saint Laurent",
-          "similarityLabel": "Proposta cítrico e aromático semelhante (76%)",
-          "priceRange": "R$ 590 a R$ 760 (ref. BR)",
-          "searchQuery": "Yves Saint Laurent La Nuit de L'Homme Eau de Toilette comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Cedro na proposta amadeirado especiado sedutor (EDT (8 a 14%)).",
-          "linkedPerfumeId": "ysl-la-nuit-de-lhomme-edt"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Dark",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (90%)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Sacratu Dark comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Cedro na proposta amadeirado aromático azul (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-dark"
-        },
-        {
-          "name": "N015",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
-          "searchQuery": "Nuancielo N015 comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Cedro na proposta amadeirado aromático azul (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-n015"
-        },
-        {
-          "name": "Quasar Brave",
-          "brand": "O Boticário",
-          "similarityLabel": "Alternativa acessível (80% afim)",
-          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
-          "searchQuery": "Quasar Brave O Boticario 100ml comprar",
-          "description": "Compartilha notas de Bergamota, Pimenta Rosa, Lavanda na proposta fougère amadeirado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "quasar-brave"
         }
       ]
     }
@@ -5673,7 +5389,7 @@
       },
       "similares": [
         {
-          "name": "Joop! Homme Eau de Toilette",
+          "name": "Joop! Homme",
           "brand": "Joop!",
           "similarityLabel": "Alta afinidade baunilha e doce (89%)",
           "priceRange": "R$ 199 a R$ 289 (ref. BR)",
@@ -5811,7 +5527,7 @@
           "linkedPerfumeId": "bond-no-9-washington-square"
         },
         {
-          "name": "Spicebomb Infrared Eau de Parfum",
+          "name": "Spicebomb Infrared",
           "brand": "Viktor & Rolf",
           "similarityLabel": "Alta afinidade amadeirado e especiado (90%)",
           "priceRange": "R$ 690 a R$ 890 (ref. BR)",
@@ -5840,7 +5556,7 @@
           "linkedPerfumeId": "par-fun-last-man"
         },
         {
-          "name": "Segredo Eau de Parfum",
+          "name": "Segredo",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -5853,7 +5569,7 @@
   },
   {
     "id": "ralph-lauren-polo-earth-edt",
-    "name": "Polo Earth Eau de Toilette",
+    "name": "Polo Earth",
     "brand": "Ralph Lauren",
     "line": "Polo Earth",
     "imageUrl": "/images/perfumes/ralph-lauren-polo-earth-edt.png",
@@ -6103,7 +5819,7 @@
           "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         },
         {
-          "name": "Essencial Oud Vanilla Feminino Deo Parfum",
+          "name": "Essencial Oud Vanilla Feminino",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 259 a R$ 299 (ref. BR)",
@@ -6239,149 +5955,13 @@
           "linkedPerfumeId": "azza-miss-vallerie"
         },
         {
-          "name": "Luiza Brunet Radiance Desodorante Colônia",
+          "name": "Luiza Brunet Radiance",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 74 a R$ 99 (ref. BR)",
           "searchQuery": "Avon Luiza Brunet Radiance Desodorante Colonia comprar",
           "description": "Compartilha notas de Frésia, Almíscar, Íris na proposta floral adocicado pera íris (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "avon-luiza-brunet-radiance"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ralph-lauren-ralph-de",
-    "name": "Ralph De",
-    "brand": "Ralph Lauren",
-    "line": "Ralph",
-    "imageUrl": "/images/perfumes/ralph-lauren-ralph-de.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Ralph Lauren",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Ralph Lauren alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Ralph Lauren centrada nos acordes amadeirado e cítrico.",
-    "summary": "Ralph De, de Ralph Lauren, apresenta construção amadeirado cítrico voltada ao público feminino. Abre com Osmanthus japonês e Folha de maçã, evolui com Magnólia e Borônia e firma base de Almíscar e Íris branca.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "coco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Osmanthus japonês",
-        "Folha de maçã",
-        "Tangerina italiana"
-      ],
-      "coracao": [
-        "Magnólia",
-        "Borônia",
-        "Frésia amarela"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Íris branca"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Ralph Lauren Ralph De (100ml)",
-        "brand": "Ralph Lauren",
-        "priceRange": "R$ 320 a R$ 400 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Ralph Lauren Ralph De comprar",
-        "note": "Versão oficial EDT de Ralph Lauren comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Harajuku Lovers 'G'",
-          "brand": "Gwen Stefani",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
-          "searchQuery": "Gwen Stefani Harajuku Lovers 'G' comprar",
-          "description": "Compartilha notas de Folha de maçã, Tangerina italiana, Magnólia na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "gwen-stefani-harajuku-lovers-g"
-        },
-        {
-          "name": "Sense Of Humor Perfume Árabe",
-          "brand": "State Of Mind",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 1.400 a R$ 1.800 (ref. BR)",
-          "searchQuery": "State Of Mind Sense Of Humor Perfume Árabe comprar",
-          "description": "Compartilha notas de Tangerina italiana, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "state-of-mind-sense-of-humor-perfume-arabe"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Velvet Cedar",
-          "brand": "Valentino Viegas",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
-          "searchQuery": "Valentino Viegas Velvet Cedar comprar",
-          "description": "Compartilha notas de Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-viegas-velvet-cedar"
-        },
-        {
-          "name": "CXXV (Gabrielle)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Brian Peterson CXXV - Inspiração Olfativa Gabrielle | Chanel - comprar",
-          "description": "Compartilha notas de Tangerina italiana, Almíscar na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
-        },
-        {
-          "name": "Surreal Sky",
-          "brand": "Avon",
-          "similarityLabel": "Alternativa acessível (83% afim)",
-          "priceRange": "R$ 59 a R$ 85 (ref. BR)",
-          "searchQuery": "Avon Surreal Sky 75ml comprar",
-          "description": "Compartilha notas de Tangerina italiana, Almíscar na proposta floral cítrico amadeirado (Deo Colônia (6 a 10%)).",
-          "linkedPerfumeId": "avon-surreal-sky"
         }
       ]
     }
@@ -6521,7 +6101,7 @@
   },
   {
     "id": "rl-ralphs-club-edp",
-    "name": "Ralph's Club Eau de Parfum",
+    "name": "Ralph's Club",
     "brand": "Ralph Lauren",
     "line": "Ralph's Club",
     "imageUrl": "/images/perfumes/rl-ralphs-club-edp.png",
@@ -6640,134 +6220,8 @@
     }
   },
   {
-    "id": "ralph-lauren-ralph-s-club-elixir",
-    "name": "Ralph's Club Elixir",
-    "brand": "Ralph Lauren",
-    "line": "Ralph's Club",
-    "imageUrl": "/images/perfumes/ralph-lauren-ralph-s-club-elixir.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "Parfum",
-    "volumeOptions": "75ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar Couro",
-    "perfumer": "Dominique Ropion",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Alta (2h30)",
-    "bottleColorType": "Frasco cantil preto fumê brilhante com tampa articulada prateada",
-    "bottleGlassStyle": "smoked",
-    "bottleLiquidHex": "#202226",
-    "bottleAccentHex": "#B5BCC2",
-    "bottleMeaning": "Frasco original de Ralph Lauren alinhado à assinatura amadeirado âmbar couro.",
-    "summary": "Máxima sofisticação da linha Ralph's Club: íris amanteigada e lavanda aromática mergulhadas em couro refinado, sálvia e óleo de patchouli.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Inverno",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 86,
-      "primavera": 80,
-      "verao": 50,
-      "outono": 88,
-      "dia": 64,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 94
-      },
-      {
-        "name": "atalcado",
-        "pct": 86
-      },
-      {
-        "name": "aromático",
-        "pct": 84
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Cardamomo",
-        "Toranja",
-        "Mandarina Verde"
-      ],
-      "coracao": [
-        "Íris",
-        "Sálvia",
-        "Lavanda",
-        "Gerânio"
-      ],
-      "fundo": [
-        "Couro",
-        "Bálsamo de Abeto",
-        "Patchouli",
-        "Olíbano"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Ralph Lauren Ralph's Club Elixir (75ml)",
-        "brand": "Ralph Lauren",
-        "priceRange": "R$ 690 a R$ 890 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
-        "searchQuery": "Ralph Lauren Ralph's Club Elixir comprar",
-        "note": "Versão oficial Parfum comercializada regularmente no mercado brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Boss Bottled Triumph Elixir",
-          "brand": "Hugo Boss",
-          "similarityLabel": "Alta afinidade amadeirado e atalcado (97%)",
-          "priceRange": "R$ 590 a R$ 780 (ref. BR)",
-          "searchQuery": "Hugo Boss Boss Bottled Triumph Elixir comprar",
-          "description": "Compartilha notas de Patchouli na proposta âmbar verde amadeirado (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "hugo-boss-boss-bottled-triumph-elixir"
-        },
-        {
-          "name": "L'Homme Intense",
-          "brand": "Prada",
-          "similarityLabel": "Proposta amadeirado e atalcado semelhante (78%)",
-          "priceRange": "R$ 630 a R$ 830 (ref. BR)",
-          "searchQuery": "Prada Prada L'Homme Intense Eau de Parfum comprar",
-          "description": "Compartilha notas de Íris, Couro, Patchouli na proposta oriental amadeirado íris couro (EDP (15 a 20%)).",
-          "linkedPerfumeId": "prada-l-homme-intense"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Rare Carbon",
-          "brand": "Afnan",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
-          "searchQuery": "Afnan Rare Carbon comprar",
-          "description": "Compartilha notas de Couro na proposta couro violeta âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "afnan-rare-carbon"
-        },
-        {
-          "name": "Azza Code",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
-          "searchQuery": "Azza Parfums Azza Code comprar",
-          "description": "Compartilha notas de Íris na proposta aromático amadeirado íris (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-code"
-        }
-      ]
-    }
-  },
-  {
     "id": "rl-ralphs-club-parfum",
-    "name": "Ralph's Club Parfum",
+    "name": "Ralph's Club",
     "brand": "Ralph Lauren",
     "line": "Ralph's Club",
     "imageUrl": "/images/perfumes/rl-ralphs-club-parfum.png",
@@ -6896,6 +6350,132 @@
           "searchQuery": "Água de Cheiro Tenerife comprar",
           "description": "Compartilha notas de Lavanda, Patchouli na proposta amadeirado doce (Deo Colônia (8 a 12%)).",
           "linkedPerfumeId": "agua-de-cheiro-tenerife"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ralph-lauren-ralph-s-club-elixir",
+    "name": "Ralph's Club Elixir",
+    "brand": "Ralph Lauren",
+    "line": "Ralph's Club",
+    "imageUrl": "/images/perfumes/ralph-lauren-ralph-s-club-elixir.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "Parfum",
+    "volumeOptions": "75ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Âmbar Couro",
+    "perfumer": "Dominique Ropion",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Alta (2h30)",
+    "bottleColorType": "Frasco cantil preto fumê brilhante com tampa articulada prateada",
+    "bottleGlassStyle": "smoked",
+    "bottleLiquidHex": "#202226",
+    "bottleAccentHex": "#B5BCC2",
+    "bottleMeaning": "Frasco original de Ralph Lauren alinhado à assinatura amadeirado âmbar couro.",
+    "summary": "Máxima sofisticação da linha Ralph's Club: íris amanteigada e lavanda aromática mergulhadas em couro refinado, sálvia e óleo de patchouli.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Inverno",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 80,
+      "verao": 50,
+      "outono": 88,
+      "dia": 64,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 94
+      },
+      {
+        "name": "atalcado",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo",
+        "Toranja",
+        "Mandarina Verde"
+      ],
+      "coracao": [
+        "Íris",
+        "Sálvia",
+        "Lavanda",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Couro",
+        "Bálsamo de Abeto",
+        "Patchouli",
+        "Olíbano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Ralph's Club Elixir (75ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Ralph Lauren Ralph's Club Elixir comprar",
+        "note": "Versão oficial Parfum comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Boss Bottled Triumph Elixir",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Alta afinidade amadeirado e atalcado (97%)",
+          "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+          "searchQuery": "Hugo Boss Boss Bottled Triumph Elixir comprar",
+          "description": "Compartilha notas de Patchouli na proposta âmbar verde amadeirado (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "hugo-boss-boss-bottled-triumph-elixir"
+        },
+        {
+          "name": "L'Homme Intense",
+          "brand": "Prada",
+          "similarityLabel": "Proposta amadeirado e atalcado semelhante (78%)",
+          "priceRange": "R$ 630 a R$ 830 (ref. BR)",
+          "searchQuery": "Prada Prada L'Homme Intense Eau de Parfum comprar",
+          "description": "Compartilha notas de Íris, Couro, Patchouli na proposta oriental amadeirado íris couro (EDP (15 a 20%)).",
+          "linkedPerfumeId": "prada-l-homme-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Rare Carbon",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
+          "searchQuery": "Afnan Rare Carbon comprar",
+          "description": "Compartilha notas de Couro na proposta couro violeta âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-rare-carbon"
+        },
+        {
+          "name": "Azza Code",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Azza Code comprar",
+          "description": "Compartilha notas de Íris na proposta aromático amadeirado íris (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-code"
         }
       ]
     }
@@ -7037,6 +6617,134 @@
     }
   },
   {
+    "id": "ralph-lauren-romance-edp",
+    "name": "Romance",
+    "brand": "Ralph Lauren",
+    "line": "Romance",
+    "imageUrl": "/images/perfumes/ralph-lauren-romance-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado",
+    "perfumer": "Harry Fremont",
+    "year": 1998,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Romance (Floral Frutado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3D2D8",
+    "bottleAccentHex": "#B66B7A",
+    "bottleMeaning": "Identidade visual da linha Romance com foco em floral branco e fresco.",
+    "summary": "Romance Eau de Parfum de Ralph Lauren traz perfil floral frutado com notas de Rosa, Camomila, Lírio, Almíscar Branco.",
+    "occasions": [
+      "Casamentos",
+      "Dia romântico",
+      "Primavera"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 64,
+      "verao": 70,
+      "outono": 68,
+      "dia": 54,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 34
+      },
+      {
+        "name": "fresco",
+        "pct": 24
+      },
+      {
+        "name": "amadeirado",
+        "pct": 22
+      },
+      {
+        "name": "almiscarado",
+        "pct": 20
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rosa",
+        "Camomila",
+        "Gengibre",
+        "Limão",
+        "Frésia Amarela"
+      ],
+      "coracao": [
+        "Lírio",
+        "Flor de Lótus",
+        "Violeta Branca",
+        "Cravo"
+      ],
+      "fundo": [
+        "Almíscar Branco",
+        "Musgo de Carvalho",
+        "Madeiras Exóticas",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Ralph Lauren Romance Eau de Parfum (50ml, 100ml)",
+        "brand": "Ralph Lauren",
+        "priceRange": "R$ 490 a R$ 650",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Ralph Lauren Romance Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Romance de Ralph Lauren."
+      },
+      "similares": [
+        {
+          "name": "Cuide-se Bem Rosa e Algodão",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade floral branco e fresco (89%)",
+          "priceRange": "R$ 74 a R$ 94 (ref. BR)",
+          "searchQuery": "O Boticario Cuide-se Bem Rosa e Algodao Body Splash comprar",
+          "description": "Compartilha notas de Rosa, Almíscar Branco na proposta floral delicado rosa e algodão (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "cuide-se-bem-rosa-algodao-splash"
+        },
+        {
+          "name": "212 VIP Rosé",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Proposta floral branco e fresco semelhante (85%)",
+          "priceRange": "R$ 580 a R$ 720 (ref. BR)",
+          "searchQuery": "Carolina Herrera 212 VIP Rose 80ml comprar",
+          "description": "Compartilha notas de Rosa, Almíscar Branco na proposta floral frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "212-vip-rose"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Belle Femme",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Belle Femme comprar",
+          "description": "Compartilha notas de Rosa, Almíscar Branco, Patchouli na proposta floral almíscar amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-belle-femme"
+        },
+        {
+          "name": "Elegance",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
+          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
+          "description": "Compartilha notas de Rosa, Almíscar Branco, Patchouli na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-elegance-edp"
+        }
+      ]
+    }
+  },
+  {
     "id": "ralph-lauren-romance-always-yours",
     "name": "Romance Always Yours",
     "brand": "Ralph Lauren",
@@ -7133,7 +6841,7 @@
           "linkedPerfumeId": "byredo-young-rose"
         },
         {
-          "name": "Twilly d' Eau Poivrée Eau de Parfum",
+          "name": "Twilly d' Eau Poivrée",
           "brand": "Hermès",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (83%)",
           "priceRange": "R$ 580 a R$ 940 (ref. BR)",
@@ -7169,134 +6877,6 @@
           "searchQuery": "O Boticario Botica 214 Fiji Paradise Feminino comprar",
           "description": "Compartilha notas de Rosa, Frésia, Patchouli na proposta especiado (EDP (15 a 20%)).",
           "linkedPerfumeId": "boticario-botica-214-fiji-paradise-feminino"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ralph-lauren-romance-edp",
-    "name": "Romance Eau de Parfum",
-    "brand": "Ralph Lauren",
-    "line": "Romance",
-    "imageUrl": "/images/perfumes/ralph-lauren-romance-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado",
-    "perfumer": "Harry Fremont",
-    "year": 1998,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Romance (Floral Frutado)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F3D2D8",
-    "bottleAccentHex": "#B66B7A",
-    "bottleMeaning": "Identidade visual da linha Romance com foco em floral branco e fresco.",
-    "summary": "Romance Eau de Parfum de Ralph Lauren traz perfil floral frutado com notas de Rosa, Camomila, Lírio, Almíscar Branco.",
-    "occasions": [
-      "Casamentos",
-      "Dia romântico",
-      "Primavera"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 64,
-      "verao": 70,
-      "outono": 68,
-      "dia": 54,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 34
-      },
-      {
-        "name": "fresco",
-        "pct": 24
-      },
-      {
-        "name": "amadeirado",
-        "pct": 22
-      },
-      {
-        "name": "almiscarado",
-        "pct": 20
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Rosa",
-        "Camomila",
-        "Gengibre",
-        "Limão",
-        "Frésia Amarela"
-      ],
-      "coracao": [
-        "Lírio",
-        "Flor de Lótus",
-        "Violeta Branca",
-        "Cravo"
-      ],
-      "fundo": [
-        "Almíscar Branco",
-        "Musgo de Carvalho",
-        "Madeiras Exóticas",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Ralph Lauren Romance Eau de Parfum (50ml, 100ml)",
-        "brand": "Ralph Lauren",
-        "priceRange": "R$ 490 a R$ 650",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Ralph Lauren Romance Eau de Parfum comprar",
-        "note": "Versão oficial EDP (15 a 20%) dentro da linha Romance de Ralph Lauren."
-      },
-      "similares": [
-        {
-          "name": "Cuide-se Bem Rosa e Algodão Body Splash",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade floral branco e fresco (89%)",
-          "priceRange": "R$ 74 a R$ 94 (ref. BR)",
-          "searchQuery": "O Boticario Cuide-se Bem Rosa e Algodao Body Splash comprar",
-          "description": "Compartilha notas de Rosa, Almíscar Branco na proposta floral delicado rosa e algodão (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "cuide-se-bem-rosa-algodao-splash"
-        },
-        {
-          "name": "212 VIP Rosé",
-          "brand": "Carolina Herrera",
-          "similarityLabel": "Proposta floral branco e fresco semelhante (85%)",
-          "priceRange": "R$ 580 a R$ 720 (ref. BR)",
-          "searchQuery": "Carolina Herrera 212 VIP Rose 80ml comprar",
-          "description": "Compartilha notas de Rosa, Almíscar Branco na proposta floral frutado amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "212-vip-rose"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Belle Femme",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (87%)",
-          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Belle Femme comprar",
-          "description": "Compartilha notas de Rosa, Almíscar Branco, Patchouli na proposta floral almíscar amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-belle-femme"
-        },
-        {
-          "name": "Elegance Eau de Parfum",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
-          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
-          "description": "Compartilha notas de Rosa, Almíscar Branco, Patchouli na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-elegance-edp"
         }
       ]
     }
@@ -7534,7 +7114,7 @@
           "linkedPerfumeId": "wepink-fatal-black-for-her"
         },
         {
-          "name": "My Way Nectar Eau de Parfum",
+          "name": "My Way Nectar",
           "brand": "Giorgio Armani",
           "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
           "priceRange": "R$ 660 a R$ 850 (ref. BR)",
@@ -7545,7 +7125,7 @@
       ],
       "inspirados": [
         {
-          "name": "Mayar Eau de Parfum",
+          "name": "Mayar",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 179 a R$ 239 (ref. BR)",
@@ -7563,7 +7143,7 @@
           "linkedPerfumeId": "nuancielo-aurora"
         },
         {
-          "name": "Encanto Irresistível & Poderosa Body Splash",
+          "name": "Encanto Irresistível & Poderosa",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (87% afim)",
           "priceRange": "R$ 49 a R$ 65 (ref. BR)",
@@ -7682,7 +7262,7 @@
       ],
       "inspirados": [
         {
-          "name": "Regnum Opus Eau de Parfum",
+          "name": "Regnum Opus",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (92%)",
           "priceRange": "R$ 155 a R$ 189 (ref. BR)",

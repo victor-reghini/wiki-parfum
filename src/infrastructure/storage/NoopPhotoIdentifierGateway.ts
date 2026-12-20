@@ -12,4 +12,8 @@ export class NoopPhotoIdentifierGateway implements IPhotoIdentifierGateway {
       'A identificação por foto requer o Firebase conectado e a Cloud Function publicada.',
     );
   }
+
+  async resendVerificationEmail(): Promise<void> {
+    throw new Error('A confirmação de e-mail requer o Firebase conectado.');
+  }
 }

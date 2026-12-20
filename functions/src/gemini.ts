@@ -40,13 +40,14 @@ export interface GeminiJsonRequest {
 export async function callGeminiJson(request: GeminiJsonRequest): Promise<GeminiJsonResult> {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
     request.model,
-  )}:generateContent?key=${encodeURIComponent(request.apiKey)}`;
+  )}:generateContent`;
 
   let response: Response;
   try {
     response = await fetch(endpoint, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      // A chave vai no cabeçalho (não na URL) para não aparecer em logs de requisição.
+      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': request.apiKey },
       signal: AbortSignal.timeout(request.timeoutMs),
       body: JSON.stringify({
         systemInstruction: {

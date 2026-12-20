@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent } from 'react';
 import { createPortal } from 'react-dom';
 import type { Perfume } from '../../../domain/entities/Perfume';
-import type {
-  IdentifyBottleResponse,
-  IPhotoIdentifierGateway,
+import {
+  EmailNotVerifiedError,
+  type IdentifyBottleResponse,
+  type IPhotoIdentifierGateway,
 } from '../../../domain/repositories/PhotoIdentifierGateway';
 import { matchBottleAnalysisToCatalog } from '../../../domain/services/bottlePhotoMatcher';
 import { compressBottlePhoto } from '../../../infrastructure/media/compressBottlePhoto';
@@ -61,6 +62,9 @@ export function PhotoIdentifierModal({
   const [previewFailed, setPreviewFailed] = useState(false);
   const [result, setResult] = useState<IdentifyBottleResponse | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [needsEmailVerification, setNeedsEmailVerification] = useState(false);
+  const [verificationNotice, setVerificationNotice] = useState<string | null>(null);
+  const [isResendingVerification, setIsResendingVerification] = useState(false);
   const [catalogSnapshot, setCatalogSnapshot] = useState<readonly Perfume[]>(perfumes);
 
   const cameraInputRef = useRef<HTMLInputElement>(null);
@@ -120,6 +124,8 @@ export function PhotoIdentifierModal({
     if (!file) return;
     setPhase('analyzing');
     setErrorMessage(null);
+    setNeedsEmailVerification(false);
+    setVerificationNotice(null);
     setResult(null);
 
     try {
@@ -143,12 +149,29 @@ export function PhotoIdentifierModal({
       setResult(response);
       setPhase('result');
     } catch (error) {
+      setNeedsEmailVerification(error instanceof EmailNotVerifiedError);
       setErrorMessage(
         error instanceof Error
           ? error.message
           : 'Não foi possível analisar esta imagem. Tente novamente.',
       );
       setPhase('error');
+    }
+  }
+
+  async function handleResendVerification() {
+    setIsResendingVerification(true);
+    try {
+      await gateway.resendVerificationEmail();
+      setVerificationNotice(
+        'Enviamos um link de confirmação para o seu e-mail. Depois de confirmar, tente a foto de novo.',
+      );
+    } catch (error) {
+      setVerificationNotice(
+        error instanceof Error ? error.message : 'Não foi possível enviar o e-mail agora.',
+      );
+    } finally {
+      setIsResendingVerification(false);
     }
   }
 
@@ -165,6 +188,8 @@ export function PhotoIdentifierModal({
     setPreviewFailed(false);
     setResult(null);
     setErrorMessage(null);
+    setNeedsEmailVerification(false);
+    setVerificationNotice(null);
   }
 
   const confidenceMeta = result ? CONFIDENCE_BADGE[result.analysis.confidence] : null;
@@ -371,8 +396,23 @@ export function PhotoIdentifierModal({
                 Não foi possível concluir a identificação
               </p>
               <p className="text-xs text-[#8C3B32]/90 leading-relaxed">{errorMessage}</p>
+              {verificationNotice ? (
+                <p className="text-xs text-charcoal/80 leading-relaxed" role="status">
+                  {verificationNotice}
+                </p>
+              ) : null}
             </div>
             <div className="flex flex-wrap items-center justify-center gap-2">
+              {needsEmailVerification ? (
+                <button
+                  type="button"
+                  onClick={() => void handleResendVerification()}
+                  disabled={isResendingVerification}
+                  className="min-h-[44px] px-4 py-2 rounded-xl bg-sage hover:bg-sage-dark disabled:opacity-60 text-white text-xs font-semibold transition"
+                >
+                  {isResendingVerification ? 'Enviando…' : 'Reenviar e-mail de confirmação'}
+                </button>
+              ) : null}
               <button
                 type="button"
                 onClick={resetToIdle}

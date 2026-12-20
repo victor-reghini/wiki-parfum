@@ -227,7 +227,7 @@
           "linkedPerfumeId": "hinode-empire-absolut"
         },
         {
-          "name": "Sauvage Eau de Toilette",
+          "name": "Sauvage",
           "brand": "Dior",
           "similarityLabel": "Alta afinidade especiado e cítrico (94%)",
           "priceRange": "R$ 680 a R$ 820 (ref. BR)",
@@ -357,7 +357,7 @@
       ],
       "inspirados": [
         {
-          "name": "Cebolinha Desodorante Colônia",
+          "name": "Cebolinha",
           "brand": "Jequiti",
           "similarityLabel": "Colônia fresca de entrada",
           "priceRange": "R$ 24 a R$ 55 (ref. BR)",
@@ -587,7 +587,7 @@
       },
       "similares": [
         {
-          "name": "Bleu de Chanel Eau de Parfum",
+          "name": "Bleu de Chanel",
           "brand": "Chanel",
           "similarityLabel": "Proposta cítrico e especiado semelhante (76%)",
           "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
@@ -1569,7 +1569,7 @@
           "linkedPerfumeId": "avon-300-kmh-electric"
         },
         {
-          "name": "Bleu de Chanel Eau de Parfum",
+          "name": "Bleu de Chanel",
           "brand": "Chanel",
           "similarityLabel": "Resina de elemi/incenso com cedro limpo",
           "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
@@ -1694,7 +1694,7 @@
           "linkedPerfumeId": "creed-viking-cologne"
         },
         {
-          "name": "Bleu de Chanel Eau de Toilette",
+          "name": "Bleu de Chanel",
           "brand": "Chanel",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
           "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
@@ -2271,7 +2271,7 @@
       },
       "similares": [
         {
-          "name": "My Way Nectar Eau de Parfum",
+          "name": "My Way Nectar",
           "brand": "Giorgio Armani",
           "similarityLabel": "Alta afinidade floral branco e frutado (96%)",
           "priceRange": "R$ 660 a R$ 850 (ref. BR)",
@@ -2298,6 +2298,125 @@
           "searchQuery": "Avon Aquavibe Jabuticaba comprar",
           "description": "Compartilha notas de Flor de Laranjeira, Musk, Baunilha na proposta frutal floral (Body Splash (2 a 5%)).",
           "linkedPerfumeId": "avon-aquavibe-jabuticaba"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avon-aquavibe-baby-smell",
+    "name": "Aquavibe Baby Smell",
+    "brand": "Avon",
+    "line": "Aquavibe",
+    "imageUrl": "/images/perfumes/avon-aquavibe-baby-smell.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Adocicado",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Body Splash / Bruma Perfumada",
+    "concentrationShort": "Body Splash (2 a 5%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Aquavibe (Floral Adocicado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#DA6799",
+    "bottleAccentHex": "#CB5785",
+    "bottleMeaning": "Identidade visual da linha Aquavibe com foco em floral branco e aromático.",
+    "summary": "Aquavibe Baby Smell de Avon traz perfil floral adocicado com notas de Lavandina Fresca, Alecrim, Gerânio do Egito, Musk.",
+    "occasions": [
+      "Pós-banho",
+      "Dia a dia",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 36
+      },
+      {
+        "name": "aromático",
+        "pct": 21
+      },
+      {
+        "name": "doce",
+        "pct": 19
+      },
+      {
+        "name": "fresco",
+        "pct": 12
+      },
+      {
+        "name": "almiscarado",
+        "pct": 12
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavandina Fresca",
+        "Alecrim",
+        "Eucalipto"
+      ],
+      "coracao": [
+        "Gerânio do Egito",
+        "Rosa",
+        "Frésia"
+      ],
+      "fundo": [
+        "Musk",
+        "Baunilha",
+        "Notas Pulverulentas",
+        "Madeira de Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Aquavibe Baby Smell (200ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 75 a R$ 140 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Aquavibe Baby Smell comprar",
+        "note": "Versão oficial Body Splash (2 a 5%) dentro da linha Aquavibe de Avon."
+      },
+      "similares": [
+        {
+          "name": "Refresca Calma",
+          "brand": "Jequiti",
+          "similarityLabel": "Proposta floral branco e aromático semelhante (77%)",
+          "priceRange": "R$ 30 a R$ 50 (ref. BR)",
+          "searchQuery": "Jequiti Refresca Calma comprar",
+          "description": "Compartilha notas de Rosa, Musk na proposta floral branco lavanda (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "jequiti-refresca-calma-splash"
+        },
+        {
+          "name": "J'Adore Voile de Parfum",
+          "brand": "Dior",
+          "similarityLabel": "Proposta floral branco e aromático semelhante (74%)",
+          "priceRange": "R$ 570 a R$ 750 (ref. BR)",
+          "searchQuery": "Dior J'Adore Voile de comprar",
+          "description": "Compartilha notas de Rosa, Musk na proposta floral branco aromático (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "dior-j-adore-voile-de"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aquavibe Alfazema",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (77% afim)",
+          "priceRange": "R$ 15 a R$ 35 (ref. BR)",
+          "searchQuery": "Avon Aquavibe Alfazema comprar",
+          "description": "Compartilha notas de Eucalipto, Rosa, Musk na proposta aromático floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-aquavibe-alfazema"
         }
       ]
     }
@@ -2753,7 +2872,7 @@
       ],
       "inspirados": [
         {
-          "name": "Cascão Desodorante Colônia",
+          "name": "Cascão",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (70% afim)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -2851,7 +2970,7 @@
       },
       "similares": [
         {
-          "name": "Terrapeutics Lavanda Colônia",
+          "name": "Terrapeutics Lavanda",
           "brand": "Granado",
           "similarityLabel": "Proposta aromático e lavanda semelhante (78%)",
           "priceRange": "R$ 104 a R$ 125 (ref. BR)",
@@ -3106,7 +3225,7 @@
           "linkedPerfumeId": "wepink-the-sunny"
         },
         {
-          "name": "Biografia Clássico Feminino Desodorante Colônia",
+          "name": "Biografia Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade fresco e floral branco (94%)",
           "priceRange": "R$ 155 a R$ 180 (ref. BR)",
@@ -3592,6 +3711,113 @@
           "searchQuery": "Avon Aquavibe Ameixa comprar",
           "description": "Compartilha notas de Flor de Laranjeira, Violeta, Baunilha na proposta frutal floral (Body Splash (2 a 5%)).",
           "linkedPerfumeId": "avon-aquavibe-ameixa"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avon-ariel",
+    "name": "Ariel",
+    "brand": "Avon",
+    "line": "Ariel",
+    "imageUrl": "/images/perfumes/avon-ariel.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Frutal",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Ariel (Floral Frutal)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#6C7291",
+    "bottleAccentHex": "#B13B49",
+    "bottleMeaning": "Identidade visual da linha Ariel com foco em frutado e floral branco.",
+    "summary": "Ariel de Avon é uma fragrância de família floral frutal. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 50
+      },
+      {
+        "name": "floral branco",
+        "pct": 50
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde frutal"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Ariel (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Ariel comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Ariel de Avon."
+      },
+      "similares": [
+        {
+          "name": "Vingadores",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
+          "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+          "searchQuery": "Avon Vingadores comprar",
+          "description": "Compartilha notas de Acorde frutal, Acorde floral, Musk na proposta floral frutal (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-vingadores"
+        },
+        {
+          "name": "Catavento Naturé",
+          "brand": "Natura",
+          "similarityLabel": "Proposta frutado e floral branco semelhante (76%)",
+          "priceRange": "R$ 95 a R$ 170 (ref. BR)",
+          "searchQuery": "Natura Catavento Nature comprar",
+          "description": "Compartilha notas de Acorde frutal, Musk na proposta frutal floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-catavento-nature"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Branca De Neve",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+          "searchQuery": "Avon Branca De Neve comprar",
+          "description": "Compartilha notas de Acorde frutal, Acorde floral, Musk na proposta floral frutal (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-branca-de-neve"
+        }
+      ],
+      "purchaseLinks": [
+        {
+          "url": "https://www.avon.com.br/p/colonia-ariel-150-ml/AVNBRA-199916",
+          "label": "Loja oficial Avon",
+          "type": "official_store"
         }
       ]
     }
@@ -4188,7 +4414,7 @@
           "linkedPerfumeId": "avon-black-essential-dark"
         },
         {
-          "name": "Masculina Uzon Original,",
+          "name": "Uzon Original",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 108 a R$ 138 (ref. BR)",
@@ -4418,7 +4644,7 @@
           "linkedPerfumeId": "avon-attraction-desire-ele"
         },
         {
-          "name": "Sauvage Eau de Toilette",
+          "name": "Sauvage",
           "brand": "Dior",
           "similarityLabel": "Fresco apimentado com fundo amadeirado versátil",
           "priceRange": "R$ 680 a R$ 820 (ref. BR)",
@@ -4445,6 +4671,102 @@
           "searchQuery": "Avon 300 Km h Nitro comprar",
           "description": "Mais leve para o dia sob temperaturas altas.",
           "linkedPerfumeId": "avon-300-kmh-nitro"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avon-avengers",
+    "name": "Avengers",
+    "brand": "Avon",
+    "line": "Avengers",
+    "imageUrl": "/images/perfumes/avon-avengers.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Aromático",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Avengers (Aromático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#352333",
+    "bottleAccentHex": "#130E1A",
+    "bottleMeaning": "Identidade visual da linha Avengers com foco em aromático.",
+    "summary": "Avengers de Avon é uma fragrância de família aromático. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 100
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Ervas aromáticas"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Avengers (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 10 a R$ 30 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Avengers comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Avengers de Avon."
+      },
+      "similares": [
+        {
+          "name": "Urbano",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade aromático (97%)",
+          "priceRange": "R$ 170 a R$ 300 (ref. BR)",
+          "searchQuery": "Natura Urbano comprar",
+          "description": "Compartilha notas de Acorde fresco, Ervas aromáticas, Musk na proposta aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-urbano"
+        },
+        {
+          "name": "Boti Baby Lua",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade aromático (90%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "O Boticario Boti Baby Lua comprar",
+          "description": "Compartilha notas de Acorde fresco na proposta aromático atalcado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-boti-baby-lua"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aquavibe Alfazema",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (70% afim)",
+          "priceRange": "R$ 15 a R$ 35 (ref. BR)",
+          "searchQuery": "Avon Aquavibe Alfazema comprar",
+          "description": "Compartilha notas de Musk na proposta aromático floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-aquavibe-alfazema"
         }
       ]
     }
@@ -4629,7 +4951,7 @@
       },
       "similares": [
         {
-          "name": "Royalmadeira Absoluto Desodorante Colônia",
+          "name": "Royalmadeira Absoluto",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
           "priceRange": "R$ 109 a R$ 139 (ref. BR)",
@@ -4973,7 +5295,7 @@
       },
       "similares": [
         {
-          "name": "Natura Homem Neo Deo Parfum",
+          "name": "Natura Homem Neo",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade amadeirado e especiado (94%)",
           "priceRange": "R$ 189 a R$ 229 (ref. BR)",
@@ -5093,7 +5415,7 @@
       },
       "similares": [
         {
-          "name": "Segno Eau de Parfum",
+          "name": "Segno",
           "brand": "Avon",
           "similarityLabel": "Opção amadeirada executiva mais seca da Avon",
           "priceRange": "R$ 135 a R$ 169 (ref. BR)",
@@ -5331,7 +5653,7 @@
           "linkedPerfumeId": "the-blend-bourbon"
         },
         {
-          "name": "Khamrah Eau de Parfum",
+          "name": "Khamrah",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Canela licorosa de inverno",
           "priceRange": "R$ 240 a R$ 330 (ref. BR)",
@@ -5477,8 +5799,215 @@
     }
   },
   {
+    "id": "avon-branca-de-neve",
+    "name": "Branca De Neve",
+    "brand": "Avon",
+    "line": "Branca",
+    "imageUrl": "/images/perfumes/avon-branca-de-neve.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Frutal",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Branca (Floral Frutal)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#D03544",
+    "bottleAccentHex": "#C2162E",
+    "bottleMeaning": "Identidade visual da linha Branca com foco em frutado e floral branco.",
+    "summary": "Branca De Neve de Avon é uma fragrância de família floral frutal. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 50
+      },
+      {
+        "name": "floral branco",
+        "pct": 50
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde frutal"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Branca De Neve (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Branca De Neve comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Branca de Avon."
+      },
+      "similares": [
+        {
+          "name": "Vingadores",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
+          "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+          "searchQuery": "Avon Vingadores comprar",
+          "description": "Compartilha notas de Acorde frutal, Acorde floral, Musk na proposta floral frutal (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-vingadores"
+        },
+        {
+          "name": "Catavento Naturé",
+          "brand": "Natura",
+          "similarityLabel": "Proposta frutado e floral branco semelhante (76%)",
+          "priceRange": "R$ 95 a R$ 170 (ref. BR)",
+          "searchQuery": "Natura Catavento Nature comprar",
+          "description": "Compartilha notas de Acorde frutal, Musk na proposta frutal floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-catavento-nature"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ariel",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+          "searchQuery": "Avon Ariel comprar",
+          "description": "Compartilha notas de Acorde frutal, Acorde floral, Musk na proposta floral frutal (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-ariel"
+        }
+      ],
+      "purchaseLinks": [
+        {
+          "url": "https://www.avon.com.br/p/colonia-branca-de-neve-150-ml/AVNBRA-199918",
+          "label": "Loja oficial Avon",
+          "type": "official_store"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avon-carros",
+    "name": "Carros",
+    "brand": "Avon",
+    "line": "Carros",
+    "imageUrl": "/images/perfumes/avon-carros.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Almiscarado",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Carros (Amadeirado Almiscarado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F22018",
+    "bottleAccentHex": "#400B13",
+    "bottleMeaning": "Identidade visual da linha Carros com foco em amadeirado e almiscarado.",
+    "summary": "Carros de Avon traz perfil amadeirado almiscarado com notas de Acorde fresco, Madeiras, Musk.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 52
+      },
+      {
+        "name": "almiscarado",
+        "pct": 48
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Madeiras"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Carros (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Carros comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Carros de Avon."
+      },
+      "similares": [
+        {
+          "name": "L'Eau Papier",
+          "brand": "Diptyque",
+          "similarityLabel": "Proposta amadeirado e almiscarado semelhante (73%)",
+          "priceRange": "R$ 1.390 a R$ 1.890 (ref. BR)",
+          "searchQuery": "Diptyque L'Eau Papier comprar",
+          "description": "Compartilha notas de Madeiras, Musk na proposta almiscarado amadeirado arroz gergelim (EDT (8 a 15%)).",
+          "linkedPerfumeId": "diptyque-leau-papier"
+        },
+        {
+          "name": "So Iris Intense",
+          "brand": "Montale",
+          "similarityLabel": "Proposta amadeirado e almiscarado semelhante (85%)",
+          "priceRange": "R$ 1.690 a R$ 2.110 (ref. BR)",
+          "searchQuery": "Montale So Iris Intense comprar",
+          "description": "Compartilha notas de Musk na proposta amadeirado almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montale-so-iris-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Musk+ Instinct",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (89% afim)",
+          "priceRange": "R$ 25 a R$ 50 (ref. BR)",
+          "searchQuery": "Avon Musk+ Instinct comprar",
+          "description": "Compartilha notas de Musk na proposta ervas amadeirado (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-musk-instinct"
+        }
+      ]
+    }
+  },
+  {
     "id": "avon-encanto-irresistivel-splash",
-    "name": "Encanto Irresistível & Poderosa Body Splash",
+    "name": "Encanto Irresistível & Poderosa",
     "brand": "Avon",
     "line": "Encanto",
     "isPartialSheet": true,
@@ -5572,7 +6101,7 @@
       ],
       "inspirados": [
         {
-          "name": "Giovanna Baby Peach Body Splash",
+          "name": "Giovanna Baby Peach",
           "brand": "Giovanna Baby",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 35 a R$ 55 (ref. BR)",
@@ -5585,7 +6114,7 @@
   },
   {
     "id": "avon-exclusive-versao-de-bolsa",
-    "name": "Exclusive - - Versão de Bolsa",
+    "name": "Exclusive - Versão de Bolsa",
     "brand": "Avon",
     "line": "Exclusive",
     "imageUrl": "/images/perfumes/avon-exclusive-versao-de-bolsa.png",
@@ -6250,7 +6779,7 @@
           "linkedPerfumeId": "boticario-l-eau-de-lily-blanche"
         },
         {
-          "name": "Paradis Rouge 128 Eau de Parfum",
+          "name": "Paradis Rouge 128",
           "brand": "O.U.i Paris",
           "similarityLabel": "Alta afinidade floral branco e amadeirado (89%)",
           "priceRange": "R$ 290 a R$ 350 (ref. BR)",
@@ -6388,7 +6917,7 @@
       ],
       "inspirados": [
         {
-          "name": "Giovanna Baby Peach Body Splash",
+          "name": "Giovanna Baby Peach",
           "brand": "Giovanna Baby",
           "similarityLabel": "Alternativa acessível (78% afim)",
           "priceRange": "R$ 35 a R$ 55 (ref. BR)",
@@ -6492,7 +7021,7 @@
           "linkedPerfumeId": "make-me-fever-rose"
         },
         {
-          "name": "Valaya Eau de Parfum",
+          "name": "Valaya",
           "brand": "Parfums de Marly",
           "similarityLabel": "Proposta floral branco e almiscarado semelhante (83%)",
           "priceRange": "R$ 2.090 a R$ 2.650 (ref. BR)",
@@ -6503,7 +7032,7 @@
       ],
       "inspirados": [
         {
-          "name": "Giovanna Baby Peach Body Splash",
+          "name": "Giovanna Baby Peach",
           "brand": "Giovanna Baby",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 35 a R$ 55 (ref. BR)",
@@ -6603,7 +7132,7 @@
           "linkedPerfumeId": "hermes-charming-twilly-d-hermes"
         },
         {
-          "name": "Terrapeutics Bergamota & Flor de Laranjeira Colônia",
+          "name": "Terrapeutics Bergamota & Flor de Laranjeira",
           "brand": "Granado",
           "similarityLabel": "Proposta floral branco e cítrico semelhante (79%)",
           "priceRange": "R$ 104 a R$ 125 (ref. BR)",
@@ -6614,7 +7143,7 @@
       ],
       "inspirados": [
         {
-          "name": "Águas Laranjeira em Flor Desodorante Colônia",
+          "name": "Águas Laranjeira em Flor",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 85 a R$ 105 (ref. BR)",
@@ -6735,7 +7264,7 @@
       ],
       "inspirados": [
         {
-          "name": "Instance Baunilha Body Splash",
+          "name": "Instance Baunilha",
           "brand": "Eudora",
           "similarityLabel": "Alternativa acessível (70% afim)",
           "priceRange": "R$ 54 a R$ 69 (ref. BR)",
@@ -6836,7 +7365,7 @@
       },
       "similares": [
         {
-          "name": "Chance Eau Tendre EDP",
+          "name": "Chance Eau Tendre",
           "brand": "Chanel",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
           "priceRange": "R$ 940 a R$ 1.240 (ref. BR)",
@@ -6856,7 +7385,7 @@
       ],
       "inspirados": [
         {
-          "name": "Luiza Brunet Radiance Desodorante Colônia",
+          "name": "Luiza Brunet Radiance",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (91% afim)",
           "priceRange": "R$ 74 a R$ 99 (ref. BR)",
@@ -6977,7 +7506,7 @@
       ],
       "inspirados": [
         {
-          "name": "La Victorie Eau de Parfum",
+          "name": "La Victorie",
           "brand": "Eudora",
           "similarityLabel": "Baunilha floral elegante para noites",
           "priceRange": "R$ 219 a R$ 255 (ref. BR)",
@@ -6990,7 +7519,7 @@
   },
   {
     "id": "avon-far-away-beyond-the-moon",
-    "name": "Far Away Beyond The Moon Parfum",
+    "name": "Far Away Beyond The Moon",
     "brand": "Avon",
     "line": "Far Away",
     "imageUrl": "/images/perfumes/avon-far-away-beyond-the-moon.png",
@@ -7080,7 +7609,7 @@
           "linkedPerfumeId": "hinode-grace-midnight"
         },
         {
-          "name": "Fakhar Rose Eau de Parfum",
+          "name": "Fakhar Rose",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade floral branco e doce (92%)",
           "priceRange": "R$ 220 a R$ 290 (ref. BR)",
@@ -7328,7 +7857,7 @@
           "linkedPerfumeId": "eudora-diva-absoluta"
         },
         {
-          "name": "Euphoria Eau de Parfum",
+          "name": "Euphoria",
           "brand": "Calvin Klein",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (79%)",
           "priceRange": "R$ 420 a R$ 580 (ref. BR)",
@@ -7460,7 +7989,7 @@
       ],
       "inspirados": [
         {
-          "name": "Magali Desodorante Colônia",
+          "name": "Magali",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (78% afim)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -7582,7 +8111,7 @@
       ],
       "inspirados": [
         {
-          "name": "Tododia Framboesa e Pimenta Rosa Body Splash",
+          "name": "Tododia Framboesa e Pimenta Rosa",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (76% afim)",
           "priceRange": "R$ 69 a R$ 84 (ref. BR)",
@@ -8051,7 +8580,7 @@
       },
       "similares": [
         {
-          "name": "Essencial Clássico Feminino Deo Parfum",
+          "name": "Essencial Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade amadeirado e floral branco (94%)",
           "priceRange": "R$ 239 a R$ 279 (ref. BR)",
@@ -8175,7 +8704,7 @@
           "linkedPerfumeId": "mugler-alien-goddess-supra-florale"
         },
         {
-          "name": "Coco Parfum",
+          "name": "Coco",
           "brand": "Chanel",
           "similarityLabel": "Proposta âmbar e atalcado semelhante (83%)",
           "priceRange": "R$ 740 a R$ 1.250 (ref. BR)",
@@ -8563,7 +9092,7 @@
   },
   {
     "id": "avon-far-away-shine",
-    "name": "Far Away Shine Eau de Parfum",
+    "name": "Far Away Shine",
     "brand": "Avon",
     "line": "Far Away",
     "imageUrl": "/images/perfumes/avon-far-away-shine.png",
@@ -8646,7 +9175,7 @@
       },
       "similares": [
         {
-          "name": "Tododia Framboesa e Pimenta Rosa Body Splash",
+          "name": "Tododia Framboesa e Pimenta Rosa",
           "brand": "Natura",
           "similarityLabel": "Proposta doce e frutado semelhante (86%)",
           "priceRange": "R$ 69 a R$ 84 (ref. BR)",
@@ -8666,7 +9195,7 @@
       ],
       "inspirados": [
         {
-          "name": "Giovanna Baby Peach Body Splash",
+          "name": "Giovanna Baby Peach",
           "brand": "Giovanna Baby",
           "similarityLabel": "Alternativa acessível (78% afim)",
           "priceRange": "R$ 35 a R$ 55 (ref. BR)",
@@ -8918,6 +9447,106 @@
           "searchQuery": "Avon Far Away Beyond comprar",
           "description": "Foca em baunilha defumada e pera com menor frutado de ameixa.",
           "linkedPerfumeId": "far-away-beyond"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avon-frozen",
+    "name": "Frozen",
+    "brand": "Avon",
+    "line": "Frozen",
+    "imageUrl": "/images/perfumes/avon-frozen.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Adocicado",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Frozen (Floral Adocicado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#2271B3",
+    "bottleAccentHex": "#333377",
+    "bottleMeaning": "Identidade visual da linha Frozen com foco em floral branco e doce.",
+    "summary": "Frozen de Avon é uma fragrância de família floral adocicado. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 50
+      },
+      {
+        "name": "doce",
+        "pct": 50
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Acorde gourmand"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Frozen (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 10 a R$ 30 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Frozen comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Frozen de Avon."
+      },
+      "similares": [
+        {
+          "name": "Stitch",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade floral branco e doce (97%)",
+          "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+          "searchQuery": "Avon Stitch comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Acorde gourmand na proposta floral adocicado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-stitch"
+        },
+        {
+          "name": "Kriska Flores",
+          "brand": "Natura",
+          "similarityLabel": "Proposta floral branco e doce semelhante (81%)",
+          "priceRange": "R$ 65 a R$ 120 (ref. BR)",
+          "searchQuery": "Natura Kriska Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Acorde gourmand na proposta adocicado frutal (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-kriska-flores-body-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aquavibe Ameixa",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (70% afim)",
+          "priceRange": "R$ 5 a R$ 20 (ref. BR)",
+          "searchQuery": "Avon Aquavibe Ameixa comprar",
+          "description": "Segue a mesma proposta frutal floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-aquavibe-ameixa"
         }
       ]
     }
@@ -10215,7 +10844,7 @@
           "linkedPerfumeId": "thera-antiokia"
         },
         {
-          "name": "Vitória-Régia Flor da Noite Desodorante Colônia",
+          "name": "Vitória-Régia Flor da Noite",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (91% afim)",
           "priceRange": "R$ 155 a R$ 190 (ref. BR)",
@@ -10462,7 +11091,7 @@
   },
   {
     "id": "avon-luiza-brunet-poderosa",
-    "name": "Luiza Brunet Poderosa Deo Parfum",
+    "name": "Luiza Brunet Poderosa",
     "brand": "Avon",
     "line": "Luiza Brunet",
     "imageUrl": "/images/perfumes/avon-luiza-brunet-poderosa.png",
@@ -10578,7 +11207,7 @@
   },
   {
     "id": "avon-luiza-brunet-radiance",
-    "name": "Luiza Brunet Radiance Desodorante Colônia",
+    "name": "Luiza Brunet Radiance",
     "brand": "Avon",
     "line": "Luiza Brunet",
     "imageUrl": "/images/perfumes/avon-luiza-brunet-radiance.png",
@@ -10792,7 +11421,7 @@
       },
       "similares": [
         {
-          "name": "N°5 Eau de Parfum",
+          "name": "N°5",
           "brand": "Chanel",
           "similarityLabel": "Clássico floral atalcado de jasmim e sândalo",
           "priceRange": "R$ 990 a R$ 1.290 (ref. BR)",
@@ -10828,6 +11457,321 @@
           "searchQuery": "Avon Pur Blanca Noite comprar",
           "description": "Leitura mais moderna com cassis, ameixa e íris.",
           "linkedPerfumeId": "avon-pur-blanca-noite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avon-mickey",
+    "name": "Mickey",
+    "brand": "Avon",
+    "line": "Mickey",
+    "imageUrl": "/images/perfumes/avon-mickey.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Herbal Verde",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Mickey (Herbal Verde)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#AD7758",
+    "bottleAccentHex": "#282220",
+    "bottleMeaning": "Identidade visual da linha Mickey com foco em aromático e fresco.",
+    "summary": "Mickey de Avon é uma fragrância de família herbal verde. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 50
+      },
+      {
+        "name": "fresco",
+        "pct": 50
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Ervas aromáticas"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Mickey (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Mickey comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Mickey de Avon."
+      },
+      "similares": [
+        {
+          "name": "Capim-Limão",
+          "brand": "L'Occitane au Brésil",
+          "similarityLabel": "Proposta aromático e fresco semelhante (74%)",
+          "priceRange": "R$ 139 a R$ 189 (ref. BR)",
+          "searchQuery": "Loccitane au Bresil Capim Limao Colonia 100ml",
+          "description": "Compartilha notas de Ervas aromáticas, Musk na proposta cítrico verde aromático (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "loccitane-capim-limao"
+        },
+        {
+          "name": "Terrapeutics Menta e Alecrim",
+          "brand": "Granado",
+          "similarityLabel": "Proposta aromático e fresco semelhante (79%)",
+          "priceRange": "R$ 95 a R$ 118 (ref. BR)",
+          "searchQuery": "Granado Terrapeutics Menta e Alecrim Colonia 230ml",
+          "description": "Compartilha notas de Musk na proposta aromático herbal verde (Colônia (5 a 8%)).",
+          "linkedPerfumeId": "granado-menta-alecrim"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Avengers",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (71% afim)",
+          "priceRange": "R$ 10 a R$ 30 (ref. BR)",
+          "searchQuery": "Avon Avengers comprar",
+          "description": "Compartilha notas de Acorde fresco, Ervas aromáticas, Musk na proposta aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-avengers"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avon-minnie",
+    "name": "Minnie",
+    "brand": "Avon",
+    "line": "Minnie",
+    "imageUrl": "/images/perfumes/avon-minnie.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Amadeirado Lavanda",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Minnie (Amadeirado Lavanda)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C35A59",
+    "bottleAccentHex": "#723538",
+    "bottleMeaning": "Identidade visual da linha Minnie com foco em amadeirado e lavanda.",
+    "summary": "Minnie de Avon traz perfil amadeirado lavanda com notas de Maçã, Lavanda, Sândalo.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 33
+      },
+      {
+        "name": "lavanda",
+        "pct": 29
+      },
+      {
+        "name": "frutado",
+        "pct": 24
+      },
+      {
+        "name": "aromático",
+        "pct": 14
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã"
+      ],
+      "coracao": [
+        "Lavanda"
+      ],
+      "fundo": [
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Minnie (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Minnie comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Minnie de Avon."
+      },
+      "similares": [
+        {
+          "name": "Inebriante",
+          "brand": "Hinode",
+          "similarityLabel": "Proposta amadeirado e lavanda semelhante (84%)",
+          "priceRange": "R$ 220 a R$ 289 (ref. BR)",
+          "searchQuery": "Hinode Inebriante Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Maçã, Lavanda, Sândalo na proposta amadeirado elegante couro (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hinode-inebriante"
+        },
+        {
+          "name": "Humor Me Beija",
+          "brand": "Natura",
+          "similarityLabel": "Proposta amadeirado e frutado semelhante (76%)",
+          "priceRange": "R$ 110 a R$ 190 (ref. BR)",
+          "searchQuery": "Natura Humor Me Beija comprar",
+          "description": "Compartilha notas de Maçã, Lavanda, Sândalo na proposta amadeirado frutal (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-humor-me-beija"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aquavibe Pretty Blue",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (71% afim)",
+          "priceRange": "R$ 15 a R$ 35 (ref. BR)",
+          "searchQuery": "Avon Aquavibe Pretty Blue comprar",
+          "description": "Compartilha notas de Lavanda, Sândalo na proposta aromático (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-aquavibe-pretty-blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avon-moana",
+    "name": "Moana",
+    "brand": "Avon",
+    "line": "Moana",
+    "imageUrl": "/images/perfumes/avon-moana.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Frutal Floral",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Moana (Frutal Floral)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#7B875A",
+    "bottleAccentHex": "#37423F",
+    "bottleMeaning": "Identidade visual da linha Moana com foco em frutado e floral branco.",
+    "summary": "Moana de Avon é uma fragrância de família frutal floral. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 50
+      },
+      {
+        "name": "floral branco",
+        "pct": 50
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde frutal"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Moana (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Moana comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Moana de Avon."
+      },
+      "similares": [
+        {
+          "name": "Vingadores",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
+          "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+          "searchQuery": "Avon Vingadores comprar",
+          "description": "Compartilha notas de Acorde frutal, Acorde floral, Musk na proposta floral frutal (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-vingadores"
+        },
+        {
+          "name": "Catavento Naturé",
+          "brand": "Natura",
+          "similarityLabel": "Proposta frutado e floral branco semelhante (76%)",
+          "priceRange": "R$ 95 a R$ 170 (ref. BR)",
+          "searchQuery": "Natura Catavento Nature comprar",
+          "description": "Compartilha notas de Acorde frutal, Musk na proposta frutal floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-catavento-nature"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Ariel",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+          "searchQuery": "Avon Ariel comprar",
+          "description": "Compartilha notas de Acorde frutal, Acorde floral, Musk na proposta floral frutal (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-ariel"
+        }
+      ],
+      "purchaseLinks": [
+        {
+          "url": "https://www.avon.com.br/p/colonia-moana-150ml/AVNBRA-184830",
+          "label": "Loja oficial Avon",
+          "type": "official_store"
         }
       ]
     }
@@ -11072,7 +12016,7 @@
       ],
       "inspirados": [
         {
-          "name": "Cebolinha Desodorante Colônia",
+          "name": "Cebolinha",
           "brand": "Jequiti",
           "similarityLabel": "Aquoso cítrico ultracessível",
           "priceRange": "R$ 24 a R$ 55 (ref. BR)",
@@ -12368,7 +13312,7 @@
       ],
       "inspirados": [
         {
-          "name": "Cebolinha Desodorante Colônia",
+          "name": "Cebolinha",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (70% afim)",
           "priceRange": "R$ 24 a R$ 55 (ref. BR)",
@@ -12469,15 +13413,6 @@
           "searchQuery": "Arte Profumi Bohémien comprar",
           "description": "Compartilha notas de Cedro, Hortelã, Vetiver na proposta amadeirado aromático (EDP (15 a 20%)).",
           "linkedPerfumeId": "arte-profumi-bohemien"
-        },
-        {
-          "name": "Musk+ Metropolitano",
-          "brand": "Avon",
-          "similarityLabel": "Alta afinidade amadeirado e aromático (88%)",
-          "priceRange": "R$ 42 a R$ 59 (ref. BR)",
-          "searchQuery": "Avon Musk Metropolitano 75ml comprar",
-          "description": "Compartilha notas de Cedro, Hortelã, Acorde Banho de Floresta na proposta amadeirado verde aromático (Deo Colônia (6 a 10%)).",
-          "linkedPerfumeId": "avon-musk-metropolitano"
         },
         {
           "name": "Arbo Atlântica",
@@ -12833,6 +13768,124 @@
     }
   },
   {
+    "id": "avon-petit-girl-power",
+    "name": "Petit Girl Power",
+    "brand": "Avon",
+    "line": "Petit",
+    "imageUrl": "/images/perfumes/avon-petit-girl-power.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Frutal Floral",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Petit (Frutal Floral)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#CF3B4C",
+    "bottleAccentHex": "#C6122F",
+    "bottleMeaning": "Identidade visual da linha Petit com foco em floral branco e frutado.",
+    "summary": "Petit Girl Power de Avon traz perfil frutal floral com notas de Geléia de morango silvestre, Raspas de limão NP, Jasmim cintilante, Milkshake de Tutti Frutti.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 41
+      },
+      {
+        "name": "frutado",
+        "pct": 29
+      },
+      {
+        "name": "amadeirado",
+        "pct": 11
+      },
+      {
+        "name": "baunilha",
+        "pct": 10
+      },
+      {
+        "name": "doce",
+        "pct": 9
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Geléia de morango silvestre",
+        "Raspas de limão NP",
+        "Pera D'Água"
+      ],
+      "coracao": [
+        "Jasmim cintilante",
+        "Frésia",
+        "Gardênia"
+      ],
+      "fundo": [
+        "Milkshake de Tutti Frutti",
+        "Sândalo",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Petit Girl Power (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 60 a R$ 115 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Petit Girl Power comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Petit de Avon."
+      },
+      "similares": [
+        {
+          "name": "Latina",
+          "brand": "WePink",
+          "similarityLabel": "Proposta floral branco e frutado semelhante (85%)",
+          "priceRange": "R$ 100 a R$ 125 (ref. BR)",
+          "searchQuery": "WePink Latina comprar",
+          "description": "Compartilha notas de Pera D'Água, Jasmim cintilante, Sândalo na proposta floral branco baunilha (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-latina-splash"
+        },
+        {
+          "name": "Floratta Red Passion",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade floral branco e frutado (93%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "O Boticario Floratta Red Passion comprar",
+          "description": "Compartilha notas de Geléia de morango silvestre, Pera D'Água, Jasmim cintilante na proposta floral amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "boticario-floratta-red-passion"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Petit Lavande",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (77% afim)",
+          "priceRange": "R$ 32 a R$ 49 (ref. BR)",
+          "searchQuery": "Avon Petit Lavande 50ml comprar",
+          "description": "Compartilha notas de Geléia de morango silvestre, Raspas de limão NP, Pera D'Água na proposta floral frutal adocicado (Deo Colônia (6 a 8%)).",
+          "linkedPerfumeId": "avon-petit-lavande"
+        }
+      ]
+    }
+  },
+  {
     "id": "avon-petit-lavande",
     "name": "Petit Lavande",
     "brand": "Avon",
@@ -12939,7 +13992,7 @@
           "linkedPerfumeId": "giovanna-baby-blue"
         },
         {
-          "name": "Niina Secrets Bloom Deo Colônia",
+          "name": "Niina Secrets Bloom",
           "brand": "Eudora",
           "similarityLabel": "Alta afinidade frutado e doce (92%)",
           "priceRange": "R$ 119 a R$ 145 (ref. BR)",
@@ -13069,7 +14122,7 @@
       ],
       "inspirados": [
         {
-          "name": "Cuide-se Bem Deleite Body Splash",
+          "name": "Cuide-se Bem Deleite",
           "brand": "O Boticário",
           "similarityLabel": "Gourmand leve de pós-banho",
           "priceRange": "R$ 69 a R$ 89 (ref. BR)",
@@ -13178,7 +14231,7 @@
           "linkedPerfumeId": "avon-petit-lavande"
         },
         {
-          "name": "Magali Desodorante Colônia",
+          "name": "Magali",
           "brand": "Jequiti",
           "similarityLabel": "Frutal leve ultracessível para pós-banho",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -13664,7 +14717,7 @@
       ],
       "inspirados": [
         {
-          "name": "Cebolinha Desodorante Colônia",
+          "name": "Cebolinha",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa limpa ultracessível",
           "priceRange": "R$ 24 a R$ 55 (ref. BR)",
@@ -13767,7 +14820,7 @@
           "linkedPerfumeId": "pur-blanca-avon"
         },
         {
-          "name": "Cuide-se Bem Deleite Body Splash",
+          "name": "Cuide-se Bem Deleite",
           "brand": "O Boticário",
           "similarityLabel": "Conforto atalcado cremoso diário",
           "priceRange": "R$ 69 a R$ 89 (ref. BR)",
@@ -14021,7 +15074,7 @@
           "linkedPerfumeId": "giovanna-baby-classic"
         },
         {
-          "name": "Floratta Blue Body Splash",
+          "name": "Floratta Blue",
           "brand": "O Boticário",
           "similarityLabel": "Proposta floral branco e fresco semelhante (82%)",
           "priceRange": "R$ 74 a R$ 94 (ref. BR)",
@@ -14045,7 +15098,7 @@
   },
   {
     "id": "segno-avon",
-    "name": "Segno Eau de Parfum",
+    "name": "Segno",
     "brand": "Avon",
     "line": "Segno",
     "imageUrl": "/images/perfumes/segno-avon.png",
@@ -14133,7 +15186,7 @@
       },
       "similares": [
         {
-          "name": "Zaad Eau de Parfum",
+          "name": "Zaad",
           "brand": "O Boticário",
           "similarityLabel": "EDP social amadeirado de referência nacional",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -14248,7 +15301,7 @@
       },
       "similares": [
         {
-          "name": "Burberry Hero Eau de Toilette",
+          "name": "Burberry Hero",
           "brand": "Burberry",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (87%)",
           "priceRange": "R$ 510 a R$ 670 (ref. BR)",
@@ -14375,7 +15428,7 @@
           "linkedPerfumeId": "yves-saint-laurent-l-homme-ysl"
         },
         {
-          "name": "Burberry Hero Eau de Toilette",
+          "name": "Burberry Hero",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade amadeirado e aromático (91%)",
           "priceRange": "R$ 510 a R$ 670 (ref. BR)",
@@ -14534,6 +15587,106 @@
     }
   },
   {
+    "id": "avon-stitch",
+    "name": "Stitch",
+    "brand": "Avon",
+    "line": "Stitch",
+    "imageUrl": "/images/perfumes/avon-stitch.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Adocicado",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Stitch (Floral Adocicado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#323772",
+    "bottleAccentHex": "#2D2060",
+    "bottleMeaning": "Identidade visual da linha Stitch com foco em floral branco e doce.",
+    "summary": "Stitch de Avon é uma fragrância de família floral adocicado. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 50
+      },
+      {
+        "name": "doce",
+        "pct": 50
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Acorde gourmand"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Stitch (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Stitch comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Stitch de Avon."
+      },
+      "similares": [
+        {
+          "name": "Frozen",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade floral branco e doce (97%)",
+          "priceRange": "R$ 10 a R$ 30 (ref. BR)",
+          "searchQuery": "Avon Frozen comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Acorde gourmand na proposta floral adocicado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-frozen"
+        },
+        {
+          "name": "Kriska Flores",
+          "brand": "Natura",
+          "similarityLabel": "Proposta floral branco e doce semelhante (81%)",
+          "priceRange": "R$ 65 a R$ 120 (ref. BR)",
+          "searchQuery": "Natura Kriska Flores comprar",
+          "description": "Compartilha notas de Acorde fresco, Acorde floral, Acorde gourmand na proposta adocicado frutal (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-kriska-flores-body-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aquavibe Ameixa",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (70% afim)",
+          "priceRange": "R$ 5 a R$ 20 (ref. BR)",
+          "searchQuery": "Avon Aquavibe Ameixa comprar",
+          "description": "Segue a mesma proposta frutal floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-aquavibe-ameixa"
+        }
+      ]
+    }
+  },
+  {
     "id": "avon-surreal-sky",
     "name": "Surreal Sky",
     "brand": "Avon",
@@ -14637,7 +15790,7 @@
           "linkedPerfumeId": "loccitane-dama-da-noite"
         },
         {
-          "name": "Coco Mademoiselle Eau de Parfum",
+          "name": "Coco Mademoiselle",
           "brand": "Chanel",
           "similarityLabel": "Combinação de cítricos, rosa, jasmim e patchouli",
           "priceRange": "R$ 950 a R$ 1.190 (ref. BR)",
@@ -14661,7 +15814,7 @@
   },
   {
     "id": "avon-surreal-utopia",
-    "name": "Surreal Utopia Desodorante Colônia",
+    "name": "Surreal Utopia",
     "brand": "Avon",
     "line": "Surreal",
     "imageUrl": "/images/perfumes/avon-surreal-utopia.png",
@@ -14753,7 +15906,7 @@
           "linkedPerfumeId": "valentino-donna-bir-intense"
         },
         {
-          "name": "Eliana Glamour Desodorante Colônia",
+          "name": "Eliana Glamour",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade baunilha e floral branco (97%)",
           "priceRange": "R$ 109 a R$ 139 (ref. BR)",
@@ -14764,13 +15917,113 @@
       ],
       "inspirados": [
         {
-          "name": "Giovanna Baby Cherry Body Splash",
+          "name": "Giovanna Baby Cherry",
           "brand": "Giovanna Baby",
           "similarityLabel": "Alternativa acessível (85% afim)",
           "priceRange": "R$ 34 a R$ 46 (ref. BR)",
           "searchQuery": "Giovanna Baby Giovanna Baby Cherry Body Splash comprar",
           "description": "Compartilha notas de Jasmim Sambac, Baunilha, Âmbar na proposta frutado cereja pêssego baunilha (Body Splash (2 a 5%)).",
           "linkedPerfumeId": "giovanna-baby-cherry-splash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "avon-vingadores",
+    "name": "Vingadores",
+    "brand": "Avon",
+    "line": "Vingadores",
+    "imageUrl": "/images/perfumes/avon-vingadores.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Frutal",
+    "perfumer": "Perfumaria Avon",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Vingadores (Floral Frutal)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C63E3E",
+    "bottleAccentHex": "#2C212C",
+    "bottleMeaning": "Identidade visual da linha Vingadores com foco em frutado e floral branco.",
+    "summary": "Vingadores de Avon é uma fragrância de família floral frutal. A marca não divulga a pirâmide olfativa completa; as notas exibidas representam os acordes informados oficialmente.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 50
+      },
+      {
+        "name": "floral branco",
+        "pct": 50
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde frutal"
+      ],
+      "coracao": [
+        "Acorde floral"
+      ],
+      "fundo": [
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Avon Vingadores (100ml)",
+        "brand": "Avon",
+        "priceRange": "R$ 25 a R$ 55 (ref. BR)",
+        "stores": "Loja oficial Avon e perfumarias nacionais",
+        "searchQuery": "Avon Vingadores comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Vingadores de Avon."
+      },
+      "similares": [
+        {
+          "name": "Catavento Naturé",
+          "brand": "Natura",
+          "similarityLabel": "Proposta frutado e floral branco semelhante (76%)",
+          "priceRange": "R$ 95 a R$ 170 (ref. BR)",
+          "searchQuery": "Natura Catavento Nature comprar",
+          "description": "Compartilha notas de Acorde frutal, Musk na proposta frutal floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-catavento-nature"
+        },
+        {
+          "name": "Dr. Botica Poção da Aventura",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade frutado e floral branco (90%)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "O Boticario Dr. Botica Pocao da Aventura comprar",
+          "description": "Compartilha notas de Musk na proposta frutal floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-dr-botica-pocao-da-aventura"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aquavibe Jabuticaba",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (95% afim)",
+          "priceRange": "R$ 15 a R$ 35 (ref. BR)",
+          "searchQuery": "Avon Aquavibe Jabuticaba comprar",
+          "description": "Compartilha notas de Musk na proposta frutal floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-aquavibe-jabuticaba"
         }
       ]
     }

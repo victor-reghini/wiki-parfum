@@ -645,7 +645,7 @@
           "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
         },
         {
-          "name": "Natura Homem Essence Deo Parfum",
+          "name": "Natura Homem Essence",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (91% afim)",
           "priceRange": "R$ 189 a R$ 229 (ref. BR)",
@@ -752,7 +752,7 @@
       },
       "similares": [
         {
-          "name": "Udv Flash Edt",
+          "name": "Udv Flash",
           "brand": "Ulric de Varens",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 80 a R$ 130 (ref. BR)",
@@ -781,7 +781,7 @@
           "linkedPerfumeId": "in-the-box-perfumes-mohan"
         },
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -797,6 +797,143 @@
           "searchQuery": "Hinode Grace comprar",
           "description": "Compartilha notas de Jasmim, Peônia Rosa, Sândalo na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
           "linkedPerfumeId": "hinode-grace"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tommy-hilfiger-impact-parfum",
+    "name": "Impact",
+    "brand": "Tommy Hilfiger",
+    "line": "Impact",
+    "imageUrl": "/images/perfumes/tommy-hilfiger-impact-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Tommy Hilfiger",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Tommy Hilfiger alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Tommy Hilfiger centrada nos acordes amadeirado e baunilha.",
+    "summary": "Impact Parfum, de Tommy Hilfiger, apresenta construção familia olfativa: voltada ao público masculino. Abre com Elemi e Akigalawood, evolui com Madeira de Oud e Amyris e firma base de Camurça de Baunilha e Labdanum.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Elemi",
+        "Akigalawood",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Madeira de Oud",
+        "Amyris",
+        "Cedro"
+      ],
+      "fundo": [
+        "Camurça de Baunilha",
+        "Labdanum",
+        "Olíbano"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tommy Hilfiger Impact Parfum (100ml)",
+        "brand": "Tommy Hilfiger",
+        "priceRange": "R$ 490 a R$ 630 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Tommy Hilfiger Impact Parfum comprar",
+        "note": "Versão oficial Parfum de Tommy Hilfiger comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Adventure",
+          "brand": "Sacratu",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Adventure |Sauvage parfum comprar",
+          "description": "Compartilha notas de Elemi, Bergamota, Camurça de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-adventure"
+        },
+        {
+          "name": "Symphony Saz",
+          "brand": "Mawwal",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 360 a R$ 460 (ref. BR)",
+          "searchQuery": "Mawwal Symphony Saz comprar",
+          "description": "Compartilha notas de Elemi, Bergamota, Camurça de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "mawwal-symphony-saz"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Cedro, Camurça de Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        },
+        {
+          "name": "Perfume Nº LVIII",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
+          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
+          "description": "Compartilha notas de Bergamota, Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
+        },
+        {
+          "name": "Malbec Gold",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (91% afim)",
+          "priceRange": "R$ 219 a R$ 249 (ref. BR)",
+          "searchQuery": "Malbec Gold O Boticario 100ml comprar",
+          "description": "Compartilha notas de Madeira de Oud, Cedro, Camurça de Baunilha na proposta amadeirado ambarado especiado (Deo Colônia (10 a 12%)).",
+          "linkedPerfumeId": "malbec-gold"
         }
       ]
     }
@@ -926,7 +1063,7 @@
           "linkedPerfumeId": "in-the-box-perfumes-unique-red"
         },
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -1190,150 +1327,13 @@
           "linkedPerfumeId": "al-wataniah-attar-al-wesal"
         },
         {
-          "name": "Grace Rouge Absolu Deo Parfum",
+          "name": "Grace Rouge Absolu Deo",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 211 a R$ 270 (ref. BR)",
           "searchQuery": "Hinode Grace Rouge Absolu Deo Parfum comprar",
           "description": "Compartilha notas de Âmbar, baunilha na proposta baunilha âmbar (Parfum (20 a 30%)).",
           "linkedPerfumeId": "hinode-grace-rouge-absolu-deo-parfum"
-        }
-      ]
-    }
-  },
-  {
-    "id": "tommy-hilfiger-impact-parfum",
-    "name": "Impact Parfum",
-    "brand": "Tommy Hilfiger",
-    "line": "Impact",
-    "imageUrl": "/images/perfumes/tommy-hilfiger-impact-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Tommy Hilfiger",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Tommy Hilfiger alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Tommy Hilfiger centrada nos acordes amadeirado e baunilha.",
-    "summary": "Impact Parfum, de Tommy Hilfiger, apresenta construção familia olfativa: voltada ao público masculino. Abre com Elemi e Akigalawood, evolui com Madeira de Oud e Amyris e firma base de Camurça de Baunilha e Labdanum.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Elemi",
-        "Akigalawood",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Madeira de Oud",
-        "Amyris",
-        "Cedro"
-      ],
-      "fundo": [
-        "Camurça de Baunilha",
-        "Labdanum",
-        "Olíbano"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Tommy Hilfiger Impact Parfum (100ml)",
-        "brand": "Tommy Hilfiger",
-        "priceRange": "R$ 490 a R$ 630 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Tommy Hilfiger Impact Parfum comprar",
-        "note": "Versão oficial Parfum de Tommy Hilfiger comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Adventure",
-          "brand": "Sacratu",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Sacratu Adventure |Sauvage parfum comprar",
-          "description": "Compartilha notas de Elemi, Bergamota, Camurça de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-adventure"
-        },
-        {
-          "name": "Symphony Saz",
-          "brand": "Mawwal",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 360 a R$ 460 (ref. BR)",
-          "searchQuery": "Mawwal Symphony Saz comprar",
-          "description": "Compartilha notas de Elemi, Bergamota, Camurça de Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mawwal-symphony-saz"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "WESAL",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
-          "searchQuery": "Ohana Kameala WESAL comprar",
-          "description": "Compartilha notas de Bergamota, Cedro, Camurça de Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-wesal"
-        },
-        {
-          "name": "Perfume Nº LVIII",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 90 a R$ 110 (ref. BR)",
-          "searchQuery": "Brian Peterson Perfume Nº LVIII comprar",
-          "description": "Compartilha notas de Bergamota, Cedro na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
-        },
-        {
-          "name": "Malbec Gold",
-          "brand": "O Boticário",
-          "similarityLabel": "Alternativa acessível (91% afim)",
-          "priceRange": "R$ 219 a R$ 249 (ref. BR)",
-          "searchQuery": "Malbec Gold O Boticario 100ml comprar",
-          "description": "Compartilha notas de Madeira de Oud, Cedro, Camurça de Baunilha na proposta amadeirado ambarado especiado (Deo Colônia (10 a 12%)).",
-          "linkedPerfumeId": "malbec-gold"
         }
       ]
     }
@@ -1818,7 +1818,7 @@
           "linkedPerfumeId": "dior-j-adore-le-jasmin"
         },
         {
-          "name": "Lily Eau de Parfum",
+          "name": "Lily",
           "brand": "O Boticário",
           "similarityLabel": "Proposta amadeirado e floral branco semelhante (85%)",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -1836,6 +1836,131 @@
           "searchQuery": "Nuancielo Elena comprar",
           "description": "Compartilha notas de Cedro na proposta floral (EDP (15 a 20%)).",
           "linkedPerfumeId": "nuancielo-elena"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tommy-hilfiger-tommy-edt",
+    "name": "Tommy",
+    "brand": "Tommy Hilfiger",
+    "line": "Tommy",
+    "imageUrl": "/images/perfumes/tommy-hilfiger-tommy-edt.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Estados Unidos",
+    "concentrationType": "EDT",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Cítrico Aromático",
+    "perfumer": "Annie Buzantian, Alberto Morillas",
+    "year": 1995,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Tommy (Cítrico Aromático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#D8E3E8",
+    "bottleAccentHex": "#2B4C7E",
+    "bottleMeaning": "Identidade visual da linha Tommy com foco em cítrico e fresco.",
+    "summary": "Tommy Eau de Toilette de Tommy Hilfiger traz perfil cítrico aromático com notas de Hortelã, Bergamota, Maçã Granny Smith, Flor de Algodão.",
+    "occasions": [
+      "Dia a dia",
+      "Verão",
+      "Faculdade"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 32
+      },
+      {
+        "name": "fresco",
+        "pct": 28
+      },
+      {
+        "name": "frutado",
+        "pct": 22
+      },
+      {
+        "name": "amadeirado",
+        "pct": 18
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Hortelã",
+        "Bergamota",
+        "Grapefruit",
+        "Lavanda"
+      ],
+      "coracao": [
+        "Maçã Granny Smith",
+        "Cranberry",
+        "Rosa"
+      ],
+      "fundo": [
+        "Flor de Algodão",
+        "Cacto",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tommy Hilfiger Tommy Eau de Toilette (100ml)",
+        "brand": "Tommy Hilfiger",
+        "priceRange": "R$ 260 a R$ 360",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Tommy Hilfiger Tommy Eau de Toilette comprar",
+        "note": "Versão oficial EDT (8 a 14%) dentro da linha Tommy de Tommy Hilfiger."
+      },
+      "similares": [
+        {
+          "name": "Greenley",
+          "brand": "Parfums de Marly",
+          "similarityLabel": "Alta afinidade cítrico e fresco (97%)",
+          "priceRange": "R$ 1.890 a R$ 2.450 (ref. BR)",
+          "searchQuery": "Parfums de Marly Greenley comprar",
+          "description": "Compartilha notas de Bergamota, Maçã Granny Smith, Âmbar na proposta cítrico aromático maçã verde (EDP (15 a 20%)).",
+          "linkedPerfumeId": "pdm-greenley"
+        },
+        {
+          "name": "Explorer Ultra Blue",
+          "brand": "Montblanc",
+          "similarityLabel": "Proposta cítrico e fresco semelhante (76%)",
+          "priceRange": "R$ 390 a R$ 550 (ref. BR)",
+          "searchQuery": "Montblanc Explorer Ultra Blue comprar",
+          "description": "Compartilha notas de Bergamota, Rosa, Âmbar na proposta cítrico aromático marinho (EDP (15 a 20%)).",
+          "linkedPerfumeId": "montblanc-explorer-ultra-blue"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Greenley",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Greenley comprar",
+          "description": "Compartilha notas de Bergamota, Maçã Granny Smith, Âmbar na proposta cítrico aromático maçã verde (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-greenley"
+        },
+        {
+          "name": "Insensatez",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (83% afim)",
+          "priceRange": "R$ 135 a R$ 160 (ref. BR)",
+          "searchQuery": "O Boticario Insensatez Desodorante Colonia comprar",
+          "description": "Compartilha notas de Bergamota, Rosa na proposta cítrico aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-insensatez-deo-colonia"
         }
       ]
     }
@@ -1954,131 +2079,6 @@
           "searchQuery": "Brian Peterson LIX (Aventus) comprar",
           "description": "Compartilha notas de Maçã, Abacaxi na proposta chipre frutado esfumaçado (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-lix-aventus"
-        }
-      ]
-    }
-  },
-  {
-    "id": "tommy-hilfiger-tommy-edt",
-    "name": "Tommy Eau de Toilette",
-    "brand": "Tommy Hilfiger",
-    "line": "Tommy",
-    "imageUrl": "/images/perfumes/tommy-hilfiger-tommy-edt.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Cítrico Aromático",
-    "perfumer": "Annie Buzantian, Alberto Morillas",
-    "year": 1995,
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (8 a 14%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h45)",
-    "bottleColorType": "Frasco Tommy (Cítrico Aromático)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#D8E3E8",
-    "bottleAccentHex": "#2B4C7E",
-    "bottleMeaning": "Identidade visual da linha Tommy com foco em cítrico e fresco.",
-    "summary": "Tommy Eau de Toilette de Tommy Hilfiger traz perfil cítrico aromático com notas de Hortelã, Bergamota, Maçã Granny Smith, Flor de Algodão.",
-    "occasions": [
-      "Dia a dia",
-      "Verão",
-      "Faculdade"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 86,
-      "verao": 92,
-      "outono": 68,
-      "dia": 88,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "cítrico",
-        "pct": 32
-      },
-      {
-        "name": "fresco",
-        "pct": 28
-      },
-      {
-        "name": "frutado",
-        "pct": 22
-      },
-      {
-        "name": "amadeirado",
-        "pct": 18
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Hortelã",
-        "Bergamota",
-        "Grapefruit",
-        "Lavanda"
-      ],
-      "coracao": [
-        "Maçã Granny Smith",
-        "Cranberry",
-        "Rosa"
-      ],
-      "fundo": [
-        "Flor de Algodão",
-        "Cacto",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Tommy Hilfiger Tommy Eau de Toilette (100ml)",
-        "brand": "Tommy Hilfiger",
-        "priceRange": "R$ 260 a R$ 360",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Tommy Hilfiger Tommy Eau de Toilette comprar",
-        "note": "Versão oficial EDT (8 a 14%) dentro da linha Tommy de Tommy Hilfiger."
-      },
-      "similares": [
-        {
-          "name": "Greenley",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Alta afinidade cítrico e fresco (97%)",
-          "priceRange": "R$ 1.890 a R$ 2.450 (ref. BR)",
-          "searchQuery": "Parfums de Marly Greenley comprar",
-          "description": "Compartilha notas de Bergamota, Maçã Granny Smith, Âmbar na proposta cítrico aromático maçã verde (EDP (15 a 20%)).",
-          "linkedPerfumeId": "pdm-greenley"
-        },
-        {
-          "name": "Explorer Ultra Blue",
-          "brand": "Montblanc",
-          "similarityLabel": "Proposta cítrico e fresco semelhante (76%)",
-          "priceRange": "R$ 390 a R$ 550 (ref. BR)",
-          "searchQuery": "Montblanc Explorer Ultra Blue comprar",
-          "description": "Compartilha notas de Bergamota, Rosa, Âmbar na proposta cítrico aromático marinho (EDP (15 a 20%)).",
-          "linkedPerfumeId": "montblanc-explorer-ultra-blue"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Greenley",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Par Fun Greenley comprar",
-          "description": "Compartilha notas de Bergamota, Maçã Granny Smith, Âmbar na proposta cítrico aromático maçã verde (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-greenley"
-        },
-        {
-          "name": "Insensatez Desodorante Colônia",
-          "brand": "O Boticário",
-          "similarityLabel": "Alternativa acessível (83% afim)",
-          "priceRange": "R$ 135 a R$ 160 (ref. BR)",
-          "searchQuery": "O Boticario Insensatez Desodorante Colonia comprar",
-          "description": "Compartilha notas de Bergamota, Rosa na proposta cítrico aromático (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "boticario-insensatez-deo-colonia"
         }
       ]
     }
@@ -2221,137 +2221,6 @@
     }
   },
   {
-    "id": "tommy-hilfiger-tommy-girl",
-    "name": "Tommy Girl",
-    "brand": "Tommy Hilfiger",
-    "line": "Tommy",
-    "imageUrl": "/images/perfumes/tommy-hilfiger-tommy-girl.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Tommy Hilfiger",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Tommy Hilfiger alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Tommy Hilfiger centrada nos acordes amadeirado e cítrico.",
-    "summary": "Tommy Girl, de Tommy Hilfiger, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Groselha Preta e Camelia, evolui com Mel e Lírio e firma base de Magnólia e Couro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Groselha Preta",
-        "Camelia",
-        "Mandarina",
-        "Maçã"
-      ],
-      "coracao": [
-        "Mel",
-        "Lírio",
-        "Violeta",
-        "Hortelã"
-      ],
-      "fundo": [
-        "Magnólia",
-        "Couro",
-        "Sândalo",
-        "Jasmim"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Tommy Hilfiger Tommy Girl (100ml)",
-        "brand": "Tommy Hilfiger",
-        "priceRange": "R$ 240 a R$ 300 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Tommy Hilfiger Tommy Girl comprar",
-        "note": "Versão EDT de Tommy Hilfiger comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Desodorante Te Amo",
-          "brand": "Chlorophylla",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 110 a R$ 165 (ref. BR)",
-          "searchQuery": "Chlorophylla Desodorante Te Amo comprar",
-          "description": "Compartilha notas de Mandarina, Lírio, Sândalo na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "chlorophylla-desodorante-te-amo"
-        },
-        {
-          "name": "Peace Love And",
-          "brand": "Juicy Couture",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 260 a R$ 320 (ref. BR)",
-          "searchQuery": "Juicy Couture Peace Love And comprar",
-          "description": "Compartilha notas de Groselha Preta, Maçã, Mel na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "juicy-couture-peace-love-and"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Mandarine",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
-          "searchQuery": "Par Fun Mandarine comprar",
-          "description": "Compartilha notas de Mandarina, Maçã na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-mandarine"
-        },
-        {
-          "name": "Absinto Elixir Feminino",
-          "brand": "Água de Cheiro",
-          "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-          "searchQuery": "Água de Cheiro Absinto Elixir Feminino comprar",
-          "description": "Compartilha notas de Mandarina, Sândalo, Jasmim na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "agua-de-cheiro-absinto-elixir-feminino"
-        }
-      ]
-    }
-  },
-  {
     "id": "tommy-hilfiger-tommy-girl-eau-de-prep",
     "name": "Tommy Girl Eau de Prep",
     "brand": "Tommy Hilfiger",
@@ -2468,7 +2337,7 @@
           "linkedPerfumeId": "itb-giocattolo"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -3114,7 +2983,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -3123,7 +2992,7 @@
           "linkedPerfumeId": "brian-peterson-xcviii-inspiracao-tony-iommi-deified-xerjoff"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -3229,7 +3098,7 @@
           "linkedPerfumeId": "mercedes-benz-cologne"
         },
         {
-          "name": "Eros Energy Eau de Parfum",
+          "name": "Eros Energy",
           "brand": "Versace",
           "similarityLabel": "Proposta cítrico e amadeirado semelhante (80%)",
           "priceRange": "R$ 610 a R$ 790 (ref. BR)",
@@ -3348,7 +3217,7 @@
       },
       "similares": [
         {
-          "name": "MYSLF Eau de Parfum",
+          "name": "MYSLF",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
           "priceRange": "R$ 690 a R$ 870 (ref. BR)",
@@ -3377,7 +3246,7 @@
           "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
         },
         {
-          "name": "Sintonia Clássico Masculino Desodorante Colônia",
+          "name": "Sintonia Clássico Masculino",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 155 a R$ 180 (ref. BR)",
@@ -3478,10 +3347,10 @@
           "name": "Chloé",
           "brand": "Chloé",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 340 a R$ 440 (ref. BR)",
+          "priceRange": "R$ 550 a R$ 760 (ref. BR)",
           "searchQuery": "Chloé Chloé comprar",
           "description": "Compartilha notas de Peônia, Lichia, Frésia na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-chloe"
+          "linkedPerfumeId": "chloe-edp"
         },
         {
           "name": "Rich Barbour's",
@@ -3517,7 +3386,7 @@
   },
   {
     "id": "tommy-hilfiger-tommy-girl-edt",
-    "name": "Tommy Girl Eau de Toilette",
+    "name": "Tommy Girl",
     "brand": "Tommy Hilfiger",
     "line": "Tommy Girl",
     "imageUrl": "/images/perfumes/tommy-hilfiger-tommy-girl-edt.png",
@@ -3634,7 +3503,7 @@
           "linkedPerfumeId": "thera-antiokia"
         },
         {
-          "name": "Jardim Real Eau de Parfum",
+          "name": "Jardim Real",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (84% afim)",
           "priceRange": "R$ 260 a R$ 310 (ref. BR)",
@@ -3725,7 +3594,7 @@
       },
       "similares": [
         {
-          "name": "So Scandal! Eau de Parfum",
+          "name": "So Scandal!",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Alta afinidade doce e floral branco (97%)",
           "priceRange": "R$ 590 a R$ 770 (ref. BR)",
@@ -3853,7 +3722,7 @@
       },
       "similares": [
         {
-          "name": "L'Instant de",
+          "name": "L'Instant de Guerlain",
           "brand": "Guerlain",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
           "priceRange": "R$ 480 a R$ 540 (ref. BR)",
@@ -3882,7 +3751,7 @@
           "linkedPerfumeId": "par-fun-ble"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",

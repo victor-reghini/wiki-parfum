@@ -62,15 +62,15 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.getByText('Aire Connection')).toBeTruthy();
     expect(screen.getByText('Aire Energy')).toBeTruthy();
     expect(screen.getByText('Caminho das Águas Lavanda')).toBeTruthy();
-    expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
+    expect(screen.queryByText('Bleu de Chanel')).toBeNull();
 
     await user.click(screen.getByRole('button', { name: /Limpar filtro de marca/i }));
     await selectAtelierFilter(user, /Filtrar por concentração/i, 'Body Splash');
     await selectAtelierFilter(user, /Filtrar por marca/i, 'O Boticário');
-    expect(screen.getByText('Cuide-se Bem Deleite Body Splash')).toBeTruthy();
+    expect(screen.getByText('Cuide-se Bem Deleite')).toBeTruthy();
     // A marca tem mais body splashes do que cabem na primeira página.
     await user.click(screen.getByRole('button', { name: /Mostrar mais fragrâncias/i }));
-    expect(screen.getByText('Nativa SPA Ameixa Body Splash')).toBeTruthy();
+    expect(screen.getByText('Nativa SPA Ameixa')).toBeTruthy();
     await selectAtelierFilter(user, /Filtrar por marca/i, 'Natura');
     expect(screen.getByText('Tododia Ameixa e Flor de Baunilha')).toBeTruthy();
     await user.click(screen.getByRole('button', { name: /Limpar filtro de marca/i }));
@@ -128,12 +128,12 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(screen.getByRole('button', { name: 'Inspirados' }));
     expect(screen.getByText('9 AM Dive')).toBeTruthy();
     expect(screen.getByText('9 PM')).toBeTruthy();
-    expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
+    expect(screen.queryByText('Bleu de Chanel')).toBeNull();
 
     await user.click(screen.getByRole('button', { name: 'Todos' }));
     await selectAtelierFilter(user, /Filtrar por público/i, 'Infantil');
-    expect(screen.getByText('Cebolinha Desodorante Colônia')).toBeTruthy();
-    expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
+    expect(screen.getByText('Cebolinha')).toBeTruthy();
+    expect(screen.queryByText('Bleu de Chanel')).toBeNull();
     await user.click(screen.getByRole('button', { name: /Limpar filtro de público/i }));
 
     await selectAtelierFilter(user, /Filtrar por público/i, 'Unissex (Compartilhável)');
@@ -168,7 +168,7 @@ describe('Wiki Parfum interactive flows', () => {
     await selectAtelierFilter(user, /Filtrar por faixa de preço/i, '$ (Até R$ 100)');
     const cheapResults = screen.getByRole('region', { name: 'Resultados do catálogo' });
     expect(within(cheapResults).getAllByRole('button', { name: /Faixa de preço \$ \(Até R\$ 100\)/i }).length).toBeGreaterThan(0);
-    expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
+    expect(screen.queryByText('Bleu de Chanel')).toBeNull();
 
     await user.click(screen.getByRole('button', { name: /Limpar filtros/i }));
     const sortSelect = screen.getByLabelText('Ordenar catálogo por') as HTMLSelectElement;
@@ -235,20 +235,20 @@ describe('Wiki Parfum interactive flows', () => {
     await user.click(screen.getByRole('button', { name: /Limpar filtros/i }));
     const searchAgain = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
     await user.type(searchAgain, 'Chico Bento');
-    await user.click(screen.getByRole('button', { name: 'Chico Bento Desodorante Colônia' }));
+    await user.click(screen.getByRole('button', { name: 'Chico Bento' }));
     expect(await screen.findByText(/Ficha resumida: as notas abaixo refletem apenas o que é divulgado oficialmente/i)).toBeTruthy();
     expect(screen.getByText('Não detalhado oficialmente pela marca.')).toBeTruthy();
 
     // Open linked sibling Cascão and jump to accord search
     const monicaLine = screen.getByRole('region', { name: 'Outros perfumes da linha Turma da Mônica' });
-    await user.click(within(monicaLine).getByRole('button', { name: /Cascão Desodorante Colônia/i }));
-    expect(await screen.findByRole('heading', { name: 'Cascão Desodorante Colônia' })).toBeTruthy();
+    await user.click(within(monicaLine).getByRole('button', { name: /Cascão/i }));
+    expect(await screen.findByRole('heading', { name: 'Cascão' })).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: /Buscar por estes acordes/i }));
     await waitFor(() => {
       expect(screen.getByText(/Perfil carregado de:/i)).toBeTruthy();
     });
-    expect(screen.getByText(/Cascão Desodorante Colônia \(Jequiti\)/i)).toBeTruthy();
+    expect(screen.getByText(/Cascão \(Jequiti\)/i)).toBeTruthy();
   }, 15_000);
 
   it('supports educational guide tabs, concentration slider, bottle color inspector and category jump', async () => {
@@ -287,16 +287,16 @@ describe('Wiki Parfum interactive flows', () => {
     await screen.findByRole('heading', { name: 'Catálogo' });
 
     const searchInput = screen.getByLabelText(/Buscar por perfume, linha, marca, país, perfumista ou nota/i);
-    await user.type(searchInput, 'Bleu de Chanel Eau de Parfum');
+    await user.type(searchInput, 'Bleu de Chanel');
 
-    const catalogImg = screen.getByAltText(
-      'Frasco do perfume Bleu de Chanel Eau de Parfum de Chanel',
-    ) as HTMLImageElement;
+    const catalogImg = screen.getAllByAltText(
+      'Frasco do perfume Bleu de Chanel de Chanel',
+    )[0]! as HTMLImageElement;
     expect(catalogImg.getAttribute('src')).toBe('/images/perfumes/bleu-de-chanel-edp.png');
 
     // Catalog card shows flat notes without differentiating Topo / Coração / Fundo
     const bleuCard = screen
-      .getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' })
+      .getAllByRole('button', { name: 'Bleu de Chanel' })[0]!
       .closest('article')!;
     expect(within(bleuCard).getByText('Notas')).toBeTruthy();
     expect(within(bleuCard).getByText('Toranja')).toBeTruthy();
@@ -330,15 +330,15 @@ describe('Wiki Parfum interactive flows', () => {
     expect(within(comparisonDialog).getByText('Incenso')).toBeTruthy();
     await user.keyboard('{Escape}');
 
-    await user.click(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' }));
+    await user.click(screen.getAllByRole('button', { name: 'Bleu de Chanel' })[0]!);
     const [detailImg] = await screen.findAllByAltText(
-      'Frasco do perfume Bleu de Chanel Eau de Parfum de Chanel',
+      'Frasco do perfume Bleu de Chanel de Chanel',
     );
     expect(detailImg.getAttribute('src')).toBe('/images/perfumes/bleu-de-chanel-edp.png');
 
     fireEvent.error(detailImg);
     expect(
-      screen.getByRole('img', { name: 'Ilustração do frasco de Bleu de Chanel Eau de Parfum' }),
+      screen.getAllByRole('img', { name: 'Ilustração do frasco de Bleu de Chanel' })[0]!,
     ).toBeTruthy();
   });
 
@@ -555,9 +555,9 @@ describe('Wiki Parfum interactive flows', () => {
 
     expect(screen.getByRole('button', { name: 'Remover nota Íris' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Remover nota Baunilha' })).toBeTruthy();
-    expect(screen.getByText('5th Avenue Eau de Parfum')).toBeTruthy();
+    expect(screen.getByText('5th Avenue')).toBeTruthy();
     expect(screen.getByText('24 Faubourg')).toBeTruthy();
-    expect(screen.queryByText('Bleu de Chanel Eau de Parfum')).toBeNull();
+    expect(screen.queryByText('Bleu de Chanel')).toBeNull();
     const resultsRegion = screen.getByRole('region', { name: 'Resultados do catálogo' });
     expect(within(resultsRegion).getAllByText('2/2 em comum').length).toBeGreaterThan(0);
     expect(within(resultsRegion).getAllByText('Baunilha').length).toBeGreaterThan(0);
@@ -713,13 +713,13 @@ describe('Wiki Parfum interactive flows', () => {
     const searchInput = screen.getByLabelText(
       /Buscar por perfume, linha, marca, país, perfumista ou nota/i,
     );
-    await user.type(searchInput, 'Bleu de Chanel Eau de Parfum');
+    await user.type(searchInput, 'Bleu de Chanel');
 
     await user.click(
-      screen.getByRole('button', { name: 'Adicionar Bleu de Chanel Eau de Parfum aos favoritos' }),
+      screen.getAllByRole('button', { name: 'Adicionar Bleu de Chanel aos favoritos' })[0]!,
     );
     expect(
-      screen.getByRole('button', { name: 'Remover Bleu de Chanel Eau de Parfum dos favoritos' }),
+      screen.getAllByRole('button', { name: 'Remover Bleu de Chanel dos favoritos' })[0]!,
     ).toBeTruthy();
 
     // Open another perfume detail and favorite it there as well
@@ -745,7 +745,7 @@ describe('Wiki Parfum interactive flows', () => {
     expect(await screen.findByRole('heading', { name: 'Perfumes Favoritos' })).toBeTruthy();
     expect(window.location.pathname).toBe('/favoritos');
     expect(screen.getByRole('button', { name: 'Malbec Tradicional' })).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' })).toBeTruthy();
+    expect(screen.getAllByRole('button', { name: 'Bleu de Chanel' })[0]!).toBeTruthy();
 
     // Verify persistence across full remount via localStorage
     firstRender.unmount();
@@ -753,7 +753,7 @@ describe('Wiki Parfum interactive flows', () => {
 
     expect(await screen.findByRole('heading', { name: 'Perfumes Favoritos' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Malbec Tradicional' })).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' })).toBeTruthy();
+    expect(screen.getAllByRole('button', { name: 'Bleu de Chanel' })[0]!).toBeTruthy();
 
     // Clear favorites and confirm empty state
     await user.click(screen.getByRole('button', { name: 'Limpar favoritos' }));
@@ -825,13 +825,13 @@ describe('Wiki Parfum interactive flows', () => {
     );
 
     // Rate Bleu de Chanel EDP as Amei (double thumb up) without opening detail view
-    fireEvent.change(searchInput, { target: { value: 'Bleu de Chanel Eau de Parfum' } });
+    fireEvent.change(searchInput, { target: { value: 'Bleu de Chanel' } });
     await user.click(
-      await screen.findByRole('button', { name: 'Amei Bleu de Chanel Eau de Parfum' }),
+      (await screen.findAllByRole('button', { name: 'Amei Bleu de Chanel' }))[0]!,
     );
     expect(screen.queryByRole('navigation', { name: 'Navegação estrutural' })).toBeNull();
     expect(
-      screen.getByRole('button', { name: 'Remover amei de Bleu de Chanel Eau de Parfum' }),
+      screen.getAllByRole('button', { name: 'Remover amei de Bleu de Chanel' })[0]!,
     ).toBeTruthy();
 
     // Rate Malbec Tradicional as Não gostei (thumb down)
@@ -860,14 +860,14 @@ describe('Wiki Parfum interactive flows', () => {
     expect(screen.getAllByText(/% afim/i).length).toBeGreaterThan(0);
 
     // Open a perfume detail view and verify icon-only rating controls toggle active state
-    await user.click(screen.getByRole('button', { name: 'Bleu de Chanel Eau de Parfum' }));
-    expect(await screen.findByRole('heading', { name: 'Bleu de Chanel Eau de Parfum' })).toBeTruthy();
+    await user.click(screen.getAllByRole('button', { name: 'Bleu de Chanel' })[0]!);
+    expect((await screen.findAllByRole('heading', { name: 'Bleu de Chanel' }))[0]!).toBeTruthy();
     await user.click(
-      screen.getByRole('button', { name: 'Gostei de Bleu de Chanel Eau de Parfum' }),
+      screen.getAllByRole('button', { name: 'Gostei de Bleu de Chanel' })[0]!,
     );
-    const activeLikeBtn = screen.getByRole('button', {
-      name: 'Remover gostei de Bleu de Chanel Eau de Parfum',
-    });
+    const activeLikeBtn = screen.getAllByRole('button', {
+      name: 'Remover gostei de Bleu de Chanel',
+    })[0]!;
     expect(activeLikeBtn.getAttribute('aria-pressed')).toBe('true');
 
     // Remount app and confirm ratings and active recommendation filter persist via localStorage
@@ -995,12 +995,12 @@ describe('Wiki Parfum interactive flows', () => {
     const searchInput = screen.getByLabelText(
       /Buscar por perfume, linha, marca, país, perfumista ou nota/i,
     );
-    fireEvent.change(searchInput, { target: { value: 'Bleu de Chanel Eau de Parfum' } });
+    fireEvent.change(searchInput, { target: { value: 'Bleu de Chanel' } });
     await user.click(
-      await screen.findByRole('button', { name: 'Adicionar Bleu de Chanel Eau de Parfum aos favoritos' }),
+      (await screen.findAllByRole('button', { name: 'Adicionar Bleu de Chanel aos favoritos' }))[0]!,
     );
     await user.click(
-      screen.getByRole('button', { name: 'Amei Bleu de Chanel Eau de Parfum' }),
+      screen.getAllByRole('button', { name: 'Amei Bleu de Chanel' })[0]!,
     );
 
     // Complete quick quiz anonymously
@@ -1096,7 +1096,7 @@ describe('Wiki Parfum interactive flows', () => {
         name: /Favoritos/i,
       }),
     );
-    expect(await screen.findByRole('button', { name: 'Bleu de Chanel Eau de Parfum' })).toBeTruthy();
+    expect((await screen.findAllByRole('button', { name: 'Bleu de Chanel' }))[0]!).toBeTruthy();
 
     // Verify "Não, usar apenas dados da conta" branch when unlinked data exists on a clean browser
     secondRender.unmount();
@@ -1170,7 +1170,7 @@ describe('Wiki Parfum interactive flows', () => {
     ).toBeTruthy();
     expect(await screen.findByText('Marina Silva')).toBeTruthy();
     expect(screen.getByText('marina@exemplo.com')).toBeTruthy();
-    expect(screen.getAllByText(/Bleu de Chanel Eau de Parfum \(Chanel\)/i).length).toBeGreaterThanOrEqual(2);
+    expect(screen.getAllByText(/Bleu de Chanel \(Chanel\)/i).length).toBeGreaterThanOrEqual(2);
     expect(screen.getByText(savedCloud!.quizResult!.compoundArchetype)).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: /Ver respostas do quiz \(18\)/i }));
@@ -1249,6 +1249,7 @@ describe('Wiki Parfum interactive flows', () => {
     const user = userEvent.setup();
     const mockGateway = {
       isAvailable: true,
+      resendVerificationEmail: vi.fn(async () => undefined),
       identifyBottle: vi.fn(async () => ({
         analysis: {
           isPerfumeBottle: true,

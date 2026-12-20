@@ -217,10 +217,10 @@
           "name": "Chloé",
           "brand": "Chloé",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
-          "priceRange": "R$ 340 a R$ 440 (ref. BR)",
+          "priceRange": "R$ 550 a R$ 760 (ref. BR)",
           "searchQuery": "Chloé Chloé comprar",
           "description": "Compartilha notas de lichia, peônia, frésia na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-chloe"
+          "linkedPerfumeId": "chloe-edp"
         }
       ],
       "inspirados": [
@@ -250,128 +250,6 @@
           "searchQuery": "O Boticario Floratta Rose Sucree comprar",
           "description": "Compartilha notas de lichia, rosa, âmbar na proposta âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "boticario-floratta-rose-sucree"
-        }
-      ]
-    }
-  },
-  {
-    "id": "chloe-chloe-le-parfum",
-    "name": "Chloe Le Parfum",
-    "brand": "Chloé",
-    "line": "Chloe",
-    "imageUrl": "/images/perfumes/chloe-chloe-le-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Especiado",
-    "perfumer": "Equipe Chloé",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Chloé alinhado à proposta amadeirado especiado",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Chloé centrada nos acordes amadeirado e especiado.",
-    "summary": "Chloe Le Parfum, de Chloé, apresenta construção amadeirado especiado voltada ao público feminino. Abre com Acordes verdes, evolui com Sálvia e firma base de Folha de cedro.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "especiado",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "coco",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Acordes verdes"
-      ],
-      "coracao": [
-        "Sálvia"
-      ],
-      "fundo": [
-        "Folha de cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Chloé Chloe Le Parfum (100ml)",
-        "brand": "Chloé",
-        "priceRange": "R$ 450 a R$ 580 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Chloé Chloe Le Parfum comprar",
-        "note": "Versão oficial Parfum de Chloé comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Blue Jasmine",
-          "brand": "Dolce & Gabbana",
-          "similarityLabel": "Proposta amadeirado e especiado semelhante (82%)",
-          "priceRange": "R$ 610 a R$ 790 (ref. BR)",
-          "searchQuery": "Dolce & Gabbana Blue Jasmine comprar",
-          "description": "Compartilha notas de Folha de cedro na proposta amadeirado especiado (EDT (5 a 15%)).",
-          "linkedPerfumeId": "dolce-gabbana-blue-jasmine"
-        },
-        {
-          "name": "Beauty Flower Luxe",
-          "brand": "Mont'anne",
-          "similarityLabel": "Proposta amadeirado e especiado semelhante (82%)",
-          "priceRange": "R$ 150 a R$ 200 (ref. BR)",
-          "searchQuery": "Mont'anne Beauty Flower Luxe comprar",
-          "description": "Compartilha notas de Folha de cedro na proposta amadeirado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mont-anne-beauty-flower-luxe"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Lxiii",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson Lxiii comprar",
-          "description": "Compartilha notas de Sálvia, Folha de cedro na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxiii"
-        },
-        {
-          "name": "Elite Pour Homme",
-          "brand": "Valentino Viegas",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 175 (ref. BR)",
-          "searchQuery": "Valentino Viegas Elite Pour Homme comprar",
-          "description": "Segue a mesma proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-viegas-elite-pour-homme"
         }
       ]
     }
@@ -511,142 +389,6 @@
     }
   },
   {
-    "id": "chloe-chloe",
-    "name": "Chloé",
-    "brand": "Chloé",
-    "line": "Chloé",
-    "imageUrl": "/images/perfumes/chloe-chloe.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Chloé",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Chloé alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Chloé centrada nos acordes amadeirado e âmbar.",
-    "summary": "Chloé, de Chloé, apresenta construção amadeirado âmbar voltada ao público feminino. Abre com Lichia e Frésia, evolui com Rosa e Lírio-do-Vale e firma base de Âmbar e Cedro da Virgínia.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lichia",
-        "Frésia",
-        "Peônia"
-      ],
-      "coracao": [
-        "Rosa",
-        "Lírio-do-Vale",
-        "Magnólia"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Cedro da Virgínia"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Chloé Chloé (100ml)",
-        "brand": "Chloé",
-        "priceRange": "R$ 340 a R$ 440 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Chloé Chloé comprar",
-        "note": "Versão oficial EDP de Chloé comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Rich Barbour's",
-          "brand": "Barbour's Beauty",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
-          "priceRange": "R$ 60 a R$ 110 (ref. BR)",
-          "searchQuery": "Barbours Beauty Rich Barbour's comprar",
-          "description": "Compartilha notas de Lichia, Frésia, Peônia na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "barbours-beauty-rich-barbour-s"
-        },
-        {
-          "name": "Chloe Fem spray",
-          "brand": "Chloé",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
-          "priceRange": "R$ 980 a R$ 1.250 (ref. BR)",
-          "searchQuery": "Chloé Chloe Fem spray comprar",
-          "description": "Compartilha notas de Lichia, Frésia, Peônia na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "chloe-chloe-fem-spray"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXV (Chloe)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
-          "searchQuery": "Brian Peterson Lxv comprar",
-          "description": "Compartilha notas de Lichia, Frésia, Peônia na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxv-chloe"
-        },
-        {
-          "name": "Forever's",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala Forever's comprar",
-          "description": "Compartilha notas de Frésia, Peônia, Magnólia na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-forever-s"
-        },
-        {
-          "name": "Floratta Fleur d'Éclipse",
-          "brand": "O Boticário",
-          "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 199 a R$ 239 (ref. BR)",
-          "searchQuery": "Floratta Fleur d Eclipse Eau de Parfum comprar",
-          "description": "Compartilha notas de Lichia, Rosa, Âmbar na proposta floral amadeirado (EDP (15 a 18%)).",
-          "linkedPerfumeId": "floratta-fleur-declipse"
-        }
-      ]
-    }
-  },
-  {
     "id": "chloe-chloe-signature-lumineuse",
     "name": "Chloé - Signature Lumineuse",
     "brand": "Chloé",
@@ -768,7 +510,7 @@
           "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         },
         {
-          "name": "Essencial Oud Vanilla Feminino Deo Parfum",
+          "name": "Essencial Oud Vanilla Feminino",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 259 a R$ 299 (ref. BR)",
@@ -906,7 +648,7 @@
           "linkedPerfumeId": "par-fun-se"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -1017,7 +759,7 @@
           "linkedPerfumeId": "viktor-rolf-viktor-rolf-flowerbomb-frozen-flower"
         },
         {
-          "name": "Angel Elixir Eau de Parfum",
+          "name": "Angel Elixir",
           "brand": "Mugler",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 680 a R$ 870 (ref. BR)",
@@ -1139,7 +881,7 @@
       },
       "similares": [
         {
-          "name": "Olympéa Extrait de Parfum",
+          "name": "Olympéa",
           "brand": "Rabanne",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (85%)",
           "priceRange": "R$ 460 a R$ 790 (ref. BR)",
@@ -1687,7 +1429,7 @@
           "linkedPerfumeId": "itb-my-duality"
         },
         {
-          "name": "LII - Inspiração Olfativa Amarige | Givenchy -",
+          "name": "LII - Inspiração Olfativa Amarige | Givenchy",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -1709,7 +1451,7 @@
   },
   {
     "id": "chloe-edp",
-    "name": "Chloé Eau de Parfum",
+    "name": "Chloé",
     "brand": "Chloé",
     "line": "Chloé Signature",
     "imageUrl": "/images/perfumes/chloe-edp.png",
@@ -1834,7 +1576,7 @@
           "linkedPerfumeId": "thera-glow"
         },
         {
-          "name": "Biografia Clássico Feminino Desodorante Colônia",
+          "name": "Biografia Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (86% afim)",
           "priceRange": "R$ 155 a R$ 180 (ref. BR)",
@@ -2109,7 +1851,7 @@
   },
   {
     "id": "chloe-le-parfum-chloe-parfum",
-    "name": "Le Parfum Chloé Parfum",
+    "name": "Le Parfum Chloé",
     "brand": "Chloé",
     "line": "Le",
     "imageUrl": "/images/perfumes/chloe-le-parfum-chloe-parfum.png",
@@ -2349,7 +2091,7 @@
           "linkedPerfumeId": "brian-peterson-vi"
         },
         {
-          "name": "Vintage Tropicália Parfum",
+          "name": "Vintage Tropicália",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 330 a R$ 420 (ref. BR)",
@@ -2750,7 +2492,7 @@
   },
   {
     "id": "chloe-love-story-edp",
-    "name": "Love Story Eau de Parfum",
+    "name": "Love Story",
     "brand": "Chloé",
     "line": "Love Story",
     "imageUrl": "/images/perfumes/chloe-love-story-edp.png",
@@ -2846,7 +2588,7 @@
           "linkedPerfumeId": "miss-dior-blooming-bouquet"
         },
         {
-          "name": "Terrapeutics Bergamota & Flor de Laranjeira Colônia",
+          "name": "Terrapeutics Bergamota & Flor de Laranjeira",
           "brand": "Granado",
           "similarityLabel": "Proposta floral branco e cítrico semelhante (81%)",
           "priceRange": "R$ 104 a R$ 125 (ref. BR)",
@@ -2866,7 +2608,7 @@
           "linkedPerfumeId": "thera-garda"
         },
         {
-          "name": "Elegance Eau de Parfum",
+          "name": "Elegance",
           "brand": "Sacratu",
           "similarityLabel": "Contratipo de perfil próximo (74%)",
           "priceRange": "R$ 125 a R$ 159 (ref. BR)",
@@ -3003,7 +2745,7 @@
           "linkedPerfumeId": "nuancielo-tres-chic"
         },
         {
-          "name": "Floratta Gold Desodorante Colônia",
+          "name": "Floratta Gold",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",
@@ -3105,7 +2847,7 @@
           "linkedPerfumeId": "givenchy-irresistible-very-floral"
         },
         {
-          "name": "Biografia Clássico Feminino Desodorante Colônia",
+          "name": "Biografia Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Proposta amadeirado e floral branco semelhante (87%)",
           "priceRange": "R$ 155 a R$ 180 (ref. BR)",
@@ -3270,8 +3012,145 @@
     }
   },
   {
+    "id": "chloe-nomade-edp",
+    "name": "Nomade",
+    "brand": "Chloé",
+    "line": "Nomade",
+    "imageUrl": "/images/perfumes/chloe-nomade-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Chipre Floral Ameixa Mirabelle Musgo",
+    "perfumer": "Perfumaria Chloé",
+    "year": 2018,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Nomade (Chipre Floral Ameixa Mirabelle Musgo)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E8B89C",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Nomade com foco em amadeirado e frutado.",
+    "summary": "Nomade Eau de Parfum de Chloé traz perfil chipre floral ameixa mirabelle musgo com notas de Ameixa Mirabelle, Bergamota, Frésia, Musgo de Carvalho.",
+    "occasions": [
+      "Dia",
+      "Outono",
+      "Primavera",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "frutado",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 78
+      },
+      {
+        "name": "fresco",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Ameixa Mirabelle",
+        "Bergamota",
+        "Limão",
+        "Laranja"
+      ],
+      "coracao": [
+        "Frésia",
+        "Pêssego",
+        "Jasmim",
+        "Rosa"
+      ],
+      "fundo": [
+        "Musgo de Carvalho",
+        "Amberwood",
+        "Patchouli",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Chloé Nomade Eau de Parfum (50ml, 100ml)",
+        "brand": "Chloé",
+        "priceRange": "R$ 580 a R$ 790 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Chloe Nomade Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Nomade de Chloé."
+      },
+      "similares": [
+        {
+          "name": "Coco Mademoiselle",
+          "brand": "Chanel",
+          "similarityLabel": "Alta afinidade amadeirado e frutado (89%)",
+          "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
+          "searchQuery": "Chanel Coco Mademoiselle Eau de Toilette comprar",
+          "description": "Compartilha notas de Bergamota, Laranja, Jasmim na proposta chipre floral fresco (EDT (8 a 14%)).",
+          "linkedPerfumeId": "chanel-coco-mademoiselle-edt"
+        },
+        {
+          "name": "Flowerbomb Bloom",
+          "brand": "Viktor & Rolf",
+          "similarityLabel": "Proposta amadeirado e frutado semelhante (84%)",
+          "priceRange": "R$ 560 a R$ 890 (ref. BR)",
+          "searchQuery": "Viktor & Rolf Flowerbomb Bloom comprar",
+          "description": "Compartilha notas de Frésia, Jasmim, Rosa na proposta floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "viktor-rolf-flowerbomb-bloom"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Garda",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (96%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Garda comprar",
+          "description": "Compartilha notas de Limão, Jasmim, Rosa na proposta floral frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-garda"
+        },
+        {
+          "name": "Hannishe",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Azza Parfums Hannishe comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Musgo de Carvalho na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-hannishe"
+        },
+        {
+          "name": "À Flor da Pele",
+          "brand": "Tânia Bulhões",
+          "similarityLabel": "Alternativa acessível (90% afim)",
+          "priceRange": "R$ 320 a R$ 390 (ref. BR)",
+          "searchQuery": "Tania Bulhoes A Flor da Pele EDP comprar",
+          "description": "Compartilha notas de Patchouli na proposta chipre floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tania-bulhoes-a-flor-da-pele"
+        }
+      ]
+    }
+  },
+  {
     "id": "chloe-nomade-absolu-de",
-    "name": "Nomade Absolu de",
+    "name": "Nomade Absolu de Parfum",
     "brand": "Chloé",
     "line": "Nomade",
     "imageUrl": "/images/perfumes/chloe-nomade-absolu-de.png",
@@ -3385,7 +3264,7 @@
           "linkedPerfumeId": "al-haramain-laventure-femme"
         },
         {
-          "name": "Yes Nós Temos Banana Parfum",
+          "name": "Yes Nós Temos Banana",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 310 a R$ 400 (ref. BR)",
@@ -3476,7 +3355,7 @@
       },
       "similares": [
         {
-          "name": "Elysée Blanc Eau de Parfum",
+          "name": "Elysée Blanc",
           "brand": "O Boticário",
           "similarityLabel": "Proposta amadeirado e frutado semelhante (73%)",
           "priceRange": "R$ 269 a R$ 319 (ref. BR)",
@@ -3485,7 +3364,7 @@
           "linkedPerfumeId": "boticario-elysee-blanc"
         },
         {
-          "name": "Una Clássico Deo Parfum",
+          "name": "Una Clássico",
           "brand": "Natura",
           "similarityLabel": "Proposta amadeirado e frutado semelhante (74%)",
           "priceRange": "R$ 239 a R$ 289 (ref. BR)",
@@ -3516,143 +3395,6 @@
       ]
     },
     "imageUrl": "/images/perfumes/chloe-nomade-absolu.png"
-  },
-  {
-    "id": "chloe-nomade-edp",
-    "name": "Nomade Eau de Parfum",
-    "brand": "Chloé",
-    "line": "Nomade",
-    "imageUrl": "/images/perfumes/chloe-nomade-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Chipre Floral Ameixa Mirabelle Musgo",
-    "perfumer": "Perfumaria Chloé",
-    "year": 2018,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Nomade (Chipre Floral Ameixa Mirabelle Musgo)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#E8B89C",
-    "bottleAccentHex": "#C5A058",
-    "bottleMeaning": "Identidade visual da linha Nomade com foco em amadeirado e frutado.",
-    "summary": "Nomade Eau de Parfum de Chloé traz perfil chipre floral ameixa mirabelle musgo com notas de Ameixa Mirabelle, Bergamota, Frésia, Musgo de Carvalho.",
-    "occasions": [
-      "Dia",
-      "Outono",
-      "Primavera",
-      "Trabalho"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 86,
-      "verao": 70,
-      "outono": 68,
-      "dia": 88,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "frutado",
-        "pct": 86
-      },
-      {
-        "name": "cítrico",
-        "pct": 78
-      },
-      {
-        "name": "fresco",
-        "pct": 76
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Ameixa Mirabelle",
-        "Bergamota",
-        "Limão",
-        "Laranja"
-      ],
-      "coracao": [
-        "Frésia",
-        "Pêssego",
-        "Jasmim",
-        "Rosa"
-      ],
-      "fundo": [
-        "Musgo de Carvalho",
-        "Amberwood",
-        "Patchouli",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Chloé Nomade Eau de Parfum (50ml, 100ml)",
-        "brand": "Chloé",
-        "priceRange": "R$ 580 a R$ 790 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Chloe Nomade Eau de Parfum comprar",
-        "note": "Versão oficial EDP (15 a 20%) dentro da linha Nomade de Chloé."
-      },
-      "similares": [
-        {
-          "name": "Coco Mademoiselle Eau de Toilette",
-          "brand": "Chanel",
-          "similarityLabel": "Alta afinidade amadeirado e frutado (89%)",
-          "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
-          "searchQuery": "Chanel Coco Mademoiselle Eau de Toilette comprar",
-          "description": "Compartilha notas de Bergamota, Laranja, Jasmim na proposta chipre floral fresco (EDT (8 a 14%)).",
-          "linkedPerfumeId": "chanel-coco-mademoiselle-edt"
-        },
-        {
-          "name": "Flowerbomb Bloom",
-          "brand": "Viktor & Rolf",
-          "similarityLabel": "Proposta amadeirado e frutado semelhante (84%)",
-          "priceRange": "R$ 560 a R$ 890 (ref. BR)",
-          "searchQuery": "Viktor & Rolf Flowerbomb Bloom comprar",
-          "description": "Compartilha notas de Frésia, Jasmim, Rosa na proposta floral (EDP (15 a 20%)).",
-          "linkedPerfumeId": "viktor-rolf-flowerbomb-bloom"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Garda",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (96%)",
-          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Garda comprar",
-          "description": "Compartilha notas de Limão, Jasmim, Rosa na proposta floral frutado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-garda"
-        },
-        {
-          "name": "Hannishe",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Azza Parfums Hannishe comprar",
-          "description": "Compartilha notas de Bergamota, Jasmim, Musgo de Carvalho na proposta chipre frutado amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-hannishe"
-        },
-        {
-          "name": "À Flor da Pele",
-          "brand": "Tânia Bulhões",
-          "similarityLabel": "Alternativa acessível (90% afim)",
-          "priceRange": "R$ 320 a R$ 390 (ref. BR)",
-          "searchQuery": "Tania Bulhoes A Flor da Pele EDP comprar",
-          "description": "Compartilha notas de Patchouli na proposta chipre floral (EDP (15 a 20%)).",
-          "linkedPerfumeId": "tania-bulhoes-a-flor-da-pele"
-        }
-      ]
-    }
   },
   {
     "id": "chloe-nomade-naturelle",
@@ -3737,7 +3479,7 @@
       },
       "similares": [
         {
-          "name": "Floratta Gold Desodorante Colônia",
+          "name": "Floratta Gold",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade doce e baunilha (97%)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",
@@ -3746,7 +3488,7 @@
           "linkedPerfumeId": "boticario-floratta-gold"
         },
         {
-          "name": "Ilía Laços Deo Parfum",
+          "name": "Ilía Laços",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade doce e baunilha (97%)",
           "priceRange": "R$ 169 a R$ 199 (ref. BR)",
@@ -4143,7 +3885,7 @@
       },
       "similares": [
         {
-          "name": "Classique Eau de Parfum",
+          "name": "Classique",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (82%)",
           "priceRange": "R$ 560 a R$ 730 (ref. BR)",
@@ -4282,7 +4024,7 @@
       },
       "similares": [
         {
-          "name": "Classique Eau de Parfum",
+          "name": "Classique",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (82%)",
           "priceRange": "R$ 560 a R$ 730 (ref. BR)",
@@ -4464,7 +4206,7 @@
   },
   {
     "id": "chloe-roses-de",
-    "name": "Roses de",
+    "name": "Roses de Chloé",
     "brand": "Chloé",
     "line": "Roses",
     "imageUrl": "/images/perfumes/chloe-roses-de.png",

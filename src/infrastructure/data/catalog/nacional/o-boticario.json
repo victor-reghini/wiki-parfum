@@ -1,10 +1,10 @@
 [
   {
     "id": "boticario-accordes-classico",
-    "name": "Accordes Desodorante Colônia",
+    "name": "Accordes",
     "brand": "O Boticário",
     "line": "Accordes",
-    "imageUrl": "",
+    "imageUrl": "/images/perfumes/boticario-accordes-classico.png",
     "category": "Original",
     "origin": "Nacional",
     "country": "Brasil",
@@ -20,8 +20,8 @@
     "projection": "Moderada (1h30)",
     "bottleColorType": "Frasco Accordes (Floral Amadeirado)",
     "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F4DFB6",
-    "bottleAccentHex": "#B89552",
+    "bottleLiquidHex": "#C2AC76",
+    "bottleAccentHex": "#A49B71",
     "bottleMeaning": "Identidade visual da linha Accordes com foco em floral branco e frutado.",
     "summary": "Accordes Desodorante Colônia de O Boticário traz perfil floral amadeirado com notas de Maçã, Damasco, Ylang-Ylang, Sândalo.",
     "occasions": [
@@ -94,7 +94,7 @@
           "linkedPerfumeId": "dkny-golden-delicious"
         },
         {
-          "name": "Fame Parfum",
+          "name": "Fame",
           "brand": "Rabanne",
           "similarityLabel": "Proposta floral branco e frutado semelhante (87%)",
           "priceRange": "R$ 680 a R$ 870 (ref. BR)",
@@ -103,7 +103,7 @@
           "linkedPerfumeId": "rabanne-fame-parfum"
         },
         {
-          "name": "1989 Eau de Parfum",
+          "name": "1989",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Proposta floral branco e amadeirado semelhante (86%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -253,254 +253,8 @@
     }
   },
   {
-    "id": "boticario-arbo-atlantica",
-    "name": "Arbo Atlântica",
-    "brand": "O Boticário",
-    "line": "Arbo",
-    "imageUrl": "/images/perfumes/boticario-arbo-atlantica.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Aromático",
-    "perfumer": "Perfumaria O Boticário",
-    "concentration": "Desodorante Colônia",
-    "concentrationShort": "Deo Colônia (6 a 12%)",
-    "longevityHours": "5h a 7h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco Arbo (Aromático)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#014232",
-    "bottleAccentHex": "#052D22",
-    "bottleMeaning": "Identidade visual da linha Arbo com foco em amadeirado e aromático.",
-    "summary": "Arbo Atlântica de O Boticário traz perfil aromático com notas de Bergamota, Limão, Sálvia, Patchouli.",
-    "occasions": [
-      "Dia a dia",
-      "Trabalho",
-      "Lazer"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 86,
-      "verao": 70,
-      "outono": 68,
-      "dia": 88,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 40
-      },
-      {
-        "name": "aromático",
-        "pct": 31
-      },
-      {
-        "name": "cítrico",
-        "pct": 18
-      },
-      {
-        "name": "almiscarado",
-        "pct": 11
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Limão",
-        "Cardamomo",
-        "Tangerina",
-        "Hortelã"
-      ],
-      "coracao": [
-        "Sálvia",
-        "Notas Aquosas",
-        "Gálbano",
-        "Acorde Cachoeira Salto Morato"
-      ],
-      "fundo": [
-        "Patchouli",
-        "Musgo",
-        "Vetiver",
-        "Musk",
-        "Cashmeran",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Arbo Atlântica (100ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 150 a R$ 190 (ref. BR)",
-        "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario Arbo Atlantica comprar",
-        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Arbo de O Boticário."
-      },
-      "similares": [
-        {
-          "name": "Kaiak Masculino",
-          "brand": "Natura",
-          "similarityLabel": "Proposta amadeirado e aromático semelhante (81%)",
-          "priceRange": "R$ 65 a R$ 120 (ref. BR)",
-          "searchQuery": "Natura Kaiak Masculino comprar",
-          "description": "Compartilha notas de Bergamota, Musk, Sândalo na proposta aromático aquoso (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "natura-kaiak-masculino"
-        },
-        {
-          "name": "Musk+ Rain",
-          "brand": "Avon",
-          "similarityLabel": "Alta afinidade amadeirado e aromático (94%)",
-          "priceRange": "R$ 75 a R$ 130 (ref. BR)",
-          "searchQuery": "Avon Musk+ Rain comprar",
-          "description": "Compartilha notas de Limão, Cardamomo, Tangerina na proposta aromático (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "avon-musk-rain"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Verticce",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
-          "searchQuery": "Azza Parfums Verticce comprar",
-          "description": "Compartilha notas de Limão, Hortelã, Patchouli na proposta amadeirado aromático azul (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-verticce"
-        }
-      ]
-    }
-  },
-  {
-    "id": "boticario-arbo-botanik",
-    "name": "Arbo Botanic Desodorante Colônia",
-    "brand": "O Boticário",
-    "line": "Arbo",
-    "imageUrl": "/images/perfumes/boticario-arbo-botanik.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Fougère Verde Aromático",
-    "perfumer": "Perfumaria O Boticário",
-    "year": 2021,
-    "concentration": "Desodorante Colônia",
-    "concentrationShort": "Deo Colônia (6 a 12%)",
-    "longevityHours": "5h a 7h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco Arbo (Fougère Verde Aromático)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#7BC47F",
-    "bottleAccentHex": "#2D6A3E",
-    "bottleMeaning": "Identidade visual da linha Arbo com foco em aromático e fresco.",
-    "summary": "Arbo Botanic Desodorante Colônia de O Boticário traz perfil fougère verde aromático com notas de Bergamota, Lima, Lavanda, Vetiver.",
-    "occasions": [
-      "Dia",
-      "Lazer ao ar livre",
-      "Calor"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 86,
-      "verao": 70,
-      "outono": 68,
-      "dia": 88,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "aromático",
-        "pct": 34
-      },
-      {
-        "name": "fresco",
-        "pct": 32
-      },
-      {
-        "name": "cítrico",
-        "pct": 18
-      },
-      {
-        "name": "amadeirado",
-        "pct": 16
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Lima",
-        "Gengibre",
-        "Carambola"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Sálvia",
-        "Chá Verde",
-        "Violeta"
-      ],
-      "fundo": [
-        "Vetiver",
-        "Sândalo",
-        "Musgo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Arbo Botanic Desodorante Colônia (100ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 160 a R$ 185",
-        "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario Arbo Botanic Desodorante Colonia comprar",
-        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Arbo de O Boticário."
-      },
-      "similares": [
-        {
-          "name": "Eternity for Men Eau de Toilette",
-          "brand": "Calvin Klein",
-          "similarityLabel": "Proposta aromático e fresco semelhante (86%)",
-          "priceRange": "R$ 360 a R$ 490 (ref. BR)",
-          "searchQuery": "Calvin Klein Eternity for Men Eau de Toilette comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Sálvia na proposta aromático fougère herbal (EDT (8 a 14%)).",
-          "linkedPerfumeId": "ck-eternity-men-edt"
-        },
-        {
-          "name": "Uomini Desodorante Colônia",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade aromático e fresco (95%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "O Boticario Uomini Desodorante Colonia comprar",
-          "description": "Compartilha notas de Bergamota, Vetiver, Sândalo na proposta fougère aromático limão musgo (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "boticario-uomini-classico"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Artemis",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Artemis comprar",
-          "description": "Compartilha notas de Bergamota, Gengibre, Lavanda na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-artemis"
-        },
-        {
-          "name": "Kaiak Clássico Masculino",
-          "brand": "Natura",
-          "similarityLabel": "Alternativa acessível (86% afim)",
-          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
-          "searchQuery": "Natura Kaiak Classico Masculino 100ml comprar",
-          "description": "Compartilha notas de Bergamota, Sândalo na proposta aromático aquoso moderado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "kaiak-classico"
-        }
-      ]
-    }
-  },
-  {
     "id": "boticario-arbo-classico",
-    "name": "Arbo Desodorante Colônia",
+    "name": "Arbo",
     "brand": "O Boticário",
     "line": "Arbo",
     "imageUrl": "/images/perfumes/boticario-arbo-classico.png",
@@ -627,8 +381,254 @@
     }
   },
   {
+    "id": "boticario-arbo-atlantica",
+    "name": "Arbo Atlântica",
+    "brand": "O Boticário",
+    "line": "Arbo",
+    "imageUrl": "/images/perfumes/boticario-arbo-atlantica.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático",
+    "perfumer": "Perfumaria O Boticário",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Arbo (Aromático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#014232",
+    "bottleAccentHex": "#052D22",
+    "bottleMeaning": "Identidade visual da linha Arbo com foco em amadeirado e aromático.",
+    "summary": "Arbo Atlântica de O Boticário traz perfil aromático com notas de Bergamota, Limão, Sálvia, Patchouli.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 40
+      },
+      {
+        "name": "aromático",
+        "pct": 31
+      },
+      {
+        "name": "cítrico",
+        "pct": 18
+      },
+      {
+        "name": "almiscarado",
+        "pct": 11
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Limão",
+        "Cardamomo",
+        "Tangerina",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Sálvia",
+        "Notas Aquosas",
+        "Gálbano",
+        "Acorde Cachoeira Salto Morato"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Musgo",
+        "Vetiver",
+        "Musk",
+        "Cashmeran",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Arbo Atlântica (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 150 a R$ 190 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Arbo Atlantica comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Arbo de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Kaiak Masculino",
+          "brand": "Natura",
+          "similarityLabel": "Proposta amadeirado e aromático semelhante (81%)",
+          "priceRange": "R$ 65 a R$ 120 (ref. BR)",
+          "searchQuery": "Natura Kaiak Masculino comprar",
+          "description": "Compartilha notas de Bergamota, Musk, Sândalo na proposta aromático aquoso (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-kaiak-masculino"
+        },
+        {
+          "name": "Musk+ Rain",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade amadeirado e aromático (94%)",
+          "priceRange": "R$ 75 a R$ 130 (ref. BR)",
+          "searchQuery": "Avon Musk+ Rain comprar",
+          "description": "Compartilha notas de Limão, Cardamomo, Tangerina na proposta aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-musk-rain"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Verticce",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Verticce comprar",
+          "description": "Compartilha notas de Limão, Hortelã, Patchouli na proposta amadeirado aromático azul (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-verticce"
+        }
+      ]
+    }
+  },
+  {
+    "id": "boticario-arbo-botanik",
+    "name": "Arbo Botanic",
+    "brand": "O Boticário",
+    "line": "Arbo",
+    "imageUrl": "/images/perfumes/boticario-arbo-botanik.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Fougère Verde Aromático",
+    "perfumer": "Perfumaria O Boticário",
+    "year": 2021,
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Arbo (Fougère Verde Aromático)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#7BC47F",
+    "bottleAccentHex": "#2D6A3E",
+    "bottleMeaning": "Identidade visual da linha Arbo com foco em aromático e fresco.",
+    "summary": "Arbo Botanic Desodorante Colônia de O Boticário traz perfil fougère verde aromático com notas de Bergamota, Lima, Lavanda, Vetiver.",
+    "occasions": [
+      "Dia",
+      "Lazer ao ar livre",
+      "Calor"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 34
+      },
+      {
+        "name": "fresco",
+        "pct": 32
+      },
+      {
+        "name": "cítrico",
+        "pct": 18
+      },
+      {
+        "name": "amadeirado",
+        "pct": 16
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Lima",
+        "Gengibre",
+        "Carambola"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Sálvia",
+        "Chá Verde",
+        "Violeta"
+      ],
+      "fundo": [
+        "Vetiver",
+        "Sândalo",
+        "Musgo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Arbo Botanic Desodorante Colônia (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 160 a R$ 185",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Arbo Botanic Desodorante Colonia comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Arbo de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Eternity for Men",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Proposta aromático e fresco semelhante (86%)",
+          "priceRange": "R$ 360 a R$ 490 (ref. BR)",
+          "searchQuery": "Calvin Klein Eternity for Men Eau de Toilette comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Sálvia na proposta aromático fougère herbal (EDT (8 a 14%)).",
+          "linkedPerfumeId": "ck-eternity-men-edt"
+        },
+        {
+          "name": "Uomini",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade aromático e fresco (95%)",
+          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "searchQuery": "O Boticario Uomini Desodorante Colonia comprar",
+          "description": "Compartilha notas de Bergamota, Vetiver, Sândalo na proposta fougère aromático limão musgo (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-uomini-classico"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Artemis",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Artemis comprar",
+          "description": "Compartilha notas de Bergamota, Gengibre, Lavanda na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-artemis"
+        },
+        {
+          "name": "Kaiak Clássico Masculino",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (86% afim)",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
+          "searchQuery": "Natura Kaiak Classico Masculino 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Sândalo na proposta aromático aquoso moderado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "kaiak-classico"
+        }
+      ]
+    }
+  },
+  {
     "id": "boticario-arbo-forest",
-    "name": "Arbo Forest Desodorante Colônia",
+    "name": "Arbo Forest",
     "brand": "O Boticário",
     "line": "Arbo",
     "imageUrl": "/images/perfumes/boticario-arbo-forest.png",
@@ -753,7 +753,7 @@
   },
   {
     "id": "boticario-arbo-intenso",
-    "name": "Arbo Intenso Desodorante Colônia",
+    "name": "Arbo Intenso",
     "brand": "O Boticário",
     "line": "Arbo",
     "imageUrl": "/images/perfumes/boticario-arbo-intenso.png",
@@ -1001,6 +1001,223 @@
           "searchQuery": "Avon 300 Km h Power 100ml comprar",
           "description": "Compartilha notas de Bergamota, Limão-cravo, Lavanda na proposta fougère cítrico (Deo Colônia (6 a 10%)).",
           "linkedPerfumeId": "avon-300-kmh-power"
+        }
+      ]
+    }
+  },
+  {
+    "id": "boticario-boti-baby-do-sol",
+    "name": "Boti Baby do Sol",
+    "brand": "O Boticário",
+    "line": "Boti",
+    "imageUrl": "/images/perfumes/boticario-boti-baby-do-sol.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Amadeirado",
+    "perfumer": "Perfumaria O Boticário",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Boti (Floral Amadeirado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E2BB5B",
+    "bottleAccentHex": "#CEA858",
+    "bottleMeaning": "Identidade visual da linha Boti com foco em floral branco e amadeirado.",
+    "summary": "Boti Baby do Sol de O Boticário traz perfil floral amadeirado com notas de Elemi, Mandarina Rosmarinho, Muguet, Sândalo.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 36
+      },
+      {
+        "name": "amadeirado",
+        "pct": 18
+      },
+      {
+        "name": "baunilha",
+        "pct": 17
+      },
+      {
+        "name": "almiscarado",
+        "pct": 16
+      },
+      {
+        "name": "aromático",
+        "pct": 13
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Elemi",
+        "Mandarina Rosmarinho"
+      ],
+      "coracao": [
+        "Muguet",
+        "Rosa",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Baunilha",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Boti Baby do Sol (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Boti Baby do Sol comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Boti de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "1989",
+          "brand": "Tânia Bulhões",
+          "similarityLabel": "Proposta floral branco e amadeirado semelhante (84%)",
+          "priceRange": "R$ 495 a R$ 633 (ref. BR)",
+          "searchQuery": "Tânia Bulhões 1989 Eau de Parfum comprar",
+          "description": "Compartilha notas de Rosa, Musk na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "tania-bulhoes-1989-eau-de-parfum"
+        },
+        {
+          "name": "All of Me",
+          "brand": "Narciso Rodriguez",
+          "similarityLabel": "Proposta floral branco e amadeirado semelhante (84%)",
+          "priceRange": "R$ 480 a R$ 540 (ref. BR)",
+          "searchQuery": "Narciso Rodriguez All of Me comprar",
+          "description": "Compartilha notas de Rosa, Gerânio, Sândalo na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "narciso-rodriguez-all-of-me"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Compartilha notas de Rosa, Gerânio, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
+        }
+      ]
+    }
+  },
+  {
+    "id": "boticario-boti-baby-lua",
+    "name": "Boti Baby Lua",
+    "brand": "O Boticário",
+    "line": "Boti",
+    "imageUrl": "/images/perfumes/boticario-boti-baby-lua.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Aromático Atalcado",
+    "perfumer": "Perfumaria O Boticário",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Boti (Aromático Atalcado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9781B3",
+    "bottleAccentHex": "#8E79AF",
+    "bottleMeaning": "Identidade visual da linha Boti com foco em aromático e atalcado.",
+    "summary": "Boti Baby Lua de O Boticário traz perfil aromático atalcado com notas de Acorde fresco, Camomila, Acorde atalcado.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 67
+      },
+      {
+        "name": "atalcado",
+        "pct": 33
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde fresco"
+      ],
+      "coracao": [
+        "Camomila"
+      ],
+      "fundo": [
+        "Acorde atalcado"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Boti Baby Lua (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Boti Baby Lua comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Boti de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Avengers",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade aromático (90%)",
+          "priceRange": "R$ 10 a R$ 30 (ref. BR)",
+          "searchQuery": "Avon Avengers comprar",
+          "description": "Compartilha notas de Acorde fresco na proposta aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-avengers"
+        },
+        {
+          "name": "Urbano",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade aromático (90%)",
+          "priceRange": "R$ 170 a R$ 300 (ref. BR)",
+          "searchQuery": "Natura Urbano comprar",
+          "description": "Compartilha notas de Acorde fresco na proposta aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-urbano"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "FLORA",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (70%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala FLORA comprar",
+          "description": "Segue a mesma proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-flora"
         }
       ]
     }
@@ -1332,7 +1549,7 @@
       },
       "similares": [
         {
-          "name": "Parfum Invictus Victory Absolu",
+          "name": "Invictus Victory Absolu",
           "brand": "Rabanne",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (86%)",
           "priceRange": "R$ 1.520 a R$ 1.940 (ref. BR)",
@@ -1584,7 +1801,7 @@
       },
       "similares": [
         {
-          "name": "Segredo Eau de Parfum",
+          "name": "Segredo",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Alta afinidade floral branco e amadeirado (95%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -1713,7 +1930,7 @@
           "linkedPerfumeId": "creed-absolu-aventus"
         },
         {
-          "name": "The Blend Cardamom Eau de Parfum",
+          "name": "The Blend Cardamom",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e aromático (89%)",
           "priceRange": "R$ 309 a R$ 359 (ref. BR)",
@@ -1733,7 +1950,7 @@
           "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         },
         {
-          "name": "Humor a Dois Desodorante Colônia",
+          "name": "Humor a Dois",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (95% afim)",
           "priceRange": "R$ 125 a R$ 155 (ref. BR)",
@@ -1746,7 +1963,7 @@
   },
   {
     "id": "boticario-botica-214-golden-gardenia",
-    "name": "Botica 214 Golden Gardênia Eau de Parfum",
+    "name": "Botica 214 Golden Gardênia",
     "brand": "O Boticário",
     "line": "Botica 214",
     "imageUrl": "/images/perfumes/boticario-botica-214-golden-gardenia.png",
@@ -2100,7 +2317,7 @@
           "linkedPerfumeId": "boticario-men-galbe"
         },
         {
-          "name": "Ralph's Club Eau de Parfum",
+          "name": "Ralph's Club",
           "brand": "Ralph Lauren",
           "similarityLabel": "Proposta aromático e amadeirado semelhante (78%)",
           "priceRange": "R$ 580 a R$ 760 (ref. BR)",
@@ -2492,7 +2709,7 @@
   },
   {
     "id": "boti-boticollection-anni",
-    "name": "Boticollection Anni Desodorante Colônia",
+    "name": "Boticollection Anni",
     "brand": "O Boticário",
     "line": "Boticollection",
     "isPartialSheet": true,
@@ -2567,7 +2784,7 @@
       },
       "similares": [
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -2576,7 +2793,7 @@
           "linkedPerfumeId": "mahogany-make-me-fever-rouge"
         },
         {
-          "name": "Malbec Icon Desodorante Colônia",
+          "name": "Malbec Icon",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -2694,7 +2911,7 @@
           "linkedPerfumeId": "montale-roses-musk"
         },
         {
-          "name": "1989 Eau de Parfum",
+          "name": "1989",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Proposta floral branco e amadeirado semelhante (83%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -2820,7 +3037,7 @@
           "linkedPerfumeId": "lattafa-perfumes-velvet-rose"
         },
         {
-          "name": "1989 Eau de Parfum",
+          "name": "1989",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Alta afinidade floral branco e amadeirado (88%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -2971,7 +3188,7 @@
   },
   {
     "id": "boti-boticollection-horizonte",
-    "name": "Boticollection Horizonte Desodorante Colônia",
+    "name": "Boticollection Horizonte",
     "brand": "O Boticário",
     "line": "Boticollection",
     "isPartialSheet": true,
@@ -3046,7 +3263,7 @@
       },
       "similares": [
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -3055,7 +3272,7 @@
           "linkedPerfumeId": "mahogany-make-me-fever-rouge"
         },
         {
-          "name": "Malbec Icon Desodorante Colônia",
+          "name": "Malbec Icon",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -3302,7 +3519,7 @@
       },
       "similares": [
         {
-          "name": "Segredo Eau de Parfum",
+          "name": "Segredo",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (85%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -3335,7 +3552,7 @@
   },
   {
     "id": "boti-boticollection-styletto",
-    "name": "Boticollection Styletto Desodorante Colônia",
+    "name": "Boticollection Styletto",
     "brand": "O Boticário",
     "line": "Boticollection",
     "isPartialSheet": true,
@@ -3410,7 +3627,7 @@
       },
       "similares": [
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -3419,7 +3636,7 @@
           "linkedPerfumeId": "mahogany-make-me-fever-rouge"
         },
         {
-          "name": "Malbec Icon Desodorante Colônia",
+          "name": "Malbec Icon",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -3443,10 +3660,10 @@
   },
   {
     "id": "boticario-insensatez-deo-colonia",
-    "name": "Insensatez Desodorante Colônia",
+    "name": "Insensatez",
     "brand": "O Boticário",
     "line": "Boticollection",
-    "imageUrl": "",
+    "imageUrl": "/images/perfumes/boticario-insensatez-deo-colonia.png",
     "category": "Original",
     "origin": "Nacional",
     "country": "Brasil",
@@ -3461,9 +3678,9 @@
     "longevityHours": "5h a 7h",
     "projection": "Moderada (1h30)",
     "bottleColorType": "Frasco Boticollection (Cítrico Aromático)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#D8E8C8",
-    "bottleAccentHex": "#6B9949",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#D2D2CA",
+    "bottleAccentHex": "#B5B6AE",
     "bottleMeaning": "Identidade visual da linha Boticollection com foco em cítrico e fresco.",
     "summary": "Insensatez Desodorante Colônia de O Boticário traz perfil cítrico aromático com notas de Bergamota, Tangerina, Rosa, Musk.",
     "occasions": [
@@ -3527,7 +3744,7 @@
       },
       "similares": [
         {
-          "name": "CK All Eau de Toilette",
+          "name": "CK All",
           "brand": "Calvin Klein",
           "similarityLabel": "Proposta cítrico e fresco semelhante (85%)",
           "priceRange": "R$ 320 a R$ 450 (ref. BR)",
@@ -3536,7 +3753,7 @@
           "linkedPerfumeId": "ck-all-edt"
         },
         {
-          "name": "Kaiak Clássico Feminino Desodorante Colônia",
+          "name": "Kaiak Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade cítrico e fresco (94%)",
           "priceRange": "R$ 154 a R$ 184 (ref. BR)",
@@ -3560,7 +3777,7 @@
   },
   {
     "id": "boticario-thaty-deo-colonia",
-    "name": "Thaty Desodorante Colônia",
+    "name": "Thaty",
     "brand": "O Boticário",
     "line": "Boticollection",
     "imageUrl": "/images/perfumes/boticario-thaty-deo-colonia.png",
@@ -3640,7 +3857,7 @@
       },
       "similares": [
         {
-          "name": "Terrapeutics Lavanda Colônia",
+          "name": "Terrapeutics Lavanda",
           "brand": "Granado",
           "similarityLabel": "Alta afinidade lavanda e aromático (94%)",
           "priceRange": "R$ 104 a R$ 125 (ref. BR)",
@@ -3649,7 +3866,7 @@
           "linkedPerfumeId": "granado-terrap-lavanda"
         },
         {
-          "name": "CK Be Eau de Toilette",
+          "name": "CK Be",
           "brand": "Calvin Klein",
           "similarityLabel": "Proposta lavanda e aromático semelhante (86%)",
           "priceRange": "R$ 290 a R$ 420 (ref. BR)",
@@ -3660,13 +3877,13 @@
       ],
       "inspirados": [
         {
-          "name": "Água de Colônia Lavanda Granado",
+          "name": "Vintage Lavanda",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (79% afim)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
+          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
           "searchQuery": "Granado Agua de Colonia Lavanda Granado comprar",
           "description": "Compartilha notas de Lavanda, Gerânio, Musk na proposta aromático lavanda (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "granado-eau-cologne-lavanda"
+          "linkedPerfumeId": "granado-vintage-lavanda"
         }
       ]
     }
@@ -4243,7 +4460,7 @@
           "linkedPerfumeId": "natura-kaiak-sonar"
         },
         {
-          "name": "Polo Blue Parfum",
+          "name": "Polo Blue",
           "brand": "Ralph Lauren",
           "similarityLabel": "Proposta amadeirado e aromático semelhante (82%)",
           "priceRange": "R$ 680 a R$ 870 (ref. BR)",
@@ -4355,7 +4572,7 @@
       },
       "similares": [
         {
-          "name": "Ralph's Club Eau de Parfum",
+          "name": "Ralph's Club",
           "brand": "Ralph Lauren",
           "similarityLabel": "Alta afinidade amadeirado e aromático (90%)",
           "priceRange": "R$ 580 a R$ 760 (ref. BR)",
@@ -4773,7 +4990,7 @@
   },
   {
     "id": "coffee-man-seduction",
-    "name": "Coffee Man Seduction Desodorante Colônia",
+    "name": "Coffee Man Seduction",
     "brand": "O Boticário",
     "line": "Coffee",
     "imageUrl": "/images/perfumes/coffee-man-seduction.png",
@@ -4862,7 +5079,7 @@
       },
       "similares": [
         {
-          "name": "A*Men Eau de Toilette",
+          "name": "A*Men",
           "brand": "Mugler",
           "similarityLabel": "Alta afinidade doce e baunilha (92%)",
           "priceRange": "R$ 590 a R$ 780 (ref. BR)",
@@ -4895,7 +5112,7 @@
   },
   {
     "id": "coffee-man-sense",
-    "name": "Coffee Man Sense Desodorante Colônia",
+    "name": "Coffee Man Sense",
     "brand": "O Boticário",
     "line": "Coffee",
     "imageUrl": "/images/perfumes/coffee-man-sense.png",
@@ -4982,7 +5199,7 @@
       },
       "similares": [
         {
-          "name": "Wanted Eau de Toilette",
+          "name": "Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Alta afinidade especiado e amadeirado (88%)",
           "priceRange": "R$ 440 a R$ 590 (ref. BR)",
@@ -5133,7 +5350,7 @@
           "linkedPerfumeId": "thera-cosmeticos-fadin"
         },
         {
-          "name": "Essencial Palo Santo Masculino Deo Parfum",
+          "name": "Essencial Palo Santo Masculino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade especiado e amadeirado (90%)",
           "priceRange": "R$ 249 a R$ 289 (ref. BR)",
@@ -5157,7 +5374,7 @@
   },
   {
     "id": "coffee-man-unique",
-    "name": "Coffee Man Unique Desodorante Colônia",
+    "name": "Coffee Man Unique",
     "brand": "O Boticário",
     "line": "Coffee",
     "imageUrl": "/images/perfumes/coffee-man-unique.png",
@@ -5892,7 +6109,7 @@
   },
   {
     "id": "boti-coffee-woman-sense",
-    "name": "Coffee Woman Sense Desodorante Colônia",
+    "name": "Coffee Woman Sense",
     "brand": "O Boticário",
     "line": "Coffee",
     "isPartialSheet": true,
@@ -5967,7 +6184,7 @@
       },
       "similares": [
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -5976,7 +6193,7 @@
           "linkedPerfumeId": "mahogany-make-me-fever-rouge"
         },
         {
-          "name": "Malbec Icon Desodorante Colônia",
+          "name": "Malbec Icon",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -6134,7 +6351,7 @@
   },
   {
     "id": "boti-coffee-woman-unique",
-    "name": "Coffee Woman Unique Desodorante Colônia",
+    "name": "Coffee Woman Unique",
     "brand": "O Boticário",
     "line": "Coffee",
     "isPartialSheet": true,
@@ -6209,7 +6426,7 @@
       },
       "similares": [
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -6218,7 +6435,7 @@
           "linkedPerfumeId": "mahogany-make-me-fever-rouge"
         },
         {
-          "name": "Malbec Icon Desodorante Colônia",
+          "name": "Malbec Icon",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -6758,7 +6975,7 @@
           "linkedPerfumeId": "oui-madeleine-862"
         },
         {
-          "name": "Kiss Me Rosa Marcante Desodorante Colônia",
+          "name": "Kiss Me Rosa Marcante",
           "brand": "Eudora",
           "similarityLabel": "Proposta doce e baunilha semelhante (83%)",
           "priceRange": "R$ 95 a R$ 115 (ref. BR)",
@@ -6769,7 +6986,7 @@
       ],
       "inspirados": [
         {
-          "name": "Cuide-se Bem Deleite Body Splash",
+          "name": "Cuide-se Bem Deleite",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (73% afim)",
           "priceRange": "R$ 69 a R$ 89 (ref. BR)",
@@ -7087,7 +7304,7 @@
       ],
       "inspirados": [
         {
-          "name": "Encanto Irresistível & Poderosa Body Splash",
+          "name": "Encanto Irresistível & Poderosa",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (86% afim)",
           "priceRange": "R$ 49 a R$ 65 (ref. BR)",
@@ -7227,7 +7444,7 @@
   },
   {
     "id": "boticario-cuide-se-bem-boa-noite-splash",
-    "name": "Cuide-se Bem Boa Noite Body Splash",
+    "name": "Cuide-se Bem Boa Noite",
     "brand": "O Boticário",
     "line": "Cuide-se Bem",
     "imageUrl": "/images/perfumes/boticario-cuide-se-bem-boa-noite-splash.png",
@@ -7318,7 +7535,7 @@
           "linkedPerfumeId": "giovanna-baby-classic"
         },
         {
-          "name": "Tododia Algodão Body Splash",
+          "name": "Tododia Algodão",
           "brand": "Natura",
           "similarityLabel": "Proposta atalcado e almiscarado semelhante (86%)",
           "priceRange": "R$ 69 a R$ 84 (ref. BR)",
@@ -7329,7 +7546,7 @@
       ],
       "inspirados": [
         {
-          "name": "Giovanna Baby Lilac Body Splash",
+          "name": "Giovanna Baby Lilac",
           "brand": "Giovanna Baby",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 35 a R$ 55 (ref. BR)",
@@ -7342,7 +7559,7 @@
   },
   {
     "id": "cuide-se-bem-deleite-splash",
-    "name": "Cuide-se Bem Deleite Body Splash",
+    "name": "Cuide-se Bem Deleite",
     "brand": "O Boticário",
     "line": "Cuide-se Bem",
     "imageUrl": "/images/perfumes/cuide-se-bem-deleite-splash.png",
@@ -7433,7 +7650,7 @@
       },
       "similares": [
         {
-          "name": "Nativa SPA Ameixa Body Splash",
+          "name": "Nativa SPA Ameixa",
           "brand": "O Boticário",
           "similarityLabel": "Body splash da mesma casa com ameixa quente",
           "priceRange": "R$ 84 a R$ 104 (ref. BR)",
@@ -7466,7 +7683,7 @@
   },
   {
     "id": "cuide-se-bem-nuvem-splash",
-    "name": "Cuide-se Bem Nuvem Body Splash",
+    "name": "Cuide-se Bem Nuvem",
     "brand": "O Boticário",
     "line": "Cuide-se Bem",
     "isPartialSheet": true,
@@ -7541,7 +7758,7 @@
       },
       "similares": [
         {
-          "name": "Tododia Algodão Body Splash",
+          "name": "Tododia Algodão",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade almiscarado e fresco (97%)",
           "priceRange": "R$ 69 a R$ 84 (ref. BR)",
@@ -7574,7 +7791,7 @@
   },
   {
     "id": "cuide-se-bem-pessegura-splash",
-    "name": "Cuide-se Bem Pessegura Body Splash",
+    "name": "Cuide-se Bem Pessegura",
     "brand": "O Boticário",
     "line": "Cuide-se Bem",
     "isPartialSheet": true,
@@ -7647,7 +7864,7 @@
       },
       "similares": [
         {
-          "name": "Instance Frutas Vermelhas Body Splash",
+          "name": "Instance Frutas Vermelhas",
           "brand": "Eudora",
           "similarityLabel": "Alta afinidade frutado e doce (97%)",
           "priceRange": "R$ 54 a R$ 69 (ref. BR)",
@@ -7656,7 +7873,7 @@
           "linkedPerfumeId": "eudora-instance-frutas-vermelhas-splash"
         },
         {
-          "name": "Giovanna Baby Cherry Body Splash",
+          "name": "Giovanna Baby Cherry",
           "brand": "Giovanna Baby",
           "similarityLabel": "Proposta frutado e doce semelhante (74%)",
           "priceRange": "R$ 34 a R$ 46 (ref. BR)",
@@ -7667,7 +7884,7 @@
       ],
       "inspirados": [
         {
-          "name": "Instance Maracujá Body Splash",
+          "name": "Instance Maracujá",
           "brand": "Eudora",
           "similarityLabel": "Alternativa acessível (85% afim)",
           "priceRange": "R$ 55 a R$ 75 (ref. BR)",
@@ -7680,7 +7897,7 @@
   },
   {
     "id": "cuide-se-bem-rosa-algodao-splash",
-    "name": "Cuide-se Bem Rosa e Algodão Body Splash",
+    "name": "Cuide-se Bem Rosa e Algodão",
     "brand": "O Boticário",
     "line": "Cuide-se Bem",
     "isPartialSheet": true,
@@ -7763,7 +7980,7 @@
           "linkedPerfumeId": "ch-212-nyc-feminino"
         },
         {
-          "name": "Floratta Blue Body Splash",
+          "name": "Floratta Blue",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade floral branco e almiscarado (97%)",
           "priceRange": "R$ 74 a R$ 94 (ref. BR)",
@@ -7781,6 +7998,364 @@
           "searchQuery": "Avon Pur Blanca 75ml comprar",
           "description": "Compartilha notas de Rosa, Almíscar na proposta floral fresco atalcado (Deo Colônia (6 a 10%)).",
           "linkedPerfumeId": "pur-blanca-avon"
+        }
+      ]
+    }
+  },
+  {
+    "id": "boticario-dr-botica-pocao-da-aventura",
+    "name": "Dr. Botica Poção da Aventura",
+    "brand": "O Boticário",
+    "line": "Dr.",
+    "imageUrl": "",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Frutal Floral",
+    "perfumer": "Perfumaria O Boticário",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Dr. (Frutal Floral)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#98CADA",
+    "bottleAccentHex": "#92C2CE",
+    "bottleMeaning": "Identidade visual da linha Dr. com foco em frutado e floral branco.",
+    "summary": "Dr. Botica Poção da Aventura de O Boticário traz perfil frutal floral com notas de Maçã vermelha, Damasco, Peônia, Âmbar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 34
+      },
+      {
+        "name": "floral branco",
+        "pct": 29
+      },
+      {
+        "name": "doce",
+        "pct": 14
+      },
+      {
+        "name": "âmbar",
+        "pct": 12
+      },
+      {
+        "name": "amadeirado",
+        "pct": 11
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã vermelha",
+        "Damasco",
+        "Abacaxi",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Peônia",
+        "Muguet",
+        "Jasmim",
+        "Maçã Verde"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Patchouli",
+        "Musk",
+        "Vanilla",
+        "Praline"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Dr. Botica Poção da Aventura (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Dr. Botica Pocao da Aventura comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Dr. de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Aquavibe Nectarina e Flor de Pêssego",
+          "brand": "Avon",
+          "similarityLabel": "Alta afinidade frutado e floral branco (94%)",
+          "priceRange": "R$ 15 a R$ 35 (ref. BR)",
+          "searchQuery": "Avon Aquavibe Nectarina e Flor de Pessego comprar",
+          "description": "Compartilha notas de Damasco, Mandarina, Jasmim na proposta frutal floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-aquavibe-nectarina-e-flor-de-pessego"
+        },
+        {
+          "name": "Perfect Absolute",
+          "brand": "Marc Jacobs",
+          "similarityLabel": "Alta afinidade frutado e floral branco (90%)",
+          "priceRange": "R$ 629 a R$ 829 (ref. BR)",
+          "searchQuery": "Marc Jacobs Perfect Absolute comprar",
+          "description": "Compartilha notas de Jasmim, Âmbar na proposta floral frutado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "marc-jacobs-perfect-absolute"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aquavibe Ameixa",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (86% afim)",
+          "priceRange": "R$ 5 a R$ 20 (ref. BR)",
+          "searchQuery": "Avon Aquavibe Ameixa comprar",
+          "description": "Compartilha notas de Abacaxi, Muguet, Musk na proposta frutal floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-aquavibe-ameixa"
+        }
+      ]
+    }
+  },
+  {
+    "id": "boticario-dr-botica-pocao-da-coragem",
+    "name": "Dr. Botica Poção da Coragem",
+    "brand": "O Boticário",
+    "line": "Dr.",
+    "imageUrl": "/images/perfumes/boticario-dr-botica-pocao-da-coragem.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Aromático Almiscarado",
+    "perfumer": "Perfumaria O Boticário",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Dr. (Aromático Almiscarado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#96C8D9",
+    "bottleAccentHex": "#8AC0CC",
+    "bottleMeaning": "Identidade visual da linha Dr. com foco em aromático e almiscarado.",
+    "summary": "Dr. Botica Poção da Coragem de O Boticário traz perfil aromático almiscarado com notas de Alecrim, Erva-Doce, Notas Amadeiradas, Musk.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 28
+      },
+      {
+        "name": "almiscarado",
+        "pct": 20
+      },
+      {
+        "name": "âmbar",
+        "pct": 19
+      },
+      {
+        "name": "amadeirado",
+        "pct": 17
+      },
+      {
+        "name": "aquático",
+        "pct": 16
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Alecrim",
+        "Erva-Doce",
+        "Notas Cítricas"
+      ],
+      "coracao": [
+        "Notas Amadeiradas",
+        "Notas Marinhas"
+      ],
+      "fundo": [
+        "Musk",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Dr. Botica Poção da Coragem (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Dr. Botica Pocao da Coragem comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Dr. de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Chardonnay",
+          "brand": "Mahogany",
+          "similarityLabel": "Proposta aromático e almiscarado semelhante (83%)",
+          "priceRange": "R$ 79 a R$ 185 (ref. BR)",
+          "searchQuery": "Mahogany Fragrancia Desodorante Corporal Chardonnay 250ml comprar",
+          "description": "Compartilha notas de Musk na proposta aromático contemporâneo (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "mahogany-chardonnay"
+        },
+        {
+          "name": "Kaiak Masculino",
+          "brand": "Natura",
+          "similarityLabel": "Proposta aromático e almiscarado semelhante (85%)",
+          "priceRange": "R$ 65 a R$ 120 (ref. BR)",
+          "searchQuery": "Natura Kaiak Masculino comprar",
+          "description": "Compartilha notas de Musk na proposta aromático aquoso (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-kaiak-masculino"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Musk+ Exhale",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (80% afim)",
+          "priceRange": "R$ 25 a R$ 50 (ref. BR)",
+          "searchQuery": "Avon Musk+ Exhale comprar",
+          "description": "Compartilha notas de Âmbar na proposta aromático revigorante (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-musk-exhale-body-splash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "boticario-dr-botica-pocao-da-forca",
+    "name": "Dr. Botica Poção Da Força",
+    "brand": "O Boticário",
+    "line": "Dr.",
+    "imageUrl": "/images/perfumes/boticario-dr-botica-pocao-da-forca.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Doce Cítrico",
+    "perfumer": "Perfumaria O Boticário",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Dr. (Doce Cítrico)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#886CA9",
+    "bottleAccentHex": "#76619F",
+    "bottleMeaning": "Identidade visual da linha Dr. com foco em doce e cítrico.",
+    "summary": "Dr. Botica Poção Da Força de O Boticário traz perfil doce cítrico com notas de Limão, Laranja, Jasmim Transparente, Musk.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 25
+      },
+      {
+        "name": "cítrico",
+        "pct": 23
+      },
+      {
+        "name": "almiscarado",
+        "pct": 23
+      },
+      {
+        "name": "âmbar",
+        "pct": 15
+      },
+      {
+        "name": "floral branco",
+        "pct": 14
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Limão",
+        "Laranja",
+        "Framboesa"
+      ],
+      "coracao": [
+        "Jasmim Transparente",
+        "Madeira Transparente"
+      ],
+      "fundo": [
+        "Musk",
+        "Notas Gourmand",
+        "Âmbar",
+        "Notas Orientais",
+        "Leite",
+        "Amêndoas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Dr. Botica Poção Da Força (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Dr. Botica Pocao Da Forca comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Dr. de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "L04",
+          "brand": "Lussur",
+          "similarityLabel": "Proposta doce e cítrico semelhante (77%)",
+          "priceRange": "R$ 1.050 a R$ 1.310 (ref. BR)",
+          "searchQuery": "Lussur L04 comprar",
+          "description": "Compartilha notas de Framboesa, Jasmim Transparente, Musk na proposta âmbar cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lussur-l04"
+        },
+        {
+          "name": "Absinto Arabian Nigths Feminino",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Proposta doce e cítrico semelhante (76%)",
+          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
+          "searchQuery": "Água de Cheiro Absinto Arabian Nigths Feminino Deo colônia comprar",
+          "description": "Compartilha notas de Laranja, Jasmim Transparente, Âmbar na proposta âmbar cítrico (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-absinto-arabian-nigths-feminino-deo-colonia"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fresh Floral",
+          "brand": "Ciclo Cosméticos",
+          "similarityLabel": "Alternativa acessível (73% afim)",
+          "priceRange": "R$ 49 a R$ 74 (ref. BR)",
+          "searchQuery": "Ciclo Cosméticos Fresh Floral comprar",
+          "description": "Compartilha notas de Limão, Musk, Âmbar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "ciclo-cosmeticos-fresh-floral"
         }
       ]
     }
@@ -8002,7 +8577,7 @@
       },
       "similares": [
         {
-          "name": "Kiss Me Rosa Marcante Desodorante Colônia",
+          "name": "Kiss Me Rosa Marcante",
           "brand": "Eudora",
           "similarityLabel": "Proposta frutado e baunilha semelhante (79%)",
           "priceRange": "R$ 95 a R$ 115 (ref. BR)",
@@ -8022,7 +8597,7 @@
       ],
       "inspirados": [
         {
-          "name": "Egeo Dolce Desodorante Body Spray",
+          "name": "Egeo Dolce",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (87% afim)",
           "priceRange": "R$ 44 a R$ 65 (ref. BR)",
@@ -8281,7 +8856,7 @@
   },
   {
     "id": "boticario-egeo-beat",
-    "name": "Egeo Beat Desodorante Colônia",
+    "name": "Egeo Beat",
     "brand": "O Boticário",
     "line": "Egeo",
     "imageUrl": "",
@@ -8369,7 +8944,7 @@
       },
       "similares": [
         {
-          "name": "Spicebomb Night Vision Eau de Parfum",
+          "name": "Spicebomb Night Vision",
           "brand": "Viktor & Rolf",
           "similarityLabel": "Proposta doce e especiado semelhante (83%)",
           "priceRange": "R$ 680 a R$ 880 (ref. BR)",
@@ -8657,7 +9232,7 @@
           "linkedPerfumeId": "le-male-elixir"
         },
         {
-          "name": "Club 6 Clássico Desodorante Colônia",
+          "name": "Club 6 Clássico",
           "brand": "Eudora",
           "similarityLabel": "Alternativa acessível (88% afim)",
           "priceRange": "R$ 134 a R$ 159 (ref. BR)",
@@ -8670,7 +9245,7 @@
   },
   {
     "id": "boticario-egeo-bomb-purple",
-    "name": "Egeo Bomb Purple Desodorante Colônia",
+    "name": "Egeo Bomb Purple",
     "brand": "O Boticário",
     "line": "Egeo",
     "imageUrl": "/images/perfumes/boticario-egeo-bomb-purple.png",
@@ -8914,7 +9489,7 @@
           "linkedPerfumeId": "bare-vanilla-vs"
         },
         {
-          "name": "Instance Baunilha Body Splash",
+          "name": "Instance Baunilha",
           "brand": "Eudora",
           "similarityLabel": "Alternativa acessível (85% afim)",
           "priceRange": "R$ 54 a R$ 69 (ref. BR)",
@@ -9006,7 +9581,7 @@
       },
       "similares": [
         {
-          "name": "J'adore L'Or Parfum",
+          "name": "J'adore L'Or",
           "brand": "Dior",
           "similarityLabel": "Proposta doce e frutado semelhante (82%)",
           "priceRange": "R$ 1.090 a R$ 1.400 (ref. BR)",
@@ -9138,7 +9713,7 @@
       },
       "similares": [
         {
-          "name": "Cuide-se Bem Deleite Body Splash",
+          "name": "Cuide-se Bem Deleite",
           "brand": "O Boticário",
           "similarityLabel": "Versão mais leve e láctea",
           "priceRange": "R$ 69 a R$ 89 (ref. BR)",
@@ -9167,7 +9742,7 @@
           "linkedPerfumeId": "bare-vanilla-vs"
         },
         {
-          "name": "Kriska Shock Desodorante Colônia",
+          "name": "Kriska Shock",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (94% afim)",
           "priceRange": "R$ 125 a R$ 155 (ref. BR)",
@@ -9179,125 +9754,8 @@
     }
   },
   {
-    "id": "egeo-dolce-colors",
-    "name": "Egeo Dolce Colors Desodorante Colônia",
-    "brand": "O Boticário",
-    "line": "Egeo",
-    "imageUrl": "/images/perfumes/egeo-dolce-colors.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "90ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado Mousse de Framboesa",
-    "perfumer": "O Boticário Studio",
-    "year": 2021,
-    "concentration": "Desodorante Colônia",
-    "concentrationShort": "Deo Colônia (6 a 12%)",
-    "longevityHours": "5h a 7h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco Egeo (Floral Frutado Mousse de Framboesa)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F39CB6",
-    "bottleAccentHex": "#DF7A96",
-    "bottleMeaning": "Identidade visual da linha Egeo com foco em acordes de frutado e doce.",
-    "summary": "Leitura mais leve, frutada e cintilante do Egeo Dolce combinando flor de peônia, mousse cremosa de framboesa e baunilha.",
-    "occasions": [
-      "Dia",
-      "Primavera",
-      "Verão",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 56,
-      "primavera": 90,
-      "verao": 78,
-      "outono": 74,
-      "dia": 88,
-      "noite": 72
-    },
-    "accords": [
-      {
-        "name": "frutado",
-        "pct": 90
-      },
-      {
-        "name": "doce",
-        "pct": 86
-      },
-      {
-        "name": "baunilha",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Cardamomo",
-        "Mandarina",
-        "Pimenta Rosa"
-      ],
-      "coracao": [
-        "Peônia Rosa",
-        "Frésia",
-        "Flor de Lótus",
-        "Jasmim Sambac"
-      ],
-      "fundo": [
-        "Mousse de Framboesa",
-        "Almíscar",
-        "Cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Egeo Dolce Colors Desodorante Colônia (90ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 134 a R$ 159 (ref. BR)",
-        "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario Egeo Dolce Colors Desodorante Colonia comprar",
-        "note": "Variação oficial Deo Colônia (6 a 12%) dentro da linha Egeo de O Boticário."
-      },
-      "similares": [
-        {
-          "name": "VF Bloom Desodorante Colônia",
-          "brand": "WePink",
-          "similarityLabel": "Alta afinidade frutado e doce (97%)",
-          "priceRange": "R$ 119 a R$ 189 (ref. BR)",
-          "searchQuery": "WePink VF Bloom Desodorante Colonia comprar",
-          "description": "Compartilha notas de Mandarina, Pimenta Rosa, Jasmim Sambac na proposta floral frutado adocicado (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "wepink-vf-bloom"
-        },
-        {
-          "name": "Humor Próprio",
-          "brand": "Natura",
-          "similarityLabel": "Alta afinidade frutado e doce (93%)",
-          "priceRange": "R$ 135 a R$ 159 (ref. BR)",
-          "searchQuery": "Natura Humor Proprio 75ml comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Jasmim Sambac, Mousse de Framboesa na proposta floral frutal adocicado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "humor-proprio"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Afrodite",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Afrodite comprar",
-          "description": "Compartilha notas de Mandarina, Pimenta Rosa, Jasmim Sambac na proposta floral frutado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-afrodite"
-        }
-      ]
-    }
-  },
-  {
     "id": "egeo-dolce-body-splash",
-    "name": "Egeo Dolce Desodorante Body Spray",
+    "name": "Egeo Dolce",
     "brand": "O Boticário",
     "line": "Egeo",
     "isPartialSheet": true,
@@ -9393,13 +9851,130 @@
       ],
       "inspirados": [
         {
-          "name": "Mônica Desodorante Colônia",
+          "name": "Mônica",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (86% afim)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
           "searchQuery": "Jequiti Monica colonia 25ml comprar",
           "description": "Compartilha notas de Sorvete de Framboesa, Algodão-Doce, Baunilha na proposta frutal vibrante (Deo Colônia (4 a 6%)).",
           "linkedPerfumeId": "monica-jequiti"
+        }
+      ]
+    }
+  },
+  {
+    "id": "egeo-dolce-colors",
+    "name": "Egeo Dolce Colors",
+    "brand": "O Boticário",
+    "line": "Egeo",
+    "imageUrl": "/images/perfumes/egeo-dolce-colors.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "90ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Mousse de Framboesa",
+    "perfumer": "O Boticário Studio",
+    "year": 2021,
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Egeo (Floral Frutado Mousse de Framboesa)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F39CB6",
+    "bottleAccentHex": "#DF7A96",
+    "bottleMeaning": "Identidade visual da linha Egeo com foco em acordes de frutado e doce.",
+    "summary": "Leitura mais leve, frutada e cintilante do Egeo Dolce combinando flor de peônia, mousse cremosa de framboesa e baunilha.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Verão",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 56,
+      "primavera": 90,
+      "verao": 78,
+      "outono": 74,
+      "dia": 88,
+      "noite": 72
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 90
+      },
+      {
+        "name": "doce",
+        "pct": 86
+      },
+      {
+        "name": "baunilha",
+        "pct": 78
+      },
+      {
+        "name": "floral branco",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo",
+        "Mandarina",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Peônia Rosa",
+        "Frésia",
+        "Flor de Lótus",
+        "Jasmim Sambac"
+      ],
+      "fundo": [
+        "Mousse de Framboesa",
+        "Almíscar",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Egeo Dolce Colors Desodorante Colônia (90ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 134 a R$ 159 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Egeo Dolce Colors Desodorante Colonia comprar",
+        "note": "Variação oficial Deo Colônia (6 a 12%) dentro da linha Egeo de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "VF Bloom",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade frutado e doce (97%)",
+          "priceRange": "R$ 119 a R$ 189 (ref. BR)",
+          "searchQuery": "WePink VF Bloom Desodorante Colonia comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta Rosa, Jasmim Sambac na proposta floral frutado adocicado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "wepink-vf-bloom"
+        },
+        {
+          "name": "Humor Próprio",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade frutado e doce (93%)",
+          "priceRange": "R$ 135 a R$ 159 (ref. BR)",
+          "searchQuery": "Natura Humor Proprio 75ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Jasmim Sambac, Mousse de Framboesa na proposta floral frutal adocicado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "humor-proprio"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Mandarina, Pimenta Rosa, Jasmim Sambac na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
         }
       ]
     }
@@ -9520,7 +10095,7 @@
   },
   {
     "id": "boticario-egeo-hit",
-    "name": "Egeo Hit Desodorante Colônia",
+    "name": "Egeo Hit",
     "brand": "O Boticário",
     "line": "Egeo",
     "imageUrl": "/images/perfumes/boticario-egeo-hit.png",
@@ -9633,7 +10208,7 @@
           "linkedPerfumeId": "thera-garda"
         },
         {
-          "name": "Instance Frutas Vermelhas Body Splash",
+          "name": "Instance Frutas Vermelhas",
           "brand": "Eudora",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 54 a R$ 69 (ref. BR)",
@@ -9889,7 +10464,7 @@
   },
   {
     "id": "boti-egeo-original",
-    "name": "Egeo Original Desodorante Colônia",
+    "name": "Egeo Original",
     "brand": "O Boticário",
     "line": "Egeo",
     "isPartialSheet": true,
@@ -9964,7 +10539,7 @@
       },
       "similares": [
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -9973,7 +10548,7 @@
           "linkedPerfumeId": "mahogany-make-me-fever-rouge"
         },
         {
-          "name": "Malbec Icon Desodorante Colônia",
+          "name": "Malbec Icon",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -10126,7 +10701,7 @@
   },
   {
     "id": "egeo-spicy-vibe",
-    "name": "Egeo Spicy Vibe Desodorante Colônia",
+    "name": "Egeo Spicy Vibe",
     "brand": "O Boticário",
     "line": "Egeo",
     "imageUrl": "/images/perfumes/egeo-spicy-vibe.png",
@@ -10222,7 +10797,7 @@
           "linkedPerfumeId": "avatim-bonissimo-gold"
         },
         {
-          "name": "Natura Homem Potence Deo Parfum",
+          "name": "Natura Homem Potence",
           "brand": "Natura",
           "similarityLabel": "Proposta especiado e baunilha semelhante (78%)",
           "priceRange": "R$ 189 a R$ 229 (ref. BR)",
@@ -10246,7 +10821,7 @@
   },
   {
     "id": "egeo-vanilla-vibe",
-    "name": "Egeo Vanilla Vibe Desodorante Colônia",
+    "name": "Egeo Vanilla Vibe",
     "brand": "O Boticário",
     "line": "Egeo",
     "imageUrl": "/images/perfumes/egeo-vanilla-vibe.png",
@@ -10333,7 +10908,7 @@
       },
       "similares": [
         {
-          "name": "Idôle Nectar Eau de Parfum",
+          "name": "Idôle Nectar",
           "brand": "Lancôme",
           "similarityLabel": "Proposta baunilha e doce semelhante (79%)",
           "priceRange": "R$ 620 a R$ 810 (ref. BR)",
@@ -10342,7 +10917,7 @@
           "linkedPerfumeId": "lancome-idole-nectar"
         },
         {
-          "name": "Instance Baunilha Body Splash",
+          "name": "Instance Baunilha",
           "brand": "Eudora",
           "similarityLabel": "Alta afinidade baunilha e doce (89%)",
           "priceRange": "R$ 54 a R$ 69 (ref. BR)",
@@ -10365,129 +10940,8 @@
     }
   },
   {
-    "id": "boticario-elysee-blanc",
-    "name": "Elysée Blanc Eau de Parfum",
-    "brand": "O Boticário",
-    "line": "Elysée",
-    "imageUrl": "/images/perfumes/boticario-elysee-blanc.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Chipre Frutado Jasmim Sambac",
-    "perfumer": "Perfumaria O Boticário",
-    "year": 2019,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Elysée (Chipre Frutado Jasmim Sambac)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F4EFE4",
-    "bottleAccentHex": "#C5A058",
-    "bottleMeaning": "Identidade visual da linha Elysée com foco em floral branco e frutado.",
-    "summary": "Elysée Blanc Eau de Parfum de O Boticário traz perfil chipre frutado jasmim sambac com notas de Pêssego, Ameixa, Jasmim Sambac, Patchouli.",
-    "occasions": [
-      "Dia",
-      "Noite",
-      "Primavera",
-      "Eventos"
-    ],
-    "climateStats": {
-      "inverno": 86,
-      "primavera": 86,
-      "verao": 70,
-      "outono": 84,
-      "dia": 88,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 92
-      },
-      {
-        "name": "frutado",
-        "pct": 84
-      },
-      {
-        "name": "amadeirado",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 74
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pêssego",
-        "Ameixa",
-        "Damasco",
-        "Framboesa",
-        "Pera"
-      ],
-      "coracao": [
-        "Jasmim Sambac",
-        "Rosa Damascena",
-        "Íris",
-        "Lírio-do-Vale"
-      ],
-      "fundo": [
-        "Patchouli",
-        "Sândalo",
-        "Vetiver",
-        "Açúcar Mascavo",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Elysée Blanc Eau de Parfum (50ml, 100ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 269 a R$ 319 (ref. BR)",
-        "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario Elysee Blanc Eau de Parfum comprar",
-        "note": "Versão oficial EDP (15 a 20%) dentro da linha Elysée de O Boticário."
-      },
-      "similares": [
-        {
-          "name": "Claudia Leitte Desodorante Colônia",
-          "brand": "Jequiti",
-          "similarityLabel": "Alta afinidade floral branco e frutado (90%)",
-          "priceRange": "R$ 110 a R$ 149 (ref. BR)",
-          "searchQuery": "Jequiti Claudia Leitte 90ml comprar",
-          "description": "Compartilha notas de Pêssego, Damasco, Jasmim Sambac na proposta chipre sensual frutado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "claudia-leitte-jequiti"
-        },
-        {
-          "name": "Miss Dior Parfum (2024)",
-          "brand": "Dior",
-          "similarityLabel": "Alta afinidade floral branco e frutado (90%)",
-          "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
-          "searchQuery": "Dior Miss Dior Parfum (2024) comprar",
-          "description": "Compartilha notas de Pêssego, Damasco, Framboesa na proposta chipre floral frutado ambarado (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "miss-dior-parfum-2024"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Antiókia",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Antiokia comprar",
-          "description": "Compartilha notas de Pêssego, Framboesa, Pera na proposta floral frutado luminoso (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-antiokia"
-        }
-      ]
-    }
-  },
-  {
     "id": "boticario-elysee-edp",
-    "name": "Elysée Eau de Parfum",
+    "name": "Elysée",
     "brand": "O Boticário",
     "line": "Elysée",
     "imageUrl": "/images/perfumes/boticario-elysee-edp.png",
@@ -10610,8 +11064,129 @@
     }
   },
   {
+    "id": "boticario-elysee-blanc",
+    "name": "Elysée Blanc",
+    "brand": "O Boticário",
+    "line": "Elysée",
+    "imageUrl": "/images/perfumes/boticario-elysee-blanc.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Chipre Frutado Jasmim Sambac",
+    "perfumer": "Perfumaria O Boticário",
+    "year": 2019,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Elysée (Chipre Frutado Jasmim Sambac)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F4EFE4",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Elysée com foco em floral branco e frutado.",
+    "summary": "Elysée Blanc Eau de Parfum de O Boticário traz perfil chipre frutado jasmim sambac com notas de Pêssego, Ameixa, Jasmim Sambac, Patchouli.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Primavera",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 92
+      },
+      {
+        "name": "frutado",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pêssego",
+        "Ameixa",
+        "Damasco",
+        "Framboesa",
+        "Pera"
+      ],
+      "coracao": [
+        "Jasmim Sambac",
+        "Rosa Damascena",
+        "Íris",
+        "Lírio-do-Vale"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Sândalo",
+        "Vetiver",
+        "Açúcar Mascavo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Elysée Blanc Eau de Parfum (50ml, 100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 269 a R$ 319 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Elysee Blanc Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Elysée de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Claudia Leitte",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade floral branco e frutado (90%)",
+          "priceRange": "R$ 110 a R$ 149 (ref. BR)",
+          "searchQuery": "Jequiti Claudia Leitte 90ml comprar",
+          "description": "Compartilha notas de Pêssego, Damasco, Jasmim Sambac na proposta chipre sensual frutado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "claudia-leitte-jequiti"
+        },
+        {
+          "name": "Miss Dior Parfum (2024)",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade floral branco e frutado (90%)",
+          "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
+          "searchQuery": "Dior Miss Dior Parfum (2024) comprar",
+          "description": "Compartilha notas de Pêssego, Damasco, Framboesa na proposta chipre floral frutado ambarado (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "miss-dior-parfum-2024"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Antiókia",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Antiokia comprar",
+          "description": "Compartilha notas de Pêssego, Framboesa, Pera na proposta floral frutado luminoso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-antiokia"
+        }
+      ]
+    }
+  },
+  {
     "id": "boticario-elysee-nuit",
-    "name": "Elysée Nuit Eau de Parfum",
+    "name": "Elysée Nuit",
     "brand": "O Boticário",
     "line": "Elysée",
     "imageUrl": "/images/perfumes/boticario-elysee-nuit.png",
@@ -10698,7 +11273,7 @@
       },
       "similares": [
         {
-          "name": "Una Clássico Deo Parfum",
+          "name": "Una Clássico",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade doce e frutado (97%)",
           "priceRange": "R$ 239 a R$ 289 (ref. BR)",
@@ -10707,7 +11282,7 @@
           "linkedPerfumeId": "natura-una-classico"
         },
         {
-          "name": "Claudia Leitte Desodorante Colônia",
+          "name": "Claudia Leitte",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade doce e frutado (90%)",
           "priceRange": "R$ 110 a R$ 149 (ref. BR)",
@@ -10827,7 +11402,7 @@
           "linkedPerfumeId": "hermes-twilly-d-hermes-eau-poivree"
         },
         {
-          "name": "Segredo Eau de Parfum",
+          "name": "Segredo",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Alta afinidade floral branco e amadeirado (90%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -10838,7 +11413,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -10974,7 +11549,7 @@
   },
   {
     "id": "floratta-blue-body-splash",
-    "name": "Floratta Blue Body Splash",
+    "name": "Floratta Blue",
     "brand": "O Boticário",
     "line": "Floratta",
     "isPartialSheet": true,
@@ -11060,7 +11635,7 @@
           "linkedPerfumeId": "miss-dior-hair-mist"
         },
         {
-          "name": "Pétalas de Rosas Brancas Body Splash",
+          "name": "Pétalas de Rosas Brancas",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade almiscarado e floral branco (97%)",
           "priceRange": "R$ 84 a R$ 104 (ref. BR)",
@@ -11307,7 +11882,7 @@
           "linkedPerfumeId": "vs-love-spell-mist"
         },
         {
-          "name": "Flor de Cerejeira Body Splash",
+          "name": "Flor de Cerejeira",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade floral branco e frutado (89%)",
           "priceRange": "R$ 84 a R$ 104 (ref. BR)",
@@ -11430,7 +12005,7 @@
           "linkedPerfumeId": "floratta-red"
         },
         {
-          "name": "Coco Mademoiselle Eau de Parfum",
+          "name": "Coco Mademoiselle",
           "brand": "Chanel",
           "similarityLabel": "Mesmo eixo rosa, lichia/cítricos e patchouli",
           "priceRange": "R$ 950 a R$ 1.190 (ref. BR)",
@@ -11547,7 +12122,7 @@
       },
       "similares": [
         {
-          "name": "Encanto Irresistível & Poderosa Body Splash",
+          "name": "Encanto Irresistível & Poderosa",
           "brand": "Avon",
           "similarityLabel": "Alta afinidade frutado e doce (90%)",
           "priceRange": "R$ 49 a R$ 65 (ref. BR)",
@@ -11556,7 +12131,7 @@
           "linkedPerfumeId": "avon-encanto-irresistivel-splash"
         },
         {
-          "name": "Jenipapo Desodorante Colônia",
+          "name": "Jenipapo",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alta afinidade frutado e doce (97%)",
           "priceRange": "R$ 110 a R$ 140 (ref. BR)",
@@ -11580,7 +12155,7 @@
   },
   {
     "id": "boticario-floratta-gold",
-    "name": "Floratta Gold Desodorante Colônia",
+    "name": "Floratta Gold",
     "brand": "O Boticário",
     "line": "Floratta",
     "imageUrl": "/images/perfumes/boticario-floratta-gold.png",
@@ -11682,7 +12257,7 @@
           "linkedPerfumeId": "valentino-donna-bir-intense"
         },
         {
-          "name": "Ilía Laços Deo Parfum",
+          "name": "Ilía Laços",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade baunilha e floral branco (97%)",
           "priceRange": "R$ 169 a R$ 199 (ref. BR)",
@@ -11706,7 +12281,7 @@
   },
   {
     "id": "boti-floratta-love-flower",
-    "name": "Floratta Love Flower Desodorante Colônia",
+    "name": "Floratta Love Flower",
     "brand": "O Boticário",
     "line": "Floratta",
     "isPartialSheet": true,
@@ -11781,7 +12356,7 @@
       },
       "similares": [
         {
-          "name": "Glamour Fever Desodorante Colônia",
+          "name": "Glamour Fever",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -11790,7 +12365,7 @@
           "linkedPerfumeId": "boti-glamour-fever"
         },
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -11801,7 +12376,7 @@
       ],
       "inspirados": [
         {
-          "name": "Fragrância Desodorante Corporal Chardonnay 250ml",
+          "name": "Chardonnay",
           "brand": "Mahogany",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -12071,6 +12646,113 @@
     }
   },
   {
+    "id": "boti-floratta-red-body-spray",
+    "name": "Floratta Red",
+    "brand": "O Boticário",
+    "line": "Floratta",
+    "isPartialSheet": true,
+    "imageUrl": "/images/perfumes/boti-floratta-red-body-spray.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Leve",
+    "perfumer": "O Boticário Studio",
+    "concentration": "Desodorante Body Spray",
+    "concentrationShort": "Body Spray (2 a 4%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Floratta (Floral Frutado Leve)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F2E6E1",
+    "bottleAccentHex": "#C69F8E",
+    "bottleMeaning": "Identidade visual da linha Floratta com foco em acordes de floral branco e frutado.",
+    "summary": "Floratta Red Body Spray Desodorante (O Boticário) em concentração Body Spray (2 a 4%), com assinatura floral frutado leve para o catálogo oficial da casa.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Verão",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 88,
+      "verao": 90,
+      "outono": 62,
+      "dia": 92,
+      "noite": 54
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 88
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "fresco",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Acorde Floral branco"
+      ],
+      "coracao": [
+        "Floral"
+      ],
+      "fundo": [
+        "Almíscar (Musk)"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Floratta Red Body Spray Desodorante (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 75 a R$ 285 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Floratta Red Body Spray Desodorante comprar",
+        "note": "Variação oficial Body Spray (2 a 4%) dentro da linha Floratta de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "VF Golden",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 69 a R$ 189 (ref. BR)",
+          "searchQuery": "WePink Body Splash VF Golden Desodorante Colonia 200ml comprar",
+          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "wepink-body-splash-vf-golden"
+        },
+        {
+          "name": "Pink Riviera",
+          "brand": "Mahogany",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 85 a R$ 100 (ref. BR)",
+          "searchQuery": "Mahogany Body Splash Pink Riviera 250ml comprar",
+          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "mahogany-pink-riviera-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Elegance",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
+          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
+          "description": "Compartilha notas de Almíscar (Musk) na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-elegance-edp"
+        }
+      ]
+    }
+  },
+  {
     "id": "floratta-red-blossom",
     "name": "Floratta Red Blossom",
     "brand": "O Boticário",
@@ -12158,7 +12840,7 @@
       },
       "similares": [
         {
-          "name": "Encanto Irresistível & Poderosa Body Splash",
+          "name": "Encanto Irresistível & Poderosa",
           "brand": "Avon",
           "similarityLabel": "Alta afinidade frutado e floral branco (90%)",
           "priceRange": "R$ 49 a R$ 65 (ref. BR)",
@@ -12185,113 +12867,6 @@
           "searchQuery": "Thera Cosmeticos Antiokia comprar",
           "description": "Compartilha notas de Bergamota, Pera, Frutas Vermelhas na proposta floral frutado luminoso (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-antiokia"
-        }
-      ]
-    }
-  },
-  {
-    "id": "boti-floratta-red-body-spray",
-    "name": "Floratta Red Body Spray Desodorante",
-    "brand": "O Boticário",
-    "line": "Floratta",
-    "isPartialSheet": true,
-    "imageUrl": "/images/perfumes/boti-floratta-red-body-spray.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Body Splash",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado Leve",
-    "perfumer": "O Boticário Studio",
-    "concentration": "Desodorante Body Spray",
-    "concentrationShort": "Body Spray (2 a 4%)",
-    "longevityHours": "2h a 4h",
-    "projection": "Suave e refrescante (45min)",
-    "bottleColorType": "Frasco Floratta (Floral Frutado Leve)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F2E6E1",
-    "bottleAccentHex": "#C69F8E",
-    "bottleMeaning": "Identidade visual da linha Floratta com foco em acordes de floral branco e frutado.",
-    "summary": "Floratta Red Body Spray Desodorante (O Boticário) em concentração Body Spray (2 a 4%), com assinatura floral frutado leve para o catálogo oficial da casa.",
-    "occasions": [
-      "Dia",
-      "Primavera",
-      "Verão",
-      "Trabalho",
-      "Lazer"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 88,
-      "verao": 90,
-      "outono": 62,
-      "dia": 92,
-      "noite": 54
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 88
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "fresco",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Acorde Floral branco"
-      ],
-      "coracao": [
-        "Floral"
-      ],
-      "fundo": [
-        "Almíscar (Musk)"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Floratta Red Body Spray Desodorante (100ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 75 a R$ 285 (ref. BR)",
-        "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario Floratta Red Body Spray Desodorante comprar",
-        "note": "Variação oficial Body Spray (2 a 4%) dentro da linha Floratta de O Boticário."
-      },
-      "similares": [
-        {
-          "name": "Body Splash VF Golden Desodorante Colônia 200ml",
-          "brand": "WePink",
-          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 69 a R$ 189 (ref. BR)",
-          "searchQuery": "WePink Body Splash VF Golden Desodorante Colonia 200ml comprar",
-          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "wepink-body-splash-vf-golden"
-        },
-        {
-          "name": "Pink Riviera",
-          "brand": "Mahogany",
-          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
-          "priceRange": "R$ 85 a R$ 100 (ref. BR)",
-          "searchQuery": "Mahogany Body Splash Pink Riviera 250ml comprar",
-          "description": "Compartilha notas de Acorde Floral branco, Floral, Almíscar (Musk) na proposta floral frutado leve (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "mahogany-pink-riviera-splash"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Elegance Eau de Parfum",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (86%)",
-          "priceRange": "R$ 125 a R$ 159 (ref. BR)",
-          "searchQuery": "Sacratu Elegance Eau de Parfum comprar",
-          "description": "Compartilha notas de Almíscar (Musk) na proposta chipre floral pera rosa limpa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-elegance-edp"
         }
       ]
     }
@@ -12925,7 +13500,7 @@
   },
   {
     "id": "glamour-classico",
-    "name": "Glamour Desodorante Colônia",
+    "name": "Glamour",
     "brand": "O Boticário",
     "line": "Glamour",
     "imageUrl": "/images/perfumes/glamour-classico.png",
@@ -13015,7 +13590,7 @@
       },
       "similares": [
         {
-          "name": "Classique Eau de Toilette",
+          "name": "Classique",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Proposta floral branco e atalcado semelhante (79%)",
           "priceRange": "R$ 530 a R$ 690 (ref. BR)",
@@ -13171,7 +13746,7 @@
   },
   {
     "id": "boti-glamour-fever",
-    "name": "Glamour Fever Desodorante Colônia",
+    "name": "Glamour Fever",
     "brand": "O Boticário",
     "line": "Glamour",
     "isPartialSheet": true,
@@ -13246,7 +13821,7 @@
       },
       "similares": [
         {
-          "name": "Floratta Love Flower Desodorante Colônia",
+          "name": "Floratta Love Flower",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -13255,7 +13830,7 @@
           "linkedPerfumeId": "boti-floratta-love-flower"
         },
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -13266,7 +13841,7 @@
       ],
       "inspirados": [
         {
-          "name": "Fragrância Desodorante Corporal Chardonnay 250ml",
+          "name": "Chardonnay",
           "brand": "Mahogany",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -13279,7 +13854,7 @@
   },
   {
     "id": "boti-glamour-gold-glam",
-    "name": "Glamour Gold Glam Desodorante Colônia",
+    "name": "Glamour Gold Glam",
     "brand": "O Boticário",
     "line": "Glamour",
     "isPartialSheet": true,
@@ -13354,7 +13929,7 @@
       },
       "similares": [
         {
-          "name": "Floratta Love Flower Desodorante Colônia",
+          "name": "Floratta Love Flower",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -13363,7 +13938,7 @@
           "linkedPerfumeId": "boti-floratta-love-flower"
         },
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -13374,7 +13949,7 @@
       ],
       "inspirados": [
         {
-          "name": "Fragrância Desodorante Corporal Chardonnay 250ml",
+          "name": "Chardonnay",
           "brand": "Mahogany",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -13587,7 +14162,7 @@
       },
       "similares": [
         {
-          "name": "Aguas Frutales N20 Victorio E Lucchino Edt",
+          "name": "Aguas Frutales N20 Victorio E Lucchino",
           "brand": "Victorio & Lucchino",
           "similarityLabel": "Alta afinidade especiado e floral branco (91%)",
           "priceRange": "R$ 160 a R$ 210 (ref. BR)",
@@ -13596,7 +14171,7 @@
           "linkedPerfumeId": "victorio-lucchino-aguas-frutales-n20-victorio-e-lucchino-edt"
         },
         {
-          "name": "Paradis Rouge 128 Eau de Parfum",
+          "name": "Paradis Rouge 128",
           "brand": "O.U.i Paris",
           "similarityLabel": "Proposta especiado e floral branco semelhante (73%)",
           "priceRange": "R$ 290 a R$ 350 (ref. BR)",
@@ -13753,7 +14328,7 @@
   },
   {
     "id": "boti-glamour-secrets-black-intense",
-    "name": "Glamour Secrets Black Intense Colônia",
+    "name": "Glamour Secrets Black Intense",
     "brand": "O Boticário",
     "line": "Glamour",
     "isPartialSheet": true,
@@ -13828,7 +14403,7 @@
       },
       "similares": [
         {
-          "name": "Floratta Love Flower Desodorante Colônia",
+          "name": "Floratta Love Flower",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -13837,7 +14412,7 @@
           "linkedPerfumeId": "boti-floratta-love-flower"
         },
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -13848,7 +14423,7 @@
       ],
       "inspirados": [
         {
-          "name": "Fragrância Desodorante Corporal Chardonnay 250ml",
+          "name": "Chardonnay",
           "brand": "Mahogany",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -13969,7 +14544,7 @@
           "linkedPerfumeId": "tommy-hilfiger-loud-for-her"
         },
         {
-          "name": "Segredo Eau de Parfum",
+          "name": "Segredo",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Proposta amadeirado e floral branco semelhante (86%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -14601,7 +15176,7 @@
           "linkedPerfumeId": "montale-roses-musk"
         },
         {
-          "name": "My Way Eau de Parfum",
+          "name": "My Way",
           "brand": "Giorgio Armani",
           "similarityLabel": "Proposta floral branco e amadeirado semelhante (83%)",
           "priceRange": "R$ 590 a R$ 780 (ref. BR)",
@@ -14633,249 +15208,8 @@
     }
   },
   {
-    "id": "lily-absolu",
-    "name": "Lily Absolu",
-    "brand": "O Boticário",
-    "line": "Lily",
-    "imageUrl": "/images/perfumes/lily-absolu.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "EDP",
-    "volumeOptions": "75ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutal Oriental",
-    "perfumer": "Casa O Boticário",
-    "year": 2020,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 11h",
-    "projection": "Marcante e refinada (2h)",
-    "bottleColorType": "Vidro Oval Claro com Anel Prateado e Líquido Pêssego",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#F0AE91",
-    "bottleAccentHex": "#C5C9CE",
-    "bottleMeaning": "O tom damasco luminoso reflete o foco na flor de lírio cultivada no jardim do Boticário em Grasse, extraída por enfleurage.",
-    "summary": "Interpretação exuberante e levemente frutada da linha Lily: frangipani branco e pimenta rosa revelam lírio de Grasse, ylang-ylang e osmanthus sobre sândalo e baunilha.",
-    "occasions": [
-      "Eventos",
-      "Noite",
-      "Outono",
-      "Primavera",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 76,
-      "primavera": 86,
-      "verao": 56,
-      "outono": 86,
-      "dia": 76,
-      "noite": 88
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 96
-      },
-      {
-        "name": "frutado",
-        "pct": 74
-      },
-      {
-        "name": "baunilha",
-        "pct": 72
-      },
-      {
-        "name": "atalcado",
-        "pct": 70
-      },
-      {
-        "name": "amadeirado",
-        "pct": 64
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Frangipani Branco",
-        "Pimenta Rosa"
-      ],
-      "coracao": [
-        "Lírio de Grasse",
-        "Ylang-Ylang",
-        "Osmanthus",
-        "Flor de Laranjeira",
-        "Jasmim Sambac"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Sândalo",
-        "Almíscar",
-        "Madeiras Cremosas"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Lily Absolu Eau de Parfum (75ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 279 a R$ 339 (ref. BR)",
-        "stores": "O Boticário, Beleza na Web",
-        "searchQuery": "Lily Absolu Eau de Parfum O Boticario comprar",
-        "note": "Mantém a sofisticação cremosa do Lily clássico com um toque frutado-solar de osmanthus."
-      },
-      "similares": [
-        {
-          "name": "Lily Eau de Parfum",
-          "brand": "O Boticário",
-          "similarityLabel": "Pilar tradicional da mesma família",
-          "priceRange": "R$ 299 a R$ 339 (ref. BR)",
-          "searchQuery": "Lily Eau de Parfum O Boticario comprar",
-          "description": "Mais linear e atalcado no buquê de lírio clássico de enfleurage.",
-          "linkedPerfumeId": "lily-edp"
-        },
-        {
-          "name": "J'adore",
-          "brand": "Dior",
-          "similarityLabel": "Buquê floral branco frutado dourado de referência",
-          "priceRange": "R$ 740 a R$ 940 (ref. BR)",
-          "searchQuery": "Dior Jadore Eau de Parfum comprar",
-          "description": "Explora ylang-ylang, jasmim e pêra com luminosidade clássica francesa.",
-          "linkedPerfumeId": "dior-jadore-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Scapin 245",
-          "brand": "O.U.i Paris",
-          "similarityLabel": "Alta perfumaria floral branca do mesmo grupo",
-          "priceRange": "R$ 289 a R$ 349 (ref. BR)",
-          "searchQuery": "O.U.i Scapin 245 comprar",
-          "description": "Foca em gardênia e jasmim sobre madeira ambarada intensa.",
-          "linkedPerfumeId": "oui-scapin-245"
-        },
-        {
-          "name": "Make Me Fever Off White",
-          "brand": "Mahogany",
-          "similarityLabel": "Alternativa acessível (80% afim)",
-          "priceRange": "R$ 179 a R$ 219 (ref. BR)",
-          "searchQuery": "Mahogany Make Me Fever Off White 100ml comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Lírio de Grasse, Ylang-Ylang na proposta floral oriental amadeirado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "mahogany-make-me-fever-off-white"
-        }
-      ]
-    }
-  },
-  {
-    "id": "lily-body-splash",
-    "name": "Lily Acetinado Body Splash",
-    "brand": "O Boticário",
-    "line": "Lily",
-    "isPartialSheet": true,
-    "imageUrl": "/images/perfumes/lily-body-splash.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Body Splash",
-    "volumeOptions": "200ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Branco Acetinado Leve",
-    "perfumer": "O Boticário Studio",
-    "concentration": "Body Splash Desodorante Colônia",
-    "concentrationShort": "Body Splash (2 a 4%)",
-    "longevityHours": "2h a 4h",
-    "projection": "Suave e refrescante (45min)",
-    "bottleColorType": "Frasco Lily (Floral Branco Acetinado Leve)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F3E5D5",
-    "bottleAccentHex": "#D1A66C",
-    "bottleMeaning": "Identidade visual da linha Lily com foco em acordes de floral branco e fresco.",
-    "summary": "Bruma corporal diária de Lily que envolve a pele com frescor acetinado de lírio branco, pêssego suave e sândalo limpo.",
-    "occasions": [
-      "Dia",
-      "Verão",
-      "Primavera",
-      "Trabalho"
-    ],
-    "climateStats": {
-      "inverno": 46,
-      "primavera": 90,
-      "verao": 86,
-      "outono": 68,
-      "dia": 94,
-      "noite": 60
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 88
-      },
-      {
-        "name": "fresco",
-        "pct": 78
-      },
-      {
-        "name": "almiscarado",
-        "pct": 74
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina",
-        "Pêssego"
-      ],
-      "coracao": [
-        "Lírio Branco",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Lily Acetinado Body Splash (200ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 89 a R$ 119 (ref. BR)",
-        "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario Lily Acetinado Body Splash comprar",
-        "note": "Variação oficial Body Splash (2 a 4%) dentro da linha Lily de O Boticário."
-      },
-      "similares": [
-        {
-          "name": "Pétalas de Rosas Brancas Body Splash",
-          "brand": "Mahogany",
-          "similarityLabel": "Alta afinidade floral branco e fresco (97%)",
-          "priceRange": "R$ 84 a R$ 104 (ref. BR)",
-          "searchQuery": "Mahogany Petalas de Rosas Brancas Body Splash comprar",
-          "description": "Compartilha notas de Lírio Branco, Jasmim, Sândalo na proposta floral branco delicado (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "mahogany-petalas-rosas-brancas-splash"
-        },
-        {
-          "name": "212 NYC Feminino",
-          "brand": "Carolina Herrera",
-          "similarityLabel": "Proposta floral branco e fresco semelhante (81%)",
-          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-          "searchQuery": "Carolina Herrera 212 NYC Feminino 100ml comprar",
-          "description": "Compartilha notas de Mandarina, Lírio Branco, Jasmim na proposta floral amadeirado almiscarado (EDT (10 a 15%)).",
-          "linkedPerfumeId": "ch-212-nyc-feminino"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Cuide-se Bem Rosa e Algodão Body Splash",
-          "brand": "O Boticário",
-          "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 74 a R$ 94 (ref. BR)",
-          "searchQuery": "O Boticario Cuide-se Bem Rosa e Algodao Body Splash comprar",
-          "description": "Compartilha notas de Mandarina, Almíscar na proposta floral delicado rosa e algodão (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "cuide-se-bem-rosa-algodao-splash"
-        }
-      ]
-    }
-  },
-  {
     "id": "lily-edp",
-    "name": "Lily Eau de Parfum",
+    "name": "Lily",
     "brand": "O Boticário",
     "line": "Lily",
     "imageUrl": "/images/perfumes/lily-edp.png",
@@ -15005,6 +15339,247 @@
           "searchQuery": "Avon Pur Blanca comprar",
           "description": "Embora bem menos concentrado, compartilha a delicadeza de flores brancas para o dia a dia.",
           "linkedPerfumeId": "pur-blanca-avon"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lily-absolu",
+    "name": "Lily Absolu",
+    "brand": "O Boticário",
+    "line": "Lily",
+    "imageUrl": "/images/perfumes/lily-absolu.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "75ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutal Oriental",
+    "perfumer": "Casa O Boticário",
+    "year": 2020,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 11h",
+    "projection": "Marcante e refinada (2h)",
+    "bottleColorType": "Vidro Oval Claro com Anel Prateado e Líquido Pêssego",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#F0AE91",
+    "bottleAccentHex": "#C5C9CE",
+    "bottleMeaning": "O tom damasco luminoso reflete o foco na flor de lírio cultivada no jardim do Boticário em Grasse, extraída por enfleurage.",
+    "summary": "Interpretação exuberante e levemente frutada da linha Lily: frangipani branco e pimenta rosa revelam lírio de Grasse, ylang-ylang e osmanthus sobre sândalo e baunilha.",
+    "occasions": [
+      "Eventos",
+      "Noite",
+      "Outono",
+      "Primavera",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 76,
+      "primavera": 86,
+      "verao": 56,
+      "outono": 86,
+      "dia": 76,
+      "noite": 88
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 96
+      },
+      {
+        "name": "frutado",
+        "pct": 74
+      },
+      {
+        "name": "baunilha",
+        "pct": 72
+      },
+      {
+        "name": "atalcado",
+        "pct": 70
+      },
+      {
+        "name": "amadeirado",
+        "pct": 64
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Frangipani Branco",
+        "Pimenta Rosa"
+      ],
+      "coracao": [
+        "Lírio de Grasse",
+        "Ylang-Ylang",
+        "Osmanthus",
+        "Flor de Laranjeira",
+        "Jasmim Sambac"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Sândalo",
+        "Almíscar",
+        "Madeiras Cremosas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Lily Absolu Eau de Parfum (75ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 279 a R$ 339 (ref. BR)",
+        "stores": "O Boticário, Beleza na Web",
+        "searchQuery": "Lily Absolu Eau de Parfum O Boticario comprar",
+        "note": "Mantém a sofisticação cremosa do Lily clássico com um toque frutado-solar de osmanthus."
+      },
+      "similares": [
+        {
+          "name": "Lily",
+          "brand": "O Boticário",
+          "similarityLabel": "Pilar tradicional da mesma família",
+          "priceRange": "R$ 299 a R$ 339 (ref. BR)",
+          "searchQuery": "Lily Eau de Parfum O Boticario comprar",
+          "description": "Mais linear e atalcado no buquê de lírio clássico de enfleurage.",
+          "linkedPerfumeId": "lily-edp"
+        },
+        {
+          "name": "J'adore",
+          "brand": "Dior",
+          "similarityLabel": "Buquê floral branco frutado dourado de referência",
+          "priceRange": "R$ 740 a R$ 940 (ref. BR)",
+          "searchQuery": "Dior Jadore Eau de Parfum comprar",
+          "description": "Explora ylang-ylang, jasmim e pêra com luminosidade clássica francesa.",
+          "linkedPerfumeId": "dior-jadore-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Scapin 245",
+          "brand": "O.U.i Paris",
+          "similarityLabel": "Alta perfumaria floral branca do mesmo grupo",
+          "priceRange": "R$ 289 a R$ 349 (ref. BR)",
+          "searchQuery": "O.U.i Scapin 245 comprar",
+          "description": "Foca em gardênia e jasmim sobre madeira ambarada intensa.",
+          "linkedPerfumeId": "oui-scapin-245"
+        },
+        {
+          "name": "Make Me Fever Off White",
+          "brand": "Mahogany",
+          "similarityLabel": "Alternativa acessível (80% afim)",
+          "priceRange": "R$ 179 a R$ 219 (ref. BR)",
+          "searchQuery": "Mahogany Make Me Fever Off White 100ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Lírio de Grasse, Ylang-Ylang na proposta floral oriental amadeirado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "mahogany-make-me-fever-off-white"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lily-body-splash",
+    "name": "Lily Acetinado",
+    "brand": "O Boticário",
+    "line": "Lily",
+    "isPartialSheet": true,
+    "imageUrl": "/images/perfumes/lily-body-splash.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "200ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Branco Acetinado Leve",
+    "perfumer": "O Boticário Studio",
+    "concentration": "Body Splash Desodorante Colônia",
+    "concentrationShort": "Body Splash (2 a 4%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Lily (Floral Branco Acetinado Leve)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3E5D5",
+    "bottleAccentHex": "#D1A66C",
+    "bottleMeaning": "Identidade visual da linha Lily com foco em acordes de floral branco e fresco.",
+    "summary": "Bruma corporal diária de Lily que envolve a pele com frescor acetinado de lírio branco, pêssego suave e sândalo limpo.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 46,
+      "primavera": 90,
+      "verao": 86,
+      "outono": 68,
+      "dia": 94,
+      "noite": 60
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 88
+      },
+      {
+        "name": "fresco",
+        "pct": 78
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Pêssego"
+      ],
+      "coracao": [
+        "Lírio Branco",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Lily Acetinado Body Splash (200ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 89 a R$ 119 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Lily Acetinado Body Splash comprar",
+        "note": "Variação oficial Body Splash (2 a 4%) dentro da linha Lily de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Pétalas de Rosas Brancas",
+          "brand": "Mahogany",
+          "similarityLabel": "Alta afinidade floral branco e fresco (97%)",
+          "priceRange": "R$ 84 a R$ 104 (ref. BR)",
+          "searchQuery": "Mahogany Petalas de Rosas Brancas Body Splash comprar",
+          "description": "Compartilha notas de Lírio Branco, Jasmim, Sândalo na proposta floral branco delicado (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "mahogany-petalas-rosas-brancas-splash"
+        },
+        {
+          "name": "212 NYC Feminino",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Proposta floral branco e fresco semelhante (81%)",
+          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
+          "searchQuery": "Carolina Herrera 212 NYC Feminino 100ml comprar",
+          "description": "Compartilha notas de Mandarina, Lírio Branco, Jasmim na proposta floral amadeirado almiscarado (EDT (10 a 15%)).",
+          "linkedPerfumeId": "ch-212-nyc-feminino"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Cuide-se Bem Rosa e Algodão",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 74 a R$ 94 (ref. BR)",
+          "searchQuery": "O Boticario Cuide-se Bem Rosa e Algodao Body Splash comprar",
+          "description": "Compartilha notas de Mandarina, Almíscar na proposta floral delicado rosa e algodão (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "cuide-se-bem-rosa-algodao-splash"
         }
       ]
     }
@@ -15346,7 +15921,7 @@
       },
       "similares": [
         {
-          "name": "L'Interdit Eau de Parfum",
+          "name": "L'Interdit",
           "brand": "Givenchy",
           "similarityLabel": "Alta afinidade floral branco e atalcado (90%)",
           "priceRange": "R$ 580 a R$ 780 (ref. BR)",
@@ -15388,7 +15963,7 @@
   },
   {
     "id": "lily-lumiere-edp",
-    "name": "Lily Lumière Eau de Parfum",
+    "name": "Lily Lumière",
     "brand": "O Boticário",
     "line": "Lily",
     "imageUrl": "/images/perfumes/lily-lumiere-edp.png",
@@ -15475,7 +16050,7 @@
       },
       "similares": [
         {
-          "name": "Lily Eau de Parfum",
+          "name": "Lily",
           "brand": "O Boticário",
           "similarityLabel": "Base floral enfleurage original da linha",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -15517,7 +16092,7 @@
   },
   {
     "id": "love-lily-edp",
-    "name": "Love Lily Eau de Parfum",
+    "name": "Love Lily",
     "brand": "O Boticário",
     "line": "Lily",
     "imageUrl": "/images/perfumes/love-lily-edp.png",
@@ -15644,7 +16219,7 @@
   },
   {
     "id": "boticario-linda-classico",
-    "name": "Linda Desodorante Colônia",
+    "name": "Linda",
     "brand": "O Boticário",
     "line": "Linda",
     "imageUrl": "/images/perfumes/boticario-linda-classico.png",
@@ -15739,7 +16314,7 @@
           "linkedPerfumeId": "ch-212-heroes-forever-young"
         },
         {
-          "name": "So Scandal! Eau de Parfum",
+          "name": "So Scandal!",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Alta afinidade floral branco e frutado (90%)",
           "priceRange": "R$ 590 a R$ 770 (ref. BR)",
@@ -16025,7 +16600,7 @@
   },
   {
     "id": "boticario-liz-classico",
-    "name": "Liz Desodorante Colônia",
+    "name": "Liz",
     "brand": "O Boticário",
     "line": "Liz",
     "imageUrl": "/images/perfumes/boticario-liz-classico.png",
@@ -16157,7 +16732,7 @@
   },
   {
     "id": "boticario-liz-flora",
-    "name": "Liz Flora Desodorante Colônia",
+    "name": "Liz Flora",
     "brand": "O Boticário",
     "line": "Liz",
     "imageUrl": "/images/perfumes/boticario-liz-flora.png",
@@ -16242,7 +16817,7 @@
       },
       "similares": [
         {
-          "name": "Lily Eau de Parfum",
+          "name": "Lily",
           "brand": "O Boticário",
           "similarityLabel": "Proposta floral branco e frutado semelhante (83%)",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -16251,7 +16826,7 @@
           "linkedPerfumeId": "lily-edp"
         },
         {
-          "name": "Fame Eau de Parfum",
+          "name": "Fame",
           "brand": "Rabanne",
           "similarityLabel": "Proposta floral branco e frutado semelhante (86%)",
           "priceRange": "R$ 590 a R$ 780 (ref. BR)",
@@ -16284,7 +16859,7 @@
   },
   {
     "id": "boticario-liz-intenso",
-    "name": "Liz Intenso Desodorante Colônia",
+    "name": "Liz Intenso",
     "brand": "O Boticário",
     "line": "Liz",
     "imageUrl": "/images/perfumes/boticario-liz-intenso.png",
@@ -16378,7 +16953,7 @@
           "linkedPerfumeId": "natura-essencial-atrai"
         },
         {
-          "name": "L'Interdit Eau de Parfum",
+          "name": "L'Interdit",
           "brand": "Givenchy",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
           "priceRange": "R$ 580 a R$ 780 (ref. BR)",
@@ -16402,7 +16977,7 @@
   },
   {
     "id": "boti-liz-sublime",
-    "name": "Liz Sublime Desodorante Colônia",
+    "name": "Liz Sublime",
     "brand": "O Boticário",
     "line": "Liz",
     "isPartialSheet": true,
@@ -16477,7 +17052,7 @@
       },
       "similares": [
         {
-          "name": "Floratta Love Flower Desodorante Colônia",
+          "name": "Floratta Love Flower",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -16486,7 +17061,7 @@
           "linkedPerfumeId": "boti-floratta-love-flower"
         },
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -16497,7 +17072,7 @@
       ],
       "inspirados": [
         {
-          "name": "Fragrância Desodorante Corporal Chardonnay 250ml",
+          "name": "Chardonnay",
           "brand": "Mahogany",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -16601,7 +17176,7 @@
           "linkedPerfumeId": "giovanna-baby-giovanna-baby-premium-classic"
         },
         {
-          "name": "CK Be Eau de Toilette",
+          "name": "CK Be",
           "brand": "Calvin Klein",
           "similarityLabel": "Proposta amadeirado e almiscarado semelhante (81%)",
           "priceRange": "R$ 290 a R$ 420 (ref. BR)",
@@ -16619,6 +17194,244 @@
           "searchQuery": "Granado Cardamomo e Gengibre comprar",
           "description": "Compartilha notas de Lavanda, Sândalo, Musk na proposta amadeirado lavanda (Deo Colônia (5 a 12%)).",
           "linkedPerfumeId": "granado-cardamomo-e-gengibre"
+        }
+      ]
+    }
+  },
+  {
+    "id": "malbec-body-spray",
+    "name": "Malbec",
+    "brand": "O Boticário",
+    "line": "Malbec",
+    "isPartialSheet": true,
+    "imageUrl": "/images/perfumes/malbec-body-spray.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Body Splash",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Vínico Leve",
+    "perfumer": "Napoleão Bastos",
+    "concentration": "Body Spray Desodorante",
+    "concentrationShort": "Body Spray (2 a 4%)",
+    "longevityHours": "2h a 4h",
+    "projection": "Suave e refrescante (45min)",
+    "bottleColorType": "Frasco Malbec (Amadeirado Vínico Leve)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#592025",
+    "bottleAccentHex": "#251416",
+    "bottleMeaning": "Identidade visual da linha Malbec com foco em acordes de amadeirado e especiado.",
+    "summary": "Versão corporal refrescante de Malbec para reaplicação diária pós-banho, mantendo o acorde amadeirado seco e especiarias leves.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Trabalho",
+      "Primavera"
+    ],
+    "climateStats": {
+      "inverno": 56,
+      "primavera": 84,
+      "verao": 82,
+      "outono": 76,
+      "dia": 90,
+      "noite": 60
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 84
+      },
+      {
+        "name": "especiado",
+        "pct": 74
+      },
+      {
+        "name": "cítrico",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lima da Pérsia",
+        "Cassis",
+        "Pimenta"
+      ],
+      "coracao": [
+        "Cedro da Virgínia",
+        "Patchouli"
+      ],
+      "fundo": [
+        "Musgo de Carvalho",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Malbec Desodorante Body Spray (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 44 a R$ 59 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Malbec Desodorante Body Spray comprar",
+        "note": "Variação oficial Body Spray (2 a 4%) dentro da linha Malbec de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Essencial Clássico Masculino",
+          "brand": "Natura",
+          "similarityLabel": "Proposta amadeirado e especiado semelhante (85%)",
+          "priceRange": "R$ 239 a R$ 279 (ref. BR)",
+          "searchQuery": "Natura Essencial Classico Masculino Deo Parfum comprar",
+          "description": "Compartilha notas de Cedro da Virgínia, Patchouli, Musgo de Carvalho na proposta amadeirado aromático cedro sândalo (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "essencial-classico-masc"
+        },
+        {
+          "name": "Wanted Tonic",
+          "brand": "Azzaro",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (89%)",
+          "priceRange": "R$ 360 a R$ 650 (ref. BR)",
+          "searchQuery": "Azzaro Wanted Tonic comprar",
+          "description": "Compartilha notas de Patchouli na proposta amadeirado especiado (EDT (8 a 14%)).",
+          "linkedPerfumeId": "azzaro-wanted-tonic"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Musk+ Intense",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (70% afim)",
+          "priceRange": "R$ 42 a R$ 59 (ref. BR)",
+          "searchQuery": "Avon Musk Intense 75ml comprar",
+          "description": "Compartilha notas de Cedro da Virgínia, Patchouli na proposta aromático amadeirado aquático (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "avon-musk-intense"
+        }
+      ]
+    }
+  },
+  {
+    "id": "boticario-malbec-eau-de-parfum",
+    "name": "Malbec",
+    "brand": "O Boticário",
+    "line": "Malbec",
+    "imageUrl": "/images/perfumes/boticario-malbec-eau-de-parfum.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental",
+    "perfumer": "Perfumaria O Boticário",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Malbec (Oriental)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#43151D",
+    "bottleAccentHex": "#1B0B10",
+    "bottleMeaning": "Identidade visual da linha Malbec com foco em amadeirado e especiado.",
+    "summary": "Malbec Eau de Parfum de O Boticário traz perfil oriental com notas de Cardamomo, Pimenta do Reino, Sálvia, Patchouli.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 64,
+      "verao": 32,
+      "outono": 84,
+      "dia": 54,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 39
+      },
+      {
+        "name": "especiado",
+        "pct": 21
+      },
+      {
+        "name": "aromático",
+        "pct": 18
+      },
+      {
+        "name": "âmbar",
+        "pct": 13
+      },
+      {
+        "name": "baunilha",
+        "pct": 9
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo",
+        "Pimenta do Reino",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Sálvia",
+        "Elemi",
+        "Cipreste"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Couro",
+        "Cedro",
+        "Infusão de Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Malbec Eau de Parfum (50ml, 100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 190 a R$ 240 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Malbec Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Malbec de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Boníssimo Gold",
+          "brand": "Avatim",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (91%)",
+          "priceRange": "R$ 169 a R$ 209 (ref. BR)",
+          "searchQuery": "Avatim Bonissimo Gold 100ml comprar",
+          "description": "Compartilha notas de Cardamomo, Bergamota, Sálvia na proposta oriental amadeirado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "avatim-bonissimo-gold"
+        },
+        {
+          "name": "Boss Bottled Elixir",
+          "brand": "Hugo Boss",
+          "similarityLabel": "Alta afinidade amadeirado e especiado (91%)",
+          "priceRange": "R$ 560 a R$ 760 (ref. BR)",
+          "searchQuery": "Hugo Boss Boss Bottled Elixir comprar",
+          "description": "Compartilha notas de Cardamomo, Patchouli, Cedro na proposta oriental especiado incenso vetiver (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "hugo-boss-bottled-elixir"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "XCVII (Imagination)",
+          "brand": "Brian Peterson",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Brian Peterson XCVII (Imagination) comprar",
+          "description": "Compartilha notas de Cardamomo, Cedro na proposta cítrico aromático chá preto ambroxan (EDP (15 a 22%)).",
+          "linkedPerfumeId": "brian-peterson-xcvii-imagination"
+        },
+        {
+          "name": "Bold Intention",
+          "brand": "Eudora",
+          "similarityLabel": "Alternativa acessível (93% afim)",
+          "priceRange": "R$ 85 a R$ 110 (ref. BR)",
+          "searchQuery": "Eudora Bold Intention comprar",
+          "description": "Compartilha notas de Cardamomo, Bergamota, Patchouli na proposta oriental (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-bold-intention"
         }
       ]
     }
@@ -17119,7 +17932,7 @@
           "linkedPerfumeId": "malbec-ultra-bleu"
         },
         {
-          "name": "Acqua di Giò Parfum",
+          "name": "Acqua di Giò",
           "brand": "Giorgio Armani",
           "similarityLabel": "Mesmo perfumista, versão mais densa",
           "priceRange": "R$ 720 a R$ 850 (ref. BR)",
@@ -17128,7 +17941,7 @@
           "linkedPerfumeId": "acqua-di-gio-parfum"
         },
         {
-          "name": "Bleu de Chanel Eau de Parfum",
+          "name": "Bleu de Chanel",
           "brand": "Chanel",
           "similarityLabel": "Vibe aquática-amadeirada sofisticada",
           "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
@@ -17161,7 +17974,7 @@
   },
   {
     "id": "boti-malbec-bleu-body-spray",
-    "name": "Malbec Bleu Desodorante Body Spray",
+    "name": "Malbec Bleu",
     "brand": "O Boticário",
     "line": "Malbec",
     "isPartialSheet": true,
@@ -17235,7 +18048,7 @@
       },
       "similares": [
         {
-          "name": "Body Splash VF Golden Desodorante Colônia 200ml",
+          "name": "VF Golden",
           "brand": "WePink",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
           "priceRange": "R$ 69 a R$ 189 (ref. BR)",
@@ -17255,7 +18068,7 @@
       ],
       "inspirados": [
         {
-          "name": "Elegance Eau de Parfum",
+          "name": "Elegance",
           "brand": "Sacratu",
           "similarityLabel": "Contratipo de perfil próximo (86%)",
           "priceRange": "R$ 125 a R$ 159 (ref. BR)",
@@ -17387,244 +18200,6 @@
     }
   },
   {
-    "id": "malbec-body-spray",
-    "name": "Malbec Desodorante Body Spray",
-    "brand": "O Boticário",
-    "line": "Malbec",
-    "isPartialSheet": true,
-    "imageUrl": "/images/perfumes/malbec-body-spray.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Body Splash",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Vínico Leve",
-    "perfumer": "Napoleão Bastos",
-    "concentration": "Body Spray Desodorante",
-    "concentrationShort": "Body Spray (2 a 4%)",
-    "longevityHours": "2h a 4h",
-    "projection": "Suave e refrescante (45min)",
-    "bottleColorType": "Frasco Malbec (Amadeirado Vínico Leve)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#592025",
-    "bottleAccentHex": "#251416",
-    "bottleMeaning": "Identidade visual da linha Malbec com foco em acordes de amadeirado e especiado.",
-    "summary": "Versão corporal refrescante de Malbec para reaplicação diária pós-banho, mantendo o acorde amadeirado seco e especiarias leves.",
-    "occasions": [
-      "Dia",
-      "Verão",
-      "Trabalho",
-      "Primavera"
-    ],
-    "climateStats": {
-      "inverno": 56,
-      "primavera": 84,
-      "verao": 82,
-      "outono": 76,
-      "dia": 90,
-      "noite": 60
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 84
-      },
-      {
-        "name": "especiado",
-        "pct": 74
-      },
-      {
-        "name": "cítrico",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lima da Pérsia",
-        "Cassis",
-        "Pimenta"
-      ],
-      "coracao": [
-        "Cedro da Virgínia",
-        "Patchouli"
-      ],
-      "fundo": [
-        "Musgo de Carvalho",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Malbec Desodorante Body Spray (100ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 44 a R$ 59 (ref. BR)",
-        "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario Malbec Desodorante Body Spray comprar",
-        "note": "Variação oficial Body Spray (2 a 4%) dentro da linha Malbec de O Boticário."
-      },
-      "similares": [
-        {
-          "name": "Essencial Clássico Masculino Deo Parfum",
-          "brand": "Natura",
-          "similarityLabel": "Proposta amadeirado e especiado semelhante (85%)",
-          "priceRange": "R$ 239 a R$ 279 (ref. BR)",
-          "searchQuery": "Natura Essencial Classico Masculino Deo Parfum comprar",
-          "description": "Compartilha notas de Cedro da Virgínia, Patchouli, Musgo de Carvalho na proposta amadeirado aromático cedro sândalo (Deo Parfum (15 a 20%)).",
-          "linkedPerfumeId": "essencial-classico-masc"
-        },
-        {
-          "name": "Wanted Tonic",
-          "brand": "Azzaro",
-          "similarityLabel": "Alta afinidade amadeirado e especiado (89%)",
-          "priceRange": "R$ 360 a R$ 650 (ref. BR)",
-          "searchQuery": "Azzaro Wanted Tonic comprar",
-          "description": "Compartilha notas de Patchouli na proposta amadeirado especiado (EDT (8 a 14%)).",
-          "linkedPerfumeId": "azzaro-wanted-tonic"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Musk+ Intense",
-          "brand": "Avon",
-          "similarityLabel": "Alternativa acessível (70% afim)",
-          "priceRange": "R$ 42 a R$ 59 (ref. BR)",
-          "searchQuery": "Avon Musk Intense 75ml comprar",
-          "description": "Compartilha notas de Cedro da Virgínia, Patchouli na proposta aromático amadeirado aquático (Deo Colônia (6 a 10%)).",
-          "linkedPerfumeId": "avon-musk-intense"
-        }
-      ]
-    }
-  },
-  {
-    "id": "boticario-malbec-eau-de-parfum",
-    "name": "Malbec Eau de Parfum",
-    "brand": "O Boticário",
-    "line": "Malbec",
-    "imageUrl": "/images/perfumes/boticario-malbec-eau-de-parfum.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Oriental",
-    "perfumer": "Perfumaria O Boticário",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Malbec (Oriental)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#43151D",
-    "bottleAccentHex": "#1B0B10",
-    "bottleMeaning": "Identidade visual da linha Malbec com foco em amadeirado e especiado.",
-    "summary": "Malbec Eau de Parfum de O Boticário traz perfil oriental com notas de Cardamomo, Pimenta do Reino, Sálvia, Patchouli.",
-    "occasions": [
-      "Noite",
-      "Encontros",
-      "Inverno"
-    ],
-    "climateStats": {
-      "inverno": 86,
-      "primavera": 64,
-      "verao": 32,
-      "outono": 84,
-      "dia": 54,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 39
-      },
-      {
-        "name": "especiado",
-        "pct": 21
-      },
-      {
-        "name": "aromático",
-        "pct": 18
-      },
-      {
-        "name": "âmbar",
-        "pct": 13
-      },
-      {
-        "name": "baunilha",
-        "pct": 9
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Cardamomo",
-        "Pimenta do Reino",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Sálvia",
-        "Elemi",
-        "Cipreste"
-      ],
-      "fundo": [
-        "Patchouli",
-        "Couro",
-        "Cedro",
-        "Infusão de Baunilha"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Malbec Eau de Parfum (50ml, 100ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 190 a R$ 240 (ref. BR)",
-        "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario Malbec Eau de Parfum comprar",
-        "note": "Versão oficial EDP (15 a 20%) dentro da linha Malbec de O Boticário."
-      },
-      "similares": [
-        {
-          "name": "Boníssimo Gold",
-          "brand": "Avatim",
-          "similarityLabel": "Alta afinidade amadeirado e especiado (91%)",
-          "priceRange": "R$ 169 a R$ 209 (ref. BR)",
-          "searchQuery": "Avatim Bonissimo Gold 100ml comprar",
-          "description": "Compartilha notas de Cardamomo, Bergamota, Sálvia na proposta oriental amadeirado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "avatim-bonissimo-gold"
-        },
-        {
-          "name": "Boss Bottled Elixir",
-          "brand": "Hugo Boss",
-          "similarityLabel": "Alta afinidade amadeirado e especiado (91%)",
-          "priceRange": "R$ 560 a R$ 760 (ref. BR)",
-          "searchQuery": "Hugo Boss Boss Bottled Elixir comprar",
-          "description": "Compartilha notas de Cardamomo, Patchouli, Cedro na proposta oriental especiado incenso vetiver (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "hugo-boss-bottled-elixir"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XCVII (Imagination)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (87%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson XCVII (Imagination) comprar",
-          "description": "Compartilha notas de Cardamomo, Cedro na proposta cítrico aromático chá preto ambroxan (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-xcvii-imagination"
-        },
-        {
-          "name": "Bold Intention",
-          "brand": "Eudora",
-          "similarityLabel": "Alternativa acessível (93% afim)",
-          "priceRange": "R$ 85 a R$ 110 (ref. BR)",
-          "searchQuery": "Eudora Bold Intention comprar",
-          "description": "Compartilha notas de Cardamomo, Bergamota, Patchouli na proposta oriental (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "eudora-bold-intention"
-        }
-      ]
-    }
-  },
-  {
     "id": "malbec-elegant",
     "name": "Malbec Elegant",
     "brand": "O Boticário",
@@ -17739,7 +18314,7 @@
           "linkedPerfumeId": "nuancielo-ark-of-gold"
         },
         {
-          "name": "Segno Eau de Parfum",
+          "name": "Segno",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (91% afim)",
           "priceRange": "R$ 135 a R$ 169 (ref. BR)",
@@ -18040,7 +18615,7 @@
   },
   {
     "id": "boti-malbec-icon",
-    "name": "Malbec Icon Desodorante Colônia",
+    "name": "Malbec Icon",
     "brand": "O Boticário",
     "line": "Malbec",
     "isPartialSheet": true,
@@ -18115,7 +18690,7 @@
       },
       "similares": [
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -18124,7 +18699,7 @@
           "linkedPerfumeId": "mahogany-make-me-fever-rouge"
         },
         {
-          "name": "Egeo Original Desodorante Colônia",
+          "name": "Egeo Original",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -18405,7 +18980,7 @@
           "linkedPerfumeId": "malbec-magnetic"
         },
         {
-          "name": "Sauvage Eau de Parfum",
+          "name": "Sauvage",
           "brand": "Dior",
           "similarityLabel": "Especiado aromático noturno versátil",
           "priceRange": "R$ 740 a R$ 890 (ref. BR)",
@@ -18569,7 +19144,7 @@
   },
   {
     "id": "boti-malbec-signature-edp",
-    "name": "Malbec Signature Eau de Parfum",
+    "name": "Malbec Signature",
     "brand": "O Boticário",
     "line": "Malbec",
     "isPartialSheet": true,
@@ -18644,7 +19219,7 @@
       },
       "similares": [
         {
-          "name": "Fragrância Desodorante Corporal Make Me Fever Rouge 100ml",
+          "name": "Make Me Fever Rouge",
           "brand": "Mahogany",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 79 a R$ 185 (ref. BR)",
@@ -18653,7 +19228,7 @@
           "linkedPerfumeId": "mahogany-make-me-fever-rouge"
         },
         {
-          "name": "Egeo Original Desodorante Colônia",
+          "name": "Egeo Original",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e almiscarado (97%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -18793,7 +19368,7 @@
           "linkedPerfumeId": "terre-dhermes-edt"
         },
         {
-          "name": "Raiz Eau de Parfum",
+          "name": "Raiz",
           "brand": "Phebo",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (87%)",
           "priceRange": "R$ 260 a R$ 310 (ref. BR)",
@@ -18919,7 +19494,7 @@
           "linkedPerfumeId": "malbec-bleu"
         },
         {
-          "name": "Bleu de Chanel Eau de Parfum",
+          "name": "Bleu de Chanel",
           "brand": "Chanel",
           "similarityLabel": "Elegância azul versátil importada",
           "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
@@ -19069,7 +19644,7 @@
   },
   {
     "id": "boti-malbec-vert-body-spray",
-    "name": "Malbec Vert Desodorante Body Spray",
+    "name": "Malbec Vert",
     "brand": "O Boticário",
     "line": "Malbec",
     "isPartialSheet": true,
@@ -19143,7 +19718,7 @@
       },
       "similares": [
         {
-          "name": "Body Splash VF Golden Desodorante Colônia 200ml",
+          "name": "VF Golden",
           "brand": "WePink",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
           "priceRange": "R$ 69 a R$ 189 (ref. BR)",
@@ -19163,7 +19738,7 @@
       ],
       "inspirados": [
         {
-          "name": "Elegance Eau de Parfum",
+          "name": "Elegance",
           "brand": "Sacratu",
           "similarityLabel": "Contratipo de perfil próximo (86%)",
           "priceRange": "R$ 125 a R$ 159 (ref. BR)",
@@ -20370,7 +20945,7 @@
   },
   {
     "id": "nativa-spa-ameixa-splash",
-    "name": "Nativa SPA Ameixa Body Splash",
+    "name": "Nativa SPA Ameixa",
     "brand": "O Boticário",
     "line": "Nativa SPA",
     "imageUrl": "/images/perfumes/nativa-spa-ameixa-splash.png",
@@ -20469,7 +21044,7 @@
           "linkedPerfumeId": "tododia-ameixa-baunilha-splash"
         },
         {
-          "name": "Cuide-se Bem Deleite Body Splash",
+          "name": "Cuide-se Bem Deleite",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa cremosa e láctea",
           "priceRange": "R$ 69 a R$ 89 (ref. BR)",
@@ -20493,7 +21068,7 @@
   },
   {
     "id": "nativa-spa-ameixa-negra-splash",
-    "name": "Nativa SPA Ameixa Negra Body Splash",
+    "name": "Nativa SPA Ameixa Negra",
     "brand": "O Boticário",
     "line": "Nativa SPA",
     "isPartialSheet": true,
@@ -20594,7 +21169,7 @@
       ],
       "inspirados": [
         {
-          "name": "Nativa SPA Ameixa Body Splash",
+          "name": "Nativa SPA Ameixa",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 84 a R$ 104 (ref. BR)",
@@ -20607,7 +21182,7 @@
   },
   {
     "id": "nativa-spa-baunilha-real-splash",
-    "name": "Nativa SPA Baunilha Real Body Splash",
+    "name": "Nativa SPA Baunilha Real",
     "brand": "O Boticário",
     "line": "Nativa SPA",
     "isPartialSheet": true,
@@ -20699,7 +21274,7 @@
           "linkedPerfumeId": "cheirosa-62-sdj"
         },
         {
-          "name": "Essencial Oud Vanilla Feminino Deo Parfum",
+          "name": "Essencial Oud Vanilla Feminino",
           "brand": "Natura",
           "similarityLabel": "Proposta baunilha e doce semelhante (86%)",
           "priceRange": "R$ 259 a R$ 299 (ref. BR)",
@@ -20710,7 +21285,7 @@
       ],
       "inspirados": [
         {
-          "name": "Nativa SPA Ameixa Body Splash",
+          "name": "Nativa SPA Ameixa",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (75% afim)",
           "priceRange": "R$ 84 a R$ 104 (ref. BR)",
@@ -20723,7 +21298,7 @@
   },
   {
     "id": "boticario-nativa-spa-morango-ruby-splash",
-    "name": "Nativa SPA Morango Ruby Body Splash",
+    "name": "Nativa SPA Morango Ruby",
     "brand": "O Boticário",
     "line": "Nativa SPA",
     "imageUrl": "/images/perfumes/boticario-nativa-spa-morango-ruby-splash.png",
@@ -20805,7 +21380,7 @@
       },
       "similares": [
         {
-          "name": "VF Bloom Desodorante Colônia",
+          "name": "VF Bloom",
           "brand": "WePink",
           "similarityLabel": "Alta afinidade frutado e doce (97%)",
           "priceRange": "R$ 119 a R$ 189 (ref. BR)",
@@ -20814,7 +21389,7 @@
           "linkedPerfumeId": "wepink-vf-bloom"
         },
         {
-          "name": "Niina Secrets Bloom Deo Colônia",
+          "name": "Niina Secrets Bloom",
           "brand": "Eudora",
           "similarityLabel": "Alta afinidade frutado e doce (97%)",
           "priceRange": "R$ 119 a R$ 145 (ref. BR)",
@@ -20825,7 +21400,7 @@
       ],
       "inspirados": [
         {
-          "name": "Encanto Irresistível & Poderosa Body Splash",
+          "name": "Encanto Irresistível & Poderosa",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 49 a R$ 65 (ref. BR)",
@@ -20838,7 +21413,7 @@
   },
   {
     "id": "boticario-nativa-spa-orquidea-noire-splash",
-    "name": "Nativa SPA Orquídea Noire Body Splash",
+    "name": "Nativa SPA Orquídea Noire",
     "brand": "O Boticário",
     "line": "Nativa SPA",
     "imageUrl": "/images/perfumes/boticario-nativa-spa-orquidea-noire-splash.png",
@@ -20921,7 +21496,7 @@
       },
       "similares": [
         {
-          "name": "Angel Elixir Eau de Parfum",
+          "name": "Angel Elixir",
           "brand": "Mugler",
           "similarityLabel": "Alta afinidade floral branco e doce (91%)",
           "priceRange": "R$ 680 a R$ 870 (ref. BR)",
@@ -20930,7 +21505,7 @@
           "linkedPerfumeId": "mugler-angel-elixir"
         },
         {
-          "name": "Magnific Audaz Eau de Parfum",
+          "name": "Magnific Audaz",
           "brand": "Eudora",
           "similarityLabel": "Proposta floral branco e doce semelhante (82%)",
           "priceRange": "R$ 189 a R$ 229 (ref. BR)",
@@ -20954,7 +21529,7 @@
   },
   {
     "id": "nativa-spa-quinoa-splash",
-    "name": "Nativa SPA Quinoa Body Splash",
+    "name": "Nativa SPA Quinoa",
     "brand": "O Boticário",
     "line": "Nativa SPA",
     "isPartialSheet": true,
@@ -21029,7 +21604,7 @@
       },
       "similares": [
         {
-          "name": "Instance Baunilha Body Splash",
+          "name": "Instance Baunilha",
           "brand": "Eudora",
           "similarityLabel": "Alta afinidade baunilha e atalcado (97%)",
           "priceRange": "R$ 54 a R$ 69 (ref. BR)",
@@ -21049,7 +21624,7 @@
       ],
       "inspirados": [
         {
-          "name": "Tododia Noz Pecã e Cacau Body Splash",
+          "name": "Tododia Noz Pecã e Cacau",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (87% afim)",
           "priceRange": "R$ 65 a R$ 85 (ref. BR)",
@@ -21062,7 +21637,7 @@
   },
   {
     "id": "boticario-nativa-spa-rose-splash",
-    "name": "Nativa SPA Rosé Body Splash",
+    "name": "Nativa SPA Rosé",
     "brand": "O Boticário",
     "line": "Nativa SPA",
     "imageUrl": "/images/perfumes/boticario-nativa-spa-rose-splash.png",
@@ -21144,7 +21719,7 @@
       },
       "similares": [
         {
-          "name": "My Burberry Eau de Parfum",
+          "name": "My Burberry",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade fresco e floral branco (97%)",
           "priceRange": "R$ 540 a R$ 690 (ref. BR)",
@@ -21301,7 +21876,7 @@
   },
   {
     "id": "boticario-portinari-deo-colonia",
-    "name": "Portinari Desodorante Colônia",
+    "name": "Portinari",
     "brand": "O Boticário",
     "line": "Portinari",
     "imageUrl": "/images/perfumes/boticario-portinari-deo-colonia.png",
@@ -21389,7 +21964,7 @@
       },
       "similares": [
         {
-          "name": "Attract Desodorante Colônia",
+          "name": "Attract",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
           "priceRange": "R$ 115 a R$ 145 (ref. BR)",
@@ -21398,7 +21973,7 @@
           "linkedPerfumeId": "agua-de-cheiro-attract"
         },
         {
-          "name": "Sauvage Parfum",
+          "name": "Sauvage",
           "brand": "Dior",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (82%)",
           "priceRange": "R$ 840 a R$ 1.020 (ref. BR)",
@@ -21643,7 +22218,7 @@
           "linkedPerfumeId": "vs-amber-romance-mist"
         },
         {
-          "name": "Nativa SPA Ameixa Body Splash",
+          "name": "Nativa SPA Ameixa",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade âmbar e doce (96%)",
           "priceRange": "R$ 84 a R$ 104 (ref. BR)",
@@ -21901,7 +22476,7 @@
       },
       "similares": [
         {
-          "name": "Sauvage Eau de Parfum",
+          "name": "Sauvage",
           "brand": "Dior",
           "similarityLabel": "Mesmo perfil versátil apimentado-amadeirado",
           "priceRange": "R$ 740 a R$ 890 (ref. BR)",
@@ -22034,7 +22609,7 @@
           "linkedPerfumeId": "kaiak-classico"
         },
         {
-          "name": "Acqua di Giò Eau de Toilette",
+          "name": "Acqua di Giò",
           "brand": "Giorgio Armani",
           "similarityLabel": "Frescor cítrico-aromático clássico",
           "priceRange": "R$ 580 a R$ 720 (ref. BR)",
@@ -22188,7 +22763,7 @@
   },
   {
     "id": "quasar-ice",
-    "name": "Quasar Ice Desodorante Colônia",
+    "name": "Quasar Ice",
     "brand": "O Boticário",
     "line": "Quasar",
     "imageUrl": "/images/perfumes/quasar-ice.png",
@@ -22274,7 +22849,7 @@
       },
       "similares": [
         {
-          "name": "Eudora H Acqua Desodorante Colônia",
+          "name": "Eudora H Acqua",
           "brand": "Eudora",
           "similarityLabel": "Alta afinidade aquático e fresco (97%)",
           "priceRange": "R$ 134 a R$ 159 (ref. BR)",
@@ -22541,7 +23116,7 @@
       },
       "similares": [
         {
-          "name": "Defy Eau de Toilette",
+          "name": "Defy",
           "brand": "Calvin Klein",
           "similarityLabel": "Proposta amadeirado e aromático semelhante (81%)",
           "priceRange": "R$ 360 a R$ 480 (ref. BR)",
@@ -22577,6 +23152,486 @@
           "searchQuery": "Avon Musk+ Air comprar",
           "description": "Compartilha notas de Mandarina, Gengibre, Gerânio na proposta aromático cítrico (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "avon-musk-air-deo-colonia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "boticario-sophie-candy",
+    "name": "Sophie Candy",
+    "brand": "O Boticário",
+    "line": "Sophie",
+    "imageUrl": "/images/perfumes/boticario-sophie-candy.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Frutal",
+    "perfumer": "Perfumaria O Boticário",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Sophie (Floral Frutal)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#C45D53",
+    "bottleAccentHex": "#B94754",
+    "bottleMeaning": "Identidade visual da linha Sophie com foco em floral branco e frutado.",
+    "summary": "Sophie Candy de O Boticário traz perfil floral frutal com notas de Laranja, Mandarina, Damasco, Cedro.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 24
+      },
+      {
+        "name": "frutado",
+        "pct": 23
+      },
+      {
+        "name": "cítrico",
+        "pct": 22
+      },
+      {
+        "name": "amadeirado",
+        "pct": 16
+      },
+      {
+        "name": "baunilha",
+        "pct": 15
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja",
+        "Mandarina",
+        "Cassis"
+      ],
+      "coracao": [
+        "Damasco",
+        "Frésia",
+        "Peônia"
+      ],
+      "fundo": [
+        "Cedro",
+        "Baunilha",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Sophie Candy (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 70 a R$ 90 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Sophie Candy comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Sophie de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Dream Amor No Ar",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 75 a R$ 100 (ref. BR)",
+          "searchQuery": "O Boticario Dream Amor No Ar comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Cassis na proposta floral cítrico (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "boticario-dream-amor-no-ar"
+        },
+        {
+          "name": "Chic Carolina",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
+          "priceRange": "R$ 420 a R$ 480 (ref. BR)",
+          "searchQuery": "Carolina Herrera Chic Carolina comprar",
+          "description": "Compartilha notas de Laranja, Frésia, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "carolina-herrera-chic-carolina"
+        },
+        {
+          "name": "Essencial Desejos Feminino",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade floral branco e frutado (90%)",
+          "priceRange": "R$ 220 a R$ 385 (ref. BR)",
+          "searchQuery": "Natura Essencial Desejos Feminino comprar",
+          "description": "Compartilha notas de Laranja, Mandarina, Cedro na proposta floral frutal (EDP (15 a 20%)).",
+          "linkedPerfumeId": "natura-essencial-desejos-feminino"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Blu Fresh",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (76%)",
+          "priceRange": "R$ 55 a R$ 75 (ref. BR)",
+          "searchQuery": "Ohana Kameala Blu Fresh comprar",
+          "description": "Compartilha notas de Cedro, Baunilha na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-blu-fresh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "boticario-sophie-hello",
+    "name": "Sophie Hello",
+    "brand": "O Boticário",
+    "line": "Sophie",
+    "imageUrl": "/images/perfumes/boticario-sophie-hello.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Frutal",
+    "perfumer": "Perfumaria O Boticário",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Sophie (Floral Frutal)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B81868",
+    "bottleAccentHex": "#9F1058",
+    "bottleMeaning": "Identidade visual da linha Sophie com foco em floral branco e frutado.",
+    "summary": "Sophie Hello de O Boticário traz perfil floral frutal com notas de Maçã, Carambola, Muguet, Musk.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 72,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 43
+      },
+      {
+        "name": "frutado",
+        "pct": 24
+      },
+      {
+        "name": "almiscarado",
+        "pct": 17
+      },
+      {
+        "name": "âmbar",
+        "pct": 16
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maçã",
+        "Carambola",
+        "Folhas Verdes"
+      ],
+      "coracao": [
+        "Muguet",
+        "Peônia",
+        "Violeta"
+      ],
+      "fundo": [
+        "Musk",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Sophie Hello (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 70 a R$ 90 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Sophie Hello comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Sophie de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Kaiak 21K Feminino",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade floral branco e frutado (89%)",
+          "priceRange": "R$ 130 a R$ 225 (ref. BR)",
+          "searchQuery": "Natura Kaiak 21K Feminino comprar",
+          "description": "Compartilha notas de Maçã, Muguet, Peônia na proposta floral aquoso (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kaiak-21k-feminino"
+        },
+        {
+          "name": "Vida + Leve Frésia E Flor De Maçã",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade floral branco e frutado (89%)",
+          "priceRange": "R$ 60 a R$ 100 (ref. BR)",
+          "searchQuery": "Jequiti Vida + Leve Fresia E Flor De Maca comprar",
+          "description": "Compartilha notas de Maçã, Musk na proposta floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "jequiti-vida-leve-fresia-e-flor-de-maca"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aquavibe Ameixa",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (82% afim)",
+          "priceRange": "R$ 5 a R$ 20 (ref. BR)",
+          "searchQuery": "Avon Aquavibe Ameixa comprar",
+          "description": "Compartilha notas de Muguet, Violeta, Musk na proposta frutal floral (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-aquavibe-ameixa"
+        }
+      ]
+    }
+  },
+  {
+    "id": "boticario-sophie-like",
+    "name": "Sophie Like",
+    "brand": "O Boticário",
+    "line": "Sophie",
+    "imageUrl": "/images/perfumes/boticario-sophie-like.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "Deo Colônia",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Aromático Lavanda",
+    "perfumer": "Perfumaria O Boticário",
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Sophie (Aromático Lavanda)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#723F68",
+    "bottleAccentHex": "#613168",
+    "bottleMeaning": "Identidade visual da linha Sophie com foco em aromático e lavanda.",
+    "summary": "Sophie Like de O Boticário traz perfil aromático lavanda com notas de Lavanda, Melissa, Âmbar.",
+    "occasions": [
+      "Dia a dia",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 27
+      },
+      {
+        "name": "lavanda",
+        "pct": 25
+      },
+      {
+        "name": "âmbar",
+        "pct": 17
+      },
+      {
+        "name": "almiscarado",
+        "pct": 16
+      },
+      {
+        "name": "amadeirado",
+        "pct": 15
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda"
+      ],
+      "coracao": [
+        "Melissa",
+        "Angélica",
+        "Lavanda"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Musk",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Sophie Like (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 70 a R$ 90 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Sophie Like comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Sophie de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Papai e Bebê",
+          "brand": "Natura",
+          "similarityLabel": "Proposta aromático e lavanda semelhante (75%)",
+          "priceRange": "R$ 40 a R$ 75 (ref. BR)",
+          "searchQuery": "Natura Papai e Bebe comprar",
+          "description": "Compartilha notas de Lavanda, Musk na proposta lavanda aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-papai-e-bebe"
+        },
+        {
+          "name": "Malbec Elegant",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta aromático e lavanda semelhante (73%)",
+          "priceRange": "R$ 199 a R$ 239 (ref. BR)",
+          "searchQuery": "O Boticario Malbec Elegant comprar",
+          "description": "Compartilha notas de Lavanda, Âmbar, Musk na proposta amadeirado floral aromático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "malbec-elegant"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Dr. Botica Poção da Coragem",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (79% afim)",
+          "priceRange": "R$ 60 a R$ 80 (ref. BR)",
+          "searchQuery": "O Boticario Dr. Botica Pocao da Coragem comprar",
+          "description": "Compartilha notas de Âmbar, Musk na proposta aromático almiscarado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-dr-botica-pocao-da-coragem"
+        }
+      ]
+    }
+  },
+  {
+    "id": "the-blend-edp",
+    "name": "The Blend",
+    "brand": "O Boticário",
+    "line": "The Blend",
+    "imageUrl": "/images/perfumes/the-blend-edp.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado Quatro Especiarias",
+    "perfumer": "Adilson Rato e Carmita Magalhães",
+    "year": 2019,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco The Blend (Amadeirado Especiado Quatro Especiarias)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67A38",
+    "bottleAccentHex": "#25211E",
+    "bottleMeaning": "Identidade visual da linha The Blend com foco em acordes de especiado e amadeirado.",
+    "summary": "Alta perfumaria nacional destilada em alambique de cobre: cravo, canela, pimenta preta e noz-moscada envoltas em rum, âmbar, ládano e vetiver.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Eventos",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 94,
+      "primavera": 48,
+      "verao": 18,
+      "outono": 92,
+      "dia": 34,
+      "noite": 96
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 96
+      },
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Rum",
+        "Açafrão",
+        "Bergamota",
+        "Toranja",
+        "Lavanda"
+      ],
+      "coracao": [
+        "Cravo",
+        "Canela",
+        "Pimenta Preta",
+        "Noz-Moscada",
+        "Tuberosa",
+        "Íris",
+        "Sândalo"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Benjoim",
+        "Ládano",
+        "Madeira Guaiac",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário The Blend Eau de Parfum (100ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 309 a R$ 359 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario The Blend Eau de Parfum comprar",
+        "note": "Variação oficial EDP (15 a 20%) dentro da linha The Blend de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Royalmadeira Absoluto",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade especiado e amadeirado (90%)",
+          "priceRange": "R$ 109 a R$ 139 (ref. BR)",
+          "searchQuery": "Jequiti Royalmadeira Absoluto Desodorante Colonia comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Preta, Noz-Moscada na proposta amadeirado elegante mogno (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "jequiti-royalmadeira-absoluto"
+        },
+        {
+          "name": "Essencial Palo Santo Masculino",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade especiado e amadeirado (97%)",
+          "priceRange": "R$ 249 a R$ 289 (ref. BR)",
+          "searchQuery": "Natura Essencial Palo Santo Masculino Deo Parfum comprar",
+          "description": "Compartilha notas de Bergamota, Pimenta Preta, Sândalo na proposta amadeirado especiado palo santo (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "essencial-palo-santo-masc"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Helix Man",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Helix Man comprar",
+          "description": "Compartilha notas de Toranja, Lavanda, Canela na proposta aromático especiado intenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-helix-man"
         }
       ]
     }
@@ -22853,7 +23908,7 @@
   },
   {
     "id": "the-blend-cardamom-edp",
-    "name": "The Blend Cardamom Eau de Parfum",
+    "name": "The Blend Cardamom",
     "brand": "O Boticário",
     "line": "The Blend",
     "imageUrl": "/images/perfumes/the-blend-cardamom-edp.png",
@@ -22939,7 +23994,7 @@
       },
       "similares": [
         {
-          "name": "Essencial Palo Santo Masculino Deo Parfum",
+          "name": "Essencial Palo Santo Masculino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade especiado e amadeirado (97%)",
           "priceRange": "R$ 249 a R$ 289 (ref. BR)",
@@ -22948,7 +24003,7 @@
           "linkedPerfumeId": "essencial-palo-santo-masc"
         },
         {
-          "name": "Royalmadeira Absoluto Desodorante Colônia",
+          "name": "Royalmadeira Absoluto",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade especiado e amadeirado (88%)",
           "priceRange": "R$ 109 a R$ 139 (ref. BR)",
@@ -22971,125 +24026,126 @@
     }
   },
   {
-    "id": "the-blend-edp",
-    "name": "The Blend Eau de Parfum",
+    "id": "boticario-uomini-classico",
+    "name": "Uomini",
     "brand": "O Boticário",
-    "line": "The Blend",
-    "imageUrl": "/images/perfumes/the-blend-edp.png",
+    "line": "Uomini",
+    "imageUrl": "/images/perfumes/boticario-uomini-classico.png",
     "category": "Original",
     "origin": "Nacional",
     "country": "Brasil",
-    "concentrationType": "EDP",
+    "concentrationType": "Deo Colônia",
     "volumeOptions": "100ml",
     "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Especiado Quatro Especiarias",
-    "perfumer": "Adilson Rato e Carmita Magalhães",
-    "year": 2019,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco The Blend (Amadeirado Especiado Quatro Especiarias)",
+    "olfactoryFamily": "Fougère Aromático Limão Musgo",
+    "perfumer": "Perfumaria O Boticário",
+    "year": 1995,
+    "concentration": "Desodorante Colônia",
+    "concentrationShort": "Deo Colônia (6 a 12%)",
+    "longevityHours": "5h a 7h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Uomini (Fougère Aromático Limão Musgo)",
     "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67A38",
-    "bottleAccentHex": "#25211E",
-    "bottleMeaning": "Identidade visual da linha The Blend com foco em acordes de especiado e amadeirado.",
-    "summary": "Alta perfumaria nacional destilada em alambique de cobre: cravo, canela, pimenta preta e noz-moscada envoltas em rum, âmbar, ládano e vetiver.",
+    "bottleLiquidHex": "#E5DEC9",
+    "bottleAccentHex": "#6F695B",
+    "bottleMeaning": "Identidade visual da linha Uomini com foco em aromático e cítrico.",
+    "summary": "Uomini Desodorante Colônia de O Boticário traz perfil fougère aromático limão musgo com notas de Limão, Bergamota, Manjericão, Musgo de Carvalho.",
     "occasions": [
-      "Noite",
-      "Inverno",
-      "Eventos",
-      "Outono"
+      "Dia",
+      "Trabalho",
+      "Verão",
+      "Primavera"
     ],
     "climateStats": {
-      "inverno": 94,
-      "primavera": 48,
-      "verao": 18,
-      "outono": 92,
-      "dia": 34,
-      "noite": 96
+      "inverno": 42,
+      "primavera": 86,
+      "verao": 92,
+      "outono": 68,
+      "dia": 88,
+      "noite": 58
     },
     "accords": [
       {
-        "name": "especiado",
-        "pct": 96
-      },
-      {
-        "name": "amadeirado",
+        "name": "aromático",
         "pct": 90
       },
       {
-        "name": "âmbar",
+        "name": "cítrico",
         "pct": 86
       },
       {
-        "name": "aromático",
-        "pct": 76
+        "name": "amadeirado",
+        "pct": 82
+      },
+      {
+        "name": "fresco",
+        "pct": 78
       }
     ],
     "pyramid": {
       "topo": [
-        "Rum",
-        "Açafrão",
+        "Limão",
         "Bergamota",
-        "Toranja",
-        "Lavanda"
+        "Folha de Gálbano"
       ],
       "coracao": [
-        "Cravo",
-        "Canela",
-        "Pimenta Preta",
-        "Noz-Moscada",
-        "Tuberosa",
-        "Íris",
-        "Sândalo"
+        "Manjericão",
+        "Tomilho"
       ],
       "fundo": [
-        "Âmbar",
-        "Benjoim",
-        "Ládano",
-        "Madeira Guaiac",
-        "Vetiver"
+        "Musgo de Carvalho",
+        "Vetiver",
+        "Sândalo",
+        "Almíscar"
       ]
     },
     "buyingGuide": {
       "original": {
-        "name": "O Boticário The Blend Eau de Parfum (100ml)",
+        "name": "O Boticário Uomini Desodorante Colônia (100ml)",
         "brand": "O Boticário",
-        "priceRange": "R$ 309 a R$ 359 (ref. BR)",
+        "priceRange": "R$ 135 a R$ 165 (ref. BR)",
         "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario The Blend Eau de Parfum comprar",
-        "note": "Variação oficial EDP (15 a 20%) dentro da linha The Blend de O Boticário."
+        "searchQuery": "O Boticario Uomini Desodorante Colonia comprar",
+        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Uomini de O Boticário."
       },
       "similares": [
         {
-          "name": "Royalmadeira Absoluto Desodorante Colônia",
-          "brand": "Jequiti",
-          "similarityLabel": "Alta afinidade especiado e amadeirado (90%)",
-          "priceRange": "R$ 109 a R$ 139 (ref. BR)",
-          "searchQuery": "Jequiti Royalmadeira Absoluto Desodorante Colonia comprar",
-          "description": "Compartilha notas de Bergamota, Pimenta Preta, Noz-Moscada na proposta amadeirado elegante mogno (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "jequiti-royalmadeira-absoluto"
+          "name": "Eternity for Men",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Alta afinidade aromático e cítrico (88%)",
+          "priceRange": "R$ 360 a R$ 490 (ref. BR)",
+          "searchQuery": "Calvin Klein Eternity for Men Eau de Toilette comprar",
+          "description": "Compartilha notas de Limão, Bergamota, Manjericão na proposta aromático fougère herbal (EDT (8 a 14%)).",
+          "linkedPerfumeId": "ck-eternity-men-edt"
         },
         {
-          "name": "Essencial Palo Santo Masculino Deo Parfum",
+          "name": "Quasar Classic",
+          "brand": "O Boticário",
+          "similarityLabel": "Alta afinidade aromático e cítrico (91%)",
+          "priceRange": "R$ 149 a R$ 175 (ref. BR)",
+          "searchQuery": "Quasar Classic O Boticario 100ml comprar",
+          "description": "Compartilha notas de Limão, Bergamota, Musgo de Carvalho na proposta fougère fresco (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "quasar-classic"
+        },
+        {
+          "name": "Kaiak Clássico Masculino",
           "brand": "Natura",
-          "similarityLabel": "Alta afinidade especiado e amadeirado (97%)",
-          "priceRange": "R$ 249 a R$ 289 (ref. BR)",
-          "searchQuery": "Natura Essencial Palo Santo Masculino Deo Parfum comprar",
-          "description": "Compartilha notas de Bergamota, Pimenta Preta, Sândalo na proposta amadeirado especiado palo santo (Deo Parfum (15 a 20%)).",
-          "linkedPerfumeId": "essencial-palo-santo-masc"
+          "similarityLabel": "Alta afinidade aromático e cítrico (88%)",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
+          "searchQuery": "Natura Kaiak Classico Masculino 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Musgo de Carvalho, Sândalo na proposta aromático aquoso moderado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "kaiak-classico"
         }
       ],
       "inspirados": [
         {
-          "name": "Helix Man",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (89%)",
-          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Helix Man comprar",
-          "description": "Compartilha notas de Toranja, Lavanda, Canela na proposta aromático especiado intenso (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-helix-man"
+          "name": "Artemis",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Artemis comprar",
+          "description": "Compartilha notas de Bergamota, Vetiver, Sândalo na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-artemis"
         }
       ]
     }
@@ -23211,131 +24267,6 @@
           "searchQuery": "Par Fun Bomb Extreme comprar",
           "description": "Compartilha notas de Pimenta Preta, Baunilha na proposta oriental especiado tabaco (EDP (15 a 20%)).",
           "linkedPerfumeId": "parfun-bomb-extreme"
-        }
-      ]
-    }
-  },
-  {
-    "id": "boticario-uomini-classico",
-    "name": "Uomini Desodorante Colônia",
-    "brand": "O Boticário",
-    "line": "Uomini",
-    "imageUrl": "/images/perfumes/boticario-uomini-classico.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Fougère Aromático Limão Musgo",
-    "perfumer": "Perfumaria O Boticário",
-    "year": 1995,
-    "concentration": "Desodorante Colônia",
-    "concentrationShort": "Deo Colônia (6 a 12%)",
-    "longevityHours": "5h a 7h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco Uomini (Fougère Aromático Limão Musgo)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#E5DEC9",
-    "bottleAccentHex": "#6F695B",
-    "bottleMeaning": "Identidade visual da linha Uomini com foco em aromático e cítrico.",
-    "summary": "Uomini Desodorante Colônia de O Boticário traz perfil fougère aromático limão musgo com notas de Limão, Bergamota, Manjericão, Musgo de Carvalho.",
-    "occasions": [
-      "Dia",
-      "Trabalho",
-      "Verão",
-      "Primavera"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 86,
-      "verao": 92,
-      "outono": 68,
-      "dia": 88,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "aromático",
-        "pct": 90
-      },
-      {
-        "name": "cítrico",
-        "pct": 86
-      },
-      {
-        "name": "amadeirado",
-        "pct": 82
-      },
-      {
-        "name": "fresco",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Limão",
-        "Bergamota",
-        "Folha de Gálbano"
-      ],
-      "coracao": [
-        "Manjericão",
-        "Tomilho"
-      ],
-      "fundo": [
-        "Musgo de Carvalho",
-        "Vetiver",
-        "Sândalo",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Uomini Desodorante Colônia (100ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-        "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario Uomini Desodorante Colonia comprar",
-        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Uomini de O Boticário."
-      },
-      "similares": [
-        {
-          "name": "Eternity for Men Eau de Toilette",
-          "brand": "Calvin Klein",
-          "similarityLabel": "Alta afinidade aromático e cítrico (88%)",
-          "priceRange": "R$ 360 a R$ 490 (ref. BR)",
-          "searchQuery": "Calvin Klein Eternity for Men Eau de Toilette comprar",
-          "description": "Compartilha notas de Limão, Bergamota, Manjericão na proposta aromático fougère herbal (EDT (8 a 14%)).",
-          "linkedPerfumeId": "ck-eternity-men-edt"
-        },
-        {
-          "name": "Quasar Classic",
-          "brand": "O Boticário",
-          "similarityLabel": "Alta afinidade aromático e cítrico (91%)",
-          "priceRange": "R$ 149 a R$ 175 (ref. BR)",
-          "searchQuery": "Quasar Classic O Boticario 100ml comprar",
-          "description": "Compartilha notas de Limão, Bergamota, Musgo de Carvalho na proposta fougère fresco (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "quasar-classic"
-        },
-        {
-          "name": "Kaiak Clássico Masculino",
-          "brand": "Natura",
-          "similarityLabel": "Alta afinidade aromático e cítrico (88%)",
-          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
-          "searchQuery": "Natura Kaiak Classico Masculino 100ml comprar",
-          "description": "Compartilha notas de Bergamota, Musgo de Carvalho, Sândalo na proposta aromático aquoso moderado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "kaiak-classico"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Artemis",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (91%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Artemis comprar",
-          "description": "Compartilha notas de Bergamota, Vetiver, Sândalo na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-artemis"
         }
       ]
     }
@@ -23549,7 +24480,7 @@
       },
       "similares": [
         {
-          "name": "Gentleman Society Eau de Parfum",
+          "name": "Gentleman Society",
           "brand": "Givenchy",
           "similarityLabel": "Alta afinidade aromático e amadeirado (93%)",
           "priceRange": "R$ 620 a R$ 830 (ref. BR)",
@@ -23590,126 +24521,8 @@
     }
   },
   {
-    "id": "zaad-arctic-edp",
-    "name": "Zaad Arctic Eau de Parfum",
-    "brand": "O Boticário",
-    "line": "Zaad",
-    "imageUrl": "/images/perfumes/zaad-arctic-edp.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "EDP",
-    "volumeOptions": "95ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Aromático Aquático Mineral",
-    "perfumer": "O Boticário Studio",
-    "year": 2023,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Zaad (Aromático Aquático Mineral)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#9AC0D8",
-    "bottleAccentHex": "#4D6D84",
-    "bottleMeaning": "Identidade visual da linha Zaad com foco em acordes de aquático e cítrico.",
-    "summary": "Frescor ártico glacial com água termal mineral da Islândia, notas aquosas geladas, cipreste, musgo e cedro ambarado.",
-    "occasions": [
-      "Dia",
-      "Verão",
-      "Trabalho",
-      "Primavera"
-    ],
-    "climateStats": {
-      "inverno": 40,
-      "primavera": 90,
-      "verao": 94,
-      "outono": 68,
-      "dia": 94,
-      "noite": 64
-    },
-    "accords": [
-      {
-        "name": "aquático",
-        "pct": 92
-      },
-      {
-        "name": "cítrico",
-        "pct": 86
-      },
-      {
-        "name": "aromático",
-        "pct": 84
-      },
-      {
-        "name": "fresco",
-        "pct": 84
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Água Termal",
-        "Toranja",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Notas Aquosas",
-        "Chá Preto",
-        "Cipreste",
-        "Gerânio"
-      ],
-      "fundo": [
-        "Cedro",
-        "Musgo de Carvalho",
-        "Âmbar",
-        "Musk"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "O Boticário Zaad Arctic Eau de Parfum (95ml)",
-        "brand": "O Boticário",
-        "priceRange": "R$ 299 a R$ 349 (ref. BR)",
-        "stores": "Loja oficial O Boticário e perfumarias nacionais",
-        "searchQuery": "O Boticario Zaad Arctic Eau de Parfum comprar",
-        "note": "Variação oficial EDP (15 a 20%) dentro da linha Zaad de O Boticário."
-      },
-      "similares": [
-        {
-          "name": "Eudora H Acqua Desodorante Colônia",
-          "brand": "Eudora",
-          "similarityLabel": "Alta afinidade aquático e cítrico (97%)",
-          "priceRange": "R$ 134 a R$ 159 (ref. BR)",
-          "searchQuery": "Eudora Eudora H Acqua Desodorante Colonia comprar",
-          "description": "Compartilha notas de Bergamota, Gerânio, Cedro na proposta aromático aquático alecrim (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "eudora-h-acqua"
-        },
-        {
-          "name": "Acqua di Giò Eau de Toilette",
-          "brand": "Giorgio Armani",
-          "similarityLabel": "Alta afinidade aquático e cítrico (91%)",
-          "priceRange": "R$ 580 a R$ 720 (ref. BR)",
-          "searchQuery": "Acqua di Gio Eau de Toilette 100ml comprar",
-          "description": "Compartilha notas de Bergamota, Cedro, Musgo de Carvalho na proposta aromático aquático cítrico (EDT (10 a 14%)).",
-          "linkedPerfumeId": "acqua-di-gio-edt"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "N047",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (93%)",
-          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
-          "searchQuery": "Nuancielo N047 comprar",
-          "description": "Compartilha notas de Bergamota, Cedro, Musgo de Carvalho na proposta aromático aquático cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-n047"
-        }
-      ]
-    }
-  },
-  {
     "id": "zaad-tradicional",
-    "name": "Zaad Eau de Parfum",
+    "name": "Zaad",
     "brand": "O Boticário",
     "line": "Zaad",
     "imageUrl": "/images/perfumes/zaad-tradicional.png",
@@ -23800,7 +24613,7 @@
       },
       "similares": [
         {
-          "name": "Bleu de Chanel Eau de Parfum",
+          "name": "Bleu de Chanel",
           "brand": "Chanel",
           "similarityLabel": "Mesma versatilidade executiva internacional",
           "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
@@ -23809,7 +24622,7 @@
           "linkedPerfumeId": "bleu-de-chanel-edp"
         },
         {
-          "name": "Segno Eau de Parfum",
+          "name": "Segno",
           "brand": "Avon",
           "similarityLabel": "Amadeirado aromático nacional de trabalho",
           "priceRange": "R$ 135 a R$ 169 (ref. BR)",
@@ -23832,8 +24645,126 @@
     }
   },
   {
+    "id": "zaad-arctic-edp",
+    "name": "Zaad Arctic",
+    "brand": "O Boticário",
+    "line": "Zaad",
+    "imageUrl": "/images/perfumes/zaad-arctic-edp.png",
+    "category": "Original",
+    "origin": "Nacional",
+    "country": "Brasil",
+    "concentrationType": "EDP",
+    "volumeOptions": "95ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Aquático Mineral",
+    "perfumer": "O Boticário Studio",
+    "year": 2023,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Zaad (Aromático Aquático Mineral)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9AC0D8",
+    "bottleAccentHex": "#4D6D84",
+    "bottleMeaning": "Identidade visual da linha Zaad com foco em acordes de aquático e cítrico.",
+    "summary": "Frescor ártico glacial com água termal mineral da Islândia, notas aquosas geladas, cipreste, musgo e cedro ambarado.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Trabalho",
+      "Primavera"
+    ],
+    "climateStats": {
+      "inverno": 40,
+      "primavera": 90,
+      "verao": 94,
+      "outono": 68,
+      "dia": 94,
+      "noite": 64
+    },
+    "accords": [
+      {
+        "name": "aquático",
+        "pct": 92
+      },
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "fresco",
+        "pct": 84
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Água Termal",
+        "Toranja",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Notas Aquosas",
+        "Chá Preto",
+        "Cipreste",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Cedro",
+        "Musgo de Carvalho",
+        "Âmbar",
+        "Musk"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "O Boticário Zaad Arctic Eau de Parfum (95ml)",
+        "brand": "O Boticário",
+        "priceRange": "R$ 299 a R$ 349 (ref. BR)",
+        "stores": "Loja oficial O Boticário e perfumarias nacionais",
+        "searchQuery": "O Boticario Zaad Arctic Eau de Parfum comprar",
+        "note": "Variação oficial EDP (15 a 20%) dentro da linha Zaad de O Boticário."
+      },
+      "similares": [
+        {
+          "name": "Eudora H Acqua",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade aquático e cítrico (97%)",
+          "priceRange": "R$ 134 a R$ 159 (ref. BR)",
+          "searchQuery": "Eudora Eudora H Acqua Desodorante Colonia comprar",
+          "description": "Compartilha notas de Bergamota, Gerânio, Cedro na proposta aromático aquático alecrim (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-h-acqua"
+        },
+        {
+          "name": "Acqua di Giò",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade aquático e cítrico (91%)",
+          "priceRange": "R$ 580 a R$ 720 (ref. BR)",
+          "searchQuery": "Acqua di Gio Eau de Toilette 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Cedro, Musgo de Carvalho na proposta aromático aquático cítrico (EDT (10 a 14%)).",
+          "linkedPerfumeId": "acqua-di-gio-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "N047",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (93%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N047 comprar",
+          "description": "Compartilha notas de Bergamota, Cedro, Musgo de Carvalho na proposta aromático aquático cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n047"
+        }
+      ]
+    }
+  },
+  {
     "id": "zaad-expedition-edp",
-    "name": "Zaad Expedition Eau de Parfum",
+    "name": "Zaad Expedition",
     "brand": "O Boticário",
     "line": "Zaad",
     "imageUrl": "/images/perfumes/zaad-expedition-edp.png",
@@ -23928,7 +24859,7 @@
           "linkedPerfumeId": "chanel-bleu-all-over-spray"
         },
         {
-          "name": "Sedley Eau de Parfum",
+          "name": "Sedley",
           "brand": "Parfums de Marly",
           "similarityLabel": "Alta afinidade aromático e cítrico (92%)",
           "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
@@ -24321,7 +25252,7 @@
       },
       "similares": [
         {
-          "name": "Zaad Eau de Parfum",
+          "name": "Zaad",
           "brand": "O Boticário",
           "similarityLabel": "Pilar seco clássico da mesma família",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -24363,7 +25294,7 @@
   },
   {
     "id": "zaad-santal-edp",
-    "name": "Zaad Santal Eau de Parfum",
+    "name": "Zaad Santal",
     "brand": "O Boticário",
     "line": "Zaad",
     "imageUrl": "/images/perfumes/zaad-santal-edp.png",
@@ -24460,7 +25391,7 @@
           "linkedPerfumeId": "avatim-bakari"
         },
         {
-          "name": "Royalmadeira Absoluto Desodorante Colônia",
+          "name": "Royalmadeira Absoluto",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade amadeirado e especiado (90%)",
           "priceRange": "R$ 109 a R$ 139 (ref. BR)",
@@ -24579,7 +25510,7 @@
       },
       "similares": [
         {
-          "name": "Defy Eau de Toilette",
+          "name": "Defy",
           "brand": "Calvin Klein",
           "similarityLabel": "Proposta amadeirado e aromático semelhante (74%)",
           "priceRange": "R$ 360 a R$ 480 (ref. BR)",
@@ -24588,7 +25519,7 @@
           "linkedPerfumeId": "calvin-klein-defy-eau-de-toilette"
         },
         {
-          "name": "Terre d'Hermès Eau Intense Vétiver EDP",
+          "name": "Terre d'Hermès Eau Intense Vétiver",
           "brand": "Hermès",
           "similarityLabel": "Alta afinidade amadeirado e aromático (92%)",
           "priceRange": "R$ 680 a R$ 860 (ref. BR)",

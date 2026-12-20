@@ -111,7 +111,7 @@
       ],
       "inspirados": [
         {
-          "name": "Coco Mademoiselle Eau de Parfum",
+          "name": "Coco Mademoiselle",
           "brand": "Chanel",
           "similarityLabel": "Alternativa chipre-patchouli menos adocicada",
           "priceRange": "R$ 950 a R$ 1.190 (ref. BR)",
@@ -629,7 +629,7 @@
       },
       "similares": [
         {
-          "name": "Coco Mademoiselle Parfum",
+          "name": "Coco Mademoiselle",
           "brand": "Chanel",
           "similarityLabel": "Proposta cítrico e amadeirado semelhante (86%)",
           "priceRange": "R$ 740 a R$ 1.250 (ref. BR)",
@@ -795,7 +795,7 @@
           "linkedPerfumeId": "azza-miss-vallerie"
         },
         {
-          "name": "Luiza Brunet Radiance Desodorante Colônia",
+          "name": "Luiza Brunet Radiance",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 74 a R$ 99 (ref. BR)",
@@ -1210,7 +1210,7 @@
   },
   {
     "id": "vr-flowerbomb-ruby-orchid",
-    "name": "Flowerbomb Ruby Orchid Eau de Parfum",
+    "name": "Flowerbomb Ruby Orchid",
     "brand": "Viktor & Rolf",
     "line": "Flowerbomb",
     "imageUrl": "/images/perfumes/vr-flowerbomb-ruby-orchid.png",
@@ -1309,7 +1309,7 @@
       ],
       "inspirados": [
         {
-          "name": "Gardenia Eau de Parfum",
+          "name": "Gardenia",
           "brand": "Zara",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 159 a R$ 219 (ref. BR)",
@@ -1325,6 +1325,136 @@
           "searchQuery": "Thera Cosmeticos Afrodite comprar",
           "description": "Compartilha notas de Vagem de Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-afrodite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vr-spicebomb-edt",
+    "name": "Spicebomb",
+    "brand": "Viktor & Rolf",
+    "line": "Spicebomb",
+    "imageUrl": "/images/perfumes/vr-spicebomb-edt.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Países Baixos / França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 90ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Especiado Pimenta Tabaco",
+    "perfumer": "Olivier Polge",
+    "year": 2012,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco Spicebomb (Amadeirado Especiado Pimenta Tabaco)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8C7A68",
+    "bottleAccentHex": "#25262A",
+    "bottleMeaning": "Identidade visual da linha Spicebomb com foco em acordes de especiado e amadeirado.",
+    "summary": "Granada especiada assinada por Olivier Polge com pimenta rosa, canela, páprica, açafrão e folha de tabaco sobre couro macio.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 92,
+      "primavera": 52,
+      "verao": 20,
+      "outono": 92,
+      "dia": 36,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 98
+      },
+      {
+        "name": "amadeirado",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 78
+      },
+      {
+        "name": "cítrico",
+        "pct": 72
+      },
+      {
+        "name": "âmbar",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Elemi",
+        "Bergamota",
+        "Toranja"
+      ],
+      "coracao": [
+        "Canela",
+        "Açafrão",
+        "Páprica"
+      ],
+      "fundo": [
+        "Tabaco",
+        "Couro",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Viktor & Rolf Spicebomb Eau de Toilette (50ml, 90ml)",
+        "brand": "Viktor & Rolf",
+        "priceRange": "R$ 620 a R$ 810 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Viktor & Rolf Spicebomb Eau de Toilette comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha Spicebomb de Viktor & Rolf."
+      },
+      "similares": [
+        {
+          "name": "1 Million",
+          "brand": "Rabanne",
+          "similarityLabel": "Alta afinidade especiado e amadeirado (95%)",
+          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
+          "searchQuery": "Paco Rabanne 1 Million 100ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Toranja, Canela na proposta amadeirado especiado (EDT (10 a 15%)).",
+          "linkedPerfumeId": "one-million-rabanne"
+        },
+        {
+          "name": "Portiolli Gold",
+          "brand": "Jequiti",
+          "similarityLabel": "Alta afinidade especiado e amadeirado (97%)",
+          "priceRange": "R$ 105 a R$ 139 (ref. BR)",
+          "searchQuery": "Jequiti Portiolli Gold 100ml comprar",
+          "description": "Compartilha notas de Canela, Couro na proposta amadeirado sensual especiado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "portiolli-gold-jequiti"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Delos",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo direto (91% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Delos comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Elemi, Bergamota na proposta amadeirado especiado canela (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-delos"
+        },
+        {
+          "name": "Octano",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo Octano comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Toranja, Canela na proposta amadeirado especiado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-octano"
         }
       ]
     }
@@ -1412,7 +1542,7 @@
       },
       "similares": [
         {
-          "name": "Boemia Eau de Parfum",
+          "name": "Boemia",
           "brand": "Granado",
           "similarityLabel": "Alta afinidade especiado e amadeirado (90%)",
           "priceRange": "R$ 360 a R$ 420 (ref. BR)",
@@ -1421,7 +1551,7 @@
           "linkedPerfumeId": "boemia-granado"
         },
         {
-          "name": "Essencial Elixir Masculino Deo Parfum",
+          "name": "Essencial Elixir Masculino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade especiado e amadeirado (89%)",
           "priceRange": "R$ 249 a R$ 289 (ref. BR)",
@@ -1552,7 +1682,7 @@
           "linkedPerfumeId": "avon-black-essential-dark"
         },
         {
-          "name": "The Blend Eau de Parfum",
+          "name": "The Blend",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade especiado e amadeirado (93%)",
           "priceRange": "R$ 309 a R$ 359 (ref. BR)",
@@ -1579,136 +1709,6 @@
           "searchQuery": "In The Box Perfumes Helix Man comprar",
           "description": "Compartilha notas de Toranja, Canela, Vetiver na proposta aromático especiado intenso (EDP (15 a 20%)).",
           "linkedPerfumeId": "itb-helix-man"
-        }
-      ]
-    }
-  },
-  {
-    "id": "vr-spicebomb-edt",
-    "name": "Spicebomb Eau de Toilette",
-    "brand": "Viktor & Rolf",
-    "line": "Spicebomb",
-    "imageUrl": "/images/perfumes/vr-spicebomb-edt.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Países Baixos / França",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 90ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Especiado Pimenta Tabaco",
-    "perfumer": "Olivier Polge",
-    "year": 2012,
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (8 a 14%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h45)",
-    "bottleColorType": "Frasco Spicebomb (Amadeirado Especiado Pimenta Tabaco)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#8C7A68",
-    "bottleAccentHex": "#25262A",
-    "bottleMeaning": "Identidade visual da linha Spicebomb com foco em acordes de especiado e amadeirado.",
-    "summary": "Granada especiada assinada por Olivier Polge com pimenta rosa, canela, páprica, açafrão e folha de tabaco sobre couro macio.",
-    "occasions": [
-      "Noite",
-      "Inverno",
-      "Outono",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 52,
-      "verao": 20,
-      "outono": 92,
-      "dia": 36,
-      "noite": 92
-    },
-    "accords": [
-      {
-        "name": "especiado",
-        "pct": 98
-      },
-      {
-        "name": "amadeirado",
-        "pct": 82
-      },
-      {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "cítrico",
-        "pct": 72
-      },
-      {
-        "name": "âmbar",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pimenta Rosa",
-        "Elemi",
-        "Bergamota",
-        "Toranja"
-      ],
-      "coracao": [
-        "Canela",
-        "Açafrão",
-        "Páprica"
-      ],
-      "fundo": [
-        "Tabaco",
-        "Couro",
-        "Vetiver"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Viktor & Rolf Spicebomb Eau de Toilette (50ml, 90ml)",
-        "brand": "Viktor & Rolf",
-        "priceRange": "R$ 620 a R$ 810 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Viktor & Rolf Spicebomb Eau de Toilette comprar",
-        "note": "Variação oficial EDT (8 a 14%) dentro da linha Spicebomb de Viktor & Rolf."
-      },
-      "similares": [
-        {
-          "name": "1 Million",
-          "brand": "Rabanne",
-          "similarityLabel": "Alta afinidade especiado e amadeirado (95%)",
-          "priceRange": "R$ 540 a R$ 690 (ref. BR)",
-          "searchQuery": "Paco Rabanne 1 Million 100ml comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Toranja, Canela na proposta amadeirado especiado (EDT (10 a 15%)).",
-          "linkedPerfumeId": "one-million-rabanne"
-        },
-        {
-          "name": "Portiolli Gold",
-          "brand": "Jequiti",
-          "similarityLabel": "Alta afinidade especiado e amadeirado (97%)",
-          "priceRange": "R$ 105 a R$ 139 (ref. BR)",
-          "searchQuery": "Jequiti Portiolli Gold 100ml comprar",
-          "description": "Compartilha notas de Canela, Couro na proposta amadeirado sensual especiado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "portiolli-gold-jequiti"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Delos",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo direto (91% afim)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Delos comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Elemi, Bergamota na proposta amadeirado especiado canela (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-delos"
-        },
-        {
-          "name": "Octano",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
-          "searchQuery": "Nuancielo Octano comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Toranja, Canela na proposta amadeirado especiado doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-octano"
         }
       ]
     }
@@ -1973,7 +1973,7 @@
   },
   {
     "id": "vr-spicebomb-infrared",
-    "name": "Spicebomb Infrared Eau de Parfum",
+    "name": "Spicebomb Infrared",
     "brand": "Viktor & Rolf",
     "line": "Spicebomb",
     "imageUrl": "/images/perfumes/vr-spicebomb-infrared.png",
@@ -2503,7 +2503,7 @@
   },
   {
     "id": "vr-spicebomb-night-vision",
-    "name": "Spicebomb Night Vision Eau de Parfum",
+    "name": "Spicebomb Night Vision",
     "brand": "Viktor & Rolf",
     "line": "Spicebomb",
     "imageUrl": "/images/perfumes/vr-spicebomb-night-vision.png",
@@ -3013,7 +3013,7 @@
           "linkedPerfumeId": "lancome-la-vie-est-belle-intense"
         },
         {
-          "name": "Aguas Frutales N20 Victorio E Lucchino Edt",
+          "name": "Aguas Frutales N20 Victorio E Lucchino",
           "brand": "Victorio & Lucchino",
           "similarityLabel": "Alta afinidade cítrico e especiado (89%)",
           "priceRange": "R$ 160 a R$ 210 (ref. BR)",
@@ -3177,7 +3177,7 @@
           "linkedPerfumeId": "par-fun-la-folie"
         },
         {
-          "name": "Nativa SPA Orquídea Noire Body Splash",
+          "name": "Nativa SPA Orquídea Noire",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (88% afim)",
           "priceRange": "R$ 75 a R$ 95 (ref. BR)",

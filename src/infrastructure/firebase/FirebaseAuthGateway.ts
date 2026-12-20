@@ -158,7 +158,8 @@ export class FirebaseAuthGateway implements IAuthGateway {
 
   async signUpWithEmail(name: string, email: string, password: string): Promise<AuthUser> {
     try {
-      const [auth, { createUserWithEmailAndPassword, updateProfile }] = await Promise.all([
+      const [auth, { createUserWithEmailAndPassword, sendEmailVerification, updateProfile }] =
+        await Promise.all([
         getFirebaseAuth(this.config),
         import('firebase/auth'),
       ]);
@@ -167,6 +168,8 @@ export class FirebaseAuthGateway implements IAuthGateway {
       if (trimmedName) {
         await updateProfile(credential.user, { displayName: trimmedName });
       }
+      // A identificação por foto exige e-mail confirmado; o envio não bloqueia o cadastro.
+      void sendEmailVerification(credential.user).catch(() => undefined);
       this.syncMetadata.setAuthSessionHint(true);
       await this.ensureAuthListenerAttached();
       const resolved = await this.resolveAuthUser(credential.user);

@@ -66,7 +66,17 @@ export interface IdentifyBottleResponse {
   readonly quota: PhotoScanQuota;
 }
 
+/** A identificação por foto exige e-mail confirmado (evita contas descartáveis consumindo a cota). */
+export class EmailNotVerifiedError extends Error {
+  constructor(message = 'Confirme seu e-mail para usar a identificação por foto.') {
+    super(message);
+    this.name = 'EmailNotVerifiedError';
+  }
+}
+
 export interface IPhotoIdentifierGateway {
   readonly isAvailable: boolean;
   identifyBottle(request: IdentifyBottleRequest): Promise<IdentifyBottleResponse>;
+  /** Reenvia o e-mail de confirmação para o usuário conectado. */
+  resendVerificationEmail(): Promise<void>;
 }

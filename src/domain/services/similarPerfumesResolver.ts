@@ -986,7 +986,9 @@ export const MAJOR_NATIONAL_BRANDS: readonly string[] = [
 /** Marcas citadas como prioritárias: levam um pequeno bônus no desempate. */
 const PRIORITY_NATIONAL_BRANDS = new Set(['Natura', 'O Boticário', 'Avon', 'Jequiti', 'Eudora']);
 const MINIATURE_NAME_RE = /\b(pocket|mini|miniatura|travel|kit)\b/i;
-const KIDS_NAME_RE = /(?<![\p{L}])(beb[eê]s?|baby|infantil|kids|crian[cç]as?|teen)(?![\p{L}])/iu;
+// Inclui as linhas infantis que não dizem "infantil" no nome (Sophie, Naturé, Disney etc.).
+const KIDS_NAME_RE =
+  /(?<![\p{L}])(beb[eê]s?|baby|infantil|kids|crian[cç]as?|teen|sophie|boti|dr\.? botica|natur[eé]|disney|mickey|minnie|frozen|moana|stitch|ariel|avengers|vingadores|carros|branca de neve|hello kitty|minions|toy story|star wars|m[oô]nica|cebolinha|casc[aã]o|chico bento|magali)(?![\p{L}])/iu;
 
 /** Afinidade mínima para sugerir uma marca nacional (mesmo critério das recomendações curadas). */
 function isGoodNationalMatch(match: CandidateMatch): boolean {

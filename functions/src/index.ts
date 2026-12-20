@@ -30,6 +30,8 @@ const FUNCTION_REGION = 'southamerica-east1';
 const PRIMARY_MODEL = 'gemini-3.6-flash';
 const FALLBACK_MODEL = 'gemini-3.5-flash-lite';
 const DEFAULT_DAILY_LIMIT = 10;
+/** Teto diário somando todos os usuários: limita o gasto com o Gemini mesmo com muitas contas. */
+const DEFAULT_GLOBAL_DAILY_LIMIT = 1500;
 const MAX_IMAGE_BYTES = 5_000_000;
 const ALLOWED_MIME_TYPES = new Set([
   'image/jpeg',
@@ -164,6 +166,11 @@ function getDailyLimit(): number {
   return Number.isFinite(raw) && raw > 0 ? raw : DEFAULT_DAILY_LIMIT;
 }
 
+function getGlobalDailyLimit(): number {
+  const raw = Number.parseInt(process.env.PHOTO_ID_GLOBAL_DAILY_LIMIT ?? '', 10);
+  return Number.isFinite(raw) && raw > 0 ? raw : DEFAULT_GLOBAL_DAILY_LIMIT;
+}
+
 function getTodayDateKey(): string {
   // Brazil time (UTC-3) so the daily quota resets around midnight BRT
   const nowBrt = new Date(Date.now() - 3 * 60 * 60 * 1000);
@@ -230,52 +237,68 @@ async function isAdminUser(uid: string, token: Record<string, unknown>): Promise
   return snap.exists;
 }
 
-async function getCurrentDailyUsage(uid: string): Promise<number> {
-  const db = getFirestore();
-  const dateKey = getTodayDateKey();
-  const snap = await db.doc(`photoScanQuotas/${uid}_${dateKey}`).get();
-  return snap.exists && typeof snap.data()?.count === 'number' ? (snap.data()?.count as number) : 0;
-}
+type QuotaReservation =
+  | { readonly allowed: true; readonly used: number; readonly remaining: number }
+  | { readonly allowed: false; readonly scope: 'user' | 'global' };
 
-async function consumeDailyQuota(
+/**
+ * Reserva uma identificação antes de chamar o Gemini, numa única transação (por usuário e global).
+ * Assim requisições simultâneas não conseguem passar do limite.
+ */
+async function reserveDailyQuota(
   uid: string,
   dailyLimit: number,
-): Promise<{ readonly allowed: boolean; readonly used: number; readonly remaining: number }> {
+  globalLimit: number,
+): Promise<QuotaReservation> {
   const db = getFirestore();
   const dateKey = getTodayDateKey();
-  const quotaRef = db.doc(`photoScanQuotas/${uid}_${dateKey}`);
+  const userRef = db.doc(`photoScanQuotas/${uid}_${dateKey}`);
+  const globalRef = db.doc(`photoScanQuotas/_global_${dateKey}`);
 
   return db.runTransaction(async (tx) => {
-    const snap = await tx.get(quotaRef);
-    const currentCount =
+    const [userSnap, globalSnap] = await Promise.all([tx.get(userRef), tx.get(globalRef)]);
+    const count = (snap: typeof userSnap) =>
       snap.exists && typeof snap.data()?.count === 'number' ? (snap.data()?.count as number) : 0;
+    const userCount = count(userSnap);
+    const globalCount = count(globalSnap);
 
-    if (currentCount >= dailyLimit) {
-      return {
-        allowed: false,
-        used: currentCount,
-        remaining: 0,
-      };
-    }
+    if (userCount >= dailyLimit) return { allowed: false, scope: 'user' } as const;
+    if (globalCount >= globalLimit) return { allowed: false, scope: 'global' } as const;
 
-    const nextCount = currentCount + 1;
-    tx.set(
-      quotaRef,
-      {
-        uid,
-        dateKey,
-        count: nextCount,
-        updatedAt: FieldValue.serverTimestamp(),
-      },
-      { merge: true },
-    );
-
+    const updatedAt = FieldValue.serverTimestamp();
+    tx.set(userRef, { uid, dateKey, count: userCount + 1, updatedAt }, { merge: true });
+    tx.set(globalRef, { dateKey, count: globalCount + 1, updatedAt }, { merge: true });
     return {
       allowed: true,
-      used: nextCount,
-      remaining: Math.max(0, dailyLimit - nextCount),
-    };
+      used: userCount + 1,
+      remaining: Math.max(0, dailyLimit - userCount - 1),
+    } as const;
   });
+}
+
+/** Devolve a identificação reservada quando a análise falha por motivo alheio ao usuário. */
+async function releaseDailyQuota(uid: string): Promise<void> {
+  const db = getFirestore();
+  const dateKey = getTodayDateKey();
+  try {
+    await db.runTransaction(async (tx) => {
+      const refs = [
+        db.doc(`photoScanQuotas/${uid}_${dateKey}`),
+        db.doc(`photoScanQuotas/_global_${dateKey}`),
+      ];
+      const snaps = await Promise.all(refs.map((ref) => tx.get(ref)));
+      snaps.forEach((snap, i) => {
+        const current = typeof snap.data()?.count === 'number' ? (snap.data()?.count as number) : 0;
+        if (current > 0) {
+          tx.set(refs[i], { count: current - 1, updatedAt: FieldValue.serverTimestamp() }, { merge: true });
+        }
+      });
+    });
+  } catch (error) {
+    logger.error('Falha ao devolver cota de identificação', {
+      error: error instanceof Error ? error.message : String(error),
+    });
+  }
 }
 
 export const identifyPerfumeByPhoto = onCall(
@@ -332,111 +355,126 @@ export const identifyPerfumeByPhoto = onCall(
     const admin = await isAdminUser(uid, request.auth.token as Record<string, unknown>);
     const dailyLimit = getDailyLimit();
 
-    if (!admin) {
-      const currentUsage = await getCurrentDailyUsage(uid);
-      if (currentUsage >= dailyLimit) {
-        throw new HttpsError(
-          'resource-exhausted',
-          `Você atingiu o limite diário de ${dailyLimit} identificações por foto. Tente novamente amanhã.`,
-        );
-      }
-    }
-
-    // Load the image model and the catalog index while Gemini reads the label.
-    warmUpBottleEmbedder();
-    void getBottleIndex();
-
-    const { result: visionResult, modelUsed } = await callGeminiJsonWithFallback(
-      {
-        apiKey,
-        systemPrompt: SYSTEM_PROMPT,
-        parts: [
-          { text: 'Identifique o perfume nesta foto e retorne o JSON estruturado.' },
-          { inlineData: { mimeType, data: cleanedBase64 } },
-        ],
-        responseSchema: RESPONSE_SCHEMA,
-        timeoutMs: 35_000,
-      },
-      [PRIMARY_MODEL, FALLBACK_MODEL],
-      (model, failure) =>
-        logger.error('Gemini model failed', {
-          model,
-          mimeType,
-          estimatedBytes,
-          httpStatus: failure.status,
-          geminiCode: failure.errorCode,
-          geminiError: failure.errorDetail,
-        }),
-    );
-
-    if (!visionResult.ok) {
-      if (/api key/i.test(visionResult.errorDetail)) {
-        throw new HttpsError(
-          'failed-precondition',
-          'A chave do serviço de reconhecimento (GEMINI_API_KEY) é inválida ou não tem permissão.',
-        );
-      }
-      if (visionResult.status === 400) {
-        throw new HttpsError(
-          'invalid-argument',
-          'Não foi possível ler esta imagem. Tente enviar uma foto em JPG, PNG, WebP ou HEIC nítida.',
-        );
-      }
-      if (visionResult.status === 429) {
-        throw new HttpsError(
-          'resource-exhausted',
-          'O serviço de reconhecimento está com alta demanda agora. Aguarde alguns instantes e tente novamente.',
-        );
-      }
+    if (!admin && request.auth.token.email_verified !== true) {
       throw new HttpsError(
-        'unavailable',
-        'Não foi possível analisar a imagem no momento. Tente novamente em instantes.',
+        'permission-denied',
+        'Confirme seu e-mail para usar a identificação por foto. Enviamos o link no cadastro.',
+        { reason: 'email-not-verified' },
       );
-    }
-
-    const analysis = sanitizeAnalysis(visionResult.json);
-    const bottleBox = extractBottleBox(visionResult.json);
-
-    let visual: VisualBottleSearchResult | null = null;
-    if (analysis.isPerfumeBottle) {
-      try {
-        visual = await searchBottleVisually({
-          apiKey,
-          models: [PRIMARY_MODEL, FALLBACK_MODEL],
-          image: Buffer.from(cleanedBase64, 'base64'),
-          imageBase64: cleanedBase64,
-          mimeType,
-          bottleBox,
-          hint: analysis,
-        });
-      } catch (error) {
-        // Visual search is a refinement: the label-based result is still returned.
-        logger.error('Visual bottle search failed', {
-          mimeType,
-          error: error instanceof Error ? error.message : String(error),
-        });
-      }
     }
 
     let quotaUsed = 0;
     let quotaRemaining = dailyLimit;
     if (!admin) {
-      const quotaResult = await consumeDailyQuota(uid, dailyLimit);
-      quotaUsed = quotaResult.used;
-      quotaRemaining = quotaResult.remaining;
+      const reservation = await reserveDailyQuota(uid, dailyLimit, getGlobalDailyLimit());
+      if (!reservation.allowed) {
+        throw new HttpsError(
+          'resource-exhausted',
+          reservation.scope === 'user'
+            ? `Você atingiu o limite diário de ${dailyLimit} identificações por foto. Tente novamente amanhã.`
+            : 'A identificação por foto atingiu o limite de uso de hoje. Tente novamente amanhã.',
+        );
+      }
+      quotaUsed = reservation.used;
+      quotaRemaining = reservation.remaining;
     }
 
-    return {
-      analysis,
-      visual,
-      modelUsed,
-      quota: {
-        used: quotaUsed,
-        limit: dailyLimit,
-        remaining: admin ? dailyLimit : quotaRemaining,
-        unlimited: admin,
-      },
-    };
+    try {
+      // Load the image model and the catalog index while Gemini reads the label.
+      warmUpBottleEmbedder();
+      void getBottleIndex();
+
+      const { result: visionResult, modelUsed } = await callGeminiJsonWithFallback(
+        {
+          apiKey,
+          systemPrompt: SYSTEM_PROMPT,
+          parts: [
+            { text: 'Identifique o perfume nesta foto e retorne o JSON estruturado.' },
+            { inlineData: { mimeType, data: cleanedBase64 } },
+          ],
+          responseSchema: RESPONSE_SCHEMA,
+          timeoutMs: 35_000,
+        },
+        [PRIMARY_MODEL, FALLBACK_MODEL],
+        (model, failure) =>
+          logger.error('Gemini model failed', {
+            model,
+            mimeType,
+            estimatedBytes,
+            httpStatus: failure.status,
+            geminiCode: failure.errorCode,
+            geminiError: failure.errorDetail,
+          }),
+      );
+
+      if (!visionResult.ok) {
+        if (/api key/i.test(visionResult.errorDetail)) {
+          throw new HttpsError(
+            'failed-precondition',
+            'A chave do serviço de reconhecimento (GEMINI_API_KEY) é inválida ou não tem permissão.',
+          );
+        }
+        if (visionResult.status === 400) {
+          throw new HttpsError(
+            'invalid-argument',
+            'Não foi possível ler esta imagem. Tente enviar uma foto em JPG, PNG, WebP ou HEIC nítida.',
+          );
+        }
+        if (visionResult.status === 429) {
+          throw new HttpsError(
+            'resource-exhausted',
+            'O serviço de reconhecimento está com alta demanda agora. Aguarde alguns instantes e tente novamente.',
+          );
+        }
+        throw new HttpsError(
+          'unavailable',
+          'Não foi possível analisar a imagem no momento. Tente novamente em instantes.',
+        );
+      }
+
+      const analysis = sanitizeAnalysis(visionResult.json);
+      const bottleBox = extractBottleBox(visionResult.json);
+
+      let visual: VisualBottleSearchResult | null = null;
+      if (analysis.isPerfumeBottle) {
+        try {
+          visual = await searchBottleVisually({
+            apiKey,
+            models: [PRIMARY_MODEL, FALLBACK_MODEL],
+            image: Buffer.from(cleanedBase64, 'base64'),
+            imageBase64: cleanedBase64,
+            mimeType,
+            bottleBox,
+            hint: analysis,
+          });
+        } catch (error) {
+          // Visual search is a refinement: the label-based result is still returned.
+          logger.error('Visual bottle search failed', {
+            mimeType,
+            error: error instanceof Error ? error.message : String(error),
+          });
+        }
+      }
+
+      return {
+        analysis,
+        visual,
+        modelUsed,
+        quota: {
+          used: quotaUsed,
+          limit: dailyLimit,
+          remaining: admin ? dailyLimit : quotaRemaining,
+          unlimited: admin,
+        },
+      };
+    } catch (error) {
+      // A imagem inválida é responsabilidade de quem envia; demais falhas devolvem a cota.
+      const userCaused = error instanceof HttpsError && error.code === 'invalid-argument';
+      if (!admin && !userCaused) {
+        await releaseDailyQuota(uid);
+      }
+      throw error;
+    }
   },
 );
 

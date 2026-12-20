@@ -903,6 +903,123 @@
     }
   },
   {
+    "id": "lattafa-ajwad",
+    "name": "Ajwad",
+    "brand": "Lattafa Perfumes",
+    "line": "Ajwad",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Floral Frutado Baunilha Almiscarado",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2021,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Ajwad (Floral Frutado Baunilha Almiscarado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#9C5C3E",
+    "bottleAccentHex": "#D5B267",
+    "bottleMeaning": "Identidade visual da linha Ajwad com foco em doce e frutado.",
+    "summary": "Clássico árabe frutado e rosado que une frutas vermelhas adocicadas, rosa de Damasco e fundo macio de baunilha e almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Encontros",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 80,
+      "primavera": 78,
+      "verao": 52,
+      "outono": 82,
+      "dia": 66,
+      "noite": 86
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 90
+      },
+      {
+        "name": "frutado",
+        "pct": 86
+      },
+      {
+        "name": "baunilha",
+        "pct": 84
+      },
+      {
+        "name": "almiscarado",
+        "pct": 82
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Notas Frutadas",
+        "Lichia",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Rosa",
+        "Jasmim",
+        "Canela"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar",
+        "Almíscar",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Lattafa Perfumes Ajwad Eau de Parfum (100ml)",
+        "brand": "Lattafa Perfumes",
+        "priceRange": "R$ 159 a R$ 219 (ref. BR)",
+        "stores": "Importadoras confiáveis, Mercado Livre Lojas Oficiais, Pequi e Sephora BR",
+        "searchQuery": "Lattafa Perfumes Ajwad Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Humor Próprio",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade doce e frutado (92%)",
+          "priceRange": "R$ 135 a R$ 159 (ref. BR)",
+          "searchQuery": "Natura Humor Proprio 75ml comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Baunilha na proposta floral frutal adocicado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "humor-proprio"
+        },
+        {
+          "name": "Giovanna Baby Cherry",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Proposta doce e frutado semelhante (87%)",
+          "priceRange": "R$ 34 a R$ 46 (ref. BR)",
+          "searchQuery": "Giovanna Baby Giovanna Baby Cherry Body Splash comprar",
+          "description": "Compartilha notas de Lichia, Jasmim, Baunilha na proposta frutado cereja pêssego baunilha (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "giovanna-baby-cherry-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fruits and Flowers",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (90%)",
+          "priceRange": "R$ 149 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Fruits and Flowers comprar",
+          "description": "Compartilha notas de Rosa, Jasmim, Baunilha na proposta floral frutado doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-fruits-and-flowers"
+        }
+      ]
+    },
+    "imageUrl": "/images/perfumes/lattafa-ajwad.png"
+  },
+  {
     "id": "lattafa-perfumes-ajwad-lattafa-arabe-parfum",
     "name": "Ajwad - Lattafa - Árabe Parfum",
     "brand": "Lattafa Perfumes",
@@ -1031,123 +1148,6 @@
     }
   },
   {
-    "id": "lattafa-ajwad",
-    "name": "Ajwad Eau de Parfum",
-    "brand": "Lattafa Perfumes",
-    "line": "Ajwad",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Emirados Árabes Unidos",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Floral Frutado Baunilha Almiscarado",
-    "perfumer": "Perfumaria Lattafa Perfumes",
-    "year": 2021,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Ajwad (Floral Frutado Baunilha Almiscarado)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#9C5C3E",
-    "bottleAccentHex": "#D5B267",
-    "bottleMeaning": "Identidade visual da linha Ajwad com foco em doce e frutado.",
-    "summary": "Clássico árabe frutado e rosado que une frutas vermelhas adocicadas, rosa de Damasco e fundo macio de baunilha e almíscar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Encontros",
-      "Eventos"
-    ],
-    "climateStats": {
-      "inverno": 80,
-      "primavera": 78,
-      "verao": 52,
-      "outono": 82,
-      "dia": 66,
-      "noite": 86
-    },
-    "accords": [
-      {
-        "name": "doce",
-        "pct": 90
-      },
-      {
-        "name": "frutado",
-        "pct": 86
-      },
-      {
-        "name": "baunilha",
-        "pct": 84
-      },
-      {
-        "name": "almiscarado",
-        "pct": 82
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Notas Frutadas",
-        "Lichia",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Rosa",
-        "Jasmim",
-        "Canela"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Âmbar",
-        "Almíscar",
-        "Cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Lattafa Perfumes Ajwad Eau de Parfum (100ml)",
-        "brand": "Lattafa Perfumes",
-        "priceRange": "R$ 159 a R$ 219 (ref. BR)",
-        "stores": "Importadoras confiáveis, Mercado Livre Lojas Oficiais, Pequi e Sephora BR",
-        "searchQuery": "Lattafa Perfumes Ajwad Eau de Parfum comprar",
-        "note": "Versão oficial EDP (15 a 20%) comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Humor Próprio",
-          "brand": "Natura",
-          "similarityLabel": "Alta afinidade doce e frutado (92%)",
-          "priceRange": "R$ 135 a R$ 159 (ref. BR)",
-          "searchQuery": "Natura Humor Proprio 75ml comprar",
-          "description": "Compartilha notas de Rosa, Jasmim, Baunilha na proposta floral frutal adocicado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "humor-proprio"
-        },
-        {
-          "name": "Giovanna Baby Cherry Body Splash",
-          "brand": "Giovanna Baby",
-          "similarityLabel": "Proposta doce e frutado semelhante (87%)",
-          "priceRange": "R$ 34 a R$ 46 (ref. BR)",
-          "searchQuery": "Giovanna Baby Giovanna Baby Cherry Body Splash comprar",
-          "description": "Compartilha notas de Lichia, Jasmim, Baunilha na proposta frutado cereja pêssego baunilha (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "giovanna-baby-cherry-splash"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Fruits and Flowers",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (90%)",
-          "priceRange": "R$ 149 a R$ 185 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Fruits and Flowers comprar",
-          "description": "Compartilha notas de Rosa, Jasmim, Baunilha na proposta floral frutado doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-fruits-and-flowers"
-        }
-      ]
-    },
-    "imageUrl": "/images/perfumes/lattafa-ajwad.png"
-  },
-  {
     "id": "lattafa-ajwad-pink-to-pink",
     "name": "Ajwad Pink to Pink",
     "brand": "Lattafa Perfumes",
@@ -1234,7 +1234,7 @@
       },
       "similares": [
         {
-          "name": "Tododia Framboesa e Pimenta Rosa Body Splash",
+          "name": "Tododia Framboesa e Pimenta Rosa",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade frutado e doce (89%)",
           "priceRange": "R$ 69 a R$ 84 (ref. BR)",
@@ -1268,7 +1268,7 @@
   },
   {
     "id": "lattafa-perfumes-ajwad-pink-to-pink-arabe-parfum",
-    "name": "Ajwad Pink To Pink - - Árabe Parfum",
+    "name": "Ajwad Pink To Pink - Árabe",
     "brand": "Lattafa Perfumes",
     "line": "Ajwad",
     "imageUrl": "/images/perfumes/lattafa-perfumes-ajwad-pink-to-pink-arabe-parfum.png",
@@ -1751,7 +1751,7 @@
       },
       "similares": [
         {
-          "name": "Giovanna Baby Lilac Body Splash",
+          "name": "Giovanna Baby Lilac",
           "brand": "Giovanna Baby",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
           "priceRange": "R$ 35 a R$ 55 (ref. BR)",
@@ -1999,7 +1999,7 @@
       },
       "similares": [
         {
-          "name": "Segredo Eau de Parfum",
+          "name": "Segredo",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (81%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -2019,7 +2019,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -2260,7 +2260,7 @@
       ],
       "inspirados": [
         {
-          "name": "C - Inspiração Olfativa Angel | Mugler -",
+          "name": "C - Inspiração Olfativa Angel | Mugler",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -2282,7 +2282,7 @@
   },
   {
     "id": "lattafa-perfumes-al-noble-wazeer-arabe-parfum",
-    "name": "Al Noble Wazeer - - Árabe Parfum",
+    "name": "Al Noble Wazeer - Árabe Parfum",
     "brand": "Lattafa Perfumes",
     "line": "Al",
     "imageUrl": "/images/perfumes/lattafa-perfumes-al-noble-wazeer-arabe-parfum.png",
@@ -3156,7 +3156,7 @@
           "linkedPerfumeId": "thera-cosmeticos-igar"
         },
         {
-          "name": "212 Men NYC Eau de Toilette",
+          "name": "212 Men NYC",
           "brand": "Carolina Herrera",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (81%)",
           "priceRange": "R$ 490 a R$ 660 (ref. BR)",
@@ -3281,7 +3281,7 @@
       },
       "similares": [
         {
-          "name": "Segredo Eau de Parfum",
+          "name": "Segredo",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Alta afinidade amadeirado e especiado (89%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -3558,7 +3558,7 @@
           "linkedPerfumeId": "french-avenue-amber-empire"
         },
         {
-          "name": "Essencial Oud Vanilla Feminino Deo Parfum",
+          "name": "Essencial Oud Vanilla Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 259 a R$ 299 (ref. BR)",
@@ -3678,7 +3678,7 @@
           "linkedPerfumeId": "lattafa-perfumes-haakem-oil"
         },
         {
-          "name": "Segredo Eau de Parfum",
+          "name": "Segredo",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (81%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -3689,7 +3689,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -3808,7 +3808,7 @@
           "linkedPerfumeId": "victoria-s-secret-tease-creme-cloud-victoria-secret"
         },
         {
-          "name": "Essencial Oud Vanilla Feminino Deo Parfum",
+          "name": "Essencial Oud Vanilla Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (92%)",
           "priceRange": "R$ 259 a R$ 299 (ref. BR)",
@@ -3914,7 +3914,7 @@
       },
       "similares": [
         {
-          "name": "Essencial Oud Vanilla Feminino Deo Parfum",
+          "name": "Essencial Oud Vanilla Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 259 a R$ 299 (ref. BR)",
@@ -3947,7 +3947,7 @@
   },
   {
     "id": "lattafa-perfumes-ameerat-al-arab-asdaaf-arabe-parfum",
-    "name": "Ameerat Al Arab Asdaaf - - Árabe Parfum",
+    "name": "Ameerat Al Arab Asdaaf - Árabe",
     "brand": "Lattafa Perfumes",
     "line": "Ameerat",
     "imageUrl": "/images/perfumes/lattafa-perfumes-ameerat-al-arab-asdaaf-arabe-parfum.png",
@@ -4169,7 +4169,7 @@
           "linkedPerfumeId": "wepink-heaven-santal-fig"
         },
         {
-          "name": "Burberry The Beat Eau de Parfum",
+          "name": "Burberry The Beat",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (88%)",
           "priceRange": "R$ 390 a R$ 520 (ref. BR)",
@@ -4699,13 +4699,141 @@
           "linkedPerfumeId": "brian-peterson-cxxxvii-inspiracao-olfativa-limonata-narcotica"
         },
         {
-          "name": "Spray Perfumado Mareô Água de Colônia",
+          "name": "Spray Perfumado Mareô",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 120 a R$ 170 (ref. BR)",
           "searchQuery": "L'Occitane au Brésil Spray Perfumado Mareô Água de Colônia comprar",
           "description": "Compartilha notas de Cardamomo, Almíscar Branco, Âmbar na proposta amadeirado âmbar (Deo Colônia (5 a 10%)).",
           "linkedPerfumeId": "l-occitane-au-bresil-spray-perfumado-mareo-agua-de-colonia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lattafa-perfumes-ana-abiyedh-passion-edp",
+    "name": "Ana Abiyedh Passion",
+    "brand": "Lattafa Perfumes",
+    "line": "Ana",
+    "imageUrl": "/images/perfumes/lattafa-perfumes-ana-abiyedh-passion-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Emirados Árabes",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Baunilha Cítrico",
+    "perfumer": "Equipe Lattafa Perfumes",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Lattafa Perfumes alinhado à proposta baunilha cítrico",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Lattafa Perfumes centrada nos acordes baunilha e cítrico.",
+    "summary": "Ana Abiyedh Passion Edp, de Lattafa Perfumes, apresenta construção baunilha cítrico voltada ao público feminino. Abre com Maracujá e Bergamota, evolui com Cashmeran e Rosyfolia e firma base de Baunilha e Almíscar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 83
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "frutado",
+        "pct": 75
+      },
+      {
+        "name": "aromático",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Maracujá",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Cashmeran",
+        "Rosyfolia",
+        "Mahonial"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Almíscar",
+        "Fava Tonka",
+        "Ambrofix"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Lattafa Perfumes Ana Abiyedh Passion Edp (100ml)",
+        "brand": "Lattafa Perfumes",
+        "priceRange": "R$ 110 a R$ 160 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Lattafa Perfumes Ana Abiyedh Passion Edp comprar",
+        "note": "Versão oficial EDP de Lattafa Perfumes comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Musc Noir Rose",
+          "brand": "Narciso Rodriguez",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (83%)",
+          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
+          "searchQuery": "Narciso Rodriguez Musc Noir Rose comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Almíscar na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "narciso-rodriguez-musc-noir-rose"
+        },
+        {
+          "name": "Capri",
+          "brand": "Vince Camuto",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (83%)",
+          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
+          "searchQuery": "Vince Camuto Capri comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar na proposta baunilha cítrico (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vince-camuto-capri"
+        },
+        {
+          "name": "Eau de Toilette Bourbon e Fava Tonka",
+          "brand": "Mahogany",
+          "similarityLabel": "Proposta baunilha e cítrico semelhante (80%)",
+          "priceRange": "R$ 223 a R$ 285 (ref. BR)",
+          "searchQuery": "Mahogany Eau de Toilette Bourbon e Fava Tonka comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha, Fava Tonka na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "mahogany-eau-de-toilette-bourbon-e-fava-tonka"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Desodorante Corporal Secrets Giovanna Baby",
+          "brand": "Giovanna Baby",
+          "similarityLabel": "Alternativa acessível (81% afim)",
+          "priceRange": "R$ 32 a R$ 57 (ref. BR)",
+          "searchQuery": "Giovanna Baby Desodorante Corporal Secrets Giovanna Baby comprar",
+          "description": "Compartilha notas de Bergamota, Baunilha na proposta baunilha cítrico (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "giovanna-baby-desodorante-corporal-secrets-giovanna-baby"
         }
       ]
     }
@@ -4841,134 +4969,6 @@
     }
   },
   {
-    "id": "lattafa-perfumes-ana-abiyedh-passion-edp",
-    "name": "Ana Abiyedh Passion Edp",
-    "brand": "Lattafa Perfumes",
-    "line": "Ana",
-    "imageUrl": "/images/perfumes/lattafa-perfumes-ana-abiyedh-passion-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Emirados Árabes",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Baunilha Cítrico",
-    "perfumer": "Equipe Lattafa Perfumes",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Lattafa Perfumes alinhado à proposta baunilha cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Lattafa Perfumes centrada nos acordes baunilha e cítrico.",
-    "summary": "Ana Abiyedh Passion Edp, de Lattafa Perfumes, apresenta construção baunilha cítrico voltada ao público feminino. Abre com Maracujá e Bergamota, evolui com Cashmeran e Rosyfolia e firma base de Baunilha e Almíscar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Maracujá",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Cashmeran",
-        "Rosyfolia",
-        "Mahonial"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Almíscar",
-        "Fava Tonka",
-        "Ambrofix"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Lattafa Perfumes Ana Abiyedh Passion Edp (100ml)",
-        "brand": "Lattafa Perfumes",
-        "priceRange": "R$ 110 a R$ 160 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Lattafa Perfumes Ana Abiyedh Passion Edp comprar",
-        "note": "Versão oficial EDP de Lattafa Perfumes comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Musc Noir Rose",
-          "brand": "Narciso Rodriguez",
-          "similarityLabel": "Proposta baunilha e cítrico semelhante (83%)",
-          "priceRange": "R$ 360 a R$ 470 (ref. BR)",
-          "searchQuery": "Narciso Rodriguez Musc Noir Rose comprar",
-          "description": "Compartilha notas de Bergamota, Baunilha, Almíscar na proposta baunilha cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "narciso-rodriguez-musc-noir-rose"
-        },
-        {
-          "name": "Capri",
-          "brand": "Vince Camuto",
-          "similarityLabel": "Proposta baunilha e cítrico semelhante (83%)",
-          "priceRange": "R$ 240 a R$ 300 (ref. BR)",
-          "searchQuery": "Vince Camuto Capri comprar",
-          "description": "Compartilha notas de Baunilha, Almíscar na proposta baunilha cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "vince-camuto-capri"
-        },
-        {
-          "name": "Eau de Toilette Bourbon e Fava Tonka",
-          "brand": "Mahogany",
-          "similarityLabel": "Proposta baunilha e cítrico semelhante (80%)",
-          "priceRange": "R$ 223 a R$ 285 (ref. BR)",
-          "searchQuery": "Mahogany Eau de Toilette Bourbon e Fava Tonka comprar",
-          "description": "Compartilha notas de Bergamota, Baunilha, Fava Tonka na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "mahogany-eau-de-toilette-bourbon-e-fava-tonka"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Desodorante Corporal Secrets Giovanna Baby",
-          "brand": "Giovanna Baby",
-          "similarityLabel": "Alternativa acessível (81% afim)",
-          "priceRange": "R$ 32 a R$ 57 (ref. BR)",
-          "searchQuery": "Giovanna Baby Desodorante Corporal Secrets Giovanna Baby comprar",
-          "description": "Compartilha notas de Bergamota, Baunilha na proposta baunilha cítrico (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "giovanna-baby-desodorante-corporal-secrets-giovanna-baby"
-        }
-      ]
-    }
-  },
-  {
     "id": "lattafa-perfumes-ana-abiyedh-scarlet",
     "name": "Ana Abiyedh Scarlet",
     "brand": "Lattafa Perfumes",
@@ -5084,7 +5084,7 @@
       ],
       "inspirados": [
         {
-          "name": "Sucré Juteux - Coleção Match Of Senses - Parfum",
+          "name": "Sucré Juteux - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -5209,7 +5209,7 @@
           "linkedPerfumeId": "thera-delos"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -5327,7 +5327,7 @@
           "linkedPerfumeId": "mancera-roses-greedy"
         },
         {
-          "name": "Empire Woman Presence Deo Parfum",
+          "name": "Empire Woman Presence Deo",
           "brand": "Hinode",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
           "priceRange": "R$ 252 a R$ 322 (ref. BR)",
@@ -5351,7 +5351,7 @@
   },
   {
     "id": "lattafa-perfumes-angham-edp-arabe-parfum",
-    "name": "Angham Edp - - Árabe Parfum",
+    "name": "Angham Edp - Árabe",
     "brand": "Lattafa Perfumes",
     "line": "Angham",
     "imageUrl": "/images/perfumes/lattafa-perfumes-angham-edp-arabe-parfum.png",
@@ -5437,7 +5437,7 @@
       },
       "similares": [
         {
-          "name": "Classique Eau de Parfum",
+          "name": "Classique",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
           "priceRange": "R$ 560 a R$ 730 (ref. BR)",
@@ -5475,7 +5475,7 @@
           "linkedPerfumeId": "nuancielo-lune-dor"
         },
         {
-          "name": "Empire Woman Presence Deo Parfum",
+          "name": "Empire Woman Presence Deo",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 252 a R$ 322 (ref. BR)",
@@ -5867,7 +5867,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -6236,7 +6236,7 @@
       },
       "similares": [
         {
-          "name": "Fakhar Black Edp - - Árabe Parfum",
+          "name": "Fakhar Black Edp - Árabe",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 340 a R$ 440 (ref. BR)",
@@ -6265,7 +6265,7 @@
           "linkedPerfumeId": "ohana-kameala-wesal"
         },
         {
-          "name": "Attract Desodorante Colônia",
+          "name": "Attract",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (87% afim)",
           "priceRange": "R$ 115 a R$ 145 (ref. BR)",
@@ -6911,7 +6911,7 @@
           "linkedPerfumeId": "nuancielo-noam"
         },
         {
-          "name": "XXXIV - Inspiração Olfativa Ferrari Black | Ferrari -",
+          "name": "XXXIV - Inspiração Olfativa Ferrari Black | Ferrari",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -7039,7 +7039,7 @@
       ],
       "inspirados": [
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -7326,7 +7326,7 @@
   },
   {
     "id": "lattafa-perfumes-arabe-fakhar-gold-edp",
-    "name": "Árabe Fakhar Gold Edp",
+    "name": "Árabe Fakhar Gold",
     "brand": "Lattafa Perfumes",
     "line": "Árabe",
     "imageUrl": "/images/perfumes/lattafa-perfumes-arabe-fakhar-gold-edp.png",
@@ -7429,7 +7429,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -7799,7 +7799,7 @@
       },
       "similares": [
         {
-          "name": "The Most Wanted Parfum",
+          "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (80%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -7956,7 +7956,7 @@
           "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
         },
         {
-          "name": "Omnia IV - Coleção Match Of Senses - Parfum",
+          "name": "Omnia IV - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (78%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -8491,7 +8491,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -8500,7 +8500,7 @@
           "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
         },
         {
-          "name": "C - Inspiração Olfativa Angel | Mugler -",
+          "name": "C - Inspiração Olfativa Angel | Mugler",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -8767,7 +8767,7 @@
       ],
       "inspirados": [
         {
-          "name": "Maxximus IX - Coleção Match Of Senses - Parfum",
+          "name": "Maxximus IX - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -8892,7 +8892,7 @@
       },
       "similares": [
         {
-          "name": "Khamrah Eau de Parfum",
+          "name": "Khamrah",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade especiado e baunilha (95%)",
           "priceRange": "R$ 240 a R$ 330 (ref. BR)",
@@ -9038,7 +9038,7 @@
           "linkedPerfumeId": "the-blend-bourbon"
         },
         {
-          "name": "Invictus Victory Eau de Parfum",
+          "name": "Invictus Victory",
           "brand": "Rabanne",
           "similarityLabel": "Proposta doce e especiado semelhante (84%)",
           "priceRange": "R$ 590 a R$ 770 (ref. BR)",
@@ -9166,7 +9166,7 @@
       ],
       "inspirados": [
         {
-          "name": "Maxximus IX - Coleção Match Of Senses - Parfum",
+          "name": "Maxximus IX - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -9440,7 +9440,7 @@
           "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
         },
         {
-          "name": "Masculina Uzon Original,",
+          "name": "Uzon Original",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (80% afim)",
           "priceRange": "R$ 108 a R$ 138 (ref. BR)",
@@ -9453,7 +9453,7 @@
   },
   {
     "id": "lattafa-asad-zanzibar",
-    "name": "Asad Zanzibar Eau de Parfum",
+    "name": "Asad Zanzibar",
     "brand": "Lattafa Perfumes",
     "line": "Asad",
     "imageUrl": "/images/perfumes/lattafa-asad-zanzibar.png",
@@ -9946,7 +9946,7 @@
           "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         },
         {
-          "name": "Floratta Gold Desodorante Colônia",
+          "name": "Floratta Gold",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",
@@ -10062,7 +10062,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -10080,7 +10080,7 @@
           "linkedPerfumeId": "par-fun-hyp"
         },
         {
-          "name": "Floratta Gold Desodorante Colônia",
+          "name": "Floratta Gold",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",
@@ -10179,7 +10179,7 @@
       },
       "similares": [
         {
-          "name": "Spicy  Aoud",
+          "name": "Spicy Aoud",
           "brand": "Montale",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
           "priceRange": "R$ 580 a R$ 640 (ref. BR)",
@@ -10464,7 +10464,7 @@
           "linkedPerfumeId": "xerjoff-coro"
         },
         {
-          "name": "Água de Colônia Ursolina",
+          "name": "Ursolina",
           "brand": "Ciclo Cosméticos",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 70 a R$ 120 (ref. BR)",
@@ -10475,7 +10475,7 @@
       ],
       "inspirados": [
         {
-          "name": "LII - Inspiração Olfativa Amarige | Givenchy -",
+          "name": "LII - Inspiração Olfativa Amarige | Givenchy",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -11329,7 +11329,7 @@
       },
       "similares": [
         {
-          "name": "Cuide-se Bem Deleite Body Splash",
+          "name": "Cuide-se Bem Deleite",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade doce e baunilha (95%)",
           "priceRange": "R$ 69 a R$ 89 (ref. BR)",
@@ -11599,7 +11599,7 @@
       ],
       "inspirados": [
         {
-          "name": "Sucré Juteux - Coleção Match Of Senses - Parfum",
+          "name": "Sucré Juteux - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -11716,7 +11716,7 @@
       },
       "similares": [
         {
-          "name": "Salvo Elixir - Árabe Parfum",
+          "name": "Salvo Elixir - Árabe",
           "brand": "Maison Alhambra",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 300 a R$ 390 (ref. BR)",
@@ -12366,7 +12366,7 @@
       ],
       "inspirados": [
         {
-          "name": "CD - Inspiração Olfativa Candy | Prada -",
+          "name": "CD - Inspiração Olfativa Candy | Prada",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -13378,7 +13378,7 @@
           "linkedPerfumeId": "victoria-s-secret-coconut-passion"
         },
         {
-          "name": "Mônica Desodorante Colônia",
+          "name": "Mônica",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -13737,13 +13737,13 @@
       },
       "similares": [
         {
-          "name": "Ck One De",
+          "name": "CK One",
           "brand": "Calvin Klein",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 290 a R$ 370 (ref. BR)",
+          "priceRange": "R$ 250 a R$ 390 (ref. BR)",
           "searchQuery": "Calvin Klein Ck One De comprar",
           "description": "Compartilha notas de Bergamota, Cardamomo, Jasmim na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "calvin-klein-ck-one-de"
+          "linkedPerfumeId": "ck-one"
         },
         {
           "name": "au The Vert",
@@ -13757,7 +13757,7 @@
       ],
       "inspirados": [
         {
-          "name": "Omnia IV - Coleção Match Of Senses - Parfum",
+          "name": "Omnia IV - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -13766,7 +13766,7 @@
           "linkedPerfumeId": "in-the-box-perfumes-omnia-iv-colecao-match-of-senses-parfum"
         },
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -13775,7 +13775,7 @@
           "linkedPerfumeId": "brian-peterson-cxlvii-inspiracao-olfativa-vibrato-sospiro"
         },
         {
-          "name": "Spray Perfumado Mareô Água de Colônia",
+          "name": "Spray Perfumado Mareô",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 120 a R$ 170 (ref. BR)",
@@ -14142,7 +14142,7 @@
           "linkedPerfumeId": "afnan-9pm-night-out"
         },
         {
-          "name": "Club 6 Exclusive Desodorante Colônia",
+          "name": "Club 6 Exclusive",
           "brand": "Eudora",
           "similarityLabel": "Alta afinidade doce e frutado (97%)",
           "priceRange": "R$ 139 a R$ 164 (ref. BR)",
@@ -14167,7 +14167,7 @@
   },
   {
     "id": "lattafa-haya",
-    "name": "Haya Eau de Parfum",
+    "name": "Haya",
     "brand": "Lattafa Perfumes",
     "line": "Coleção Lattafa",
     "category": "Original",
@@ -14260,7 +14260,7 @@
           "linkedPerfumeId": "ch-212-heroes-forever-young"
         },
         {
-          "name": "Encanto Irresistível & Poderosa Body Splash",
+          "name": "Encanto Irresistível & Poderosa",
           "brand": "Avon",
           "similarityLabel": "Alta afinidade frutado e doce (89%)",
           "priceRange": "R$ 49 a R$ 65 (ref. BR)",
@@ -14396,7 +14396,7 @@
           "linkedPerfumeId": "lattafa-rave-now"
         },
         {
-          "name": "Club 6 Exclusive Desodorante Colônia",
+          "name": "Club 6 Exclusive",
           "brand": "Eudora",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 139 a R$ 164 (ref. BR)",
@@ -14640,7 +14640,7 @@
           "linkedPerfumeId": "nuancielo-blue-celestia"
         },
         {
-          "name": "Cuide-se Bem Deleite Body Splash",
+          "name": "Cuide-se Bem Deleite",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 69 a R$ 89 (ref. BR)",
@@ -14876,7 +14876,7 @@
           "linkedPerfumeId": "ch-bad-boy-le-parfum"
         },
         {
-          "name": "Polo Cologne Intense Eau de Parfum",
+          "name": "Polo Cologne Intense",
           "brand": "Ralph Lauren",
           "similarityLabel": "Alta afinidade aromático e especiado (97%)",
           "priceRange": "R$ 420 a R$ 720 (ref. BR)",
@@ -15502,7 +15502,7 @@
       ],
       "inspirados": [
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -15619,7 +15619,7 @@
           "linkedPerfumeId": "burberry-signature"
         },
         {
-          "name": "Lily Eau de Parfum",
+          "name": "Lily",
           "brand": "O Boticário",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -15873,7 +15873,7 @@
           "linkedPerfumeId": "bond-no-9-greenwich-village"
         },
         {
-          "name": "Giovanna Baby Lilac Body Splash",
+          "name": "Giovanna Baby Lilac",
           "brand": "Giovanna Baby",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
           "priceRange": "R$ 35 a R$ 55 (ref. BR)",
@@ -15893,7 +15893,7 @@
           "linkedPerfumeId": "nuancielo-tres-chic"
         },
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -16030,7 +16030,7 @@
           "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
         },
         {
-          "name": "Omnia IV - Coleção Match Of Senses - Parfum",
+          "name": "Omnia IV - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -16052,7 +16052,7 @@
   },
   {
     "id": "lattafa-perfumes-eclaire-arabe-parfum",
-    "name": "Eclaire - - Árabe Parfum",
+    "name": "Eclaire - Árabe Parfum",
     "brand": "Lattafa Perfumes",
     "line": "Eclaire",
     "imageUrl": "/images/perfumes/lattafa-perfumes-eclaire-arabe-parfum.png",
@@ -16671,7 +16671,7 @@
   },
   {
     "id": "lattafa-ejaazi",
-    "name": "Ejaazi Eau de Parfum",
+    "name": "Ejaazi",
     "brand": "Lattafa Perfumes",
     "line": "Ejaazi",
     "category": "Original",
@@ -17150,7 +17150,7 @@
       ],
       "inspirados": [
         {
-          "name": "LVII - Inspiração Olfativa My Way | Giorgio Armani -",
+          "name": "LVII - Inspiração Olfativa My Way | Giorgio Armani",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (85%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -17257,7 +17257,7 @@
       },
       "similares": [
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -17542,7 +17542,7 @@
           "linkedPerfumeId": "paris-corner-taskeen-caramel-corner"
         },
         {
-          "name": "Eliana Glamour Desodorante Colônia",
+          "name": "Eliana Glamour",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 109 a R$ 139 (ref. BR)",
@@ -17796,7 +17796,7 @@
           "linkedPerfumeId": "brian-peterson-cxi"
         },
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -18218,7 +18218,7 @@
   },
   {
     "id": "lattafa-perfumes-fakhar-black-edp-arabe-parfum",
-    "name": "Fakhar Black Edp - - Árabe Parfum",
+    "name": "Fakhar Black Edp - Árabe",
     "brand": "Lattafa Perfumes",
     "line": "Fakhar",
     "imageUrl": "/images/perfumes/lattafa-perfumes-fakhar-black-edp-arabe-parfum.png",
@@ -19252,7 +19252,7 @@
   },
   {
     "id": "lattafa-fakhar-rose",
-    "name": "Fakhar Rose Eau de Parfum",
+    "name": "Fakhar Rose",
     "brand": "Lattafa Perfumes",
     "line": "Fakhar",
     "imageUrl": "/images/perfumes/lattafa-fakhar-rose.png",
@@ -19354,7 +19354,7 @@
           "linkedPerfumeId": "far-away-beyond"
         },
         {
-          "name": "Fame Eau de Parfum",
+          "name": "Fame",
           "brand": "Rabanne",
           "similarityLabel": "Alta afinidade floral branco e doce (97%)",
           "priceRange": "R$ 590 a R$ 780 (ref. BR)",
@@ -19378,7 +19378,7 @@
   },
   {
     "id": "lattafa-perfumes-fakhar-rose-edp-arabe-parfum",
-    "name": "Fakhar Rose edp - - Árabe Parfum",
+    "name": "Fakhar Rose edp - Árabe",
     "brand": "Lattafa Perfumes",
     "line": "Fakhar",
     "imageUrl": "/images/perfumes/lattafa-perfumes-fakhar-rose-edp-arabe-parfum.png",
@@ -19743,7 +19743,7 @@
           "linkedPerfumeId": "al-haramain-amber-oud-black-edition"
         },
         {
-          "name": "Ejaazi Eau de Parfum",
+          "name": "Ejaazi",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 129 a R$ 179 (ref. BR)",
@@ -19763,7 +19763,7 @@
           "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
         },
         {
-          "name": "Omnia IV - Coleção Match Of Senses - Parfum",
+          "name": "Omnia IV - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -20013,7 +20013,7 @@
       ],
       "inspirados": [
         {
-          "name": "CD - Inspiração Olfativa Candy | Prada -",
+          "name": "CD - Inspiração Olfativa Candy | Prada",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -20385,7 +20385,7 @@
       },
       "similares": [
         {
-          "name": "Mônica Desodorante Colônia",
+          "name": "Mônica",
           "brand": "Jequiti",
           "similarityLabel": "Proposta baunilha e doce semelhante (81%)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -20405,7 +20405,7 @@
       ],
       "inspirados": [
         {
-          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives -",
+          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -20528,7 +20528,7 @@
       ],
       "inspirados": [
         {
-          "name": "CD - Inspiração Olfativa Candy | Prada -",
+          "name": "CD - Inspiração Olfativa Candy | Prada",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (92%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -20537,7 +20537,7 @@
           "linkedPerfumeId": "brian-peterson-cd-inspiracao-olfativa-candy-prada"
         },
         {
-          "name": "Kriska Clássico Desodorante Colônia",
+          "name": "Kriska Clássico",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 125 a R$ 155 (ref. BR)",
@@ -20661,7 +20661,7 @@
           "linkedPerfumeId": "parfun-italica"
         },
         {
-          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives -",
+          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (73%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -20670,7 +20670,7 @@
           "linkedPerfumeId": "brian-peterson-cix-inspiracao-side-effect-initio-parfums-prives"
         },
         {
-          "name": "Egeo Vanilla Vibe Desodorante Colônia",
+          "name": "Egeo Vanilla Vibe",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 134 a R$ 159 (ref. BR)",
@@ -20920,7 +20920,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (90%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -21184,7 +21184,7 @@
           "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
         },
         {
-          "name": "Masculina Uzon Original,",
+          "name": "Uzon Original",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 108 a R$ 138 (ref. BR)",
@@ -21299,7 +21299,7 @@
       ],
       "inspirados": [
         {
-          "name": "CD - Inspiração Olfativa Candy | Prada -",
+          "name": "CD - Inspiração Olfativa Candy | Prada",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (92%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -21804,7 +21804,7 @@
       ],
       "inspirados": [
         {
-          "name": "Sucré Juteux - Coleção Match Of Senses - Parfum",
+          "name": "Sucré Juteux - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -22442,7 +22442,7 @@
           "linkedPerfumeId": "yves-saint-laurent-la-nuit-de-l-homme"
         },
         {
-          "name": "Le Male Eau de Toilette",
+          "name": "Le Male",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 560 a R$ 690 (ref. BR)",
@@ -22581,7 +22581,7 @@
       ],
       "inspirados": [
         {
-          "name": "Sucré Juteux - Coleção Match Of Senses - Parfum",
+          "name": "Sucré Juteux - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -22719,7 +22719,7 @@
           "linkedPerfumeId": "par-fun-la-folie"
         },
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -22865,7 +22865,7 @@
           "linkedPerfumeId": "valentino-viegas-opera-hell"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -22985,7 +22985,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -23655,6 +23655,138 @@
     }
   },
   {
+    "id": "lattafa-khamrah",
+    "name": "Khamrah",
+    "brand": "Lattafa Perfumes",
+    "line": "Khamrah",
+    "imageUrl": "/images/perfumes/lattafa-khamrah.png",
+    "category": "Similar",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Âmbar Especiado Gourmand",
+    "perfumer": "Casa Lattafa (Emirados Árabes)",
+    "year": 2022,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (18 a 20%)",
+    "longevityHours": "11h a 14h",
+    "projection": "Alta e expansiva (3h)",
+    "bottleColorType": "Vidro Cristalino Facetado com Líquido Âmbar Licoroso (#9C4A1A)",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#9C4A1A",
+    "bottleAccentHex": "#C5A059",
+    "bottleMeaning": "O frasco pesado estilo decanter de cristal revela um líquido âmbar escuro que traduz canela picante, tâmaras caramelizadas, pralinê e benjoim.",
+    "summary": "Fenômeno árabe compartilhável de altíssima duração: saída quente de canela, noz-moscada e bergamota sobre coração licoroso de tâmaras e pralinê com fundo denso de baunilha, mirra, benjoim e fava tonka.",
+    "occasions": [
+      "Inverno",
+      "Noite",
+      "Eventos",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 96,
+      "primavera": 34,
+      "verao": 10,
+      "outono": 90,
+      "dia": 20,
+      "noite": 96
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 96
+      },
+      {
+        "name": "baunilha",
+        "pct": 92
+      },
+      {
+        "name": "especiado",
+        "pct": 90
+      },
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "amadeirado",
+        "pct": 62
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Canela",
+        "Noz-moscada",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Tâmaras",
+        "Pralinê",
+        "Tuberosa",
+        "Mahonial"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Fava Tonka",
+        "Madeira de Âmbar",
+        "Mirra",
+        "Benjoim",
+        "Akigalawood"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Lattafa Khamrah Eau de Parfum (100ml)",
+        "brand": "Lattafa Perfumes",
+        "priceRange": "R$ 240 a R$ 330 (ref. BR)",
+        "stores": "Época Cosméticos, Mercado Livre (lojas oficiais), importadoras",
+        "searchQuery": "Lattafa Khamrah 100ml comprar",
+        "note": "Perfume árabe autoral comparado esteticamente a Kilian Angels’ Share, porém focado em tâmara e pralinê sem nota alcoólica direta."
+      },
+      "similares": [
+        {
+          "name": "Kilian Angels’ Share",
+          "brand": "By Kilian",
+          "similarityLabel": "Inspiração visual e família licorosa de inverno",
+          "priceRange": "R$ 1.850 a R$ 2.350",
+          "searchQuery": "Kilian Angels Share comprar",
+          "description": "Versão de nicho francesa centrada em conhaque real, canela, carvalho e fava tonka."
+        },
+        {
+          "name": "Asad",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Sucesso árabe noturno da mesma casa",
+          "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
+          "searchQuery": "Lattafa Asad comprar",
+          "description": "Mais seco, especiado de pimenta preta e masculino, enquanto o Khamrah é mais doce e compartilhável.",
+          "linkedPerfumeId": "lattafa-asad"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Kismet Angel (Kismet Magic)",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo árabe na mesma proposta canela e conhaque",
+          "priceRange": "R$ 190 a R$ 260 (ref. BR)",
+          "searchQuery": "Maison Alhambra Kismet Angel perfume",
+          "description": "Mais próximo da nota alcoólica de conhaque e chocolate amargo, com dulçor ligeiramente menor.",
+          "linkedPerfumeId": "maison-alhambra-kismet-angel"
+        },
+        {
+          "name": "Absinto",
+          "brand": "Água de Cheiro",
+          "similarityLabel": "Alternativa acessível (82% afim)",
+          "priceRange": "R$ 109 a R$ 159 (ref. BR)",
+          "searchQuery": "Agua de Cheiro Absinto Feminino 100ml comprar",
+          "description": "Compartilha notas de Tuberosa, Baunilha na proposta âmbar floral especiado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "agua-de-cheiro-absinto"
+        }
+      ]
+    }
+  },
+  {
     "id": "lattafa-perfumes-khamrah-air-freshner",
     "name": "Khamrah Air Freshner",
     "brand": "Lattafa Perfumes",
@@ -23753,7 +23885,7 @@
           "linkedPerfumeId": "initio-parfums-prives-can-t-get-enough"
         },
         {
-          "name": "Khamrah Eau de Parfum",
+          "name": "Khamrah",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 240 a R$ 330 (ref. BR)",
@@ -23764,7 +23896,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -23911,138 +24043,6 @@
       ]
     },
     "imageUrl": "/images/perfumes/lattafa-khamrah-dukhan.png"
-  },
-  {
-    "id": "lattafa-khamrah",
-    "name": "Khamrah Eau de Parfum",
-    "brand": "Lattafa Perfumes",
-    "line": "Khamrah",
-    "imageUrl": "/images/perfumes/lattafa-khamrah.png",
-    "category": "Similar",
-    "origin": "Internacional",
-    "country": "Emirados Árabes Unidos",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Âmbar Especiado Gourmand",
-    "perfumer": "Casa Lattafa (Emirados Árabes)",
-    "year": 2022,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (18 a 20%)",
-    "longevityHours": "11h a 14h",
-    "projection": "Alta e expansiva (3h)",
-    "bottleColorType": "Vidro Cristalino Facetado com Líquido Âmbar Licoroso (#9C4A1A)",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#9C4A1A",
-    "bottleAccentHex": "#C5A059",
-    "bottleMeaning": "O frasco pesado estilo decanter de cristal revela um líquido âmbar escuro que traduz canela picante, tâmaras caramelizadas, pralinê e benjoim.",
-    "summary": "Fenômeno árabe compartilhável de altíssima duração: saída quente de canela, noz-moscada e bergamota sobre coração licoroso de tâmaras e pralinê com fundo denso de baunilha, mirra, benjoim e fava tonka.",
-    "occasions": [
-      "Inverno",
-      "Noite",
-      "Eventos",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 96,
-      "primavera": 34,
-      "verao": 10,
-      "outono": 90,
-      "dia": 20,
-      "noite": 96
-    },
-    "accords": [
-      {
-        "name": "doce",
-        "pct": 96
-      },
-      {
-        "name": "baunilha",
-        "pct": 92
-      },
-      {
-        "name": "especiado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 86
-      },
-      {
-        "name": "amadeirado",
-        "pct": 62
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Canela",
-        "Noz-moscada",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Tâmaras",
-        "Pralinê",
-        "Tuberosa",
-        "Mahonial"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Fava Tonka",
-        "Madeira de Âmbar",
-        "Mirra",
-        "Benjoim",
-        "Akigalawood"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Lattafa Khamrah Eau de Parfum (100ml)",
-        "brand": "Lattafa Perfumes",
-        "priceRange": "R$ 240 a R$ 330 (ref. BR)",
-        "stores": "Época Cosméticos, Mercado Livre (lojas oficiais), importadoras",
-        "searchQuery": "Lattafa Khamrah 100ml comprar",
-        "note": "Perfume árabe autoral comparado esteticamente a Kilian Angels’ Share, porém focado em tâmara e pralinê sem nota alcoólica direta."
-      },
-      "similares": [
-        {
-          "name": "Kilian Angels’ Share",
-          "brand": "By Kilian",
-          "similarityLabel": "Inspiração visual e família licorosa de inverno",
-          "priceRange": "R$ 1.850 a R$ 2.350",
-          "searchQuery": "Kilian Angels Share comprar",
-          "description": "Versão de nicho francesa centrada em conhaque real, canela, carvalho e fava tonka."
-        },
-        {
-          "name": "Asad",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Sucesso árabe noturno da mesma casa",
-          "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
-          "searchQuery": "Lattafa Asad comprar",
-          "description": "Mais seco, especiado de pimenta preta e masculino, enquanto o Khamrah é mais doce e compartilhável.",
-          "linkedPerfumeId": "lattafa-asad"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Kismet Angel (Kismet Magic)",
-          "brand": "Maison Alhambra",
-          "similarityLabel": "Contratipo árabe na mesma proposta canela e conhaque",
-          "priceRange": "R$ 190 a R$ 260 (ref. BR)",
-          "searchQuery": "Maison Alhambra Kismet Angel perfume",
-          "description": "Mais próximo da nota alcoólica de conhaque e chocolate amargo, com dulçor ligeiramente menor.",
-          "linkedPerfumeId": "maison-alhambra-kismet-angel"
-        },
-        {
-          "name": "Absinto",
-          "brand": "Água de Cheiro",
-          "similarityLabel": "Alternativa acessível (82% afim)",
-          "priceRange": "R$ 109 a R$ 159 (ref. BR)",
-          "searchQuery": "Agua de Cheiro Absinto Feminino 100ml comprar",
-          "description": "Compartilha notas de Tuberosa, Baunilha na proposta âmbar floral especiado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "agua-de-cheiro-absinto"
-        }
-      ]
-    }
   },
   {
     "id": "lattafa-perfumes-khamrah-mira",
@@ -24415,7 +24415,7 @@
       },
       "similares": [
         {
-          "name": "Khamrah Eau de Parfum",
+          "name": "Khamrah",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Pilar original mais doce de tâmaras",
           "priceRange": "R$ 240 a R$ 330 (ref. BR)",
@@ -24546,7 +24546,7 @@
           "linkedPerfumeId": "l-occitane-au-bresil-capim-limao-gengibre"
         },
         {
-          "name": "Ana Abiyedh Passion Edp",
+          "name": "Ana Abiyedh Passion",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Proposta baunilha e cítrico semelhante (82%)",
           "priceRange": "R$ 110 a R$ 160 (ref. BR)",
@@ -24697,7 +24697,7 @@
           "linkedPerfumeId": "par-fun-paradise"
         },
         {
-          "name": "Cxxxiii-inspiração Olfativa Acqua Di Gio Elixir-",
+          "name": "Cxxxiii-inspiração Olfativa Acqua Di Gio Elixir",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (75%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -24943,7 +24943,7 @@
       ],
       "inspirados": [
         {
-          "name": "L - Inspiração Olfativa Valaya | Parfums de Marly -",
+          "name": "L - Inspiração Olfativa Valaya | Parfums de Marly",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -25080,7 +25080,7 @@
       ],
       "inspirados": [
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -25482,7 +25482,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -25603,7 +25603,7 @@
       ],
       "inspirados": [
         {
-          "name": "C - Inspiração Olfativa Angel | Mugler -",
+          "name": "C - Inspiração Olfativa Angel | Mugler",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -25971,7 +25971,7 @@
       },
       "similares": [
         {
-          "name": "de",
+          "name": "De",
           "brand": "Rabanne",
           "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
           "priceRange": "R$ 270 a R$ 340 (ref. BR)",
@@ -25991,7 +25991,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -26000,7 +26000,7 @@
           "linkedPerfumeId": "brian-peterson-xcviii-inspiracao-tony-iommi-deified-xerjoff"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -26120,7 +26120,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -26129,7 +26129,7 @@
           "linkedPerfumeId": "brian-peterson-xcviii-inspiracao-tony-iommi-deified-xerjoff"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -26242,7 +26242,7 @@
           "linkedPerfumeId": "sacratu-legendary"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -26636,7 +26636,7 @@
           "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -26998,7 +26998,7 @@
       },
       "similares": [
         {
-          "name": "N°10 Libertad Extrema Edt",
+          "name": "N°10 Libertad Extrema",
           "brand": "Victorio & Lucchino",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 290 a R$ 370 (ref. BR)",
@@ -27036,7 +27036,7 @@
           "linkedPerfumeId": "brian-peterson-lvi"
         },
         {
-          "name": "Royalmadeira Absoluto Desodorante Colônia",
+          "name": "Royalmadeira Absoluto",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 109 a R$ 139 (ref. BR)",
@@ -27274,7 +27274,7 @@
       },
       "similares": [
         {
-          "name": "de",
+          "name": "De",
           "brand": "Rabanne",
           "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
           "priceRange": "R$ 270 a R$ 340 (ref. BR)",
@@ -27294,7 +27294,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -27303,7 +27303,7 @@
           "linkedPerfumeId": "brian-peterson-xcviii-inspiracao-tony-iommi-deified-xerjoff"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -27925,13 +27925,13 @@
           "linkedPerfumeId": "azza-seduction-elixir"
         },
         {
-          "name": "Vintage Esplendor Parfum",
+          "name": "Esplendor",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (82% afim)",
-          "priceRange": "R$ 330 a R$ 420 (ref. BR)",
+          "priceRange": "R$ 310 a R$ 375 (ref. BR)",
           "searchQuery": "Granado Vintage Esplendor Parfum comprar",
           "description": "Compartilha notas de Baunilha, benjoim na proposta familia olfativa: (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "granado-vintage-esplendor-parfum"
+          "linkedPerfumeId": "esplendor-granado"
         }
       ]
     }
@@ -28329,7 +28329,7 @@
   },
   {
     "id": "lattafa-eclaire",
-    "name": "Eclaire Eau de Parfum",
+    "name": "Eclaire",
     "brand": "Lattafa Perfumes",
     "line": "Lattafa Gourmand",
     "imageUrl": "/images/perfumes/lattafa-eclaire.png",
@@ -28425,7 +28425,7 @@
           "linkedPerfumeId": "giardini-bianco-latte"
         },
         {
-          "name": "Nativa SPA Baunilha Real Body Splash",
+          "name": "Nativa SPA Baunilha Real",
           "brand": "O Boticário",
           "similarityLabel": "Proposta doce e baunilha semelhante (83%)",
           "priceRange": "R$ 84 a R$ 109 (ref. BR)",
@@ -28539,7 +28539,7 @@
       },
       "similares": [
         {
-          "name": "Gris Charnel Eau de Parfum",
+          "name": "Gris Charnel",
           "brand": "BDK Parfums",
           "similarityLabel": "Alta afinidade especiado e amadeirado (92%)",
           "priceRange": "R$ 1.490 a R$ 1.890 (ref. BR)",
@@ -28581,7 +28581,7 @@
   },
   {
     "id": "lattafa-angham",
-    "name": "Angham Eau de Parfum",
+    "name": "Angham",
     "brand": "Lattafa Perfumes",
     "line": "Lattafa Pride",
     "imageUrl": "/images/perfumes/lattafa-angham.png",
@@ -28680,7 +28680,7 @@
           "linkedPerfumeId": "burberry-goddess-edp"
         },
         {
-          "name": "Eilish Eau de Parfum",
+          "name": "Eilish",
           "brand": "Billie Eilish",
           "similarityLabel": "Alta afinidade baunilha e doce (88%)",
           "priceRange": "R$ 490 a R$ 650 (ref. BR)",
@@ -28704,7 +28704,7 @@
   },
   {
     "id": "lattafa-nebras",
-    "name": "Nebras Eau de Parfum",
+    "name": "Nebras",
     "brand": "Lattafa Perfumes",
     "line": "Lattafa Pride",
     "imageUrl": "/images/perfumes/lattafa-nebras.png",
@@ -28792,7 +28792,7 @@
       },
       "similares": [
         {
-          "name": "Eilish Eau de Parfum",
+          "name": "Eilish",
           "brand": "Billie Eilish",
           "similarityLabel": "Proposta baunilha e doce semelhante (75%)",
           "priceRange": "R$ 490 a R$ 650 (ref. BR)",
@@ -29308,7 +29308,7 @@
       },
       "similares": [
         {
-          "name": "Acqua di Giò Eau de Toilette",
+          "name": "Acqua di Giò",
           "brand": "Giorgio Armani",
           "similarityLabel": "Alta afinidade aquático e aromático (90%)",
           "priceRange": "R$ 580 a R$ 720 (ref. BR)",
@@ -29448,7 +29448,7 @@
       ],
       "inspirados": [
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -29693,7 +29693,7 @@
       },
       "similares": [
         {
-          "name": "A*Men Eau de Toilette",
+          "name": "A*Men",
           "brand": "Mugler",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
           "priceRange": "R$ 590 a R$ 780 (ref. BR)",
@@ -29828,7 +29828,7 @@
           "linkedPerfumeId": "lattafa-niche-emarati-lujain"
         },
         {
-          "name": "N° 009 Mystic Veleno Edp",
+          "name": "N° 009 Mystic Veleno",
           "brand": "Avar Collection",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 60 a R$ 110 (ref. BR)",
@@ -30112,7 +30112,7 @@
           "linkedPerfumeId": "nuancielo-shekinah"
         },
         {
-          "name": "Malbec Eau de Parfum",
+          "name": "Malbec",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 190 a R$ 240 (ref. BR)",
@@ -30241,7 +30241,7 @@
           "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
         },
         {
-          "name": "Spray Perfumado Mareô Água de Colônia",
+          "name": "Spray Perfumado Mareô",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 120 a R$ 170 (ref. BR)",
@@ -30371,7 +30371,7 @@
           "linkedPerfumeId": "valentino-viegas-vortex"
         },
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -30501,7 +30501,7 @@
           "linkedPerfumeId": "brian-peterson-xxx-acqua-di-gio"
         },
         {
-          "name": "Spray Perfumado Mareô Água de Colônia",
+          "name": "Spray Perfumado Mareô",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 120 a R$ 170 (ref. BR)",
@@ -30514,7 +30514,7 @@
   },
   {
     "id": "lattafa-perfumes-maahir-honor-lattafa-edp",
-    "name": "Maahir Honor Lattafa Edp",
+    "name": "Maahir Honor Lattafa",
     "brand": "Lattafa Perfumes",
     "line": "Maahir",
     "imageUrl": "/images/perfumes/lattafa-perfumes-maahir-honor-lattafa-edp.png",
@@ -30622,7 +30622,7 @@
       ],
       "inspirados": [
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -31106,7 +31106,7 @@
       },
       "similares": [
         {
-          "name": "Sauvage Eau de Parfum",
+          "name": "Sauvage",
           "brand": "Dior",
           "similarityLabel": "Alta afinidade baunilha e âmbar (88%)",
           "priceRange": "R$ 740 a R$ 890 (ref. BR)",
@@ -31243,7 +31243,7 @@
           "linkedPerfumeId": "jimmy-choo-man-blue"
         },
         {
-          "name": "Luna Rossa Ocean Eau de Parfum",
+          "name": "Luna Rossa Ocean",
           "brand": "Prada",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -31380,7 +31380,7 @@
       ],
       "inspirados": [
         {
-          "name": "CD - Inspiração Olfativa Candy | Prada -",
+          "name": "CD - Inspiração Olfativa Candy | Prada",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -31506,7 +31506,7 @@
           "linkedPerfumeId": "mancera-aqua-wood"
         },
         {
-          "name": "Eau des Merveilles Eau de Toilette",
+          "name": "Eau des Merveilles",
           "brand": "Hermès",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 620 a R$ 790 (ref. BR)",
@@ -31661,6 +31661,122 @@
         }
       ]
     }
+  },
+  {
+    "id": "lattafa-mayar",
+    "name": "Mayar",
+    "brand": "Lattafa Perfumes",
+    "line": "Mayar",
+    "category": "Inspirado",
+    "origin": "Internacional",
+    "country": "Emirados Árabes Unidos",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Fresco",
+    "perfumer": "Perfumaria Lattafa Perfumes",
+    "year": 2022,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "7h a 9h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco Mayar (Floral Frutado Fresco)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#D95D79",
+    "bottleAccentHex": "#D5B060",
+    "bottleMeaning": "Identidade visual da linha Mayar com foco em frutado e floral branco.",
+    "summary": "Floral frutado vibrante inspirado em Angel Nova, marcado por lichia suculenta, framboesa brilhante e pétalas de peônia.",
+    "occasions": [
+      "Dia a dia",
+      "Primavera",
+      "Verão",
+      "Trabalho"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 90,
+      "verao": 86,
+      "outono": 72,
+      "dia": 90,
+      "noite": 66
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 94
+      },
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "doce",
+        "pct": 80
+      },
+      {
+        "name": "fresco",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lichia",
+        "Framboesa",
+        "Folha de Violeta"
+      ],
+      "coracao": [
+        "Rosa Branca",
+        "Peônia",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Baunilha"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Angel Nova Eau de Parfum",
+        "brand": "Mugler",
+        "priceRange": "R$ 610 a R$ 790 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web e boutiques de nicho",
+        "searchQuery": "Mugler Angel Nova Eau de Parfum comprar",
+        "note": "Referência olfativa para Mayar Eau de Parfum (Lattafa Perfumes, faixa de R$ 179 a R$ 239 (ref. BR)).",
+        "linkedPerfumeId": "mugler-angel-nova"
+      },
+      "similares": [
+        {
+          "name": "J'adore",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade frutado e floral branco (92%)",
+          "priceRange": "R$ 740 a R$ 940 (ref. BR)",
+          "searchQuery": "Dior Jadore Eau de Parfum 100ml comprar",
+          "description": "Compartilha notas de Framboesa, Folha de Violeta, Rosa Branca na proposta floral frutado dourado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "dior-jadore-edp"
+        },
+        {
+          "name": "Instance Frutas Vermelhas",
+          "brand": "Eudora",
+          "similarityLabel": "Proposta frutado e doce semelhante (87%)",
+          "priceRange": "R$ 54 a R$ 69 (ref. BR)",
+          "searchQuery": "Eudora Instance Frutas Vermelhas Body Splash comprar",
+          "description": "Compartilha notas de Framboesa, Almíscar, Baunilha na proposta frutado alegre frutas vermelhas (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "eudora-instance-frutas-vermelhas-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Aurora",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Aurora comprar",
+          "description": "Compartilha notas de Framboesa, Rosa Branca, Almíscar na proposta floral frutado framboesa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-aurora"
+        }
+      ]
+    },
+    "imageUrl": "/images/perfumes/lattafa-mayar.png"
   },
   {
     "id": "lattafa-mayar-cherry-intense",
@@ -31891,7 +32007,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -31901,122 +32017,6 @@
         }
       ]
     }
-  },
-  {
-    "id": "lattafa-mayar",
-    "name": "Mayar Eau de Parfum",
-    "brand": "Lattafa Perfumes",
-    "line": "Mayar",
-    "category": "Inspirado",
-    "origin": "Internacional",
-    "country": "Emirados Árabes Unidos",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado Fresco",
-    "perfumer": "Perfumaria Lattafa Perfumes",
-    "year": 2022,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "7h a 9h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco Mayar (Floral Frutado Fresco)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#D95D79",
-    "bottleAccentHex": "#D5B060",
-    "bottleMeaning": "Identidade visual da linha Mayar com foco em frutado e floral branco.",
-    "summary": "Floral frutado vibrante inspirado em Angel Nova, marcado por lichia suculenta, framboesa brilhante e pétalas de peônia.",
-    "occasions": [
-      "Dia a dia",
-      "Primavera",
-      "Verão",
-      "Trabalho"
-    ],
-    "climateStats": {
-      "inverno": 54,
-      "primavera": 90,
-      "verao": 86,
-      "outono": 72,
-      "dia": 90,
-      "noite": 66
-    },
-    "accords": [
-      {
-        "name": "frutado",
-        "pct": 94
-      },
-      {
-        "name": "floral branco",
-        "pct": 84
-      },
-      {
-        "name": "doce",
-        "pct": 80
-      },
-      {
-        "name": "fresco",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lichia",
-        "Framboesa",
-        "Folha de Violeta"
-      ],
-      "coracao": [
-        "Rosa Branca",
-        "Peônia",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Baunilha"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Angel Nova Eau de Parfum",
-        "brand": "Mugler",
-        "priceRange": "R$ 610 a R$ 790 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web e boutiques de nicho",
-        "searchQuery": "Mugler Angel Nova Eau de Parfum comprar",
-        "note": "Referência olfativa para Mayar Eau de Parfum (Lattafa Perfumes, faixa de R$ 179 a R$ 239 (ref. BR)).",
-        "linkedPerfumeId": "mugler-angel-nova"
-      },
-      "similares": [
-        {
-          "name": "J'adore",
-          "brand": "Dior",
-          "similarityLabel": "Alta afinidade frutado e floral branco (92%)",
-          "priceRange": "R$ 740 a R$ 940 (ref. BR)",
-          "searchQuery": "Dior Jadore Eau de Parfum 100ml comprar",
-          "description": "Compartilha notas de Framboesa, Folha de Violeta, Rosa Branca na proposta floral frutado dourado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "dior-jadore-edp"
-        },
-        {
-          "name": "Instance Frutas Vermelhas Body Splash",
-          "brand": "Eudora",
-          "similarityLabel": "Proposta frutado e doce semelhante (87%)",
-          "priceRange": "R$ 54 a R$ 69 (ref. BR)",
-          "searchQuery": "Eudora Instance Frutas Vermelhas Body Splash comprar",
-          "description": "Compartilha notas de Framboesa, Almíscar, Baunilha na proposta frutado alegre frutas vermelhas (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "eudora-instance-frutas-vermelhas-splash"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Aurora",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (92%)",
-          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
-          "searchQuery": "Nuancielo Aurora comprar",
-          "description": "Compartilha notas de Framboesa, Rosa Branca, Almíscar na proposta floral frutado framboesa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-aurora"
-        }
-      ]
-    },
-    "imageUrl": "/images/perfumes/lattafa-mayar.png"
   },
   {
     "id": "lattafa-mayar-natural-intense",
@@ -32105,7 +32105,7 @@
       },
       "similares": [
         {
-          "name": "L'Eau d'Issey Eau de Toilette",
+          "name": "L'Eau d'Issey",
           "brand": "Issey Miyake",
           "similarityLabel": "Proposta aquático e frutado semelhante (77%)",
           "priceRange": "R$ 430 a R$ 610 (ref. BR)",
@@ -32521,7 +32521,7 @@
           "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
         },
         {
-          "name": "Omnia IV - Coleção Match Of Senses - Parfum",
+          "name": "Omnia IV - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -32530,7 +32530,7 @@
           "linkedPerfumeId": "in-the-box-perfumes-omnia-iv-colecao-match-of-senses-parfum"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -32803,7 +32803,7 @@
   },
   {
     "id": "lattafa-perfumes-mist-yara-arabe",
-    "name": "Mist Yara - - Árabe",
+    "name": "Mist Yara - Árabe",
     "brand": "Lattafa Perfumes",
     "line": "Mist",
     "imageUrl": "/images/perfumes/lattafa-perfumes-mist-yara-arabe.png",
@@ -33155,7 +33155,7 @@
           "linkedPerfumeId": "ajmal-aristocrat"
         },
         {
-          "name": "Flora Gorgeous Jasmine Eau de Parfum",
+          "name": "Flora Gorgeous Jasmine",
           "brand": "Gucci",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 620 a R$ 840 (ref. BR)",
@@ -33282,7 +33282,7 @@
           "linkedPerfumeId": "swiss-arabian-shaghaf-oud"
         },
         {
-          "name": "Baccarat Rouge 540 Extrait de Parfum",
+          "name": "Baccarat Rouge 540",
           "brand": "Maison Francis Kurkdjian",
           "similarityLabel": "Alta afinidade doce e âmbar (92%)",
           "priceRange": "R$ 3.190 a R$ 4.190 (ref. BR)",
@@ -33594,7 +33594,7 @@
   },
   {
     "id": "lattafa-perfumes-musamam-white-intense-edp-arabe-parfum",
-    "name": "Musamam White Intense Edp - - Árabe Parfum",
+    "name": "Musamam White Intense Edp - Árabe",
     "brand": "Lattafa Perfumes",
     "line": "Musamam",
     "imageUrl": "/images/perfumes/lattafa-perfumes-musamam-white-intense-edp-arabe-parfum.png",
@@ -33844,7 +33844,7 @@
           "linkedPerfumeId": "brian-peterson-cxxxvii-inspiracao-olfativa-limonata-narcotica"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -34220,7 +34220,7 @@
           "linkedPerfumeId": "itb-my-duality"
         },
         {
-          "name": "Absinto Arabian Nigths Feminino Deo colônia",
+          "name": "Absinto Arabian Nigths Feminino",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (80% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -35000,7 +35000,7 @@
           "linkedPerfumeId": "armaf-the-lions-club-courageux"
         },
         {
-          "name": "Saver Royal Blue Deo Colônia",
+          "name": "Saver Royal Blue",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -35109,7 +35109,7 @@
           "linkedPerfumeId": "maison-francis-kurkdjian-paris-lumiere-noire"
         },
         {
-          "name": "Saver Royal Blue Deo Colônia",
+          "name": "Saver Royal Blue",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -35780,7 +35780,7 @@
           "linkedPerfumeId": "valentino-viegas-opera-hell"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -36035,7 +36035,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -36539,7 +36539,7 @@
       },
       "similares": [
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alta afinidade amadeirado e doce (97%)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -36668,7 +36668,7 @@
       },
       "similares": [
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Proposta amadeirado e doce semelhante (81%)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -36963,7 +36963,7 @@
           "linkedPerfumeId": "in-the-box-perfumes-unique-red"
         },
         {
-          "name": "Absinto Arabian Nigths Feminino Deo colônia",
+          "name": "Absinto Arabian Nigths Feminino",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -36976,7 +36976,7 @@
   },
   {
     "id": "lattafa-afeef",
-    "name": "Afeef Eau de Parfum",
+    "name": "Afeef",
     "brand": "Lattafa Perfumes",
     "line": "Pride",
     "category": "Original",
@@ -37059,7 +37059,7 @@
       },
       "similares": [
         {
-          "name": "Niina Secrets Bloom Deo Colônia",
+          "name": "Niina Secrets Bloom",
           "brand": "Eudora",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
           "priceRange": "R$ 119 a R$ 145 (ref. BR)",
@@ -37068,7 +37068,7 @@
           "linkedPerfumeId": "eudora-niina-secrets-bloom"
         },
         {
-          "name": "Nativa SPA Morango Ruby Body Splash",
+          "name": "Nativa SPA Morango Ruby",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade floral branco e frutado (97%)",
           "priceRange": "R$ 65 a R$ 89 (ref. BR)",
@@ -37222,7 +37222,7 @@
   },
   {
     "id": "lattafa-atlas",
-    "name": "Atlas Eau de Parfum",
+    "name": "Atlas",
     "brand": "Lattafa Perfumes",
     "line": "Pride",
     "category": "Inspirado",
@@ -37421,7 +37421,7 @@
       },
       "similares": [
         {
-          "name": "Eilish Eau de Parfum",
+          "name": "Eilish",
           "brand": "Billie Eilish",
           "similarityLabel": "Alta afinidade baunilha e doce (97%)",
           "priceRange": "R$ 490 a R$ 650 (ref. BR)",
@@ -37450,7 +37450,7 @@
           "linkedPerfumeId": "maison-alhambra-kismet-angel"
         },
         {
-          "name": "Nativa SPA Baunilha Real Body Splash",
+          "name": "Nativa SPA Baunilha Real",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 84 a R$ 109 (ref. BR)",
@@ -37706,7 +37706,7 @@
       ],
       "inspirados": [
         {
-          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives -",
+          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -37823,7 +37823,7 @@
           "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
         },
         {
-          "name": "Bottled Elixir Parfum",
+          "name": "Bottled Elixir",
           "brand": "Hugo Boss",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
           "priceRange": "R$ 520 a R$ 670 (ref. BR)",
@@ -38375,7 +38375,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -38384,7 +38384,7 @@
           "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
         },
         {
-          "name": "C - Inspiração Olfativa Angel | Mugler -",
+          "name": "C - Inspiração Olfativa Angel | Mugler",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -38514,7 +38514,7 @@
       ],
       "inspirados": [
         {
-          "name": "XXXIV - Inspiração Olfativa Ferrari Black | Ferrari -",
+          "name": "XXXIV - Inspiração Olfativa Ferrari Black | Ferrari",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -38644,7 +38644,7 @@
       ],
       "inspirados": [
         {
-          "name": "Maxximus IX - Coleção Match Of Senses - Parfum",
+          "name": "Maxximus IX - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -38762,7 +38762,7 @@
           "linkedPerfumeId": "creed-aventus-10th-anniversary"
         },
         {
-          "name": "Caju Eau de Parfum",
+          "name": "Caju",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alta afinidade frutado e doce (90%)",
           "priceRange": "R$ 245 a R$ 295 (ref. BR)",
@@ -39123,7 +39123,7 @@
           "linkedPerfumeId": "armaf-body-mist-i-am-enigma"
         },
         {
-          "name": "Reckless Pour Femme Essence De",
+          "name": "Reckless Pour Femme Essence de Parfum",
           "brand": "Roja Parfums",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
           "priceRange": "R$ 1.600 a R$ 1.660 (ref. BR)",
@@ -39152,7 +39152,7 @@
           "linkedPerfumeId": "ohana-kameala-prohibido"
         },
         {
-          "name": "Feminina Sublime,",
+          "name": "Sublime",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (84% afim)",
           "priceRange": "R$ 117 a R$ 149 (ref. BR)",
@@ -39537,7 +39537,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -39667,7 +39667,7 @@
       ],
       "inspirados": [
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -40190,7 +40190,7 @@
       ],
       "inspirados": [
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -40435,7 +40435,7 @@
           "linkedPerfumeId": "penhaligon-s-the-coveted-duchess-rose"
         },
         {
-          "name": "Mônica Desodorante Colônia",
+          "name": "Mônica",
           "brand": "Jequiti",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (81%)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -40455,7 +40455,7 @@
           "linkedPerfumeId": "par-fun-rose-s"
         },
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -40942,7 +40942,7 @@
           "linkedPerfumeId": "jpg-ultra-male"
         },
         {
-          "name": "Individuel Eau de Toilette",
+          "name": "Individuel",
           "brand": "Montblanc",
           "similarityLabel": "Alta afinidade baunilha e doce (97%)",
           "priceRange": "R$ 320 a R$ 450 (ref. BR)",
@@ -41820,7 +41820,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -42454,7 +42454,7 @@
           "linkedPerfumeId": "lattafa-perfumes-ser-al-malika"
         },
         {
-          "name": "Essencial Oud Vanilla Feminino Deo Parfum",
+          "name": "Essencial Oud Vanilla Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (92%)",
           "priceRange": "R$ 259 a R$ 299 (ref. BR)",
@@ -42729,7 +42729,7 @@
           "linkedPerfumeId": "brian-peterson-xiii-olympea"
         },
         {
-          "name": "Grace Rouge Absolu Deo Parfum",
+          "name": "Grace Rouge Absolu Deo",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (91% afim)",
           "priceRange": "R$ 211 a R$ 270 (ref. BR)",
@@ -42842,7 +42842,7 @@
           "linkedPerfumeId": "victoria-s-secret-coconut-passion"
         },
         {
-          "name": "Grace Rouge Absolu Deo Parfum",
+          "name": "Grace Rouge Absolu Deo",
           "brand": "Hinode",
           "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
           "priceRange": "R$ 211 a R$ 270 (ref. BR)",
@@ -43341,7 +43341,7 @@
           "linkedPerfumeId": "rasasi-hawas-malibu"
         },
         {
-          "name": "Água de Colônia Beé",
+          "name": "Beé",
           "brand": "Ciclo Cosméticos",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
           "priceRange": "R$ 72 a R$ 97 (ref. BR)",
@@ -43487,7 +43487,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -44642,7 +44642,7 @@
   },
   {
     "id": "lattafa-perfumes-ta-weel-edp-arabe-parfum",
-    "name": "Ta-Weel Edp - - Árabe Parfum",
+    "name": "Ta-Weel Edp - Árabe",
     "brand": "Lattafa Perfumes",
     "line": "Ta-Weel",
     "imageUrl": "/images/perfumes/lattafa-perfumes-ta-weel-edp-arabe-parfum.png",
@@ -44749,7 +44749,7 @@
       ],
       "inspirados": [
         {
-          "name": "Cxxxiii-inspiração Olfativa Acqua Di Gio Elixir-",
+          "name": "Cxxxiii-inspiração Olfativa Acqua Di Gio Elixir",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -44886,7 +44886,7 @@
       ],
       "inspirados": [
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -45047,7 +45047,7 @@
   },
   {
     "id": "lattafa-teriaq",
-    "name": "Teriaq Eau de Parfum",
+    "name": "Teriaq",
     "brand": "Lattafa Perfumes",
     "line": "Teriaq",
     "category": "Original",
@@ -45162,7 +45162,7 @@
           "linkedPerfumeId": "nuancielo-dolce-bianco"
         },
         {
-          "name": "Nativa SPA Baunilha Real Body Splash",
+          "name": "Nativa SPA Baunilha Real",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 84 a R$ 109 (ref. BR)",
@@ -45533,7 +45533,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -45657,7 +45657,7 @@
           "linkedPerfumeId": "le-bonheur-amberion-elixir-by-le-bonheur-perfumes"
         },
         {
-          "name": "Libre Eau de Toilette",
+          "name": "Libre",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (83%)",
           "priceRange": "R$ 560 a R$ 710 (ref. BR)",
@@ -46280,7 +46280,7 @@
       },
       "similares": [
         {
-          "name": "Tease Eau de Parfum",
+          "name": "Tease",
           "brand": "Victoria's Secret",
           "similarityLabel": "Alta afinidade doce e baunilha (97%)",
           "priceRange": "R$ 410 a R$ 560 (ref. BR)",
@@ -46289,7 +46289,7 @@
           "linkedPerfumeId": "vs-tease-edp"
         },
         {
-          "name": "VF Bloom Desodorante Colônia",
+          "name": "VF Bloom",
           "brand": "WePink",
           "similarityLabel": "Alta afinidade doce e baunilha (97%)",
           "priceRange": "R$ 119 a R$ 189 (ref. BR)",
@@ -46309,7 +46309,7 @@
           "linkedPerfumeId": "thera-afrodite"
         },
         {
-          "name": "Niina Secrets Bloom Deo Colônia",
+          "name": "Niina Secrets Bloom",
           "brand": "Eudora",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 119 a R$ 145 (ref. BR)",
@@ -46552,7 +46552,7 @@
       ],
       "inspirados": [
         {
-          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives -",
+          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (85%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -46570,7 +46570,7 @@
           "linkedPerfumeId": "paris-corner-peach-delulu"
         },
         {
-          "name": "Far Away Shine Eau de Parfum",
+          "name": "Far Away Shine",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (86% afim)",
           "priceRange": "R$ 95 a R$ 125 (ref. BR)",
@@ -47177,7 +47177,7 @@
       },
       "similares": [
         {
-          "name": "Reckless Pour Femme Essence De",
+          "name": "Reckless Pour Femme Essence de Parfum",
           "brand": "Roja Parfums",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
           "priceRange": "R$ 1.600 a R$ 1.660 (ref. BR)",
@@ -47469,7 +47469,7 @@
           "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
         },
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -47743,7 +47743,7 @@
   },
   {
     "id": "lattafa-perfumes-yara-arabe-parfum",
-    "name": "Yara - - Árabe Parfum",
+    "name": "Yara - Árabe Parfum",
     "brand": "Lattafa Perfumes",
     "line": "Yara",
     "imageUrl": "/images/perfumes/lattafa-perfumes-yara-arabe-parfum.png",
@@ -47866,7 +47866,7 @@
           "linkedPerfumeId": "par-fun-two-sexy"
         },
         {
-          "name": "Floratta Gold Desodorante Colônia",
+          "name": "Floratta Gold",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",
@@ -47998,143 +47998,123 @@
     }
   },
   {
-    "id": "lattafa-perfumes-yara-by",
-    "name": "Yara by",
+    "id": "lattafa-yara-candy",
+    "name": "Yara Candy",
     "brand": "Lattafa Perfumes",
     "line": "Yara",
-    "imageUrl": "/images/perfumes/lattafa-perfumes-yara-by.png",
+    "imageUrl": "/images/perfumes/lattafa-yara-candy.png",
     "category": "Original",
     "origin": "Internacional",
-    "country": "Emirados Árabes",
+    "country": "Emirados Árabes Unidos",
     "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
+    "volumeOptions": "100ml",
     "audience": "Feminino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Lattafa Perfumes",
+    "olfactoryFamily": "Floral Frutado Bala de Morango",
+    "perfumer": "Lattafa Studio",
+    "year": 2024,
     "concentration": "Eau de Parfum",
     "concentrationShort": "EDP (15 a 20%)",
     "longevityHours": "8h a 10h",
     "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Lattafa Perfumes alinhado à proposta amadeirado baunilha",
+    "bottleColorType": "Frasco Yara (Floral Frutado Bala de Morango)",
     "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Lattafa Perfumes centrada nos acordes amadeirado e baunilha.",
-    "summary": "Yara by, de Lattafa Perfumes, apresenta construção amadeirado baunilha voltada ao público feminino. Abre com Frutas cremosas e doces, evolui com Orquídea e jasmim e firma base de Baunilha e almíscar.",
+    "bottleLiquidHex": "#F39CB6",
+    "bottleAccentHex": "#C59A52",
+    "bottleMeaning": "Identidade visual da linha Yara com foco em acordes de doce e frutado.",
+    "summary": "Doçura lúdica e efervescente de bala fizz de morango, tangerina verde e xarope de baunilha com almíscar limpo.",
     "occasions": [
+      "Dia",
       "Noite",
-      "Outono",
-      "Inverno",
+      "Primavera",
       "Encontros"
     ],
     "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
+      "inverno": 74,
+      "primavera": 86,
+      "verao": 58,
+      "outono": 80,
+      "dia": 80,
+      "noite": 82
     },
     "accords": [
       {
-        "name": "amadeirado",
-        "pct": 88
+        "name": "doce",
+        "pct": 96
+      },
+      {
+        "name": "frutado",
+        "pct": 92
       },
       {
         "name": "baunilha",
-        "pct": 85
+        "pct": 84
       },
       {
-        "name": "doce",
-        "pct": 78
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
+        "name": "cítrico",
         "pct": 72
       }
     ],
     "pyramid": {
       "topo": [
-        "Frutas cremosas",
-        "doces"
+        "Groselha Preta",
+        "Tangerina Verde"
       ],
       "coracao": [
-        "Orquídea",
-        "jasmim"
+        "Bala Fizz de Morango",
+        "Gardênia"
       ],
       "fundo": [
         "Baunilha",
-        "almíscar",
-        "sândalo"
+        "Âmbar",
+        "Almíscar",
+        "Sândalo"
       ]
     },
     "buyingGuide": {
       "original": {
-        "name": "Lattafa Perfumes Yara by (100ml)",
+        "name": "Lattafa Perfumes Yara Candy Eau de Parfum (100ml)",
         "brand": "Lattafa Perfumes",
-        "priceRange": "R$ 320 a R$ 410 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Lattafa Perfumes Yara by comprar",
-        "note": "Versão oficial EDP de Lattafa Perfumes comercializada no Brasil."
+        "priceRange": "R$ 230 a R$ 310 (ref. BR)",
+        "stores": "Importadoras árabes e marketplaces",
+        "searchQuery": "Lattafa Perfumes Yara Candy Eau de Parfum comprar",
+        "note": "Variação oficial EDP (15 a 20%) dentro da linha Yara de Lattafa Perfumes."
       },
       "similares": [
         {
-          "name": "Tag Her Prestige Edition",
-          "brand": "Armaf",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (90%)",
-          "priceRange": "R$ 200 a R$ 260 (ref. BR)",
-          "searchQuery": "Armaf Tag Her Prestige Edition comprar",
-          "description": "Compartilha notas de Orquídea, Baunilha, sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-tag-her-prestige-edition"
+          "name": "Burberry Her Elixir de Parfum",
+          "brand": "Burberry",
+          "similarityLabel": "Proposta doce e frutado semelhante (76%)",
+          "priceRange": "R$ 720 a R$ 930 (ref. BR)",
+          "searchQuery": "Burberry Burberry Her Elixir de Parfum comprar",
+          "description": "Compartilha notas de Bala Fizz de Morango, Baunilha, Âmbar na proposta floral frutado morango baunilha (Elixir (22%+)).",
+          "linkedPerfumeId": "burberry-her-elixir"
         },
         {
-          "name": "LA LACE inspirado em Vanilla Lace - VS",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
-          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
-          "searchQuery": "Ohana Kameala LA LACE inspirado em Vanilla Lace - VS comprar",
-          "description": "Compartilha notas de Baunilha, almíscar na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "ohana-kameala-la-lace-inspirado-em-vanilla-lace-vs"
+          "name": "Tododia Cereja e Avelã",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade doce e frutado (91%)",
+          "priceRange": "R$ 69 a R$ 84 (ref. BR)",
+          "searchQuery": "Natura Tododia Cereja e Avela Body Splash comprar",
+          "description": "Compartilha notas de Bala Fizz de Morango, Baunilha, Almíscar na proposta frutado adocicado cereja avelã (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "natura-tododia-cereja-avela-splash"
         }
       ],
       "inspirados": [
         {
-          "name": "Juicy Melange",
-          "brand": "Paris Corner",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 160 a R$ 220 (ref. BR)",
-          "searchQuery": "Paris Corner Juicy Melange Paris Corner comprar",
-          "description": "Compartilha notas de Orquídea, jasmim, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "paris-corner-juicy-melange"
-        },
-        {
-          "name": "XIII (Olympéa)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson XIII - Inspiração Olfativa Olympéa | Paco Rabanne - comprar",
-          "description": "Compartilha notas de jasmim, Baunilha, sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xiii-olympea"
-        },
-        {
-          "name": "Floratta Gold Desodorante Colônia",
-          "brand": "O Boticário",
-          "similarityLabel": "Alternativa acessível (90% afim)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "O Boticario Floratta Gold Desodorante Colonia comprar",
-          "description": "Compartilha notas de Orquídea, jasmim, Baunilha na proposta floral oriental baunilha (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "boticario-floratta-gold"
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Groselha Preta, Tangerina Verde, Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
         }
       ]
     }
   },
   {
     "id": "lattafa-perfumes-yara-candy-arabe-parfum",
-    "name": "Yara Candy - - Árabe Parfum",
+    "name": "Yara Candy - Árabe Parfum",
     "brand": "Lattafa Perfumes",
     "line": "Yara",
     "imageUrl": "/images/perfumes/lattafa-perfumes-yara-candy-arabe-parfum.png",
@@ -48270,121 +48250,6 @@
     }
   },
   {
-    "id": "lattafa-yara-candy",
-    "name": "Yara Candy Eau de Parfum",
-    "brand": "Lattafa Perfumes",
-    "line": "Yara",
-    "imageUrl": "/images/perfumes/lattafa-yara-candy.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Emirados Árabes Unidos",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado Bala de Morango",
-    "perfumer": "Lattafa Studio",
-    "year": 2024,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Yara (Floral Frutado Bala de Morango)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F39CB6",
-    "bottleAccentHex": "#C59A52",
-    "bottleMeaning": "Identidade visual da linha Yara com foco em acordes de doce e frutado.",
-    "summary": "Doçura lúdica e efervescente de bala fizz de morango, tangerina verde e xarope de baunilha com almíscar limpo.",
-    "occasions": [
-      "Dia",
-      "Noite",
-      "Primavera",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 74,
-      "primavera": 86,
-      "verao": 58,
-      "outono": 80,
-      "dia": 80,
-      "noite": 82
-    },
-    "accords": [
-      {
-        "name": "doce",
-        "pct": 96
-      },
-      {
-        "name": "frutado",
-        "pct": 92
-      },
-      {
-        "name": "baunilha",
-        "pct": 84
-      },
-      {
-        "name": "cítrico",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Groselha Preta",
-        "Tangerina Verde"
-      ],
-      "coracao": [
-        "Bala Fizz de Morango",
-        "Gardênia"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Âmbar",
-        "Almíscar",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Lattafa Perfumes Yara Candy Eau de Parfum (100ml)",
-        "brand": "Lattafa Perfumes",
-        "priceRange": "R$ 230 a R$ 310 (ref. BR)",
-        "stores": "Importadoras árabes e marketplaces",
-        "searchQuery": "Lattafa Perfumes Yara Candy Eau de Parfum comprar",
-        "note": "Variação oficial EDP (15 a 20%) dentro da linha Yara de Lattafa Perfumes."
-      },
-      "similares": [
-        {
-          "name": "Burberry Her Elixir de Parfum",
-          "brand": "Burberry",
-          "similarityLabel": "Proposta doce e frutado semelhante (76%)",
-          "priceRange": "R$ 720 a R$ 930 (ref. BR)",
-          "searchQuery": "Burberry Burberry Her Elixir de Parfum comprar",
-          "description": "Compartilha notas de Bala Fizz de Morango, Baunilha, Âmbar na proposta floral frutado morango baunilha (Elixir (22%+)).",
-          "linkedPerfumeId": "burberry-her-elixir"
-        },
-        {
-          "name": "Tododia Cereja e Avelã Body Splash",
-          "brand": "Natura",
-          "similarityLabel": "Alta afinidade doce e frutado (91%)",
-          "priceRange": "R$ 69 a R$ 84 (ref. BR)",
-          "searchQuery": "Natura Tododia Cereja e Avela Body Splash comprar",
-          "description": "Compartilha notas de Bala Fizz de Morango, Baunilha, Almíscar na proposta frutado adocicado cereja avelã (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "natura-tododia-cereja-avela-splash"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Afrodite",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (92%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Afrodite comprar",
-          "description": "Compartilha notas de Groselha Preta, Tangerina Verde, Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-afrodite"
-        }
-      ]
-    }
-  },
-  {
     "id": "lattafa-yara-elixir",
     "name": "Yara Elixir",
     "brand": "Lattafa Perfumes",
@@ -48502,7 +48367,7 @@
   },
   {
     "id": "lattafa-perfumes-yara-elixir-arabe-parfum",
-    "name": "Yara Elixir - - Árabe Parfum",
+    "name": "Yara Elixir - Árabe Parfum",
     "brand": "Lattafa Perfumes",
     "line": "Yara",
     "imageUrl": "/images/perfumes/lattafa-perfumes-yara-elixir-arabe-parfum.png",
@@ -48587,7 +48452,7 @@
       },
       "similares": [
         {
-          "name": "Mônica Desodorante Colônia",
+          "name": "Mônica",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -48714,7 +48579,7 @@
       },
       "similares": [
         {
-          "name": "Mônica Desodorante Colônia",
+          "name": "Mônica",
           "brand": "Jequiti",
           "similarityLabel": "Proposta baunilha e âmbar semelhante (84%)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -48839,7 +48704,7 @@
       },
       "similares": [
         {
-          "name": "My Burberry Black Parfum",
+          "name": "My Burberry Black",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
           "priceRange": "R$ 590 a R$ 760 (ref. BR)",
@@ -48881,7 +48746,7 @@
   },
   {
     "id": "lattafa-yara-moi",
-    "name": "Yara Moi (Branco) Eau de Parfum",
+    "name": "Yara Moi (Branco)",
     "brand": "Lattafa Perfumes",
     "line": "Yara",
     "imageUrl": "/images/perfumes/lattafa-yara-moi.png",
@@ -49090,7 +48955,7 @@
           "linkedPerfumeId": "wepink-vf"
         },
         {
-          "name": "My Burberry Black Parfum",
+          "name": "My Burberry Black",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
           "priceRange": "R$ 590 a R$ 760 (ref. BR)",
@@ -49386,7 +49251,7 @@
   },
   {
     "id": "lattafa-yara-tous",
-    "name": "Yara Tous (Laranja) Eau de Parfum",
+    "name": "Yara Tous (Laranja)",
     "brand": "Lattafa Perfumes",
     "line": "Yara",
     "imageUrl": "/images/perfumes/lattafa-yara-tous.png",
@@ -49501,7 +49366,7 @@
           "linkedPerfumeId": "thera-afrodite"
         },
         {
-          "name": "Nativa SPA Morango Ruby Body Splash",
+          "name": "Nativa SPA Morango Ruby",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 65 a R$ 89 (ref. BR)",
@@ -49600,7 +49465,7 @@
       },
       "similares": [
         {
-          "name": "Hypnotic Poison Eau de Toilette",
+          "name": "Hypnotic Poison",
           "brand": "Dior",
           "similarityLabel": "Proposta baunilha e floral branco semelhante (81%)",
           "priceRange": "R$ 640 a R$ 820 (ref. BR)",
@@ -49609,7 +49474,7 @@
           "linkedPerfumeId": "dior-hypnotic-poison-edt"
         },
         {
-          "name": "Alien Goddess Eau de Parfum",
+          "name": "Alien Goddess",
           "brand": "Mugler",
           "similarityLabel": "Proposta baunilha e floral branco semelhante (85%)",
           "priceRange": "R$ 590 a R$ 780 (ref. BR)",

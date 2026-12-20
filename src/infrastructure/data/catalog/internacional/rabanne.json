@@ -366,7 +366,7 @@
       ],
       "inspirados": [
         {
-          "name": "Alpha Blanche Eau de Parfum",
+          "name": "Alpha Blanche",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 169 (ref. BR)",
@@ -789,7 +789,7 @@
           "linkedPerfumeId": "brian-peterson-xlix-green-irish-tweed"
         },
         {
-          "name": "Umbro EDGE Deo Colônia",
+          "name": "Umbro EDGE",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -1047,7 +1047,7 @@
       ],
       "inspirados": [
         {
-          "name": "XVI-Inspiração Olfativa- One Million / Paco Rabanne-",
+          "name": "XVI-Inspiração Olfativa- One Million / Paco Rabanne",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -1065,7 +1065,7 @@
           "linkedPerfumeId": "valentino-viegas-opera-hell"
         },
         {
-          "name": "Lattitude Race Deo Parfum",
+          "name": "Lattitude Race Deo",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 198 a R$ 253 (ref. BR)",
@@ -1155,7 +1155,7 @@
       },
       "similares": [
         {
-          "name": "Santos de",
+          "name": "Santos de Cartier",
           "brand": "Cartier",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 520 a R$ 580 (ref. BR)",
@@ -1467,6 +1467,135 @@
     }
   },
   {
+    "id": "rabanne-1-million-parfum",
+    "name": "1 Million",
+    "brand": "Rabanne",
+    "line": "1 Million",
+    "imageUrl": "/images/perfumes/rabanne-1-million-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França / Espanha",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml, 200ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Couro Floral Salgado Solar",
+    "perfumer": "Quentin Bisch e Christophe Raynaud",
+    "year": 2020,
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco 1 Million (Couro Floral Salgado Solar)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#D9A73E",
+    "bottleAccentHex": "#8E6723",
+    "bottleMeaning": "Identidade visual da linha 1 Million com foco em acordes de floral branco e âmbar.",
+    "summary": "Interpretação ousada de Quentin Bisch combinando acorde de pele aquecida pelo sol, sal marinho, tuberosa cremosa, pinho e couro ambarado.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 64,
+      "verao": 36,
+      "outono": 90,
+      "dia": 46,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 86
+      },
+      {
+        "name": "âmbar",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 82
+      },
+      {
+        "name": "doce",
+        "pct": 80
+      },
+      {
+        "name": "aromático",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Sal Marinho",
+        "Toranja"
+      ],
+      "coracao": [
+        "Tuberosa",
+        "Monoi",
+        "Pinho",
+        "Couro Solar"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Ládano",
+        "Cashmeran"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne 1 Million Parfum (50ml, 100ml, 200ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 650 a R$ 840 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Rabanne 1 Million Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha 1 Million de Rabanne."
+      },
+      "similares": [
+        {
+          "name": "Baccarat Rouge 540",
+          "brand": "Maison Francis Kurkdjian",
+          "similarityLabel": "Alta afinidade floral branco e âmbar (89%)",
+          "priceRange": "R$ 2.100 a R$ 2.750 (ref. BR)",
+          "searchQuery": "Maison Francis Kurkdjian Baccarat Rouge 540 70ml comprar",
+          "description": "Compartilha notas de Âmbar na proposta âmbar floral amadeirado (EDP (18 a 20%)).",
+          "linkedPerfumeId": "baccarat-rouge-540"
+        },
+        {
+          "name": "Club de Nuit Untold",
+          "brand": "Armaf",
+          "similarityLabel": "Proposta floral branco e âmbar semelhante (81%)",
+          "priceRange": "R$ 2.100 a R$ 2.750 (ref. BR)",
+          "searchQuery": "Baccarat Rouge 540 70ml comprar",
+          "description": "Compartilha notas de Âmbar na proposta âmbar floral amadeirado (EDP (16 a 20%)).",
+          "linkedPerfumeId": "armaf-cdn-untold"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Beirute",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Beirute comprar",
+          "description": "Compartilha notas de Couro Solar, Âmbar na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-beirute"
+        },
+        {
+          "name": "Me And I",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Me And I comprar",
+          "description": "Segue a mesma proposta floral amadeirado aromático (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-me-and-i"
+        }
+      ]
+    }
+  },
+  {
     "id": "rabanne-1-million-elixir",
     "name": "1 Million Elixir",
     "brand": "Rabanne",
@@ -1730,135 +1859,6 @@
     }
   },
   {
-    "id": "rabanne-1-million-parfum",
-    "name": "1 Million Parfum",
-    "brand": "Rabanne",
-    "line": "1 Million",
-    "imageUrl": "/images/perfumes/rabanne-1-million-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França / Espanha",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml, 200ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Couro Floral Salgado Solar",
-    "perfumer": "Quentin Bisch e Christophe Raynaud",
-    "year": 2020,
-    "concentration": "Parfum / Extrait",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco 1 Million (Couro Floral Salgado Solar)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#D9A73E",
-    "bottleAccentHex": "#8E6723",
-    "bottleMeaning": "Identidade visual da linha 1 Million com foco em acordes de floral branco e âmbar.",
-    "summary": "Interpretação ousada de Quentin Bisch combinando acorde de pele aquecida pelo sol, sal marinho, tuberosa cremosa, pinho e couro ambarado.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Outono",
-      "Inverno"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 64,
-      "verao": 36,
-      "outono": 90,
-      "dia": 46,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 86
-      },
-      {
-        "name": "âmbar",
-        "pct": 84
-      },
-      {
-        "name": "amadeirado",
-        "pct": 82
-      },
-      {
-        "name": "doce",
-        "pct": 80
-      },
-      {
-        "name": "aromático",
-        "pct": 74
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Sal Marinho",
-        "Toranja"
-      ],
-      "coracao": [
-        "Tuberosa",
-        "Monoi",
-        "Pinho",
-        "Couro Solar"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Ládano",
-        "Cashmeran"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne 1 Million Parfum (50ml, 100ml, 200ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 650 a R$ 840 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Rabanne 1 Million Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 30%) dentro da linha 1 Million de Rabanne."
-      },
-      "similares": [
-        {
-          "name": "Baccarat Rouge 540",
-          "brand": "Maison Francis Kurkdjian",
-          "similarityLabel": "Alta afinidade floral branco e âmbar (89%)",
-          "priceRange": "R$ 2.100 a R$ 2.750 (ref. BR)",
-          "searchQuery": "Maison Francis Kurkdjian Baccarat Rouge 540 70ml comprar",
-          "description": "Compartilha notas de Âmbar na proposta âmbar floral amadeirado (EDP (18 a 20%)).",
-          "linkedPerfumeId": "baccarat-rouge-540"
-        },
-        {
-          "name": "Club de Nuit Untold",
-          "brand": "Armaf",
-          "similarityLabel": "Proposta floral branco e âmbar semelhante (81%)",
-          "priceRange": "R$ 2.100 a R$ 2.750 (ref. BR)",
-          "searchQuery": "Baccarat Rouge 540 70ml comprar",
-          "description": "Compartilha notas de Âmbar na proposta âmbar floral amadeirado (EDP (16 a 20%)).",
-          "linkedPerfumeId": "armaf-cdn-untold"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Beirute",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Beirute comprar",
-          "description": "Compartilha notas de Couro Solar, Âmbar na proposta oriental amadeirado coquetel (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-beirute"
-        },
-        {
-          "name": "Me And I",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Me And I comprar",
-          "description": "Segue a mesma proposta floral amadeirado aromático (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-me-and-i"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-1-million-royal",
     "name": "1 Million Royal",
     "brand": "Rabanne",
@@ -1956,7 +1956,7 @@
           "linkedPerfumeId": "hinode-empire-intense"
         },
         {
-          "name": "The Blend Cardamom Eau de Parfum",
+          "name": "The Blend Cardamom",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade âmbar e especiado (90%)",
           "priceRange": "R$ 309 a R$ 359 (ref. BR)",
@@ -1989,7 +1989,7 @@
   },
   {
     "id": "rabanne-lady-million",
-    "name": "Lady Million Eau de Parfum",
+    "name": "Lady Million",
     "brand": "Rabanne",
     "line": "1 Million / Lady Million",
     "imageUrl": "/images/perfumes/rabanne-lady-million.png",
@@ -2072,7 +2072,7 @@
       },
       "similares": [
         {
-          "name": "So Scandal! Eau de Parfum",
+          "name": "So Scandal!",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Alta afinidade doce e floral branco (90%)",
           "priceRange": "R$ 590 a R$ 770 (ref. BR)",
@@ -2110,7 +2110,7 @@
           "linkedPerfumeId": "itb-my-duality"
         },
         {
-          "name": "Encanto Irresistível & Poderosa Body Splash",
+          "name": "Encanto Irresistível & Poderosa",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 49 a R$ 65 (ref. BR)",
@@ -2248,7 +2248,7 @@
           "linkedPerfumeId": "ohana-kameala-afriq"
         },
         {
-          "name": "Umbro EDGE Deo Colônia",
+          "name": "Umbro EDGE",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -2481,7 +2481,7 @@
           "linkedPerfumeId": "hermes-twilly-d-hermes-eau-poivree"
         },
         {
-          "name": "Magnifique Eau de Parfum",
+          "name": "Magnifique",
           "brand": "Lancôme",
           "similarityLabel": "Alta afinidade amadeirado e especiado (89%)",
           "priceRange": "R$ 490 a R$ 660 (ref. BR)",
@@ -2802,7 +2802,7 @@
   },
   {
     "id": "rabanne-de",
-    "name": "de",
+    "name": "De",
     "brand": "Rabanne",
     "line": "de",
     "imageUrl": "/images/perfumes/rabanne-de.png",
@@ -2909,7 +2909,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -2918,13 +2918,278 @@
           "linkedPerfumeId": "brian-peterson-xcviii-inspiracao-tony-iommi-deified-xerjoff"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
           "searchQuery": "Água de Cheiro 1920 Deo Colônia comprar",
           "description": "Compartilha notas de Rosa damascena, violeta, sândalo na proposta amadeirado doce (Deo Colônia (8 a 12%)).",
           "linkedPerfumeId": "agua-de-cheiro-1920-deo-colonia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rabanne-fame-edp",
+    "name": "Fame",
+    "brand": "Rabanne",
+    "line": "Fame",
+    "imageUrl": "/images/perfumes/rabanne-fame-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França / Espanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 80ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Amadeirado Manga",
+    "perfumer": "Dora Baghriche, Marie Salamagne, Alberto Morillas e Fabrice Pellegrin",
+    "year": 2022,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Fame (Floral Amadeirado Manga)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E0C070",
+    "bottleAccentHex": "#B6B9BE",
+    "bottleMeaning": "Identidade visual da linha Fame com foco em acordes de frutado e doce.",
+    "summary": "Manga suculenta e bergamota combinadas a jasmim puro, olíbano cremoso, sândalo e baunilha aconchegante.",
+    "occasions": [
+      "Dia",
+      "Noite",
+      "Primavera",
+      "Verão",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 62,
+      "primavera": 88,
+      "verao": 78,
+      "outono": 78,
+      "dia": 86,
+      "noite": 82
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 90
+      },
+      {
+        "name": "doce",
+        "pct": 84
+      },
+      {
+        "name": "baunilha",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 76
+      },
+      {
+        "name": "amadeirado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Manga",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Olíbano"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Sândalo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne Fame Eau de Parfum (50ml, 80ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 590 a R$ 780 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Rabanne Fame Eau de Parfum comprar",
+        "note": "Variação oficial EDP (15 a 20%) dentro da linha Fame de Rabanne."
+      },
+      "similares": [
+        {
+          "name": "Donna Born in Roma",
+          "brand": "Valentino",
+          "similarityLabel": "Alta afinidade frutado e doce (97%)",
+          "priceRange": "R$ 680 a R$ 860 (ref. BR)",
+          "searchQuery": "Valentino Donna Born in Roma EDP 100ml comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta âmbar floral amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "valentino-born-in-roma-donna"
+        },
+        {
+          "name": "Fakhar Rose",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Alta afinidade frutado e doce (97%)",
+          "priceRange": "R$ 220 a R$ 290 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Fakhar Rose Eau de Parfum comprar",
+          "description": "Compartilha notas de Jasmim, Baunilha, Sândalo na proposta floral branco tuberosa uva (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-fakhar-rose"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (81%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        },
+        {
+          "name": "Sweet",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (91%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Sweet comprar",
+          "description": "Compartilha notas de Baunilha, Sândalo na proposta oriental floral mel cereja (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-sweet"
+        },
+        {
+          "name": "Ilía Laços",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (86% afim)",
+          "priceRange": "R$ 169 a R$ 199 (ref. BR)",
+          "searchQuery": "Natura Ilia Lacos Deo Parfum comprar",
+          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta floral branco maçã orquídea (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "ilia-lacos-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rabanne-fame-parfum",
+    "name": "Fame",
+    "brand": "Rabanne",
+    "line": "Fame",
+    "imageUrl": "/images/perfumes/rabanne-fame-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França / Espanha",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 80ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Chipre Amadeirado",
+    "perfumer": "Alberto Morillas, Dora Baghriche e Fabrice Pellegrin",
+    "year": 2023,
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Fame (Floral Chipre Amadeirado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#252629",
+    "bottleAccentHex": "#D1A04D",
+    "bottleMeaning": "Identidade visual da linha Fame com foco em acordes de âmbar e frutado.",
+    "summary": "Versão noturna em vestido preto da casa Rabanne com pimenta rosa, manga, trio de jasmim, benjoim e almíscar sensual.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Outono",
+      "Inverno"
+    ],
+    "climateStats": {
+      "inverno": 84,
+      "primavera": 68,
+      "verao": 36,
+      "outono": 88,
+      "dia": 50,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "frutado",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 80
+      },
+      {
+        "name": "almiscarado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Manga",
+        "Pimenta Rosa",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Jasmim",
+        "Incenso",
+        "Patchouli"
+      ],
+      "fundo": [
+        "Benjoim",
+        "Sândalo",
+        "Almíscar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne Fame Parfum (50ml, 80ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 680 a R$ 870 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Rabanne Fame Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Fame de Rabanne."
+      },
+      "similares": [
+        {
+          "name": "Surreal Sky",
+          "brand": "Avon",
+          "similarityLabel": "Proposta âmbar e frutado semelhante (81%)",
+          "priceRange": "R$ 59 a R$ 85 (ref. BR)",
+          "searchQuery": "Avon Surreal Sky 75ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Bergamota, Jasmim na proposta floral cítrico amadeirado (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "avon-surreal-sky"
+        },
+        {
+          "name": "Floratta Fleur d'Éclipse",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta âmbar e frutado semelhante (84%)",
+          "priceRange": "R$ 199 a R$ 239 (ref. BR)",
+          "searchQuery": "Floratta Fleur d Eclipse Eau de Parfum comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Bergamota, Patchouli na proposta floral amadeirado (EDP (15 a 18%)).",
+          "linkedPerfumeId": "floratta-fleur-declipse"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Fairy",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Nuancielo Fairy comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Bergamota, Almíscar na proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-fairy"
+        },
+        {
+          "name": "Cher",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Cher comprar",
+          "description": "Segue a mesma proposta oriental floral romã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cher"
         }
       ]
     }
@@ -3016,7 +3281,7 @@
       },
       "similares": [
         {
-          "name": "Yara Tous (Laranja) Eau de Parfum",
+          "name": "Yara Tous (Laranja)",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade coco e baunilha (97%)",
           "priceRange": "R$ 210 a R$ 280 (ref. BR)",
@@ -3155,7 +3420,7 @@
           "linkedPerfumeId": "victoria-s-secret-bare-vanilla-daydream"
         },
         {
-          "name": "Shalimar Eau de Parfum",
+          "name": "Shalimar",
           "brand": "Guerlain",
           "similarityLabel": "Proposta atalcado e baunilha semelhante (84%)",
           "priceRange": "R$ 690 a R$ 890 (ref. BR)",
@@ -3182,142 +3447,6 @@
           "searchQuery": "Victoria's Secret Bare Vanilla Cashmere comprar",
           "description": "Compartilha notas de Baunilha na proposta oriental baunilha (Body Splash (2 a 5%)).",
           "linkedPerfumeId": "victoria-s-secret-bare-vanilla-cashmere"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-fame-edp",
-    "name": "Fame Eau de Parfum",
-    "brand": "Rabanne",
-    "line": "Fame",
-    "imageUrl": "/images/perfumes/rabanne-fame-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França / Espanha",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 80ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Amadeirado Manga",
-    "perfumer": "Dora Baghriche, Marie Salamagne, Alberto Morillas e Fabrice Pellegrin",
-    "year": 2022,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Fame (Floral Amadeirado Manga)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#E0C070",
-    "bottleAccentHex": "#B6B9BE",
-    "bottleMeaning": "Identidade visual da linha Fame com foco em acordes de frutado e doce.",
-    "summary": "Manga suculenta e bergamota combinadas a jasmim puro, olíbano cremoso, sândalo e baunilha aconchegante.",
-    "occasions": [
-      "Dia",
-      "Noite",
-      "Primavera",
-      "Verão",
-      "Eventos"
-    ],
-    "climateStats": {
-      "inverno": 62,
-      "primavera": 88,
-      "verao": 78,
-      "outono": 78,
-      "dia": 86,
-      "noite": 82
-    },
-    "accords": [
-      {
-        "name": "frutado",
-        "pct": 90
-      },
-      {
-        "name": "doce",
-        "pct": 84
-      },
-      {
-        "name": "baunilha",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 76
-      },
-      {
-        "name": "amadeirado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Manga",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Jasmim",
-        "Olíbano"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Fame Eau de Parfum (50ml, 80ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 590 a R$ 780 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Rabanne Fame Eau de Parfum comprar",
-        "note": "Variação oficial EDP (15 a 20%) dentro da linha Fame de Rabanne."
-      },
-      "similares": [
-        {
-          "name": "Donna Born in Roma",
-          "brand": "Valentino",
-          "similarityLabel": "Alta afinidade frutado e doce (97%)",
-          "priceRange": "R$ 680 a R$ 860 (ref. BR)",
-          "searchQuery": "Valentino Donna Born in Roma EDP 100ml comprar",
-          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta âmbar floral amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-born-in-roma-donna"
-        },
-        {
-          "name": "Fakhar Rose Eau de Parfum",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Alta afinidade frutado e doce (97%)",
-          "priceRange": "R$ 220 a R$ 290 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Fakhar Rose Eau de Parfum comprar",
-          "description": "Compartilha notas de Jasmim, Baunilha, Sândalo na proposta floral branco tuberosa uva (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-fakhar-rose"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Afrodite",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Afrodite comprar",
-          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta floral frutado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-afrodite"
-        },
-        {
-          "name": "Sweet",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (91%)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Sacratu Sweet comprar",
-          "description": "Compartilha notas de Baunilha, Sândalo na proposta oriental floral mel cereja (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-sweet"
-        },
-        {
-          "name": "Ilía Laços Deo Parfum",
-          "brand": "Natura",
-          "similarityLabel": "Alternativa acessível (86% afim)",
-          "priceRange": "R$ 169 a R$ 199 (ref. BR)",
-          "searchQuery": "Natura Ilia Lacos Deo Parfum comprar",
-          "description": "Compartilha notas de Bergamota, Jasmim, Baunilha na proposta floral branco maçã orquídea (Deo Parfum (15 a 20%)).",
-          "linkedPerfumeId": "ilia-lacos-edp"
         }
       ]
     }
@@ -3696,7 +3825,7 @@
           "linkedPerfumeId": "avon-far-away-infinity-intense"
         },
         {
-          "name": "Essencial Clássico Feminino Deo Parfum",
+          "name": "Essencial Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Proposta amadeirado e floral branco semelhante (72%)",
           "priceRange": "R$ 239 a R$ 279 (ref. BR)",
@@ -3728,60 +3857,195 @@
     }
   },
   {
-    "id": "rabanne-fame-parfum",
-    "name": "Fame Parfum",
+    "id": "invictus-rabanne",
+    "name": "Invictus",
     "brand": "Rabanne",
-    "line": "Fame",
-    "imageUrl": "/images/perfumes/rabanne-fame-parfum.png",
+    "line": "Invictus",
+    "imageUrl": "/images/perfumes/invictus-rabanne.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França / Espanha",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml, 200ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aquático",
+    "perfumer": "Veronique Nyberg, Anne Flipo, Olivier Polge e Dominique Ropion",
+    "year": 2013,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (12 a 15%)",
+    "longevityHours": "7h a 9h",
+    "projection": "Marcante (2h)",
+    "bottleColorType": "Troféu Transparente com Tampa Prateada",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#C5D5E0",
+    "bottleAccentHex": "#B6B9B7",
+    "bottleMeaning": "O frasco em formato de troféu simboliza vitória esportiva e une o frescor aquático marinho da toranja ao peso ambarado da folha de louro e madeira guaiac.",
+    "summary": "Aquático adocicado de alto impacto: toranja, notas marinhas e mandarina encontram folha de louro e jasmim sobre madeira guaiac, musgo de carvalho, patchouli e âmbar cinzento.",
+    "occasions": [
+      "Dia",
+      "Verão",
+      "Primavera",
+      "Noite",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 52,
+      "primavera": 88,
+      "verao": 82,
+      "outono": 74,
+      "dia": 86,
+      "noite": 82
+    },
+    "accords": [
+      {
+        "name": "aquático",
+        "pct": 90
+      },
+      {
+        "name": "cítrico",
+        "pct": 82
+      },
+      {
+        "name": "aromático",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 72
+      },
+      {
+        "name": "amadeirado",
+        "pct": 68
+      },
+      {
+        "name": "fresco",
+        "pct": 66
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Notas Marinhas",
+        "Toranja",
+        "Mandarina"
+      ],
+      "coracao": [
+        "Folha de Louro",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Âmbar Cinzento",
+        "Madeira Guaiac",
+        "Musgo de Carvalho",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne Invictus Eau de Toilette (100ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 540 a R$ 680 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Paco Rabanne Invictus EDT 100ml comprar",
+        "note": "Equilibra notas marinhas com doçura ambarada jovem e excelente projeção."
+      },
+      "similares": [
+        {
+          "name": "Kaiak Aero Masculino",
+          "brand": "Natura",
+          "similarityLabel": "Aquático aromático brasileiro de destaque",
+          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
+          "searchQuery": "Natura Kaiak Aero comprar",
+          "description": "Mais verde e tônico pelo ruibarbo e zimbro, ótimo substituto no calor.",
+          "linkedPerfumeId": "kaiak-aero"
+        },
+        {
+          "name": "Y Eau de Parfum",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Fresco adocicado mais polido",
+          "priceRange": "R$ 650 a R$ 820 (ref. BR)",
+          "searchQuery": "YSL Y Eau de Parfum comprar",
+          "description": "Substitui o acorde salino-marinho por maçã verde e sálvia.",
+          "linkedPerfumeId": "y-edp-ysl"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Malbec Bleu",
+          "brand": "O Boticário",
+          "similarityLabel": "Aquático amadeirado nacional versátil",
+          "priceRange": "R$ 199 a R$ 229 (ref. BR)",
+          "searchQuery": "Malbec Bleu O Boticario comprar",
+          "description": "Menos doce que o Invictus, com foco mineral em sândalo e lavanda.",
+          "linkedPerfumeId": "malbec-bleu"
+        },
+        {
+          "name": "Extase",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo direto (79% afim)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Extase comprar",
+          "description": "Compartilha notas de Toranja, Mandarina, Folha de Louro na proposta amadeirado aquático marinho (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-extase"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rabanne-invictus-parfum",
+    "name": "Invictus",
+    "brand": "Rabanne",
+    "line": "Invictus",
+    "imageUrl": "/images/perfumes/rabanne-invictus-parfum.png",
     "category": "Original",
     "origin": "Internacional",
     "country": "França / Espanha",
     "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 80ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Chipre Amadeirado",
-    "perfumer": "Alberto Morillas, Dora Baghriche e Fabrice Pellegrin",
-    "year": 2023,
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aquático Amadeirado Sabonete",
+    "perfumer": "Anne Flipo e Caroline Dumur",
+    "year": 2024,
     "concentration": "Parfum / Extrait",
     "concentrationShort": "Parfum (20 a 30%)",
     "longevityHours": "10h a 14h",
     "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Fame (Floral Chipre Amadeirado)",
+    "bottleColorType": "Frasco Invictus (Aquático Amadeirado Sabonete)",
     "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#252629",
-    "bottleAccentHex": "#D1A04D",
-    "bottleMeaning": "Identidade visual da linha Fame com foco em acordes de âmbar e frutado.",
-    "summary": "Versão noturna em vestido preto da casa Rabanne com pimenta rosa, manga, trio de jasmim, benjoim e almíscar sensual.",
+    "bottleLiquidHex": "#203C66",
+    "bottleAccentHex": "#C5A052",
+    "bottleMeaning": "Identidade visual da linha Invictus com foco em acordes de aquático e aromático.",
+    "summary": "Notas marinhas intensas e pimenta rosa na abertura com acorde limpo de sabão negro, folha de violeta, almíscar e sândalo cremoso.",
     "occasions": [
+      "Dia",
+      "Trabalho",
       "Noite",
-      "Eventos",
-      "Outono",
-      "Inverno"
+      "Verão",
+      "Primavera"
     ],
     "climateStats": {
-      "inverno": 84,
-      "primavera": 68,
-      "verao": 36,
-      "outono": 88,
-      "dia": 50,
-      "noite": 92
+      "inverno": 64,
+      "primavera": 88,
+      "verao": 82,
+      "outono": 78,
+      "dia": 86,
+      "noite": 82
     },
     "accords": [
       {
-        "name": "âmbar",
+        "name": "aquático",
+        "pct": 90
+      },
+      {
+        "name": "aromático",
         "pct": 86
       },
       {
-        "name": "frutado",
-        "pct": 84
-      },
-      {
-        "name": "floral branco",
-        "pct": 84
+        "name": "fresco",
+        "pct": 82
       },
       {
         "name": "amadeirado",
-        "pct": 80
+        "pct": 78
       },
       {
         "name": "almiscarado",
@@ -3790,68 +4054,68 @@
     ],
     "pyramid": {
       "topo": [
-        "Manga",
-        "Pimenta Rosa",
-        "Bergamota"
+        "Notas Marinhas",
+        "Lavanda",
+        "Pimenta Rosa"
       ],
       "coracao": [
-        "Jasmim",
-        "Incenso",
-        "Patchouli"
+        "Sabão",
+        "Folha de Violeta",
+        "Murta"
       ],
       "fundo": [
-        "Benjoim",
-        "Sândalo",
-        "Almíscar"
+        "Cashmeran",
+        "Almíscar",
+        "Sândalo"
       ]
     },
     "buyingGuide": {
       "original": {
-        "name": "Rabanne Fame Parfum (50ml, 80ml)",
+        "name": "Rabanne Invictus Parfum (50ml, 100ml)",
         "brand": "Rabanne",
         "priceRange": "R$ 680 a R$ 870 (ref. BR)",
         "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Rabanne Fame Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Fame de Rabanne."
+        "searchQuery": "Rabanne Invictus Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Invictus de Rabanne."
       },
       "similares": [
         {
-          "name": "Surreal Sky",
-          "brand": "Avon",
-          "similarityLabel": "Proposta âmbar e frutado semelhante (81%)",
-          "priceRange": "R$ 59 a R$ 85 (ref. BR)",
-          "searchQuery": "Avon Surreal Sky 75ml comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Bergamota, Jasmim na proposta floral cítrico amadeirado (Deo Colônia (6 a 10%)).",
-          "linkedPerfumeId": "avon-surreal-sky"
+          "name": "Zaad Mondo",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta aquático e aromático semelhante (85%)",
+          "priceRange": "R$ 269 a R$ 319 (ref. BR)",
+          "searchQuery": "O Boticario Zaad Mondo Eau de Parfum 95ml comprar",
+          "description": "Compartilha notas de Lavanda, Folha de Violeta, Almíscar na proposta amadeirado aromático aquático (EDP (15 a 18%)).",
+          "linkedPerfumeId": "zaad-mondo"
         },
         {
-          "name": "Floratta Fleur d'Éclipse",
-          "brand": "O Boticário",
-          "similarityLabel": "Proposta âmbar e frutado semelhante (84%)",
-          "priceRange": "R$ 199 a R$ 239 (ref. BR)",
-          "searchQuery": "Floratta Fleur d Eclipse Eau de Parfum comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Bergamota, Patchouli na proposta floral amadeirado (EDP (15 a 18%)).",
-          "linkedPerfumeId": "floratta-fleur-declipse"
+          "name": "Kaiak Sonar",
+          "brand": "Natura",
+          "similarityLabel": "Proposta aquático e aromático semelhante (78%)",
+          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
+          "searchQuery": "Natura Kaiak Sonar comprar",
+          "description": "Compartilha notas de Notas Marinhas, Lavanda, Folha de Violeta na proposta aromático aquático (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-kaiak-sonar"
         }
       ],
       "inspirados": [
         {
-          "name": "Fairy",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Nuancielo Fairy comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Bergamota, Almíscar na proposta floral frutado rosado (Deo Parfum (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-fairy"
+          "name": "Artemis",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (77%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Artemis comprar",
+          "description": "Compartilha notas de Lavanda, Folha de Violeta, Almíscar na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-artemis"
         },
         {
-          "name": "Cher",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Cher comprar",
-          "description": "Segue a mesma proposta oriental floral romã (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-cher"
+          "name": "Megara",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 189 a R$ 259 (ref. BR)",
+          "searchQuery": "Maison Alhambra Megara comprar",
+          "description": "Compartilha notas de Notas Marinhas, Almíscar na proposta aquático mineral marinho (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-megara"
         }
       ]
     }
@@ -3940,7 +4204,7 @@
       },
       "similares": [
         {
-          "name": "Legend Spirit Eau de Toilette",
+          "name": "Legend Spirit",
           "brand": "Montblanc",
           "similarityLabel": "Proposta aquático e cítrico semelhante (80%)",
           "priceRange": "R$ 360 a R$ 510 (ref. BR)",
@@ -4126,144 +4390,6 @@
     }
   },
   {
-    "id": "rabanne-invictus-de",
-    "name": "Invictus De",
-    "brand": "Rabanne",
-    "line": "Invictus",
-    "imageUrl": "/images/perfumes/rabanne-invictus-de.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e âmbar.",
-    "summary": "Invictus De, de Rabanne, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com Toranja e Notas oceânicas, evolui com Folha de Louro e Jasmin e firma base de Madeira Guaiac e Musgo de Carvalho.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Toranja",
-        "Notas oceânicas",
-        "Tangerina"
-      ],
-      "coracao": [
-        "Folha de Louro",
-        "Jasmin"
-      ],
-      "fundo": [
-        "Madeira Guaiac",
-        "Musgo de Carvalho",
-        "Patchouli",
-        "Oriza",
-        "Ambargris"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Invictus De (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 320 a R$ 400 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne Invictus De comprar",
-        "note": "Versão oficial EDT de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Pure Dreamer",
-          "brand": "Karen Low",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 130 a R$ 190 (ref. BR)",
-          "searchQuery": "Karen Low Pure Dreamer comprar",
-          "description": "Compartilha notas de Toranja, Madeira Guaiac, Patchouli na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "karen-low-pure-dreamer"
-        },
-        {
-          "name": "New Wave",
-          "brand": "Nuancielo",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo New Wave comprar",
-          "description": "Compartilha notas de Toranja, Notas oceânicas, Tangerina na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-new-wave"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "XVII - Inspiração Olfativa Invictus | Paco Rabanne -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson XVII - Inspiração Olfativa Invictus | Paco Rabanne - comprar",
-          "description": "Compartilha notas de Toranja, Notas oceânicas, Tangerina na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-xvii-inspiracao-olfativa-invictus-paco-rabanne"
-        },
-        {
-          "name": "Greenly",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
-          "searchQuery": "Par Fun Greenly comprar",
-          "description": "Compartilha notas de Tangerina, Musgo de Carvalho, Ambargris na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-greenly"
-        },
-        {
-          "name": "Homem Identidad",
-          "brand": "Natura",
-          "similarityLabel": "Alternativa acessível (81% afim)",
-          "priceRange": "R$ 180 a R$ 315 (ref. BR)",
-          "searchQuery": "Natura Homem Identidad comprar",
-          "description": "Compartilha notas de Toranja, Patchouli, Ambargris na proposta amadeirado frutal (EDP (15 a 20%)).",
-          "linkedPerfumeId": "natura-homem-identidad"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-invictus-de-paco",
     "name": "Invictus De Paco",
     "brand": "Rabanne",
@@ -4372,7 +4498,7 @@
       ],
       "inspirados": [
         {
-          "name": "XVII - Inspiração Olfativa Invictus | Paco Rabanne -",
+          "name": "XVII - Inspiração Olfativa Invictus | Paco Rabanne",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -4397,140 +4523,6 @@
           "searchQuery": "Natura Homem Identidad comprar",
           "description": "Compartilha notas de Toranja, Patchouli, Ambargris na proposta amadeirado frutal (EDP (15 a 20%)).",
           "linkedPerfumeId": "natura-homem-identidad"
-        }
-      ]
-    }
-  },
-  {
-    "id": "invictus-rabanne",
-    "name": "Invictus Eau de Toilette",
-    "brand": "Rabanne",
-    "line": "Invictus",
-    "imageUrl": "/images/perfumes/invictus-rabanne.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França / Espanha",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml, 200ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Aquático",
-    "perfumer": "Veronique Nyberg, Anne Flipo, Olivier Polge e Dominique Ropion",
-    "year": 2013,
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (12 a 15%)",
-    "longevityHours": "7h a 9h",
-    "projection": "Marcante (2h)",
-    "bottleColorType": "Troféu Transparente com Tampa Prateada",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#C5D5E0",
-    "bottleAccentHex": "#B6B9B7",
-    "bottleMeaning": "O frasco em formato de troféu simboliza vitória esportiva e une o frescor aquático marinho da toranja ao peso ambarado da folha de louro e madeira guaiac.",
-    "summary": "Aquático adocicado de alto impacto: toranja, notas marinhas e mandarina encontram folha de louro e jasmim sobre madeira guaiac, musgo de carvalho, patchouli e âmbar cinzento.",
-    "occasions": [
-      "Dia",
-      "Verão",
-      "Primavera",
-      "Noite",
-      "Eventos"
-    ],
-    "climateStats": {
-      "inverno": 52,
-      "primavera": 88,
-      "verao": 82,
-      "outono": 74,
-      "dia": 86,
-      "noite": 82
-    },
-    "accords": [
-      {
-        "name": "aquático",
-        "pct": 90
-      },
-      {
-        "name": "cítrico",
-        "pct": 82
-      },
-      {
-        "name": "aromático",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 72
-      },
-      {
-        "name": "amadeirado",
-        "pct": 68
-      },
-      {
-        "name": "fresco",
-        "pct": 66
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Notas Marinhas",
-        "Toranja",
-        "Mandarina"
-      ],
-      "coracao": [
-        "Folha de Louro",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Âmbar Cinzento",
-        "Madeira Guaiac",
-        "Musgo de Carvalho",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Invictus Eau de Toilette (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 540 a R$ 680 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Paco Rabanne Invictus EDT 100ml comprar",
-        "note": "Equilibra notas marinhas com doçura ambarada jovem e excelente projeção."
-      },
-      "similares": [
-        {
-          "name": "Kaiak Aero Masculino",
-          "brand": "Natura",
-          "similarityLabel": "Aquático aromático brasileiro de destaque",
-          "priceRange": "R$ 155 a R$ 185 (ref. BR)",
-          "searchQuery": "Natura Kaiak Aero comprar",
-          "description": "Mais verde e tônico pelo ruibarbo e zimbro, ótimo substituto no calor.",
-          "linkedPerfumeId": "kaiak-aero"
-        },
-        {
-          "name": "Y Eau de Parfum",
-          "brand": "Yves Saint Laurent",
-          "similarityLabel": "Fresco adocicado mais polido",
-          "priceRange": "R$ 650 a R$ 820 (ref. BR)",
-          "searchQuery": "YSL Y Eau de Parfum comprar",
-          "description": "Substitui o acorde salino-marinho por maçã verde e sálvia.",
-          "linkedPerfumeId": "y-edp-ysl"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Malbec Bleu",
-          "brand": "O Boticário",
-          "similarityLabel": "Aquático amadeirado nacional versátil",
-          "priceRange": "R$ 199 a R$ 229 (ref. BR)",
-          "searchQuery": "Malbec Bleu O Boticario comprar",
-          "description": "Menos doce que o Invictus, com foco mineral em sândalo e lavanda.",
-          "linkedPerfumeId": "malbec-bleu"
-        },
-        {
-          "name": "Extase",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo direto (79% afim)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Sacratu Extase comprar",
-          "description": "Compartilha notas de Toranja, Mandarina, Folha de Louro na proposta amadeirado aquático marinho (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-extase"
         }
       ]
     }
@@ -4935,7 +4927,7 @@
           "linkedPerfumeId": "par-fun-greenly"
         },
         {
-          "name": "Lattitude Race Deo Parfum",
+          "name": "Lattitude Race Deo",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 198 a R$ 253 (ref. BR)",
@@ -4947,138 +4939,8 @@
     }
   },
   {
-    "id": "rabanne-invictus-parfum",
-    "name": "Invictus Parfum",
-    "brand": "Rabanne",
-    "line": "Invictus",
-    "imageUrl": "/images/perfumes/rabanne-invictus-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França / Espanha",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Aquático Amadeirado Sabonete",
-    "perfumer": "Anne Flipo e Caroline Dumur",
-    "year": 2024,
-    "concentration": "Parfum / Extrait",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Invictus (Aquático Amadeirado Sabonete)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#203C66",
-    "bottleAccentHex": "#C5A052",
-    "bottleMeaning": "Identidade visual da linha Invictus com foco em acordes de aquático e aromático.",
-    "summary": "Notas marinhas intensas e pimenta rosa na abertura com acorde limpo de sabão negro, folha de violeta, almíscar e sândalo cremoso.",
-    "occasions": [
-      "Dia",
-      "Trabalho",
-      "Noite",
-      "Verão",
-      "Primavera"
-    ],
-    "climateStats": {
-      "inverno": 64,
-      "primavera": 88,
-      "verao": 82,
-      "outono": 78,
-      "dia": 86,
-      "noite": 82
-    },
-    "accords": [
-      {
-        "name": "aquático",
-        "pct": 90
-      },
-      {
-        "name": "aromático",
-        "pct": 86
-      },
-      {
-        "name": "fresco",
-        "pct": 82
-      },
-      {
-        "name": "amadeirado",
-        "pct": 78
-      },
-      {
-        "name": "almiscarado",
-        "pct": 74
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Notas Marinhas",
-        "Lavanda",
-        "Pimenta Rosa"
-      ],
-      "coracao": [
-        "Sabão",
-        "Folha de Violeta",
-        "Murta"
-      ],
-      "fundo": [
-        "Cashmeran",
-        "Almíscar",
-        "Sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Invictus Parfum (50ml, 100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 680 a R$ 870 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Rabanne Invictus Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Invictus de Rabanne."
-      },
-      "similares": [
-        {
-          "name": "Zaad Mondo",
-          "brand": "O Boticário",
-          "similarityLabel": "Proposta aquático e aromático semelhante (85%)",
-          "priceRange": "R$ 269 a R$ 319 (ref. BR)",
-          "searchQuery": "O Boticario Zaad Mondo Eau de Parfum 95ml comprar",
-          "description": "Compartilha notas de Lavanda, Folha de Violeta, Almíscar na proposta amadeirado aromático aquático (EDP (15 a 18%)).",
-          "linkedPerfumeId": "zaad-mondo"
-        },
-        {
-          "name": "Kaiak Sonar",
-          "brand": "Natura",
-          "similarityLabel": "Proposta aquático e aromático semelhante (78%)",
-          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
-          "searchQuery": "Natura Kaiak Sonar comprar",
-          "description": "Compartilha notas de Notas Marinhas, Lavanda, Folha de Violeta na proposta aromático aquático (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "natura-kaiak-sonar"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Artemis",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Artemis comprar",
-          "description": "Compartilha notas de Lavanda, Folha de Violeta, Almíscar na proposta amadeirado floral almiscarado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-artemis"
-        },
-        {
-          "name": "Megara",
-          "brand": "Maison Alhambra",
-          "similarityLabel": "Contratipo de perfil próximo (89%)",
-          "priceRange": "R$ 189 a R$ 259 (ref. BR)",
-          "searchQuery": "Maison Alhambra Megara comprar",
-          "description": "Compartilha notas de Notas Marinhas, Almíscar na proposta aquático mineral marinho (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-alhambra-megara"
-        }
-      ]
-    }
-  },
-  {
     "id": "rabanne-invictus-parfum-paco-parfum",
-    "name": "Invictus Parfum Paco Parfum",
+    "name": "Invictus Parfum Paco",
     "brand": "Rabanne",
     "line": "Invictus",
     "imageUrl": "/images/perfumes/rabanne-invictus-parfum-paco-parfum.png",
@@ -5178,7 +5040,7 @@
           "linkedPerfumeId": "hugo-boss-the-scent-for-him-intense"
         },
         {
-          "name": "The Most Wanted Parfum",
+          "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -5207,7 +5069,7 @@
           "linkedPerfumeId": "itb-envoy"
         },
         {
-          "name": "Natura Homem Potence Deo Parfum",
+          "name": "Natura Homem Potence",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (91% afim)",
           "priceRange": "R$ 189 a R$ 229 (ref. BR)",
@@ -5220,7 +5082,7 @@
   },
   {
     "id": "rabanne-invictus-platinum",
-    "name": "Invictus Platinum Eau de Parfum",
+    "name": "Invictus Platinum",
     "brand": "Rabanne",
     "line": "Invictus",
     "imageUrl": "/images/perfumes/rabanne-invictus-platinum.png",
@@ -5305,7 +5167,7 @@
       },
       "similares": [
         {
-          "name": "Sedley Eau de Parfum",
+          "name": "Sedley",
           "brand": "Parfums de Marly",
           "similarityLabel": "Alta afinidade aromático e fresco (97%)",
           "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
@@ -5343,13 +5205,149 @@
           "linkedPerfumeId": "thera-artemis"
         },
         {
-          "name": "Zaad Expedition Eau de Parfum",
+          "name": "Zaad Expedition",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 299 a R$ 349 (ref. BR)",
           "searchQuery": "O Boticario Zaad Expedition Eau de Parfum comprar",
           "description": "Compartilha notas de Toranja, Patchouli na proposta amadeirado aromático gin vetiver (EDP (15 a 20%)).",
           "linkedPerfumeId": "zaad-expedition-edp"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rabanne-invictus-victory-edp",
+    "name": "Invictus Victory",
+    "brand": "Rabanne",
+    "line": "Invictus",
+    "imageUrl": "/images/perfumes/rabanne-invictus-victory-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França / Espanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Baunilha Incenso",
+    "perfumer": "Anne Flipo, Domitille Michalon Bertier e Nicolas Beaulieu",
+    "year": 2021,
+    "concentration": "Eau de Parfum Extreme",
+    "concentrationShort": "EDP Extreme (18 a 22%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Invictus (Oriental Baunilha Incenso)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#202226",
+    "bottleAccentHex": "#C59A45",
+    "bottleMeaning": "Identidade visual da linha Invictus com foco em acordes de baunilha e âmbar.",
+    "summary": "Troféu preto focado em limão e pimenta rosa contrastando com olíbano escuro, lavanda, fava tonka e baunilha cremosa.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 92,
+      "primavera": 50,
+      "verao": 22,
+      "outono": 90,
+      "dia": 34,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 92
+      },
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "doce",
+        "pct": 86
+      },
+      {
+        "name": "especiado",
+        "pct": 78
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Pimenta Rosa",
+        "Limão"
+      ],
+      "coracao": [
+        "Olíbano",
+        "Lavanda"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Fava Tonka",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne Invictus Victory Eau de Parfum (50ml, 100ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 590 a R$ 770 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Rabanne Invictus Victory Eau de Parfum comprar",
+        "note": "Variação oficial EDP Extreme (18 a 22%) dentro da linha Invictus de Rabanne."
+      },
+      "similares": [
+        {
+          "name": "Stronger With You Intensely",
+          "brand": "Giorgio Armani",
+          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
+          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
+          "searchQuery": "Stronger With You Intensely 100ml comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Baunilha na proposta âmbar fougère especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "stronger-with-you-intensely"
+        },
+        {
+          "name": "Ultra Male Eau de Toilette Intense",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta baunilha e doce semelhante (79%)",
+          "priceRange": "R$ 560 a R$ 740 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Ultra Male Eau de Toilette Intense comprar",
+          "description": "Compartilha notas de Limão, Lavanda, Baunilha na proposta oriental fougère pera baunilha (EDT Intense (12 a 16%)).",
+          "linkedPerfumeId": "jpg-ultra-male"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Intense Night",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (89%)",
+          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
+          "searchQuery": "Azza Parfums Intense Night comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Baunilha na proposta oriental baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-intense-night"
+        },
+        {
+          "name": "Strong Intense",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Strong Intense comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Baunilha na proposta oriental amadeirado toffee (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-strong-intense"
+        },
+        {
+          "name": "Coffee Man Unique",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (91% afim)",
+          "priceRange": "R$ 209 a R$ 239 (ref. BR)",
+          "searchQuery": "O Boticario Coffee Man Unique Desodorante Colonia comprar",
+          "description": "Compartilha notas de Pimenta Rosa, Limão, Lavanda na proposta fougère oriental caramelo salgado café (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "coffee-man-unique"
         }
       ]
     }
@@ -5578,7 +5576,7 @@
           "linkedPerfumeId": "malbec-club-intenso"
         },
         {
-          "name": "Royalmadeira Absoluto Desodorante Colônia",
+          "name": "Royalmadeira Absoluto",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 109 a R$ 139 (ref. BR)",
@@ -5693,7 +5691,7 @@
       },
       "similares": [
         {
-          "name": "Parfum Invictus Victory Absolu",
+          "name": "Invictus Victory Absolu",
           "brand": "Rabanne",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
           "priceRange": "R$ 1.520 a R$ 1.940 (ref. BR)",
@@ -5729,142 +5727,6 @@
           "searchQuery": "Brian Peterson XLVII (Baccarat Rouge) comprar",
           "description": "Compartilha notas de Âmbar na proposta âmbar floral amadeirado (EDP (15 a 22%)).",
           "linkedPerfumeId": "brian-peterson-xlvii-baccarat-rouge"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-invictus-victory-edp",
-    "name": "Invictus Victory Eau de Parfum",
-    "brand": "Rabanne",
-    "line": "Invictus",
-    "imageUrl": "/images/perfumes/rabanne-invictus-victory-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França / Espanha",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Oriental Baunilha Incenso",
-    "perfumer": "Anne Flipo, Domitille Michalon Bertier e Nicolas Beaulieu",
-    "year": 2021,
-    "concentration": "Eau de Parfum Extreme",
-    "concentrationShort": "EDP Extreme (18 a 22%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Invictus (Oriental Baunilha Incenso)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#202226",
-    "bottleAccentHex": "#C59A45",
-    "bottleMeaning": "Identidade visual da linha Invictus com foco em acordes de baunilha e âmbar.",
-    "summary": "Troféu preto focado em limão e pimenta rosa contrastando com olíbano escuro, lavanda, fava tonka e baunilha cremosa.",
-    "occasions": [
-      "Noite",
-      "Inverno",
-      "Outono",
-      "Eventos"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 50,
-      "verao": 22,
-      "outono": 90,
-      "dia": 34,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 92
-      },
-      {
-        "name": "âmbar",
-        "pct": 86
-      },
-      {
-        "name": "doce",
-        "pct": 86
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pimenta Rosa",
-        "Limão"
-      ],
-      "coracao": [
-        "Olíbano",
-        "Lavanda"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Fava Tonka",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Invictus Victory Eau de Parfum (50ml, 100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 590 a R$ 770 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Rabanne Invictus Victory Eau de Parfum comprar",
-        "note": "Variação oficial EDP Extreme (18 a 22%) dentro da linha Invictus de Rabanne."
-      },
-      "similares": [
-        {
-          "name": "Stronger With You Intensely",
-          "brand": "Giorgio Armani",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 620 a R$ 790 (ref. BR)",
-          "searchQuery": "Stronger With You Intensely 100ml comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Baunilha na proposta âmbar fougère especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "stronger-with-you-intensely"
-        },
-        {
-          "name": "Ultra Male Eau de Toilette Intense",
-          "brand": "Jean Paul Gaultier",
-          "similarityLabel": "Proposta baunilha e doce semelhante (79%)",
-          "priceRange": "R$ 560 a R$ 740 (ref. BR)",
-          "searchQuery": "Jean Paul Gaultier Ultra Male Eau de Toilette Intense comprar",
-          "description": "Compartilha notas de Limão, Lavanda, Baunilha na proposta oriental fougère pera baunilha (EDT Intense (12 a 16%)).",
-          "linkedPerfumeId": "jpg-ultra-male"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Intense Night",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (89%)",
-          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
-          "searchQuery": "Azza Parfums Intense Night comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Baunilha na proposta oriental baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-intense-night"
-        },
-        {
-          "name": "Strong Intense",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (92%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Par Fun Strong Intense comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Baunilha na proposta oriental amadeirado toffee (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-strong-intense"
-        },
-        {
-          "name": "Coffee Man Unique Desodorante Colônia",
-          "brand": "O Boticário",
-          "similarityLabel": "Alternativa acessível (91% afim)",
-          "priceRange": "R$ 209 a R$ 239 (ref. BR)",
-          "searchQuery": "O Boticario Coffee Man Unique Desodorante Colonia comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Limão, Lavanda na proposta fougère oriental caramelo salgado café (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "coffee-man-unique"
         }
       ]
     }
@@ -6087,7 +5949,7 @@
           "linkedPerfumeId": "guerlain-aqua-allegoria-flora-nerolia"
         },
         {
-          "name": "Love Story Eau de Parfum",
+          "name": "Love Story",
           "brand": "Chloé",
           "similarityLabel": "Proposta cítrico e floral branco semelhante (78%)",
           "priceRange": "R$ 540 a R$ 740 (ref. BR)",
@@ -6519,7 +6381,7 @@
           "linkedPerfumeId": "par-fun-la-folie"
         },
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -6912,7 +6774,7 @@
           "linkedPerfumeId": "nuancielo-aurora"
         },
         {
-          "name": "Mayar Eau de Parfum",
+          "name": "Mayar",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 179 a R$ 239 (ref. BR)",
@@ -6921,7 +6783,7 @@
           "linkedPerfumeId": "lattafa-mayar"
         },
         {
-          "name": "Encanto Irresistível & Poderosa Body Splash",
+          "name": "Encanto Irresistível & Poderosa",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 49 a R$ 65 (ref. BR)",
@@ -6934,7 +6796,7 @@
   },
   {
     "id": "rabanne-lady-million-paco-edp",
-    "name": "Lady Million Paco Edp",
+    "name": "Lady Million Paco",
     "brand": "Rabanne",
     "line": "Lady",
     "imageUrl": "/images/perfumes/rabanne-lady-million-paco-edp.png",
@@ -7825,7 +7687,7 @@
           "linkedPerfumeId": "burberry-classic-signature"
         },
         {
-          "name": "Água de Colônia Beé",
+          "name": "Beé",
           "brand": "Ciclo Cosméticos",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (85%)",
           "priceRange": "R$ 72 a R$ 97 (ref. BR)",
@@ -8090,7 +7952,7 @@
       },
       "similares": [
         {
-          "name": "Mon Guerlain Eau de Toilette",
+          "name": "Mon Guerlain",
           "brand": "Guerlain",
           "similarityLabel": "Alta afinidade baunilha e cítrico (97%)",
           "priceRange": "R$ 590 a R$ 760 (ref. BR)",
@@ -8141,7 +8003,7 @@
   },
   {
     "id": "rabanne-million-red-parfum",
-    "name": "Million Red Parfum",
+    "name": "Million Red",
     "brand": "Rabanne",
     "line": "Million",
     "imageUrl": "/images/perfumes/rabanne-million-red-parfum.png",
@@ -8535,13 +8397,136 @@
           "linkedPerfumeId": "thera-gade"
         },
         {
-          "name": "Essencial Oud Vanilla Feminino Deo Parfum",
+          "name": "Essencial Oud Vanilla Feminino",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (93% afim)",
           "priceRange": "R$ 259 a R$ 299 (ref. BR)",
           "searchQuery": "Natura Essencial Oud Vanilla Feminino Deo Parfum comprar",
           "description": "Compartilha notas de Jasmim Aquático, Mandarina Verde, Baunilha na proposta amadeirado baunilha baiana oud (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "essencial-oud-vanilla"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rabanne-olympea-extrait-de-parfum",
+    "name": "Olympéa",
+    "brand": "Rabanne",
+    "line": "Olympéa",
+    "imageUrl": "/images/perfumes/rabanne-olympea-extrait-de-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França / Espanha",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 70ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral",
+    "perfumer": "Loc Dong",
+    "year": 2015,
+    "concentration": "Extrait de Parfum",
+    "concentrationShort": "Extrait (25 a 35%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Olympéa (Oriental Floral)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E5BE7A",
+    "bottleAccentHex": "#B88438",
+    "bottleMeaning": "Identidade visual da linha Olympéa com foco em acordes de baunilha e floral branco.",
+    "summary": "Olympéa Extrait de Parfum de Rabanne (2015) combina perfil oriental floral com destaques de baunilha bourbon, jasmim sambac.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Eventos",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 58,
+      "verao": 26,
+      "outono": 88,
+      "dia": 46,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 96
+      },
+      {
+        "name": "floral branco",
+        "pct": 78
+      },
+      {
+        "name": "aquático",
+        "pct": 78
+      },
+      {
+        "name": "amadeirado",
+        "pct": 55
+      },
+      {
+        "name": "atalcado",
+        "pct": 55
+      }
+    ],
+    "pyramid": {
+      "topo": [],
+      "coracao": [],
+      "fundo": [
+        "Baunilha Bourbon",
+        "Jasmim Sambac",
+        "Sal Marinho",
+        "Woody Notes"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne Olympéa Extrait de Parfum (50ml, 70ml, 100ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 460 a R$ 790 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Rabanne Olympea Extrait de Parfum comprar",
+        "note": "Variação oficial Extrait (25 a 35%) dentro da linha Olympéa de Rabanne."
+      },
+      "similares": [
+        {
+          "name": "Vanilla Vibes",
+          "brand": "Juliette Has a Gun",
+          "similarityLabel": "Proposta baunilha e aquático semelhante (70%)",
+          "priceRange": "R$ 680 a R$ 920 (ref. BR)",
+          "searchQuery": "Juliette Has a Gun Vanilla Vibes comprar",
+          "description": "Compartilha notas de Baunilha Bourbon, Sal Marinho na proposta oriental baunilha salgada (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jhag-vanilla-vibes"
+        },
+        {
+          "name": "Lily Absolu",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta baunilha e floral branco semelhante (77%)",
+          "priceRange": "R$ 279 a R$ 339 (ref. BR)",
+          "searchQuery": "Lily Absolu Eau de Parfum O Boticario comprar",
+          "description": "Compartilha notas de Baunilha Bourbon, Jasmim Sambac, Woody Notes na proposta floral frutal oriental (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lily-absolu"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Olympéa Onyx Collector Edition",
+          "brand": "Rabanne",
+          "similarityLabel": "Alternativa acessível (79% afim)",
+          "priceRange": "R$ 460 a R$ 790 (ref. BR)",
+          "searchQuery": "Rabanne Olympea Onyx Collector Edition comprar",
+          "description": "Compartilha notas de Baunilha Bourbon, Jasmim Sambac, Sal Marinho na proposta oriental floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rabanne-olympea-onyx-collector-edition"
+        },
+        {
+          "name": "Diva Nuit",
+          "brand": "Eudora",
+          "similarityLabel": "Alternativa acessível (80% afim)",
+          "priceRange": "R$ 95 a R$ 210 (ref. BR)",
+          "searchQuery": "Eudora Diva Nuit comprar",
+          "description": "Compartilha notas de Baunilha Bourbon, Jasmim Sambac na proposta oriental floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-diva-nuit"
         }
       ]
     }
@@ -8773,7 +8758,7 @@
       ],
       "inspirados": [
         {
-          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford -",
+          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (79%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -8875,7 +8860,7 @@
       },
       "similares": [
         {
-          "name": "Q By Parfum",
+          "name": "Q by Dolce&Gabbana",
           "brand": "Dolce & Gabbana",
           "similarityLabel": "Alta afinidade baunilha e especiado (97%)",
           "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
@@ -8895,7 +8880,7 @@
       ],
       "inspirados": [
         {
-          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford -",
+          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (79%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -9281,7 +9266,7 @@
       },
       "similares": [
         {
-          "name": "Twilly d' Eau Poivrée Eau de Parfum",
+          "name": "Twilly d' Eau Poivrée",
           "brand": "Hermès",
           "similarityLabel": "Proposta atalcado e doce semelhante (78%)",
           "priceRange": "R$ 580 a R$ 940 (ref. BR)",
@@ -9290,7 +9275,7 @@
           "linkedPerfumeId": "hermes-twilly-d-hermes-eau-poivree-eau-de-parfum"
         },
         {
-          "name": "Kate Parfum",
+          "name": "Kate",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Proposta frutado e atalcado semelhante (85%)",
           "priceRange": "R$ 145 a R$ 225 (ref. BR)",
@@ -9404,7 +9389,7 @@
       },
       "similares": [
         {
-          "name": "Biografia Clássico Feminino Desodorante Colônia",
+          "name": "Biografia Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade floral branco e frutado (92%)",
           "priceRange": "R$ 155 a R$ 180 (ref. BR)",
@@ -9440,129 +9425,6 @@
           "searchQuery": "Thera Cosmeticos Glow comprar",
           "description": "Compartilha notas de Jasmim Solar na proposta chipre floral rosa (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-glow"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-olympea-extrait-de-parfum",
-    "name": "Olympéa Extrait de Parfum",
-    "brand": "Rabanne",
-    "line": "Olympéa",
-    "imageUrl": "/images/perfumes/rabanne-olympea-extrait-de-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França / Espanha",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 70ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Oriental Floral",
-    "perfumer": "Loc Dong",
-    "year": 2015,
-    "concentration": "Extrait de Parfum",
-    "concentrationShort": "Extrait (25 a 35%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Olympéa (Oriental Floral)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#E5BE7A",
-    "bottleAccentHex": "#B88438",
-    "bottleMeaning": "Identidade visual da linha Olympéa com foco em acordes de baunilha e floral branco.",
-    "summary": "Olympéa Extrait de Parfum de Rabanne (2015) combina perfil oriental floral com destaques de baunilha bourbon, jasmim sambac.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Eventos",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 58,
-      "verao": 26,
-      "outono": 88,
-      "dia": 46,
-      "noite": 92
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 96
-      },
-      {
-        "name": "floral branco",
-        "pct": 78
-      },
-      {
-        "name": "aquático",
-        "pct": 78
-      },
-      {
-        "name": "amadeirado",
-        "pct": 55
-      },
-      {
-        "name": "atalcado",
-        "pct": 55
-      }
-    ],
-    "pyramid": {
-      "topo": [],
-      "coracao": [],
-      "fundo": [
-        "Baunilha Bourbon",
-        "Jasmim Sambac",
-        "Sal Marinho",
-        "Woody Notes"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Olympéa Extrait de Parfum (50ml, 70ml, 100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 460 a R$ 790 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Rabanne Olympea Extrait de Parfum comprar",
-        "note": "Variação oficial Extrait (25 a 35%) dentro da linha Olympéa de Rabanne."
-      },
-      "similares": [
-        {
-          "name": "Vanilla Vibes",
-          "brand": "Juliette Has a Gun",
-          "similarityLabel": "Proposta baunilha e aquático semelhante (70%)",
-          "priceRange": "R$ 680 a R$ 920 (ref. BR)",
-          "searchQuery": "Juliette Has a Gun Vanilla Vibes comprar",
-          "description": "Compartilha notas de Baunilha Bourbon, Sal Marinho na proposta oriental baunilha salgada (EDP (15 a 20%)).",
-          "linkedPerfumeId": "jhag-vanilla-vibes"
-        },
-        {
-          "name": "Lily Absolu",
-          "brand": "O Boticário",
-          "similarityLabel": "Proposta baunilha e floral branco semelhante (77%)",
-          "priceRange": "R$ 279 a R$ 339 (ref. BR)",
-          "searchQuery": "Lily Absolu Eau de Parfum O Boticario comprar",
-          "description": "Compartilha notas de Baunilha Bourbon, Jasmim Sambac, Woody Notes na proposta floral frutal oriental (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lily-absolu"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Olympéa Onyx Collector Edition",
-          "brand": "Rabanne",
-          "similarityLabel": "Alternativa acessível (79% afim)",
-          "priceRange": "R$ 460 a R$ 790 (ref. BR)",
-          "searchQuery": "Rabanne Olympea Onyx Collector Edition comprar",
-          "description": "Compartilha notas de Baunilha Bourbon, Jasmim Sambac, Sal Marinho na proposta oriental floral (EDP (15 a 20%)).",
-          "linkedPerfumeId": "rabanne-olympea-onyx-collector-edition"
-        },
-        {
-          "name": "Diva Nuit",
-          "brand": "Eudora",
-          "similarityLabel": "Alternativa acessível (80% afim)",
-          "priceRange": "R$ 95 a R$ 210 (ref. BR)",
-          "searchQuery": "Eudora Diva Nuit comprar",
-          "description": "Compartilha notas de Baunilha Bourbon, Jasmim Sambac na proposta oriental floral (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "eudora-diva-nuit"
         }
       ]
     }
@@ -9944,7 +9806,7 @@
           "linkedPerfumeId": "zara-rose-gourmand"
         },
         {
-          "name": "Mystic Fairy Eau de Parfum",
+          "name": "Mystic Fairy",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (76%)",
           "priceRange": "R$ 145 a R$ 179 (ref. BR)",
@@ -10073,7 +9935,7 @@
           "linkedPerfumeId": "victoria-s-secret-bare-vanilla-decadent"
         },
         {
-          "name": "Olympéa Extrait de Parfum",
+          "name": "Olympéa",
           "brand": "Rabanne",
           "similarityLabel": "Alternativa acessível (79% afim)",
           "priceRange": "R$ 460 a R$ 790 (ref. BR)",
@@ -10178,7 +10040,7 @@
           "linkedPerfumeId": "dior-jadore-hair-mist"
         },
         {
-          "name": "Scandal Eau de Parfum",
+          "name": "Scandal",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Alta afinidade floral branco e cítrico (97%)",
           "priceRange": "R$ 610 a R$ 790 (ref. BR)",
@@ -10360,7 +10222,7 @@
   },
   {
     "id": "rabanne-parfum-invictus-victory-absolu",
-    "name": "Parfum Invictus Victory Absolu",
+    "name": "Invictus Victory Absolu",
     "brand": "Rabanne",
     "line": "Parfum",
     "imageUrl": "/images/perfumes/rabanne-parfum-invictus-victory-absolu.png",
@@ -10440,7 +10302,7 @@
       },
       "similares": [
         {
-          "name": "Essencial Palo Santo Masculino Deo Parfum",
+          "name": "Essencial Palo Santo Masculino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (92%)",
           "priceRange": "R$ 249 a R$ 289 (ref. BR)",
@@ -10482,7 +10344,7 @@
   },
   {
     "id": "rabanne-phantom-edt",
-    "name": "Phantom Eau de Toilette",
+    "name": "Phantom",
     "brand": "Rabanne",
     "line": "Phantom",
     "imageUrl": "/images/perfumes/rabanne-phantom-edt.png",
@@ -10607,6 +10469,137 @@
           "searchQuery": "Thera Cosmeticos Eron comprar",
           "description": "Compartilha notas de Lavanda, Baunilha na proposta aromático fougère especiado (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-eron"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rabanne-phantom-parfum",
+    "name": "Phantom",
+    "brand": "Rabanne",
+    "line": "Phantom",
+    "imageUrl": "/images/perfumes/rabanne-phantom-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França / Espanha",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Especiado Baunilha Negra",
+    "perfumer": "Juliette Karagueuzoglou, Dominique Ropion e Anne Flipo",
+    "year": 2023,
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Phantom (Aromático Especiado Baunilha Negra)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#202124",
+    "bottleAccentHex": "#3D3F45",
+    "bottleMeaning": "Identidade visual da linha Phantom com foco em acordes de baunilha e aromático.",
+    "summary": "Mais escuro, sedutor e maduro do que o EDT: cardamomo e ruibarbo vibrantes conduzem à lavanda, gerânio e vagem de baunilha com bálsamo de tolu.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 62,
+      "verao": 28,
+      "outono": 90,
+      "dia": 44,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 90
+      },
+      {
+        "name": "aromático",
+        "pct": 86
+      },
+      {
+        "name": "lavanda",
+        "pct": 84
+      },
+      {
+        "name": "especiado",
+        "pct": 80
+      },
+      {
+        "name": "âmbar",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Cardamomo",
+        "Ruibarbo",
+        "Bergamota",
+        "Limão"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Patchouli",
+        "Gerânio",
+        "Cedro"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Bálsamo de Tolu",
+        "Vetiver do Haiti"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne Phantom Parfum (50ml, 100ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 680 a R$ 860 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Rabanne Phantom Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Phantom de Rabanne."
+      },
+      "similares": [
+        {
+          "name": "Le Male Collector Edition 2024",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta baunilha e aromático semelhante (87%)",
+          "priceRange": "R$ 480 a R$ 820 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Le Male Collector Edition 2024 comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta aromático fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jean-paul-gaultier-le-male-collector-edition-2024"
+        },
+        {
+          "name": "Jobs Intense",
+          "brand": "LAB 8",
+          "similarityLabel": "Proposta baunilha e aromático semelhante (77%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Jobs Intense Eau de Parfum comprar",
+          "description": "Compartilha notas de Cardamomo, Bergamota, Lavanda na proposta amadeirado especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-jobs-intense"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Eron",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Eron comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta aromático fougère especiado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-eron"
+        },
+        {
+          "name": "Wild",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Nuancielo Wild comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Patchouli na proposta aromático ambarado (Deo Parfum (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-wild"
         }
       ]
     }
@@ -10978,6 +10971,144 @@
     }
   },
   {
+    "id": "rabanne-phantom-in-red-elixir-parfum",
+    "name": "Phantom In Red Elixir",
+    "brand": "Rabanne",
+    "line": "Phantom",
+    "imageUrl": "/images/perfumes/rabanne-phantom-in-red-elixir-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Baunilha",
+    "perfumer": "Equipe Rabanne",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado baunilha",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
+    "summary": "Phantom In Red Elixir Parfum, de Rabanne, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Laranja Sanguínea e Lavanda, evolui com Flor de Laranjeira e Sálvia Esclaréia e firma base de Baunilha e Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "baunilha",
+        "pct": 85
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "cítrico",
+        "pct": 77
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja Sanguínea",
+        "Lavanda",
+        "Bergamota"
+      ],
+      "coracao": [
+        "Flor de Laranjeira",
+        "Sálvia Esclaréia",
+        "Gerânio"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Âmbar",
+        "Sândalo",
+        "Vetiver"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Rabanne Phantom In Red Elixir Parfum (100ml)",
+        "brand": "Rabanne",
+        "priceRange": "R$ 690 a R$ 880 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Rabanne Phantom In Red Elixir Parfum comprar",
+        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Travel Size Amyi IX",
+          "brand": "Amyi",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
+          "searchQuery": "Amyi Travel Size Amyi IX comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "amyi-travel-size-amyi-ix"
+        },
+        {
+          "name": "MYSLF L’Absolu",
+          "brand": "Yves Saint Laurent",
+          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
+          "priceRange": "R$ 1.140 a R$ 1.450 (ref. BR)",
+          "searchQuery": "Yves Saint Laurent Myslf LAbsolu Parfum comprar",
+          "description": "Compartilha notas de Lavanda, Bergamota, Flor de Laranjeira na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "yves-saint-laurent-myslf-l-absolu-parfum"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Lavanda, Bergamota, Flor de Laranjeira na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        },
+        {
+          "name": "Vaniglia Magnific Extrait",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
+          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
+          "description": "Compartilha notas de Baunilha, Âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
+        },
+        {
+          "name": "Eau de Toilette Vivence",
+          "brand": "Mahogany",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 260 a R$ 332 (ref. BR)",
+          "searchQuery": "Mahogany Eau de Toilette Vivence comprar",
+          "description": "Compartilha notas de Laranja Sanguínea, Bergamota, Baunilha na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "mahogany-eau-de-toilette-vivence"
+        }
+      ]
+    }
+  },
+  {
     "id": "rabanne-phantom-in-red-elixir-paco",
     "name": "Phantom in Red Elixir Paco",
     "brand": "Rabanne",
@@ -11104,151 +11235,13 @@
           "linkedPerfumeId": "nuancielo-hills"
         },
         {
-          "name": "Masculina Uzon Original,",
+          "name": "Uzon Original",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 108 a R$ 138 (ref. BR)",
           "searchQuery": "Jequiti Masculina Uzon Original, comprar",
           "description": "Compartilha notas de Lavanda, Madeira de Âmbar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
           "linkedPerfumeId": "jequiti-masculina-uzon-original"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-phantom-in-red-elixir-parfum",
-    "name": "Phantom In Red Elixir Parfum",
-    "brand": "Rabanne",
-    "line": "Phantom",
-    "imageUrl": "/images/perfumes/rabanne-phantom-in-red-elixir-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Baunilha",
-    "perfumer": "Equipe Rabanne",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Rabanne alinhado à proposta amadeirado baunilha",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Rabanne centrada nos acordes amadeirado e baunilha.",
-    "summary": "Phantom In Red Elixir Parfum, de Rabanne, apresenta construção amadeirado baunilha voltada ao público masculino. Abre com Laranja Sanguínea e Lavanda, evolui com Flor de Laranjeira e Sálvia Esclaréia e firma base de Baunilha e Âmbar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "cítrico",
-        "pct": 77
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Laranja Sanguínea",
-        "Lavanda",
-        "Bergamota"
-      ],
-      "coracao": [
-        "Flor de Laranjeira",
-        "Sálvia Esclaréia",
-        "Gerânio"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Âmbar",
-        "Sândalo",
-        "Vetiver"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Phantom In Red Elixir Parfum (100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 690 a R$ 880 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Rabanne Phantom In Red Elixir Parfum comprar",
-        "note": "Versão oficial Parfum de Rabanne comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Travel Size Amyi IX",
-          "brand": "Amyi",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
-          "searchQuery": "Amyi Travel Size Amyi IX comprar",
-          "description": "Compartilha notas de Baunilha, Âmbar, Sândalo na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "amyi-travel-size-amyi-ix"
-        },
-        {
-          "name": "MYSLF L’Absolu Parfum",
-          "brand": "Yves Saint Laurent",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 1.140 a R$ 1.450 (ref. BR)",
-          "searchQuery": "Yves Saint Laurent Myslf LAbsolu Parfum comprar",
-          "description": "Compartilha notas de Lavanda, Bergamota, Flor de Laranjeira na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "yves-saint-laurent-myslf-l-absolu-parfum"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "WESAL",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
-          "searchQuery": "Ohana Kameala WESAL comprar",
-          "description": "Compartilha notas de Lavanda, Bergamota, Flor de Laranjeira na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-wesal"
-        },
-        {
-          "name": "Vaniglia Magnific Extrait",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 180 a R$ 230 (ref. BR)",
-          "searchQuery": "In The Box Vaniglia Magnific Extrait comprar",
-          "description": "Compartilha notas de Baunilha, Âmbar na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "in-the-box-perfumes-vaniglia-magnific-extrait"
-        },
-        {
-          "name": "Eau de Toilette Vivence",
-          "brand": "Mahogany",
-          "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 260 a R$ 332 (ref. BR)",
-          "searchQuery": "Mahogany Eau de Toilette Vivence comprar",
-          "description": "Compartilha notas de Laranja Sanguínea, Bergamota, Baunilha na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "mahogany-eau-de-toilette-vivence"
         }
       ]
     }
@@ -11495,7 +11488,7 @@
           "linkedPerfumeId": "dolce-gabbana-light-blue-discover-vulcano-pour-homme"
         },
         {
-          "name": "Segno Eau de Parfum",
+          "name": "Segno",
           "brand": "Avon",
           "similarityLabel": "Proposta cítrico e aromático semelhante (83%)",
           "priceRange": "R$ 135 a R$ 169 (ref. BR)",
@@ -11781,7 +11774,7 @@
           "linkedPerfumeId": "ohana-kameala-blu-fresh"
         },
         {
-          "name": "Alpha Blanche Eau de Parfum",
+          "name": "Alpha Blanche",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 135 a R$ 169 (ref. BR)",
@@ -11797,137 +11790,6 @@
           "searchQuery": "Avon Segno Visionary comprar",
           "description": "Compartilha notas de Lavanda, Limão Siciliano, Baunilha na proposta madeira amadeirado (EDP (15 a 20%)).",
           "linkedPerfumeId": "avon-segno-visionary"
-        }
-      ]
-    }
-  },
-  {
-    "id": "rabanne-phantom-parfum",
-    "name": "Phantom Parfum",
-    "brand": "Rabanne",
-    "line": "Phantom",
-    "imageUrl": "/images/perfumes/rabanne-phantom-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França / Espanha",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Aromático Especiado Baunilha Negra",
-    "perfumer": "Juliette Karagueuzoglou, Dominique Ropion e Anne Flipo",
-    "year": 2023,
-    "concentration": "Parfum / Extrait",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Phantom (Aromático Especiado Baunilha Negra)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#202124",
-    "bottleAccentHex": "#3D3F45",
-    "bottleMeaning": "Identidade visual da linha Phantom com foco em acordes de baunilha e aromático.",
-    "summary": "Mais escuro, sedutor e maduro do que o EDT: cardamomo e ruibarbo vibrantes conduzem à lavanda, gerânio e vagem de baunilha com bálsamo de tolu.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 62,
-      "verao": 28,
-      "outono": 90,
-      "dia": 44,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 90
-      },
-      {
-        "name": "aromático",
-        "pct": 86
-      },
-      {
-        "name": "lavanda",
-        "pct": 84
-      },
-      {
-        "name": "especiado",
-        "pct": 80
-      },
-      {
-        "name": "âmbar",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Cardamomo",
-        "Ruibarbo",
-        "Bergamota",
-        "Limão"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Patchouli",
-        "Gerânio",
-        "Cedro"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Bálsamo de Tolu",
-        "Vetiver do Haiti"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Rabanne Phantom Parfum (50ml, 100ml)",
-        "brand": "Rabanne",
-        "priceRange": "R$ 680 a R$ 860 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Rabanne Phantom Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Phantom de Rabanne."
-      },
-      "similares": [
-        {
-          "name": "Le Male Collector Edition 2024",
-          "brand": "Jean Paul Gaultier",
-          "similarityLabel": "Proposta baunilha e aromático semelhante (87%)",
-          "priceRange": "R$ 480 a R$ 820 (ref. BR)",
-          "searchQuery": "Jean Paul Gaultier Le Male Collector Edition 2024 comprar",
-          "description": "Compartilha notas de Lavanda, Baunilha na proposta aromático fougère (EDP (15 a 20%)).",
-          "linkedPerfumeId": "jean-paul-gaultier-le-male-collector-edition-2024"
-        },
-        {
-          "name": "Jobs Intense",
-          "brand": "LAB 8",
-          "similarityLabel": "Proposta baunilha e aromático semelhante (77%)",
-          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
-          "searchQuery": "LAB 8 Jobs Intense Eau de Parfum comprar",
-          "description": "Compartilha notas de Cardamomo, Bergamota, Lavanda na proposta amadeirado especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lab8-jobs-intense"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Eron",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Eron comprar",
-          "description": "Compartilha notas de Lavanda, Baunilha na proposta aromático fougère especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-eron"
-        },
-        {
-          "name": "Wild",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Nuancielo Wild comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Patchouli na proposta aromático ambarado (Deo Parfum (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-wild"
         }
       ]
     }
@@ -12175,7 +12037,7 @@
           "linkedPerfumeId": "abelha-rainha-spray-intenso-voo-livre"
         },
         {
-          "name": "The Most Wanted Parfum",
+          "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (79%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -12195,7 +12057,7 @@
           "linkedPerfumeId": "ohana-kameala-wesal"
         },
         {
-          "name": "XXXIV - Inspiração Olfativa Ferrari Black | Ferrari -",
+          "name": "XXXIV - Inspiração Olfativa Ferrari Black | Ferrari",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -13257,7 +13119,7 @@
           "linkedPerfumeId": "par-fun-erol"
         },
         {
-          "name": "Vintage Jardim Real Parfum",
+          "name": "Vintage Jardim Real",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 330 a R$ 420 (ref. BR)",

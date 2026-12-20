@@ -45,7 +45,8 @@ function inlineEntryCss(): Plugin {
 export default defineConfig({
   plugins: [react(), tailwindcss(), inlineEntryCss()],
   build: {
-    sourcemap: true,
+    // Mapas de código não vão para produção (expõem o código-fonte original).
+    sourcemap: false,
     target: 'es2020',
     rollupOptions: {
       output: {

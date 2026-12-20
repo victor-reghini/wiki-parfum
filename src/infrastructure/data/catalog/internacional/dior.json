@@ -350,7 +350,7 @@
           "linkedPerfumeId": "lancome-lveb-intensement"
         },
         {
-          "name": "La Petite Robe Noire Eau de Parfum",
+          "name": "La Petite Robe Noire",
           "brand": "Guerlain",
           "similarityLabel": "Proposta baunilha e doce semelhante (82%)",
           "priceRange": "R$ 590 a R$ 760 (ref. BR)",
@@ -370,7 +370,7 @@
           "linkedPerfumeId": "ohana-kameala-kay-boujee-81"
         },
         {
-          "name": "Gardenia Eau de Parfum",
+          "name": "Gardenia",
           "brand": "Zara",
           "similarityLabel": "Contratipo de perfil próximo (92%)",
           "priceRange": "R$ 159 a R$ 219 (ref. BR)",
@@ -379,7 +379,7 @@
           "linkedPerfumeId": "zara-gardenia"
         },
         {
-          "name": "Eliana Glamour Desodorante Colônia",
+          "name": "Eliana Glamour",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 109 a R$ 139 (ref. BR)",
@@ -498,7 +498,7 @@
           "linkedPerfumeId": "nuancielo-aurora"
         },
         {
-          "name": "Mayar Eau de Parfum",
+          "name": "Mayar",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 179 a R$ 239 (ref. BR)",
@@ -507,7 +507,7 @@
           "linkedPerfumeId": "lattafa-mayar"
         },
         {
-          "name": "Encanto Irresistível & Poderosa Body Splash",
+          "name": "Encanto Irresistível & Poderosa",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 49 a R$ 65 (ref. BR)",
@@ -520,7 +520,7 @@
   },
   {
     "id": "dior-miss-dior-blooming-bouquet-hair-mist",
-    "name": "Miss  Blooming Bouquet Hair Mist",
+    "name": "Miss Blooming Bouquet Hair Mist",
     "brand": "Dior",
     "line": "Coleção Dior",
     "imageUrl": "/images/perfumes/dior-miss-dior-blooming-bouquet-hair-mist.png",
@@ -638,7 +638,7 @@
   },
   {
     "id": "dior-miss-dior-esprit-de-parfum",
-    "name": "Miss  Esprit de Parfum",
+    "name": "Miss Esprit de Parfum",
     "brand": "Dior",
     "line": "Coleção Dior",
     "imageUrl": "/images/perfumes/dior-miss-dior-esprit-de-parfum.png",
@@ -1125,7 +1125,7 @@
       },
       "similares": [
         {
-          "name": "Love Story Eau de Parfum",
+          "name": "Love Story",
           "brand": "Chloé",
           "similarityLabel": "Alta afinidade floral branco e cítrico (97%)",
           "priceRange": "R$ 540 a R$ 740 (ref. BR)",
@@ -1170,6 +1170,134 @@
           "searchQuery": "Natura Tododia Flor de Gengibre e Tangerina comprar",
           "description": "Compartilha notas de Almíscar Branco na proposta frutal floral (Body Splash (2 a 5%)).",
           "linkedPerfumeId": "natura-tododia-flor-de-gengibre-e-tangerina"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dior-homme-parfum",
+    "name": "Dior Homme",
+    "brand": "Dior",
+    "line": "Dior Homme",
+    "imageUrl": "/images/perfumes/dior-homme-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "75ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Couro Floral Amadeirado",
+    "perfumer": "François Demachy",
+    "year": 2014,
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Dior Homme (Couro Floral Amadeirado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B6834D",
+    "bottleAccentHex": "#18181A",
+    "bottleMeaning": "Identidade visual da linha Dior Homme com foco em acordes de atalcado e amadeirado.",
+    "summary": "Obra-prima densa e noturna que eleva a íris toscana do Dior Homme Intense com acorde nobre de couro, rosa, sândalo e oud.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Eventos",
+      "Outono"
+    ],
+    "climateStats": {
+      "inverno": 96,
+      "primavera": 42,
+      "verao": 14,
+      "outono": 90,
+      "dia": 26,
+      "noite": 96
+    },
+    "accords": [
+      {
+        "name": "atalcado",
+        "pct": 94
+      },
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "âmbar",
+        "pct": 84
+      },
+      {
+        "name": "especiado",
+        "pct": 72
+      },
+      {
+        "name": "floral branco",
+        "pct": 70
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Íris da Toscana",
+        "Laranja Italiana"
+      ],
+      "coracao": [
+        "Couro",
+        "Rosa"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Ambreta",
+        "Agarwood (Oud)",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Dior Dior Homme Parfum (75ml, 100ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 950 a R$ 1.290 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Dior Dior Homme Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Dior Homme de Dior."
+      },
+      "similares": [
+        {
+          "name": "Dior Homme Intense",
+          "brand": "Dior",
+          "similarityLabel": "Base irmã em íris e ambreta sem a carga pesada de couro",
+          "priceRange": "R$ 740 a R$ 960 (ref. BR)",
+          "searchQuery": "Dior Homme Intense comprar",
+          "description": "Mais fácil de usar e ligeiramente mais adocicado.",
+          "linkedPerfumeId": "dior-homme-intense"
+        },
+        {
+          "name": "Attraction Desire Para Ele",
+          "brand": "Avon",
+          "similarityLabel": "Proposta atalcado e amadeirado semelhante (82%)",
+          "priceRange": "R$ 109 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Attraction Desire Para Ele 75ml comprar",
+          "description": "Compartilha notas de Couro, Sândalo na proposta amadeirado adocicado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "avon-attraction-desire-ele"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Rare Carbon",
+          "brand": "Afnan",
+          "similarityLabel": "Contratipo de perfil próximo (92%)",
+          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
+          "searchQuery": "Afnan Rare Carbon comprar",
+          "description": "Compartilha notas de Couro, Rosa, Sândalo na proposta couro violeta âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "afnan-rare-carbon"
+        },
+        {
+          "name": "Leather",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (86%)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Leather comprar",
+          "description": "Compartilha notas de Couro na proposta couro floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-leather"
         }
       ]
     }
@@ -1253,7 +1381,7 @@
       },
       "similares": [
         {
-          "name": "Carioca Eau de Toilette",
+          "name": "Carioca",
           "brand": "Granado",
           "similarityLabel": "Alta afinidade cítrico e almiscarado (93%)",
           "priceRange": "R$ 260 a R$ 320 (ref. BR)",
@@ -1262,7 +1390,7 @@
           "linkedPerfumeId": "carioca-granado"
         },
         {
-          "name": "Eros Energy Eau de Parfum",
+          "name": "Eros Energy",
           "brand": "Versace",
           "similarityLabel": "Proposta cítrico e almiscarado semelhante (74%)",
           "priceRange": "R$ 610 a R$ 790 (ref. BR)",
@@ -1512,7 +1640,7 @@
       },
       "similares": [
         {
-          "name": "Armani Code Parfum",
+          "name": "Armani Code",
           "brand": "Giorgio Armani",
           "similarityLabel": "Íris moderna aromática em frasco recarregável",
           "priceRange": "R$ 680 a R$ 890 (ref. BR)",
@@ -1521,7 +1649,7 @@
           "linkedPerfumeId": "armani-code-parfum"
         },
         {
-          "name": "L'Homme Idéal Eau de Parfum",
+          "name": "L'Homme Idéal",
           "brand": "Guerlain",
           "similarityLabel": "Mesmo refinamento francês para noites frias",
           "priceRange": "R$ 590 a R$ 740 (ref. BR)",
@@ -1548,134 +1676,6 @@
           "searchQuery": "Thera Cosmeticos Baruch comprar",
           "description": "Compartilha notas de Lavanda, Ambreta, Pera na proposta amadeirado floral íris (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-baruch"
-        }
-      ]
-    }
-  },
-  {
-    "id": "dior-homme-parfum",
-    "name": "Dior Homme Parfum",
-    "brand": "Dior",
-    "line": "Dior Homme",
-    "imageUrl": "/images/perfumes/dior-homme-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "75ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Couro Floral Amadeirado",
-    "perfumer": "François Demachy",
-    "year": 2014,
-    "concentration": "Parfum / Extrait",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Dior Homme (Couro Floral Amadeirado)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B6834D",
-    "bottleAccentHex": "#18181A",
-    "bottleMeaning": "Identidade visual da linha Dior Homme com foco em acordes de atalcado e amadeirado.",
-    "summary": "Obra-prima densa e noturna que eleva a íris toscana do Dior Homme Intense com acorde nobre de couro, rosa, sândalo e oud.",
-    "occasions": [
-      "Noite",
-      "Inverno",
-      "Eventos",
-      "Outono"
-    ],
-    "climateStats": {
-      "inverno": 96,
-      "primavera": 42,
-      "verao": 14,
-      "outono": 90,
-      "dia": 26,
-      "noite": 96
-    },
-    "accords": [
-      {
-        "name": "atalcado",
-        "pct": 94
-      },
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "âmbar",
-        "pct": 84
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      },
-      {
-        "name": "floral branco",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Íris da Toscana",
-        "Laranja Italiana"
-      ],
-      "coracao": [
-        "Couro",
-        "Rosa"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Ambreta",
-        "Agarwood (Oud)",
-        "Cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dior Dior Homme Parfum (75ml, 100ml)",
-        "brand": "Dior",
-        "priceRange": "R$ 950 a R$ 1.290 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Dior Dior Homme Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Dior Homme de Dior."
-      },
-      "similares": [
-        {
-          "name": "Dior Homme Intense",
-          "brand": "Dior",
-          "similarityLabel": "Base irmã em íris e ambreta sem a carga pesada de couro",
-          "priceRange": "R$ 740 a R$ 960 (ref. BR)",
-          "searchQuery": "Dior Homme Intense comprar",
-          "description": "Mais fácil de usar e ligeiramente mais adocicado.",
-          "linkedPerfumeId": "dior-homme-intense"
-        },
-        {
-          "name": "Attraction Desire Para Ele",
-          "brand": "Avon",
-          "similarityLabel": "Proposta atalcado e amadeirado semelhante (82%)",
-          "priceRange": "R$ 109 a R$ 145 (ref. BR)",
-          "searchQuery": "Avon Attraction Desire Para Ele 75ml comprar",
-          "description": "Compartilha notas de Couro, Sândalo na proposta amadeirado adocicado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "avon-attraction-desire-ele"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Rare Carbon",
-          "brand": "Afnan",
-          "similarityLabel": "Contratipo de perfil próximo (92%)",
-          "priceRange": "R$ 219 a R$ 289 (ref. BR)",
-          "searchQuery": "Afnan Rare Carbon comprar",
-          "description": "Compartilha notas de Couro, Rosa, Sândalo na proposta couro violeta âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "afnan-rare-carbon"
-        },
-        {
-          "name": "Leather",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (86%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Par Fun Leather comprar",
-          "description": "Compartilha notas de Couro na proposta couro floral âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-leather"
         }
       ]
     }
@@ -1768,7 +1768,7 @@
       },
       "similares": [
         {
-          "name": "Bleu de Chanel Eau de Parfum",
+          "name": "Bleu de Chanel",
           "brand": "Chanel",
           "similarityLabel": "Alta afinidade cítrico e amadeirado (91%)",
           "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
@@ -1777,7 +1777,7 @@
           "linkedPerfumeId": "bleu-de-chanel-edp"
         },
         {
-          "name": "Eros Energy Eau de Parfum",
+          "name": "Eros Energy",
           "brand": "Versace",
           "similarityLabel": "Proposta cítrico e amadeirado semelhante (85%)",
           "priceRange": "R$ 610 a R$ 790 (ref. BR)",
@@ -1806,7 +1806,7 @@
           "linkedPerfumeId": "azza-eau-fraiche"
         },
         {
-          "name": "Lattitude Cruise Deo Colônia",
+          "name": "Lattitude Cruise",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 135 a R$ 160 (ref. BR)",
@@ -2989,7 +2989,7 @@
           "linkedPerfumeId": "bvlgari-eau-parfumee-au-the-vert"
         },
         {
-          "name": "Magnifique Eau de Parfum",
+          "name": "Magnifique",
           "brand": "Lancôme",
           "similarityLabel": "Proposta aromático e especiado semelhante (74%)",
           "priceRange": "R$ 490 a R$ 660 (ref. BR)",
@@ -3149,7 +3149,7 @@
   },
   {
     "id": "dior-fahrenheit-edt",
-    "name": "Fahrenheit Eau de Toilette",
+    "name": "Fahrenheit",
     "brand": "Dior",
     "line": "Fahrenheit",
     "imageUrl": "/images/perfumes/dior-fahrenheit-edt.png",
@@ -3411,13 +3411,13 @@
           "linkedPerfumeId": "par-fun-cherry-b"
         },
         {
-          "name": "Vintage Esplendor Parfum",
+          "name": "Esplendor",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (81% afim)",
-          "priceRange": "R$ 330 a R$ 420 (ref. BR)",
+          "priceRange": "R$ 310 a R$ 375 (ref. BR)",
           "searchQuery": "Granado Vintage Esplendor Parfum comprar",
           "description": "Compartilha notas de Frésia, Baunilha na proposta familia olfativa: (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "granado-vintage-esplendor-parfum"
+          "linkedPerfumeId": "esplendor-granado"
         }
       ]
     }
@@ -3509,7 +3509,7 @@
       },
       "similares": [
         {
-          "name": "Bleu de Chanel Eau de Toilette",
+          "name": "Bleu de Chanel",
           "brand": "Chanel",
           "similarityLabel": "Alta afinidade aromático e especiado (88%)",
           "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
@@ -3518,7 +3518,7 @@
           "linkedPerfumeId": "chanel-bleu-edt"
         },
         {
-          "name": "Wanted Eau de Parfum",
+          "name": "Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta aromático e especiado semelhante (85%)",
           "priceRange": "R$ 360 a R$ 650 (ref. BR)",
@@ -4103,7 +4103,7 @@
   },
   {
     "id": "dior-issimo",
-    "name": "issimo",
+    "name": "Issimo",
     "brand": "Dior",
     "line": "issimo",
     "imageUrl": "/images/perfumes/dior-issimo.png",
@@ -4203,7 +4203,7 @@
       ],
       "inspirados": [
         {
-          "name": "Biografia Clássico Feminino Desodorante Colônia",
+          "name": "Biografia Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 155 a R$ 180 (ref. BR)",
@@ -4212,7 +4212,7 @@
           "linkedPerfumeId": "natura-biografia-classico-feminino"
         },
         {
-          "name": "Beauty Eau de Parfum",
+          "name": "Beauty",
           "brand": "Calvin Klein",
           "similarityLabel": "Alternativa acessível (78% afim)",
           "priceRange": "R$ 320 a R$ 440 (ref. BR)",
@@ -4363,6 +4363,132 @@
     }
   },
   {
+    "id": "dior-jadore-edt",
+    "name": "J'adore",
+    "brand": "Dior",
+    "line": "J'adore",
+    "imageUrl": "/images/perfumes/dior-jadore-edt.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Luminoso",
+    "perfumer": "François Demachy",
+    "year": 2011,
+    "concentration": "Eau de Toilette",
+    "concentrationShort": "EDT (8 a 14%)",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada (1h45)",
+    "bottleColorType": "Frasco J'adore (Floral Luminoso)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F3DFAC",
+    "bottleAccentHex": "#D5B56E",
+    "bottleMeaning": "Identidade visual da linha J'adore com foco em acordes de floral branco e cítrico.",
+    "summary": "Leitura solar e iluminada de J’adore centrada em laranja sanguínea, néroli de Vallauris e rosa damascena sobre madeiras macias.",
+    "occasions": [
+      "Dia",
+      "Trabalho",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 44,
+      "primavera": 92,
+      "verao": 86,
+      "outono": 68,
+      "dia": 94,
+      "noite": 60
+    },
+    "accords": [
+      {
+        "name": "floral branco",
+        "pct": 88
+      },
+      {
+        "name": "cítrico",
+        "pct": 86
+      },
+      {
+        "name": "fresco",
+        "pct": 80
+      },
+      {
+        "name": "doce",
+        "pct": 64
+      },
+      {
+        "name": "amadeirado",
+        "pct": 58
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Laranja Sanguínea",
+        "Limão"
+      ],
+      "coracao": [
+        "Néroli de Vallauris",
+        "Rosa Damascena"
+      ],
+      "fundo": [
+        "Sândalo",
+        "Almíscar Branco"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Dior J'adore Eau de Toilette (50ml, 100ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 620 a R$ 790 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Dior J'adore Eau de Toilette comprar",
+        "note": "Variação oficial EDT (8 a 14%) dentro da linha J'adore de Dior."
+      },
+      "similares": [
+        {
+          "name": "Kaiak Clássico Feminino",
+          "brand": "Natura",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (86%)",
+          "priceRange": "R$ 154 a R$ 184 (ref. BR)",
+          "searchQuery": "Natura Kaiak Classico Feminino Desodorante Colonia comprar",
+          "description": "Compartilha notas de Laranja Sanguínea, Rosa Damascena, Sândalo na proposta cítrico floral bergamota jasmim (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "kaiak-classico-fem"
+        },
+        {
+          "name": "N°5 L'Eau Eau de Toilette",
+          "brand": "Chanel",
+          "similarityLabel": "Proposta floral branco e cítrico semelhante (85%)",
+          "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
+          "searchQuery": "Chanel N°5 L'Eau Eau de Toilette comprar",
+          "description": "Compartilha notas de Laranja Sanguínea, Limão, Rosa Damascena na proposta floral aldeídico cristalino (EDT (8 a 14%)).",
+          "linkedPerfumeId": "chanel-n5-leau-edt"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Effie",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Effie comprar",
+          "description": "Compartilha notas de Laranja Sanguínea, Rosa Damascena, Almíscar Branco na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-effie"
+        },
+        {
+          "name": "Selline",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo de perfil próximo (87%)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Selline comprar",
+          "description": "Compartilha notas de Laranja Sanguínea, Rosa Damascena, Almíscar Branco na proposta oriental floral chipre (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-selline"
+        }
+      ]
+    }
+  },
+  {
     "id": "dior-j-adore-absolu",
     "name": "J'Adore Absolu",
     "brand": "Dior",
@@ -4479,7 +4605,7 @@
           "linkedPerfumeId": "itb-passion-diris"
         },
         {
-          "name": "Essencial Clássico Feminino Deo Parfum",
+          "name": "Essencial Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (86% afim)",
           "priceRange": "R$ 239 a R$ 279 (ref. BR)",
@@ -4566,7 +4692,7 @@
       },
       "similares": [
         {
-          "name": "Floratta Red Body Spray Desodorante",
+          "name": "Floratta Red",
           "brand": "O Boticário",
           "similarityLabel": "Proposta floral branco e frutado semelhante (75%)",
           "priceRange": "R$ 75 a R$ 285 (ref. BR)",
@@ -4575,7 +4701,7 @@
           "linkedPerfumeId": "boti-floratta-red-body-spray"
         },
         {
-          "name": "Body Splash VF Golden Desodorante Colônia 200ml",
+          "name": "VF Golden",
           "brand": "WePink",
           "similarityLabel": "Proposta floral branco e frutado semelhante (75%)",
           "priceRange": "R$ 69 a R$ 189 (ref. BR)",
@@ -4843,7 +4969,7 @@
           "linkedPerfumeId": "chanel-chanel-no-5-hair-mist"
         },
         {
-          "name": "My Way Nectar Eau de Parfum",
+          "name": "My Way Nectar",
           "brand": "Giorgio Armani",
           "similarityLabel": "Proposta floral branco e frutado semelhante (86%)",
           "priceRange": "R$ 660 a R$ 850 (ref. BR)",
@@ -4973,7 +5099,7 @@
       },
       "similares": [
         {
-          "name": "Essencial Clássico Feminino Deo Parfum",
+          "name": "Essencial Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade floral branco e cítrico (93%)",
           "priceRange": "R$ 239 a R$ 279 (ref. BR)",
@@ -5008,132 +5134,6 @@
           "priceRange": "R$ 129 a R$ 159 (ref. BR)",
           "searchQuery": "Azza Parfums Selline comprar",
           "description": "Compartilha notas de Bergamota, Laranja Sanguínea, Pimenta Rosa na proposta oriental floral chipre (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-selline"
-        }
-      ]
-    }
-  },
-  {
-    "id": "dior-jadore-edt",
-    "name": "J'adore Eau de Toilette",
-    "brand": "Dior",
-    "line": "J'adore",
-    "imageUrl": "/images/perfumes/dior-jadore-edt.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Luminoso",
-    "perfumer": "François Demachy",
-    "year": 2011,
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (8 a 14%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h45)",
-    "bottleColorType": "Frasco J'adore (Floral Luminoso)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F3DFAC",
-    "bottleAccentHex": "#D5B56E",
-    "bottleMeaning": "Identidade visual da linha J'adore com foco em acordes de floral branco e cítrico.",
-    "summary": "Leitura solar e iluminada de J’adore centrada em laranja sanguínea, néroli de Vallauris e rosa damascena sobre madeiras macias.",
-    "occasions": [
-      "Dia",
-      "Trabalho",
-      "Primavera",
-      "Verão"
-    ],
-    "climateStats": {
-      "inverno": 44,
-      "primavera": 92,
-      "verao": 86,
-      "outono": 68,
-      "dia": 94,
-      "noite": 60
-    },
-    "accords": [
-      {
-        "name": "floral branco",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 86
-      },
-      {
-        "name": "fresco",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 64
-      },
-      {
-        "name": "amadeirado",
-        "pct": 58
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Laranja Sanguínea",
-        "Limão"
-      ],
-      "coracao": [
-        "Néroli de Vallauris",
-        "Rosa Damascena"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Almíscar Branco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dior J'adore Eau de Toilette (50ml, 100ml)",
-        "brand": "Dior",
-        "priceRange": "R$ 620 a R$ 790 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Dior J'adore Eau de Toilette comprar",
-        "note": "Variação oficial EDT (8 a 14%) dentro da linha J'adore de Dior."
-      },
-      "similares": [
-        {
-          "name": "Kaiak Clássico Feminino Desodorante Colônia",
-          "brand": "Natura",
-          "similarityLabel": "Proposta floral branco e cítrico semelhante (86%)",
-          "priceRange": "R$ 154 a R$ 184 (ref. BR)",
-          "searchQuery": "Natura Kaiak Classico Feminino Desodorante Colonia comprar",
-          "description": "Compartilha notas de Laranja Sanguínea, Rosa Damascena, Sândalo na proposta cítrico floral bergamota jasmim (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "kaiak-classico-fem"
-        },
-        {
-          "name": "N°5 L'Eau Eau de Toilette",
-          "brand": "Chanel",
-          "similarityLabel": "Proposta floral branco e cítrico semelhante (85%)",
-          "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
-          "searchQuery": "Chanel N°5 L'Eau Eau de Toilette comprar",
-          "description": "Compartilha notas de Laranja Sanguínea, Limão, Rosa Damascena na proposta floral aldeídico cristalino (EDT (8 a 14%)).",
-          "linkedPerfumeId": "chanel-n5-leau-edt"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Effie",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (87%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Effie comprar",
-          "description": "Compartilha notas de Laranja Sanguínea, Rosa Damascena, Almíscar Branco na proposta oriental floral chipre (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-effie"
-        },
-        {
-          "name": "Selline",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (87%)",
-          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
-          "searchQuery": "Azza Parfums Selline comprar",
-          "description": "Compartilha notas de Laranja Sanguínea, Rosa Damascena, Almíscar Branco na proposta oriental floral chipre (EDP (15 a 20%)).",
           "linkedPerfumeId": "azza-selline"
         }
       ]
@@ -5227,7 +5227,7 @@
           "linkedPerfumeId": "chanel-n5-leau-edt"
         },
         {
-          "name": "Kaiak Clássico Feminino Desodorante Colônia",
+          "name": "Kaiak Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade floral branco e cítrico (89%)",
           "priceRange": "R$ 154 a R$ 184 (ref. BR)",
@@ -5374,7 +5374,7 @@
           "linkedPerfumeId": "nuancielo-elena"
         },
         {
-          "name": "5th Avenue Eau de Parfum",
+          "name": "5th Avenue",
           "brand": "Elizabeth Arden",
           "similarityLabel": "Alternativa acessível (76% afim)",
           "priceRange": "R$ 180 a R$ 260 (ref. BR)",
@@ -5483,7 +5483,7 @@
           "linkedPerfumeId": "avon-far-away-infinity-intense"
         },
         {
-          "name": "Essencial Clássico Feminino Deo Parfum",
+          "name": "Essencial Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade floral branco e amadeirado (93%)",
           "priceRange": "R$ 239 a R$ 279 (ref. BR)",
@@ -5510,6 +5510,124 @@
           "searchQuery": "Azza Parfums Selline comprar",
           "description": "Compartilha notas de Laranja Sanguínea, Bergamota, Pimenta Rosa na proposta oriental floral chipre (EDP (15 a 20%)).",
           "linkedPerfumeId": "azza-selline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dior-j-adore-l-or-parfum",
+    "name": "J'adore L'Or",
+    "brand": "Dior",
+    "line": "J'adore",
+    "imageUrl": "/images/perfumes/dior-j-adore-l-or-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Dior",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Dior alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Dior centrada nos acordes doce e floral branco.",
+    "summary": "J'adore L'Or Parfum, de Dior, apresenta construção familia olfativa: voltada ao público feminino. Abre com Flor de Laranjeira, evolui com Jasmim Grandiflorum e firma base de Rosa Centifólia.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "doce",
+        "pct": 84
+      },
+      {
+        "name": "floral branco",
+        "pct": 81
+      },
+      {
+        "name": "frutado",
+        "pct": 78
+      },
+      {
+        "name": "coco",
+        "pct": 75
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Flor de Laranjeira"
+      ],
+      "coracao": [
+        "Jasmim Grandiflorum"
+      ],
+      "fundo": [
+        "Rosa Centifólia"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Dior J'adore L'Or Parfum (100ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 1.090 a R$ 1.400 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Dior J'adore L'Or Parfum comprar",
+        "note": "Versão oficial Parfum de Dior comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Inebriante For Her",
+          "brand": "Hinode",
+          "similarityLabel": "Proposta doce e floral branco semelhante (87%)",
+          "priceRange": "R$ 250 a R$ 310 (ref. BR)",
+          "searchQuery": "Hinode Inebriante For Her comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Jasmim Grandiflorum, Rosa Centifólia na proposta amadeirado floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "hinode-inebriante-for-her"
+        },
+        {
+          "name": "Niina Secrets Bloom",
+          "brand": "Eudora",
+          "similarityLabel": "Proposta doce e floral branco semelhante (79%)",
+          "priceRange": "R$ 119 a R$ 145 (ref. BR)",
+          "searchQuery": "Eudora Niina Secrets Bloom Deo Colonia comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Jasmim Grandiflorum, Rosa Centifólia na proposta floral frutado pera jasmim (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-niina-secrets-bloom"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Mayar",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 179 a R$ 239 (ref. BR)",
+          "searchQuery": "Lattafa Perfumes Mayar Eau de Parfum comprar",
+          "description": "Compartilha notas de Jasmim Grandiflorum, Rosa Centifólia na proposta floral frutado fresco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lattafa-mayar"
+        },
+        {
+          "name": "Alina",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Alina comprar",
+          "description": "Compartilha notas de Flor de Laranjeira, Jasmim Grandiflorum na proposta floral frutado mel (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-alina"
         }
       ]
     }
@@ -5729,7 +5847,7 @@
       },
       "similares": [
         {
-          "name": "Eudora Royal Eau de Parfum",
+          "name": "Eudora Royal",
           "brand": "Eudora",
           "similarityLabel": "Proposta floral branco e âmbar semelhante (78%)",
           "priceRange": "R$ 219 a R$ 269 (ref. BR)",
@@ -5765,124 +5883,6 @@
           "searchQuery": "Thera Cosmeticos Dhebora comprar",
           "description": "Compartilha notas de Flor de Laranjeira, Jasmim Grandiflorum na proposta oriental floral gourmand (EDP (15 a 20%)).",
           "linkedPerfumeId": "thera-dhebora"
-        }
-      ]
-    }
-  },
-  {
-    "id": "dior-j-adore-l-or-parfum",
-    "name": "J'adore L'Or Parfum",
-    "brand": "Dior",
-    "line": "J'adore",
-    "imageUrl": "/images/perfumes/dior-j-adore-l-or-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Dior",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Dior alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Dior centrada nos acordes doce e floral branco.",
-    "summary": "J'adore L'Or Parfum, de Dior, apresenta construção familia olfativa: voltada ao público feminino. Abre com Flor de Laranjeira, evolui com Jasmim Grandiflorum e firma base de Rosa Centifólia.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "doce",
-        "pct": 84
-      },
-      {
-        "name": "floral branco",
-        "pct": 81
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "coco",
-        "pct": 75
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Flor de Laranjeira"
-      ],
-      "coracao": [
-        "Jasmim Grandiflorum"
-      ],
-      "fundo": [
-        "Rosa Centifólia"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dior J'adore L'Or Parfum (100ml)",
-        "brand": "Dior",
-        "priceRange": "R$ 1.090 a R$ 1.400 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Dior J'adore L'Or Parfum comprar",
-        "note": "Versão oficial Parfum de Dior comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Inebriante For Her",
-          "brand": "Hinode",
-          "similarityLabel": "Proposta doce e floral branco semelhante (87%)",
-          "priceRange": "R$ 250 a R$ 310 (ref. BR)",
-          "searchQuery": "Hinode Inebriante For Her comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Jasmim Grandiflorum, Rosa Centifólia na proposta amadeirado floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "hinode-inebriante-for-her"
-        },
-        {
-          "name": "Niina Secrets Bloom Deo Colônia",
-          "brand": "Eudora",
-          "similarityLabel": "Proposta doce e floral branco semelhante (79%)",
-          "priceRange": "R$ 119 a R$ 145 (ref. BR)",
-          "searchQuery": "Eudora Niina Secrets Bloom Deo Colonia comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Jasmim Grandiflorum, Rosa Centifólia na proposta floral frutado pera jasmim (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "eudora-niina-secrets-bloom"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Mayar Eau de Parfum",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 179 a R$ 239 (ref. BR)",
-          "searchQuery": "Lattafa Perfumes Mayar Eau de Parfum comprar",
-          "description": "Compartilha notas de Jasmim Grandiflorum, Rosa Centifólia na proposta floral frutado fresco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lattafa-mayar"
-        },
-        {
-          "name": "Alina",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Alina comprar",
-          "description": "Compartilha notas de Flor de Laranjeira, Jasmim Grandiflorum na proposta floral frutado mel (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-alina"
         }
       ]
     }
@@ -5976,7 +5976,7 @@
       },
       "similares": [
         {
-          "name": "Essencial Clássico Feminino Deo Parfum",
+          "name": "Essencial Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade floral branco e atalcado (92%)",
           "priceRange": "R$ 239 a R$ 279 (ref. BR)",
@@ -6098,7 +6098,7 @@
       },
       "similares": [
         {
-          "name": "Kaiak Clássico Feminino Desodorante Colônia",
+          "name": "Kaiak Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade floral branco e fresco (89%)",
           "priceRange": "R$ 154 a R$ 184 (ref. BR)",
@@ -6107,7 +6107,7 @@
           "linkedPerfumeId": "kaiak-classico-fem"
         },
         {
-          "name": "VF Aqua Desodorante Colônia",
+          "name": "VF Aqua",
           "brand": "WePink",
           "similarityLabel": "Alta afinidade floral branco e fresco (97%)",
           "priceRange": "R$ 119 a R$ 189 (ref. BR)",
@@ -6482,7 +6482,7 @@
       },
       "similares": [
         {
-          "name": "5th Avenue Eau de Parfum",
+          "name": "5th Avenue",
           "brand": "Elizabeth Arden",
           "similarityLabel": "Proposta floral branco e frutado semelhante (85%)",
           "priceRange": "R$ 180 a R$ 260 (ref. BR)",
@@ -6533,7 +6533,7 @@
   },
   {
     "id": "dior-j-adore-voile-de",
-    "name": "J'Adore Voile de",
+    "name": "J'Adore Voile de Parfum",
     "brand": "Dior",
     "line": "J'Adore",
     "imageUrl": "/images/perfumes/dior-j-adore-voile-de.png",
@@ -6623,7 +6623,7 @@
           "linkedPerfumeId": "chanel-chanel-no-5-eau-de-cologne"
         },
         {
-          "name": "5th Avenue Eau de Parfum",
+          "name": "5th Avenue",
           "brand": "Elizabeth Arden",
           "similarityLabel": "Proposta floral branco e almiscarado semelhante (77%)",
           "priceRange": "R$ 180 a R$ 260 (ref. BR)",
@@ -6634,7 +6634,7 @@
       ],
       "inspirados": [
         {
-          "name": "Vitória-Régia Flor da Noite Desodorante Colônia",
+          "name": "Vitória-Régia Flor da Noite",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (76% afim)",
           "priceRange": "R$ 155 a R$ 190 (ref. BR)",
@@ -7033,7 +7033,7 @@
           "linkedPerfumeId": "par-fun-mad-coco"
         },
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -7161,7 +7161,7 @@
       ],
       "inspirados": [
         {
-          "name": "LVII - Inspiração Olfativa My Way | Giorgio Armani -",
+          "name": "LVII - Inspiração Olfativa My Way | Giorgio Armani",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -7274,7 +7274,7 @@
       },
       "similares": [
         {
-          "name": "Elysée Blanc Eau de Parfum",
+          "name": "Elysée Blanc",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e doce (91%)",
           "priceRange": "R$ 269 a R$ 319 (ref. BR)",
@@ -7449,6 +7449,140 @@
     }
   },
   {
+    "id": "dior-miss-dior-parfum",
+    "name": "Miss Dior",
+    "brand": "Dior",
+    "line": "Miss Dior",
+    "imageUrl": "/images/perfumes/dior-miss-dior-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "80ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Chipre Frutado Floral",
+    "perfumer": "Francis Kurkdjian",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 11h",
+    "projection": "Alta (2h)",
+    "bottleColorType": "Frasco icônico Miss Dior com laço couture prateado texturizado",
+    "bottleGlassStyle": "clear",
+    "bottleLiquidHex": "#F0BCC8",
+    "bottleAccentHex": "#C7CDD1",
+    "bottleMeaning": "Frasco original de Dior alinhado à assinatura chipre frutado floral.",
+    "summary": "Reinterpretação moderna criada por Francis Kurkdjian realçando jasmim estrelado frutado, morango silvestre, mandarina e madeiras ambaradas.",
+    "occasions": [
+      "Noite",
+      "Encontros",
+      "Outono",
+      "Primavera"
+    ],
+    "climateStats": {
+      "inverno": 70,
+      "primavera": 80,
+      "verao": 70,
+      "outono": 76,
+      "dia": 80,
+      "noite": 80
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 92
+      },
+      {
+        "name": "floral branco",
+        "pct": 90
+      },
+      {
+        "name": "amadeirado",
+        "pct": 82
+      },
+      {
+        "name": "âmbar",
+        "pct": 78
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Damasco",
+        "Pêssego"
+      ],
+      "coracao": [
+        "Morango Silvestre",
+        "Jasmim",
+        "Notas Florais"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Madeira de Âmbar",
+        "Musgo",
+        "Cedro"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Dior Miss Dior Parfum (80ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 790 a R$ 1050 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Dior Miss Dior Parfum comprar",
+        "note": "Versão oficial Parfum comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Miss Sunshine",
+          "brand": "LAB 8",
+          "similarityLabel": "Proposta frutado e floral branco semelhante (85%)",
+          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
+          "searchQuery": "LAB 8 Miss Sunshine comprar",
+          "description": "Compartilha notas de Mandarina, Morango Silvestre, Jasmim na proposta chipre frutado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "lab8-miss-sunshine"
+        },
+        {
+          "name": "Obsessed Gold",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade frutado e floral branco (91%)",
+          "priceRange": "R$ 129 a R$ 179 (ref. BR)",
+          "searchQuery": "WePink Obsessed Gold 100ml comprar",
+          "description": "Compartilha notas de Mandarina, Morango Silvestre, Jasmim na proposta floral oriental (Deo Colônia (10 a 14%)).",
+          "linkedPerfumeId": "wepink-obsessed-gold"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Scentasy Noir de Peche",
+          "brand": "Armaf",
+          "similarityLabel": "Contratipo de perfil próximo (78%)",
+          "priceRange": "R$ 130 a R$ 180 (ref. BR)",
+          "searchQuery": "Armaf Scentasy Noir de Peche comprar",
+          "description": "Compartilha notas de Pêssego, Madeira de Âmbar na proposta âmbar floral branco (EDP (15 a 20%)).",
+          "linkedPerfumeId": "armaf-scentasy-noir-de-peche"
+        },
+        {
+          "name": "Amber & Leather",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 179 a R$ 249 (ref. BR)",
+          "searchQuery": "Maison Alhambra Amber & Leather comprar",
+          "description": "Compartilha notas de Jasmim, Patchouli, Madeira de Âmbar na proposta couro floral âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-amber-leather"
+        },
+        {
+          "name": "Imari Naturelle",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (92% afim)",
+          "priceRange": "R$ 80 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Imari Naturelle comprar",
+          "description": "Compartilha notas de Pêssego, Morango Silvestre, Jasmim na proposta floral chypre (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-imari-naturelle"
+        }
+      ]
+    }
+  },
+  {
     "id": "miss-dior-absolutely-blooming",
     "name": "Miss Dior Absolutely Blooming",
     "brand": "Dior",
@@ -7544,7 +7678,7 @@
           "linkedPerfumeId": "burberry-her-edt"
         },
         {
-          "name": "Bright Crystal Absolu Eau de Parfum",
+          "name": "Bright Crystal Absolu",
           "brand": "Versace",
           "similarityLabel": "Proposta frutado e doce semelhante (84%)",
           "priceRange": "R$ 560 a R$ 730 (ref. BR)",
@@ -7669,7 +7803,7 @@
       },
       "similares": [
         {
-          "name": "Chance Eau Tendre EDP",
+          "name": "Chance Eau Tendre",
           "brand": "Chanel",
           "similarityLabel": "Aura floral rosada limpa e suave para o dia",
           "priceRange": "R$ 940 a R$ 1.240 (ref. BR)",
@@ -7689,7 +7823,7 @@
       ],
       "inspirados": [
         {
-          "name": "Elegance Eau de Parfum",
+          "name": "Elegance",
           "brand": "Sacratu",
           "similarityLabel": "Contratipo de perfil próximo (90%)",
           "priceRange": "R$ 125 a R$ 159 (ref. BR)",
@@ -7707,7 +7841,7 @@
           "linkedPerfumeId": "thera-antiokia"
         },
         {
-          "name": "Love Lily Eau de Parfum",
+          "name": "Love Lily",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 269 a R$ 319 (ref. BR)",
@@ -7939,7 +8073,7 @@
           "linkedPerfumeId": "ch-212-nyc-feminino"
         },
         {
-          "name": "Carioca Eau de Toilette",
+          "name": "Carioca",
           "brand": "Granado",
           "similarityLabel": "Alta afinidade floral branco e fresco (94%)",
           "priceRange": "R$ 260 a R$ 320 (ref. BR)",
@@ -7950,7 +8084,7 @@
       ],
       "inspirados": [
         {
-          "name": "Elegance Eau de Parfum",
+          "name": "Elegance",
           "brand": "Sacratu",
           "similarityLabel": "Contratipo de perfil próximo (77%)",
           "priceRange": "R$ 125 a R$ 159 (ref. BR)",
@@ -7966,140 +8100,6 @@
           "searchQuery": "Azza Parfums Miss Vallerie comprar",
           "description": "Compartilha notas de Bergamota, Almíscar Branco na proposta floral frutado almiscarado (EDP (15 a 20%)).",
           "linkedPerfumeId": "azza-miss-vallerie"
-        }
-      ]
-    }
-  },
-  {
-    "id": "dior-miss-dior-parfum",
-    "name": "Miss Dior Parfum",
-    "brand": "Dior",
-    "line": "Miss Dior",
-    "imageUrl": "/images/perfumes/dior-miss-dior-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "80ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Chipre Frutado Floral",
-    "perfumer": "Francis Kurkdjian",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 11h",
-    "projection": "Alta (2h)",
-    "bottleColorType": "Frasco icônico Miss Dior com laço couture prateado texturizado",
-    "bottleGlassStyle": "clear",
-    "bottleLiquidHex": "#F0BCC8",
-    "bottleAccentHex": "#C7CDD1",
-    "bottleMeaning": "Frasco original de Dior alinhado à assinatura chipre frutado floral.",
-    "summary": "Reinterpretação moderna criada por Francis Kurkdjian realçando jasmim estrelado frutado, morango silvestre, mandarina e madeiras ambaradas.",
-    "occasions": [
-      "Noite",
-      "Encontros",
-      "Outono",
-      "Primavera"
-    ],
-    "climateStats": {
-      "inverno": 70,
-      "primavera": 80,
-      "verao": 70,
-      "outono": 76,
-      "dia": 80,
-      "noite": 80
-    },
-    "accords": [
-      {
-        "name": "frutado",
-        "pct": 92
-      },
-      {
-        "name": "floral branco",
-        "pct": 90
-      },
-      {
-        "name": "amadeirado",
-        "pct": 82
-      },
-      {
-        "name": "âmbar",
-        "pct": 78
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina",
-        "Damasco",
-        "Pêssego"
-      ],
-      "coracao": [
-        "Morango Silvestre",
-        "Jasmim",
-        "Notas Florais"
-      ],
-      "fundo": [
-        "Patchouli",
-        "Madeira de Âmbar",
-        "Musgo",
-        "Cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dior Miss Dior Parfum (80ml)",
-        "brand": "Dior",
-        "priceRange": "R$ 790 a R$ 1050 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
-        "searchQuery": "Dior Miss Dior Parfum comprar",
-        "note": "Versão oficial Parfum comercializada regularmente no mercado brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Miss Sunshine",
-          "brand": "LAB 8",
-          "similarityLabel": "Proposta frutado e floral branco semelhante (85%)",
-          "priceRange": "R$ 138 a R$ 165 (ref. BR)",
-          "searchQuery": "LAB 8 Miss Sunshine comprar",
-          "description": "Compartilha notas de Mandarina, Morango Silvestre, Jasmim na proposta chipre frutado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "lab8-miss-sunshine"
-        },
-        {
-          "name": "Obsessed Gold",
-          "brand": "WePink",
-          "similarityLabel": "Alta afinidade frutado e floral branco (91%)",
-          "priceRange": "R$ 129 a R$ 179 (ref. BR)",
-          "searchQuery": "WePink Obsessed Gold 100ml comprar",
-          "description": "Compartilha notas de Mandarina, Morango Silvestre, Jasmim na proposta floral oriental (Deo Colônia (10 a 14%)).",
-          "linkedPerfumeId": "wepink-obsessed-gold"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Scentasy Noir de Peche",
-          "brand": "Armaf",
-          "similarityLabel": "Contratipo de perfil próximo (78%)",
-          "priceRange": "R$ 130 a R$ 180 (ref. BR)",
-          "searchQuery": "Armaf Scentasy Noir de Peche comprar",
-          "description": "Compartilha notas de Pêssego, Madeira de Âmbar na proposta âmbar floral branco (EDP (15 a 20%)).",
-          "linkedPerfumeId": "armaf-scentasy-noir-de-peche"
-        },
-        {
-          "name": "Amber & Leather",
-          "brand": "Maison Alhambra",
-          "similarityLabel": "Contratipo de perfil próximo (75%)",
-          "priceRange": "R$ 179 a R$ 249 (ref. BR)",
-          "searchQuery": "Maison Alhambra Amber & Leather comprar",
-          "description": "Compartilha notas de Jasmim, Patchouli, Madeira de Âmbar na proposta couro floral âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-alhambra-amber-leather"
-        },
-        {
-          "name": "Imari Naturelle",
-          "brand": "Avon",
-          "similarityLabel": "Alternativa acessível (92% afim)",
-          "priceRange": "R$ 80 a R$ 145 (ref. BR)",
-          "searchQuery": "Avon Imari Naturelle comprar",
-          "description": "Compartilha notas de Pêssego, Morango Silvestre, Jasmim na proposta floral chypre (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "avon-imari-naturelle"
         }
       ]
     }
@@ -8204,7 +8204,7 @@
           "linkedPerfumeId": "vf-virginia-fonseca"
         },
         {
-          "name": "Yara Moi (Branco) Eau de Parfum",
+          "name": "Yara Moi (Branco)",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
           "priceRange": "R$ 210 a R$ 280 (ref. BR)",
@@ -8507,7 +8507,7 @@
   },
   {
     "id": "dior-hypnotic-poison-edt",
-    "name": "Hypnotic Poison Eau de Toilette",
+    "name": "Hypnotic Poison",
     "brand": "Dior",
     "line": "Poison",
     "imageUrl": "/images/perfumes/dior-hypnotic-poison-edt.png",
@@ -8906,7 +8906,7 @@
   },
   {
     "id": "dior-pure-poison-edp",
-    "name": "Pure Poison Eau de Parfum",
+    "name": "Pure Poison",
     "brand": "Dior",
     "line": "Poison",
     "imageUrl": "/images/perfumes/dior-pure-poison-edp.png",
@@ -9269,7 +9269,7 @@
           "linkedPerfumeId": "roja-dove-aoud"
         },
         {
-          "name": "Spicy  Aoud",
+          "name": "Spicy Aoud",
           "brand": "Montale",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
           "priceRange": "R$ 580 a R$ 640 (ref. BR)",
@@ -9451,7 +9451,7 @@
   },
   {
     "id": "sauvage-edp",
-    "name": "Sauvage Eau de Parfum",
+    "name": "Sauvage",
     "brand": "Dior",
     "line": "Sauvage",
     "imageUrl": "/images/perfumes/sauvage-edp.png",
@@ -9590,7 +9590,7 @@
   },
   {
     "id": "sauvage-edt",
-    "name": "Sauvage Eau de Toilette",
+    "name": "Sauvage",
     "brand": "Dior",
     "line": "Sauvage",
     "imageUrl": "/images/perfumes/sauvage-edt.png",
@@ -9734,275 +9734,8 @@
     }
   },
   {
-    "id": "dior-sauvage-eau-forte",
-    "name": "Sauvage Eau Forte",
-    "brand": "Dior",
-    "line": "Sauvage",
-    "imageUrl": "/images/perfumes/dior-sauvage-eau-forte.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "60ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Fougère Aquático Especiado",
-    "perfumer": "Francis Kurkdjian",
-    "year": 2024,
-    "concentration": "Eau Forte (Sem Álcool)",
-    "concentrationShort": "Eau Forte Sem Álcool",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada fresca (1h45)",
-    "bottleColorType": "Frasco Sauvage (Fougère Aquático Especiado)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#D8DDE2",
-    "bottleAccentHex": "#232B35",
-    "bottleMeaning": "Identidade visual da linha Sauvage com foco em acordes de aromático e especiado.",
-    "summary": "Versão sem álcool à base de água criada por Francis Kurkdjian: especiarias frias e lavanda branqueada sobre madeiras almiscaradas com acabamento leitoso na pele.",
-    "occasions": [
-      "Dia",
-      "Trabalho",
-      "Verão",
-      "Primavera"
-    ],
-    "climateStats": {
-      "inverno": 56,
-      "primavera": 88,
-      "verao": 86,
-      "outono": 74,
-      "dia": 92,
-      "noite": 66
-    },
-    "accords": [
-      {
-        "name": "aromático",
-        "pct": 88
-      },
-      {
-        "name": "especiado",
-        "pct": 84
-      },
-      {
-        "name": "lavanda",
-        "pct": 82
-      },
-      {
-        "name": "aquático",
-        "pct": 76
-      },
-      {
-        "name": "amadeirado",
-        "pct": 74
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Especiarias Frias",
-        "Elemi"
-      ],
-      "coracao": [
-        "Lavanda Branqueada"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Notas Amadeiradas"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dior Sauvage Eau Forte (60ml, 100ml)",
-        "brand": "Dior",
-        "priceRange": "R$ 740 a R$ 890 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Dior Sauvage Eau Forte comprar",
-        "note": "Variação oficial Eau Forte Sem Álcool dentro da linha Sauvage de Dior."
-      },
-      "similares": [
-        {
-          "name": "Sauvage Eau de Toilette",
-          "brand": "Dior",
-          "similarityLabel": "Mesmo DNA fougère especiado em fórmula tradicional alcoólica",
-          "priceRange": "R$ 680 a R$ 820 (ref. BR)",
-          "searchQuery": "Dior Sauvage EDT comprar",
-          "description": "Entrega saída cítrica de bergamota com projeção mais expansiva.",
-          "linkedPerfumeId": "sauvage-edt"
-        },
-        {
-          "name": "Eudora H Desodorante Colônia",
-          "brand": "Eudora",
-          "similarityLabel": "Alta afinidade aromático e especiado (91%)",
-          "priceRange": "R$ 134 a R$ 159 (ref. BR)",
-          "searchQuery": "Eudora Eudora H Desodorante Colonia comprar",
-          "description": "Compartilha notas de Lavanda Branqueada na proposta fougère especiado gengibre cardamomo (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "eudora-h-colonia"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Helix Man",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Helix Man comprar",
-          "description": "Compartilha notas de Lavanda Branqueada na proposta aromático especiado intenso (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-helix-man"
-        },
-        {
-          "name": "Shekinah",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Shekinah comprar",
-          "description": "Compartilha notas de Lavanda Branqueada, Almíscar na proposta amadeirado especiado oud (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-shekinah"
-        }
-      ]
-    }
-  },
-  {
-    "id": "sauvage-elixir",
-    "name": "Sauvage Elixir",
-    "brand": "Dior",
-    "line": "Sauvage",
-    "imageUrl": "/images/perfumes/sauvage-elixir.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "60ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Aromático Especiado Licoroso",
-    "perfumer": "François Demachy",
-    "year": 2021,
-    "concentration": "Elixir / Extrait",
-    "concentrationShort": "Elixir (25%+)",
-    "longevityHours": "12h a 16h",
-    "projection": "Alta e expansiva (3h a 4h)",
-    "bottleColorType": "Vidro Azul Noturno Lacado",
-    "bottleGlassStyle": "opaque",
-    "bottleLiquidHex": "#18212D",
-    "bottleAccentHex": "#B89B72",
-    "bottleMeaning": "O vidro compacto e totalmente lacado bloqueia a luz ultravioleta para preservar a carga elevada de especiarias quentes, lavanda e madeiras resinosas.",
-    "summary": "Concentração licorosa de especiarias quentes (canela, noz-moscada e cardamomo), lavanda de Nyons densa e base profunda de alcaçuz, sândalo e vetiver.",
-    "occasions": [
-      "Inverno",
-      "Outono",
-      "Noite",
-      "Eventos"
-    ],
-    "climateStats": {
-      "inverno": 96,
-      "primavera": 36,
-      "verao": 12,
-      "outono": 88,
-      "dia": 24,
-      "noite": 96
-    },
-    "accords": [
-      {
-        "name": "especiado",
-        "pct": 96
-      },
-      {
-        "name": "amadeirado",
-        "pct": 90
-      },
-      {
-        "name": "lavanda",
-        "pct": 84
-      },
-      {
-        "name": "aromático",
-        "pct": 82
-      },
-      {
-        "name": "âmbar",
-        "pct": 76
-      },
-      {
-        "name": "doce",
-        "pct": 56
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Canela",
-        "Noz-moscada",
-        "Cardamomo",
-        "Toranja"
-      ],
-      "coracao": [
-        "Lavanda de Nyons"
-      ],
-      "fundo": [
-        "Alcaçuz",
-        "Sândalo",
-        "Âmbar",
-        "Patchouli",
-        "Vetiver do Haiti"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Sauvage Elixir (60ml / 100ml)",
-        "brand": "Dior",
-        "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
-        "stores": "Dior Oficial, Sephora, Época Cosméticos",
-        "searchQuery": "Dior Sauvage Elixir 60ml comprar",
-        "note": "Duas borrifadas costumam bastar para um turno inteiro devido à alta carga de essência."
-      },
-      "similares": [
-        {
-          "name": "Asad",
-          "brand": "Lattafa Perfumes",
-          "similarityLabel": "Similar árabe consagrado",
-          "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
-          "searchQuery": "Lattafa Asad 100ml comprar",
-          "description": "Interpretação árabe mais abaunilhada e adocicada sobre o mesmo eixo especiado e ambarado noturno.",
-          "linkedPerfumeId": "lattafa-asad"
-        },
-        {
-          "name": "Sauvage Eau de Parfum",
-          "brand": "Dior",
-          "similarityLabel": "Proposta especiado e lavanda semelhante (70%)",
-          "priceRange": "R$ 740 a R$ 890 (ref. BR)",
-          "searchQuery": "Dior Sauvage EDP 100ml comprar",
-          "description": "Compartilha notas de Noz-moscada, Lavanda de Nyons na proposta âmbar fougère (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sauvage-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Elixir (Linha Inspirada)",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Inspirado nacional",
-          "priceRange": "R$ 159 a R$ 189 (100ml)",
-          "searchQuery": "In The Box inspirado Sauvage Elixir",
-          "description": "Opção nacional em concentração Eau de Parfum voltada ao perfil especiado de canela, cardamomo e lavanda densa."
-        },
-        {
-          "name": "Elixir",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo direto (87% afim)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Par Fun Elixir comprar",
-          "description": "Compartilha notas de Canela, Noz-moscada, Cardamomo na proposta aromático especiado intenso (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-elixir"
-        },
-        {
-          "name": "Empire Intense",
-          "brand": "Hinode",
-          "similarityLabel": "Alternativa acessível (96% afim)",
-          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
-          "searchQuery": "Hinode Empire Intense 100ml comprar",
-          "description": "Compartilha notas de Cardamomo, Lavanda de Nyons, Âmbar na proposta amadeirado aromático especiado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "hinode-empire-intense"
-        }
-      ]
-    }
-  },
-  {
     "id": "sauvage-parfum",
-    "name": "Sauvage Parfum",
+    "name": "Sauvage",
     "brand": "Dior",
     "line": "Sauvage",
     "imageUrl": "/images/perfumes/sauvage-parfum.png",
@@ -10136,6 +9869,273 @@
     }
   },
   {
+    "id": "dior-sauvage-eau-forte",
+    "name": "Sauvage Eau Forte",
+    "brand": "Dior",
+    "line": "Sauvage",
+    "imageUrl": "/images/perfumes/dior-sauvage-eau-forte.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDT",
+    "volumeOptions": "60ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Fougère Aquático Especiado",
+    "perfumer": "Francis Kurkdjian",
+    "year": 2024,
+    "concentration": "Eau Forte (Sem Álcool)",
+    "concentrationShort": "Eau Forte Sem Álcool",
+    "longevityHours": "6h a 8h",
+    "projection": "Moderada fresca (1h45)",
+    "bottleColorType": "Frasco Sauvage (Fougère Aquático Especiado)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#D8DDE2",
+    "bottleAccentHex": "#232B35",
+    "bottleMeaning": "Identidade visual da linha Sauvage com foco em acordes de aromático e especiado.",
+    "summary": "Versão sem álcool à base de água criada por Francis Kurkdjian: especiarias frias e lavanda branqueada sobre madeiras almiscaradas com acabamento leitoso na pele.",
+    "occasions": [
+      "Dia",
+      "Trabalho",
+      "Verão",
+      "Primavera"
+    ],
+    "climateStats": {
+      "inverno": 56,
+      "primavera": 88,
+      "verao": 86,
+      "outono": 74,
+      "dia": 92,
+      "noite": 66
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 88
+      },
+      {
+        "name": "especiado",
+        "pct": 84
+      },
+      {
+        "name": "lavanda",
+        "pct": 82
+      },
+      {
+        "name": "aquático",
+        "pct": 76
+      },
+      {
+        "name": "amadeirado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Especiarias Frias",
+        "Elemi"
+      ],
+      "coracao": [
+        "Lavanda Branqueada"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Notas Amadeiradas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Dior Sauvage Eau Forte (60ml, 100ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 740 a R$ 890 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Dior Sauvage Eau Forte comprar",
+        "note": "Variação oficial Eau Forte Sem Álcool dentro da linha Sauvage de Dior."
+      },
+      "similares": [
+        {
+          "name": "Sauvage",
+          "brand": "Dior",
+          "similarityLabel": "Mesmo DNA fougère especiado em fórmula tradicional alcoólica",
+          "priceRange": "R$ 680 a R$ 820 (ref. BR)",
+          "searchQuery": "Dior Sauvage EDT comprar",
+          "description": "Entrega saída cítrica de bergamota com projeção mais expansiva.",
+          "linkedPerfumeId": "sauvage-edt"
+        },
+        {
+          "name": "Eudora H",
+          "brand": "Eudora",
+          "similarityLabel": "Alta afinidade aromático e especiado (91%)",
+          "priceRange": "R$ 134 a R$ 159 (ref. BR)",
+          "searchQuery": "Eudora Eudora H Desodorante Colonia comprar",
+          "description": "Compartilha notas de Lavanda Branqueada na proposta fougère especiado gengibre cardamomo (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-h-colonia"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Helix Man",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Helix Man comprar",
+          "description": "Compartilha notas de Lavanda Branqueada na proposta aromático especiado intenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-helix-man"
+        },
+        {
+          "name": "Shekinah",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "Nuancielo Shekinah comprar",
+          "description": "Compartilha notas de Lavanda Branqueada, Almíscar na proposta amadeirado especiado oud (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-shekinah"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sauvage-elixir",
+    "name": "Sauvage Elixir",
+    "brand": "Dior",
+    "line": "Sauvage",
+    "imageUrl": "/images/perfumes/sauvage-elixir.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "60ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Aromático Especiado Licoroso",
+    "perfumer": "François Demachy",
+    "year": 2021,
+    "concentration": "Elixir / Extrait",
+    "concentrationShort": "Elixir (25%+)",
+    "longevityHours": "12h a 16h",
+    "projection": "Alta e expansiva (3h a 4h)",
+    "bottleColorType": "Vidro Azul Noturno Lacado",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#18212D",
+    "bottleAccentHex": "#B89B72",
+    "bottleMeaning": "O vidro compacto e totalmente lacado bloqueia a luz ultravioleta para preservar a carga elevada de especiarias quentes, lavanda e madeiras resinosas.",
+    "summary": "Concentração licorosa de especiarias quentes (canela, noz-moscada e cardamomo), lavanda de Nyons densa e base profunda de alcaçuz, sândalo e vetiver.",
+    "occasions": [
+      "Inverno",
+      "Outono",
+      "Noite",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 96,
+      "primavera": 36,
+      "verao": 12,
+      "outono": 88,
+      "dia": 24,
+      "noite": 96
+    },
+    "accords": [
+      {
+        "name": "especiado",
+        "pct": 96
+      },
+      {
+        "name": "amadeirado",
+        "pct": 90
+      },
+      {
+        "name": "lavanda",
+        "pct": 84
+      },
+      {
+        "name": "aromático",
+        "pct": 82
+      },
+      {
+        "name": "âmbar",
+        "pct": 76
+      },
+      {
+        "name": "doce",
+        "pct": 56
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Canela",
+        "Noz-moscada",
+        "Cardamomo",
+        "Toranja"
+      ],
+      "coracao": [
+        "Lavanda de Nyons"
+      ],
+      "fundo": [
+        "Alcaçuz",
+        "Sândalo",
+        "Âmbar",
+        "Patchouli",
+        "Vetiver do Haiti"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Sauvage Elixir (60ml / 100ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
+        "stores": "Dior Oficial, Sephora, Época Cosméticos",
+        "searchQuery": "Dior Sauvage Elixir 60ml comprar",
+        "note": "Duas borrifadas costumam bastar para um turno inteiro devido à alta carga de essência."
+      },
+      "similares": [
+        {
+          "name": "Asad",
+          "brand": "Lattafa Perfumes",
+          "similarityLabel": "Similar árabe consagrado",
+          "priceRange": "R$ 1.150 a R$ 1.520 (ref. BR)",
+          "searchQuery": "Lattafa Asad 100ml comprar",
+          "description": "Interpretação árabe mais abaunilhada e adocicada sobre o mesmo eixo especiado e ambarado noturno.",
+          "linkedPerfumeId": "lattafa-asad"
+        },
+        {
+          "name": "Sauvage",
+          "brand": "Dior",
+          "similarityLabel": "Proposta especiado e lavanda semelhante (70%)",
+          "priceRange": "R$ 740 a R$ 890 (ref. BR)",
+          "searchQuery": "Dior Sauvage EDP 100ml comprar",
+          "description": "Compartilha notas de Noz-moscada, Lavanda de Nyons na proposta âmbar fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sauvage-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Elixir (Linha Inspirada)",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Inspirado nacional",
+          "priceRange": "R$ 159 a R$ 189 (100ml)",
+          "searchQuery": "In The Box inspirado Sauvage Elixir",
+          "description": "Opção nacional em concentração Eau de Parfum voltada ao perfil especiado de canela, cardamomo e lavanda densa."
+        },
+        {
+          "name": "Elixir",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo direto (87% afim)",
+          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
+          "searchQuery": "Par Fun Elixir comprar",
+          "description": "Compartilha notas de Canela, Noz-moscada, Cardamomo na proposta aromático especiado intenso (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-elixir"
+        },
+        {
+          "name": "Empire Intense",
+          "brand": "Hinode",
+          "similarityLabel": "Alternativa acessível (96% afim)",
+          "priceRange": "R$ 159 a R$ 195 (ref. BR)",
+          "searchQuery": "Hinode Empire Intense 100ml comprar",
+          "description": "Compartilha notas de Cardamomo, Lavanda de Nyons, Âmbar na proposta amadeirado aromático especiado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "hinode-empire-intense"
+        }
+      ]
+    }
+  },
+  {
     "id": "dior-sauvage-very-cool-spray",
     "name": "Sauvage Very Cool Spray",
     "brand": "Dior",
@@ -10225,7 +10225,7 @@
       },
       "similares": [
         {
-          "name": "Sauvage Eau de Toilette",
+          "name": "Sauvage",
           "brand": "Dior",
           "similarityLabel": "Original mais concentrado e ambarado",
           "priceRange": "R$ 680 a R$ 820 (ref. BR)",
@@ -10234,7 +10234,7 @@
           "linkedPerfumeId": "sauvage-edt"
         },
         {
-          "name": "Eternity for Men Eau de Toilette",
+          "name": "Eternity for Men",
           "brand": "Calvin Klein",
           "similarityLabel": "Alta afinidade cítrico e aromático (97%)",
           "priceRange": "R$ 360 a R$ 490 (ref. BR)",
@@ -10393,13 +10393,142 @@
           "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
         },
         {
-          "name": "Claudia Leitte Desodorante Colônia",
+          "name": "Claudia Leitte",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 110 a R$ 149 (ref. BR)",
           "searchQuery": "Jequiti Claudia Leitte 90ml comprar",
           "description": "Compartilha notas de Lírio-do-Vale, Rosa, Damasco na proposta chipre sensual frutado (Deo Colônia (8 a 12%)).",
           "linkedPerfumeId": "claudia-leitte-jequiti"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dior-solido-miss-parfum",
+    "name": "Sólido Miss",
+    "brand": "Dior",
+    "line": "Sólido",
+    "imageUrl": "/images/perfumes/dior-solido-miss-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Dior",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Dior alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Dior centrada nos acordes amadeirado e âmbar.",
+    "summary": "Sólido Miss Parfum, de Dior, apresenta construção familia olfativa: voltada ao público feminino. Abre com Mandarina e Damasco, evolui com Morango Silvestre e Jasmim e firma base de Patchouli e Madeira de Âmbar.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "floral branco",
+        "pct": 75
+      },
+      {
+        "name": "frutado",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Mandarina",
+        "Damasco",
+        "Pêssego"
+      ],
+      "coracao": [
+        "Morango Silvestre",
+        "Jasmim"
+      ],
+      "fundo": [
+        "Patchouli",
+        "Madeira de Âmbar",
+        "Âmbar",
+        "Musgo",
+        "Cedro Atlas"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Dior Sólido Miss Parfum (100ml)",
+        "brand": "Dior",
+        "priceRange": "R$ 290 a R$ 370 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Dior Sólido Miss Parfum comprar",
+        "note": "Versão oficial Parfum de Dior comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Miss Dior",
+          "brand": "Dior",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (88%)",
+          "priceRange": "R$ 790 a R$ 1050 (ref. BR)",
+          "searchQuery": "Dior Miss Dior Parfum comprar",
+          "description": "Compartilha notas de Mandarina, Damasco, Pêssego na proposta chipre frutado floral (Parfum (20 a 30%)).",
+          "linkedPerfumeId": "dior-miss-dior-parfum"
+        },
+        {
+          "name": "VF",
+          "brand": "WePink",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
+          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
+          "searchQuery": "WePink VF comprar",
+          "description": "Compartilha notas de Jasmim, Patchouli, Madeira de Âmbar na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
+          "linkedPerfumeId": "wepink-vf"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Forever's",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
+          "searchQuery": "Ohana Kameala Forever's comprar",
+          "description": "Compartilha notas de Mandarina, Pêssego, Morango Silvestre na proposta amadeirado âmbar (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-forever-s"
+        },
+        {
+          "name": "Surreal Sky",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (97% afim)",
+          "priceRange": "R$ 59 a R$ 85 (ref. BR)",
+          "searchQuery": "Avon Surreal Sky 75ml comprar",
+          "description": "Compartilha notas de Mandarina, Morango Silvestre, Jasmim na proposta floral cítrico amadeirado (Deo Colônia (6 a 10%)).",
+          "linkedPerfumeId": "avon-surreal-sky"
         }
       ]
     }
@@ -10525,135 +10654,6 @@
           "searchQuery": "Avon Far Away Aloha comprar",
           "description": "Compartilha notas de Mandarina Sicilian, Almíscar Branco na proposta floral frutado (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "avon-far-away-aloha"
-        }
-      ]
-    }
-  },
-  {
-    "id": "dior-solido-miss-parfum",
-    "name": "Sólido Miss Parfum",
-    "brand": "Dior",
-    "line": "Sólido",
-    "imageUrl": "/images/perfumes/dior-solido-miss-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Dior",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Dior alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Dior centrada nos acordes amadeirado e âmbar.",
-    "summary": "Sólido Miss Parfum, de Dior, apresenta construção familia olfativa: voltada ao público feminino. Abre com Mandarina e Damasco, evolui com Morango Silvestre e Jasmim e firma base de Patchouli e Madeira de Âmbar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina",
-        "Damasco",
-        "Pêssego"
-      ],
-      "coracao": [
-        "Morango Silvestre",
-        "Jasmim"
-      ],
-      "fundo": [
-        "Patchouli",
-        "Madeira de Âmbar",
-        "Âmbar",
-        "Musgo",
-        "Cedro Atlas"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Dior Sólido Miss Parfum (100ml)",
-        "brand": "Dior",
-        "priceRange": "R$ 290 a R$ 370 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Dior Sólido Miss Parfum comprar",
-        "note": "Versão oficial Parfum de Dior comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Miss Dior Parfum",
-          "brand": "Dior",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (88%)",
-          "priceRange": "R$ 790 a R$ 1050 (ref. BR)",
-          "searchQuery": "Dior Miss Dior Parfum comprar",
-          "description": "Compartilha notas de Mandarina, Damasco, Pêssego na proposta chipre frutado floral (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "dior-miss-dior-parfum"
-        },
-        {
-          "name": "VF",
-          "brand": "WePink",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
-          "priceRange": "R$ 31 a R$ 56 (ref. BR)",
-          "searchQuery": "WePink VF comprar",
-          "description": "Compartilha notas de Jasmim, Patchouli, Madeira de Âmbar na proposta amadeirado âmbar (Body Splash (3 a 5%)).",
-          "linkedPerfumeId": "wepink-vf"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Forever's",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Ohana Kameala Forever's comprar",
-          "description": "Compartilha notas de Mandarina, Pêssego, Morango Silvestre na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-forever-s"
-        },
-        {
-          "name": "Surreal Sky",
-          "brand": "Avon",
-          "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 59 a R$ 85 (ref. BR)",
-          "searchQuery": "Avon Surreal Sky 75ml comprar",
-          "description": "Compartilha notas de Mandarina, Morango Silvestre, Jasmim na proposta floral cítrico amadeirado (Deo Colônia (6 a 10%)).",
-          "linkedPerfumeId": "avon-surreal-sky"
         }
       ]
     }
@@ -10881,7 +10881,7 @@
       },
       "similares": [
         {
-          "name": "Altum Magnis - Coleção Match Of Senses - Parfum",
+          "name": "Altum Magnis - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",

@@ -677,147 +677,6 @@
     }
   },
   {
-    "id": "john-varvatos-artisan-de",
-    "name": "Artisan De",
-    "brand": "John Varvatos",
-    "line": "Artisan",
-    "imageUrl": "/images/perfumes/john-varvatos-artisan-de.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe John Varvatos",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial John Varvatos alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação John Varvatos centrada nos acordes amadeirado e âmbar.",
-    "summary": "Artisan De, de John Varvatos, apresenta construção amadeirado âmbar voltada ao público masculino. Abre com são: Clementina e Tangerina, evolui com são: Flor de Laranjeira e Gengibre e firma base de são: Almíscar e Notas Amadeiradas.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "são: Clementina",
-        "Tangerina",
-        "Manjerona",
-        "Tomilho",
-        "As"
-      ],
-      "coracao": [
-        "são: Flor de Laranjeira",
-        "Gengibre",
-        "Lavanda",
-        "Jasmim",
-        "As"
-      ],
-      "fundo": [
-        "são: Almíscar",
-        "Notas Amadeiradas",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "John Varvatos Artisan De (100ml)",
-        "brand": "John Varvatos",
-        "priceRange": "R$ 480 a R$ 620 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "John Varvatos Artisan De comprar",
-        "note": "Versão oficial EDT de John Varvatos comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "California",
-          "brand": "Dana",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
-          "searchQuery": "Dana California comprar",
-          "description": "Compartilha notas de Tangerina, Lavanda, são: Almíscar na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "dana-california"
-        },
-        {
-          "name": "Masculina GB Men Fresh",
-          "brand": "Giovanna Baby",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
-          "priceRange": "R$ 126 a R$ 161 (ref. BR)",
-          "searchQuery": "Giovanna Baby Masculina GB Men Fresh comprar",
-          "description": "Compartilha notas de Jasmim, são: Almíscar, Âmbar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "giovanna-baby-masculina-gb-men-fresh"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CXLVII - Inspiração Olfativa Vibrato / Sospiro - comprar",
-          "description": "Compartilha notas de Jasmim, são: Almíscar, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxlvii-inspiracao-olfativa-vibrato-sospiro"
-        },
-        {
-          "name": "Erol",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 144 a R$ 187 (ref. BR)",
-          "searchQuery": "Par Fun Erol comprar",
-          "description": "Compartilha notas de Gengibre, Jasmim, são: Almíscar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-erol"
-        },
-        {
-          "name": "Eau de Toilette Mogno Salt Breeze",
-          "brand": "Mahogany",
-          "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 206 a R$ 263 (ref. BR)",
-          "searchQuery": "Mahogany Eau de Toilette Mogno Salt Breeze comprar",
-          "description": "Compartilha notas de Tangerina, Jasmim, são: Almíscar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "mahogany-eau-de-toilette-mogno-salt-breeze"
-        }
-      ]
-    }
-  },
-  {
     "id": "john-varvatos-artisan-pure",
     "name": "Artisan Pure",
     "brand": "John Varvatos",
@@ -1030,7 +889,7 @@
           "linkedPerfumeId": "afnan-9pm-elixir"
         },
         {
-          "name": "Eau Duelle Eau de Parfum",
+          "name": "Eau Duelle",
           "brand": "Diptyque",
           "similarityLabel": "Proposta especiado e baunilha semelhante (81%)",
           "priceRange": "R$ 1.250 a R$ 1.690 (ref. BR)",
@@ -1450,7 +1309,7 @@
           "linkedPerfumeId": "valentino-viegas-opera-hell"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -1548,7 +1407,7 @@
           "linkedPerfumeId": "byredo-oud-immortel"
         },
         {
-          "name": "Black Afgano Extrait de Parfum",
+          "name": "Black Afgano",
           "brand": "Nasomatto",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (89%)",
           "priceRange": "R$ 1.350 a R$ 1.750 (ref. BR)",
@@ -1568,7 +1427,7 @@
           "linkedPerfumeId": "thera-niro"
         },
         {
-          "name": "Royalmadeira Absoluto Desodorante Colônia",
+          "name": "Royalmadeira Absoluto",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 109 a R$ 139 (ref. BR)",
@@ -1668,7 +1527,7 @@
           "linkedPerfumeId": "penhaligon-s-blazing-mister-sam"
         },
         {
-          "name": "The Most Wanted Parfum",
+          "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (87%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -1697,7 +1556,7 @@
           "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
         },
         {
-          "name": "Egeo Spicy Vibe Desodorante Colônia",
+          "name": "Egeo Spicy Vibe",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 134 a R$ 159 (ref. BR)",
@@ -1814,7 +1673,7 @@
           "linkedPerfumeId": "maison-margiela-at-the-barber-s"
         },
         {
-          "name": "Ancestral Parfum",
+          "name": "Ancestral",
           "brand": "Phebo",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
           "priceRange": "R$ 310 a R$ 400 (ref. BR)",
@@ -1965,7 +1824,7 @@
           "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",

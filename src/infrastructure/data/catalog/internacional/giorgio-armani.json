@@ -676,7 +676,7 @@
   },
   {
     "id": "giorgio-armani-acqua-di-gio-profondo-parfum",
-    "name": "Acqua Di Giò Profondo - Parfum",
+    "name": "Acqua Di Giò Profondo",
     "brand": "Giorgio Armani",
     "line": "Acqua",
     "imageUrl": "/images/perfumes/giorgio-armani-acqua-di-gio-profondo-parfum.png",
@@ -925,7 +925,7 @@
           "linkedPerfumeId": "ohana-kameala-blu-fresh"
         },
         {
-          "name": "Umbro EDGE Deo Colônia",
+          "name": "Umbro EDGE",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -1444,7 +1444,7 @@
           "linkedPerfumeId": "johan-b-moment"
         },
         {
-          "name": "Love Story Eau de Parfum",
+          "name": "Love Story",
           "brand": "Chloé",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
           "priceRange": "R$ 540 a R$ 740 (ref. BR)",
@@ -1486,7 +1486,7 @@
   },
   {
     "id": "acqua-di-gio-edt",
-    "name": "Acqua di Giò Eau de Toilette",
+    "name": "Acqua di Giò",
     "brand": "Giorgio Armani",
     "line": "Acqua di Giò",
     "imageUrl": "/images/perfumes/acqua-di-gio-edt.png",
@@ -1602,7 +1602,7 @@
           "linkedPerfumeId": "kaiak-classico"
         },
         {
-          "name": "Azzaro Chrome Extreme Eau de Parfum",
+          "name": "Azzaro Chrome Extreme",
           "brand": "Azzaro",
           "similarityLabel": "Alta afinidade cítrico e aquático (94%)",
           "priceRange": "R$ 490 a R$ 650 (ref. BR)",
@@ -1635,7 +1635,7 @@
   },
   {
     "id": "acqua-di-gio-parfum",
-    "name": "Acqua di Giò Parfum",
+    "name": "Acqua di Giò",
     "brand": "Giorgio Armani",
     "line": "Acqua di Giò",
     "imageUrl": "/images/perfumes/acqua-di-gio-parfum.png",
@@ -1767,7 +1767,7 @@
   },
   {
     "id": "armani-adg-profondo-edp",
-    "name": "Acqua di Giò Profondo Eau de Parfum",
+    "name": "Acqua di Giò Profondo",
     "brand": "Giorgio Armani",
     "line": "Acqua di Giò",
     "imageUrl": "/images/perfumes/armani-adg-profondo-edp.png",
@@ -1878,7 +1878,7 @@
       ],
       "inspirados": [
         {
-          "name": "Pride Eau de Parfum",
+          "name": "Pride",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (92%)",
           "priceRange": "R$ 145 a R$ 179 (ref. BR)",
@@ -2028,7 +2028,7 @@
   },
   {
     "id": "armani-acqua-di-gioia",
-    "name": "Acqua di Gioia Eau de Parfum",
+    "name": "Acqua di Gioia",
     "brand": "Giorgio Armani",
     "line": "Acqua di Gioia",
     "imageUrl": "/images/perfumes/armani-acqua-di-gioia.png",
@@ -2108,7 +2108,7 @@
       },
       "similares": [
         {
-          "name": "VF Aqua Desodorante Colônia",
+          "name": "VF Aqua",
           "brand": "WePink",
           "similarityLabel": "Proposta fresco e cítrico semelhante (79%)",
           "priceRange": "R$ 119 a R$ 189 (ref. BR)",
@@ -2684,7 +2684,7 @@
           "linkedPerfumeId": "brian-peterson-perfume-n-lviii"
         },
         {
-          "name": "Empire Woman Presence Deo Parfum",
+          "name": "Empire Woman Presence Deo",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 252 a R$ 322 (ref. BR)",
@@ -3366,7 +3366,7 @@
           "linkedPerfumeId": "paris-corner-north-stag-quatre"
         },
         {
-          "name": "Kaiak Pulso Desodorante Colônia",
+          "name": "Kaiak Pulso",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 154 a R$ 184 (ref. BR)",
@@ -5250,7 +5250,7 @@
           "linkedPerfumeId": "ohana-kameala-forever-s"
         },
         {
-          "name": "Lattitude Race Deo Parfum",
+          "name": "Lattitude Race Deo",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 198 a R$ 253 (ref. BR)",
@@ -6064,6 +6064,135 @@
     }
   },
   {
+    "id": "armani-code-parfum",
+    "name": "Armani Code",
+    "brand": "Giorgio Armani",
+    "line": "Armani Code",
+    "imageUrl": "/images/perfumes/armani-code-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 75ml, 125ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático Íris",
+    "perfumer": "Antoine Maisondieu",
+    "year": 2022,
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20%+)",
+    "longevityHours": "9h a 11h",
+    "projection": "Moderada a elegante (2h)",
+    "bottleColorType": "Monólito Preto Recarregável com Base Cristalina",
+    "bottleGlassStyle": "opaque",
+    "bottleLiquidHex": "#191A1C",
+    "bottleAccentHex": "#8E9496",
+    "bottleMeaning": "O novo frasco quadrado refilável marca a modernização da linha Code ao unir o DNA de fava tonka com íris aristocrática e bergamota verde.",
+    "summary": "Releitura contemporânea de Antoine Maisondieu: bergamota da Calábria vibrante abre sobre íris refinada, aldeídos e sálvia esclaréia antes da assinatura quente de fava tonka e cedro.",
+    "occasions": [
+      "Noite",
+      "Eventos",
+      "Trabalho",
+      "Outono",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 84,
+      "primavera": 74,
+      "verao": 46,
+      "outono": 88,
+      "dia": 72,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "atalcado",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 84
+      },
+      {
+        "name": "amadeirado",
+        "pct": 82
+      },
+      {
+        "name": "cítrico",
+        "pct": 76
+      },
+      {
+        "name": "doce",
+        "pct": 68
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota da Calábria",
+        "Folha de Bergamota"
+      ],
+      "coracao": [
+        "Íris",
+        "Raiz de Íris (Orris)",
+        "Aldeídos",
+        "Sálvia Esclaréia"
+      ],
+      "fundo": [
+        "Absoluto de Fava Tonka",
+        "Cedro da Virgínia"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Giorgio Armani Code Parfum (75ml / 125ml)",
+        "brand": "Giorgio Armani",
+        "priceRange": "R$ 680 a R$ 890 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora, Beleza na Web",
+        "searchQuery": "Armani Code Parfum 75ml comprar",
+        "note": "Mais versátil para uso social e corporativo do que edições mais antigas e pesadas da linha Code."
+      },
+      "similares": [
+        {
+          "name": "Dior Homme Intense",
+          "brand": "Dior",
+          "similarityLabel": "Mesmo protagonismo elegante da nota de íris",
+          "priceRange": "R$ 740 a R$ 960 (ref. BR)",
+          "searchQuery": "Dior Homme Intense comprar",
+          "description": "Mais denso e noturno na íris toscana sem a abertura fresca de bergamota.",
+          "linkedPerfumeId": "dior-homme-intense"
+        },
+        {
+          "name": "Luna Rossa Carbon",
+          "brand": "Prada",
+          "similarityLabel": "Assinatura limpa italiana polida",
+          "priceRange": "R$ 560 a R$ 710 (ref. BR)",
+          "searchQuery": "Prada Luna Rossa Carbon comprar",
+          "description": "Direciona a sofisticação italiana para lavanda mineral e ambroxan.",
+          "linkedPerfumeId": "prada-luna-rossa-carbon"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Essencial Único Masculino",
+          "brand": "Natura",
+          "similarityLabel": "Deo Parfum brasileiro criado também com Antoine Maisondieu",
+          "priceRange": "R$ 249 a R$ 310 (ref. BR)",
+          "searchQuery": "Natura Essencial Unico Masculino comprar",
+          "description": "Compartilha a maestria do perfumista em madeiras e fava tonka em vertente resinosa.",
+          "linkedPerfumeId": "essencial-unico-masculino"
+        },
+        {
+          "name": "Azza Code",
+          "brand": "Azza Parfums",
+          "similarityLabel": "Contratipo direto (92% afim)",
+          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
+          "searchQuery": "Azza Parfums Azza Code comprar",
+          "description": "Compartilha notas de Bergamota da Calábria, Íris, Aldeídos na proposta aromático amadeirado íris (EDP (15 a 20%)).",
+          "linkedPerfumeId": "azza-code"
+        }
+      ]
+    }
+  },
+  {
     "id": "armani-code-absolu",
     "name": "Armani Code Absolu",
     "brand": "Giorgio Armani",
@@ -6407,7 +6536,7 @@
           "linkedPerfumeId": "creed-viking"
         },
         {
-          "name": "Sedley Eau de Parfum",
+          "name": "Sedley",
           "brand": "Parfums de Marly",
           "similarityLabel": "Proposta aromático e amadeirado semelhante (78%)",
           "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
@@ -6443,135 +6572,6 @@
           "searchQuery": "Avon Segno True comprar",
           "description": "Compartilha notas de Fava Tonka, Cedro na proposta ervas amadeirado (EDP (15 a 20%)).",
           "linkedPerfumeId": "avon-segno-true"
-        }
-      ]
-    }
-  },
-  {
-    "id": "armani-code-parfum",
-    "name": "Armani Code Parfum",
-    "brand": "Giorgio Armani",
-    "line": "Armani Code",
-    "imageUrl": "/images/perfumes/armani-code-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 75ml, 125ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Aromático Íris",
-    "perfumer": "Antoine Maisondieu",
-    "year": 2022,
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20%+)",
-    "longevityHours": "9h a 11h",
-    "projection": "Moderada a elegante (2h)",
-    "bottleColorType": "Monólito Preto Recarregável com Base Cristalina",
-    "bottleGlassStyle": "opaque",
-    "bottleLiquidHex": "#191A1C",
-    "bottleAccentHex": "#8E9496",
-    "bottleMeaning": "O novo frasco quadrado refilável marca a modernização da linha Code ao unir o DNA de fava tonka com íris aristocrática e bergamota verde.",
-    "summary": "Releitura contemporânea de Antoine Maisondieu: bergamota da Calábria vibrante abre sobre íris refinada, aldeídos e sálvia esclaréia antes da assinatura quente de fava tonka e cedro.",
-    "occasions": [
-      "Noite",
-      "Eventos",
-      "Trabalho",
-      "Outono",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 84,
-      "primavera": 74,
-      "verao": 46,
-      "outono": 88,
-      "dia": 72,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "atalcado",
-        "pct": 86
-      },
-      {
-        "name": "aromático",
-        "pct": 84
-      },
-      {
-        "name": "amadeirado",
-        "pct": 82
-      },
-      {
-        "name": "cítrico",
-        "pct": 76
-      },
-      {
-        "name": "doce",
-        "pct": 68
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota da Calábria",
-        "Folha de Bergamota"
-      ],
-      "coracao": [
-        "Íris",
-        "Raiz de Íris (Orris)",
-        "Aldeídos",
-        "Sálvia Esclaréia"
-      ],
-      "fundo": [
-        "Absoluto de Fava Tonka",
-        "Cedro da Virgínia"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Giorgio Armani Code Parfum (75ml / 125ml)",
-        "brand": "Giorgio Armani",
-        "priceRange": "R$ 680 a R$ 890 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora, Beleza na Web",
-        "searchQuery": "Armani Code Parfum 75ml comprar",
-        "note": "Mais versátil para uso social e corporativo do que edições mais antigas e pesadas da linha Code."
-      },
-      "similares": [
-        {
-          "name": "Dior Homme Intense",
-          "brand": "Dior",
-          "similarityLabel": "Mesmo protagonismo elegante da nota de íris",
-          "priceRange": "R$ 740 a R$ 960 (ref. BR)",
-          "searchQuery": "Dior Homme Intense comprar",
-          "description": "Mais denso e noturno na íris toscana sem a abertura fresca de bergamota.",
-          "linkedPerfumeId": "dior-homme-intense"
-        },
-        {
-          "name": "Luna Rossa Carbon",
-          "brand": "Prada",
-          "similarityLabel": "Assinatura limpa italiana polida",
-          "priceRange": "R$ 560 a R$ 710 (ref. BR)",
-          "searchQuery": "Prada Luna Rossa Carbon comprar",
-          "description": "Direciona a sofisticação italiana para lavanda mineral e ambroxan.",
-          "linkedPerfumeId": "prada-luna-rossa-carbon"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Essencial Único Masculino",
-          "brand": "Natura",
-          "similarityLabel": "Deo Parfum brasileiro criado também com Antoine Maisondieu",
-          "priceRange": "R$ 249 a R$ 310 (ref. BR)",
-          "searchQuery": "Natura Essencial Unico Masculino comprar",
-          "description": "Compartilha a maestria do perfumista em madeiras e fava tonka em vertente resinosa.",
-          "linkedPerfumeId": "essencial-unico-masculino"
-        },
-        {
-          "name": "Azza Code",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo direto (92% afim)",
-          "priceRange": "R$ 129 a R$ 159 (ref. BR)",
-          "searchQuery": "Azza Parfums Azza Code comprar",
-          "description": "Compartilha notas de Bergamota da Calábria, Íris, Aldeídos na proposta aromático amadeirado íris (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-code"
         }
       ]
     }
@@ -7638,7 +7638,7 @@
           "linkedPerfumeId": "brian-peterson-xxxi"
         },
         {
-          "name": "Ancestral Parfum",
+          "name": "Ancestral",
           "brand": "Phebo",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 310 a R$ 400 (ref. BR)",
@@ -8394,7 +8394,7 @@
       },
       "similares": [
         {
-          "name": "Gaultier Divine Eau de Parfum",
+          "name": "Gaultier Divine",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Proposta doce e floral branco semelhante (81%)",
           "priceRange": "R$ 610 a R$ 790 (ref. BR)",
@@ -8403,7 +8403,7 @@
           "linkedPerfumeId": "jpg-gaultier-divine-edp"
         },
         {
-          "name": "Acqua di Gioia Eau de Parfum",
+          "name": "Acqua di Gioia",
           "brand": "Giorgio Armani",
           "similarityLabel": "Proposta doce e aquático semelhante (70%)",
           "priceRange": "R$ 520 a R$ 690 (ref. BR)",
@@ -8691,7 +8691,7 @@
           "linkedPerfumeId": "par-fun-mad-coco"
         },
         {
-          "name": "LVII - Inspiração Olfativa My Way | Giorgio Armani -",
+          "name": "LVII - Inspiração Olfativa My Way | Giorgio Armani",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -8799,7 +8799,7 @@
       },
       "similares": [
         {
-          "name": "Voce Viva Eau de Parfum",
+          "name": "Voce Viva",
           "brand": "Valentino",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 620 a R$ 810 (ref. BR)",
@@ -8954,7 +8954,7 @@
       ],
       "inspirados": [
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -9069,7 +9069,7 @@
       },
       "similares": [
         {
-          "name": "Voce Viva Eau de Parfum",
+          "name": "Voce Viva",
           "brand": "Valentino",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 620 a R$ 810 (ref. BR)",
@@ -9120,7 +9120,7 @@
   },
   {
     "id": "armani-my-way-edp",
-    "name": "My Way Eau de Parfum",
+    "name": "My Way",
     "brand": "Giorgio Armani",
     "line": "My Way",
     "imageUrl": "/images/perfumes/armani-my-way-edp.png",
@@ -9256,7 +9256,7 @@
   },
   {
     "id": "armani-my-way-intense",
-    "name": "My Way Intense Eau de Parfum",
+    "name": "My Way Intense",
     "brand": "Giorgio Armani",
     "line": "My Way",
     "imageUrl": "/images/perfumes/armani-my-way-intense.png",
@@ -9345,7 +9345,7 @@
           "linkedPerfumeId": "mahogany-make-me-fever-off-white"
         },
         {
-          "name": "L'Amour-Esse 142 Eau de Parfum",
+          "name": "L'Amour-Esse 142",
           "brand": "O.U.i Paris",
           "similarityLabel": "Alta afinidade floral branco e baunilha (97%)",
           "priceRange": "R$ 329 a R$ 379 (ref. BR)",
@@ -9378,7 +9378,7 @@
   },
   {
     "id": "armani-my-way-nectar",
-    "name": "My Way Nectar Eau de Parfum",
+    "name": "My Way Nectar",
     "brand": "Giorgio Armani",
     "line": "My Way",
     "imageUrl": "/images/perfumes/armani-my-way-nectar.png",
@@ -9470,7 +9470,7 @@
           "linkedPerfumeId": "dior-jadore-edp"
         },
         {
-          "name": "Instance Frutas Vermelhas Body Splash",
+          "name": "Instance Frutas Vermelhas",
           "brand": "Eudora",
           "similarityLabel": "Proposta frutado e doce semelhante (85%)",
           "priceRange": "R$ 54 a R$ 69 (ref. BR)",
@@ -10150,7 +10150,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (72%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -10578,7 +10578,7 @@
           "linkedPerfumeId": "ohana-kameala-forever-s"
         },
         {
-          "name": "Lattitude Race Deo Parfum",
+          "name": "Lattitude Race Deo",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 198 a R$ 253 (ref. BR)",
@@ -11327,7 +11327,7 @@
       },
       "similares": [
         {
-          "name": "La Petite Robe Noire Eau de Parfum",
+          "name": "La Petite Robe Noire",
           "brand": "Guerlain",
           "similarityLabel": "Proposta baunilha e frutado semelhante (81%)",
           "priceRange": "R$ 590 a R$ 760 (ref. BR)",
@@ -11369,7 +11369,7 @@
   },
   {
     "id": "giorgio-armani-si-edition-limitee-eau-de-parfum",
-    "name": "Si Edition Limitée Eau de Parfum",
+    "name": "Si Edition Limitée",
     "brand": "Giorgio Armani",
     "line": "Sì",
     "imageUrl": "/images/perfumes/giorgio-armani-si-edition-limitee-eau-de-parfum.png",
@@ -11455,7 +11455,7 @@
       },
       "similares": [
         {
-          "name": "Twilly d' Eau Poivrée Eau de Parfum",
+          "name": "Twilly d' Eau Poivrée",
           "brand": "Hermès",
           "similarityLabel": "Proposta amadeirado e atalcado semelhante (74%)",
           "priceRange": "R$ 580 a R$ 940 (ref. BR)",
@@ -11892,7 +11892,7 @@
           "linkedPerfumeId": "lattafa-liam-grey"
         },
         {
-          "name": "Liz Desodorante Colônia",
+          "name": "Liz",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 145 a R$ 175 (ref. BR)",
@@ -11991,7 +11991,7 @@
       },
       "similares": [
         {
-          "name": "Twilly d' Eau Poivrée Eau de Parfum",
+          "name": "Twilly d' Eau Poivrée",
           "brand": "Hermès",
           "similarityLabel": "Proposta amadeirado e atalcado semelhante (73%)",
           "priceRange": "R$ 580 a R$ 940 (ref. BR)",
@@ -12020,7 +12020,7 @@
           "linkedPerfumeId": "nuancielo-shekinah"
         },
         {
-          "name": "Si Edition Limitée Eau de Parfum",
+          "name": "Si Edition Limitée",
           "brand": "Giorgio Armani",
           "similarityLabel": "Alternativa acessível (86% afim)",
           "priceRange": "R$ 520 a R$ 860 (ref. BR)",
@@ -12145,7 +12145,7 @@
       ],
       "inspirados": [
         {
-          "name": "L'Aventure Eau de Parfum",
+          "name": "L'Aventure",
           "brand": "Al Haramain",
           "similarityLabel": "Contratipo de perfil próximo (87%)",
           "priceRange": "R$ 239 a R$ 319 (ref. BR)",
@@ -12435,7 +12435,7 @@
   },
   {
     "id": "armani-si-passione-edp",
-    "name": "Sì Passione Eau de Parfum",
+    "name": "Sì Passione",
     "brand": "Giorgio Armani",
     "line": "Sì",
     "imageUrl": "/images/perfumes/armani-si-passione-edp.png",
@@ -12922,7 +12922,7 @@
       },
       "similares": [
         {
-          "name": "Lily Eau de Parfum",
+          "name": "Lily",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e frutado (89%)",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -13352,140 +13352,6 @@
     }
   },
   {
-    "id": "giorgio-armani-stronger-with-you-emporio-armani-parfum",
-    "name": "Stronger With You Emporio Armani Parfum",
-    "brand": "Giorgio Armani",
-    "line": "Stronger",
-    "imageUrl": "/images/perfumes/giorgio-armani-stronger-with-you-emporio-armani-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Giorgio Armani",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Giorgio Armani alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Giorgio Armani centrada nos acordes baunilha e âmbar.",
-    "summary": "Stronger With You Emporio Armani Parfum, de Giorgio Armani, apresenta construção familia olfativa: voltada ao público masculino. Abre com Pimenta Rosa e Mandarina, evolui com Lavanda e Sálvia e firma base de Castanha e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Pimenta Rosa",
-        "Mandarina"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Sálvia"
-      ],
-      "fundo": [
-        "Castanha",
-        "Baunilha"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Giorgio Armani Stronger With You Emporio Armani Parfum (100ml)",
-        "brand": "Giorgio Armani",
-        "priceRange": "R$ 530 a R$ 680 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Giorgio Armani Stronger With You Emporio Armani Parfum comprar",
-        "note": "Versão oficial Parfum de Giorgio Armani comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "GODDY inspirado em Goddess - BB",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Proposta baunilha e âmbar semelhante (80%)",
-          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
-          "searchQuery": "Ohana Kameala GODDY inspirado em Goddess - BB comprar",
-          "description": "Compartilha notas de Lavanda, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
-        },
-        {
-          "name": "Roses Greedy",
-          "brand": "Mancera",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 620 a R$ 680 (ref. BR)",
-          "searchQuery": "Mancera Roses Greedy comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Mandarina, Baunilha na proposta baunilha âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "mancera-roses-greedy"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Intense Night",
-          "brand": "Azza Parfums",
-          "similarityLabel": "Contratipo de perfil próximo (86%)",
-          "priceRange": "R$ 115 a R$ 149 (ref. BR)",
-          "searchQuery": "Azza Parfums Intense Night comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Sálvia na proposta oriental baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "azza-intense-night"
-        },
-        {
-          "name": "Strong Intense",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (89%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Par Fun Strong Intense comprar",
-          "description": "Compartilha notas de Pimenta Rosa, Lavanda, Sálvia na proposta oriental amadeirado toffee (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-strong-intense"
-        },
-        {
-          "name": "Malbec Gold",
-          "brand": "O Boticário",
-          "similarityLabel": "Alternativa acessível (87% afim)",
-          "priceRange": "R$ 219 a R$ 249 (ref. BR)",
-          "searchQuery": "Malbec Gold O Boticario 100ml comprar",
-          "description": "Compartilha notas de Mandarina, Lavanda, Baunilha na proposta amadeirado ambarado especiado (Deo Colônia (10 a 12%)).",
-          "linkedPerfumeId": "malbec-gold"
-        }
-      ]
-    }
-  },
-  {
     "id": "giorgio-armani-stronger-with-you-freeze",
     "name": "Stronger With You Freeze",
     "brand": "Giorgio Armani",
@@ -13576,7 +13442,7 @@
       },
       "similares": [
         {
-          "name": "Luna Rossa Ocean Eau de Parfum",
+          "name": "Luna Rossa Ocean",
           "brand": "Prada",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -13982,13 +13848,13 @@
           "linkedPerfumeId": "ohana-kameala-goddy-inspirado-em-goddess-bb"
         },
         {
-          "name": "Uomo Intense Born In Roma",
+          "name": "Uomo Born in Roma Intense",
           "brand": "Valentino",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 690 a R$ 880 (ref. BR)",
+          "priceRange": "R$ 660 a R$ 860 (ref. BR)",
           "searchQuery": "Valentino Uomo Intense Born In Roma comprar",
           "description": "Compartilha notas de Lavanda, Baunilha na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-uomo-intense-born-in-roma"
+          "linkedPerfumeId": "valentino-uomo-bir-intense"
         }
       ],
       "inspirados": [
@@ -14002,7 +13868,7 @@
           "linkedPerfumeId": "par-fun-strong-absolut"
         },
         {
-          "name": "Maxximus IX - Coleção Match Of Senses - Parfum",
+          "name": "Maxximus IX - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -14164,7 +14030,7 @@
   },
   {
     "id": "armani-swy-edt",
-    "name": "Emporio Armani Stronger With You EDT",
+    "name": "Emporio Armani Stronger With You",
     "brand": "Giorgio Armani",
     "line": "Stronger With You",
     "imageUrl": "/images/perfumes/armani-swy-edt.png",
@@ -14393,7 +14259,7 @@
           "linkedPerfumeId": "in-the-box-perfumes-homine-elixir"
         },
         {
-          "name": "Coffee Man Unique Desodorante Colônia",
+          "name": "Coffee Man Unique",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade baunilha e doce (90%)",
           "priceRange": "R$ 209 a R$ 239 (ref. BR)",

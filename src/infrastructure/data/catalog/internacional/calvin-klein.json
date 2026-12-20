@@ -267,7 +267,7 @@
   },
   {
     "id": "calvin-klein-beauty-eau-de-parfum",
-    "name": "Beauty Eau de Parfum",
+    "name": "Beauty",
     "brand": "Calvin Klein",
     "line": "Beauty",
     "imageUrl": "/images/perfumes/calvin-klein-beauty-eau-de-parfum.png",
@@ -364,7 +364,7 @@
       ],
       "inspirados": [
         {
-          "name": "Elegance Eau de Parfum",
+          "name": "Elegance",
           "brand": "Sacratu",
           "similarityLabel": "Contratipo de perfil próximo (78%)",
           "priceRange": "R$ 125 a R$ 159 (ref. BR)",
@@ -579,7 +579,7 @@
       },
       "similares": [
         {
-          "name": "Vintage Nostalgia Parfum",
+          "name": "Vintage Nostalgia",
           "brand": "Granado",
           "similarityLabel": "Proposta âmbar e especiado semelhante (70%)",
           "priceRange": "R$ 330 a R$ 420 (ref. BR)",
@@ -1489,133 +1489,6 @@
     }
   },
   {
-    "id": "calvin-klein-ck-one-de",
-    "name": "Ck One De",
-    "brand": "Calvin Klein",
-    "line": "Ck",
-    "imageUrl": "/images/perfumes/calvin-klein-ck-one-de.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDT",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Calvin Klein",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Calvin Klein alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Calvin Klein centrada nos acordes amadeirado e âmbar.",
-    "summary": "Ck One De, de Calvin Klein, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Abacaxi e Notas verdes, evolui com Noz-moscada e Violeta e firma base de Sândalo e Âmbar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Abacaxi",
-        "Notas verdes",
-        "Tangerina",
-        "Mamão Papaia",
-        "Bergamota",
-        "Cardamomo"
-      ],
-      "coracao": [
-        "Noz-moscada",
-        "Violeta",
-        "Raiz de Orris",
-        "lírio Florentino",
-        "Jasmim",
-        "Lírio-do-vale"
-      ],
-      "fundo": [
-        "Sândalo",
-        "Âmbar",
-        "Almíscar",
-        "Cedro",
-        "Musgo de Carvalho"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Calvin Klein Ck One De (100ml)",
-        "brand": "Calvin Klein",
-        "priceRange": "R$ 290 a R$ 370 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Calvin Klein Ck One De comprar",
-        "note": "Versão oficial EDT de Calvin Klein comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "One",
-          "brand": "Calvin Klein",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 180 a R$ 240 (ref. BR)",
-          "searchQuery": "Calvin Klein One comprar",
-          "description": "Compartilha notas de Abacaxi, Notas verdes, Tangerina na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "calvin-klein-one"
-        },
-        {
-          "name": "Eau de Toilette Mogno Salt Breeze",
-          "brand": "Mahogany",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 206 a R$ 263 (ref. BR)",
-          "searchQuery": "Mahogany Eau de Toilette Mogno Salt Breeze comprar",
-          "description": "Compartilha notas de Tangerina, Bergamota, Jasmim na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "mahogany-eau-de-toilette-mogno-salt-breeze"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CXLVII - Inspiração Olfativa Vibrato / Sospiro - comprar",
-          "description": "Compartilha notas de Bergamota, Jasmim, Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxlvii-inspiracao-olfativa-vibrato-sospiro"
-        }
-      ]
-    }
-  },
-  {
     "id": "calvin-klein-ck-one-essence-parfum-intense",
     "name": "Ck One Essence Parfum Intense",
     "brand": "Calvin Klein",
@@ -1743,139 +1616,13 @@
           "linkedPerfumeId": "azza-verticce"
         },
         {
-          "name": "Humor a Dois Desodorante Colônia",
+          "name": "Humor a Dois",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 125 a R$ 155 (ref. BR)",
           "searchQuery": "Natura Humor a Dois Desodorante Colonia comprar",
           "description": "Compartilha notas de Bergamota, Pimenta Preta, Gerânio na proposta amadeirado especiado pimenta (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "natura-humor-a-dois"
-        }
-      ]
-    }
-  },
-  {
-    "id": "calvin-klein-ck-one-gold-for",
-    "name": "Ck One Gold for",
-    "brand": "Calvin Klein",
-    "line": "Ck",
-    "imageUrl": "/images/perfumes/calvin-klein-ck-one-gold-for.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Estados Unidos",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Cítrico",
-    "perfumer": "Equipe Calvin Klein",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Calvin Klein alinhado à proposta amadeirado cítrico",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Calvin Klein centrada nos acordes amadeirado e cítrico.",
-    "summary": "Ck One Gold for, de Calvin Klein, apresenta construção amadeirado cítrico voltada ao público compartilhável. Abre com Bergamota e Figo, evolui com Sálvia e firma base de Bergamota e Figo.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "frutado",
-        "pct": 78
-      },
-      {
-        "name": "aquático",
-        "pct": 75
-      },
-      {
-        "name": "aromático",
-        "pct": 70
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Figo",
-        "Sálvia"
-      ],
-      "coracao": [
-        "Sálvia"
-      ],
-      "fundo": [
-        "Bergamota",
-        "Figo",
-        "Sálvia"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Calvin Klein Ck One Gold for (100ml)",
-        "brand": "Calvin Klein",
-        "priceRange": "R$ 240 a R$ 300 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e importadoras nacionais",
-        "searchQuery": "Calvin Klein Ck One Gold for comprar",
-        "note": "Versão EDT de Calvin Klein comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "CK One Gold",
-          "brand": "Calvin Klein",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (84%)",
-          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
-          "searchQuery": "Calvin Klein CK One Gold comprar",
-          "description": "Compartilha notas de Bergamota, Figo, Sálvia na proposta amadeirado (EDT (8 a 14%)).",
-          "linkedPerfumeId": "calvin-klein-ck-one-gold"
-        },
-        {
-          "name": "Pi Neo Tropical Paradise",
-          "brand": "Givenchy",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (82%)",
-          "priceRange": "R$ 440 a R$ 500 (ref. BR)",
-          "searchQuery": "Givenchy Pi Neo Tropical Paradise comprar",
-          "description": "Compartilha notas de Bergamota, Figo, Sálvia na proposta amadeirado cítrico (EDT (5 a 15%)).",
-          "linkedPerfumeId": "givenchy-pi-neo-tropical-paradise"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Áquila",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (89%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Aquila comprar",
-          "description": "Compartilha notas de Bergamota, Sálvia na proposta amadeirado aquático yuzu (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-aquila"
-        },
-        {
-          "name": "Empire Gold Desodorante Colônia",
-          "brand": "Hinode",
-          "similarityLabel": "Alternativa acessível (90% afim)",
-          "priceRange": "R$ 159 a R$ 199 (ref. BR)",
-          "searchQuery": "Hinode Empire Gold Desodorante Colonia comprar",
-          "description": "Compartilha notas de Sálvia na proposta amadeirado cítrico couro (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "hinode-empire-gold"
         }
       ]
     }
@@ -2123,7 +1870,7 @@
           "linkedPerfumeId": "ohana-kameala-sole-blanc"
         },
         {
-          "name": "Grace Rouge Absolu Deo Parfum",
+          "name": "Grace Rouge Absolu Deo",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (84% afim)",
           "priceRange": "R$ 211 a R$ 270 (ref. BR)",
@@ -2523,141 +2270,13 @@
           "linkedPerfumeId": "thera-artemis"
         },
         {
-          "name": "Empire Gold Desodorante Colônia",
+          "name": "Empire Gold",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 159 a R$ 199 (ref. BR)",
           "searchQuery": "Hinode Empire Gold Desodorante Colonia comprar",
           "description": "Compartilha notas de Almíscar na proposta amadeirado cítrico couro (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "hinode-empire-gold"
-        }
-      ]
-    }
-  },
-  {
-    "id": "calvin-klein-ck-one-for",
-    "name": "CK One for",
-    "brand": "Calvin Klein",
-    "line": "CK",
-    "imageUrl": "/images/perfumes/calvin-klein-ck-one-for.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDT",
-    "volumeOptions": "100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Amadeirado Âmbar",
-    "perfumer": "Equipe Calvin Klein",
-    "concentration": "Eau de Toilette",
-    "concentrationShort": "EDT (5 a 15%)",
-    "longevityHours": "6h a 8h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco oficial Calvin Klein alinhado à proposta amadeirado âmbar",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Calvin Klein centrada nos acordes amadeirado e âmbar.",
-    "summary": "CK One for, de Calvin Klein, apresenta construção amadeirado âmbar voltada ao público compartilhável. Abre com Bergamota e Limão Siciliano, evolui com Laranja e Mandarina e firma base de Musgo e Âmbar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "especiado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Limão Siciliano",
-        "Laranja"
-      ],
-      "coracao": [
-        "Laranja",
-        "Mandarina",
-        "Cardamomo"
-      ],
-      "fundo": [
-        "Musgo",
-        "Âmbar",
-        "Almíscar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Calvin Klein CK One for (100ml)",
-        "brand": "Calvin Klein",
-        "priceRange": "R$ 260 a R$ 330 (ref. BR)",
-        "stores": "Sephora BR, Beleza na Web, Época Cosméticos e importadoras no Brasil",
-        "searchQuery": "Calvin Klein CK One for comprar",
-        "note": "Versão oficial EDT de Calvin Klein comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Ginfusion",
-          "brand": "Lorenzo Pazzaglia",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 1.300 a R$ 1.630 (ref. BR)",
-          "searchQuery": "Lorenzo Pazzaglia Ginfusion comprar",
-          "description": "Compartilha notas de Bergamota, Limão Siciliano, Laranja na proposta amadeirado âmbar (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "lorenzo-pazzaglia-ginfusion"
-        },
-        {
-          "name": "Nômadý",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 95 a R$ 145 (ref. BR)",
-          "searchQuery": "Ohana Kameala Nômadý comprar",
-          "description": "Compartilha notas de Bergamota, Limão Siciliano, Laranja na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "ohana-kameala-nomady"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Opera Hell",
-          "brand": "Valentino Viegas",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 165 (ref. BR)",
-          "searchQuery": "Valentino Viegas Opera Hell comprar",
-          "description": "Compartilha notas de Mandarina, Âmbar na proposta amadeirado doce (EDP (15 a 22%)).",
-          "linkedPerfumeId": "valentino-viegas-opera-hell"
-        },
-        {
-          "name": "Absinto Proibido For Man Deo Colônia",
-          "brand": "Água de Cheiro",
-          "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 95 a R$ 155 (ref. BR)",
-          "searchQuery": "Água de Cheiro Absinto Proibido For Man Deo Colônia comprar",
-          "description": "Compartilha notas de Bergamota, Âmbar, Almíscar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "agua-de-cheiro-absinto-proibido-for-man-deo-colonia"
         }
       ]
     }
@@ -2787,7 +2406,7 @@
   },
   {
     "id": "ck-all-edt",
-    "name": "CK All Eau de Toilette",
+    "name": "CK All",
     "brand": "Calvin Klein",
     "line": "CK One",
     "imageUrl": "/images/perfumes/ck-all-edt.png",
@@ -2922,7 +2541,7 @@
   },
   {
     "id": "ck-be-edt",
-    "name": "CK Be Eau de Toilette",
+    "name": "CK Be",
     "brand": "Calvin Klein",
     "line": "CK One",
     "imageUrl": "/images/perfumes/ck-be-edt.png",
@@ -3018,7 +2637,7 @@
       },
       "similares": [
         {
-          "name": "Ralph's Club Eau de Parfum",
+          "name": "Ralph's Club",
           "brand": "Ralph Lauren",
           "similarityLabel": "Alta afinidade aromático e fresco (88%)",
           "priceRange": "R$ 580 a R$ 760 (ref. BR)",
@@ -3027,7 +2646,7 @@
           "linkedPerfumeId": "rl-ralphs-club-edp"
         },
         {
-          "name": "Terrapeutics Lavanda Colônia",
+          "name": "Terrapeutics Lavanda",
           "brand": "Granado",
           "similarityLabel": "Proposta aromático e fresco semelhante (78%)",
           "priceRange": "R$ 104 a R$ 125 (ref. BR)",
@@ -3293,7 +2912,7 @@
           "linkedPerfumeId": "light-blue-dg"
         },
         {
-          "name": "Cebolinha Desodorante Colônia",
+          "name": "Cebolinha",
           "brand": "Jequiti",
           "similarityLabel": "Mesma limpeza cítrica-aquática acessível",
           "priceRange": "R$ 24 a R$ 55 (ref. BR)",
@@ -3812,7 +3431,7 @@
           "linkedPerfumeId": "granado-limao-taiti-neroli"
         },
         {
-          "name": "Neroli Portofino Parfum",
+          "name": "Neroli Portofino",
           "brand": "Tom Ford",
           "similarityLabel": "Proposta cítrico e aromático semelhante (82%)",
           "priceRange": "R$ 1.450 a R$ 2.450 (ref. BR)",
@@ -4329,7 +3948,7 @@
           "linkedPerfumeId": "dg-limperatrice-3"
         },
         {
-          "name": "Be Delicious Eau de Parfum",
+          "name": "Be Delicious",
           "brand": "DKNY",
           "similarityLabel": "Proposta aquático e amadeirado semelhante (70%)",
           "priceRange": "R$ 340 a R$ 480 (ref. BR)",
@@ -5072,7 +4691,7 @@
           "linkedPerfumeId": "jaguar-performance"
         },
         {
-          "name": "Egeo Spicy Vibe Desodorante Colônia",
+          "name": "Egeo Spicy Vibe",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (89%)",
           "priceRange": "R$ 134 a R$ 159 (ref. BR)",
@@ -5327,7 +4946,7 @@
           "linkedPerfumeId": "kenneth-cole-vintage-blak"
         },
         {
-          "name": "Bond N9 Dubai Black Sapphire For",
+          "name": "Dubai Black Sapphire",
           "brand": "Bond No. 9",
           "similarityLabel": "Alta afinidade amadeirado e doce (91%)",
           "priceRange": "R$ 1.560 a R$ 2.020 (ref. BR)",
@@ -5369,7 +4988,7 @@
   },
   {
     "id": "calvin-klein-defy-eau-de-parfum",
-    "name": "Defy Eau de Parfum",
+    "name": "Defy",
     "brand": "Calvin Klein",
     "line": "Defy",
     "imageUrl": "/images/perfumes/calvin-klein-defy-eau-de-parfum.png",
@@ -5456,7 +5075,7 @@
           "linkedPerfumeId": "ch-bad-boy-le-parfum"
         },
         {
-          "name": "Nuit d'Issey Eau de Toilette",
+          "name": "Nuit d'Issey",
           "brand": "Issey Miyake",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (80%)",
           "priceRange": "R$ 440 a R$ 620 (ref. BR)",
@@ -5498,7 +5117,7 @@
   },
   {
     "id": "calvin-klein-defy-eau-de-toilette",
-    "name": "Defy Eau de Toilette",
+    "name": "Defy",
     "brand": "Calvin Klein",
     "line": "Defy",
     "imageUrl": "/images/perfumes/calvin-klein-defy-eau-de-toilette.png",
@@ -5584,7 +5203,7 @@
           "linkedPerfumeId": "creed-bois-du-portugal"
         },
         {
-          "name": "Coach for Men Eau de Toilette",
+          "name": "Coach for Men",
           "brand": "Coach",
           "similarityLabel": "Proposta aromático e amadeirado semelhante (73%)",
           "priceRange": "R$ 390 a R$ 520 (ref. BR)",
@@ -5721,7 +5340,7 @@
           "linkedPerfumeId": "atelier-cologne-bois-blonds-atelier"
         },
         {
-          "name": "Eau des Merveilles Eau de Toilette",
+          "name": "Eau des Merveilles",
           "brand": "Hermès",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 620 a R$ 790 (ref. BR)",
@@ -6255,7 +5874,7 @@
   },
   {
     "id": "calvin-klein-eternity-amber-essence-parfum",
-    "name": "Eternity Amber Essence Parfum",
+    "name": "Eternity Amber Essence",
     "brand": "Calvin Klein",
     "line": "Eternity",
     "imageUrl": "/images/perfumes/calvin-klein-eternity-amber-essence-parfum.png",
@@ -6336,7 +5955,7 @@
       },
       "similares": [
         {
-          "name": "Habit Rouge Eau de Toilette",
+          "name": "Habit Rouge",
           "brand": "Guerlain",
           "similarityLabel": "Alta afinidade baunilha e âmbar (91%)",
           "priceRange": "R$ 620 a R$ 790 (ref. BR)",
@@ -6374,13 +5993,13 @@
           "linkedPerfumeId": "ohana-kameala-lafay"
         },
         {
-          "name": "Vintage Esplendor Parfum",
+          "name": "Esplendor",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (81% afim)",
-          "priceRange": "R$ 330 a R$ 420 (ref. BR)",
+          "priceRange": "R$ 310 a R$ 375 (ref. BR)",
           "searchQuery": "Granado Vintage Esplendor Parfum comprar",
           "description": "Compartilha notas de Âmbar, Baunilha de Bourbon, Benjoim na proposta familia olfativa: (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "granado-vintage-esplendor-parfum"
+          "linkedPerfumeId": "esplendor-granado"
         }
       ]
     }
@@ -6778,7 +6397,7 @@
           "linkedPerfumeId": "nuancielo-el-patron"
         },
         {
-          "name": "Luna Rosé Desodorante Colônia",
+          "name": "Luna Rosé",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (91% afim)",
           "priceRange": "R$ 159 a R$ 189 (ref. BR)",
@@ -7040,7 +6659,7 @@
   },
   {
     "id": "ck-eternity-men-edt",
-    "name": "Eternity for Men Eau de Toilette",
+    "name": "Eternity for Men",
     "brand": "Calvin Klein",
     "line": "Eternity",
     "imageUrl": "/images/perfumes/ck-eternity-men-edt.png",
@@ -7133,7 +6752,7 @@
       },
       "similares": [
         {
-          "name": "Paz e Humor Desodorante Colônia",
+          "name": "Paz e Humor",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade aromático e lavanda (91%)",
           "priceRange": "R$ 139 a R$ 164 (ref. BR)",
@@ -7288,7 +6907,7 @@
           "linkedPerfumeId": "azza-code"
         },
         {
-          "name": "Empire Gold Desodorante Colônia",
+          "name": "Empire Gold",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 159 a R$ 199 (ref. BR)",
@@ -7527,7 +7146,7 @@
           "linkedPerfumeId": "brian-peterson-perfume-n-xii"
         },
         {
-          "name": "Accordes Desodorante Colônia",
+          "name": "Accordes",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 175 a R$ 205 (ref. BR)",
@@ -7754,7 +7373,7 @@
       },
       "similares": [
         {
-          "name": "The Most Wanted Parfum",
+          "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (81%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -7783,7 +7402,7 @@
           "linkedPerfumeId": "par-fun-cherry-b"
         },
         {
-          "name": "Natura Homem Potence Deo Parfum",
+          "name": "Natura Homem Potence",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (91% afim)",
           "priceRange": "R$ 189 a R$ 229 (ref. BR)",
@@ -8643,7 +8262,7 @@
           "linkedPerfumeId": "creed-acqua-originale-green-neroli"
         },
         {
-          "name": "Époque Tropical Eau de Parfum",
+          "name": "Époque Tropical",
           "brand": "Granado",
           "similarityLabel": "Proposta cítrico e floral branco semelhante (86%)",
           "priceRange": "R$ 265 a R$ 310 (ref. BR)",
@@ -8776,6 +8395,136 @@
           "searchQuery": "Par Fun Ag47 comprar",
           "description": "Compartilha notas de Âmbar na proposta amadeirado âmbar (EDP (15 a 20%)).",
           "linkedPerfumeId": "par-fun-ag47"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ck-euphoria-edp",
+    "name": "Euphoria",
+    "brand": "Calvin Klein",
+    "line": "Euphoria",
+    "imageUrl": "/images/perfumes/ck-euphoria-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral Romã Orquídea",
+    "perfumer": "Dominique Ropion, Carlos Benaïm e Loc Dong",
+    "year": 2005,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Euphoria (Oriental Floral Romã Orquídea)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#7B3459",
+    "bottleAccentHex": "#B6B9BE",
+    "bottleMeaning": "Identidade visual da linha Euphoria com foco em acordes de amadeirado e frutado.",
+    "summary": "Clássico noturno envolvente com romã exuberante e caqui abrindo para orquídea negra, lótus e madeira de mogno com âmbar cremoso.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 60,
+      "verao": 28,
+      "outono": 90,
+      "dia": 44,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 86
+      },
+      {
+        "name": "frutado",
+        "pct": 84
+      },
+      {
+        "name": "doce",
+        "pct": 82
+      },
+      {
+        "name": "âmbar",
+        "pct": 80
+      },
+      {
+        "name": "atalcado",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Romã",
+        "Caqui",
+        "Acorde Verde"
+      ],
+      "coracao": [
+        "Orquídea Negra",
+        "Lótus",
+        "Champaca"
+      ],
+      "fundo": [
+        "Mogno",
+        "Âmbar",
+        "Violeta Negra",
+        "Chantilly"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Calvin Klein Euphoria Eau de Parfum (50ml, 100ml)",
+        "brand": "Calvin Klein",
+        "priceRange": "R$ 420 a R$ 580 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Calvin Klein Euphoria Eau de Parfum comprar",
+        "note": "Variação oficial EDP (15 a 20%) dentro da linha Euphoria de Calvin Klein."
+      },
+      "similares": [
+        {
+          "name": "Essencial Atrai",
+          "brand": "Natura",
+          "similarityLabel": "Alta afinidade amadeirado e frutado (97%)",
+          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
+          "searchQuery": "Natura Essencial Atrai comprar",
+          "description": "Compartilha notas de Âmbar, Violeta Negra na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-essencial-atrai"
+        },
+        {
+          "name": "Far Away Sensual Embrace",
+          "brand": "Avon",
+          "similarityLabel": "Proposta frutado e doce semelhante (78%)",
+          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
+          "searchQuery": "Avon Far Away Sensual Embrace comprar",
+          "description": "Compartilha notas de Orquídea Negra, Âmbar na proposta oriental floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "avon-far-away-sensual-embrace"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Cher",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo direto (81% afim)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Cher comprar",
+          "description": "Compartilha notas de Romã, Caqui, Acorde Verde na proposta oriental floral romã (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-cher"
+        },
+        {
+          "name": "Elian",
+          "brand": "In The Box Perfumes",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
+          "searchQuery": "In The Box Perfumes Elian comprar",
+          "description": "Compartilha notas de Âmbar na proposta oriental amadeirado jasmim (EDP (15 a 20%)).",
+          "linkedPerfumeId": "itb-elian"
         }
       ]
     }
@@ -9003,7 +8752,7 @@
           "linkedPerfumeId": "creed-spring-flower"
         },
         {
-          "name": "Crystal Noir Parfum",
+          "name": "Crystal Noir",
           "brand": "Versace",
           "similarityLabel": "Proposta âmbar e floral branco semelhante (78%)",
           "priceRange": "R$ 420 a R$ 720 (ref. BR)",
@@ -9276,143 +9025,13 @@
           "linkedPerfumeId": "par-fun-mandarine"
         },
         {
-          "name": "Umbro EDGE Deo Colônia",
+          "name": "Umbro EDGE",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
           "searchQuery": "Água de Cheiro Umbro EDGE Deo Colônia comprar",
           "description": "Compartilha notas de Mandarina, Rosa, Patchouli na proposta amadeirado cítrico (Deo Colônia (8 a 12%)).",
           "linkedPerfumeId": "agua-de-cheiro-umbro-edge-deo-colonia"
-        }
-      ]
-    }
-  },
-  {
-    "id": "ck-euphoria-edp",
-    "name": "Euphoria Eau de Parfum",
-    "brand": "Calvin Klein",
-    "line": "Euphoria",
-    "imageUrl": "/images/perfumes/ck-euphoria-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Oriental Floral Romã Orquídea",
-    "perfumer": "Dominique Ropion, Carlos Benaïm e Loc Dong",
-    "year": 2005,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Euphoria (Oriental Floral Romã Orquídea)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#7B3459",
-    "bottleAccentHex": "#B6B9BE",
-    "bottleMeaning": "Identidade visual da linha Euphoria com foco em acordes de amadeirado e frutado.",
-    "summary": "Clássico noturno envolvente com romã exuberante e caqui abrindo para orquídea negra, lótus e madeira de mogno com âmbar cremoso.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Eventos"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 60,
-      "verao": 28,
-      "outono": 90,
-      "dia": 44,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 86
-      },
-      {
-        "name": "frutado",
-        "pct": 84
-      },
-      {
-        "name": "doce",
-        "pct": 82
-      },
-      {
-        "name": "âmbar",
-        "pct": 80
-      },
-      {
-        "name": "atalcado",
-        "pct": 74
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Romã",
-        "Caqui",
-        "Acorde Verde"
-      ],
-      "coracao": [
-        "Orquídea Negra",
-        "Lótus",
-        "Champaca"
-      ],
-      "fundo": [
-        "Mogno",
-        "Âmbar",
-        "Violeta Negra",
-        "Chantilly"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Calvin Klein Euphoria Eau de Parfum (50ml, 100ml)",
-        "brand": "Calvin Klein",
-        "priceRange": "R$ 420 a R$ 580 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Calvin Klein Euphoria Eau de Parfum comprar",
-        "note": "Variação oficial EDP (15 a 20%) dentro da linha Euphoria de Calvin Klein."
-      },
-      "similares": [
-        {
-          "name": "Essencial Atrai",
-          "brand": "Natura",
-          "similarityLabel": "Alta afinidade amadeirado e frutado (97%)",
-          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
-          "searchQuery": "Natura Essencial Atrai comprar",
-          "description": "Compartilha notas de Âmbar, Violeta Negra na proposta floral (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "natura-essencial-atrai"
-        },
-        {
-          "name": "Far Away Sensual Embrace",
-          "brand": "Avon",
-          "similarityLabel": "Proposta frutado e doce semelhante (78%)",
-          "priceRange": "R$ 45 a R$ 145 (ref. BR)",
-          "searchQuery": "Avon Far Away Sensual Embrace comprar",
-          "description": "Compartilha notas de Orquídea Negra, Âmbar na proposta oriental floral (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "avon-far-away-sensual-embrace"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Cher",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo direto (81% afim)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Cher comprar",
-          "description": "Compartilha notas de Romã, Caqui, Acorde Verde na proposta oriental floral romã (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-cher"
-        },
-        {
-          "name": "Elian",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 145 a R$ 179 (ref. BR)",
-          "searchQuery": "In The Box Perfumes Elian comprar",
-          "description": "Compartilha notas de Âmbar na proposta oriental amadeirado jasmim (EDP (15 a 20%)).",
-          "linkedPerfumeId": "itb-elian"
         }
       ]
     }
@@ -9662,7 +9281,7 @@
           "linkedPerfumeId": "par-fun-se"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -9885,7 +9504,7 @@
       },
       "similares": [
         {
-          "name": "Flora Gorgeous Gardenia Eau de Parfum",
+          "name": "Flora Gorgeous Gardenia",
           "brand": "Gucci",
           "similarityLabel": "Alta afinidade amadeirado e doce (92%)",
           "priceRange": "R$ 620 a R$ 840 (ref. BR)",
@@ -10132,7 +9751,7 @@
       },
       "similares": [
         {
-          "name": "Essencial Oud Pimenta Deo Parfum",
+          "name": "Essencial Oud Pimenta",
           "brand": "Natura",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (76%)",
           "priceRange": "R$ 259 a R$ 299 (ref. BR)",
@@ -10267,7 +9886,7 @@
       ],
       "inspirados": [
         {
-          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford -",
+          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (77%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -10298,7 +9917,7 @@
   },
   {
     "id": "ck-euphoria-men-edt",
-    "name": "Euphoria Men Eau de Toilette",
+    "name": "Euphoria Men",
     "brand": "Calvin Klein",
     "line": "Euphoria",
     "imageUrl": "/images/perfumes/ck-euphoria-men-edt.png",
@@ -10389,7 +10008,7 @@
           "linkedPerfumeId": "coffee-man"
         },
         {
-          "name": "Raiz Eau de Parfum",
+          "name": "Raiz",
           "brand": "Phebo",
           "similarityLabel": "Alta afinidade amadeirado e especiado (97%)",
           "priceRange": "R$ 260 a R$ 310 (ref. BR)",
@@ -10782,7 +10401,7 @@
       ],
       "inspirados": [
         {
-          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives -",
+          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -10800,7 +10419,7 @@
           "linkedPerfumeId": "thera-afrodite"
         },
         {
-          "name": "Eliana Glamour Desodorante Colônia",
+          "name": "Eliana Glamour",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 109 a R$ 139 (ref. BR)",
@@ -11030,7 +10649,7 @@
           "linkedPerfumeId": "bond-no-9-chez-bond"
         },
         {
-          "name": "Terroir Nº 08 Deo Colônia",
+          "name": "Terroir Nº 08",
           "brand": "Avatim",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (94%)",
           "priceRange": "R$ 140 a R$ 175 (ref. BR)",
@@ -11319,7 +10938,7 @@
           "linkedPerfumeId": "valentino-viegas-citrus-eclat"
         },
         {
-          "name": "Absinto Arabian Nigths Feminino Deo colônia",
+          "name": "Absinto Arabian Nigths Feminino",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -11574,7 +11193,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -11583,7 +11202,7 @@
           "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
         },
         {
-          "name": "CVI - Inspiração Olfativa Bad Boy | Carolina Herrera -",
+          "name": "CVI - Inspiração Olfativa Bad Boy | Carolina Herrera",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -11727,7 +11346,7 @@
           "linkedPerfumeId": "brian-peterson-lv-classique-intense"
         },
         {
-          "name": "Lily Eau de Parfum",
+          "name": "Lily",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -11855,7 +11474,7 @@
           "linkedPerfumeId": "par-fun-italian-blue"
         },
         {
-          "name": "Spray Perfumado Mareô Água de Colônia",
+          "name": "Spray Perfumado Mareô",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 120 a R$ 170 (ref. BR)",
@@ -12083,7 +11702,7 @@
       },
       "similares": [
         {
-          "name": "Luna Rossa Ocean Eau de Parfum",
+          "name": "Luna Rossa Ocean",
           "brand": "Prada",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -12125,7 +11744,7 @@
   },
   {
     "id": "ck-obsession-edp",
-    "name": "Obsession Eau de Parfum",
+    "name": "Obsession",
     "brand": "Calvin Klein",
     "line": "Obsession",
     "imageUrl": "/images/perfumes/ck-obsession-edp.png",
@@ -12870,7 +12489,7 @@
           "linkedPerfumeId": "thera-artemis"
         },
         {
-          "name": "Regnum Opus Eau de Parfum",
+          "name": "Regnum Opus",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (91%)",
           "priceRange": "R$ 155 a R$ 189 (ref. BR)",
@@ -12879,7 +12498,7 @@
           "linkedPerfumeId": "itb-regnum-opus"
         },
         {
-          "name": "Empire Gold Desodorante Colônia",
+          "name": "Empire Gold",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 159 a R$ 199 (ref. BR)",
@@ -12987,7 +12606,7 @@
           "linkedPerfumeId": "calvin-klein-ck-one-gold"
         },
         {
-          "name": "Explorer Eau de Parfum",
+          "name": "Explorer",
           "brand": "Montblanc",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (90%)",
           "priceRange": "R$ 390 a R$ 550 (ref. BR)",
@@ -13389,7 +13008,7 @@
       ],
       "inspirados": [
         {
-          "name": "LVII - Inspiração Olfativa My Way | Giorgio Armani -",
+          "name": "LVII - Inspiração Olfativa My Way | Giorgio Armani",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -13785,7 +13404,7 @@
           "linkedPerfumeId": "par-fun-ventus-ela"
         },
         {
-          "name": "Spray Perfumado Mareô Água de Colônia",
+          "name": "Spray Perfumado Mareô",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 120 a R$ 170 (ref. BR)",

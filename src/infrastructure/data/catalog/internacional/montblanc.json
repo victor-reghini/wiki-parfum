@@ -366,7 +366,7 @@
           "linkedPerfumeId": "valentino-viegas-opera-hell"
         },
         {
-          "name": "Umbro EDGE Deo Colônia",
+          "name": "Umbro EDGE",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -718,7 +718,7 @@
       },
       "similares": [
         {
-          "name": "Elysée Blanc Eau de Parfum",
+          "name": "Elysée Blanc",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
           "priceRange": "R$ 269 a R$ 319 (ref. BR)",
@@ -727,7 +727,7 @@
           "linkedPerfumeId": "boticario-elysee-blanc"
         },
         {
-          "name": "Claudia Leitte Desodorante Colônia",
+          "name": "Claudia Leitte",
           "brand": "Jequiti",
           "similarityLabel": "Alta afinidade frutado e floral branco (90%)",
           "priceRange": "R$ 110 a R$ 149 (ref. BR)",
@@ -747,7 +747,7 @@
           "linkedPerfumeId": "thera-antiokia"
         },
         {
-          "name": "Mayar Eau de Parfum",
+          "name": "Mayar",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (78%)",
           "priceRange": "R$ 179 a R$ 239 (ref. BR)",
@@ -888,7 +888,7 @@
   },
   {
     "id": "montblanc-explorer-edp",
-    "name": "Explorer Eau de Parfum",
+    "name": "Explorer",
     "brand": "Montblanc",
     "line": "Explorer",
     "imageUrl": "/images/perfumes/montblanc-explorer-edp.png",
@@ -1375,7 +1375,7 @@
           "linkedPerfumeId": "granado-figo"
         },
         {
-          "name": "Ralph's Club Eau de Parfum",
+          "name": "Ralph's Club",
           "brand": "Ralph Lauren",
           "similarityLabel": "Proposta amadeirado e aromático semelhante (76%)",
           "priceRange": "R$ 580 a R$ 760 (ref. BR)",
@@ -1490,7 +1490,7 @@
       },
       "similares": [
         {
-          "name": "Acqua di Giò Eau de Toilette",
+          "name": "Acqua di Giò",
           "brand": "Giorgio Armani",
           "similarityLabel": "Proposta cítrico e aquático semelhante (84%)",
           "priceRange": "R$ 580 a R$ 720 (ref. BR)",
@@ -1519,7 +1519,7 @@
           "linkedPerfumeId": "nuancielo-n047"
         },
         {
-          "name": "Lisboa Colombo Avenida do Colegio Militar EDT",
+          "name": "Lisboa Colombo Avenida do Colegio Militar",
           "brand": "Zara",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 149 a R$ 199 (ref. BR)",
@@ -1528,7 +1528,7 @@
           "linkedPerfumeId": "zara-lisboa-edt"
         },
         {
-          "name": "Cebolinha Desodorante Colônia",
+          "name": "Cebolinha",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (88% afim)",
           "priceRange": "R$ 24 a R$ 55 (ref. BR)",
@@ -1625,7 +1625,7 @@
       },
       "similares": [
         {
-          "name": "Fleur de Peau Eau de Parfum",
+          "name": "Fleur de Peau",
           "brand": "Diptyque",
           "similarityLabel": "Alta afinidade almiscarado e atalcado (93%)",
           "priceRange": "R$ 1.250 a R$ 1.690 (ref. BR)",
@@ -1634,7 +1634,7 @@
           "linkedPerfumeId": "diptyque-fleur-de-peau"
         },
         {
-          "name": "Burberry Touch for Men Eau de Toilette",
+          "name": "Burberry Touch for Men",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade almiscarado e atalcado (91%)",
           "priceRange": "R$ 340 a R$ 450 (ref. BR)",
@@ -1663,7 +1663,7 @@
           "linkedPerfumeId": "dunhill-pure"
         },
         {
-          "name": "Yes Nós Temos Banana Parfum",
+          "name": "Yes Nós Temos Banana",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 310 a R$ 400 (ref. BR)",
@@ -1676,7 +1676,7 @@
   },
   {
     "id": "montblanc-femme-de",
-    "name": "Femme de",
+    "name": "Femme de Montblanc",
     "brand": "Montblanc",
     "line": "Femme",
     "imageUrl": "/images/perfumes/montblanc-femme-de.png",
@@ -1791,7 +1791,7 @@
           "linkedPerfumeId": "par-fun-ventus-ela"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -1932,7 +1932,7 @@
   },
   {
     "id": "montblanc-individuel",
-    "name": "Individuel Eau de Toilette",
+    "name": "Individuel",
     "brand": "Montblanc",
     "line": "Individuel",
     "imageUrl": "/images/perfumes/montblanc-individuel.png",
@@ -2458,138 +2458,8 @@
     }
   },
   {
-    "id": "montblanc-legend-blue",
-    "name": "Legend Blue",
-    "brand": "Montblanc",
-    "line": "Legend",
-    "imageUrl": "/images/perfumes/montblanc-legend-blue.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "EDP",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Amadeirado Aromático",
-    "perfumer": "Montblanc",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "7h a 9h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco azul-real translúcido com tampa prateada escovada",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#1E4B85",
-    "bottleAccentHex": "#B5C0C8",
-    "bottleMeaning": "Frasco original de Montblanc alinhado à assinatura amadeirado aromático.",
-    "summary": "Aromático limpo e elegante que abre com hortelã e lavanda frescas sobre cedro, sândalo e ambroxan mineral.",
-    "occasions": [
-      "Trabalho",
-      "Dia a dia",
-      "Primavera",
-      "Verão"
-    ],
-    "climateStats": {
-      "inverno": 54,
-      "primavera": 88,
-      "verao": 92,
-      "outono": 76,
-      "dia": 92,
-      "noite": 62
-    },
-    "accords": [
-      {
-        "name": "aromático",
-        "pct": 92
-      },
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "lavanda",
-        "pct": 84
-      },
-      {
-        "name": "fresco",
-        "pct": 82
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Lavanda",
-        "Hortelã"
-      ],
-      "coracao": [
-        "Sândalo",
-        "Cedro"
-      ],
-      "fundo": [
-        "Ambroxan",
-        "Musgo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montblanc Legend Blue (100ml)",
-        "brand": "Montblanc",
-        "priceRange": "R$ 440 a R$ 590 (ref. BR)",
-        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
-        "searchQuery": "Montblanc Legend Blue comprar",
-        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
-      },
-      "similares": [
-        {
-          "name": "Ralph's Club Eau de Parfum",
-          "brand": "Ralph Lauren",
-          "similarityLabel": "Alta afinidade aromático e amadeirado (97%)",
-          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
-          "searchQuery": "Ralph Lauren Ralph's Club Eau de Parfum comprar",
-          "description": "Compartilha notas de Lavanda, Cedro na proposta amadeirado aromático lavandina sálvia (EDP (15 a 20%)).",
-          "linkedPerfumeId": "rl-ralphs-club-edp"
-        },
-        {
-          "name": "Sedley Eau de Parfum",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Proposta aromático e amadeirado semelhante (87%)",
-          "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
-          "searchQuery": "Parfums de Marly Sedley Eau de Parfum comprar",
-          "description": "Compartilha notas de Lavanda, Hortelã, Sândalo na proposta amadeirado aromático hortelã limão (EDP (15 a 20%)).",
-          "linkedPerfumeId": "pdm-sedley-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Amber Oud Carbon Edition",
-          "brand": "Al Haramain",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 329 a R$ 419 (ref. BR)",
-          "searchQuery": "Al Haramain Amber Oud Carbon Edition comprar",
-          "description": "Compartilha notas de Lavanda, Cedro, Musgo na proposta fougère verde amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-haramain-amber-oud-carbon"
-        },
-        {
-          "name": "Yeah!",
-          "brand": "Maison Alhambra",
-          "similarityLabel": "Contratipo de perfil próximo (75%)",
-          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
-          "searchQuery": "Maison Alhambra Yeah! comprar",
-          "description": "Compartilha notas de Cedro na proposta aromático frutado amadeirado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-alhambra-yeah"
-        },
-        {
-          "name": "Kaiak Urbe",
-          "brand": "Natura",
-          "similarityLabel": "Alternativa acessível (89% afim)",
-          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
-          "searchQuery": "Natura Kaiak Urbe 100ml comprar",
-          "description": "Compartilha notas de Lavanda, Hortelã, Sândalo na proposta aromático especiado moderado (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "kaiak-urbe"
-        }
-      ]
-    }
-  },
-  {
     "id": "montblanc-legend-edt",
-    "name": "Legend Eau de Toilette",
+    "name": "Legend",
     "brand": "Montblanc",
     "line": "Legend",
     "imageUrl": "/images/perfumes/montblanc-legend-edt.png",
@@ -2724,6 +2594,136 @@
           "searchQuery": "Avon 300 Km h Electric 100ml comprar",
           "description": "Compartilha notas de Lavanda, Maçã Vermelha na proposta ervas cítrico amadeirado (Deo Colônia (6 a 10%)).",
           "linkedPerfumeId": "avon-300-kmh-electric"
+        }
+      ]
+    }
+  },
+  {
+    "id": "montblanc-legend-blue",
+    "name": "Legend Blue",
+    "brand": "Montblanc",
+    "line": "Legend",
+    "imageUrl": "/images/perfumes/montblanc-legend-blue.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "EDP",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Amadeirado Aromático",
+    "perfumer": "Montblanc",
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "7h a 9h",
+    "projection": "Moderada (1h30)",
+    "bottleColorType": "Frasco azul-real translúcido com tampa prateada escovada",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#1E4B85",
+    "bottleAccentHex": "#B5C0C8",
+    "bottleMeaning": "Frasco original de Montblanc alinhado à assinatura amadeirado aromático.",
+    "summary": "Aromático limpo e elegante que abre com hortelã e lavanda frescas sobre cedro, sândalo e ambroxan mineral.",
+    "occasions": [
+      "Trabalho",
+      "Dia a dia",
+      "Primavera",
+      "Verão"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 88,
+      "verao": 92,
+      "outono": 76,
+      "dia": 92,
+      "noite": 62
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 92
+      },
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "lavanda",
+        "pct": 84
+      },
+      {
+        "name": "fresco",
+        "pct": 82
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Lavanda",
+        "Hortelã"
+      ],
+      "coracao": [
+        "Sândalo",
+        "Cedro"
+      ],
+      "fundo": [
+        "Ambroxan",
+        "Musgo"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Montblanc Legend Blue (100ml)",
+        "brand": "Montblanc",
+        "priceRange": "R$ 440 a R$ 590 (ref. BR)",
+        "stores": "Sephora Brasil, Beleza na Web, Época Cosméticos e grandes perfumarias",
+        "searchQuery": "Montblanc Legend Blue comprar",
+        "note": "Versão oficial EDP comercializada regularmente no mercado brasileiro."
+      },
+      "similares": [
+        {
+          "name": "Ralph's Club",
+          "brand": "Ralph Lauren",
+          "similarityLabel": "Alta afinidade aromático e amadeirado (97%)",
+          "priceRange": "R$ 580 a R$ 760 (ref. BR)",
+          "searchQuery": "Ralph Lauren Ralph's Club Eau de Parfum comprar",
+          "description": "Compartilha notas de Lavanda, Cedro na proposta amadeirado aromático lavandina sálvia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "rl-ralphs-club-edp"
+        },
+        {
+          "name": "Sedley",
+          "brand": "Parfums de Marly",
+          "similarityLabel": "Proposta aromático e amadeirado semelhante (87%)",
+          "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
+          "searchQuery": "Parfums de Marly Sedley Eau de Parfum comprar",
+          "description": "Compartilha notas de Lavanda, Hortelã, Sândalo na proposta amadeirado aromático hortelã limão (EDP (15 a 20%)).",
+          "linkedPerfumeId": "pdm-sedley-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Amber Oud Carbon Edition",
+          "brand": "Al Haramain",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 329 a R$ 419 (ref. BR)",
+          "searchQuery": "Al Haramain Amber Oud Carbon Edition comprar",
+          "description": "Compartilha notas de Lavanda, Cedro, Musgo na proposta fougère verde amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-haramain-amber-oud-carbon"
+        },
+        {
+          "name": "Yeah!",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
+          "searchQuery": "Maison Alhambra Yeah! comprar",
+          "description": "Compartilha notas de Cedro na proposta aromático frutado amadeirado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-yeah"
+        },
+        {
+          "name": "Kaiak Urbe",
+          "brand": "Natura",
+          "similarityLabel": "Alternativa acessível (89% afim)",
+          "priceRange": "R$ 149 a R$ 179 (ref. BR)",
+          "searchQuery": "Natura Kaiak Urbe 100ml comprar",
+          "description": "Compartilha notas de Lavanda, Hortelã, Sândalo na proposta aromático especiado moderado (Deo Colônia (8 a 12%)).",
+          "linkedPerfumeId": "kaiak-urbe"
         }
       ]
     }
@@ -2967,7 +2967,7 @@
           "linkedPerfumeId": "ohana-kameala-wesal"
         },
         {
-          "name": "Attract Desodorante Colônia",
+          "name": "Attract",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (87% afim)",
           "priceRange": "R$ 115 a R$ 145 (ref. BR)",
@@ -3200,7 +3200,7 @@
           "linkedPerfumeId": "chanel-bleu-all-over-spray"
         },
         {
-          "name": "Zaad Expedition Eau de Parfum",
+          "name": "Zaad Expedition",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade cítrico e amadeirado (97%)",
           "priceRange": "R$ 299 a R$ 349 (ref. BR)",
@@ -3233,7 +3233,7 @@
   },
   {
     "id": "montblanc-legend-spirit",
-    "name": "Legend Spirit Eau de Toilette",
+    "name": "Legend Spirit",
     "brand": "Montblanc",
     "line": "Legend",
     "imageUrl": "/images/perfumes/montblanc-legend-spirit.png",
@@ -3317,7 +3317,7 @@
       },
       "similares": [
         {
-          "name": "Zaad Arctic Eau de Parfum",
+          "name": "Zaad Arctic",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade cítrico e aquático (97%)",
           "priceRange": "R$ 299 a R$ 349 (ref. BR)",
@@ -3326,7 +3326,7 @@
           "linkedPerfumeId": "zaad-arctic-edp"
         },
         {
-          "name": "Eudora H Acqua Desodorante Colônia",
+          "name": "Eudora H Acqua",
           "brand": "Eudora",
           "similarityLabel": "Alta afinidade cítrico e aquático (97%)",
           "priceRange": "R$ 134 a R$ 159 (ref. BR)",
@@ -3337,7 +3337,7 @@
       ],
       "inspirados": [
         {
-          "name": "Pride Eau de Parfum",
+          "name": "Pride",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 145 a R$ 179 (ref. BR)",
@@ -3583,7 +3583,7 @@
           "linkedPerfumeId": "adidas-extreme-power"
         },
         {
-          "name": "Le Beau Eau de Toilette",
+          "name": "Le Beau",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (84%)",
           "priceRange": "R$ 530 a R$ 690 (ref. BR)",
@@ -3603,7 +3603,7 @@
           "linkedPerfumeId": "brian-peterson-cxi"
         },
         {
-          "name": "Alpha Blanche Eau de Parfum",
+          "name": "Alpha Blanche",
           "brand": "Nuancielo",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 135 a R$ 169 (ref. BR)",
@@ -3871,6 +3871,134 @@
     }
   },
   {
+    "id": "montblanc-signature-edp",
+    "name": "Signature",
+    "brand": "Montblanc",
+    "line": "Signature",
+    "imageUrl": "/images/perfumes/montblanc-signature-edp.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França / Alemanha",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Oriental Floral Baunilha Clementina Almíscar",
+    "perfumer": "Perfumaria Montblanc",
+    "year": 2020,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Signature (Oriental Floral Baunilha Clementina Almíscar)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#F7F5F2",
+    "bottleAccentHex": "#C5A058",
+    "bottleMeaning": "Identidade visual da linha Signature com foco em baunilha e atalcado.",
+    "summary": "Signature Eau de Parfum de Montblanc traz perfil oriental floral baunilha clementina almíscar com notas de Clementina, Magnólia, Baunilha.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Trabalho",
+      "Outono",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 86,
+      "primavera": 86,
+      "verao": 70,
+      "outono": 84,
+      "dia": 88,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 92
+      },
+      {
+        "name": "atalcado",
+        "pct": 88
+      },
+      {
+        "name": "almiscarado",
+        "pct": 86
+      },
+      {
+        "name": "cítrico",
+        "pct": 78
+      },
+      {
+        "name": "doce",
+        "pct": 76
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Clementina"
+      ],
+      "coracao": [
+        "Magnólia",
+        "Ylang-Ylang",
+        "Peônia"
+      ],
+      "fundo": [
+        "Baunilha",
+        "Almíscar Branco",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Montblanc Signature Eau de Parfum (50ml, 100ml)",
+        "brand": "Montblanc",
+        "priceRange": "R$ 420 a R$ 580 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Montblanc Signature Eau de Parfum comprar",
+        "note": "Versão oficial EDP (15 a 20%) dentro da linha Signature de Montblanc."
+      },
+      "similares": [
+        {
+          "name": "Good Girl Blush Tweed Talk",
+          "brand": "Carolina Herrera",
+          "similarityLabel": "Proposta baunilha e atalcado semelhante (84%)",
+          "priceRange": "R$ 490 a R$ 820 (ref. BR)",
+          "searchQuery": "Carolina Herrera Good Girl Blush Tweed Talk comprar",
+          "description": "Compartilha notas de Ylang-Ylang, Peônia, Baunilha na proposta oriental floral (EDP (15 a 20%)).",
+          "linkedPerfumeId": "carolina-herrera-good-girl-blush-tweed-talk"
+        },
+        {
+          "name": "Nativa SPA Quinoa",
+          "brand": "O Boticário",
+          "similarityLabel": "Proposta baunilha e atalcado semelhante (79%)",
+          "priceRange": "R$ 84 a R$ 109 (ref. BR)",
+          "searchQuery": "O Boticario Nativa SPA Quinoa Body Splash comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar Branco na proposta oriental baunilha amêndoa quinoa (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "nativa-spa-quinoa-splash"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Isidore",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (80%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Isidore comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar Branco na proposta oriental floral algodão-doce (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-isidore"
+        },
+        {
+          "name": "D'Hiver",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
+          "searchQuery": "Nuancielo D'Hiver comprar",
+          "description": "Compartilha notas de Baunilha, Almíscar Branco na proposta oriental baunilha amendoado (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-dhiver"
+        }
+      ]
+    }
+  },
+  {
     "id": "montblanc-signature-absolue",
     "name": "Signature Absolue",
     "brand": "Montblanc",
@@ -4003,134 +4131,6 @@
     }
   },
   {
-    "id": "montblanc-signature-edp",
-    "name": "Signature Eau de Parfum",
-    "brand": "Montblanc",
-    "line": "Signature",
-    "imageUrl": "/images/perfumes/montblanc-signature-edp.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França / Alemanha",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Oriental Floral Baunilha Clementina Almíscar",
-    "perfumer": "Perfumaria Montblanc",
-    "year": 2020,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Signature (Oriental Floral Baunilha Clementina Almíscar)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#F7F5F2",
-    "bottleAccentHex": "#C5A058",
-    "bottleMeaning": "Identidade visual da linha Signature com foco em baunilha e atalcado.",
-    "summary": "Signature Eau de Parfum de Montblanc traz perfil oriental floral baunilha clementina almíscar com notas de Clementina, Magnólia, Baunilha.",
-    "occasions": [
-      "Dia",
-      "Primavera",
-      "Trabalho",
-      "Outono",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 86,
-      "primavera": 86,
-      "verao": 70,
-      "outono": 84,
-      "dia": 88,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 92
-      },
-      {
-        "name": "atalcado",
-        "pct": 88
-      },
-      {
-        "name": "almiscarado",
-        "pct": 86
-      },
-      {
-        "name": "cítrico",
-        "pct": 78
-      },
-      {
-        "name": "doce",
-        "pct": 76
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Clementina"
-      ],
-      "coracao": [
-        "Magnólia",
-        "Ylang-Ylang",
-        "Peônia"
-      ],
-      "fundo": [
-        "Baunilha",
-        "Almíscar Branco",
-        "Benjoim"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Montblanc Signature Eau de Parfum (50ml, 100ml)",
-        "brand": "Montblanc",
-        "priceRange": "R$ 420 a R$ 580 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Montblanc Signature Eau de Parfum comprar",
-        "note": "Versão oficial EDP (15 a 20%) dentro da linha Signature de Montblanc."
-      },
-      "similares": [
-        {
-          "name": "Good Girl Blush Tweed Talk",
-          "brand": "Carolina Herrera",
-          "similarityLabel": "Proposta baunilha e atalcado semelhante (84%)",
-          "priceRange": "R$ 490 a R$ 820 (ref. BR)",
-          "searchQuery": "Carolina Herrera Good Girl Blush Tweed Talk comprar",
-          "description": "Compartilha notas de Ylang-Ylang, Peônia, Baunilha na proposta oriental floral (EDP (15 a 20%)).",
-          "linkedPerfumeId": "carolina-herrera-good-girl-blush-tweed-talk"
-        },
-        {
-          "name": "Nativa SPA Quinoa Body Splash",
-          "brand": "O Boticário",
-          "similarityLabel": "Proposta baunilha e atalcado semelhante (79%)",
-          "priceRange": "R$ 84 a R$ 109 (ref. BR)",
-          "searchQuery": "O Boticario Nativa SPA Quinoa Body Splash comprar",
-          "description": "Compartilha notas de Baunilha, Almíscar Branco na proposta oriental baunilha amêndoa quinoa (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "nativa-spa-quinoa-splash"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Isidore",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (80%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Isidore comprar",
-          "description": "Compartilha notas de Baunilha, Almíscar Branco na proposta oriental floral algodão-doce (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-isidore"
-        },
-        {
-          "name": "D'Hiver",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 145 a R$ 175 (ref. BR)",
-          "searchQuery": "Nuancielo D'Hiver comprar",
-          "description": "Compartilha notas de Baunilha, Almíscar Branco na proposta oriental baunilha amendoado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-dhiver"
-        }
-      ]
-    }
-  },
-  {
     "id": "montblanc-signature-elixir",
     "name": "Signature Elixir",
     "brand": "Montblanc",
@@ -4221,7 +4221,7 @@
           "linkedPerfumeId": "dkny-pure-dkny"
         },
         {
-          "name": "Floratta Gold Desodorante Colônia",
+          "name": "Floratta Gold",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (89%)",
           "priceRange": "R$ 135 a R$ 165 (ref. BR)",
@@ -4580,7 +4580,7 @@
           "linkedPerfumeId": "escada-sentiment"
         },
         {
-          "name": "L'Homme Idéal Eau de Parfum",
+          "name": "L'Homme Idéal",
           "brand": "Guerlain",
           "similarityLabel": "Proposta amadeirado e cítrico semelhante (83%)",
           "priceRange": "R$ 590 a R$ 740 (ref. BR)",

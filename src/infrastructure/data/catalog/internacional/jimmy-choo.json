@@ -500,7 +500,7 @@
           "linkedPerfumeId": "khadlaj-shiyaaka-blue"
         },
         {
-          "name": "Exclusive - - Versão de Bolsa",
+          "name": "Exclusive - Versão de Bolsa",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 60 a R$ 110 (ref. BR)",
@@ -612,13 +612,13 @@
           "linkedPerfumeId": "dg-devotion-edp-intense"
         },
         {
-          "name": "Donna Intense Born In Roma",
+          "name": "Donna Born in Roma Intense",
           "brand": "Valentino",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 550 a R$ 700 (ref. BR)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
           "searchQuery": "Valentino Donna Intense Born In Roma comprar",
           "description": "Compartilha notas de Jasmim, Baunilha na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "valentino-donna-intense-born-in-roma"
+          "linkedPerfumeId": "valentino-donna-bir-intense"
         }
       ],
       "inspirados": [
@@ -745,7 +745,7 @@
           "linkedPerfumeId": "kenzo-flower-in-the-air"
         },
         {
-          "name": "5th Avenue Eau de Parfum",
+          "name": "5th Avenue",
           "brand": "Elizabeth Arden",
           "similarityLabel": "Proposta floral branco e frutado semelhante (77%)",
           "priceRange": "R$ 180 a R$ 260 (ref. BR)",
@@ -1305,7 +1305,7 @@
           "linkedPerfumeId": "armaf-the-lions-club-courageux"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -1534,7 +1534,7 @@
       },
       "similares": [
         {
-          "name": "Nativa SPA Morango Ruby Body Splash",
+          "name": "Nativa SPA Morango Ruby",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
           "priceRange": "R$ 65 a R$ 89 (ref. BR)",
@@ -1543,7 +1543,7 @@
           "linkedPerfumeId": "boticario-nativa-spa-morango-ruby-splash"
         },
         {
-          "name": "Niina Secrets Bloom Deo Colônia",
+          "name": "Niina Secrets Bloom",
           "brand": "Eudora",
           "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
           "priceRange": "R$ 119 a R$ 145 (ref. BR)",
@@ -1554,7 +1554,7 @@
       ],
       "inspirados": [
         {
-          "name": "Gardenia Eau de Parfum",
+          "name": "Gardenia",
           "brand": "Zara",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 159 a R$ 219 (ref. BR)",
@@ -1701,7 +1701,7 @@
           "linkedPerfumeId": "brian-peterson-lxxxiv-scandal-absolu"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -2185,7 +2185,7 @@
       },
       "similares": [
         {
-          "name": "Zaad Expedition Eau de Parfum",
+          "name": "Zaad Expedition",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade cítrico e fresco (97%)",
           "priceRange": "R$ 299 a R$ 349 (ref. BR)",
@@ -2194,7 +2194,7 @@
           "linkedPerfumeId": "zaad-expedition-edp"
         },
         {
-          "name": "Sedley Eau de Parfum",
+          "name": "Sedley",
           "brand": "Parfums de Marly",
           "similarityLabel": "Alta afinidade cítrico e fresco (92%)",
           "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
@@ -2359,6 +2359,141 @@
           "searchQuery": "Hinode Enigma comprar",
           "description": "Compartilha notas de Mandarina, Maçã, Lavanda na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
           "linkedPerfumeId": "hinode-enigma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jimmy-choo-man-parfum",
+    "name": "Man",
+    "brand": "Jimmy Choo",
+    "line": "Man",
+    "imageUrl": "/images/perfumes/jimmy-choo-man-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "França",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Familia Olfativa:",
+    "perfumer": "Equipe Jimmy Choo",
+    "concentration": "Parfum",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "9h a 12h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco oficial Jimmy Choo alinhado à proposta familia olfativa:",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#B67C3D",
+    "bottleAccentHex": "#C9A258",
+    "bottleMeaning": "Criação Jimmy Choo centrada nos acordes amadeirado e âmbar.",
+    "summary": "Man Parfum, de Jimmy Choo, apresenta construção familia olfativa: voltada ao público masculino. Abre com Bergamota e Pimenta do Reino, evolui com Lavanda e Flor de Laranjeira e firma base de Âmbar e Benzoina.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 78,
+      "verao": 48,
+      "outono": 88,
+      "dia": 62,
+      "noite": 90
+    },
+    "accords": [
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 83
+      },
+      {
+        "name": "cítrico",
+        "pct": 80
+      },
+      {
+        "name": "especiado",
+        "pct": 75
+      },
+      {
+        "name": "lavanda",
+        "pct": 72
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Pimenta do Reino"
+      ],
+      "coracao": [
+        "Lavanda",
+        "Flor de Laranjeira"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Benzoina",
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Jimmy Choo Man Parfum (100ml)",
+        "brand": "Jimmy Choo",
+        "priceRange": "R$ 490 a R$ 630 (ref. BR)",
+        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
+        "searchQuery": "Jimmy Choo Man Parfum comprar",
+        "note": "Versão oficial Parfum de Jimmy Choo comercializada no Brasil."
+      },
+      "similares": [
+        {
+          "name": "Luna Rossa Sport",
+          "brand": "Prada",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 520 a R$ 620 (ref. BR)",
+          "searchQuery": "Prada Luna Rossa Sport comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "prada-luna-rossa-sport"
+        },
+        {
+          "name": "Deep Energy",
+          "brand": "Adidas",
+          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
+          "priceRange": "R$ 75 a R$ 135 (ref. BR)",
+          "searchQuery": "Adidas Deep Energy comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
+          "linkedPerfumeId": "adidas-deep-energy"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Profondo",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
+          "searchQuery": "Par Fun Profondo comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Patchouli na proposta amadeirado âmbar (EDP (15 a 20%)).",
+          "linkedPerfumeId": "par-fun-profondo"
+        },
+        {
+          "name": "WESAL",
+          "brand": "Ohana Kameala",
+          "similarityLabel": "Contratipo de perfil próximo (79%)",
+          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
+          "searchQuery": "Ohana Kameala WESAL comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Flor de Laranjeira na proposta baunilha amadeirado (EDP (15 a 22%)).",
+          "linkedPerfumeId": "ohana-kameala-wesal"
+        },
+        {
+          "name": "Portinari",
+          "brand": "O Boticário",
+          "similarityLabel": "Alternativa acessível (90% afim)",
+          "priceRange": "R$ 160 a R$ 190 (ref. BR)",
+          "searchQuery": "O Boticario Portinari Desodorante Colonia comprar",
+          "description": "Compartilha notas de Bergamota, Lavanda, Âmbar na proposta chipre amadeirado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "boticario-portinari-deo-colonia"
         }
       ]
     }
@@ -2596,7 +2731,7 @@
           "linkedPerfumeId": "hugo-boss-boss-bottled-intense"
         },
         {
-          "name": "Egeo Spicy Vibe Desodorante Colônia",
+          "name": "Egeo Spicy Vibe",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (90%)",
           "priceRange": "R$ 134 a R$ 159 (ref. BR)",
@@ -2607,7 +2742,7 @@
       ],
       "inspirados": [
         {
-          "name": "LIV - Inspiração Olfativa Herod | Parfums de Marly -",
+          "name": "LIV - Inspiração Olfativa Herod | Parfums de Marly",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -2766,141 +2901,6 @@
     }
   },
   {
-    "id": "jimmy-choo-man-parfum",
-    "name": "Man Parfum",
-    "brand": "Jimmy Choo",
-    "line": "Man",
-    "imageUrl": "/images/perfumes/jimmy-choo-man-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "França",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Jimmy Choo",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Jimmy Choo alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Jimmy Choo centrada nos acordes amadeirado e âmbar.",
-    "summary": "Man Parfum, de Jimmy Choo, apresenta construção familia olfativa: voltada ao público masculino. Abre com Bergamota e Pimenta do Reino, evolui com Lavanda e Flor de Laranjeira e firma base de Âmbar e Benzoina.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "lavanda",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Pimenta do Reino"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Flor de Laranjeira"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Benzoina",
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Jimmy Choo Man Parfum (100ml)",
-        "brand": "Jimmy Choo",
-        "priceRange": "R$ 490 a R$ 630 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Jimmy Choo Man Parfum comprar",
-        "note": "Versão oficial Parfum de Jimmy Choo comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Luna Rossa Sport",
-          "brand": "Prada",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 520 a R$ 620 (ref. BR)",
-          "searchQuery": "Prada Luna Rossa Sport comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "prada-luna-rossa-sport"
-        },
-        {
-          "name": "Deep Energy",
-          "brand": "Adidas",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 75 a R$ 135 (ref. BR)",
-          "searchQuery": "Adidas Deep Energy comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Âmbar na proposta amadeirado âmbar (EDT (5 a 15%)).",
-          "linkedPerfumeId": "adidas-deep-energy"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Profondo",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 153 a R$ 198 (ref. BR)",
-          "searchQuery": "Par Fun Profondo comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Patchouli na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-profondo"
-        },
-        {
-          "name": "WESAL",
-          "brand": "Ohana Kameala",
-          "similarityLabel": "Contratipo de perfil próximo (79%)",
-          "priceRange": "R$ 80 a R$ 100 (ref. BR)",
-          "searchQuery": "Ohana Kameala WESAL comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Flor de Laranjeira na proposta baunilha amadeirado (EDP (15 a 22%)).",
-          "linkedPerfumeId": "ohana-kameala-wesal"
-        },
-        {
-          "name": "Portinari Desodorante Colônia",
-          "brand": "O Boticário",
-          "similarityLabel": "Alternativa acessível (90% afim)",
-          "priceRange": "R$ 160 a R$ 190 (ref. BR)",
-          "searchQuery": "O Boticario Portinari Desodorante Colonia comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda, Âmbar na proposta chipre amadeirado (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "boticario-portinari-deo-colonia"
-        }
-      ]
-    }
-  },
-  {
     "id": "jimmy-choo-rose-passion",
     "name": "Rose Passion",
     "brand": "Jimmy Choo",
@@ -2990,7 +2990,7 @@
           "linkedPerfumeId": "amouage-sunshine"
         },
         {
-          "name": "Aurien Gold Deo Colônia",
+          "name": "Aurien Gold",
           "brand": "Eudora",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (79%)",
           "priceRange": "R$ 149 a R$ 179 (ref. BR)",
@@ -3098,7 +3098,7 @@
       },
       "similares": [
         {
-          "name": "Meu Primeiro Humor Desodorante Colônia",
+          "name": "Meu Primeiro Humor",
           "brand": "Natura",
           "similarityLabel": "Proposta cítrico e frutado semelhante (74%)",
           "priceRange": "R$ 139 a R$ 164 (ref. BR)",
@@ -3260,7 +3260,7 @@
           "linkedPerfumeId": "paris-corner-green-bet"
         },
         {
-          "name": "Spot For Him Deo Colônia",
+          "name": "Spot For Him",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 140 a R$ 165 (ref. BR)",

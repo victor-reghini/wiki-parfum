@@ -1,7 +1,7 @@
 [
   {
     "id": "granado-amazonico-parfum",
-    "name": "Amazônico Parfum",
+    "name": "Amazônico",
     "brand": "Granado",
     "line": "Amazônico",
     "imageUrl": "/images/perfumes/granado-amazonico-parfum.png",
@@ -87,13 +87,13 @@
       },
       "similares": [
         {
-          "name": "Ghost Spectre",
+          "name": "Spectre Ghost",
           "brand": "French Avenue",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 360 a R$ 460 (ref. BR)",
+          "priceRange": "R$ 259 a R$ 349 (ref. BR)",
           "searchQuery": "French Avenue Ghost Spectre comprar",
           "description": "Compartilha notas de Patchouli, Sândalo, Tonka na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "french-avenue-ghost-spectre"
+          "linkedPerfumeId": "french-avenue-spectre-ghost"
         },
         {
           "name": "Angels Lux Frost",
@@ -107,7 +107,7 @@
       ],
       "inspirados": [
         {
-          "name": "Sucré Juteux - Coleção Match Of Senses - Parfum",
+          "name": "Sucré Juteux - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -138,7 +138,7 @@
   },
   {
     "id": "granado-bebe-camomila-perfume-infantil-colonia",
-    "name": "Bebê Camomila Perfume Infantil - Colônia",
+    "name": "Bebê Camomila",
     "brand": "Granado",
     "line": "Bebê",
     "imageUrl": "/images/perfumes/granado-bebe-camomila-perfume-infantil-colonia.png",
@@ -214,7 +214,7 @@
       },
       "similares": [
         {
-          "name": "Tradicional Bebê Colônia",
+          "name": "Tradicional Bebê",
           "brand": "Granado",
           "similarityLabel": "Proposta doce e especiado semelhante (70%)",
           "priceRange": "R$ 60 a R$ 110 (ref. BR)",
@@ -710,7 +710,7 @@
       ],
       "inspirados": [
         {
-          "name": "C - Inspiração Olfativa Angel | Mugler -",
+          "name": "C - Inspiração Olfativa Angel | Mugler",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -838,7 +838,7 @@
           "linkedPerfumeId": "creed-viking"
         },
         {
-          "name": "Essencial Clássico Masculino Deo Parfum",
+          "name": "Essencial Clássico Masculino",
           "brand": "Natura",
           "similarityLabel": "Alta afinidade aromático e especiado (92%)",
           "priceRange": "R$ 239 a R$ 279 (ref. BR)",
@@ -1190,7 +1190,7 @@
       },
       "similares": [
         {
-          "name": "Coco Mademoiselle Parfum",
+          "name": "Coco Mademoiselle",
           "brand": "Chanel",
           "similarityLabel": "Alta afinidade cítrico e aromático (91%)",
           "priceRange": "R$ 740 a R$ 1.250 (ref. BR)",
@@ -1591,7 +1591,7 @@
           "linkedPerfumeId": "nuancielo-ayael"
         },
         {
-          "name": "Cuide-se Bem Nuvem Body Splash",
+          "name": "Cuide-se Bem Nuvem",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 74 a R$ 94 (ref. BR)",
@@ -1730,143 +1730,6 @@
     }
   },
   {
-    "id": "granado-epoque-tropical-vintage",
-    "name": "Époque Tropical Vintage",
-    "brand": "Granado",
-    "line": "Époque",
-    "imageUrl": "/images/perfumes/granado-epoque-tropical-vintage.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Granado",
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Granado alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Granado centrada nos acordes amadeirado e baunilha.",
-    "summary": "Époque Tropical Vintage, de Granado, apresenta construção familia olfativa: voltada ao público feminino. Abre com Mandarina e Caju, evolui com Magnólia e rosa e firma base de Fava tonka* e Sândalo*.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "baunilha",
-        "pct": 85
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "floral branco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Mandarina",
-        "Caju",
-        "Cardamomo"
-      ],
-      "coracao": [
-        "Magnólia",
-        "rosa",
-        "gerânio"
-      ],
-      "fundo": [
-        "Fava tonka*",
-        "Sândalo*",
-        "Guaiaco"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Granado Époque Tropical Vintage (100ml)",
-        "brand": "Granado",
-        "priceRange": "R$ 330 a R$ 420 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Granado Époque Tropical Vintage comprar",
-        "note": "Versão oficial EDP de Granado comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Dahlia Noir",
-          "brand": "Givenchy",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 440 a R$ 500 (ref. BR)",
-          "searchQuery": "Givenchy Dahlia Noir comprar",
-          "description": "Compartilha notas de Mandarina, rosa, Fava tonka* na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "givenchy-dahlia-noir"
-        },
-        {
-          "name": "Play It Sexy",
-          "brand": "Playboy",
-          "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
-          "priceRange": "R$ 130 a R$ 190 (ref. BR)",
-          "searchQuery": "Playboy Play It Sexy comprar",
-          "description": "Compartilha notas de Mandarina, rosa, Sândalo* na proposta amadeirado baunilha (EDT (5 a 15%)).",
-          "linkedPerfumeId": "playboy-play-it-sexy"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CIV (Alien)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CIV (Alien) comprar",
-          "description": "Compartilha notas de Cardamomo, Magnólia, rosa na proposta âmbar amadeirado floral (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-civ-alien"
-        },
-        {
-          "name": "La Folie",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 140 a R$ 181 (ref. BR)",
-          "searchQuery": "Par Fun La Folie comprar",
-          "description": "Compartilha notas de rosa, Fava tonka* na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-la-folie"
-        },
-        {
-          "name": "Marvel Comics Poderes",
-          "brand": "Jequiti",
-          "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 30 a R$ 40 (ref. BR)",
-          "searchQuery": "Jequiti Marvel Comics Poderes comprar",
-          "description": "Compartilha notas de Mandarina, rosa, Sândalo* na proposta floral branco cítrico (Deo Colônia (5 a 12%)).",
-          "linkedPerfumeId": "jequiti-marvel-comics-poderes"
-        }
-      ]
-    }
-  },
-  {
     "id": "granado-figo-confit",
     "name": "Figo Confit",
     "brand": "Granado",
@@ -1999,134 +1862,6 @@
           "searchQuery": "Eudora Eudora Noir comprar",
           "description": "Compartilha notas de Ameixa, Cashmeran, Rosa na proposta ambarado (EDP (15 a 20%)).",
           "linkedPerfumeId": "eudora-eudora-noir"
-        }
-      ]
-    }
-  },
-  {
-    "id": "granado-figo-vintage-colonia",
-    "name": "Figo Vintage - – Colônia",
-    "brand": "Granado",
-    "line": "Figo",
-    "imageUrl": "/images/perfumes/granado-figo-vintage-colonia.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Granado",
-    "concentration": "Deo Colônia",
-    "concentrationShort": "Deo Colônia (5 a 10%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Granado alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Granado centrada nos acordes amadeirado e âmbar.",
-    "summary": "Figo Vintage - – Colônia, de Granado, apresenta construção familia olfativa: voltada ao público compartilhável. Abre com Laranja e pimenta preta, evolui com Folhas de figo e violeta e firma base de Guaiaco e âmbar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Laranja",
-        "pimenta preta",
-        "cardamomo"
-      ],
-      "coracao": [
-        "Folhas de figo",
-        "violeta",
-        "cedro"
-      ],
-      "fundo": [
-        "Guaiaco",
-        "âmbar",
-        "sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Granado Figo Vintage - – Colônia (100ml)",
-        "brand": "Granado",
-        "priceRange": "R$ 250 a R$ 320 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Granado Figo Vintage - – Colônia comprar",
-        "note": "Versão oficial Deo Colônia de Granado comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Vintage Figo",
-          "brand": "Granado",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 170 a R$ 220 (ref. BR)",
-          "searchQuery": "Granado Vintage Figo comprar",
-          "description": "Compartilha notas de Laranja, pimenta preta, cardamomo na proposta familia olfativa: (Deo Colônia (5 a 10%)).",
-          "linkedPerfumeId": "granado-vintage-figo"
-        },
-        {
-          "name": "Domini",
-          "brand": "Nuancielo",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Domini comprar",
-          "description": "Compartilha notas de cardamomo, violeta, cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-domini"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXIX (Prada L´Homme)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXIX - Inspiração Olfativa Prada L´Homme | Prada - comprar",
-          "description": "Compartilha notas de pimenta preta, cardamomo, violeta na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
-        },
-        {
-          "name": "Masculina Uzon Original,",
-          "brand": "Jequiti",
-          "similarityLabel": "Alternativa acessível (81% afim)",
-          "priceRange": "R$ 108 a R$ 138 (ref. BR)",
-          "searchQuery": "Jequiti Masculina Uzon Original, comprar",
-          "description": "Compartilha notas de cardamomo, cedro, âmbar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "jequiti-masculina-uzon-original"
         }
       ]
     }
@@ -2270,7 +2005,7 @@
   },
   {
     "id": "granado-jardim-real",
-    "name": "Jardim Real Eau de Parfum",
+    "name": "Jardim Real",
     "brand": "Granado",
     "line": "Granado Vintage",
     "imageUrl": "/images/perfumes/granado-jardim-real.png",
@@ -2352,7 +2087,7 @@
       },
       "similares": [
         {
-          "name": "Pure Poison Eau de Parfum",
+          "name": "Pure Poison",
           "brand": "Dior",
           "similarityLabel": "Alta afinidade floral branco e fresco (91%)",
           "priceRange": "R$ 690 a R$ 880 (ref. BR)",
@@ -2361,7 +2096,7 @@
           "linkedPerfumeId": "dior-pure-poison-edp"
         },
         {
-          "name": "Flora Gorgeous Jasmine Eau de Parfum",
+          "name": "Flora Gorgeous Jasmine",
           "brand": "Gucci",
           "similarityLabel": "Alta afinidade floral branco e fresco (97%)",
           "priceRange": "R$ 620 a R$ 840 (ref. BR)",
@@ -2381,7 +2116,7 @@
           "linkedPerfumeId": "thera-effie"
         },
         {
-          "name": "Kaiak Clássico Feminino Desodorante Colônia",
+          "name": "Kaiak Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 154 a R$ 184 (ref. BR)",
@@ -2738,7 +2473,7 @@
           "linkedPerfumeId": "l-occitane-au-bresil-cafe-verde"
         },
         {
-          "name": "Sedley Eau de Parfum",
+          "name": "Sedley",
           "brand": "Parfums de Marly",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
           "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
@@ -2857,7 +2592,7 @@
           "linkedPerfumeId": "wepink-happy-new-year"
         },
         {
-          "name": "Cebolinha Desodorante Colônia",
+          "name": "Cebolinha",
           "brand": "Jequiti",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (83%)",
           "priceRange": "R$ 24 a R$ 55 (ref. BR)",
@@ -2881,7 +2616,7 @@
   },
   {
     "id": "granado-oud-colonia",
-    "name": "Oud - Colônia",
+    "name": "Oud",
     "brand": "Granado",
     "line": "Oud",
     "imageUrl": "/images/perfumes/granado-oud-colonia.png",
@@ -3351,7 +3086,7 @@
       ],
       "inspirados": [
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -3488,7 +3223,7 @@
           "linkedPerfumeId": "par-fun-mandarine"
         },
         {
-          "name": "Forum Sândalo Deo Colônia",
+          "name": "Forum Sândalo",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -3735,7 +3470,7 @@
           "linkedPerfumeId": "brian-peterson-viii-fahrenheit"
         },
         {
-          "name": "Masculina Uzon Original,",
+          "name": "Uzon Original",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 108 a R$ 138 (ref. BR)",
@@ -3876,7 +3611,7 @@
   },
   {
     "id": "granado-terrap-cha-branco",
-    "name": "Terrapeutics Bergamota & Flor de Laranjeira Colônia",
+    "name": "Terrapeutics Bergamota & Flor de Laranjeira",
     "brand": "Granado",
     "line": "Terrapeutics",
     "isPartialSheet": true,
@@ -3965,7 +3700,7 @@
           "linkedPerfumeId": "tania-bulhoes-cha-branco"
         },
         {
-          "name": "Carioca Eau de Toilette",
+          "name": "Carioca",
           "brand": "Granado",
           "similarityLabel": "Alta afinidade cítrico e floral branco (94%)",
           "priceRange": "R$ 260 a R$ 320 (ref. BR)",
@@ -3976,7 +3711,7 @@
       ],
       "inspirados": [
         {
-          "name": "Águas Laranjeira em Flor Desodorante Colônia",
+          "name": "Águas Laranjeira em Flor",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 85 a R$ 105 (ref. BR)",
@@ -3989,7 +3724,7 @@
   },
   {
     "id": "granado-terrap-lavanda",
-    "name": "Terrapeutics Lavanda Colônia",
+    "name": "Terrapeutics Lavanda",
     "brand": "Granado",
     "line": "Terrapeutics",
     "imageUrl": "/images/perfumes/granado-terrap-lavanda.png",
@@ -4064,7 +3799,7 @@
       },
       "similares": [
         {
-          "name": "Paz e Humor Desodorante Colônia",
+          "name": "Paz e Humor",
           "brand": "Natura",
           "similarityLabel": "Proposta lavanda e aromático semelhante (85%)",
           "priceRange": "R$ 139 a R$ 164 (ref. BR)",
@@ -4073,7 +3808,7 @@
           "linkedPerfumeId": "natura-paz-e-humor"
         },
         {
-          "name": "Sedley Eau de Parfum",
+          "name": "Sedley",
           "brand": "Parfums de Marly",
           "similarityLabel": "Proposta lavanda e aromático semelhante (76%)",
           "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
@@ -4217,7 +3952,7 @@
   },
   {
     "id": "granado-tradicional-bebe-colonia",
-    "name": "Tradicional Bebê Colônia",
+    "name": "Tradicional Bebê",
     "brand": "Granado",
     "line": "Tradicional",
     "imageUrl": "/images/perfumes/granado-tradicional-bebe-colonia.png",
@@ -4309,7 +4044,7 @@
           "linkedPerfumeId": "initio-atomic-rose"
         },
         {
-          "name": "Mônica Desodorante Colônia",
+          "name": "Mônica",
           "brand": "Jequiti",
           "similarityLabel": "Proposta baunilha e doce semelhante (81%)",
           "priceRange": "R$ 24 a R$ 35 (ref. BR)",
@@ -4332,121 +4067,8 @@
     }
   },
   {
-    "id": "granado-eau-cologne-lavanda",
-    "name": "Água de Colônia Lavanda Granado",
-    "brand": "Granado",
-    "line": "Vintage",
-    "imageUrl": "",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "230ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Aromático Lavanda",
-    "perfumer": "Perfumaria Granado",
-    "year": 2014,
-    "concentration": "Desodorante Colônia",
-    "concentrationShort": "Deo Colônia (6 a 12%)",
-    "longevityHours": "5h a 7h",
-    "projection": "Moderada (1h30)",
-    "bottleColorType": "Frasco Vintage (Aromático Lavanda)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#A799C9",
-    "bottleAccentHex": "#5D4E87",
-    "bottleMeaning": "Identidade visual da linha Vintage com foco em lavanda e aromático.",
-    "summary": "Água de Colônia Lavanda Granado de Granado traz perfil aromático lavanda com notas de Bergamota, Alecrim, Lavanda, Cedro.",
-    "occasions": [
-      "Pós-banho",
-      "Verão",
-      "Dia a dia"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 86,
-      "verao": 92,
-      "outono": 68,
-      "dia": 88,
-      "noite": 58
-    },
-    "accords": [
-      {
-        "name": "lavanda",
-        "pct": 42
-      },
-      {
-        "name": "aromático",
-        "pct": 26
-      },
-      {
-        "name": "cítrico",
-        "pct": 16
-      },
-      {
-        "name": "amadeirado",
-        "pct": 16
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Alecrim"
-      ],
-      "coracao": [
-        "Lavanda",
-        "Gerânio"
-      ],
-      "fundo": [
-        "Cedro",
-        "Cumarina",
-        "Musk"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Granado Água de Colônia Lavanda Granado (230ml)",
-        "brand": "Granado",
-        "priceRange": "R$ 135 a R$ 165",
-        "stores": "Loja oficial Granado e perfumarias nacionais",
-        "searchQuery": "Granado Agua de Colonia Lavanda Granado comprar",
-        "note": "Versão oficial Deo Colônia (6 a 12%) dentro da linha Vintage de Granado."
-      },
-      "similares": [
-        {
-          "name": "Sedley Eau de Parfum",
-          "brand": "Parfums de Marly",
-          "similarityLabel": "Proposta lavanda e aromático semelhante (79%)",
-          "priceRange": "R$ 1.850 a R$ 2.390 (ref. BR)",
-          "searchQuery": "Parfums de Marly Sedley Eau de Parfum comprar",
-          "description": "Compartilha notas de Bergamota, Alecrim, Lavanda na proposta amadeirado aromático hortelã limão (EDP (15 a 20%)).",
-          "linkedPerfumeId": "pdm-sedley-edp"
-        },
-        {
-          "name": "Terrapeutics Lavanda Colônia",
-          "brand": "Granado",
-          "similarityLabel": "Proposta lavanda e aromático semelhante (76%)",
-          "priceRange": "R$ 104 a R$ 125 (ref. BR)",
-          "searchQuery": "Granado Terrapeutics Lavanda Colonia comprar",
-          "description": "Compartilha notas de Bergamota, Alecrim, Lavanda na proposta aromático floral lavanda (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "granado-terrap-lavanda"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Água Fresca",
-          "brand": "Água de Cheiro",
-          "similarityLabel": "Alternativa acessível (82% afim)",
-          "priceRange": "R$ 79 a R$ 119 (ref. BR)",
-          "searchQuery": "Agua de Cheiro Agua Fresca Colonia comprar",
-          "description": "Compartilha notas de Bergamota, Lavanda na proposta cítrico aromático lavanda (Deo Colônia (5 a 8%)).",
-          "linkedPerfumeId": "agua-de-cheiro-agua-fresca"
-        }
-      ]
-    }
-  },
-  {
     "id": "granado-epoque-tropical",
-    "name": "Époque Tropical Eau de Parfum",
+    "name": "Époque Tropical",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-epoque-tropical.png",
@@ -4650,7 +4272,7 @@
       },
       "similares": [
         {
-          "name": "Lily Eau de Parfum",
+          "name": "Lily",
           "brand": "O Boticário",
           "similarityLabel": "Protagonismo floral de lírio cremoso",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -4683,7 +4305,7 @@
   },
   {
     "id": "granado-expedicao-edp",
-    "name": "Expedição Eau de Parfum",
+    "name": "Expedição",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-expedicao-edp.png",
@@ -4888,7 +4510,7 @@
       },
       "similares": [
         {
-          "name": "Boemia Eau de Parfum",
+          "name": "Boemia",
           "brand": "Granado",
           "similarityLabel": "Parceiro noturno da mesma coleção",
           "priceRange": "R$ 360 a R$ 420 (ref. BR)",
@@ -4930,7 +4552,7 @@
   },
   {
     "id": "granado-imperial-edp",
-    "name": "Imperial Eau de Parfum",
+    "name": "Imperial",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-imperial-edp.png",
@@ -5144,7 +4766,7 @@
           "linkedPerfumeId": "avatim-terroir-06"
         },
         {
-          "name": "Carioca Eau de Toilette",
+          "name": "Carioca",
           "brand": "Granado",
           "similarityLabel": "Fresco cítrico solar da mesma marca",
           "priceRange": "R$ 260 a R$ 320 (ref. BR)",
@@ -5153,7 +4775,7 @@
           "linkedPerfumeId": "carioca-granado"
         },
         {
-          "name": "Zaad Eau de Parfum",
+          "name": "Zaad",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade aromático e fresco (97%)",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -5273,7 +4895,7 @@
           "linkedPerfumeId": "granado-infusao-botanica"
         },
         {
-          "name": "Lily Eau de Parfum",
+          "name": "Lily",
           "brand": "O Boticário",
           "similarityLabel": "Floral branco de lírio e musk elegante",
           "priceRange": "R$ 299 a R$ 339 (ref. BR)",
@@ -5384,7 +5006,7 @@
       },
       "similares": [
         {
-          "name": "Boemia Eau de Parfum",
+          "name": "Boemia",
           "brand": "Granado",
           "similarityLabel": "Amadeirado quente da mesma coleção Vintage",
           "priceRange": "R$ 360 a R$ 420 (ref. BR)",
@@ -5420,134 +5042,6 @@
           "searchQuery": "Natura Homem Dom 100ml comprar",
           "description": "Compartilha notas de Madeira de Teca, Fava Tonka (Cumaru), Baunilha na proposta amadeirado adocicado (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "homem-dom"
-        }
-      ]
-    }
-  },
-  {
-    "id": "granado-vintage-1870-elixir",
-    "name": "Vintage 1870 Elixir",
-    "brand": "Granado",
-    "line": "Vintage",
-    "imageUrl": "/images/perfumes/granado-vintage-1870-elixir.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Granado",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Granado alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Granado centrada nos acordes amadeirado e cítrico.",
-    "summary": "Vintage 1870 Elixir, de Granado, apresenta construção familia olfativa: voltada ao público compartilhável. Abre com manjericão e limão siciliano, evolui com murta e cardamomo e firma base de pinho e lavandin.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "cítrico",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "frutado",
-        "pct": 75
-      },
-      {
-        "name": "coco",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "manjericão",
-        "limão siciliano",
-        "laranja"
-      ],
-      "coracao": [
-        "murta",
-        "cardamomo",
-        "alecrim"
-      ],
-      "fundo": [
-        "pinho",
-        "lavandin",
-        "cedro"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Granado Vintage 1870 Elixir (100ml)",
-        "brand": "Granado",
-        "priceRange": "R$ 330 a R$ 420 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Granado Vintage 1870 Elixir comprar",
-        "note": "Versão oficial Parfum de Granado comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Aromáticos Rosmarino",
-          "brand": "Phebo",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 220 a R$ 280 (ref. BR)",
-          "searchQuery": "Phebo Aromáticos Rosmarino comprar",
-          "description": "Compartilha notas de limão siciliano, cardamomo, alecrim na proposta familia olfativa: (EDT (5 a 15%)).",
-          "linkedPerfumeId": "phebo-aromaticos-rosmarino"
-        },
-        {
-          "name": "K Intense",
-          "brand": "Dolce & Gabbana",
-          "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
-          "priceRange": "R$ 840 a R$ 1.070 (ref. BR)",
-          "searchQuery": "Dolce & Gabbana K Intense comprar",
-          "description": "Compartilha notas de limão siciliano, laranja na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "dolce-gabbana-k-intense"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CVIII (Terre d'Hermès)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CVIII - Inspiração Olfativa Terre d'Hermès | Hermès - comprar",
-          "description": "Compartilha notas de laranja, cedro na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cviii-terre-d-hermes"
-        },
-        {
-          "name": "Matt One",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Matt One comprar",
-          "description": "Compartilha notas de limão siciliano, cedro na proposta amadeirado cítrico (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-matt-one"
         }
       ]
     }
@@ -5768,7 +5262,7 @@
       },
       "similares": [
         {
-          "name": "Parfum Invictus Victory Absolu",
+          "name": "Invictus Victory Absolu",
           "brand": "Rabanne",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
           "priceRange": "R$ 1.520 a R$ 1.940 (ref. BR)",
@@ -5777,7 +5271,7 @@
           "linkedPerfumeId": "rabanne-parfum-invictus-victory-absolu"
         },
         {
-          "name": "Zaad Santal Eau de Parfum",
+          "name": "Zaad Santal",
           "brand": "O Boticário",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (90%)",
           "priceRange": "R$ 299 a R$ 349 (ref. BR)",
@@ -5801,7 +5295,7 @@
   },
   {
     "id": "granado-vintage-boemia-parfum",
-    "name": "Vintage Boemia Parfum",
+    "name": "Vintage Boemia",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-boemia-parfum.png",
@@ -5887,7 +5381,7 @@
       },
       "similares": [
         {
-          "name": "Boemia Eau de Parfum",
+          "name": "Boemia",
           "brand": "Granado",
           "similarityLabel": "Proposta amadeirado e âmbar semelhante (85%)",
           "priceRange": "R$ 360 a R$ 420 (ref. BR)",
@@ -6193,136 +5687,8 @@
     }
   },
   {
-    "id": "granado-vintage-esplendor-parfum",
-    "name": "Vintage Esplendor Parfum",
-    "brand": "Granado",
-    "line": "Vintage",
-    "imageUrl": "/images/perfumes/granado-vintage-esplendor-parfum.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Granado",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Granado alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Granado centrada nos acordes baunilha e âmbar.",
-    "summary": "Vintage Esplendor Parfum, de Granado, apresenta construção familia olfativa: voltada ao público compartilhável. Abre com Frésia e Lírio, evolui com Benjoim e Rosa e firma base de Âmbar e Baunilha.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "especiado",
-        "pct": 78
-      },
-      {
-        "name": "floral branco",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Frésia",
-        "Lírio",
-        "Peônia"
-      ],
-      "coracao": [
-        "Benjoim",
-        "Rosa",
-        "Lírio-do-vale"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Baunilha",
-        "Cashmeran"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Granado Vintage Esplendor Parfum (100ml)",
-        "brand": "Granado",
-        "priceRange": "R$ 330 a R$ 420 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Granado Vintage Esplendor Parfum comprar",
-        "note": "Versão oficial Parfum de Granado comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Gold New York",
-          "brand": "Coach",
-          "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
-          "priceRange": "R$ 390 a R$ 510 (ref. BR)",
-          "searchQuery": "Coach Gold New York comprar",
-          "description": "Compartilha notas de Rosa, Âmbar, Baunilha na proposta baunilha âmbar (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "coach-gold-new-york"
-        },
-        {
-          "name": "Rosas Roubadas",
-          "brand": "Tânia Bulhões",
-          "similarityLabel": "Proposta âmbar e especiado semelhante (87%)",
-          "priceRange": "R$ 320 a R$ 390 (ref. BR)",
-          "searchQuery": "Tânia Bulhões Rosas Roubadas Eau de Parfum comprar",
-          "description": "Compartilha notas de Rosa, Âmbar na proposta âmbar especiado (EDP (15 a 20%)).",
-          "linkedPerfumeId": "tania-bulhoes-rosas-roubadas"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford -",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 135 a R$ 185 (ref. BR)",
-          "searchQuery": "Brian Peterson CXXI - Inspiração Olfativa Lost Cherry | Tom Ford - comprar",
-          "description": "Compartilha notas de Rosa, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-cxxi-inspiracao-olfativa-lost-cherry-tom-ford"
-        },
-        {
-          "name": "Cherry B",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (77%)",
-          "priceRange": "R$ 142 a R$ 184 (ref. BR)",
-          "searchQuery": "Par Fun Cherry B comprar",
-          "description": "Compartilha notas de Rosa, Baunilha na proposta amadeirado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "par-fun-cherry-b"
-        }
-      ]
-    }
-  },
-  {
     "id": "granado-vintage-expedicao-parfum",
-    "name": "Vintage Expedição Parfum",
+    "name": "Vintage Expedição",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-expedicao-parfum.png",
@@ -6446,7 +5812,7 @@
           "linkedPerfumeId": "brian-peterson-lxiv"
         },
         {
-          "name": "Natura Homem Essence Deo Parfum",
+          "name": "Natura Homem Essence",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (91% afim)",
           "priceRange": "R$ 189 a R$ 229 (ref. BR)",
@@ -6458,273 +5824,8 @@
     }
   },
   {
-    "id": "granado-vintage-fervo-intenso-parfum",
-    "name": "Vintage Fervo Intenso Parfum",
-    "brand": "Granado",
-    "line": "Vintage",
-    "imageUrl": "/images/perfumes/granado-vintage-fervo-intenso-parfum.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Granado",
-    "concentration": "Parfum",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "9h a 12h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Granado alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Granado centrada nos acordes amadeirado e âmbar.",
-    "summary": "Vintage Fervo Intenso Parfum, de Granado, apresenta construção familia olfativa: voltada ao público compartilhável. Abre com laranja e pomelo, evolui com cachaça e cedro e firma base de cacau e mirra.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "doce",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "laranja",
-        "pomelo",
-        "bergamota"
-      ],
-      "coracao": [
-        "cachaça",
-        "cedro",
-        "à íris"
-      ],
-      "fundo": [
-        "cacau",
-        "mirra",
-        "sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Granado Vintage Fervo Intenso Parfum (100ml)",
-        "brand": "Granado",
-        "priceRange": "R$ 330 a R$ 420 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Granado Vintage Fervo Intenso Parfum comprar",
-        "note": "Versão oficial Parfum de Granado comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Lavande Royale Roger & Gallet - - Colônia",
-          "brand": "Roger e Gallet",
-          "similarityLabel": "Proposta amadeirado e cítrico semelhante (80%)",
-          "priceRange": "R$ 260 a R$ 330 (ref. BR)",
-          "searchQuery": "Roger e Gallet Lavande Royale Roger & Gallet - - Colônia comprar",
-          "description": "Compartilha notas de bergamota, cedro na proposta familia olfativa: (Deo Colônia (5 a 10%)).",
-          "linkedPerfumeId": "roger-e-gallet-lavande-royale-roger-gallet-colonia"
-        },
-        {
-          "name": "Caos",
-          "brand": "Sapientiae Niche",
-          "similarityLabel": "Proposta amadeirado e âmbar semelhante (84%)",
-          "priceRange": "R$ 320 a R$ 480 (ref. BR)",
-          "searchQuery": "Sapientiae Niche Caos comprar",
-          "description": "Compartilha notas de laranja, bergamota, cedro na proposta amadeirado âmbar (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "sapientiae-niche-caos"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "CXVII (Delphinus)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 125 a R$ 155 (ref. BR)",
-          "searchQuery": "Brian Peterson CXVII (Delphinus) comprar",
-          "description": "Compartilha notas de bergamota na proposta amadeirado âmbar (EDP (15 a 22%)).",
-          "linkedPerfumeId": "brian-peterson-cxvii-delphinus"
-        },
-        {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
-          "brand": "In The Box Perfumes",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 135 a R$ 172 (ref. BR)",
-          "searchQuery": "In The Box Lumière Enchantée - Coleção Match Of Senses - Parfum comprar",
-          "description": "Compartilha notas de bergamota, cedro na proposta amadeirado baunilha (Parfum (20 a 30%)).",
-          "linkedPerfumeId": "in-the-box-perfumes-lumiere-enchantee-colecao-match-of-senses-parfum"
-        },
-        {
-          "name": "Velvet Confident",
-          "brand": "Eudora",
-          "similarityLabel": "Alternativa acessível (85% afim)",
-          "priceRange": "R$ 80 a R$ 105 (ref. BR)",
-          "searchQuery": "Eudora Velvet Confident comprar",
-          "description": "Compartilha notas de laranja, bergamota, sândalo na proposta oriental (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "eudora-velvet-confident"
-        }
-      ]
-    }
-  },
-  {
-    "id": "granado-vintage-figo",
-    "name": "Vintage Figo",
-    "brand": "Granado",
-    "line": "Vintage",
-    "imageUrl": "/images/perfumes/granado-vintage-figo.png",
-    "category": "Original",
-    "origin": "Nacional",
-    "country": "Brasil",
-    "concentrationType": "Deo Colônia",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Familia Olfativa:",
-    "perfumer": "Equipe Granado",
-    "concentration": "Deo Colônia",
-    "concentrationShort": "Deo Colônia (5 a 10%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco oficial Granado alinhado à proposta familia olfativa:",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#B67C3D",
-    "bottleAccentHex": "#C9A258",
-    "bottleMeaning": "Criação Granado centrada nos acordes amadeirado e âmbar.",
-    "summary": "Vintage Figo, de Granado, apresenta construção familia olfativa: voltada ao público compartilhável. Abre com laranja e pimenta preta, evolui com folhas de figo e violeta e firma base de guaiaco e âmbar.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 78,
-      "verao": 48,
-      "outono": 88,
-      "dia": 62,
-      "noite": 90
-    },
-    "accords": [
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 83
-      },
-      {
-        "name": "cítrico",
-        "pct": 80
-      },
-      {
-        "name": "especiado",
-        "pct": 75
-      },
-      {
-        "name": "frutado",
-        "pct": 72
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "laranja",
-        "pimenta preta",
-        "cardamomo"
-      ],
-      "coracao": [
-        "folhas de figo",
-        "violeta",
-        "cedro"
-      ],
-      "fundo": [
-        "guaiaco",
-        "âmbar",
-        "sândalo"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Granado Vintage Figo (100ml)",
-        "brand": "Granado",
-        "priceRange": "R$ 170 a R$ 220 (ref. BR)",
-        "stores": "Época Cosméticos, Sephora BR, Beleza na Web e perfumarias nacionais",
-        "searchQuery": "Granado Vintage Figo comprar",
-        "note": "Versão oficial Deo Colônia de Granado comercializada no Brasil."
-      },
-      "similares": [
-        {
-          "name": "Figo Vintage - – Colônia",
-          "brand": "Granado",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 250 a R$ 320 (ref. BR)",
-          "searchQuery": "Granado Figo Vintage - – Colônia comprar",
-          "description": "Compartilha notas de laranja, pimenta preta, cardamomo na proposta familia olfativa: (Deo Colônia (5 a 10%)).",
-          "linkedPerfumeId": "granado-figo-vintage-colonia"
-        },
-        {
-          "name": "Domini",
-          "brand": "Nuancielo",
-          "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
-          "priceRange": "R$ 155 a R$ 195 (ref. BR)",
-          "searchQuery": "Nuancielo Domini comprar",
-          "description": "Compartilha notas de cardamomo, violeta, cedro na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-domini"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "LXXIX (Prada L´Homme)",
-          "brand": "Brian Peterson",
-          "similarityLabel": "Contratipo de perfil próximo (81%)",
-          "priceRange": "R$ 110 a R$ 130 (ref. BR)",
-          "searchQuery": "Brian Peterson LXXIX - Inspiração Olfativa Prada L´Homme | Prada - comprar",
-          "description": "Compartilha notas de pimenta preta, cardamomo, violeta na proposta amadeirado âmbar (EDP (15 a 20%)).",
-          "linkedPerfumeId": "brian-peterson-lxxix-prada-l-homme"
-        },
-        {
-          "name": "Masculina Uzon Original,",
-          "brand": "Jequiti",
-          "similarityLabel": "Alternativa acessível (81% afim)",
-          "priceRange": "R$ 108 a R$ 138 (ref. BR)",
-          "searchQuery": "Jequiti Masculina Uzon Original, comprar",
-          "description": "Compartilha notas de cardamomo, cedro, âmbar na proposta amadeirado âmbar (Deo Colônia (8 a 12%)).",
-          "linkedPerfumeId": "jequiti-masculina-uzon-original"
-        }
-      ]
-    }
-  },
-  {
     "id": "granado-vintage-flora-magnifica-parfum",
-    "name": "Vintage Flora Magnífica Parfum",
+    "name": "Vintage Flora Magnífica",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-flora-magnifica-parfum.png",
@@ -6839,7 +5940,7 @@
           "linkedPerfumeId": "valentino-viegas-velvet-cedar"
         },
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -6852,7 +5953,7 @@
   },
   {
     "id": "granado-vintage-folia-parfum",
-    "name": "Vintage Folia Parfum",
+    "name": "Vintage Folia",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-folia-parfum.png",
@@ -6967,7 +6068,7 @@
           "linkedPerfumeId": "brian-peterson-liii"
         },
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -6989,7 +6090,7 @@
   },
   {
     "id": "granado-vintage-imperial-parfum",
-    "name": "Vintage Imperial Parfum",
+    "name": "Vintage Imperial",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-imperial-parfum.png",
@@ -7117,7 +6218,7 @@
   },
   {
     "id": "granado-vintage-infusao-parfum",
-    "name": "Vintage Infusão Parfum",
+    "name": "Vintage Infusão",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-infusao-parfum.png",
@@ -7245,7 +6346,7 @@
   },
   {
     "id": "granado-vintage-jardim-real-parfum",
-    "name": "Vintage Jardim Real Parfum",
+    "name": "Vintage Jardim Real",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-jardim-real-parfum.png",
@@ -7497,7 +6598,7 @@
           "linkedPerfumeId": "brian-peterson-lxxi"
         },
         {
-          "name": "Spray Perfumado Mareô Água de Colônia",
+          "name": "Spray Perfumado Mareô",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 120 a R$ 170 (ref. BR)",
@@ -7510,7 +6611,7 @@
   },
   {
     "id": "granado-vintage-nostalgia-parfum",
-    "name": "Vintage Nostalgia Parfum",
+    "name": "Vintage Nostalgia",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-nostalgia-parfum.png",
@@ -7638,7 +6739,7 @@
   },
   {
     "id": "granado-vintage-oasis-parfum",
-    "name": "Vintage Oásis Parfum",
+    "name": "Vintage Oásis",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-oasis-parfum.png",
@@ -7753,7 +6854,7 @@
           "linkedPerfumeId": "brian-peterson-lxv-chloe"
         },
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -7861,7 +6962,7 @@
       },
       "similares": [
         {
-          "name": "Ejaazi Eau de Parfum",
+          "name": "Ejaazi",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Alta afinidade amadeirado e âmbar (97%)",
           "priceRange": "R$ 129 a R$ 179 (ref. BR)",
@@ -7881,7 +6982,7 @@
       ],
       "inspirados": [
         {
-          "name": "Omnia IV - Coleção Match Of Senses - Parfum",
+          "name": "Omnia IV - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -8287,7 +7388,7 @@
   },
   {
     "id": "granado-vintage-tropicalia-parfum",
-    "name": "Vintage Tropicália Parfum",
+    "name": "Vintage Tropicália",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-tropicalia-parfum.png",
@@ -8382,7 +7483,7 @@
           "linkedPerfumeId": "wepink-macchiato"
         },
         {
-          "name": "Soleil Blanc - - Body Spray",
+          "name": "Soleil Blanc - Body Spray",
           "brand": "Tom Ford",
           "similarityLabel": "Alta afinidade baunilha e âmbar (97%)",
           "priceRange": "R$ 630 a R$ 800 (ref. BR)",
@@ -8552,7 +7653,7 @@
   },
   {
     "id": "granado-vintage-verbena-colonia",
-    "name": "Vintage Verbena Colônia",
+    "name": "Vintage Verbena",
     "brand": "Granado",
     "line": "Vintage",
     "imageUrl": "/images/perfumes/granado-vintage-verbena-colonia.png",
@@ -8679,7 +7780,7 @@
   },
   {
     "id": "boemia-granado",
-    "name": "Boemia Eau de Parfum",
+    "name": "Boemia",
     "brand": "Granado",
     "line": "Vintage Granado",
     "imageUrl": "/images/perfumes/boemia-granado.png",
@@ -8904,7 +8005,7 @@
       },
       "similares": [
         {
-          "name": "Carioca Eau de Toilette",
+          "name": "Carioca",
           "brand": "Granado",
           "similarityLabel": "Solar floral cítrico da mesma linha Vintage",
           "priceRange": "R$ 260 a R$ 320 (ref. BR)",
@@ -8946,7 +8047,7 @@
   },
   {
     "id": "carioca-granado",
-    "name": "Carioca Eau de Toilette",
+    "name": "Carioca",
     "brand": "Granado",
     "line": "Vintage Granado",
     "imageUrl": "/images/perfumes/carioca-granado.png",
@@ -9076,7 +8177,7 @@
   },
   {
     "id": "granado-yes-nos-temos-banana-parfum",
-    "name": "Yes Nós Temos Banana Parfum",
+    "name": "Yes Nós Temos Banana",
     "brand": "Granado",
     "line": "Yes",
     "imageUrl": "/images/perfumes/granado-yes-nos-temos-banana-parfum.png",
@@ -9162,7 +8263,7 @@
       },
       "similares": [
         {
-          "name": "Irresistible Givenchy Eau de Parfum",
+          "name": "Irresistible Givenchy",
           "brand": "Givenchy",
           "similarityLabel": "Alta afinidade amadeirado e frutado (97%)",
           "priceRange": "R$ 580 a R$ 780 (ref. BR)",

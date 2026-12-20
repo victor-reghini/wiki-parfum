@@ -83,7 +83,7 @@
       },
       "similares": [
         {
-          "name": "Burberry Hero Eau de Toilette",
+          "name": "Burberry Hero",
           "brand": "Burberry",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (77%)",
           "priceRange": "R$ 510 a R$ 670 (ref. BR)",
@@ -381,7 +381,7 @@
           "linkedPerfumeId": "parfun-leather"
         },
         {
-          "name": "Segredo Eau de Parfum",
+          "name": "Segredo",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Alternativa acessível (86% afim)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -1192,7 +1192,7 @@
           "linkedPerfumeId": "par-fun-greenly"
         },
         {
-          "name": "Masculina Uzon Original,",
+          "name": "Uzon Original",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 108 a R$ 138 (ref. BR)",
@@ -1588,7 +1588,7 @@
       ],
       "inspirados": [
         {
-          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives -",
+          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (81%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -1760,6 +1760,133 @@
           "searchQuery": "Natura Essencial Mirra Feminino 100ml comprar",
           "description": "Compartilha notas de Jasmim, Cashmeran, Patchouli na proposta amadeirado oriental resinoso (Deo Parfum (15 a 20%)).",
           "linkedPerfumeId": "essencial-mirra-feminino"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tom-ford-black-orchid-parfum",
+    "name": "Black Orchid",
+    "brand": "Tom Ford",
+    "line": "Coleção Tom Ford",
+    "imageUrl": "/images/perfumes/tom-ford-black-orchid-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Oriental Floral",
+    "perfumer": "Tom Ford Studio",
+    "year": 2020,
+    "concentration": "Parfum / Le Parfum",
+    "concentrationShort": "Parfum (20 a 28%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Coleção Tom Ford (Oriental Floral)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#8EC4AE",
+    "bottleAccentHex": "#367A5E",
+    "bottleMeaning": "Identidade visual da linha Coleção Tom Ford com foco em acordes de aromático e doce.",
+    "summary": "Black Orchid Parfum de Tom Ford (2020) combina perfil oriental floral com destaques de ameixa, truffle, orquídea negra, rum.",
+    "occasions": [
+      "Noite",
+      "Outono",
+      "Inverno",
+      "Eventos",
+      "Encontros"
+    ],
+    "climateStats": {
+      "inverno": 88,
+      "primavera": 58,
+      "verao": 26,
+      "outono": 88,
+      "dia": 46,
+      "noite": 92
+    },
+    "accords": [
+      {
+        "name": "aromático",
+        "pct": 96
+      },
+      {
+        "name": "doce",
+        "pct": 89
+      },
+      {
+        "name": "amadeirado",
+        "pct": 88
+      },
+      {
+        "name": "atalcado",
+        "pct": 71
+      },
+      {
+        "name": "frutado",
+        "pct": 69
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Ameixa",
+        "Truffle"
+      ],
+      "coracao": [
+        "Orquídea Negra",
+        "Rum",
+        "Ylang-Ylang"
+      ],
+      "fundo": [
+        "Patchouli"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tom Ford Black Orchid Parfum (50ml, 100ml)",
+        "brand": "Tom Ford",
+        "priceRange": "R$ 1.450 a R$ 2.450 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Tom Ford Black Orchid Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 28%) dentro da linha Coleção Tom Ford de Tom Ford."
+      },
+      "similares": [
+        {
+          "name": "La Femme Intense",
+          "brand": "Prada",
+          "similarityLabel": "Proposta aromático e doce semelhante (74%)",
+          "priceRange": "R$ 560 a R$ 890 (ref. BR)",
+          "searchQuery": "Prada La Femme Intense comprar",
+          "description": "Compartilha notas de Ylang-Ylang, Patchouli na proposta oriental floral (EDP Intense (18 a 22%)).",
+          "linkedPerfumeId": "prada-prada-la-femme-intense"
+        },
+        {
+          "name": "Essencial Atrai",
+          "brand": "Natura",
+          "similarityLabel": "Proposta doce e amadeirado semelhante (78%)",
+          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
+          "searchQuery": "Natura Essencial Atrai comprar",
+          "description": "Compartilha notas de Patchouli na proposta floral (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "natura-essencial-atrai"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Creta",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (83%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Creta comprar",
+          "description": "Segue a mesma proposta oriental especiado couro (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-creta"
+        },
+        {
+          "name": "N024",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (75%)",
+          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
+          "searchQuery": "Nuancielo N024 comprar",
+          "description": "Compartilha notas de Patchouli na proposta floral frutado gourmand (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-n024"
         }
       ]
     }
@@ -1999,7 +2126,7 @@
       },
       "similares": [
         {
-          "name": "Oud Silk Mood Extrait de Parfum",
+          "name": "Oud Silk Mood",
           "brand": "Maison Francis Kurkdjian",
           "similarityLabel": "Proposta especiado e amadeirado semelhante (87%)",
           "priceRange": "R$ 1.950 a R$ 2.900 (ref. BR)",
@@ -2037,140 +2164,13 @@
           "linkedPerfumeId": "lattafa-liam-grey"
         },
         {
-          "name": "Coffee Man Sense Desodorante Colônia",
+          "name": "Coffee Man Sense",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 199 a R$ 229 (ref. BR)",
           "searchQuery": "O Boticario Coffee Man Sense Desodorante Colonia comprar",
           "description": "Compartilha notas de Citruses, Almíscar (Musk), Patchouli na proposta amadeirado especiado cardamomo caramelo (Deo Colônia (6 a 12%)).",
           "linkedPerfumeId": "coffee-man-sense"
-        }
-      ]
-    }
-  },
-  {
-    "id": "tom-ford-black-orchid-parfum",
-    "name": "Black Orchid Parfum",
-    "brand": "Tom Ford",
-    "line": "Coleção Tom Ford",
-    "imageUrl": "/images/perfumes/tom-ford-black-orchid-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Oriental Floral",
-    "perfumer": "Tom Ford Studio",
-    "year": 2020,
-    "concentration": "Parfum / Le Parfum",
-    "concentrationShort": "Parfum (20 a 28%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Coleção Tom Ford (Oriental Floral)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#8EC4AE",
-    "bottleAccentHex": "#367A5E",
-    "bottleMeaning": "Identidade visual da linha Coleção Tom Ford com foco em acordes de aromático e doce.",
-    "summary": "Black Orchid Parfum de Tom Ford (2020) combina perfil oriental floral com destaques de ameixa, truffle, orquídea negra, rum.",
-    "occasions": [
-      "Noite",
-      "Outono",
-      "Inverno",
-      "Eventos",
-      "Encontros"
-    ],
-    "climateStats": {
-      "inverno": 88,
-      "primavera": 58,
-      "verao": 26,
-      "outono": 88,
-      "dia": 46,
-      "noite": 92
-    },
-    "accords": [
-      {
-        "name": "aromático",
-        "pct": 96
-      },
-      {
-        "name": "doce",
-        "pct": 89
-      },
-      {
-        "name": "amadeirado",
-        "pct": 88
-      },
-      {
-        "name": "atalcado",
-        "pct": 71
-      },
-      {
-        "name": "frutado",
-        "pct": 69
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Ameixa",
-        "Truffle"
-      ],
-      "coracao": [
-        "Orquídea Negra",
-        "Rum",
-        "Ylang-Ylang"
-      ],
-      "fundo": [
-        "Patchouli"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Tom Ford Black Orchid Parfum (50ml, 100ml)",
-        "brand": "Tom Ford",
-        "priceRange": "R$ 1.450 a R$ 2.450 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Tom Ford Black Orchid Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 28%) dentro da linha Coleção Tom Ford de Tom Ford."
-      },
-      "similares": [
-        {
-          "name": "La Femme Intense",
-          "brand": "Prada",
-          "similarityLabel": "Proposta aromático e doce semelhante (74%)",
-          "priceRange": "R$ 560 a R$ 890 (ref. BR)",
-          "searchQuery": "Prada La Femme Intense comprar",
-          "description": "Compartilha notas de Ylang-Ylang, Patchouli na proposta oriental floral (EDP Intense (18 a 22%)).",
-          "linkedPerfumeId": "prada-prada-la-femme-intense"
-        },
-        {
-          "name": "Essencial Atrai",
-          "brand": "Natura",
-          "similarityLabel": "Proposta doce e amadeirado semelhante (78%)",
-          "priceRange": "R$ 95 a R$ 245 (ref. BR)",
-          "searchQuery": "Natura Essencial Atrai comprar",
-          "description": "Compartilha notas de Patchouli na proposta floral (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "natura-essencial-atrai"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Creta",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (83%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Creta comprar",
-          "description": "Segue a mesma proposta oriental especiado couro (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-creta"
-        },
-        {
-          "name": "N024",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (75%)",
-          "priceRange": "R$ 139 a R$ 169 (ref. BR)",
-          "searchQuery": "Nuancielo N024 comprar",
-          "description": "Compartilha notas de Patchouli na proposta floral frutado gourmand (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-n024"
         }
       ]
     }
@@ -2288,7 +2288,7 @@
           "linkedPerfumeId": "tom-ford-black-orchid"
         },
         {
-          "name": "Baccarat Rouge 540 Extrait de Parfum",
+          "name": "Baccarat Rouge 540",
           "brand": "Maison Francis Kurkdjian",
           "similarityLabel": "Proposta amadeirado e especiado semelhante (83%)",
           "priceRange": "R$ 3.190 a R$ 4.190 (ref. BR)",
@@ -2317,7 +2317,7 @@
           "linkedPerfumeId": "itb-black-flower"
         },
         {
-          "name": "Malbec Eau de Parfum",
+          "name": "Malbec",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (86% afim)",
           "priceRange": "R$ 190 a R$ 240 (ref. BR)",
@@ -2417,7 +2417,7 @@
       },
       "similares": [
         {
-          "name": "Le Beau Eau de Toilette",
+          "name": "Le Beau",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Proposta doce e amadeirado semelhante (73%)",
           "priceRange": "R$ 530 a R$ 690 (ref. BR)",
@@ -2446,7 +2446,7 @@
           "linkedPerfumeId": "nuancielo-n024"
         },
         {
-          "name": "Femme Eau de Toilette",
+          "name": "Femme",
           "brand": "Zara",
           "similarityLabel": "Contratipo de perfil próximo (75%)",
           "priceRange": "R$ 139 a R$ 189 (ref. BR)",
@@ -2721,13 +2721,145 @@
           "linkedPerfumeId": "lattafa-qaed-al-fursan"
         },
         {
-          "name": "Far Away Shine Eau de Parfum",
+          "name": "Far Away Shine",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 95 a R$ 125 (ref. BR)",
           "searchQuery": "Avon Far Away Shine Eau de Parfum comprar",
           "description": "Compartilha notas de Jasmim Sambac, Almíscar (Musk), Pimenta Rosa na proposta oriental gourmand rosa ispahan (EDP (15 a 20%)).",
           "linkedPerfumeId": "avon-far-away-shine"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tom-ford-neroli-portofino-parfum",
+    "name": "Neroli Portofino",
+    "brand": "Tom Ford",
+    "line": "Coleção Tom Ford",
+    "imageUrl": "/images/perfumes/tom-ford-neroli-portofino-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "EUA",
+    "concentrationType": "Parfum",
+    "volumeOptions": "50ml, 100ml",
+    "audience": "Compartilhável",
+    "olfactoryFamily": "Cítrico",
+    "perfumer": "Rodrigo Flores-Roux",
+    "year": 2024,
+    "concentration": "Parfum / Le Parfum",
+    "concentrationShort": "Parfum (20 a 28%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Coleção Tom Ford (Cítrico)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#EDE07A",
+    "bottleAccentHex": "#C4A827",
+    "bottleMeaning": "Identidade visual da linha Coleção Tom Ford com foco em acordes de cítrico e floral branco.",
+    "summary": "Neroli Portofino Parfum de Tom Ford (2024) combina perfil cítrico com destaques de bergamota, laranja sanguínea, sálvia esclareia, jasmim sambac.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Verão",
+      "Trabalho",
+      "Lazer"
+    ],
+    "climateStats": {
+      "inverno": 42,
+      "primavera": 88,
+      "verao": 90,
+      "outono": 62,
+      "dia": 92,
+      "noite": 54
+    },
+    "accords": [
+      {
+        "name": "cítrico",
+        "pct": 96
+      },
+      {
+        "name": "floral branco",
+        "pct": 69
+      },
+      {
+        "name": "almiscarado",
+        "pct": 63
+      },
+      {
+        "name": "aromático",
+        "pct": 57
+      },
+      {
+        "name": "âmbar",
+        "pct": 56
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Bergamota",
+        "Laranja Sanguínea",
+        "Limão",
+        "Néroli"
+      ],
+      "coracao": [
+        "Sálvia Esclareia",
+        "Jasmim Sambac",
+        "Pitosporum",
+        "Tunisian Neroli"
+      ],
+      "fundo": [
+        "Âmbar",
+        "Almíscar (Musk)",
+        "Sylkolide"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Tom Ford Neroli Portofino Parfum (50ml, 100ml)",
+        "brand": "Tom Ford",
+        "priceRange": "R$ 1.450 a R$ 2.450 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Tom Ford Neroli Portofino Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 28%) dentro da linha Coleção Tom Ford de Tom Ford."
+      },
+      "similares": [
+        {
+          "name": "Terrapeutics Bergamota & Flor de Laranjeira",
+          "brand": "Granado",
+          "similarityLabel": "Proposta cítrico e floral branco semelhante (74%)",
+          "priceRange": "R$ 104 a R$ 125 (ref. BR)",
+          "searchQuery": "Granado Terrapeutics Bergamota & Flor de Laranjeira Colonia comprar",
+          "description": "Compartilha notas de Bergamota, Limão, Jasmim Sambac na proposta cítrico floral luminoso (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "granado-terrap-cha-branco"
+        },
+        {
+          "name": "Ck One Electric",
+          "brand": "Calvin Klein",
+          "similarityLabel": "Proposta cítrico e almiscarado semelhante (82%)",
+          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
+          "searchQuery": "Calvin Klein Ck One Electric comprar",
+          "description": "Compartilha notas de Bergamota, Limão, Néroli na proposta cítrico aromático (EDT (8 a 14%)).",
+          "linkedPerfumeId": "calvin-klein-ck-one-electric"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Lazuli",
+          "brand": "Al Wataniah",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
+          "searchQuery": "Al Wataniah Lazuli comprar",
+          "description": "Compartilha notas de Bergamota, Laranja Sanguínea, Limão na proposta cítrico aromático néroli (EDP (15 a 20%)).",
+          "linkedPerfumeId": "al-wataniah-lazuli"
+        },
+        {
+          "name": "Dio Cologne",
+          "brand": "Par Fun",
+          "similarityLabel": "Contratipo de perfil próximo (73%)",
+          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
+          "searchQuery": "Par Fun Dio Cologne comprar",
+          "description": "Compartilha notas de Bergamota, Almíscar (Musk) na proposta cítrico almiscarado limpo (EDP (15 a 20%)).",
+          "linkedPerfumeId": "parfun-dio-cologne"
         }
       ]
     }
@@ -2820,7 +2952,7 @@
       },
       "similares": [
         {
-          "name": "Neroli Portofino Eau de Parfum",
+          "name": "Neroli Portofino",
           "brand": "Tom Ford",
           "similarityLabel": "Alta afinidade cítrico e floral branco (92%)",
           "priceRange": "R$ 1.990 a R$ 2.650 (ref. BR)",
@@ -2858,7 +2990,7 @@
           "linkedPerfumeId": "nuancielo-el-patron"
         },
         {
-          "name": "Néroli Colônia",
+          "name": "Néroli",
           "brand": "Phebo",
           "similarityLabel": "Alternativa acessível (92% afim)",
           "priceRange": "R$ 135 a R$ 169 (ref. BR)",
@@ -3008,138 +3140,6 @@
     }
   },
   {
-    "id": "tom-ford-neroli-portofino-parfum",
-    "name": "Neroli Portofino Parfum",
-    "brand": "Tom Ford",
-    "line": "Coleção Tom Ford",
-    "imageUrl": "/images/perfumes/tom-ford-neroli-portofino-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "EUA",
-    "concentrationType": "Parfum",
-    "volumeOptions": "50ml, 100ml",
-    "audience": "Compartilhável",
-    "olfactoryFamily": "Cítrico",
-    "perfumer": "Rodrigo Flores-Roux",
-    "year": 2024,
-    "concentration": "Parfum / Le Parfum",
-    "concentrationShort": "Parfum (20 a 28%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Coleção Tom Ford (Cítrico)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#EDE07A",
-    "bottleAccentHex": "#C4A827",
-    "bottleMeaning": "Identidade visual da linha Coleção Tom Ford com foco em acordes de cítrico e floral branco.",
-    "summary": "Neroli Portofino Parfum de Tom Ford (2024) combina perfil cítrico com destaques de bergamota, laranja sanguínea, sálvia esclareia, jasmim sambac.",
-    "occasions": [
-      "Dia",
-      "Primavera",
-      "Verão",
-      "Trabalho",
-      "Lazer"
-    ],
-    "climateStats": {
-      "inverno": 42,
-      "primavera": 88,
-      "verao": 90,
-      "outono": 62,
-      "dia": 92,
-      "noite": 54
-    },
-    "accords": [
-      {
-        "name": "cítrico",
-        "pct": 96
-      },
-      {
-        "name": "floral branco",
-        "pct": 69
-      },
-      {
-        "name": "almiscarado",
-        "pct": 63
-      },
-      {
-        "name": "aromático",
-        "pct": 57
-      },
-      {
-        "name": "âmbar",
-        "pct": 56
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Bergamota",
-        "Laranja Sanguínea",
-        "Limão",
-        "Néroli"
-      ],
-      "coracao": [
-        "Sálvia Esclareia",
-        "Jasmim Sambac",
-        "Pitosporum",
-        "Tunisian Neroli"
-      ],
-      "fundo": [
-        "Âmbar",
-        "Almíscar (Musk)",
-        "Sylkolide"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Tom Ford Neroli Portofino Parfum (50ml, 100ml)",
-        "brand": "Tom Ford",
-        "priceRange": "R$ 1.450 a R$ 2.450 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Tom Ford Neroli Portofino Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 28%) dentro da linha Coleção Tom Ford de Tom Ford."
-      },
-      "similares": [
-        {
-          "name": "Terrapeutics Bergamota & Flor de Laranjeira Colônia",
-          "brand": "Granado",
-          "similarityLabel": "Proposta cítrico e floral branco semelhante (74%)",
-          "priceRange": "R$ 104 a R$ 125 (ref. BR)",
-          "searchQuery": "Granado Terrapeutics Bergamota & Flor de Laranjeira Colonia comprar",
-          "description": "Compartilha notas de Bergamota, Limão, Jasmim Sambac na proposta cítrico floral luminoso (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "granado-terrap-cha-branco"
-        },
-        {
-          "name": "Ck One Electric",
-          "brand": "Calvin Klein",
-          "similarityLabel": "Proposta cítrico e almiscarado semelhante (82%)",
-          "priceRange": "R$ 260 a R$ 460 (ref. BR)",
-          "searchQuery": "Calvin Klein Ck One Electric comprar",
-          "description": "Compartilha notas de Bergamota, Limão, Néroli na proposta cítrico aromático (EDT (8 a 14%)).",
-          "linkedPerfumeId": "calvin-klein-ck-one-electric"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Lazuli",
-          "brand": "Al Wataniah",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 159 a R$ 219 (ref. BR)",
-          "searchQuery": "Al Wataniah Lazuli comprar",
-          "description": "Compartilha notas de Bergamota, Laranja Sanguínea, Limão na proposta cítrico aromático néroli (EDP (15 a 20%)).",
-          "linkedPerfumeId": "al-wataniah-lazuli"
-        },
-        {
-          "name": "Dio Cologne",
-          "brand": "Par Fun",
-          "similarityLabel": "Contratipo de perfil próximo (73%)",
-          "priceRange": "R$ 115 a R$ 145 (ref. BR)",
-          "searchQuery": "Par Fun Dio Cologne comprar",
-          "description": "Compartilha notas de Bergamota, Almíscar (Musk) na proposta cítrico almiscarado limpo (EDP (15 a 20%)).",
-          "linkedPerfumeId": "parfun-dio-cologne"
-        }
-      ]
-    }
-  },
-  {
     "id": "tom-ford-ombre-leather-16",
     "name": "Ombre Leather 16",
     "brand": "Tom Ford",
@@ -3233,7 +3233,7 @@
           "linkedPerfumeId": "avon-attraction-sensation-ele"
         },
         {
-          "name": "Polo Blue Parfum",
+          "name": "Polo Blue",
           "brand": "Ralph Lauren",
           "similarityLabel": "Alta afinidade amadeirado e aquático (90%)",
           "priceRange": "R$ 680 a R$ 870 (ref. BR)",
@@ -3347,7 +3347,7 @@
       },
       "similares": [
         {
-          "name": "The Most Wanted Parfum",
+          "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta especiado e baunilha semelhante (80%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -3385,7 +3385,7 @@
           "linkedPerfumeId": "thera-lussac"
         },
         {
-          "name": "Egeo Spicy Vibe Desodorante Colônia",
+          "name": "Egeo Spicy Vibe",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 134 a R$ 159 (ref. BR)",
@@ -3489,7 +3489,7 @@
           "linkedPerfumeId": "bvlgari-bulgari-au-the-rouge-eau-parfumee"
         },
         {
-          "name": "Musamam White Intense Edp - - Árabe Parfum",
+          "name": "Musamam White Intense Edp - Árabe",
           "brand": "Lattafa Perfumes",
           "similarityLabel": "Proposta cítrico e especiado semelhante (79%)",
           "priceRange": "R$ 450 a R$ 570 (ref. BR)",
@@ -3623,7 +3623,7 @@
       ],
       "inspirados": [
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -3632,7 +3632,7 @@
           "linkedPerfumeId": "in-the-box-perfumes-euphoria-sensuale-colecao-match-of-senses-parfum"
         },
         {
-          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford -",
+          "name": "CXXI - Inspiração Olfativa Lost Cherry | Tom Ford",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (82%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -3641,13 +3641,13 @@
           "linkedPerfumeId": "brian-peterson-cxxi-inspiracao-olfativa-lost-cherry-tom-ford"
         },
         {
-          "name": "Époque Tropical Vintage",
+          "name": "Époque Tropical",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (97% afim)",
-          "priceRange": "R$ 330 a R$ 420 (ref. BR)",
+          "priceRange": "R$ 265 a R$ 310 (ref. BR)",
           "searchQuery": "Granado Époque Tropical Vintage comprar",
           "description": "Compartilha notas de Rosa absoluta, Tonka Torrada na proposta familia olfativa: (EDP (15 a 20%)).",
-          "linkedPerfumeId": "granado-epoque-tropical-vintage"
+          "linkedPerfumeId": "granado-epoque-tropical"
         }
       ]
     }
@@ -4420,7 +4420,7 @@
           "linkedPerfumeId": "ohana-kameala-born-intense"
         },
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (80%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -4954,7 +4954,7 @@
           "linkedPerfumeId": "lattafa-perfumes-maison-alhambra-winsome-l-exclusif"
         },
         {
-          "name": "Burberry Brit for Men Eau de Toilette",
+          "name": "Burberry Brit for Men",
           "brand": "Burberry",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (97%)",
           "priceRange": "R$ 360 a R$ 470 (ref. BR)",
@@ -5134,7 +5134,7 @@
   },
   {
     "id": "tom-ford-ombre-leather-beauty-parfum",
-    "name": "Ombre Leather Beauty – – Parfum",
+    "name": "Ombre Leather Beauty",
     "brand": "Tom Ford",
     "line": "Ombre",
     "imageUrl": "/images/perfumes/tom-ford-ombre-leather-beauty-parfum.png",
@@ -5534,7 +5534,7 @@
   },
   {
     "id": "tf-ombre-leather-parfum",
-    "name": "Ombré Leather Parfum",
+    "name": "Ombré Leather",
     "brand": "Tom Ford",
     "line": "Ombré Leather",
     "imageUrl": "/images/perfumes/tf-ombre-leather-parfum.png",
@@ -5624,7 +5624,7 @@
           "linkedPerfumeId": "chanel-chanel-no-5-eau-de-cologne"
         },
         {
-          "name": "Essencial Clássico Feminino Deo Parfum",
+          "name": "Essencial Clássico Feminino",
           "brand": "Natura",
           "similarityLabel": "Proposta amadeirado e floral branco semelhante (78%)",
           "priceRange": "R$ 239 a R$ 279 (ref. BR)",
@@ -5996,7 +5996,7 @@
       },
       "similares": [
         {
-          "name": "The Most Wanted Parfum",
+          "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (82%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -6016,7 +6016,7 @@
       ],
       "inspirados": [
         {
-          "name": "LIV - Inspiração Olfativa Herod | Parfums de Marly -",
+          "name": "LIV - Inspiração Olfativa Herod | Parfums de Marly",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -6133,7 +6133,7 @@
       },
       "similares": [
         {
-          "name": "The Most Wanted Parfum",
+          "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (80%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -6301,7 +6301,7 @@
           "linkedPerfumeId": "valentino-viegas-checkmate"
         },
         {
-          "name": "XVI-Inspiração Olfativa- One Million / Paco Rabanne-",
+          "name": "XVI-Inspiração Olfativa- One Million / Paco Rabanne",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -6314,7 +6314,7 @@
   },
   {
     "id": "tf-lost-cherry-edp",
-    "name": "Lost Cherry Eau de Parfum",
+    "name": "Lost Cherry",
     "brand": "Tom Ford",
     "line": "Private Blend",
     "imageUrl": "/images/perfumes/tf-lost-cherry-edp.png",
@@ -6544,7 +6544,7 @@
           "linkedPerfumeId": "tom-ford-neroli-portofino-acqua"
         },
         {
-          "name": "Néroli Colônia",
+          "name": "Néroli",
           "brand": "Phebo",
           "similarityLabel": "Alta afinidade cítrico e aromático (97%)",
           "priceRange": "R$ 135 a R$ 169 (ref. BR)",
@@ -6577,7 +6577,7 @@
   },
   {
     "id": "tf-neroli-portofino-edp",
-    "name": "Neroli Portofino Eau de Parfum",
+    "name": "Neroli Portofino",
     "brand": "Tom Ford",
     "line": "Private Blend",
     "imageUrl": "/images/perfumes/tf-neroli-portofino-edp.png",
@@ -6707,7 +6707,7 @@
   },
   {
     "id": "tf-oud-wood-edp",
-    "name": "Oud Wood Eau de Parfum",
+    "name": "Oud Wood",
     "brand": "Tom Ford",
     "line": "Private Blend",
     "imageUrl": "/images/perfumes/tf-oud-wood-edp.png",
@@ -6933,7 +6933,7 @@
       },
       "similares": [
         {
-          "name": "Boemia Eau de Parfum",
+          "name": "Boemia",
           "brand": "Granado",
           "similarityLabel": "Tabaco e especiarias na perfumaria nacional",
           "priceRange": "R$ 360 a R$ 420 (ref. BR)",
@@ -7214,7 +7214,7 @@
           "linkedPerfumeId": "brian-peterson-cxxv-gabrielle"
         },
         {
-          "name": "Lumière Enchantée - Coleção Match Of Senses - Parfum",
+          "name": "Lumière Enchantée - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -7375,7 +7375,7 @@
   },
   {
     "id": "tom-ford-soleil-blanc-body-spray",
-    "name": "Soleil Blanc - - Body Spray",
+    "name": "Soleil Blanc - Body Spray",
     "brand": "Tom Ford",
     "line": "Soleil",
     "imageUrl": "/images/perfumes/tom-ford-soleil-blanc-body-spray.png",
@@ -7506,7 +7506,7 @@
           "linkedPerfumeId": "par-fun-rose-s"
         },
         {
-          "name": "Vintage Tropicália Parfum",
+          "name": "Vintage Tropicália",
           "brand": "Granado",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 330 a R$ 420 (ref. BR)",
@@ -7883,7 +7883,7 @@
           "linkedPerfumeId": "tom-ford-tobacco-vanille"
         },
         {
-          "name": "The Most Wanted Parfum",
+          "name": "The Most Wanted",
           "brand": "Azzaro",
           "similarityLabel": "Alta afinidade amadeirado e baunilha (91%)",
           "priceRange": "R$ 650 a R$ 840 (ref. BR)",
@@ -8164,7 +8164,7 @@
       ],
       "inspirados": [
         {
-          "name": "C - Inspiração Olfativa Angel | Mugler -",
+          "name": "C - Inspiração Olfativa Angel | Mugler",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -8182,7 +8182,7 @@
           "linkedPerfumeId": "par-fun-classe-co"
         },
         {
-          "name": "Essencial Oud Vanilla Feminino Deo Parfum",
+          "name": "Essencial Oud Vanilla Feminino",
           "brand": "Natura",
           "similarityLabel": "Alternativa acessível (90% afim)",
           "priceRange": "R$ 259 a R$ 299 (ref. BR)",
@@ -8310,7 +8310,7 @@
           "linkedPerfumeId": "brian-peterson-liii"
         },
         {
-          "name": "Euphoria Sensuale - Coleção Match Of Senses - Parfum",
+          "name": "Euphoria Sensuale - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -8446,7 +8446,7 @@
           "linkedPerfumeId": "nuancielo-n015"
         },
         {
-          "name": "I - Inspiração Olfativa the One EDP / Dolce & Gabbana -",
+          "name": "I - Inspiração Olfativa the One EDP / Dolce & Gabbana",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (76%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -8553,7 +8553,7 @@
           "linkedPerfumeId": "estee-lauder-white-linen"
         },
         {
-          "name": "Omnia Amethyste Eau de Toilette",
+          "name": "Omnia Amethyste",
           "brand": "Bvlgari",
           "similarityLabel": "Alta afinidade amadeirado e floral branco (88%)",
           "priceRange": "R$ 480 a R$ 660 (ref. BR)",
@@ -8814,7 +8814,7 @@
       },
       "similares": [
         {
-          "name": "Oh de",
+          "name": "Oh! de Moschino",
           "brand": "Moschino",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
           "priceRange": "R$ 340 a R$ 400 (ref. BR)",

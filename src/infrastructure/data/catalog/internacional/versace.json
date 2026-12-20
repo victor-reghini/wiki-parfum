@@ -88,7 +88,7 @@
           "linkedPerfumeId": "mancera-red-tobacco"
         },
         {
-          "name": "Bond N9 Dubai Black Sapphire For",
+          "name": "Dubai Black Sapphire",
           "brand": "Bond No. 9",
           "similarityLabel": "Alta afinidade amadeirado e doce (89%)",
           "priceRange": "R$ 1.560 a R$ 2.020 (ref. BR)",
@@ -254,7 +254,7 @@
           "linkedPerfumeId": "paris-corner-green-bet"
         },
         {
-          "name": "Spray Perfumado Mareô Água de Colônia",
+          "name": "Spray Perfumado Mareô",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 120 a R$ 170 (ref. BR)",
@@ -362,7 +362,7 @@
           "linkedPerfumeId": "dior-tendre-poison"
         },
         {
-          "name": "Danger Pour Femme Essence De",
+          "name": "Danger Pour Femme Essence de Parfum",
           "brand": "Roja Parfums",
           "similarityLabel": "Proposta amadeirado e baunilha semelhante (83%)",
           "priceRange": "R$ 1.600 a R$ 1.660 (ref. BR)",
@@ -540,147 +540,8 @@
     }
   },
   {
-    "id": "versace-bright-crystal-absolu",
-    "name": "Bright Crystal Absolu Eau de Parfum",
-    "brand": "Versace",
-    "line": "Bright Crystal",
-    "imageUrl": "/images/perfumes/versace-bright-crystal-absolu.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "EDP",
-    "volumeOptions": "50ml, 90ml",
-    "audience": "Feminino",
-    "olfactoryFamily": "Floral Frutado Framboesa",
-    "perfumer": "Alberto Morillas",
-    "year": 2013,
-    "concentration": "Eau de Parfum",
-    "concentrationShort": "EDP (15 a 20%)",
-    "longevityHours": "8h a 10h",
-    "projection": "Moderada a alta (2h)",
-    "bottleColorType": "Frasco Bright Crystal (Floral Frutado Framboesa)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#E07FA0",
-    "bottleAccentHex": "#C76586",
-    "bottleMeaning": "Identidade visual da linha Bright Crystal com foco em acordes de frutado e floral branco.",
-    "summary": "Intensifica o Bright Crystal com framboesa suculenta, romã vibrante, peônia e maior fixação ambarada de mogno.",
-    "occasions": [
-      "Dia",
-      "Primavera",
-      "Verão",
-      "Noite"
-    ],
-    "climateStats": {
-      "inverno": 54,
-      "primavera": 92,
-      "verao": 82,
-      "outono": 74,
-      "dia": 88,
-      "noite": 78
-    },
-    "accords": [
-      {
-        "name": "frutado",
-        "pct": 90
-      },
-      {
-        "name": "floral branco",
-        "pct": 84
-      },
-      {
-        "name": "doce",
-        "pct": 76
-      },
-      {
-        "name": "fresco",
-        "pct": 76
-      },
-      {
-        "name": "cítrico",
-        "pct": 74
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Romã",
-        "Yuzu",
-        "Notas Aquáticas"
-      ],
-      "coracao": [
-        "Peônia",
-        "Framboesa",
-        "Lótus",
-        "Magnólia"
-      ],
-      "fundo": [
-        "Almíscar",
-        "Mogno",
-        "Âmbar"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Versace Bright Crystal Absolu Eau de Parfum (50ml, 90ml)",
-        "brand": "Versace",
-        "priceRange": "R$ 560 a R$ 730 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Versace Bright Crystal Absolu Eau de Parfum comprar",
-        "note": "Variação oficial EDP (15 a 20%) dentro da linha Bright Crystal de Versace."
-      },
-      "similares": [
-        {
-          "name": "Miss Dior Absolutely Blooming",
-          "brand": "Dior",
-          "similarityLabel": "Proposta frutado e floral branco semelhante (84%)",
-          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
-          "searchQuery": "Dior Miss Dior Absolutely Blooming comprar",
-          "description": "Compartilha notas de Romã, Peônia, Framboesa na proposta floral frutado vibrante (EDP (15 a 20%)).",
-          "linkedPerfumeId": "miss-dior-absolutely-blooming"
-        },
-        {
-          "name": "Bombshell Eau de Parfum",
-          "brand": "Victoria's Secret",
-          "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
-          "priceRange": "R$ 490 a R$ 650 (ref. BR)",
-          "searchQuery": "Victoria's Secret Bombshell Eau de Parfum comprar",
-          "description": "Compartilha notas de Peônia, Framboesa, Almíscar na proposta floral frutado maracujá peônia (EDP (15 a 20%)).",
-          "linkedPerfumeId": "vs-bombshell-edp"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Afrodite",
-          "brand": "Thera Cosméticos",
-          "similarityLabel": "Contratipo de perfil próximo (82%)",
-          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
-          "searchQuery": "Thera Cosmeticos Afrodite comprar",
-          "description": "Compartilha notas de Almíscar, Âmbar na proposta floral frutado baunilha (EDP (15 a 20%)).",
-          "linkedPerfumeId": "thera-afrodite"
-        },
-        {
-          "name": "Aurora",
-          "brand": "Nuancielo",
-          "similarityLabel": "Contratipo de perfil próximo (84%)",
-          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
-          "searchQuery": "Nuancielo Aurora comprar",
-          "description": "Compartilha notas de Framboesa, Almíscar na proposta floral frutado framboesa (EDP (15 a 20%)).",
-          "linkedPerfumeId": "nuancielo-aurora"
-        },
-        {
-          "name": "Encanto Irresistível & Poderosa Body Splash",
-          "brand": "Avon",
-          "similarityLabel": "Alternativa acessível (80% afim)",
-          "priceRange": "R$ 49 a R$ 65 (ref. BR)",
-          "searchQuery": "Avon Encanto Irresistivel & Poderosa Body Splash comprar",
-          "description": "Compartilha notas de Framboesa, Almíscar, Âmbar na proposta floral frutado pink magnolia (Body Splash (2 a 5%)).",
-          "linkedPerfumeId": "avon-encanto-irresistivel-splash"
-        }
-      ]
-    }
-  },
-  {
     "id": "versace-bright-crystal-edt",
-    "name": "Bright Crystal Eau de Toilette",
+    "name": "Bright Crystal",
     "brand": "Versace",
     "line": "Bright Crystal",
     "imageUrl": "/images/perfumes/versace-bright-crystal-edt.png",
@@ -767,7 +628,7 @@
       },
       "similares": [
         {
-          "name": "VF Aqua Desodorante Colônia",
+          "name": "VF Aqua",
           "brand": "WePink",
           "similarityLabel": "Alta afinidade floral branco e cítrico (89%)",
           "priceRange": "R$ 119 a R$ 189 (ref. BR)",
@@ -809,7 +670,7 @@
   },
   {
     "id": "versace-bright-crystal-parfum",
-    "name": "Bright Crystal Parfum",
+    "name": "Bright Crystal",
     "brand": "Versace",
     "line": "Bright Crystal",
     "imageUrl": "/images/perfumes/versace-bright-crystal-parfum.png",
@@ -940,8 +801,147 @@
     }
   },
   {
+    "id": "versace-bright-crystal-absolu",
+    "name": "Bright Crystal Absolu",
+    "brand": "Versace",
+    "line": "Bright Crystal",
+    "imageUrl": "/images/perfumes/versace-bright-crystal-absolu.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "EDP",
+    "volumeOptions": "50ml, 90ml",
+    "audience": "Feminino",
+    "olfactoryFamily": "Floral Frutado Framboesa",
+    "perfumer": "Alberto Morillas",
+    "year": 2013,
+    "concentration": "Eau de Parfum",
+    "concentrationShort": "EDP (15 a 20%)",
+    "longevityHours": "8h a 10h",
+    "projection": "Moderada a alta (2h)",
+    "bottleColorType": "Frasco Bright Crystal (Floral Frutado Framboesa)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#E07FA0",
+    "bottleAccentHex": "#C76586",
+    "bottleMeaning": "Identidade visual da linha Bright Crystal com foco em acordes de frutado e floral branco.",
+    "summary": "Intensifica o Bright Crystal com framboesa suculenta, romã vibrante, peônia e maior fixação ambarada de mogno.",
+    "occasions": [
+      "Dia",
+      "Primavera",
+      "Verão",
+      "Noite"
+    ],
+    "climateStats": {
+      "inverno": 54,
+      "primavera": 92,
+      "verao": 82,
+      "outono": 74,
+      "dia": 88,
+      "noite": 78
+    },
+    "accords": [
+      {
+        "name": "frutado",
+        "pct": 90
+      },
+      {
+        "name": "floral branco",
+        "pct": 84
+      },
+      {
+        "name": "doce",
+        "pct": 76
+      },
+      {
+        "name": "fresco",
+        "pct": 76
+      },
+      {
+        "name": "cítrico",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Romã",
+        "Yuzu",
+        "Notas Aquáticas"
+      ],
+      "coracao": [
+        "Peônia",
+        "Framboesa",
+        "Lótus",
+        "Magnólia"
+      ],
+      "fundo": [
+        "Almíscar",
+        "Mogno",
+        "Âmbar"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Versace Bright Crystal Absolu Eau de Parfum (50ml, 90ml)",
+        "brand": "Versace",
+        "priceRange": "R$ 560 a R$ 730 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Versace Bright Crystal Absolu Eau de Parfum comprar",
+        "note": "Variação oficial EDP (15 a 20%) dentro da linha Bright Crystal de Versace."
+      },
+      "similares": [
+        {
+          "name": "Miss Dior Absolutely Blooming",
+          "brand": "Dior",
+          "similarityLabel": "Proposta frutado e floral branco semelhante (84%)",
+          "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+          "searchQuery": "Dior Miss Dior Absolutely Blooming comprar",
+          "description": "Compartilha notas de Romã, Peônia, Framboesa na proposta floral frutado vibrante (EDP (15 a 20%)).",
+          "linkedPerfumeId": "miss-dior-absolutely-blooming"
+        },
+        {
+          "name": "Bombshell",
+          "brand": "Victoria's Secret",
+          "similarityLabel": "Alta afinidade frutado e floral branco (97%)",
+          "priceRange": "R$ 490 a R$ 650 (ref. BR)",
+          "searchQuery": "Victoria's Secret Bombshell Eau de Parfum comprar",
+          "description": "Compartilha notas de Peônia, Framboesa, Almíscar na proposta floral frutado maracujá peônia (EDP (15 a 20%)).",
+          "linkedPerfumeId": "vs-bombshell-edp"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Afrodite",
+          "brand": "Thera Cosméticos",
+          "similarityLabel": "Contratipo de perfil próximo (82%)",
+          "priceRange": "R$ 119 a R$ 149 (ref. BR)",
+          "searchQuery": "Thera Cosmeticos Afrodite comprar",
+          "description": "Compartilha notas de Almíscar, Âmbar na proposta floral frutado baunilha (EDP (15 a 20%)).",
+          "linkedPerfumeId": "thera-afrodite"
+        },
+        {
+          "name": "Aurora",
+          "brand": "Nuancielo",
+          "similarityLabel": "Contratipo de perfil próximo (84%)",
+          "priceRange": "R$ 155 a R$ 189 (ref. BR)",
+          "searchQuery": "Nuancielo Aurora comprar",
+          "description": "Compartilha notas de Framboesa, Almíscar na proposta floral frutado framboesa (EDP (15 a 20%)).",
+          "linkedPerfumeId": "nuancielo-aurora"
+        },
+        {
+          "name": "Encanto Irresistível & Poderosa",
+          "brand": "Avon",
+          "similarityLabel": "Alternativa acessível (80% afim)",
+          "priceRange": "R$ 49 a R$ 65 (ref. BR)",
+          "searchQuery": "Avon Encanto Irresistivel & Poderosa Body Splash comprar",
+          "description": "Compartilha notas de Framboesa, Almíscar, Âmbar na proposta floral frutado pink magnolia (Body Splash (2 a 5%)).",
+          "linkedPerfumeId": "avon-encanto-irresistivel-splash"
+        }
+      ]
+    }
+  },
+  {
     "id": "versace-crystal-noir-edt",
-    "name": "Crystal Noir Eau de Toilette",
+    "name": "Crystal Noir",
     "brand": "Versace",
     "line": "Bright Crystal",
     "imageUrl": "/images/perfumes/versace-crystal-noir-edt.png",
@@ -1485,7 +1485,7 @@
   },
   {
     "id": "versace-crystal-noir-eau-de-parfum",
-    "name": "Crystal Noir Eau de Parfum",
+    "name": "Crystal Noir",
     "brand": "Versace",
     "line": "Crystal Noir",
     "imageUrl": "/images/perfumes/versace-crystal-noir-eau-de-parfum.png",
@@ -1577,7 +1577,7 @@
           "linkedPerfumeId": "prada-infusion-de-ylang"
         },
         {
-          "name": "Crystal Noir Eau de Toilette",
+          "name": "Crystal Noir",
           "brand": "Versace",
           "similarityLabel": "Alta afinidade especiado e floral branco (91%)",
           "priceRange": "R$ 530 a R$ 690 (ref. BR)",
@@ -1619,7 +1619,7 @@
   },
   {
     "id": "versace-crystal-noir-parfum",
-    "name": "Crystal Noir Parfum",
+    "name": "Crystal Noir",
     "brand": "Versace",
     "line": "Crystal Noir",
     "imageUrl": "/images/perfumes/versace-crystal-noir-parfum.png",
@@ -1760,7 +1760,7 @@
   },
   {
     "id": "versace-dylan-blue-femme",
-    "name": "Dylan Blue Pour Femme Eau de Parfum",
+    "name": "Dylan Blue Pour Femme",
     "brand": "Versace",
     "line": "Dylan",
     "imageUrl": "/images/perfumes/versace-dylan-blue-femme.png",
@@ -1986,7 +1986,7 @@
       },
       "similares": [
         {
-          "name": "Sauvage Eau de Toilette",
+          "name": "Sauvage",
           "brand": "Dior",
           "similarityLabel": "Mesmo universo azul de bergamota e ambroxan",
           "priceRange": "R$ 680 a R$ 820 (ref. BR)",
@@ -1995,7 +1995,7 @@
           "linkedPerfumeId": "sauvage-edt"
         },
         {
-          "name": "Bleu de Chanel Eau de Parfum",
+          "name": "Bleu de Chanel",
           "brand": "Chanel",
           "similarityLabel": "Proposta de assinatura azul com incenso mais refinado",
           "priceRange": "R$ 980 a R$ 1.180 (ref. BR)",
@@ -2265,7 +2265,7 @@
           "linkedPerfumeId": "yves-saint-laurent-mon-paris"
         },
         {
-          "name": "L'Eau d'Issey Pure Nectar de",
+          "name": "L'Eau d'Issey Pure Nectar de Parfum",
           "brand": "Issey Miyake",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
           "priceRange": "R$ 290 a R$ 380 (ref. BR)",
@@ -2307,7 +2307,7 @@
   },
   {
     "id": "versace-dylan-turquoise",
-    "name": "Dylan Turquoise Eau de Toilette",
+    "name": "Dylan Turquoise",
     "brand": "Versace",
     "line": "Dylan",
     "imageUrl": "/images/perfumes/versace-dylan-turquoise.png",
@@ -2527,7 +2527,7 @@
       },
       "similares": [
         {
-          "name": "Luiza Brunet Radiance Desodorante Colônia",
+          "name": "Luiza Brunet Radiance",
           "brand": "Avon",
           "similarityLabel": "Proposta atalcado e frutado semelhante (73%)",
           "priceRange": "R$ 74 a R$ 99 (ref. BR)",
@@ -2547,7 +2547,7 @@
       ],
       "inspirados": [
         {
-          "name": "Bright Crystal Parfum",
+          "name": "Bright Crystal",
           "brand": "Versace",
           "similarityLabel": "Alternativa acessível (83% afim)",
           "priceRange": "R$ 420 a R$ 720 (ref. BR)",
@@ -2569,7 +2569,7 @@
   },
   {
     "id": "versace-eau-fraiche-extreme-edp",
-    "name": "Eau Fraiche Extreme Edp",
+    "name": "Eau Fraiche Extreme",
     "brand": "Versace",
     "line": "Eau",
     "imageUrl": "/images/perfumes/versace-eau-fraiche-extreme-edp.png",
@@ -2786,7 +2786,7 @@
       },
       "similares": [
         {
-          "name": "L'Interdit Eau de Parfum",
+          "name": "L'Interdit",
           "brand": "Givenchy",
           "similarityLabel": "Proposta floral branco e âmbar semelhante (70%)",
           "priceRange": "R$ 580 a R$ 780 (ref. BR)",
@@ -2795,7 +2795,7 @@
           "linkedPerfumeId": "givenchy-linterdit-edp"
         },
         {
-          "name": "Bloom Eau de Parfum",
+          "name": "Bloom",
           "brand": "Gucci",
           "similarityLabel": "Proposta floral branco e almiscarado semelhante (70%)",
           "priceRange": "R$ 590 a R$ 790 (ref. BR)",
@@ -2922,7 +2922,7 @@
       },
       "similares": [
         {
-          "name": "Le Male Eau de Toilette",
+          "name": "Le Male",
           "brand": "Jean Paul Gaultier",
           "similarityLabel": "Outro clássico de hortelã e baunilha",
           "priceRange": "R$ 560 a R$ 690 (ref. BR)",
@@ -2964,7 +2964,7 @@
   },
   {
     "id": "versace-eros-edp",
-    "name": "Eros Eau de Parfum",
+    "name": "Eros",
     "brand": "Versace",
     "line": "Eros",
     "imageUrl": "/images/perfumes/versace-eros-edp.png",
@@ -3065,7 +3065,7 @@
           "linkedPerfumeId": "phebo-fava-tonka"
         },
         {
-          "name": "Odyssey Mandarin Sky Eau de Parfum",
+          "name": "Odyssey Mandarin Sky",
           "brand": "Armaf",
           "similarityLabel": "Proposta baunilha e aromático semelhante (78%)",
           "priceRange": "R$ 240 a R$ 310 (ref. BR)",
@@ -3097,8 +3097,152 @@
     }
   },
   {
+    "id": "versace-eros-parfum",
+    "name": "Eros",
+    "brand": "Versace",
+    "line": "Eros",
+    "imageUrl": "/images/perfumes/versace-eros-parfum.png",
+    "category": "Original",
+    "origin": "Internacional",
+    "country": "Itália",
+    "concentrationType": "Parfum",
+    "volumeOptions": "100ml",
+    "audience": "Masculino",
+    "olfactoryFamily": "Oriental Fougère Intenso",
+    "perfumer": "Versace Studio",
+    "year": 2021,
+    "concentration": "Parfum / Extrait",
+    "concentrationShort": "Parfum (20 a 30%)",
+    "longevityHours": "10h a 14h",
+    "projection": "Alta e envolvente (2h30)",
+    "bottleColorType": "Frasco Eros (Oriental Fougère Intenso)",
+    "bottleGlassStyle": "tinted",
+    "bottleLiquidHex": "#185468",
+    "bottleAccentHex": "#D1A046",
+    "bottleMeaning": "Identidade visual da linha Eros com foco em acordes de baunilha e âmbar.",
+    "summary": "Reduz a intensidade cortante da hortelã para destacar resina de elemi, pimenta preta, âmbar e baunilha densa de alta fixação.",
+    "occasions": [
+      "Noite",
+      "Inverno",
+      "Outono",
+      "Eventos"
+    ],
+    "climateStats": {
+      "inverno": 92,
+      "primavera": 56,
+      "verao": 26,
+      "outono": 90,
+      "dia": 40,
+      "noite": 94
+    },
+    "accords": [
+      {
+        "name": "baunilha",
+        "pct": 88
+      },
+      {
+        "name": "âmbar",
+        "pct": 86
+      },
+      {
+        "name": "aromático",
+        "pct": 82
+      },
+      {
+        "name": "especiado",
+        "pct": 76
+      },
+      {
+        "name": "cítrico",
+        "pct": 74
+      }
+    ],
+    "pyramid": {
+      "topo": [
+        "Hortelã",
+        "Limão",
+        "Pimenta Preta",
+        "Elemi",
+        "Litsea Cubeba"
+      ],
+      "coracao": [
+        "Maçã Verde",
+        "Gerânio",
+        "Lavanda",
+        "Sálvia",
+        "Pomarose"
+      ],
+      "fundo": [
+        "Fava Tonka",
+        "Âmbar",
+        "Baunilha",
+        "Patchouli",
+        "Benjoim"
+      ]
+    },
+    "buyingGuide": {
+      "original": {
+        "name": "Versace Eros Parfum (100ml)",
+        "brand": "Versace",
+        "priceRange": "R$ 690 a R$ 890 (ref. BR)",
+        "stores": "Sephora, Época Cosméticos, Beleza na Web",
+        "searchQuery": "Versace Eros Parfum comprar",
+        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Eros de Versace."
+      },
+      "similares": [
+        {
+          "name": "Le Male Gladiator",
+          "brand": "Jean Paul Gaultier",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (82%)",
+          "priceRange": "R$ 480 a R$ 820 (ref. BR)",
+          "searchQuery": "Jean Paul Gaultier Le Male Gladiator comprar",
+          "description": "Compartilha notas de Hortelã, Lavanda, Fava Tonka na proposta oriental fougère (EDP (15 a 20%)).",
+          "linkedPerfumeId": "jean-paul-gaultier-le-male-gladiator"
+        },
+        {
+          "name": "Invictus Victory Elixir",
+          "brand": "Rabanne",
+          "similarityLabel": "Proposta baunilha e âmbar semelhante (82%)",
+          "priceRange": "R$ 720 a R$ 920 (ref. BR)",
+          "searchQuery": "Rabanne Invictus Victory Elixir comprar",
+          "description": "Compartilha notas de Pimenta Preta, Lavanda, Fava Tonka na proposta oriental amadeirado especiado (Elixir (25%+)).",
+          "linkedPerfumeId": "rabanne-invictus-victory-elixir"
+        }
+      ],
+      "inspirados": [
+        {
+          "name": "Adventure",
+          "brand": "Sacratu",
+          "similarityLabel": "Contratipo de perfil próximo (97%)",
+          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
+          "searchQuery": "Sacratu Adventure comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta oriental fougère bergamota (EDP (15 a 20%)).",
+          "linkedPerfumeId": "sacratu-adventure"
+        },
+        {
+          "name": "Salvo Intense",
+          "brand": "Maison Alhambra",
+          "similarityLabel": "Contratipo de perfil próximo (88%)",
+          "priceRange": "R$ 169 a R$ 229 (ref. BR)",
+          "searchQuery": "Maison Alhambra Salvo Intense comprar",
+          "description": "Compartilha notas de Lavanda, Baunilha na proposta oriental fougère bergamota (EDP (15 a 20%)).",
+          "linkedPerfumeId": "maison-alhambra-salvo-intense"
+        },
+        {
+          "name": "Club 6 Fever",
+          "brand": "Eudora",
+          "similarityLabel": "Alternativa acessível (81% afim)",
+          "priceRange": "R$ 95 a R$ 210 (ref. BR)",
+          "searchQuery": "Eudora Club 6 Fever comprar",
+          "description": "Compartilha notas de Pimenta Preta, Âmbar, Baunilha na proposta oriental amadeirado (Deo Colônia (6 a 12%)).",
+          "linkedPerfumeId": "eudora-club-6-fever"
+        }
+      ]
+    }
+  },
+  {
     "id": "versace-eros-energy",
-    "name": "Eros Energy Eau de Parfum",
+    "name": "Eros Energy",
     "brand": "Versace",
     "line": "Eros",
     "imageUrl": "/images/perfumes/versace-eros-energy.png",
@@ -3226,7 +3370,7 @@
           "linkedPerfumeId": "parfun-dio-cologne"
         },
         {
-          "name": "Lattitude Cruise Deo Colônia",
+          "name": "Lattitude Cruise",
           "brand": "Hinode",
           "similarityLabel": "Alternativa acessível (91% afim)",
           "priceRange": "R$ 135 a R$ 160 (ref. BR)",
@@ -3239,7 +3383,7 @@
   },
   {
     "id": "versace-eros-flame",
-    "name": "Eros Flame Eau de Parfum",
+    "name": "Eros Flame",
     "brand": "Versace",
     "line": "Eros",
     "imageUrl": "/images/perfumes/versace-eros-flame.png",
@@ -3370,7 +3514,7 @@
           "linkedPerfumeId": "azza-verticce"
         },
         {
-          "name": "Egeo Spicy Vibe Desodorante Colônia",
+          "name": "Egeo Spicy Vibe",
           "brand": "O Boticário",
           "similarityLabel": "Alternativa acessível (88% afim)",
           "priceRange": "R$ 134 a R$ 159 (ref. BR)",
@@ -3610,7 +3754,7 @@
       },
       "similares": [
         {
-          "name": "Allure Homme Eau de Toilette",
+          "name": "Allure Homme",
           "brand": "Chanel",
           "similarityLabel": "Proposta especiado e doce semelhante (81%)",
           "priceRange": "R$ 860 a R$ 1.090 (ref. BR)",
@@ -3639,7 +3783,7 @@
           "linkedPerfumeId": "nuancielo-octano"
         },
         {
-          "name": "Aurum Parfum",
+          "name": "Aurum",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 149 a R$ 179 (ref. BR)",
@@ -3652,7 +3796,7 @@
   },
   {
     "id": "versace-eros-najim-parfum",
-    "name": "Eros Najim Parfum",
+    "name": "Eros Najim",
     "brand": "Versace",
     "line": "Eros",
     "imageUrl": "/images/perfumes/versace-eros-najim-parfum.png",
@@ -3769,7 +3913,7 @@
           "linkedPerfumeId": "par-fun-boy-extreme"
         },
         {
-          "name": "Maxximus IX - Coleção Match Of Senses - Parfum",
+          "name": "Maxximus IX - Coleção Match Of Senses",
           "brand": "In The Box Perfumes",
           "similarityLabel": "Contratipo de perfil próximo (97%)",
           "priceRange": "R$ 135 a R$ 172 (ref. BR)",
@@ -3785,150 +3929,6 @@
           "searchQuery": "Mahogany Eau de Toilette Mogno Amazônia comprar",
           "description": "Compartilha notas de Cedro da Virgínia, Patchouli da Indonésia, Vetiver do Haiti na proposta amadeirado baunilha (Deo Colônia (8 a 12%)).",
           "linkedPerfumeId": "mahogany-eau-de-toilette-mogno-amazonia"
-        }
-      ]
-    }
-  },
-  {
-    "id": "versace-eros-parfum",
-    "name": "Eros Parfum",
-    "brand": "Versace",
-    "line": "Eros",
-    "imageUrl": "/images/perfumes/versace-eros-parfum.png",
-    "category": "Original",
-    "origin": "Internacional",
-    "country": "Itália",
-    "concentrationType": "Parfum",
-    "volumeOptions": "100ml",
-    "audience": "Masculino",
-    "olfactoryFamily": "Oriental Fougère Intenso",
-    "perfumer": "Versace Studio",
-    "year": 2021,
-    "concentration": "Parfum / Extrait",
-    "concentrationShort": "Parfum (20 a 30%)",
-    "longevityHours": "10h a 14h",
-    "projection": "Alta e envolvente (2h30)",
-    "bottleColorType": "Frasco Eros (Oriental Fougère Intenso)",
-    "bottleGlassStyle": "tinted",
-    "bottleLiquidHex": "#185468",
-    "bottleAccentHex": "#D1A046",
-    "bottleMeaning": "Identidade visual da linha Eros com foco em acordes de baunilha e âmbar.",
-    "summary": "Reduz a intensidade cortante da hortelã para destacar resina de elemi, pimenta preta, âmbar e baunilha densa de alta fixação.",
-    "occasions": [
-      "Noite",
-      "Inverno",
-      "Outono",
-      "Eventos"
-    ],
-    "climateStats": {
-      "inverno": 92,
-      "primavera": 56,
-      "verao": 26,
-      "outono": 90,
-      "dia": 40,
-      "noite": 94
-    },
-    "accords": [
-      {
-        "name": "baunilha",
-        "pct": 88
-      },
-      {
-        "name": "âmbar",
-        "pct": 86
-      },
-      {
-        "name": "aromático",
-        "pct": 82
-      },
-      {
-        "name": "especiado",
-        "pct": 76
-      },
-      {
-        "name": "cítrico",
-        "pct": 74
-      }
-    ],
-    "pyramid": {
-      "topo": [
-        "Hortelã",
-        "Limão",
-        "Pimenta Preta",
-        "Elemi",
-        "Litsea Cubeba"
-      ],
-      "coracao": [
-        "Maçã Verde",
-        "Gerânio",
-        "Lavanda",
-        "Sálvia",
-        "Pomarose"
-      ],
-      "fundo": [
-        "Fava Tonka",
-        "Âmbar",
-        "Baunilha",
-        "Patchouli",
-        "Benjoim"
-      ]
-    },
-    "buyingGuide": {
-      "original": {
-        "name": "Versace Eros Parfum (100ml)",
-        "brand": "Versace",
-        "priceRange": "R$ 690 a R$ 890 (ref. BR)",
-        "stores": "Sephora, Época Cosméticos, Beleza na Web",
-        "searchQuery": "Versace Eros Parfum comprar",
-        "note": "Variação oficial Parfum (20 a 30%) dentro da linha Eros de Versace."
-      },
-      "similares": [
-        {
-          "name": "Le Male Gladiator",
-          "brand": "Jean Paul Gaultier",
-          "similarityLabel": "Proposta baunilha e âmbar semelhante (82%)",
-          "priceRange": "R$ 480 a R$ 820 (ref. BR)",
-          "searchQuery": "Jean Paul Gaultier Le Male Gladiator comprar",
-          "description": "Compartilha notas de Hortelã, Lavanda, Fava Tonka na proposta oriental fougère (EDP (15 a 20%)).",
-          "linkedPerfumeId": "jean-paul-gaultier-le-male-gladiator"
-        },
-        {
-          "name": "Invictus Victory Elixir",
-          "brand": "Rabanne",
-          "similarityLabel": "Proposta baunilha e âmbar semelhante (82%)",
-          "priceRange": "R$ 720 a R$ 920 (ref. BR)",
-          "searchQuery": "Rabanne Invictus Victory Elixir comprar",
-          "description": "Compartilha notas de Pimenta Preta, Lavanda, Fava Tonka na proposta oriental amadeirado especiado (Elixir (25%+)).",
-          "linkedPerfumeId": "rabanne-invictus-victory-elixir"
-        }
-      ],
-      "inspirados": [
-        {
-          "name": "Adventure",
-          "brand": "Sacratu",
-          "similarityLabel": "Contratipo de perfil próximo (97%)",
-          "priceRange": "R$ 135 a R$ 169 (ref. BR)",
-          "searchQuery": "Sacratu Adventure comprar",
-          "description": "Compartilha notas de Lavanda, Baunilha na proposta oriental fougère bergamota (EDP (15 a 20%)).",
-          "linkedPerfumeId": "sacratu-adventure"
-        },
-        {
-          "name": "Salvo Intense",
-          "brand": "Maison Alhambra",
-          "similarityLabel": "Contratipo de perfil próximo (88%)",
-          "priceRange": "R$ 169 a R$ 229 (ref. BR)",
-          "searchQuery": "Maison Alhambra Salvo Intense comprar",
-          "description": "Compartilha notas de Lavanda, Baunilha na proposta oriental fougère bergamota (EDP (15 a 20%)).",
-          "linkedPerfumeId": "maison-alhambra-salvo-intense"
-        },
-        {
-          "name": "Club 6 Fever",
-          "brand": "Eudora",
-          "similarityLabel": "Alternativa acessível (81% afim)",
-          "priceRange": "R$ 95 a R$ 210 (ref. BR)",
-          "searchQuery": "Eudora Club 6 Fever comprar",
-          "description": "Compartilha notas de Pimenta Preta, Âmbar, Baunilha na proposta oriental amadeirado (Deo Colônia (6 a 12%)).",
-          "linkedPerfumeId": "eudora-club-6-fever"
         }
       ]
     }
@@ -4040,7 +4040,7 @@
       ],
       "inspirados": [
         {
-          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives -",
+          "name": "CIX - Inspiração Side Effect | Initio Parfums Prives",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -4186,7 +4186,7 @@
           "linkedPerfumeId": "nuancielo-n015"
         },
         {
-          "name": "Masculina Uzon Original,",
+          "name": "Uzon Original",
           "brand": "Jequiti",
           "similarityLabel": "Alternativa acessível (82% afim)",
           "priceRange": "R$ 108 a R$ 138 (ref. BR)",
@@ -4406,7 +4406,7 @@
       },
       "similares": [
         {
-          "name": "Match Point Eau de Parfum",
+          "name": "Match Point",
           "brand": "Lacoste",
           "similarityLabel": "Alta afinidade amadeirado e cítrico (97%)",
           "priceRange": "R$ 399 a R$ 529 (ref. BR)",
@@ -4714,7 +4714,7 @@
           "linkedPerfumeId": "paris-corner-green-bet"
         },
         {
-          "name": "Spray Perfumado Mareô Água de Colônia",
+          "name": "Spray Perfumado Mareô",
           "brand": "L'Occitane au Brésil",
           "similarityLabel": "Alternativa acessível (87% afim)",
           "priceRange": "R$ 120 a R$ 170 (ref. BR)",
@@ -4960,7 +4960,7 @@
           "linkedPerfumeId": "juliette-has-a-gun-musc-invisible"
         },
         {
-          "name": "1989 Eau de Parfum",
+          "name": "1989",
           "brand": "Tânia Bulhões",
           "similarityLabel": "Alta afinidade amadeirado e floral branco (97%)",
           "priceRange": "R$ 495 a R$ 633 (ref. BR)",
@@ -5117,7 +5117,7 @@
           "linkedPerfumeId": "brian-peterson-lxxvi-eternity"
         },
         {
-          "name": "Aurien Gold Deo Colônia",
+          "name": "Aurien Gold",
           "brand": "Eudora",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 149 a R$ 179 (ref. BR)",
@@ -5247,7 +5247,7 @@
           "linkedPerfumeId": "nuancielo-elena"
         },
         {
-          "name": "Luiza Brunet Radiance Desodorante Colônia",
+          "name": "Luiza Brunet Radiance",
           "brand": "Avon",
           "similarityLabel": "Alternativa acessível (89% afim)",
           "priceRange": "R$ 74 a R$ 99 (ref. BR)",
@@ -5367,7 +5367,7 @@
       ],
       "inspirados": [
         {
-          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff -",
+          "name": "XCVIII - Inspiração Tony Iommi deified | Xerjoff",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (84%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -5376,7 +5376,7 @@
           "linkedPerfumeId": "brian-peterson-xcviii-inspiracao-tony-iommi-deified-xerjoff"
         },
         {
-          "name": "1920 Deo Colônia",
+          "name": "1920",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (81% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
@@ -5470,7 +5470,7 @@
       },
       "similares": [
         {
-          "name": "Luna Rossa Ocean Eau de Toilette",
+          "name": "Luna Rossa Ocean",
           "brand": "Prada",
           "similarityLabel": "Proposta aromático e atalcado semelhante (70%)",
           "priceRange": "R$ 560 a R$ 730 (ref. BR)",
@@ -5882,7 +5882,7 @@
           "linkedPerfumeId": "ralph-lauren-polo-67"
         },
         {
-          "name": "Malbec Desodorante Body Spray",
+          "name": "Malbec",
           "brand": "O Boticário",
           "similarityLabel": "Proposta cítrico e amadeirado semelhante (78%)",
           "priceRange": "R$ 44 a R$ 59 (ref. BR)",
@@ -6003,7 +6003,7 @@
       },
       "similares": [
         {
-          "name": "MYSLF Eau de Parfum",
+          "name": "MYSLF",
           "brand": "Yves Saint Laurent",
           "similarityLabel": "Proposta almiscarado e cítrico semelhante (76%)",
           "priceRange": "R$ 690 a R$ 870 (ref. BR)",
@@ -6734,7 +6734,7 @@
   },
   {
     "id": "versace-yellow-diamond-intense-edp",
-    "name": "Yellow Diamond Intense Edp",
+    "name": "Yellow Diamond Intense",
     "brand": "Versace",
     "line": "Yellow",
     "imageUrl": "/images/perfumes/versace-yellow-diamond-intense-edp.png",
@@ -6853,7 +6853,7 @@
           "linkedPerfumeId": "lattafa-ana-abiyedh-rouge"
         },
         {
-          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro -",
+          "name": "CXLVII - Inspiração Olfativa Vibrato / Sospiro",
           "brand": "Brian Peterson",
           "similarityLabel": "Contratipo de perfil próximo (83%)",
           "priceRange": "R$ 135 a R$ 185 (ref. BR)",
@@ -6862,7 +6862,7 @@
           "linkedPerfumeId": "brian-peterson-cxlvii-inspiracao-olfativa-vibrato-sospiro"
         },
         {
-          "name": "Absinto Proibido For Man Deo Colônia",
+          "name": "Absinto Proibido For Man",
           "brand": "Água de Cheiro",
           "similarityLabel": "Alternativa acessível (97% afim)",
           "priceRange": "R$ 95 a R$ 155 (ref. BR)",
